@@ -1,0 +1,158 @@
+{
+ "spot": 67.12,
+ "dps": 0.0,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.0491,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "TRD": "Trading ex-crypto (options, equities, event contracts, chain)",
+  "CRY": "Crypto trading",
+  "NII": "Net interest",
+  "OTH": "Gold, Trump Accounts and other"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.911,
+  "corp_pct": 0.0,
+  "other": -0.04,
+  "tax": 0.22,
+  "segments": {
+   "TRD": {
+    "rev": 2.64,
+    "margin": 0.5
+   },
+   "CRY": {
+    "rev": 0.43,
+    "margin": 0.45
+   },
+   "NII": {
+    "rev": 1.57,
+    "margin": 0.52
+   },
+   "OTH": {
+    "rev": 0.52,
+    "margin": 0.18
+   }
+  },
+  "sbc_pct": 0.07,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 25,
+   "basis": "eps",
+   "dilution": 0.015,
+   "buyback": 0.02,
+   "segments": {
+    "TRD": {
+     "g": 0.2,
+     "m": 0.54
+    },
+    "CRY": {
+     "g": 0.18,
+     "m": 0.5
+    },
+    "NII": {
+     "g": 0.16,
+     "m": 0.55
+    },
+    "OTH": {
+     "g": 0.32,
+     "m": 0.35
+    }
+   },
+   "tier": "Plausible",
+   "story": "Management's ten-year ambition on a five-year clock: platform assets compound above 20% a year on product-led deposits and Trump Accounts, Robinhood keeps the active trader through 24/7 trading, perpetuals and earnings contracts, prediction markets keep growing inside its own exchange, and crypto recovers from the 2026 trough. Revenue grows about 20% a year to ≈$12.9B and the margin widens to about 51%. FY2031 adjusted EPS × 25, a premium for a business still growing near 20% at year five."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.45,
+   "pe": 20,
+   "basis": "eps",
+   "dilution": 0.015,
+   "buyback": 0.015,
+   "segments": {
+    "TRD": {
+     "g": 0.13,
+     "m": 0.51
+    },
+    "CRY": {
+     "g": 0.08,
+     "m": 0.45
+    },
+    "NII": {
+     "g": 0.12,
+     "m": 0.52
+    },
+    "OTH": {
+     "g": 0.24,
+     "m": 0.28
+    }
+   },
+   "tier": "Probable",
+   "story": "Deposits grow mid-teens, take rates drift down as Kalshi, Coinbase and Schwab compete for the same trader, crypto stays a mid-single-digit share of revenue, and Gold, banking and the card carry the recurring line. Revenue grows about 13–14% a year to ≈$9.8B with the margin held at about 47%. FY2031 adjusted EPS × 20, the multiple for a broker still growing low double digits."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 14,
+   "basis": "eps",
+   "dilution": 0.015,
+   "buyback": 0.01,
+   "segments": {
+    "TRD": {
+     "g": 0.03,
+     "m": 0.4
+    },
+    "CRY": {
+     "g": -0.05,
+     "m": 0.35
+    },
+    "NII": {
+     "g": 0.04,
+     "m": 0.47
+    },
+    "OTH": {
+     "g": 0.12,
+     "m": 0.15
+    }
+   },
+   "tier": "Probable",
+   "story": "A retail-trading cycle turns down the way 2022 did: crypto winter persists, prediction markets commoditize as every broker and exchange lists them, take rates on options and event contracts fall, and a lower-rate path squeezes the sweep spread. Revenue grows about 4% a year to ≈$6.2B and the margin settles near 38% on costs that do not shrink. FY2031 adjusted EPS × 14, a mature-broker multiple."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.1,
+   "pe": 20,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 20,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": [
+  {
+   "name": "Robinhood Chain, stock tokens and international at scale (FY2031 value beyond the cases)",
+   "prob": 0.2,
+   "value": 30.0
+  }
+ ]
+}

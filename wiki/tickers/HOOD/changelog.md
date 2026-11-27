@@ -4,6 +4,37 @@
 
 ---
 
+## [2026-11-27] — Q3 2026 + November Sell-Off; v7 Migration
+
+**Trigger**: [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm) (Oct 27): revenue $1.42B (+12%, ≈$30M below consensus), adj EPS $0.60; then a fall from $87.41 (Nov 4) to $62.17 (Nov 20) on crypto, the midterms and a [reported Kalshi move into stock trading](https://www.tikr.com/blog/kalshi-will-start-offering-stock-and-etf-trading-thats-a-new-threat-to-robinhood). Material event on a v3 page, so done as a v7 deep dive.
+**Sources**: [raw/HOOD/press-releases/2026-10-27-Q3-2026-results.md](../../../raw/HOOD/press-releases/2026-10-27-Q3-2026-results.md) · [raw/HOOD/transcripts/2026-10-27-Q3-2026-earnings-call.md](../../../raw/HOOD/transcripts/2026-10-27-Q3-2026-earnings-call.md) · [raw/HOOD/press-releases/2026-11-12-October-2026-operating-data.md](../../../raw/HOOD/press-releases/2026-11-12-October-2026-operating-data.md) · [raw/HOOD/press-releases/2026-02-10-Q4-FY2025-results.md](../../../raw/HOOD/press-releases/2026-02-10-Q4-FY2025-results.md) · [raw/HOOD/analyses/2026-11-27-data-snapshot.md](../../../raw/HOOD/analyses/2026-11-27-data-snapshot.md) · gaps in [raw/HOOD/SOURCES.md](../../../raw/HOOD/SOURCES.md)
+
+### Scorecard
+- Binding SEC PFOF rule — ✅ Pass — none proposed or adopted
+- Crypto down >50% in 3 of 4 quarters with total growth <10% — ✅ Pass — −47%, −38%, −55%; total +12%
+- Gold flat or down two quarters — ✅ Pass — 5.2M (+34%)
+- Net deposits <10% annualized two quarters — ✅ Pass — Q3 17%; October 46% incl. $6B Dell gift
+- CTO vacancy through Q3 — 🔴 Fail — no successor announced; no pre-committed consequence, carried in the risk table
+
+### Changed
+- **Price**: $90.71 → $67.12 (−26%); −51% from the Dec 4, 2025 closing high
+- **Growth**: revenue +12% vs platform assets +19%; revenue ÷ assets 1.53% → 1.44%; crypto −55%; NII −9%; opex +16%
+- **Valuation error corrected**: the August $125 PW EV implied a 54% net margin (EBITDA-like margin capitalized as earnings). Rebuilt as a four-line segment model at a ≈47% adjusted operating margin
+- **Scenarios** (FY2031, adj EPS): Bull $144 (25%, 25×) / Base $79 (45%, 20×) / Bear $27 (30%, 14×) + Chain/international option 20% × $30
+- **Discount rate** 10% (cyclical); price implies ≈21.5%/yr EPS growth at 20×, four-fifths of the way from Base to Bull
+- **Moat**: Narrow-and-widening → Narrow, stable (Kalshi, Coinbase copying the mix; MAUs flat)
+- **Outsider grade**: Reinvestor (improving) → Outsider-leaning (buybacks after falls: >$100M at ≈$79 in Q4 vs $25M at $105 in Q3)
+- **Tests replaced**: Q4 revenue ≥$1.35B (Feb 2027); Q1 2027 event contracts ≥16.4B (mid-Apr 2027); 2027 adj opex & SBC growth ≤12% (Feb 2027)
+
+### Status
+- **Thesis**: Weakened (business intact; the valuation case was wrong)
+- **PW EV**: $125 → $85 · **PW return/yr**: ≈6.6% → 5.0% (hurdle 13%) · **R/R**: 2.9 → 1.9 · **BAIT**: Double (all Mod) → Single (B), Low
+- **Verbs**: non-holder Initiate → **Watch (entry ≤$46)** · holder **Hold**
+
+**Next trigger**: 📅 November operating data (mid-Dec); Q4/FY2026 results and 2027 expense plan (Feb 2027).
+
+---
+
 ## [2026-08-07] — Q2 2026 Earnings Beat + Robinhood Chain Launch + WonderFi Close + Convertible Raise
 
 **Trigger**: Q2 2026 earnings reported July 29 — revenue $1.31B (+32% YoY, beat ~$1.26B consensus), GAAP EPS $0.62 (+48%, beat $0.41 est. by 51%). Major strategic events in the 14-week window since baseline: Robinhood Chain mainnet (July 1), WonderFi acquisition closed (June 1), $2.2B zero-coupon convertible notes (June 22), ~290 employee layoff (June 16), CTO Pinner departure (May 7).

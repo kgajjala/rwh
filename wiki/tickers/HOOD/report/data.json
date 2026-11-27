@@ -1,0 +1,1276 @@
+{
+ "meta": {
+  "ticker": "HOOD",
+  "company": "Robinhood Markets, Inc.",
+  "title": "Robinhood: The Business Compounds. The Stock Has To Wait.",
+  "dek": "Since its 2021 listing Robinhood has nearly tripled revenue and turned a $3.7 billion loss into a $1.9 billion profit. In the past year the stock has halved anyway, with crypto, a slower third quarter and a new rival. Is a halved Robinhood cheap?",
+  "date": "2026-11-27",
+  "date_long": "November 27, 2026",
+  "status": "Active",
+  "price": 67.12,
+  "price_note": "Nov 27, 2026, ≈12:08 PM ET, half-day session (Yahoo, cross-checked StockAnalysis $67.10)",
+  "price_url": "https://finance.yahoo.com/quote/HOOD/",
+  "range52": [
+   61.26,
+   139.75
+  ],
+  "type": "Brokerage / fintech: retail broker with crypto, prediction-market, banking and card lines",
+  "stage": "Scaling growth (profitable since 2024)",
+  "cyclical": "Yes (retail trading and crypto cycle)",
+  "competence": "Edge",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#1e7a3c",
+   "dark": "#7fd49a"
+  },
+  "html_name": "HOOD-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../HOOD.md"
+ },
+ "verdict": {
+  "sentence": "Robinhood is a broader, steadier business than the one that listed in 2021, but even after a 51% fall the price assumes most of my Bull case; the probability-weighted value is [[pw_ev]], [[pw_return]] a year against the 13% hurdle, so non-holders wait for [[entry]] and holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "revenue stops following customer assets: a second quarter in which revenue grows less than half as fast as platform assets, or event-contract volume falls once Kalshi becomes a broker. Either makes the Bear, not the Base, the trading-cycle story.",
+  "multiple_label": "FY26E adj P/E",
+  "multiple": "32.9× [Derived]",
+  "bait": "Single (B), Low",
+  "moat": "Narrow, stable",
+  "next": "December operating data (mid-Dec); Q4/FY2026 results and 2027 expense plan (Feb 2027)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth at 10%",
+  "compounding": "[[compounding]] (Base EPS; re-rating [[rerating]]/yr)"
+ },
+ "call": "Robinhood has fallen from $137.08 in December 2025 and $125 in September to [[price]], and the sell-side reads that as a bargain: 33 analysts, a mean target of $124 [Analyst consensus]. I don't. The third quarter was a record, but revenue grew 12% while platform assets grew 19%, crypto revenue fell 55%, and expenses grew 16%. Revenue per dollar of customer assets fell from 1.53% to 1.44%. My Base lets revenue grow 13–14% a year, slower than assets, and holds a 47% margin; that compounds EPS at [[compounding]] a year to [[Base.eps]] in 2031, worth [[Base.value]] at 20×. The price, at 33× this year's adjusted EPS, needs [[Priced-in.eps]] to earn 10% a year, about four-fifths of the way from my Base to my Bull. The probability-weighted value, with an option on Robinhood Chain and international, is [[pw_ev]]: [[pw_return]] a year. Even with zero Bear odds the Bull and Base do not reach 13%, so the call is not probability-fragile. In August I rated it Initiate at $90.71 on a $125 value that treated an EBITDA-like margin as net income; that was wrong. The Bull's 25× trips the terminal-growth check; it is the case for a company still growing 20% at year five. The fourth-quarter print in February settles the most: revenue of at least $1.35 billion through a crypto winter, and a 2027 expense plan that grows slower than revenue.",
+ "tests": [
+  {
+   "claim": "That trading engagement holds through the crypto winter.",
+   "test": "Q4 2026 total net revenue is at least **$1.35B** (down no more than 5% from Q3's $1.42B) in the Q4/FY2026 release (**February 2027**) ([Q3 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]])."
+  },
+  {
+   "claim": "That prediction markets stay Robinhood's after Kalshi becomes a broker.",
+   "test": "event contracts traded in **Q1 2027** (January–March monthly data, out by **mid-April 2027**) are at least **16.4B**, the Q3 2026 level ([October data](https://finviz.com/news/422249/robinhood-markets-inc-reports-october-2026-operating-data), [TIKR on Kalshi](https://www.tikr.com/blog/kalshi-will-start-offering-stock-and-etf-trading-thats-a-new-threat-to-robinhood)).",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]])."
+  },
+  {
+   "claim": "That operating leverage comes back in 2027.",
+   "test": "the 2027 outlook for adjusted operating expenses and SBC (with the Q4 release, **February 2027**) grows no more than **12%** over 2026's actual (≈$2.72B, so ≤≈$3.05B at the midpoint) ([Q3 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm)).",
+   "shift": {
+    "case": "Base",
+    "value": 72.0
+   },
+   "if_fail": "the Base margin settles near 44%, not 47% (Base $72; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]])."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-27",
+   "title": "Q3 2026, the November slide, and a v7 rebuild",
+   "file": "updates/2026-11-27.md",
+   "scorecard": [
+    {
+     "test": "No binding SEC payment-for-order-flow (auction) rule",
+     "result": "pass",
+     "evidence": "None proposed or adopted in the window"
+    },
+    {
+     "test": "Crypto revenue down >50% YoY in 3 of 4 quarters with total revenue growth <10%",
+     "result": "pass",
+     "evidence": "Crypto −47%, −38%, −55% in 2026; only Q3 past 50%; total revenue +12%"
+    },
+    {
+     "test": "Gold subscribers flat or down two quarters running",
+     "result": "pass",
+     "evidence": "4.8M → 5.2M (+34% YoY)"
+    },
+    {
+     "test": "Net deposits below 10% annualized two quarters running",
+     "result": "pass",
+     "evidence": "Q3 17% annualized; October $15.1B (46%, incl. $6B Dell gift)"
+    },
+    {
+     "test": "CTO vacancy persists through Q3",
+     "result": "fail",
+     "evidence": "No successor to Jeffrey Pinner announced through the Q3 release; no pre-committed consequence beyond the risk table"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "Q3 2025",
+    "Q2 2026",
+    "Q3 2026",
+    "YoY"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Transaction-based**",
+      "730",
+      "776",
+      "**867**",
+      "+19%"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Options",
+      "≈304",
+      "342",
+      "399",
+      "+31%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Equities",
+      "≈86",
+      "129",
+      "121",
+      "+41%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Event contracts and other transaction",
+      "≈72",
+      "205",
+      "227",
+      "×3.2"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Cryptocurrencies",
+      "≈268",
+      "100",
+      "**120**",
+      "**−55%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Net interest**",
+      "456",
+      "389",
+      "**415**",
+      "**−9%**"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "**Gold, Trump Accounts and other**",
+      "88",
+      "143",
+      "142",
+      "+61%"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "**Total net revenue**",
+      "1,274",
+      "1,308",
+      "**1,424**",
+      "**+12%**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating expenses",
+     "639",
+     "734",
+     "739",
+     "+16%"
+    ],
+    [
+     "Operating margin (revenue less opex)",
+     "49.8%",
+     "43.9%",
+     "48.1%",
+     "−1.7 pts"
+    ],
+    [
+     "Adjusted EBITDA",
+     "742",
+     "741",
+     "808",
+     "+9%"
+    ],
+    [
+     "Adjusted EPS / diluted EPS",
+     "$0.61 / $0.61",
+     "$0.55 / $0.62",
+     "**$0.60** / $0.51",
+     "−3% / −16%"
+    ]
+   ],
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm). Q3 2025 line items back-solved from the reported growth rates `[Derived]`. Event contracts were $173M in Q3 2026 and $156M in Q2. Operating margin is revenue less GAAP operating expenses, before other income (venture-fund marks)."
+  },
+  "drivers": {
+   "columns": [
+    "Per funded customer",
+    "Q3 2025",
+    "Q3 2026",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Funded customers (M)",
+     "26.8",
+     "**28.7**",
+     "+7%"
+    ],
+    [
+     "Platform assets per customer",
+     "≈$12,400",
+     "$13,800",
+     "+11%"
+    ],
+    [
+     "Revenue ÷ platform assets (annualized)",
+     "1.53%",
+     "**1.44%**",
+     "−9 bps"
+    ],
+    [
+     "ARPU (annualized)",
+     "$191",
+     "**$200**",
+     "+5%"
+    ],
+    [
+     "Gold adoption",
+     "≈14.6%",
+     "18%",
+     "+3.4 pts"
+    ],
+    [
+     "Net deposits, annualized growth",
+     "—",
+     "17%",
+     "Q2: 28%"
+    ],
+    [
+     "Pre-tax income per customer (GAAP, annualized)",
+     "≈$95",
+     "≈$87",
+     "−8%"
+    ]
+   ],
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm); Q3 2025 customers and assets back-solved from the reported growth rates; per-customer figures use period-end customers `[Derived]`. Unit of value: the funded customer ([asset-types.md](../../../frameworks/asset-types.md))."
+  },
+  "unit": {
+   "columns": [
+    "$ per funded customer, annualized",
+    "Q3 2026 run-rate",
+    "Crypto winter + event fees −30%",
+    "Fed cuts 100 bps",
+    "Bull: crypto back, Gold 25%"
+   ],
+   "rows": [
+    [
+     "Trading ex-crypto",
+     "104",
+     "97",
+     "104",
+     "104"
+    ],
+    [
+     "Crypto",
+     "17",
+     "12",
+     "17",
+     "33"
+    ],
+    [
+     "Net interest",
+     "58",
+     "58",
+     "46",
+     "58"
+    ],
+    [
+     "Gold and other",
+     "20",
+     "20",
+     "20",
+     "24"
+    ],
+    {
+     "cells": [
+      "**Revenue (ARPU)**",
+      "**199**",
+      "**187**",
+      "**187**",
+      "**219**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Adjusted opex incl. SBC",
+     "−93",
+     "−93",
+     "−93",
+     "−98"
+    ],
+    [
+     "Credit-loss provision",
+     "−10",
+     "−10",
+     "−10",
+     "−10"
+    ],
+    {
+     "cells": [
+      "**Pre-tax contribution**",
+      "**96**",
+      "**84**",
+      "**84**",
+      "**111**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Margin",
+     "48%",
+     "45%",
+     "45%",
+     "51%"
+    ],
+    [
+     "Reported: GAAP pre-tax income per customer",
+     "87",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "note": "Author's illustration `[Estimate]`. Q3 2026 revenue lines and costs ×4 ÷ 28.6M average funded customers from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm). Crypto winter: Q4 crypto 30% below Q3 (October app volume −24% vs September, [October data](https://finviz.com/news/422249/robinhood-markets-inc-reports-october-2026-operating-data)) and event-contract revenue per contract −30%. Rates: Verma's ≈1.5% of revenue per 25 bps ([call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221)). Bull: crypto at FY2025's $901M, Gold adoption 25% at ≈$60/yr, +$5 of variable cost. The run-rate exceeds the GAAP figure by the venture-fund marks and adjustments."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~What it is",
+    "Share of Q3 2026 revenue",
+    "~Exposure to the trading cycle"
+   ],
+   "rows": [
+    [
+     "1. Subscriptions and fees",
+     "Gold, Trump Account administration, Strategies advisory",
+     "≈10%",
+     "Low. Paid monthly; Gold grew through two crypto drawdowns"
+    ],
+    [
+     "2. Interest on balances",
+     "Margin loans, card book, customer cash, sweep, securities lending",
+     "≈29%",
+     "Medium. Margin balances fall with prices; a 25 bps rate cut ≈ −1.5% of revenue"
+    ],
+    [
+     "3. Equity and options routing",
+     "Payment for order flow on stocks and options",
+     "≈37%",
+     "High, but proven: records in 2026 while crypto fell"
+    ],
+    [
+     "4. Crypto, event contracts, chain",
+     "App and Bitstamp spreads, prediction-market fees, chain fees",
+     "≈24%",
+     "Highest. Crypto −55%; event contracts now face Kalshi as a broker"
+    ]
+   ],
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm) `[Derived]`. Revenue share is used as a proxy for profit share because Robinhood reports one segment."
+  },
+  "pm": {
+   "columns": [
+    "Event contracts",
+    "Q3 2025",
+    "Q2 2026",
+    "Q3 2026",
+    "October 2026"
+   ],
+   "rows": [
+    [
+     "Contracts traded (B)",
+     "≈2.3",
+     "n/d",
+     "**16.4**",
+     "5.9"
+    ],
+    [
+     "Revenue ($M)",
+     "<29",
+     "156",
+     "**173**",
+     "n/d"
+    ],
+    [
+     "Revenue per contract (cents)",
+     "≈1.2",
+     "n/d",
+     "≈1.05",
+     "n/d"
+    ],
+    [
+     "Non-sports share of contracts",
+     "n/d",
+     "≈15%",
+     "≈30%",
+     "n/d"
+    ],
+    [
+     "Share of total revenue",
+     "≈2%",
+     "12%",
+     "12%",
+     "n/d"
+    ]
+   ],
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm), [October data](https://finviz.com/news/422249/robinhood-markets-inc-reports-october-2026-operating-data), [Q3 call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221); Q3 2025 back-solved from \"over 6x\" revenue and \"over 7x\" contracts `[Derived]`."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Deal",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2021",
+     "Say Technologies (shareholder Q&A platform)",
+     "≈$140M",
+     "Runs Robinhood's own earnings-call Q&A; marginal",
+     "Mixed"
+    ],
+    [
+     "2023",
+     "X1 (credit card)",
+     "≈$95M",
+     "Became the Gold Card: 1.3M customers, $19B annualized spend; also the source of rising credit-loss provisions",
+     "Good"
+    ],
+    [
+     "2025",
+     "TradePMR (RIA custody)",
+     "≈$300M cash and stock",
+     "Adds adviser assets to net deposits from March 2026; small revenue",
+     "Too early"
+    ],
+    [
+     "2025",
+     "Bitstamp (global crypto exchange)",
+     "≈$200M",
+     "Licences in 50+ jurisdictions and the base for perpetual futures; volumes −28% YoY in Q3",
+     "Mixed"
+    ],
+    [
+     "2026",
+     "WonderFi (Canada)",
+     "≈C$250M",
+     "Canadian launch July 1; immaterial so far",
+     "Too early"
+    ],
+    [
+     "2025–26",
+     "Rothera (prediction-market exchange JV with Susquehanna)",
+     "Undisclosed",
+     "$100M annualized in its first full quarter",
+     "Good"
+    ],
+    [
+     "2026",
+     "Crypto.com / OG.com stakes",
+     "No cash; 1% rising to 10%",
+     "Second venue for event contracts; equity for flow",
+     "Too early"
+    ]
+   ],
+   "note": "Prior page and [Q3 call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221); prices as announced `[link pending]` for Say and X1."
+  },
+  "capital": {
+   "columns": [
+    "$B",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2026",
+    "Cumulative"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "1.82",
+     "1.36",
+     "1.87",
+     "2.95",
+     "4.47",
+     "3.80",
+     "16.27"
+    ],
+    [
+     "YoY",
+     "+89%",
+     "−25%",
+     "+37%",
+     "+58%",
+     "+52%",
+     "+19%",
+     ""
+    ],
+    [
+     "Net income",
+     "−3.69",
+     "−1.03",
+     "−0.54",
+     "1.41",
+     "1.88",
+     "1.40",
+     "−0.57"
+    ],
+    [
+     "Stock compensation",
+     "1.57",
+     "0.65",
+     "0.87",
+     "0.30",
+     "0.31",
+     "0.28",
+     "3.98"
+    ],
+    [
+     "Buybacks",
+     "0",
+     "0",
+     "0.61",
+     "0.26",
+     "0.65",
+     "0.69",
+     "2.21"
+    ],
+    [
+     "Acquisitions (cash)",
+     "0.13",
+     "0",
+     "0.09",
+     "0.01",
+     "≈0.40",
+     "0.25",
+     "≈0.88"
+    ],
+    [
+     "Equity and convertibles raised",
+     "≈5.6 (IPO + Jan-2021 converts)",
+     "0",
+     "0",
+     "0",
+     "0",
+     "2.70 gross debt",
+     ""
+    ],
+    [
+     "Corporate cash",
+     "6.25",
+     "6.34",
+     "4.84",
+     "4.33",
+     "4.26",
+     "5.83",
+     ""
+    ],
+    [
+     "Diluted shares (M, weighted)",
+     "492*",
+     "879",
+     "891",
+     "906",
+     "919",
+     "913",
+     "+3.9% since FY2022"
+    ]
+   ],
+   "note": "[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001783879.json), [FY2025 release](https://www.financialcontent.com/article/gnwcq-2026-2-10-robinhood-reports-fourth-quarter-and-full-year-2025-results), [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm). *2021 weighted average spans the July IPO. 2021 raises from the S-1 era `[link pending]`. Operating cash flow is omitted: it swings by billions with customer balances. Dividends: none."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Annual cash bonus (CEO and NEOs)",
+     "Weights `[link pending]`",
+     "Net revenues, adjusted net income, net deposits, Gold subscriber growth, international measures",
+     "No change to CEO pay for 2025 (2026 proxy)"
+    ],
+    [
+     "Long-term equity",
+     "Time-vesting RSUs",
+     "Staying; the share price",
+     "Verma: $18M promotion grant (2026)"
+    ],
+    [
+     "2021 founder market-based awards",
+     "Hurdles from $120 a share",
+     "Share price",
+     "Cancelled by Tenev and Bhatt in early 2023 `[link pending]`"
+    ],
+    [
+     "Return on invested capital",
+     "0%",
+     "Nothing",
+     "No ROIC, ROE or per-share metric in any plan found"
+    ]
+   ],
+   "note": "[2026 DEF 14A summary](https://www.boardroomalpha.com/sec/hood-def-14a-2026-04-22-0001783879-26-000053); the CD&A itself was not parsed (gap in raw/HOOD/SOURCES.md)."
+  },
+  "promises": {
+   "columns": [
+    "Promised",
+    "Where, when",
+    "Outcome"
+   ],
+   "rows": [
+    [
+     "GAAP-profitable full year 2024",
+     "Q4 2023 call, Feb 2024",
+     "Delivered: $1.41B ($0.99B ex a one-off tax benefit)"
+    ],
+    [
+     "Net deposits ≥20% of assets a year",
+     "Stated target, 2025–2026",
+     "2025: 35%. 2026: passed by October, helped by acquisitions and $6B of Trump Account gifts"
+    ],
+    [
+     "2026 adjusted opex and SBC $2.6–2.725B",
+     "Q4 2025 release, Feb 2026",
+     "Raised to $2.675–2.775B at Q2 (deals); now $2.675–2.75B"
+    ]
+   ],
+   "note": "[FY2025 release](https://www.financialcontent.com/article/gnwcq-2026-2-10-robinhood-reports-fourth-quarter-and-full-year-2025-results), [Q3 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm), [Q3 call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221)."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "1.82",
+     "1.36",
+     "1.87",
+     "2.95",
+     "**4.47**",
+     "≈5.16"
+    ],
+    [
+     "Growth",
+     "+89%",
+     "−25%",
+     "+37%",
+     "+58%",
+     "+52%",
+     "≈+15%"
+    ],
+    [
+     "Net income (≈ owner earnings)",
+     "−3.69",
+     "−1.03",
+     "−0.54",
+     "1.41",
+     "**1.88**",
+     "≈1.86"
+    ],
+    [
+     "Diluted EPS",
+     "−$7.49",
+     "−$1.17",
+     "−$0.61",
+     "$1.56",
+     "**$2.05**",
+     "≈$2.04 adj"
+    ],
+    [
+     "Stockholders' equity (≈ invested capital)",
+     "7.29",
+     "6.96",
+     "6.70",
+     "7.97",
+     "9.15",
+     "10.08 (Sep)"
+    ],
+    [
+     "Return on average equity (ROIC proxy)",
+     "n/m",
+     "−14.4%",
+     "−7.9%",
+     "19.2% (13.5% ex one-off)",
+     "**22.0%**",
+     "≈19%"
+    ],
+    [
+     "3-yr incremental return",
+     "—",
+     "—",
+     "—",
+     "—",
+     "ΔNI +2.91 on Δequity +2.19 (loss to profit, n/m)",
+     "—"
+    ],
+    [
+     "Reinvestment rate (NI − buybacks) ÷ NI",
+     "—",
+     "—",
+     "—",
+     "82%",
+     "65%",
+     "≈55%"
+    ],
+    [
+     "SBC % of revenue",
+     "86%",
+     "48%",
+     "47%",
+     "10.3%",
+     "6.8%",
+     "≈7%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "n/m",
+     "n/m",
+     "n/m",
+     "22%",
+     "16%",
+     "≈19%"
+    ],
+    [
+     "Diluted shares (M)",
+     "492*",
+     "879",
+     "891",
+     "906",
+     "919",
+     "≈913"
+    ],
+    [
+     "Net share change",
+     "—",
+     "—",
+     "+1.4%",
+     "+1.7%",
+     "+1.4%",
+     "−0.7%"
+    ],
+    [
+     "Buybacks vs SBC",
+     "0 vs 1.57",
+     "0 vs 0.65",
+     "0.61 vs 0.87",
+     "0.26 vs 0.30",
+     "0.65 vs 0.31",
+     "0.69 vs 0.28 (9M)"
+    ],
+    [
+     "Adjusted EBITDA margin",
+     "—",
+     "—",
+     "—",
+     "≈48%",
+     "56%",
+     "55% (9M)"
+    ],
+    [
+     "Net corporate cash",
+     "6.25",
+     "6.34",
+     "4.84",
+     "4.33",
+     "4.26",
+     "3.17 (Sep: 5.83 cash − 2.66 debt)"
+    ]
+   ],
+   "note": "[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001783879.json); FY2025 and FY2026 from the [FY2025 release](https://www.financialcontent.com/article/gnwcq-2026-2-10-robinhood-reports-fourth-quarter-and-full-year-2025-results) and [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm); FY2025 equity from the Q3 2026 comparative balance sheet (XBRL shows $8.57B; gap logged). Invested capital for a broker is taken as equity; customer balances are funded by customers, not shareholders `[Derived]`. FY2026E is the author's build: 9M actuals plus a Q4 at ≈$1.36B revenue `[Estimate]`. Capex plus capitalized software runs ≈$80M a year, below depreciation, so owner earnings ≈ net income. Interest coverage n/m (interest ≈$40M). Nearest maturity: the 2026 convertible notes (due 2029 per the offering)."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Low single digits",
+     "Indefinite",
+     "US retail participation; $84T wealth transfer to under-45s `[Estimate]`",
+     "—",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "**Main driver**",
+     "5+ yrs",
+     "\"Double digits\" YoY share gains in equities, options, crypto and margin (Q3 call); equity notional +53%",
+     "#1 active-trader platform",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "**Negative**",
+     "—",
+     "Revenue ÷ assets 1.53% → 1.44%; event fees cut; crypto take rate down on stablecoins",
+     "\"Spreads are a little bit tighter\" (Verma)",
+     "Reversing"
+    ],
+    [
+     "Attach / new products",
+     "**Second driver**",
+     "5+ yrs",
+     "Gold 18% adoption, 40% of new customers; card 1.3M; banking $5B; 14 lines ≥$100M",
+     "Banking and credit generally available in 2027",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "Small (>1M customers abroad)",
+     "10 yrs",
+     "UK, EU (Bitstamp), Canada, Singapore, Dubai in 2027",
+     "\"Majority of our customers being international over the long run\" (Tenev)",
+     "Option"
+    ],
+    [
+     "M&A",
+     "Small",
+     "—",
+     "Bitstamp, TradePMR, WonderFi, Rothera; all under $300M",
+     "Tuck-ins",
+     "Proven"
+    ],
+    [
+     "Margin",
+     "Flat to negative in 2026",
+     "—",
+     "Opex +16% vs revenue +12% in Q3",
+     "\"Rule of 80\"",
+     "Pending (test 3)"
+    ],
+    [
+     "Share count",
+     "≈ −0.7%/yr",
+     "Ongoing",
+     "Buybacks ≈2× SBC in 2026; $1.24B authorization left",
+     "Maximize EPS and FCF per share",
+     "Proven"
+    ]
+   ],
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm) and [call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221). Adjacency test: banking, card and retirement share the customer and the app; Robinhood Chain and Dubai share capability more than customers."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Brand** with under-45 investors + emerging **switching costs** (retirement, banking, card, Gold)",
+     "Gold at 40% of new customers; retirement assets +51%; Robinhood's original edge, counter-positioning on zero commissions, is gone since 2019"
+    ],
+    [
+     "Trend",
+     "**Stable**",
+     "Share gains in every main asset, but Kalshi, Coinbase and Webull now copy the product mix; MAUs flat at 13–14M"
+    ],
+    [
+     "Profit pool",
+     "Market makers and exchanges",
+     "Robinhood moved up by owning Rothera and equity in Crypto.com/OG.com; payment for order flow keeps market makers' share intact"
+    ],
+    [
+     "Customer",
+     "29M funded, young, active",
+     "ARPU $200; retention and CAC not disclosed; Gold costs $5 a month and its last price change is not disclosed"
+    ]
+   ],
+   "note": "[7 Powers](../../../frameworks/powers.md); [Q3 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm) and [call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221)."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Charles Schwab**",
+     "$11T+ of client assets; #1 in RIA custody",
+     "Scale and trust for the money Robinhood's customers inherit"
+    ],
+    [
+     "**Interactive Brokers**",
+     "Lowest-cost broker for active and global traders",
+     "The benchmark for the traders Robinhood wants as they get richer"
+    ],
+    [
+     "**Coinbase**",
+     "Largest US crypto exchange; adding stocks and prediction markets",
+     "Competes in crypto, perpetuals and now in Robinhood's core"
+    ],
+    [
+     "**Kalshi**",
+     "Largest US prediction-market exchange; buying into brokerage (FB Securities)",
+     "From partner to rival: stocks and ETFs within two months (Nov 16 report)"
+    ],
+    [
+     "**Webull, Public, SoFi**",
+     "App-first brokers and neo-banks",
+     "Same customer, same features, smaller scale"
+    ]
+   ],
+   "note": "[TIKR on Kalshi](https://www.tikr.com/blog/kalshi-will-start-offering-stock-and-etf-trading-thats-a-new-threat-to-robinhood); competitors' filings not read this pass."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Crypto winter**: app volume −51% YoY in October; bitcoin near a two-year low",
+     "High",
+     "High",
+     "Partly: the stock is −51% from its high",
+     "Crypto stays below $100M a quarter through 2027 and trading volumes follow"
+    ],
+    [
+     "⚠️ **Kalshi becomes a broker** `[NEW]`",
+     "Medium–High",
+     "Medium",
+     "Partly (−7.4% on Nov 16)",
+     "Event-contract volume falls below Q3's 16.4B (test 2)"
+    ],
+    [
+     "**Take-rate compression** in options, equities and event contracts",
+     "High",
+     "Medium",
+     "**Not priced in**: consensus expects ≈29% revenue growth in 2027",
+     "Revenue keeps growing at half the rate of assets"
+    ],
+    [
+     "**Rates**: ≈1.5% of revenue per 25 bps (Verma)",
+     "Medium",
+     "Medium",
+     "Partly",
+     "A cutting cycle while trading slows"
+    ],
+    [
+     "**Credit losses** on the card book: provision $71M, +173%",
+     "Medium",
+     "Medium",
+     "No",
+     "Provision above 10% of revenue"
+    ],
+    [
+     "**Payment-for-order-flow rule**",
+     "Very high",
+     "Low under this SEC",
+     "**Not priced in**",
+     "An SEC auction or PFOF ban proposal is revived"
+    ],
+    [
+     "**Founder control and selling**; CTO vacant since May",
+     "Medium",
+     "Ongoing",
+     "No",
+     "A large bet outside the core that outsiders cannot stop"
+    ]
+   ],
+   "note": "[Q3 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm), [call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221), [October data](https://finviz.com/news/422249/robinhood-markets-inc-reports-october-2026-operating-data), [TIKR](https://www.tikr.com/blog/kalshi-will-start-offering-stock-and-etf-trading-thats-a-new-threat-to-robinhood). The FY2025 10-K Item 1A was not re-read this pass (gap)."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Mid-Dec 2026",
+     "November operating data",
+     "Crypto and event-contract volumes after the Kalshi news"
+    ],
+    [
+     "📅 \"Later this year\"",
+     "24/7 equity trading; earnings contracts (awaiting approvals)",
+     "First proof of the HOOD Summit roadmap"
+    ],
+    [
+     "📅 ≈Mid-Jan 2027",
+     "Kalshi's stock and ETF launch (reported)",
+     "Test 2's first read"
+    ],
+    [
+     "📅 Feb 2027",
+     "Q4/FY2026 results and the 2027 expense plan",
+     "Tests 1 and 3"
+    ],
+    [
+     "📅 Mid-Apr 2027",
+     "March operating data",
+     "Test 2"
+    ],
+    [
+     "📅 2027",
+     "Dubai launch; banking general availability; independent bank onboarding",
+     "International and attach levers"
+    ]
+   ],
+   "note": "[Q3 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm), [call](https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221)."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$67.12 on Nov 27; 52-week range $61.26–$139.75; −51% from the December 2025 closing high; market cap ≈$60.4B on 900M shares; EV ≈$58.2B"
+    ],
+    [
+     "Analysts",
+     "33, consensus Buy, mean target $123.55, median $120, range $59–$170 ([StockAnalysis](https://stockanalysis.com/stocks/hood/forecast/)). In the window: Goldman $128 → $115 (Nov 13), Evercore $130 → $100 (Nov 17), Wedbush initiates at $80 (Nov 25), Truist $123 → $95 (Nov 26). Hold ratings rose from 4 to 6 `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "36.7M shares, 4.7% of float, up 4% from the prior month; 1.9 days to cover ([StockAnalysis](https://stockanalysis.com/stocks/hood/statistics/))"
+    ],
+    [
+     "Insiders (90 days)",
+     "No purchases. Tenev ≈$105M sold Sep 21–Oct 5 at $113–126; Bhatt ≈$5M a month, last at $69 on Nov 17; small GC, CFO and CAO sales ([OpenInsider](http://openinsider.com/screener?s=HOOD&fd=180&cnt=60))"
+    ],
+    [
+     "Company buyback",
+     "More than $100M at ≈$79 through Nov 18; $1.24B authorization left ([report](https://www.limapagi.id/en/robinhood-buybacks-stock-decline))"
+    ],
+    [
+     "BAIT",
+     "B Moderate (a 51% fall with records in the business); A Weak (my value is below the price); I Weak; T Weak (downtrend). Single (B), Low"
+    ]
+   ],
+   "note": "Snapshot in [raw/HOOD/analyses/2026-11-27-data-snapshot.md](../../../../raw/HOOD/analyses/2026-11-27-data-snapshot.md)."
+  }
+ },
+ "charts": {
+  "tr_ipo": {
+   "type": "line",
+   "file": "series/tr_ipo.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "tableEvery": 6,
+   "aria": "Total return of Robinhood, Schwab, Coinbase and the S&P 500 from Robinhood's first close on July 29, 2021 to November 27, 2026",
+   "note": "Month-end total return, dividends reinvested, July 29, 2021 (Robinhood's first close, $34.82) = 100; last point Nov 27, 2026 intraday. Source: [Yahoo Finance](https://finance.yahoo.com/quote/HOOD/history/) via prices.py. Built with Claude."
+  },
+  "revenue_mix": {
+   "type": "bar100",
+   "keys": [
+    "Trading ex-crypto",
+    "Crypto",
+    "Net interest",
+    "Gold and other"
+   ],
+   "unit": "$M",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "9M 2025",
+     "values": [
+      1172,
+      680,
+      1103,
+      235
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      1727,
+      901,
+      1514,
+      331
+     ]
+    },
+    {
+     "label": "9M 2026",
+     "values": [
+      1912,
+      354,
+      1163,
+      370
+     ]
+    }
+   ],
+   "aria": "Revenue mix by line: nine months of 2025, full-year 2025 and nine months of 2026",
+   "note": "Crypto by quarter back-solved from reported growth rates; trading ex-crypto is transaction revenue less crypto `[Derived]`. Sources: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm), [FY2025 release](https://www.financialcontent.com/article/gnwcq-2026-2-10-robinhood-reports-fourth-quarter-and-full-year-2025-results). Built with Claude."
+  }
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 results, 8-K/A Ex-99.1 (Oct 27, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call transcript (Investing.com)",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-robinhood-q3-2026-revenue-tops-14-billion-stock-falls-93CH-4977221"
+  },
+  {
+   "label": "Q3 2026 earnings call transcript (Robinhood IR PDF)",
+   "url": "https://investors.robinhood.com/static-files/4e6e17d2-915a-4cb4-b617-d0127c487075"
+  },
+  {
+   "label": "October 2026 operating data (Nov 12, 2026)",
+   "url": "https://finviz.com/news/422249/robinhood-markets-inc-reports-october-2026-operating-data"
+  },
+  {
+   "label": "Q4 and FY2025 results (Feb 10, 2026)",
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-2-10-robinhood-reports-fourth-quarter-and-full-year-2025-results"
+  },
+  {
+   "label": "Q2 2026 results, 8-K Ex-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001783879/000178387926000113/q22026robinhoodexhibit991.htm"
+  },
+  {
+   "label": "Q1 2026 results, 8-K Ex-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001783879/000178387926000061/q12026robinhoodexhibit991.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, CIK 1783879",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001783879.json"
+  },
+  {
+   "label": "2026 DEF 14A summary (Boardroom Alpha)",
+   "url": "https://www.boardroomalpha.com/sec/hood-def-14a-2026-04-22-0001783879-26-000053"
+  },
+  {
+   "label": "Convertible notes offering (June 2026)",
+   "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-announces-private-offering-20-billion-convertible"
+  },
+  {
+   "label": "SEC 8-K: CTO departure (May 7, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000065/hood-20260507.htm"
+  },
+  {
+   "label": "TIKR: Kalshi to offer stock and ETF trading",
+   "url": "https://www.tikr.com/blog/kalshi-will-start-offering-stock-and-etf-trading-thats-a-new-threat-to-robinhood"
+  },
+  {
+   "label": "Stocktwits: HOOD after the Kalshi report",
+   "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-rebounds-overnight-as-retail-traders-dismiss-kalshi-threat-here-s-what-wall-street-thinks/cNbXmNYR9hK"
+  },
+  {
+   "label": "Trefis: Nov 5 fall (bitcoin, midterms)",
+   "url": "https://www.trefis.com/stock/hood/articles/623341/what-just-happened-to-robinhood-stock/2026-11-06"
+  },
+  {
+   "label": "Trefis: Nov 16 fall (crypto)",
+   "url": "https://www.trefis.com/stock/hood/articles/625796/why-did-robinhood-stock-fall-another-7/2026-11-17"
+  },
+  {
+   "label": "Limapagi/Zacks: Q4 buybacks and the Nov 20 fall",
+   "url": "https://www.limapagi.id/en/robinhood-buybacks-stock-decline"
+  },
+  {
+   "label": "StockAnalysis: HOOD statistics",
+   "url": "https://stockanalysis.com/stocks/hood/statistics/"
+  },
+  {
+   "label": "StockAnalysis: HOOD forecast",
+   "url": "https://stockanalysis.com/stocks/hood/forecast/"
+  },
+  {
+   "label": "OpenInsider: HOOD Form 4 screener",
+   "url": "http://openinsider.com/screener?s=HOOD&fd=180&cnt=60"
+  },
+  {
+   "label": "FRED: 10-year Treasury (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  },
+  {
+   "label": "Yahoo Finance: HOOD quote",
+   "url": "https://finance.yahoo.com/quote/HOOD/"
+  }
+ ],
+ "vars": {},
+ "scenarios": {
+  "note": "Exit multiples apply to FY2031 adjusted EPS (normal SBC included). Segment margins are pre-tax and fully allocated `[Estimate]`; interest on borrowings ≈$40M; tax 22%. The Chain/international line is valued outside the cases at FY2031 value × 20%. Priced-in and Hurdle are solved along Base→Bull at 20×. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026E is the author's build: nine-month actuals plus a Q4 at ≈$1.36B revenue `[Estimate]`. Robinhood reports one segment, so line margins are allocations that reproduce the ≈47% adjusted operating margin `[Derived]`."
+ },
+ "return_math": {
+  "price_implied": "At 10%, spot needs FY2031 adjusted EPS of [[Priced-in.eps]] at 20× ([[Priced-in.cagr]] a year), four-fifths of the way from my Base to my Bull. Perpetual cross-check: ≈$1.9B of 2026 earnings on a ≈$58B EV is a 3.2% yield, which at 10% prices ≈6.6% growth forever [Derived].",
+  "epv": "$15–24 a share: 2026 net income capitalized at 10% ($20) plus $3.50 of net corporate cash, or a through-cycle 35% margin ($15). Average 2022–2026 earnings, with two loss years, give under $10. About two-thirds of the price pays for growth. The Bear ([[Bear.value]]) sits above the floor.",
+  "base_rate": "The Bull's ≈20% nominal (≈17% real) revenue growth from a $5B base is achieved by about 7% of companies over five years ([compounding.md](../../../frameworks/compounding.md)); Robinhood's deposit growth makes it Plausible, not Probable. The Base's ≈11% real growth is done by about a fifth: Probable. The Bear is Probable for a business that fell 25% in 2022.",
+  "terminal_growth": "Implied perpetual growth at 10%: Bull [[Bull.g]] (above the 4.91% Treasury: flagged), Base [[Base.g]], Bear [[Bear.g]].",
+  "year_ten": "Probably still growing at year ten: customer assets and international are early. But at 20× the Base exit, most of the value is still the terminal multiple, and the multiple is where this stock has lost money.",
+  "rr_note": ". The Bear is a stalled broker earning ≈$1.8B a year, not a broken one.",
+  "note": "Computed rows come from model.json. Adjusted EPS includes normal SBC, so EPS and owner earnings are the same."
+ }
+}

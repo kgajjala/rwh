@@ -1,0 +1,101 @@
+# DICK'S Sporting Goods — Q3 FY2026 Earnings Call, 2026-11-24
+# Speakers: Ed Stack (Executive Chairman), Lauren Hobart (President & CEO), Navdeep Gupta (CFO)
+# Venue: quarterly earnings call (scripted remarks + Q&A). Stack left the call mid-Q&A for a vendor call.
+# Source: FactSet CallStreet corrected transcript posted on DKS IR:
+#   https://s205.q4cdn.com/510074553/files/content_files/3Q26_DKS_Transcript_vF.pdf
+# This file is a labelled extract of the quotes and figures used in the wiki, not the full transcript.
+# Stock reaction: $133.67 (Nov 23 close) -> $153.17 (Nov 24 close), +14.6%; $164.41 by Nov 27.
+# Next earnings: Q4 FY2026 tentatively March 9, 2027 (Gilch).
+
+## OFF-SCRIPT / NOT IN THE RELEASE
+
+- Buyback: 6.7M shares for $903M at an average $134.21 in Q3; 7.4M / $1.04B YTD (Gupta).
+- Q4 assumptions: ~83M average diluted shares; ~$30M net interest expense (Gupta).
+- FY2026 net capex cut to ~$1.3B from ~$1.4B (Gupta).
+- House of Sport year one: ~$35M omni-channel sales, ~20% EBITDA margin, "cash-on-cash returns well above
+  our cost of capital" (Hobart). Field House raised to ~$17M year-one sales, ~20% EBITDA margin.
+- End-2026 footprint: 49 House of Sport, "well over 50" Field House (Gupta).
+- Fast Break: +~75 stores in Q3 to ~390 globally (Stack script); "about 370... close to 400" (Stack, Q&A).
+- DICK'S comp +2.6% = ticket +3.7%, transactions -1.1%; warm October hurt cold-weather categories.
+- DICK'S gross margin -26 bps (occupancy, supply chain, fuel, footwear price investment), offset by
+  Media Network and GameChanger. DICK'S SG&A deleveraged 10 bps.
+- Foot Locker inventory +15.8% YoY, "higher than desired inventory in certain legacy franchises."
+- More Foot Locker store closures coming globally (NA, Europe, Australia/NZ); landlord talks under way.
+- Jordan reset: "a bit bumpier than we had originally thought"; more painful for Foot Locker into 2027.
+- Legacy inventory clearance "will take through 2027."
+- 2027 guidance deferred to the Q4 call; SG&A growth in 2027 "will moderate."
+- $520M of up-to-$750M Foot Locker charges taken; ~$200M in FY2026; $100-125M synergies reaffirmed.
+
+## ED STACK
+
+On the buyback (script):
+  "We've always said we would be opportunistic with share repurchases when we believe the valuation
+   created an attractive opportunity. This past quarter, we believe the market had overreacted to
+   short-term challenges and our share price did not reflect the long-term strength of our company.
+   We accessed the bond market, completing a $1 billion senior note offering, and in the third quarter,
+   repurchased 6.7 million shares of stock for over $900 million."
+
+On confidence (Q&A, Brian Nagel, Oppenheimer):
+  "We never lost confidence. I think the Street kind of overreacted for whatever reason... you know us,
+   we're somewhat conservative. There's got to be a lot of confidence for us to go out and buy 6.7
+   million shares of stock."
+  "I think there's going to be a bumpy road with Foot Locker. It's going to be a bit bumpier than we had
+   originally thought with what's going on with Jordan isn't helpful. Couple of other brands have been a
+   little bit more difficult."
+
+On the portfolio (script):
+  "We participate in the full life cycle of footwear. We can help brands launch innovation through atmos,
+   our tier 0 athletic specialty retailer, create heat and demand through Foot Locker and our House of
+   Sport locations, scale winning products across DICK'S, Foot Locker and Champs Sports and ultimately
+   help manage end of life inventory through Going Going Gone!"
+
+On Jordan (Q&A, Simeon Gutman, Morgan Stanley):
+  "It's the Jordan business that's been difficult. The decision Nike's made, although a bit painful right
+   now, is really the right decision for the Jordan brand... we're going to experience a little bit of
+   pain here in the short term... more so for Foot Locker than for DICK'S going forward into next year."
+  Promotions: "it's going to continue to be promotional through the balance of the quarter, maybe a
+   little bit into next year as everybody kind of cleans through that inventory."
+
+On why Nike pulled product from Foot Locker (Q&A, Christopher Horvers, JPMorgan):
+  "They really didn't feel Foot Locker had invested in their business, they had not invested from a
+   marketing standpoint, they were - as Nike said, they were an undifferentiated retailer. We're in the
+   process of changing all of that. We've got Nike's full support..."
+
+On closures (Q&A, Kate McShane, Goldman Sachs):
+  "There's stores in North America, in Europe, in Australia, New Zealand that aren't meeting our
+   profitability expectations, and we don't see a path by which we could get them there. So they will
+   be closed, and we're starting to have these conversations with landlords."
+
+On clearance timing (Q&A, Adrienne Yih, Barclays):
+  "We will clear through that inventory. And it'll take through 2027, because we don't want to just dump
+   that inventory in the marketplace."
+
+## LAUREN HOBART
+
+On House of Sport (script):
+  "We continue to expect House of Sport to have approximately $35 million in year one omni-channel sales
+   and EBITDA margins of approximately 20% with cash-on-cash returns well above our cost of capital."
+  "These stores have consistently driven positive comps in subsequent years, with profitability
+   continuing to improve as they have matured."
+
+On GameChanger (script): revenue ~$8M at acquisition (2016) -> nearly $150M FY2025 (~40% CAGR); FY2026
+  "approach $200 million"; basketball next (13M US kids aged 6-17).
+
+On the consumer (Q&A, Gutman): "all income demographics grow and we didn't see trade-down."
+
+On Foot Locker clearance (Q&A, Michael Baker, D.A. Davidson):
+  "This is going to be a long process... it's not going to happen overnight, but we will buy around it."
+On EMEA: "EMEA is going to be a longer slog than North America."
+
+## NAVDEEP GUPTA
+
+  Consolidated sales $5.13B (+23.2%); non-GAAP operating margin 4.86% vs 5.81%; non-GAAP EPS $1.94 vs
+  $2.07. DICK'S operating income $290.6M (8.71% of sales); Foot Locker operating loss $40.9M.
+  Cash $464M; revolver ($2B) undrawn; inventory $6.1B (+9%).
+  FY2026: DICK'S comp +3.3% to +4.0% (was +2.5% to +4.0%); DICK'S operating income $1.56-1.61B (was
+  $1.54-1.60B); Foot Locker comp -2% to flat and loss $(80)-(40)M unchanged; non-GAAP EPS $11.45-12.30
+  (was $11.00-12.00) on ~87.5M diluted shares (was ~90M); tax ~29%.
+
+## APPEARANCE SWEEP, Oct 6 - Nov 27, 2026
+- IR events page: only the Q3 call in the window; next is Q4 FY2026 on Mar 9, 2027 (tentative).
+- No CEO/CFO media interview, podcast or conference transcript found in the window.

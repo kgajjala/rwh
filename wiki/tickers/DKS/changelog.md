@@ -4,6 +4,36 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-28] — Q3 FY2026 · $903M buyback · migrated v5.0 → v7.0
+
+**Trigger**: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/1089063/000108906326000039/dks-20261031xex991earnings.htm) (8-K, Nov 24) and the [Q3 call](https://s205.q4cdn.com/510074553/files/content_files/3Q26_DKS_Transcript_vF.pdf); user-requested refresh. Material event on a v5 page, so done as a v7 deep dive.
+**Sources**: [release text](../../../raw/DKS/press-releases/2026-11-24_Q3-FY26_earnings.txt) · [call extract](../../../raw/DKS/appearances/2026-11-24_Q3-FY26-earnings-call_stack-hobart-gupta.txt) · Form 4s [Freeman](https://www.sec.gov/Archives/edgar/data/1089063/000194059426000008/) (tax withholding) · [Schorr](https://www.sec.gov/Archives/edgar/data/1089063/000094426926000006/) (gift) · [StockAnalysis statistics](https://stockanalysis.com/stocks/dks/statistics/) · [forecast](https://stockanalysis.com/stocks/dks/forecast/) · [Yahoo](https://finance.yahoo.com/quote/DKS/) Nov 27 close · [gap log](../../../raw/DKS/SOURCES.md)
+
+### Scorecard
+- Foot Locker cyclical, not structural — 🟡 Pending — Q3 proforma comp +0.5% (US banner +4.1%, International −1.8%), loss $(40.9)M, FY guide held. Re-pointed at the FY2027 Foot Locker profit guide (Mar 9)
+- DICK'S insulated (no comp-guide cut on Nov 24) — ✅ Pass — comp +2.6% on +5.7%; FY guide raised to +3.3–4.0%, segment profit to $1.56–1.61B
+- Notes are offence, not defence — ✅ Pass — 6.7M shares for $903M at $134.21 in Q3; cash $1.35B → $464M; $2.12B authorization left
+
+### Changed
+- **Page rebuilt as a v7 deep dive** (`report/`): opening chart since the deal (DKS −18% total return vs Academy +64%, S&P +26%), Foot Locker debate with management quotes and holes, House of Sport vs Foot Locker unit table, rings of profit, funding chapter, deal list, capital table FY2021–9M FY2026, incentives, promises.
+- **Guide raised**: non-GAAP EPS $11.00–12.00 → **$11.45–12.30** on 87.5M shares (Q4 ≈83M); net capex $1.4B → $1.3B. Q3 non-GAAP EPS $1.94 vs $1.41 consensus.
+- 💰 **Outsider grade Steward → Outsider-leaning**: first countercyclical buyback at size, debt-funded. `outsiders.md` row moved to Tier 2.
+- **Model**: base year re-set to the FY2026 guide on 83M shares (run-rate EPS $12.25); five points moved Bear → Base (20/55/25); case margins and multiples unchanged except the Bull now carried explicitly at 11.5%. Bull $330 → $356, Base $215 → $235, Bear $97 → $111.
+- **Price $137.13 → $164.41** (+20%); +23% in three sessions after the print; ~14th → ~36th %ile.
+- **Moat** Narrow, narrowing → **Narrow, stable** (DICK'S margin guide raised, gross margin only −26 bps). **BAIT** Triple → **Double (A+T)**: the behavioral overreaction has unwound.
+- ⚠️ **Short interest** 8.01M → 11.26M, 18.7% of float (pre-print); no insider open-market trades in the window.
+- **Analysts**: mean target $167.90 (28); JPM $210, UBS $190, GS $182, Telsey $160 Hold.
+- **New tests**: Foot Locker FY2027 profit guide ≥ break-even; DICK'S FY2027 comp ≥+2% and margin ≥10.5%; FY2027 net capex ≤$1.1B — all Mar 9, 2027.
+
+### Status
+- **Thesis**: Strengthened (two of three tests passed); return lower because the price moved more than the value.
+- **PW EV**: $203 → $228 · **PW return/yr**: 11.8% → 9.8% (hurdle 13%) · **R/R**: 4.8 → 3.6 · **BAIT**: Triple → Double
+- **Verbs**: non-holder Watch (entry ≤$130 → **≤$142**) · holder Hold
+
+**Next trigger**: 📅 Mar 9, 2027 — Q4 FY2026 and the FY2027 outlook (all three tests).
+
+---
+
 ## [2026-10-06] — Notes priced · officer buying · short interest +29%
 
 **Trigger**: [424B2 final terms](../../../raw/DKS/filings/2026-09-23_424B2-senior-notes-final.txt) (Sep 23) and [closing 8-K](../../../raw/DKS/filings/2026-09-25_8-K-notes-underwriting.txt) (Sep 25); three Form 4 purchases; user-requested refresh.

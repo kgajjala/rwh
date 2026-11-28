@@ -32,7 +32,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [DASH](tickers/DASH/DASH.md) | Active | DoorDash | Narrow | Low-Moderate | 2026-11-12 | 🟡 **Watch / Hold.** Q3 orders +28%; the $17B Instacart bid buys volume for DashMart warehouses whose cost is undisclosed. Stock −24% since August. PW EV $241: +35% up / −64% down |
 | [DELL](tickers/DELL/DELL.md) | Active | Dell Technologies | Narrow | Low-Moderate | 2026-08-02 | Q1 FY27 blowout — rev $43.8B (+88%), AI server $16.1B (+757%), backlog $51.3B, FY27 guide raised to $167B/$17.90 EPS/$60B AI server; stock $405 (+89%); PW EV $229→$366 (5-yr); R/R ≈0.8:1; BAIT Double (A+I); **Watch / Hold** |
 | [DIS](tickers/DIS/DIS.md) | Active | The Walt Disney Company | Wide (bifurcated) | Moderate-High | 2026-07-01 | **v3.0 Initial Ingest** — at $98.84 (~21st %ile, –21% from 52-wk high) on sector-wide media stigma, ESPN sports-rights cost step-up (Q3 FY26 guided –14% YoY), and an escalating FCC/ABC broadcast-license dispute; Disney+/Hulu op income +88% YoY, Experiences records almost every quarter ($10.0B FY25); clean CEO handoff to Josh D'Amaro (Mar 18, 2026), Iger stays as senior advisor; buyback raised to $8B, dividend to $1.50/yr, net debt/EBITDA 1.9× (lowest since 2018). Double-Triple BAIT (A-Strong); PW EV $146 (5-yr); R/R ~4.7:1. **Initiate / Hold-Add**; spot already inside the ≤$115 entry zone; Q3 FY26 ~Aug 12 |
-| [DKS](tickers/DKS/DKS.md) | Active | DICK'S Sporting Goods | Narrow, narrowing | Moderate | 2026-10-06 | 🟡 **Watch (entry ≤$130) / Hold** — sum-of-the-parts still cheap and the comp guide held; $1.0B of new notes fund a dividend FCF doesn't cover, though the CFO is buying. **PW EV $203: +48% up / −29% down.** |
+| [DKS](tickers/DKS/DKS.md) | Active | DICK'S Sporting Goods | Narrow, stable | Moderate | 2026-11-28 | 🟡 **Watch (entry ≤$142) / Hold** — the DICK'S guide rose and the notes bought back 7.5% of the stock, but a 23% rally left the price at my Base. **PW EV $228: +39% up / −32% down.** |
 | [EBAY](tickers/EBAY/EBAY.md) | Active | eBay | Narrow, widening | Moderate-High | 2026-09-07 | 🟢 **Initiate / Add** — Q2 beat and guide raised while Focus Categories crossed 40% of GMV; the stock round-tripped a rejected $125 GameStop bid. PW EV $138: +34% up / −42% down |
 | [FDX](tickers/FDX/FDX.md) | Active | FedEx Corporation | Narrow (eroding) | Moderate | 2026-06-24 | **v3.0 Initial Ingest** — post-spin parcel pure-play (FedEx Freight → FDXF, June 1, 2026; FY-end May→Dec) at ~$297 (−6% on the June 23 Q4 print). Record FY2026 ($94.7B / $20.24 adj EPS +11%) through a ~$1B trade headwind; optical FY2027 continuing-ops guide $16.90–$18.10 (Freight deconsolidation + ~$350M stranded costs + pilot-contract cost). DRIVE ($4B done) + Network 2.0 ($2B by FY27) → FY2029 ~8% margin the crux of lifting sub-WACC ROIC (~6.7%). Amazon now #1 US carrier by volume; Double BAIT (A+B-Mod); Outsider grade Reinvestor (reforming). PW EV $372 (+25% 5-yr); R/R ~3:1. **Initiate (scaled $280–300) / Hold-Add**; entry at 20%-MoS line; next read ~Sept 2026 |
 | [FICO](tickers/FICO/FICO.md) | Active | Fair Isaac | Wide, narrowing | Low-Moderate | 2026-10-27 | 🟡 **Watch (entry ≤$561) / Hold** — the mortgage-score toll that lifted EPS 42% is frozen at $10 against a $1 rival; even the Base misses 13%. **PW EV $1,033: +46% up / −46% down.** |
@@ -93,7 +93,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | DASH | **$178.26** (11/11/26) | –25.4% | Double (B+A; Low-Mod) | **Watch / Hold** — PW EV $241 (6.2%/yr vs 13% hurdle); entry ≤$131; ≈21× TTM Adj EBITDA; R/R 2.2:1 |
 | DELL | $405.37 | –14% | Double (A+I) | Watch / Hold |
 | DIS | $98.84 (7/1/26) | –21% | Double-Triple (A-Strong) | Initiate / Hold-Add |
-| DKS | **$137.13** (10/5/26) | **−43.9%** (~14th %ile) | **Triple (B+A+T)** | 🟡 **Watch / Hold**; entry ≤$130; PW EV $203; 11.8%/yr vs 13% hurdle |
+| DKS | **$164.41** (11/27/26) | **−32.7%** (~36th %ile) | **Double (A+T)** | 🟡 **Watch / Hold**; entry ≤$142; PW EV $228; 9.8%/yr vs 13% hurdle |
 | EBAY | $103.41 (9/4/26) | –13.3% | Single (A-Strong) | **Initiate / Add**; entry ≤$117 |
 | FDX | ~$297 (6/24/26) | –14% (post-spin band) | Double (A+B-Mod) | Initiate (scaled $280–300) / Hold-Add |
 | FICO | **$708.07** (10/26/26) | −61.9% (10th %ile) | **Single (B)** | 🟡 **Watch (entry ≤$561) / Hold**; PW EV $1,033; 7.8%/yr vs 13% hurdle |
@@ -163,7 +163,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | Ticker | Gap | Source Needed |
 |--------|-----|--------------|
 | PEP | 2026 DEF 14A incentive metrics and weightings (CD&A): SEC HTML truncates in the fetcher; SEC and IR PDFs exceed size limits or return 403 | Local parse of `pep_courtesy-pdf.pdf` (SEC accession 0001308179-26-000169) |
-| DKS | House of Sport / Field House per-store sales and return on capital; four-wall margin (not given at the Sep 14 fireside) | Q3 call ~Nov 24 or FY2026 investor materials |
+| DKS | House of Sport / Field House capex per store and four-wall return (year-one sales and EBITDA margin now disclosed); Q3 FY2026 10-Q (share count, cash bridge); 2026 DEF 14A incentive weightings | Q3 10-Q (early Dec 2026); FY2026 10-K and 2027 proxy |
 | ADBE | Freemium-to-paid conversion, paid Firefly subscribers, NRR / gross retention; official FactSet transcripts and 2021–25 letters (Adobe CDN returns 403 to scripted fetch) | MAX (Nov 10–12), Q4 FY26 (Dec 9); manual download of IR PDFs |
 | AKAM | Q3 10-Q (not yet filed); Form 4 XML (www.sec.gov blocks scripts, OpenInsider used); IR events page; Q1 2026 release and call read only via secondary reports; segment profit (single segment) | Q3 10-Q (Nov 2026); Q4 print (Feb 2027) |
 | ACN | Utilization and attrition (not disclosed in FY26 releases); FY26 10-K Item 1A diff | FY26 10-K, due mid-October 2026 |
@@ -198,4 +198,4 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ---
 
-*Last updated: 2026-11-27*
+*Last updated: 2026-11-28*

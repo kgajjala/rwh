@@ -1,0 +1,122 @@
+{
+ "spot": 164.41,
+ "dps": 5.0,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Non-GAAP EPS",
+ "segment_names": {
+  "DKS": "DICK'S Business (incl. GameChanger, Media Network)",
+  "FL": "Foot Locker Business"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.083,
+  "corp_pct": 0.0,
+  "other": -0.09,
+  "tax": 0.29,
+  "segments": {
+   "DKS": {
+    "rev": 14.65,
+    "margin": 0.108
+   },
+   "FL": {
+    "rev": 7.45,
+    "margin": -0.008
+   }
+  },
+  "sbc_pct": 0.005,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 14,
+   "basis": "eps",
+   "tax": 0.26,
+   "dilution": 0.005,
+   "buyback": 0.035,
+   "segments": {
+    "DKS": {
+     "g": 0.05,
+     "m": 0.115
+    },
+    "FL": {
+     "g": 0.01,
+     "m": 0.05
+    }
+   },
+   "tier": "Plausible",
+   "story": "House of Sport and Field House keep opening about 15 and 20 a year at the disclosed economics, GameChanger and the Media Network lift the DICK'S margin above its FY2024–25 level, and Foot Locker returns to about 5%, roughly what the old Foot Locker earned in 2022, on a smaller, Fast Break fleet once the Jordan reset clears. DICK'S grows ~5% a year to ≈$18.7B at 11.5%; Foot Locker ≈$7.8B at 5%. Capex falls as the build-out matures and buybacks retire ~3.5% a year. FY2031 non-GAAP EPS × 14, the low end of DKS's 2021–24 range."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.55,
+   "pe": 12,
+   "basis": "eps",
+   "tax": 0.26,
+   "dilution": 0.005,
+   "buyback": 0.025,
+   "segments": {
+    "DKS": {
+     "g": 0.04,
+     "m": 0.11
+    },
+    "FL": {
+     "g": 0.0,
+     "m": 0.015
+    }
+   },
+   "tier": "Probable",
+   "story": "DICK'S comps ~3% plus ~1% of net new square feet, margin held near 11% as Media Network and GameChanger offset occupancy and footwear price investment; Foot Locker flat on sales as closures offset low-single-digit comps, margin to ~1.5% by FY2028 after the remaining charges. Net capex eases toward $1.0B; buybacks retire ~2.5% a year net of 0.5% dilution. FY2031 non-GAAP EPS × 12, below DKS's 2021–24 average for a company with a third of sales in a turnaround."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 9.5,
+   "basis": "eps",
+   "tax": 0.28,
+   "dilution": 0.005,
+   "buyback": 0.01,
+   "other": -0.12,
+   "segments": {
+    "DKS": {
+     "g": 0.01,
+     "m": 0.095
+    },
+    "FL": {
+     "g": -0.06,
+     "m": -0.01
+    }
+   },
+   "tier": "Probable",
+   "story": "The promotional cycle reaches DICK'S demand, not just price: comps ~1%, segment margin to 9.5%, below FY2023's 10.6%. Foot Locker never inflects: the fleet shrinks ~6% a year to ≈$5.5B at a small loss, Europe stays loss-making, leases are paid regardless, and goodwill is written down. Buybacks stall at ~1% with the dividend held; interest rises to ≈$120M. FY2031 non-GAAP EPS × 9.5."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.1,
+   "pe": 12,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 12,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": []
+}

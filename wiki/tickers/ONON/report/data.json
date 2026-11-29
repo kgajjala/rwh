@@ -1,0 +1,1240 @@
+{
+ "meta": {
+  "ticker": "ONON",
+  "company": "On Holding AG",
+  "title": "On Holding: Full Price, Fully Tested",
+  "dek": "On held its price in a promotional market and the margin proved it. The stock is down 38% from its high anyway. What does $31.79 assume about the growth that is left?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 31.79,
+  "price_note": "Nov 27, 2026 close (shortened session)",
+  "price_url": "https://finance.yahoo.com/quote/ONON/",
+  "range52": [
+   26.36,
+   51.08
+  ],
+  "type": "Premium athletic footwear and apparel brand, direct-to-consumer plus wholesale (Swiss; reports in CHF under IFRS)",
+  "stage": "Growth",
+  "cyclical": "No",
+  "competence": "Edge",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#0b6e75",
+   "dark": "#6fd0d6"
+  },
+  "html_name": "ONON-deep-dive.html",
+  "report_path": "../ONON.md"
+ },
+ "verdict": {
+  "sentence": "The margin proved the brand can hold full price, but at $31.79 the probability-weighted case returns [[pw_return]] a year, just under the 13% hurdle; it is a Watch at the entry price of [[entry]], and the verb is probability-fragile.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "Q4 net sales growth does not accelerate from Q3's 17.8% constant currency, or FY2026 adjusted EBITDA margin excluding tariff refunds lands below the 19.5% floor of the guide.",
+  "multiple_label": "Forward P/E (next 12 months)",
+  "multiple": "≈16×",
+  "bait": "Double (B, A)",
+  "moat": "Narrow, stable",
+  "next": "Q4 2026 results (~early Mar 2027)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "The August wholesale cut is no longer the question; Q3 answered most of it. Net sales grew 17.8% in constant currency to a record CHF 931 million, underlying gross margin was 66.9% against a guide that had said at least 65%, and Cloudsurfer 3 sold through at more than four times the launch-week rate of its predecessor. The market sold the stock 7.5% anyway, and the quarter explains why: CHF 52.6 million of one-time tariff refunds inflated the headline, and adjusted EBITDA margin excluding them was 21.9%, down from 22.6% a year earlier because SG&A rose to 51.6% of sales. At $31.79 the price asks for 2031 EPS of about [[Priced-in.eps]] to earn an ordinary 9%, which sits between our Bear and our Base. Earning 13% needs [[Hurdle.eps]], a little above our Base of [[Base.eps]]. We give the Bear 25% and the price implies [[implied_bear]], so the odds are not the issue; the arithmetic is: the PW case returns [[pw_return]], and the break-even Bear odds are only [[breakeven_bear]], which makes the verb fragile. The new $1 billion buyback is authorized but unexecuted, and the 2029 plan asks for high-teens growth that the last two quarters have only just matched.",
+ "tests": [
+  {
+   "claim": "That the Q4 acceleration management promised is real.",
+   "test": "Q4 2026 net sales grow faster than Q3's 17.8% constant currency, and FY2026 adjusted EBITDA margin excluding tariff refunds is at or above 19.5% (Q4 results, about early March 2027).",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That Cloudsurfer 3 re-accelerates everyday running into a clean channel.",
+   "test": "after the January wide release, Americas constant-currency growth is at least 13% in Q1 2027 with the Q1 inventory-to-sales ratio at or below Q3 2026's 53%, and no markdown support is disclosed.",
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]].",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That the $1 billion buyback is capital allocation and not an announcement.",
+   "test": "by the Q1 2027 results (May 2027), repurchases have started and the Class A share count has stopped rising (it was 302.0 million outstanding at September 30, 2026, up from 296.9 million at year-end).",
+   "if_fail": "Base EPS falls to about $2.75 with no net buyback (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**; the Outsider-leaning grade falls back to Reinvestor.",
+   "shift": {
+    "case": "Base",
+    "eps": 2.75
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q3 2026, the September Investor Day and Cloudsurfer 3: a real beat, flattered by refunds",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Gross margin holds at or above 65% (the August guide)",
+     "result": "pass",
+     "evidence": "Q3 66.9% excluding CHF 52.6M of tariff refunds (72.6% reported); FY guide raised to ~66% underlying"
+    },
+    {
+     "test": "Inventory growth converges toward sales growth",
+     "result": "pending",
+     "evidence": "Inventory CHF 495.7M, +18.1% since December against 9M sales +15.1%; inventory was 53% of quarterly sales vs 56% at Q2; Q3 2025 base not found"
+    },
+    {
+     "test": "The doubled SS27 partner orders and October scaling turn into sell-out",
+     "result": "pending",
+     "evidence": "Cloudsurfer 3 sold through at more than 4x Cloudsurfer 2's launch week (secondary report); wide release is January, Americas still +12.4%"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "CHF million",
+    "FY2025",
+    "Q3 2025",
+    "Q2 2026",
+    "Q3 2026",
+    "9M 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Net sales**",
+      "3,014.0",
+      "794.4",
+      "850.3",
+      "**931.4**",
+      "2,613.6"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Growth, constant currency",
+      "+35.6%",
+      "+25% (reported)",
+      "+21.6%",
+      "**+17.8%**",
+      "+21.8%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Direct-to-consumer**",
+      "1,260",
+      "315",
+      "388.4",
+      "393.3",
+      "1,103.8"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Share of sales",
+      "41.8%",
+      "39.6%",
+      "45.7%",
+      "42.2%",
+      "42.2%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Wholesale**",
+      "1,754",
+      "480",
+      "461.9",
+      "538.2",
+      "1,509.9"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Americas",
+      "n/d",
+      "436",
+      "451.6",
+      "490.1",
+      "1,392.3"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "EMEA",
+      "n/d",
+      "213",
+      "228.2",
+      "251.4",
+      "686.8"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Asia-Pacific",
+      "n/d",
+      "145",
+      "170.5",
+      "189.9",
+      "534.5"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Gross margin, reported",
+      "62.8%",
+      "65.7%",
+      "65.4%",
+      "72.6%",
+      "67.6%"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Gross margin excluding tariff refunds",
+      "62.8%",
+      "65.7%",
+      "65.4%",
+      "**66.9%**",
+      "65.7%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA margin excluding tariff refunds",
+      "18.8%",
+      "22.6%",
+      "19.8%",
+      {
+       "v": "**21.9%**",
+       "cls": "neg"
+      },
+      "20.9%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Channel and region rows for Q3 2025 are derived by dividing Q3 2026 by the reported growth rates and are approximate; FY2025 DTC is 41.8% of net sales. Constant-currency growth for Q3 2025 is from the prior page. Q3 2026 growth by region: Americas +12.4%, EMEA +17.9%, APAC +31.1% reported. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm), [Q3 2026 MD&A](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm), [Q2 2026 release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Constant-currency growth",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "Net sales",
+     "+26.4%",
+     "+21.6%",
+     "**+17.8%**"
+    ],
+    [
+     "Wholesale",
+     "+25.1%",
+     "+12.7%",
+     "+13.2%"
+    ],
+    [
+     "Direct-to-consumer",
+     "n/d",
+     "+34.3%",
+     "+24.8%"
+    ],
+    [
+     "Americas",
+     "+17.1%",
+     "+13.0%",
+     "+12.4%"
+    ],
+    [
+     "EMEA",
+     "+25.6%",
+     "+20.5%",
+     "+19.1%"
+    ],
+    [
+     "Asia-Pacific",
+     "+61.4%",
+     "+54.7%",
+     "+31.9%"
+    ],
+    [
+     "Apparel",
+     "+57.5%",
+     "+56.2%",
+     "+38%"
+    ],
+    [
+     "Gross margin excluding tariff refunds",
+     "64.2%",
+     "65.4%",
+     "66.9%"
+    ],
+    [
+     "Inventory (CHF M)",
+     "n/d",
+     "472.9",
+     "495.7"
+    ],
+    {
+     "cells": [
+      "Inventory as % of the quarter's net sales",
+      "n/d",
+      "56%",
+      "53%"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Cash (CHF M)",
+     "n/d",
+     "1,205.6",
+     "1,339.0"
+    ]
+   ],
+   "note": "Inventory ratio is derived. Q1 2026 figures from the prior page. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm), [Q2 2026 release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026). Built with Claude."
+  },
+  "unit": {
+   "columns": [
+    "Illustrative: $100 of consumer spend on On shoes",
+    "Sold through a retailer",
+    "Sold on on.com or in an On store",
+    "Retailer marks down 25% and On gives support worth 12.5% of the wholesale price"
+   ],
+   "rows": [
+    [
+     "Revenue to On",
+     "$50.0",
+     "$100.0",
+     "$43.8"
+    ],
+    {
+     "cells": [
+      "Gross margin (author's estimate by channel)",
+      "59%",
+      "78%",
+      "53%"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Gross profit",
+     "$29.5",
+     "$78.0",
+     "$23.3"
+    ],
+    {
+     "cells": [
+      "Selling, marketing and distribution (estimate)",
+      "$12.0",
+      "$45.0",
+      "$12.0"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Contribution to On",
+      "**$17.5**",
+      "**$33.0**",
+      "**$11.3**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Contribution if the same consumer moves to On's own channel",
+      "—",
+      "+$15.5 vs. wholesale",
+      "+$21.8 vs. markdown case"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Reported blend, Q3 2026: underlying gross margin / DTC share",
+      "66.9%",
+      "42.2%",
+      "—"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: author's estimates. Channel gross margins (59% wholesale, 78% DTC) are chosen to reproduce the reported 66.9% underlying blend at a 42.2% DTC share; the 50% wholesale price, $45 DTC cost to serve and $12 wholesale cost are estimates, since On does not report channel margins. The third column has the retailer cutting the consumer price 25% and On giving back support of $6.25, which is 12.5% of the $50 wholesale price; cost of goods stays at $20.50. [Estimate] Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of 9M net sales",
+    "Q3 growth (reported)",
+    "The threat",
+    "~Exposure"
+   ],
+   "rows": [
+    [
+     "**1 · Americas**",
+     "53%",
+     "+12.4%",
+     "The promotional multi-brand marketplace, tariffs, everyday-running sell-out",
+     "High: this is the debate"
+    ],
+    [
+     "**2 · EMEA**",
+     "26%",
+     "+17.9%",
+     "Hoka and Nike at the same shelves; strong franc",
+     "Moderate"
+    ],
+    [
+     "**3 · Asia-Pacific**",
+     "20%",
+     "+31.1%",
+     "Local brands (Anta, Li-Ning), China consumer; growth slowing from +54.7%",
+     "Low to moderate; the longest runway"
+    ]
+   ],
+   "note": "Shares are of net sales; On does not report profit by region. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm). Exposure reads are the author's. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "CHF million",
+    "Revenue",
+    "YoY",
+    "Net income",
+    "Operating cash flow",
+    "Capex",
+    "Lease principal",
+    "FCF after leases",
+    "SBC",
+    "Buybacks",
+    "Dividends",
+    "Cash",
+    "Lease liabilities",
+    "Shares (A-equiv., M)"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "724.6",
+     "—",
+     "(170.2)",
+     "16.9",
+     "36.2",
+     "13.3",
+     "(32.6)",
+     "192.4",
+     "22.8",
+     "0",
+     "653.1",
+     "n/d",
+     "n/m"
+    ],
+    [
+     "FY2022",
+     "1,222.1",
+     "+68.7%",
+     "57.7",
+     "(227.0)",
+     "83.0",
+     "15.4",
+     "(325.4)",
+     "38.3",
+     "1.6",
+     "0",
+     "371.0",
+     "160.5",
+     "~321"
+    ],
+    [
+     "FY2023",
+     "1,792.1",
+     "+46.6%",
+     "79.6",
+     "232.1",
+     "47.2",
+     "25.5",
+     "159.4",
+     "27.3",
+     "0.8",
+     "0",
+     "494.6",
+     "228.9",
+     "~318"
+    ],
+    [
+     "FY2024",
+     "2,318.3",
+     "+29.4%",
+     "242.3",
+     "510.6",
+     "65.0",
+     "51.3",
+     "394.3",
+     "57.5",
+     "0.4",
+     "0",
+     "924.3",
+     "347.5",
+     "~327"
+    ],
+    [
+     "FY2025",
+     "3,014.0",
+     "+30.0%",
+     "203.7",
+     "359.5",
+     "78.6",
+     "69.9",
+     "211.0",
+     "66.6",
+     "0.2",
+     "0",
+     "1,019.9",
+     "521.5",
+     "~334"
+    ],
+    [
+     "9M 2026",
+     "2,613.6",
+     "+15.1%",
+     "371.0",
+     "413.3",
+     "84.6",
+     "61.3",
+     "267.4",
+     "50.4",
+     "0.1",
+     "0",
+     "1,339.0",
+     "732.6",
+     "~336"
+    ],
+    {
+     "cells": [
+      "Cumulative FY2021–25",
+      "9,071",
+      "",
+      "413",
+      "892",
+      "310",
+      "175",
+      "407",
+      "382",
+      "26",
+      "0",
+      "",
+      "",
+      ""
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "FCF after leases = operating cash flow − capex (tangible and intangible) − lease principal payments, because IFRS 16 moves lease payments to financing. The FY2021 buyback line is the purchase of treasury shares around the IPO; On has never repurchased shares for retirement. Shares are net income ÷ diluted EPS and are approximate [Derived]; Q3 2026 weighted diluted shares are 303.6M Class A plus 327.4M Class B at one-tenth. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001858985.json), [Q3 2026 MD&A](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm). Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size / weight",
+    "What it pays for",
+    "~Status"
+   ],
+   "rows": [
+    [
+     "**Metrics and weights**",
+     "Not retrieved",
+     "On is a Swiss company with no US proxy; the pay metrics sit in the compensation report in the annual report, which I did not obtain",
+     "Gap, logged in raw/ONON/SOURCES.md"
+    ],
+    [
+     "**Return on invested capital**",
+     "0% (none disclosed)",
+     "No ROIC metric surfaced in any source I read",
+     "Absent as far as I can see"
+    ],
+    [
+     "**Founders' ownership**",
+     "Class B shares carry control",
+     "Class B fell from 341.2M to 325.0M shares in 2026 as 16.25M converted into 1.625M Class A",
+     "A conversion can precede a sale; Form 4 detail not read"
+    ],
+    [
+     "**Open-market buying**",
+     "$10.6M in two clusters",
+     "May 14 (three founders, $6.6M at $36.64) and Aug 14 (Coppetti and Bernhard, $4.0M at $30.67)",
+     "None since; $31.79 is above the August price and below the May price"
+    ],
+    [
+     "**Share awards**",
+     "SBC CHF 66.6M in FY2025 (2.2% of sales)",
+     "Employee equity",
+     "Class A outstanding up 1.7% in nine months"
+    ]
+   ],
+   "note": "Source: [Q3 2026 MD&A](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm); founder purchases from the prior page's [Motley Fool Form 4 coverage](https://www.fool.com/coverage/filings/2026/08/17/on-holding-founder-and-co-ceo-caspar-coppetti-buys-the-dip/). Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "CHF million, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ],
+   "rows": [
+    [
+     "Net sales",
+     "724.6",
+     "1,222.1",
+     "1,792.1",
+     "2,318.3",
+     "**3,014.0**"
+    ],
+    [
+     "Gross margin",
+     "59.4%",
+     "56.0%",
+     "59.6%",
+     "60.6%",
+     "**62.8%**"
+    ],
+    [
+     "Operating margin (IFRS)",
+     "(19.5%)",
+     "7.0%",
+     "10.1%",
+     "9.1%",
+     "**12.5%**"
+    ],
+    [
+     "Net income",
+     "(170.2)",
+     "57.7",
+     "79.6",
+     "242.3",
+     "203.7"
+    ],
+    [
+     "Diluted EPS (CHF)",
+     "(0.59)",
+     "0.18",
+     "0.25",
+     "0.74",
+     "0.61"
+    ],
+    [
+     "Operating cash flow",
+     "16.9",
+     "(227.0)",
+     "232.1",
+     "510.6",
+     "359.5"
+    ],
+    [
+     "SBC as % of sales",
+     "26.6%",
+     "3.1%",
+     "1.5%",
+     "2.5%",
+     "2.2%"
+    ],
+    [
+     "**Owner earnings** (OCF − SBC − capex − lease principal)",
+     "(225.0)",
+     "(363.7)",
+     "132.1",
+     "336.8",
+     "**144.4**"
+    ],
+    [
+     "Owner earnings per share (CHF)",
+     "n/m",
+     "n/m",
+     "0.42",
+     "1.03",
+     "0.43"
+    ],
+    [
+     "Owner earnings ÷ net income",
+     "n/m",
+     "n/m",
+     "166%",
+     "139%",
+     "71%"
+    ],
+    [
+     "Invested capital (equity + leases − cash)",
+     "n/d",
+     "759",
+     "809",
+     "815",
+     "1,134"
+    ],
+    [
+     "**ROIC** (operating profit × 80% ÷ invested capital)",
+     "n/m",
+     "9.0%",
+     "17.8%",
+     "20.8%",
+     "**26.6%**"
+    ],
+    [
+     "**3-yr ROIIC** (FY2022→FY2025)",
+     "",
+     "",
+     "",
+     "",
+     "**62%**"
+    ],
+    [
+     "Reinvestment rate (3-yr, ΔIC ÷ NOPAT)",
+     "",
+     "",
+     "",
+     "",
+     "61%"
+    ],
+    [
+     "Implied organic growth (ROIIC × reinvestment)",
+     "",
+     "",
+     "",
+     "",
+     "38% vs. 35% actual 3-yr sales CAGR"
+    ],
+    [
+     "FCF after leases ÷ net income",
+     "n/m",
+     "n/m",
+     "200%",
+     "163%",
+     "104%"
+    ],
+    [
+     "Net cash after leases (CHF M)",
+     "n/d",
+     "210",
+     "266",
+     "577",
+     "498"
+    ],
+    [
+     "Interest coverage (operating profit ÷ finance costs)",
+     "n/m",
+     "13.3×",
+     "16.0×",
+     "9.2×",
+     "12.7×"
+    ],
+    [
+     "Nearest maturity wall",
+     "",
+     "",
+     "",
+     "",
+     "None; CHF 700M facility undrawn to Jul 2028"
+    ],
+    [
+     "Net share change",
+     "n/m",
+     "n/m",
+     "−1%",
+     "+3%",
+     "+2%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "n/m",
+     "n/m",
+     "21%",
+     "17%",
+     "46%"
+    ],
+    [
+     "Buybacks ÷ SBC",
+     "12%",
+     "4%",
+     "3%",
+     "1%",
+     "0%"
+    ]
+   ],
+   "note": "Fiscal years end December 31 (IFRS, CHF). Invested capital = equity + lease liabilities − cash, with no financial debt; NOPAT taxed at an assumed 20% [Derived]. 3-yr ROIIC = (FY2025 NOPAT 302 − FY2022 NOPAT 68) ÷ (invested capital 1,134 − 759). Cycle position: not cyclical by asset type, but operating margin has only existed above 7% for four years, too short to define a range. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001858985.json); net income and EPS from the prior page's [stockanalysis financials](https://stockanalysis.com/stocks/onon/financials/). Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Contribution now",
+    "Runway",
+    "~Evidence",
+    "Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "~mid-single digits",
+     "Indefinite",
+     "Premium running and sneakers growing faster than footwear overall",
+     "—",
+     "Proven"
+    ],
+    [
+     "Share gain (franchise refresh)",
+     "Americas +12.4%, EMEA +17.9% (Q3)",
+     "2–3 yrs",
+     "Cloudsurfer 3 sold through at 4x Cloudsurfer 2's launch week; wide release January",
+     "All everyday franchises refreshed within 14 months of August",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "Average price point $145 → $270 since 2023",
+     "2–3 yrs",
+     "Coppetti, Investor Day: highest ASP and lowest discount rates",
+     "Hold full price; pull back when promotional",
+     "Proven"
+    ],
+    [
+     "Attach / new products",
+     "Apparel 7.5% of Q3 sales, +38.7%",
+     "5+ yrs",
+     "Apparel and accessories growing at 2–3x footwear",
+     "Apparel toward ~15% of sales",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "APAC 20% of sales, +31.1%",
+     "5–10 yrs",
+     "Decelerating from +61% in Q1 to +32% in Q3",
+     "China, Japan and Korea retail build",
+     "Scaling"
+    ],
+    [
+     "New categories (football, golf)",
+     "None yet",
+     "Unknown",
+     "Mbappé signed, golf in 2027; Jefferies: no history in either sport",
+     "Football and golf launches in H2 2026 and 2027",
+     "Option, valued at zero"
+    ],
+    [
+     "M&A",
+     "None",
+     "—",
+     "No acquisition in the 20-F record",
+     "None stated",
+     "—"
+    ],
+    [
+     "Margin",
+     "Adj. EBITDA ex-refunds 21.9% in Q3, down 70 bps YoY",
+     "3 yrs",
+     "Gross margin up, SG&A up faster (51.6% of sales)",
+     "At least 22% by 2029",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "Class A outstanding +1.7% in 9M",
+     "To 2029",
+     "$1B buyback authorized, none executed",
+     "Up to $1B through 2029",
+     "Option"
+    ]
+   ],
+   "note": "Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm), [Investor Day coverage](https://stocktwits.com/news-articles/markets/equity/on-holding-investor-day-7b-sales-goal-by-2029-onon-stock/cZMP8YjRBeA), [Swissinfo/Bloomberg](https://www.swissinfo.ch/eng/federer-backed-ons-investor-day-doesnt-sway-bearish-analyst/92120842). Runways are the author's. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Branding** (with a small **cornered resource** in LightSpray manufacturing)",
+     "Price point from $145 to $270 with the lowest discounts in the group; held full price in a promotional US market. EPV ÷ invested capital is about 2.7× against ROIC ÷ r of 3.0, so by the franchise test the earnings power is real"
+    ],
+    [
+     "Trend",
+     "**Stable** (widening on price, not yet on margin)",
+     "Underlying gross margin +120 bps YoY to 66.9%, but adjusted EBITDA margin ex-refunds fell 70 bps because the cost of running a bigger retail and marketing machine rose faster"
+    ],
+    [
+     "Profit pool",
+     "Shifting toward On's own channels and landlords",
+     "DTC grew +24.8% constant currency against wholesale +13.2%, but DTC share fell to 42.2% from Q2's 45.7% as wholesale refilled; lease liabilities +40% since December"
+    ],
+    [
+     "Customer",
+     "Premium runners and lifestyle buyers in affluent urban markets; the job is a distinctive shoe that performs",
+     "Apparel is now a customer-acquisition door (10% of new customers); no retention or cohort data disclosed; Hoka and Nike sit one shelf over"
+    ]
+   ],
+   "note": "7 Powers vocabulary (Helmer). Source: company filings and releases; assessments are the author's. EPV from the Valuation chapter. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "Medium-term targets set at the 2023 Investor Day",
+     "[Investor Day](https://investors.on-running.com/) 2023; reviewed at the Sept 2026 Investor Day",
+     "🟢 Company says it is on track to significantly exceed them; the 2023 target text was not retrieved"
+    ],
+    [
+     "FY2026 gross margin of at least 64.5%, then 65%",
+     "[Q1 and Q2 2026 releases](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026)",
+     "✅ ~66% excluding refunds; ~67.5% including them"
+    ],
+    [
+     "Wholesale actions are \"transitory\"; every everyday franchise refreshed within 14 months",
+     "Coppetti, Q2 call, Aug 11, 2026",
+     "🟡 Cloudsurfer 3 launched in October; clock runs to October 2027"
+    ],
+    [
+     "Net sales growth in the low-20% range for FY2026",
+     "Q2 release, Aug 11, 2026",
+     "🟡 9M +21.8%; needs Q4 to accelerate from +17.8%"
+    ]
+   ],
+   "note": "Source: company releases and calls as linked; outcomes are the author's. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Refund-flattered earnings**: Q3 EBITDA margin ex-refunds was 70 bps lower than a year ago; SG&A is growing 3 points faster than sales",
+     "Med",
+     "Med",
+     "🟡 Partly: the stock fell 7.5% on the beat",
+     "FY2026 adjusted EBITDA margin ex-refunds below 19.5% (test 1)"
+    ],
+    [
+     "⚠️ **US everyday-running sell-out stays soft**: Americas +12.4%, the weakest region; \"whenever it's promotional, we pull back\"",
+     "High",
+     "Med",
+     "🟡 Partly",
+     "Americas below 13% in Q1 2027 after the January release (test 2)"
+    ],
+    [
+     "⚠️ **Working capital absorbs growth**: receivables +41.7% and inventory +18.1% since December against 9M sales +15.1%",
+     "Med",
+     "Med",
+     "🔴 **No** [NEW in Q3 2026]",
+     "Inventory-to-sales above 53% at Q1 2027 (test 2), or a markdown or write-down"
+    ],
+    [
+     "⚠️ **Buyback does not happen**: $1B authorized, zero executed, Class A shares up 1.7% in nine months",
+     "Med",
+     "Med",
+     "🔴 **No**",
+     "No repurchase by the Q1 2027 results (test 3)"
+    ],
+    [
+     "**New Section 301 tariffs**: refunds of IEEPA duties are one-time (CHF 52.6M), new duties are flagged in the MD&A",
+     "Med",
+     "Med",
+     "🟡 Partly: guide shown ex-refunds",
+     "Gross margin ex-refunds below 64% in any quarter"
+    ],
+    [
+     "**Swiss franc strength**: reported growth trailed constant currency by 6.7 points over nine months, 0.6 in Q3",
+     "Med",
+     "High",
+     "🟡 Partly",
+     "Not thesis-breaking; it lowers reported EPS in CHF"
+    ],
+    [
+     "**Leadership**: co-CEO structure since May 1, CFO new the same day",
+     "Med",
+     "Low",
+     "🟡 Partly",
+     "A co-CEO departure"
+    ],
+    [
+     "**Fashion-cycle fade** after six years of leadership",
+     "High",
+     "Low",
+     "🔴 **No**",
+     "Two quarters of c-c growth below 12%"
+    ]
+   ],
+   "note": "Filtered for materiality (R11). Reflexive loops: none that damage the business as the price falls (no funding need, net cash CHF 1.3B, buyback authorized). Ruin paths: none; no financial debt, a CHF 700M undrawn facility and lease commitments of CHF 877.6M undiscounted. Assessments are the author's. Source: [Q3 2026 MD&A](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Sep 22",
+     "Investor Day: 2029 targets and a $1B buyback ([coverage](https://stocktwits.com/news-articles/markets/equity/on-holding-investor-day-7b-sales-goal-by-2029-onon-stock/cZMP8YjRBeA))",
+     "The plan the stock is now judged against"
+    ],
+    [
+     "✅ Oct",
+     "Cloudsurfer 3 limited launch with run-specialty partners",
+     "First sell-out read (4x Cloudsurfer 2 launch week)"
+    ],
+    [
+     "✅ Nov 10",
+     "Q3 2026 results ([6-K](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-form6xk.htm))",
+     "Scored in the update"
+    ],
+    [
+     "📅 **Dec 2026**",
+     "Holiday season at full price, Black Friday not discounted",
+     "Tests the full-price claim against Hoka and Nike promotions"
+    ],
+    [
+     "📅 **Jan 2027**",
+     "Cloudsurfer 3 wide release; ICR conference *[Estimate, not announced]*",
+     "Test 2; first co-CEO broker-conference appearance"
+    ],
+    [
+     "📅 **~Early Mar 2027**",
+     "Q4 2026 results and FY2027 guide",
+     "Test 1, and the first look at 2027 growth"
+    ],
+    [
+     "📅 **May 2027**",
+     "Q1 2027 results",
+     "Tests 2 and 3"
+    ]
+   ],
+   "note": "Source: company announcements. Future dates are estimates from last year's calendar. Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Hoka (Deckers)**",
+     "Closest premium running peer; Deckers stock +45% since 2021 vs. On +5.5%",
+     "High; same shelves, similar price points, promotional in the US"
+    ],
+    [
+     "**Nike**",
+     "Pegasus and Vaporfly dominate mass running; recovering from its own channel reset",
+     "Moderate; a recovering Nike takes back shelf space"
+    ],
+    [
+     "**Adidas, Asics, New Balance, Brooks**",
+     "Performance running at lower or similar prices",
+     "Moderate"
+    ],
+    [
+     "**Local APAC brands**",
+     "Anta, Li-Ning in China",
+     "Rising as APAC growth slows"
+    ]
+   ],
+   "note": "Source: prior page, company filings and press; threat reads are the author's. Stock returns from Yahoo Finance via the price series. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "Mean target $44.17, range $19.99 to $64.79; UBS cut $73 to $65 on Nov 11; Cantor initiated Overweight at $46; Jefferies Underperform at $20 (Bloomberg-tracked: 28 buy, 4 hold, 2 sell) `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "24.76M shares, 7.41% of shares outstanding, 9.96% of float (Nov 27), down from 8.81% of float in July"
+    ],
+    [
+     "Insiders (90 days, Form 4)",
+     "No open-market purchases since the Aug 14 founders cluster; a director's tax-withholding disposal on an RSU release (code F)"
+    ],
+    [
+     "BAIT",
+     "Double (B, A): Behavioral Moderate-Strong (down 38% from the high after record margins), Analytical Moderate, Informational Moderate, Technical Weak"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [Yahoo Finance](https://finance.yahoo.com/quote/ONON/), [StockAnalysis](https://stockanalysis.com/stocks/onon/statistics/), [Swissinfo](https://www.swissinfo.ch/eng/federer-backed-ons-investor-day-doesnt-sway-bearish-analyst/92120842), [EDGAR submissions](https://data.sec.gov/submissions/CIK0001858985.json). Built with Claude."
+  }
+ },
+ "charts": {
+  "since_ipo": {
+   "type": "line",
+   "file": "series/since_ipo.json",
+   "baseline": 100,
+   "yTicks": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350
+   ],
+   "tableEvery": 8,
+   "aria": "Total return index from September 2021 = 100 for On, Deckers and the S&P 500",
+   "note": "Total return including dividends, monthly, end of September 2021 (the IPO month) = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "channel_mix": {
+   "type": "bar100",
+   "keys": [
+    "Direct-to-consumer",
+    "Wholesale"
+   ],
+   "unit": "CHF M",
+   "valueLabel": "Net sales",
+   "prefix": "CHF ",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2025",
+     "values": [
+      1260,
+      1754
+     ]
+    },
+    {
+     "label": "Q3 2025",
+     "values": [
+      315,
+      480
+     ]
+    },
+    {
+     "label": "Q2 2026",
+     "values": [
+      388.4,
+      461.9
+     ]
+    },
+    {
+     "label": "Q3 2026",
+     "values": [
+      393.3,
+      538.2
+     ]
+    }
+   ],
+   "aria": "Net sales split between direct-to-consumer and wholesale, FY2025 to Q3 2026",
+   "note": "Q3 2025 is derived from reported Q3 2026 growth rates. Source: company releases. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case in US dollars at an assumed CHF 1.22 per dollar; highlighted cells are inputs; margin moves linearly from the FY2026 estimate (guide excluding tariff refunds, after SBC) to the FY2031 input. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value; On pays no dividend. Probabilities apply to Bull, Base and Bear; the Priced-in row is solved along the Bear→Base path and the Hurdle row along Base→Bull, both at a 20× exit. Source: author's model. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 6-K, filed Nov 10, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-form6xk.htm"
+  },
+  {
+   "label": "Q3 2026 press release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm"
+  },
+  {
+   "label": "Q3 2026 MD&A (Exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm"
+  },
+  {
+   "label": "Q2 2026 results release",
+   "url": "https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026"
+  },
+  {
+   "label": "Q2 2026 call transcript (Motley Fool)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/on-onon-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Q4 2025 call transcript (Motley Fool)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/03/03/on-holding-onon-q4-2025-earnings-call-transcript/"
+  },
+  {
+   "label": "Swissinfo/Reuters: On's outlook disappoints after tariff refunds",
+   "url": "https://www.swissinfo.ch/eng/swiss-brand-ons-outlook-disappoints-after-tariff-refunds/92357288"
+  },
+  {
+   "label": "AllInvestView Q3 2026 call summary",
+   "url": "https://www.allinvestview.com/earnings/ONON/q3-2026/"
+  },
+  {
+   "label": "Investor Day coverage (Stocktwits)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/on-holding-investor-day-7b-sales-goal-by-2029-onon-stock/cZMP8YjRBeA"
+  },
+  {
+   "label": "Swissinfo/Bloomberg: Investor Day and Jefferies",
+   "url": "https://www.swissinfo.ch/eng/federer-backed-ons-investor-day-doesnt-sway-bearish-analyst/92120842"
+  },
+  {
+   "label": "On Running Summit press release, July 3, 2026",
+   "url": "https://press.on-running.com/on-unveils-next-era-of-performance-innovation-and-reveals-sensation-first-run-brand-identity"
+  },
+  {
+   "label": "SEC XBRL company facts (ONON)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001858985.json"
+  },
+  {
+   "label": "SEC EDGAR submissions (ONON)",
+   "url": "https://data.sec.gov/submissions/CIK0001858985.json"
+  },
+  {
+   "label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/ONON/"
+  },
+  {
+   "label": "StockAnalysis statistics",
+   "url": "https://stockanalysis.com/stocks/onon/statistics/"
+  }
+ ],
+ "vars": {},
+ "return_math": {
+  "epv": "$15 per share (FY2026 EPS of $1.38 ÷ 9%). About half of the price pays for growth. The Bear ($22) sits above EPV because it keeps 6% growth and a 14× multiple; a no-growth Bear would be near $15.",
+  "base_rate": "The Bull needs about 16% nominal sales growth for five years (about 14% real). For companies with $4.5–7B of sales, 20.8% reach 10% real growth and 10.3% reach 15%, so the Bull is plausible but sits in the top fifth; the Base at 13% nominal is in the ordinary range. Tiers: Bull plausible, Base probable, Bear probable.",
+  "year_ten": "Still growing at year ten in the Base through APAC and apparel (runways of five years or more), but the Bull's 23× multiple leans on the terminal multiple for part of the return.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ }
+}

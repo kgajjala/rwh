@@ -1,0 +1,58 @@
+{
+ "spot": 31.79,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "EPS (ex tariff refunds)",
+ "segment_names": {"ON": "On (group, USD at 1.22 per CHF)"},
+ "actual": {
+  "year": 2025,
+  "segments": {"ON": {"rev": 3.68, "op": 0.46}},
+  "corp": 0.0,
+  "ni": 0.249,
+  "shares": 0.334,
+  "eps": 0.74
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.337,
+  "corp_pct": 0.0,
+  "other": 0.012,
+  "tax": 0.20,
+  "segments": {"ON": {"rev": 4.294, "margin": 0.133}},
+  "sbc_pct": 0.019,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 23, "tax": 0.21,
+   "segments": {"ON": {"g": 0.16, "m": 0.175}},
+   "dilution": 0.01, "buyback": 0.025, "sbc_pct": 0.017, "basis": "eps",
+   "tier": "Plausible",
+   "story": "Management's 2029 plan (at least CHF 5.6B sales, 22% adjusted EBITDA) is met and the franchises keep growing ~12%/yr after it; operating margin 17.5% after SBC; 23x, capped so implied growth stays near the 10-year Treasury."
+  },
+  "Base": {
+   "role": "base", "prob": 0.50, "pe": 20, "tax": 0.21,
+   "segments": {"ON": {"g": 0.13, "m": 0.15}},
+   "dilution": 0.01, "buyback": 0.015, "sbc_pct": 0.018, "basis": "eps",
+   "tier": "Probable",
+   "story": "Sales grow 13%/yr, about three points a year under the high-teens plan, as wholesale stays throttled in a promotional US market; operating margin 15% after SBC (adjusted EBITDA ~21%); 20x, a mature premium-brand multiple."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.25, "pe": 14, "tax": 0.21,
+   "segments": {"ON": {"g": 0.06, "m": 0.115}},
+   "dilution": 0.005, "buyback": 0.0, "sbc_pct": 0.02, "basis": "eps",
+   "tier": "Probable",
+   "story": "The 2027 franchises do not re-accelerate everyday running; discounting or write-downs clear the inventory, gross margin falls to ~62% and operating margin to 11.5%; sales grow 6%/yr; 14x like a mature footwear brand."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (9%/yr)", "target_return": 0.09, "pe": 20, "path": ["Bear", "Base"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 20, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.045
+}

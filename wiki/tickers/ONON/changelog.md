@@ -4,6 +4,31 @@
 
 ---
 
+## [2026-11-29] — Q3 2026, Investor Day and Cloudsurfer 3 (migrated to v7)
+
+**Trigger**: Q3 2026 results ([6-K, Nov 10](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-form6xk.htm)), the Sept 22 Investor Day and $1B buyback authorization, Cloudsurfer 3's October launch. Page migrated from v3 to a v7 deep dive.
+**Sources**: [raw/ONON/press-releases/](../../../raw/ONON/press-releases/) (Q3 release and MD&A extract, Investor Day extract), [raw/ONON/transcripts/](../../../raw/ONON/transcripts/) (secondary call summaries only), [raw/ONON/xbrl/](../../../raw/ONON/xbrl/), gaps in [raw/ONON/SOURCES.md](../../../raw/ONON/SOURCES.md)
+
+### Scorecard
+- Gross margin ≥65% while volume was sacrificed — ✅ Pass — 66.9% excluding CHF 52.6M of tariff refunds (72.6% reported)
+- Inventory growth converges toward sales growth — 🟡 Pending — CHF 495.7M, +18.1% since December vs. 9M sales +15.1%; ratio to quarterly sales 53% vs. 56%; Q3 2025 base not found
+- Doubled SS27 orders convert to sell-out — 🟡 Pending — Cloudsurfer 3 at 4x Cloudsurfer 2's launch week (secondary); wide release January
+
+### Changed
+- Q3: sales CHF 931.4M, +17.8% c-c (from +21.6%); adj. EBITDA margin ex-refunds 21.9% vs. 22.6% a year ago; DTC share 42.2% (from 45.7%); receivables +41.7% since December
+- Guide: gross margin ~67.5% (66% ex-refunds), sales growth low-20% c-c and EBITDA margin ex-refunds 19.5–20% unchanged
+- Investor Day: 2029 sales ≥CHF 5.6B, gross margin ≥65%, adj. EBITDA ≥22%; first buyback up to $1B through 2029, nothing repurchased through Sept 30
+- Valuation re-based to the v7 model (5-year, 20x Base exit, refunds excluded); three new tests written; BAIT Triple → Double (B, A)
+
+### Status
+- **Thesis**: Unchanged (discipline reading mostly confirmed, quality of the beat weaker than the headline)
+- **PW EV**: $55.50 → $57 · **PW return/yr**: 13.8% → 12.5% (hurdle 13%) · **R/R**: 13.6 → 5.9 · **BAIT**: Triple → Double; Outsider-leaning unchanged
+- **Verbs**: non-holder Watch (entry ≤$31) · holder Hold (was Initiate / Add at $29.10)
+
+**Next trigger**: Q4 2026 results and FY2027 guide (~early March 2027); Cloudsurfer 3 wide release (January).
+
+---
+
 ## [2026-08-27] — Rule #18 Appearance Sweep (Retrofit): Doubled SS27 Order Book Recovered; Fabricated CEO Corrected in the Management Record
 
 **Trigger**: Owner asked whether the 2026-08-19 update had considered management's public appearances. It had not — [Rule #18](../../../CLAUDE.md) was broadened to require the public-appearance sweep on 2026-08-26, one week *after* that update. Retrofit run over the full 90-day window (2026-05-29 → 2026-08-27). Date verified via `date -u +%Y-%m-%d`.

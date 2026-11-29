@@ -1,0 +1,21 @@
+EXTRACT (WebFetch of SEC exhibits, summarized by the fetch tool; not verbatim except quoted strings). Captured 2026-11-29.
+Sources: https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm
+         https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm
+         https://press.on-running.com/on-reports-results-for-the-third-quarter-and-nine-month-period-ended-september-30-2026
+
+Q3 2026 (CHF): net sales 931.4M +17.2% reported, +17.8% c-c. DTC 393.3M +25.0% (42.2% of sales vs 39.6%); wholesale 538.2M +12.2% (+13.2% c-c).
+EMEA 251.4M +17.9% (+19.1% c-c); Americas 490.1M +12.4%; APAC 189.9M +31.1% (+31.9% c-c).
+Shoes 843.7M +15.4%; Apparel 69.5M +38.7%; Accessories 18.1M +39.2%.
+Gross profit 676.0M vs 522.2M; margin 72.6% vs 65.7%; 66.9% excluding CHF 52.6M US (IEEPA) tariff refunds (refunds = ~570 bps). Prior-year Q3 had ~200 bps one-off freight benefit.
+Net income 162.8M +36.9% (17.5% margin). Diluted EPS Class A CHF 0.48 (0.36). Adjusted EBITDA 256.8M +42.7%, 27.6% margin (21.9% ex refunds) vs 22.6%. Adjusted net income 180.1M; adjusted diluted EPS CHF 0.54 (0.43).
+SG&A 481.0M +21.0% = 51.6% of sales (50.0%). Marketing 112.8M = 12.1% of sales (12.3%). D&A 44.7M. Tax 48.9M, 23.1% rate. SBC 17.1M.
+9M 2026: net sales 2,613.6M +15.1% (+21.8% c-c); DTC 1,103.8M +22.7%; wholesale 1,509.9M +10.2%; EMEA 686.8M, Americas 1,392.3M, APAC 534.5M; shoes 2,389.1M, apparel 179.0M, accessories 45.6M.
+9M gross profit 1,766.0M, 67.6% (62.5%); refunds ~190 bps. Net income 371.0M (134.6M). Diluted EPS CHF 1.10 (0.40). Adj. EBITDA 599.1M, 22.9% margin. Adj. net income 421.2M; adj EPS CHF 1.25.
+9M SG&A 1,334.1M, 51.0% of sales. 9M marketing 340.7M = 13.0% (11.8%). 9M D&A 116.7M. 9M SBC 50.6M.
+Balance sheet 30 Sep 2026 vs 31 Dec 2025: cash 1,339.0 vs 1,019.9; inventories 495.7 vs 419.8 (+18.1%); trade receivables 432.8 vs 305.4 (+41.7%); trade payables 187.7 vs 154.8; net working capital 740.7 vs 570.3; lease liabilities current 119.5 + non-current 613.1 (vs 81.2 + 440.3); equity 2,175.9 vs 1,632.4. CHF 700M credit facility undrawn (expires 7 Jul 2028); undiscounted lease liabilities 877.6M.
+9M cash flow: operating inflow 413.3 (246.4); capex tangible 68.5 + intangible 16.1; lease payments 61.3; financing outflow 75.5.
+Shares 30 Sep 2026: Class A 308,472,124 issued, 302,025,490 outstanding (296,873,353 at year-end), 6,446,634 treasury. Class B 324,991,680 (341,241,680 at year-end; each Class B carries 1/10 the economic claim). Q3 weighted diluted: Class A 303,629,155; Class B 327,404,766 (Class B counted at 1/10 in A-equivalents).
+Buyback: Board approved in Sept 2026 up to USD 1B of Class A shares through end-Dec 2029 (CHF 834.7M). None repurchased in Q3 or 9M.
+Tariffs: total IEEPA tariffs paid ~CHF 57.4M; ~52.6M refunded and recognized as a reduction of cost of sales; ~4.5M further claims filed after 30 Sep not recognized. MD&A: new Section 301 tariffs expected to raise tariffs on products; further sell-in actions possible in Q4 2026.
+Outlook (verbatim fragments): net sales growth "low-20% range" c-c (unchanged), CHF 3.47-3.56B at spot; gross margin "around 67.5%, or around 66% excluding U.S. tariff refunds (previously at least 65%)"; adjusted EBITDA margin 21.0-21.5% or 19.5-20.0% excluding refunds (unchanged); "On plans for net sales growth to accelerate in the fourth quarter."
+Quotes in release: Coppetti: "In a promotional market, we stayed true to who we are and held full price, delivering record sales and record underlying margins." / "The Cloudsurfer 3 is the first proof point of our biggest innovation cycle - and it is just getting started." Sluis: "premium is not the adjective in our financial model - it is the mechanism."

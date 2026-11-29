@@ -1,0 +1,124 @@
+{
+ "spot": 45.56,
+ "dps": 2.64,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.045,
+ "last_year": 2031,
+ "fy_prefix": "CY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "FLEX": "Global Flexible Packaging Solutions",
+  "RIGID": "Global Rigid Packaging Solutions"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.4645,
+  "corp_pct": 0.0307,
+  "other": -0.023,
+  "tax": 0.18,
+  "segments": {
+   "FLEX": {
+    "rev": 13.54,
+    "margin": 0.133
+   },
+   "RIGID": {
+    "rev": 11.12,
+    "margin": 0.11
+   }
+  },
+  "sbc_pct": 0.0035,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 13,
+   "basis": "eps",
+   "tax": 0.19,
+   "dilution": 0.004,
+   "buyback": 0.03,
+   "corp_pct": 0.0197,
+   "segments": {
+    "FLEX": {
+     "g": 0.037,
+     "m": 0.15
+    },
+    "RIGID": {
+     "g": 0.032,
+     "m": 0.13
+    }
+   },
+   "tier": "Plausible",
+   "story": "Management's plan lands: the $650M of Berry synergies are realized and kept, calendar 2027 EPS grows double digits, leverage reaches 3.0x by the end of 2027 and falls toward 2.5x, so buybacks restart in 2028 and retire about 2.6% of the shares a year net. Volume grows 2% and price/mix is flat, revenue grows about 3.5% a year including pass-through, adjusted EBIT margin rises from 11.7% to 13.5%, and net interest falls toward $0.4B. CY2031 adjusted EPS x 13, still below the 15 to 16 times Amcor traded on before Berry."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 11.5,
+   "basis": "eps",
+   "tax": 0.19,
+   "dilution": 0.004,
+   "buyback": 0.006,
+   "corp_pct": 0.0239,
+   "segments": {
+    "FLEX": {
+     "g": 0.025,
+     "m": 0.142
+    },
+    "RIGID": {
+     "g": 0.025,
+     "m": 0.12
+    }
+   },
+   "tier": "Probable",
+   "story": "Synergies are delivered but a third of the procurement savings is handed back to customers in price, volume grows about 1% a year and revenue 2.5% with pass-through, adjusted EBIT margin rises about 1 point to 12.6%, and the dividend takes most of the free cash flow so net debt falls only to about 2.9x EBITDA and net interest to $0.5B. Buybacks are small and begin late. CY2031 adjusted EPS x 11.5, about where the stock trades on 2026 earnings, so there is no re-rating."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 9.5,
+   "basis": "eps",
+   "tax": 0.2,
+   "dilution": 0.005,
+   "buyback": 0.0,
+   "corp_pct": 0.0327,
+   "segments": {
+    "FLEX": {
+     "g": 0.005,
+     "m": 0.128
+    },
+    "RIGID": {
+     "g": 0.005,
+     "m": 0.1
+    }
+   },
+   "tier": "Probable",
+   "story": "Customers and resin volatility take the synergies back: the energy and distribution lag proves permanent, volume falls about 1% a year in Rigid and is flat in Flexible, the $3.4B of debt due in the next two years refinances at higher coupons, leverage stays near 3.8x against a 3.9x covenant, and the board resets the dividend to rebuild the balance sheet. Adjusted EBIT margin slips to 10.9%, net interest rises to $0.65B, multiple 9.5x on CY2031 adjusted EPS."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.1,
+   "pe": 11.5,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 11.5,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": []
+}

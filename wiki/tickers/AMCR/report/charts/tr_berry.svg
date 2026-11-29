@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<defs><clipPath id="plot"><rect x="48" y="40" width="598" height="312"/></clipPath></defs>
+<rect x="48" y="12" width="14" height="3" rx="1.5" fill="#2a78d6"/>
+<text x="68" y="17" fill="#6f6e69">Amcor</text>
+<rect x="112.0" y="12" width="14" height="3" rx="1.5" fill="#eb6834"/>
+<text x="132.0" y="17" fill="#6f6e69">Sonoco</text>
+<rect x="183.2" y="12" width="14" height="3" rx="1.5" fill="#1baf7a"/>
+<text x="203.2" y="17" fill="#6f6e69">S&amp;P 500</text>
+<line x1="48" x2="640" y1="346.0" y2="346.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="350.0" text-anchor="end" fill="#6f6e69">75</text>
+<line x1="48" x2="640" y1="296.0" y2="296.0" stroke="#8a8a8a" stroke-opacity="0.6" stroke-width="1"/>
+<text x="40" y="300.0" text-anchor="end" fill="#6f6e69">100</text>
+<line x1="48" x2="640" y1="246.0" y2="246.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="250.0" text-anchor="end" fill="#6f6e69">125</text>
+<line x1="48" x2="640" y1="196.0" y2="196.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="200.0" text-anchor="end" fill="#6f6e69">150</text>
+<line x1="48" x2="640" y1="146.0" y2="146.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="150.0" text-anchor="end" fill="#6f6e69">175</text>
+<line x1="48" x2="640" y1="96.0" y2="96.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="100.0" text-anchor="end" fill="#6f6e69">200</text>
+<line x1="48" x2="640" y1="46.0" y2="46.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="50.0" text-anchor="end" fill="#6f6e69">225</text>
+<text x="48.0" y="370" text-anchor="start" fill="#6f6e69">2023-11</text>
+<text x="278.2" y="370" text-anchor="middle" fill="#6f6e69">2025</text>
+<text x="475.6" y="370" text-anchor="middle" fill="#6f6e69">2026</text>
+<polyline clip-path="url(#plot)" points="48.0,296.0 64.4,292.6 80.9,297.0 97.3,302.2 113.8,292.6 130.2,304.8 146.7,275.8 163.1,284.2 179.6,268.0 196.0,248.2 212.4,247.8 228.9,252.2 245.3,260.0 261.8,287.4 278.2,280.4 294.7,268.8 311.1,278.2 327.6,289.4 344.0,288.6 360.4,286.8 376.9,283.0 393.3,299.4 409.8,306.8 426.2,313.2 442.7,296.0 459.1,300.2 475.6,288.2 492.0,265.6 508.4,306.8 524.9,315.0 541.3,308.2 557.8,286.4 574.2,279.0 590.7,274.0 607.1,290.6 623.6,263.4 640.0,269.0" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="269.0" r="4" fill="#2a78d6"/>
+<polyline clip-path="url(#plot)" points="48.0,296.0 64.4,293.4 80.9,289.6 97.3,288.6 113.8,284.4 130.2,291.0 146.7,269.4 163.1,308.8 179.6,297.0 196.0,285.0 212.4,292.2 228.9,300.0 245.3,300.4 261.8,311.8 278.2,316.4 294.7,313.8 311.1,316.0 327.6,339.8 344.0,320.4 360.4,328.0 376.9,322.2 393.3,311.6 409.8,327.8 426.2,337.8 442.7,329.4 459.1,323.6 475.6,306.2 492.0,270.6 508.4,280.2 524.9,296.6 541.3,299.8 557.8,268.8 574.2,268.8 590.7,271.6 607.1,297.4 623.6,292.6 640.0,294.0" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="294.0" r="4" fill="#eb6834"/>
+<polyline clip-path="url(#plot)" points="48.0,296.0 64.4,286.8 80.9,283.6 97.3,272.4 113.8,265.2 130.2,274.4 146.7,263.2 163.1,255.0 179.6,252.2 196.0,246.4 212.4,241.2 228.9,243.4 245.3,228.4 261.8,234.8 278.2,227.8 294.7,231.2 311.1,246.0 327.6,248.2 344.0,232.6 360.4,219.0 376.9,212.6 393.3,206.8 409.8,196.6 426.2,189.4 442.7,188.8 459.1,188.6 475.6,184.0 492.0,186.8 508.4,202.0 524.9,171.0 541.3,154.0 557.8,157.6 574.2,157.4 590.7,148.4 607.1,149.4 623.6,152.6 640.0,165.0" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="165.0" r="4" fill="#1baf7a"/>
+<text x="649.0" y="169.0" fill="#6f6e69">S&amp;P 500 166</text>
+<text x="649.0" y="273.0" fill="#6f6e69">Amcor 114</text>
+<text x="649.0" y="298.0" fill="#6f6e69">Sonoco 101</text>
+</svg>

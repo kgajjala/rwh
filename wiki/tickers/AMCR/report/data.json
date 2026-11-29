@@ -1,0 +1,1767 @@
+{
+ "meta": {
+  "ticker": "AMCR",
+  "company": "Amcor plc",
+  "title": "Amcor: A 5.8% Yield on a 3.8x Balance Sheet",
+  "dek": "Since the Berry deal was announced, Amcor's revenue is up 60% and its adjusted EPS up 10%, because the share count is up 57%. At [[price]] the stock pays a 5.8% dividend that costs about what the business earns in owner cash. Will the $650 million of synergies reach the owner, or the balance sheet and the customer first?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 45.56,
+  "price_note": "Nov 27, 2026 close (Yahoo Finance; cross-checked StockAnalysis $45.56)",
+  "price_url": "https://finance.yahoo.com/quote/AMCR/",
+  "range52": [
+   36.25,
+   50.94
+  ],
+  "type": "Process manufacturer of consumer packaging (flexible films and rigid containers): margin-on-conversion with raw-material pass-through",
+  "stage": "Mature ex-growth (post-merger integration; the return is the yield plus synergies)",
+  "cyclical": "No (consumer staples end markets; destocking cost about 1 point of margin in FY2023-24)",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "CY2031",
+  "accent": {
+   "light": "#0b5d7a",
+   "dark": "#7cc4dd"
+  },
+  "html_name": "AMCR-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../AMCR.md"
+ },
+ "verdict": {
+  "sentence": "Amcor is delivering the Berry synergies ($285M in FY2026 against $650M targeted) but the dividend costs about what the business earns in owner cash, leverage is 3.76x against a 3.9x covenant, and the six-month EPS guide was just cut, so the probability-weighted value of [[pw_ev]] returns [[pw_return]] a year against the 13% hurdle: non-holders wait for [[entry]], holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "the transition-period results and calendar 2027 outlook (February 2027) do not hold double-digit 2027 adjusted EPS growth (at least about $4.36), or the board declares less than $0.66 a quarter. Either says the synergies are going to customers and creditors, and the Bear stops being a tail.",
+  "multiple_label": "CY26E P/E",
+  "multiple": "11.5× [Derived: CY2026E adjusted EPS about $3.96]",
+  "bait": "Single (A), Moderate",
+  "moat": "Narrow, stable",
+  "next": "Transition-period results (six months to Dec 31, 2026) and the calendar 2027 outlook, February 2027 (date not yet announced)",
+  "compounding": "[[compounding]] (Base EPS plus dividend; no re-rating)"
+ },
+ "call": "The market treated Amcor as an integration story in the spring, pushed it to a closing low of $36.69 on May 15, and has since paid it back to [[price]] as synergies ran ahead of plan: $285 million in FY2026 and a reaffirmed $650 million. The price now assumes the good half of that. At [[price]] it needs CY2031 EPS of [[Priced-in.eps]] to earn 10% a year, [[Priced-in.cagr]] growth: below my Base and above my Bear. What the price leaves out is the cash. Dividends of about $1.2 billion a year are roughly equal to owner earnings after capex (FY2026: $1.2 billion of dividends against $1.15 billion), capex is stepping up to about 5% of sales, and net debt rose $1.1 billion in the September quarter to $14.0 billion. The six-month EPS guide was cut by $0.10 in the same quarter that the 2027 guide was reaffirmed. The probability-weighted value is [[pw_ev]], which returns [[pw_return]] a year against 13%, so the entry is [[entry]]. The Base compounds at [[compounding]] at a flat multiple, short of the hurdle by about a point and a quarter. For the case to earn 13% the Bear odds would have to fall from 30% to [[breakeven_bear]]; the price implies [[implied_bear]]. The February 2027 outlook is the next hard evidence.",
+ "tests": [
+  {
+   "claim": "That the energy and distribution cost lag is a timing gap, not a permanent giveback to customers.",
+   "test": "Transition-period (July to December 2026) adjusted EPS of at least **$1.70**, the low end of the cut guide, and a calendar 2027 outlook in February 2027 that keeps double-digit adjusted EPS growth (at least **$4.36** on my $3.96 base) ([Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), [Q1 call summary](https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]]); a holder would review the dividend coverage before the next declaration."
+  },
+  {
+   "claim": "That the balance sheet can carry the dividend while the Middle East working capital unwinds.",
+   "test": "Leverage of no more than **3.6x** at December 31, 2026 (September 30: 3.76x) and adjusted free cash flow of about **zero or better** for the six-month transition period, as management guided, in the February 2027 release ([Q1 call summary](https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/), [10-Q](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000031/amcr-20260930.htm)).",
+   "shift": {
+    "case": "Base",
+    "eps": 4.8
+   },
+   "if_fail": "deleveraging slips a year and synergies are spent on interest: the Base falls to CY2031 EPS of $4.80 (value $55; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]])."
+  },
+  {
+   "claim": "That the dividend is a policy the board will hold through the integration.",
+   "test": "The board declares at least **$0.66** a quarter in the February and May 2027 declarations and net debt is **$13.0B or less** at June 30, 2027 (December 2026: about $13.5B on the 3.6x guide; September 30: $14.0B) ([Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.2
+   },
+   "if_fail": "a reset or a freeze means the Bear's mechanism is running: move 20 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]]); a holder's dividend income thesis would be broken, not just the price."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q4 FY2026, the transition-quarter guide cut, and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "FY2026 Berry synergies of at least $220M (15% below the then-target of $270M)",
+     "result": "pass",
+     "evidence": "**$285M** realized in FY2026 per the Q4 call (the release's adjusted EBIT benefit is about $240M), about 10% ahead of plan; the $650M three-year target is reaffirmed"
+    },
+    {
+     "test": "FY2028 synergy run-rate guidance not cut below $500M",
+     "result": "pass",
+     "evidence": "**$650M** reaffirmed; the 10-K says $530M procurement, supply chain and G&A, $60M financial and $60M growth by June 30, 2028"
+    },
+    {
+     "test": "No dividend cut of any size",
+     "result": "pass",
+     "evidence": "Quarterly dividend raised to **$0.66** (from $0.65) on November 4, 2026"
+    },
+    {
+     "test": "Leverage below 3.5x by June 2026 (management's 3.4-3.5x commitment)",
+     "result": "pass",
+     "evidence": "Net debt $12,897M over adjusted EBITDA plus SBC of $3,756M is **3.43x** `[Derived]`; it rose to 3.76x at September 30 on the working-capital build"
+    },
+    {
+     "test": "North America Beverage sold for no less than 4.5x EBIT",
+     "result": "pending",
+     "evidence": "No sale. Management said talks are active but \"taking longer than expected\"; the unit is not yet in assets held for sale ($34M held in total). Replaced by the leverage and dividend tests"
+    },
+    {
+     "test": "Comparable volume not negative for four or more consecutive quarters",
+     "result": "pass",
+     "evidence": "FY2026 volume was -2% but Q4 was **+0.5%** and the September quarter **+1%**; the streak stopped at three"
+    }
+   ]
+  }
+ ],
+ "vars": {},
+ "charts": {
+  "tr_berry": {
+   "type": "line",
+   "file": "series/tr_berry.json",
+   "baseline": 100,
+   "yTicks": [
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220
+   ],
+   "tableEvery": 6,
+   "aria": "Total return of Amcor, Sonoco and the S&P 500 from November 17, 2023, before the Berry deal was announced, to November 27, 2026",
+   "note": "Month-end total return, dividends reinvested, Nov 17, 2023 (the last close before the Berry announcement) = 100; last point Nov 27, 2026; Amcor series adjusted for the 1-for-5 reverse split. Source: [Yahoo Finance](https://finance.yahoo.com/quote/AMCR/history/) via prices.py. Built with Claude."
+  },
+  "tr_5y": {
+   "type": "line",
+   "file": "series/tr_5y.json",
+   "baseline": 100,
+   "yTicks": [
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200
+   ],
+   "tableEvery": 12,
+   "aria": "Total return of Amcor, Sonoco and the S&P 500 over five years to November 27, 2026",
+   "note": "Month-end total return, dividends reinvested, Nov 30, 2021 = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/AMCR/history/) via prices.py. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "Flexible",
+    "Rigid"
+   ],
+   "unit": "$M",
+   "valueLabel": "Net sales",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2024",
+     "values": [
+      10332,
+      3308
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      10066,
+      4943
+     ]
+    },
+    {
+     "label": "FY2026",
+     "values": [
+      12829,
+      10677
+     ]
+    },
+    {
+     "label": "Q1 Sep 2026",
+     "values": [
+      3359,
+      2770
+     ]
+    }
+   ],
+   "aria": "Share of net sales from the Flexible and Rigid segments, FY2024 to the September 2026 quarter",
+   "note": "Segment net sales as reported. Rigid went from a quarter of sales to 45% with Berry. Source: [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm), [Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), prior page for FY2024. Built with Claude."
+  }
+ },
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "Q1 (Sep 2025)",
+    "Q1 (Sep 2026)"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Global Flexible Packaging Solutions**",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Net sales",
+      "10,332",
+      "10,066",
+      "12,829",
+      "3,056",
+      "3,359"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBIT",
+      "1,395",
+      "1,398",
+      "1,789",
+      "409",
+      "414"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBIT margin",
+      "13.5%",
+      "13.9%",
+      "13.9%",
+      "13.4%",
+      "12.3% (13.6% ex pass-through)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Global Rigid Packaging Solutions**",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Net sales",
+      "3,308",
+      "4,943",
+      "10,677",
+      "2,689",
+      "2,770"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBIT",
+      "259",
+      "435",
+      "1,176",
+      "312",
+      "303"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBIT margin",
+      "7.8%",
+      "8.8%",
+      "11.0%",
+      "11.6%",
+      "10.9% (11.4% ex pass-through)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Other (corporate)",
+      "(94)",
+      "(110)",
+      "(152)",
+      "(34)",
+      "(28)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Net sales**",
+      "13,640",
+      "15,009",
+      "**23,506**",
+      "5,745",
+      "**6,129**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "**Adjusted EBIT**",
+      "1,560",
+      "1,723",
+      "**2,813**",
+      "687",
+      "**689**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Adjusted EBIT margin",
+      "11.4%",
+      "11.5%",
+      "12.0%",
+      "12.0%",
+      "**11.2%**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Adjusted EPS (post-split)",
+      "$3.51",
+      "$3.56",
+      "**$4.02**",
+      "$0.97",
+      "$0.95"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Comparable volume",
+      "n/d",
+      "n/d",
+      "(2%)",
+      "n/d",
+      "+1%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "FY2026 and Q1 segment data from the [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm) and the [Q1 transition-quarter release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm); FY2024 and FY2025 segment sales and EBIT from the prior page's reading of the [FY2024](https://www.prnewswire.com/news-releases/amcor-reports-fiscal-2024-results-and-provides-outlook-for-fiscal-2025-302223329.html) and [FY2025](https://www.prnewswire.com/news-releases/amcor-reports-fiscal-2025-q4-results-expects-strong-earnings-growth-in-fiscal-2026-302529997.html) releases (FY2025 restated to the combined segment definitions in the FY2026 release; FY2024 Other is the residual `[Derived]`). FY2025 includes Berry only from April 30, 2025. Margins excluding pass-through are management's, which strips resin that is passed through at no margin. Net sales FY2026 +57% reported: acquired +52%, FX +5%, pass-through +2%, volume (2%)."
+  },
+  "drivers": {
+   "columns": [
+    "Where things stand",
+    "FY2025",
+    "FY2026",
+    "Q1 (Sep 2025)",
+    "Q1 (Sep 2026)"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Comparable volume",
+      "n/d",
+      "(2%)",
+      "n/d",
+      "+1% (focus categories +3%)"
+     ]
+    },
+    {
+     "cells": [
+      "Price/mix",
+      "n/d",
+      "flat",
+      "n/d",
+      "about 0 (Q4 FY2026: about (1%))"
+     ]
+    },
+    {
+     "cells": [
+      "Raw-material pass-through, share of sales growth",
+      "n/d",
+      "+2%",
+      "n/d",
+      "**+8%** (about $435M)"
+     ]
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA ($M)",
+      "2,186",
+      "3,673",
+      "909",
+      "883"
+     ]
+    },
+    {
+     "cells": [
+      "Berry synergy benefit to adjusted EBIT ($M)",
+      "n/d",
+      "about 240-285",
+      "n/d",
+      "about 50"
+     ]
+    },
+    {
+     "cells": [
+      "Capex ($M, % of sales)",
+      "580 (3.9%)",
+      "922 (3.9%)",
+      "238 (4.1%)",
+      "**301 (4.9%)**"
+     ]
+    },
+    {
+     "cells": [
+      "Adjusted free cash flow ($M)",
+      "926",
+      "1,593",
+      "(228)",
+      "**(789)**"
+     ]
+    },
+    {
+     "cells": [
+      "Net debt ($M)",
+      "13,271",
+      "12,897",
+      "n/d",
+      "14,011"
+     ]
+    },
+    {
+     "cells": [
+      "Leverage (net debt ÷ adjusted EBITDA plus SBC)",
+      "n/d",
+      "3.43x `[Derived]`",
+      "n/d",
+      "3.76x"
+     ]
+    },
+    {
+     "cells": [
+      "Dividend per quarter",
+      "$0.64",
+      "$0.65",
+      "$0.65",
+      "**$0.66**"
+     ]
+    }
+   ],
+   "note": "FY2025 and FY2026 from the [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm) and [10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm); Q1 from the [Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm) and the [call summary](https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/). FY2026 leverage is `[Derived]`: $12,897M ÷ ($3,673M adjusted EBITDA + $83M SBC). Capex as % of sales `[Derived]` from XBRL PaymentsToAcquireProductiveAssets. The prior-year quarterly dividend is stated as $0.65 in the Q1 release; FY2025 per-share dividends are the XBRL declared figure ÷ 4, rounded."
+  },
+  "unit": {
+   "columns": [
+    "Per share ($, 464M shares)",
+    "FY2026 reported",
+    "Run-rate: capex at 5% of sales",
+    "Plus $365M more synergies, integration over"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Adjusted EPS",
+      "4.02",
+      "3.96",
+      "4.60"
+     ]
+    },
+    {
+     "cells": [
+      "+ Depreciation (D&A less $577M acquired-intangible amortization)",
+      "1.94",
+      "1.94",
+      "1.94"
+     ]
+    },
+    {
+     "cells": [
+      "− Capex",
+      "(1.99)",
+      "(2.66)",
+      "(2.66)"
+     ]
+    },
+    {
+     "cells": [
+      "− Integration cash, working capital and other",
+      "(1.16)",
+      "(0.35)",
+      "0.00"
+     ]
+    },
+    {
+     "cells": [
+      "**= Free cash flow per share**",
+      "**2.81**",
+      "**2.89**",
+      "**3.88**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Dividend per share",
+      "2.59",
+      "2.64",
+      "2.64"
+     ]
+    },
+    {
+     "cells": [
+      "Dividend as % of free cash flow",
+      "92%",
+      "**91%**",
+      "68%"
+     ]
+    },
+    {
+     "cells": [
+      "Left for debt or buybacks ($M a year)",
+      "+100",
+      "+120",
+      "**+575**"
+     ]
+    }
+   ],
+   "note": "`[Estimate]` illustration, not a forecast. FY2026 column from the [10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm) and [XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001748790.json): adjusted EPS $4.02; D&A $1,479M less amortization of intangibles $577M = $902M; capex $922M; reported FCF $1,303M, so the \"integration, working capital and other\" line is the plug `[Derived]`. Run-rate column: calendar 2026E adjusted EPS $3.96 (my estimate), same depreciation, capex at 5% of an estimated $24.7B of sales ([Q4 call summary](https://www.webull.com/news/15392714425328640)), $160M of integration cash. Last column adds the remaining $365M of the $650M synergies (pre-tax, 19% tax, 464M shares: about $0.64) and no integration cash; it ignores interest savings, price giveback and working-capital recovery. Dividend $2.59 is the XBRL declared FY2026 amount."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~Share of sales (FY2026)",
+    "~Adj. EBIT margin",
+    "~What threatens it",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "1. Flexible, healthcare, pet food, foodservice, beauty (focus categories)",
+      "about 30% `[Estimate]`",
+      "15% or better `[Estimate]`",
+      "Pharma and medical destocking; resin lag",
+      "**Low.** Specification-led, qualified for 12-24 months; volume +3% in the September quarter"
+     ]
+    },
+    {
+     "cells": [
+      "2. Flexible, general food and protein film, including North America unconverted film",
+      "about 25% `[Estimate]`",
+      "11-13% `[Estimate]`",
+      "Price-led contracts; North America unconverted film volume fell",
+      "**Medium.** Pass-through is contractual but lagged; this is where price/mix of about (1%) shows"
+     ]
+    },
+    {
+     "cells": [
+      "3. Rigid, consumer containers, closures and specialty (Berry legacy)",
+      "about 30% `[Estimate]`",
+      "11-13% `[Estimate]`",
+      "Resin and energy lag; plant consolidation execution",
+      "**Medium.** Most of the integration synergy sits here; Rigid margin 10.9% in the September quarter"
+     ]
+    },
+    {
+     "cells": [
+      "4. Rigid, North America Beverage (non-core)",
+      "about 6% (about $1.5B)",
+      "below group `[Estimate]`",
+      "Volume falling low-to-mid single digits; no buyer announced",
+      "**High.** Management wants out; proceeds would repay debt"
+     ]
+    },
+    {
+     "cells": [
+      "5. Corporate, interest and tax",
+      "n/a",
+      "(0.6%) corporate, $0.6B interest",
+      "$3.4B of debt due in the next two years refinances at higher coupons",
+      "**The debate itself.** Interest is about a fifth of adjusted EBIT"
+     ]
+    }
+   ],
+   "note": "Group totals from the [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm) (Flexible 55% and Rigid 45% of FY2026 sales per the [10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm)); the split into rings is the author's `[Estimate]` because Amcor does not disclose profit by category. The $1.5B North America Beverage sales figure is from management's description of the non-core program on the prior page ([Q3 FY2026 call](https://www.fool.com/earnings/call-transcripts/2026/05/06/amcor-amcr-q3-2026-earnings-transcript/)); interest from the Q1 release (net interest $153M a quarter)."
+  },
+  "balance": {
+   "columns": [
+    "$ Million",
+    "Jun 30, 2025",
+    "Jun 30, 2026",
+    "Sep 30, 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Total debt",
+      "14,098",
+      "14,012",
+      "about 14,843"
+     ]
+    },
+    {
+     "cells": [
+      "Cash",
+      "827",
+      "1,115",
+      "832"
+     ]
+    },
+    {
+     "cells": [
+      "**Net debt**",
+      "13,271",
+      "12,897",
+      "**14,011**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Leverage (company definition)",
+      "n/d",
+      "3.43x `[Derived]`",
+      "**3.76x**"
+     ]
+    },
+    {
+     "cells": [
+      "Covenant limit (bank facility)",
+      "3.9x",
+      "3.9x",
+      "3.9x"
+     ]
+    },
+    {
+     "cells": [
+      "Revolver drawn / undrawn ($3.75B)",
+      "n/d",
+      "1,290 / 2,460",
+      "n/d"
+     ]
+    },
+    {
+     "cells": [
+      "Debt due in the next 12 months",
+      "2,128",
+      "1,704",
+      "n/d"
+     ]
+    },
+    {
+     "cells": [
+      "Due in year two",
+      "2,478",
+      "1,726",
+      "n/d"
+     ]
+    },
+    {
+     "cells": [
+      "Due in years three, four, five, after",
+      "n/d",
+      "1,250 / 3,376 / 1,600 / 4,263",
+      "n/d"
+     ]
+    }
+   ],
+   "note": "Debt and cash from the [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm) and [Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000031/amcr-20260930.htm) (September total debt is the 10-Q's $79M + $174M + $14,590M; net debt as reported in the release). Maturities from the XBRL LongTermDebtMaturitiesRepaymentsOfPrincipal tags in [company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001748790.json), principal not carrying value, and include the revolver and commercial paper. The September net debt rose $1,114M in the quarter, driven by a $1,127M working-capital outflow tied to resin prices after the Middle East conflict. Leverage is `[Derived]` for June. The 3.9x covenant is a bank ratio whose adjustments I did not read, so the headroom to 3.76x is indicative."
+  },
+  "notes": {
+   "columns": [
+    "The three gaps in the cash story",
+    "FY2026",
+    "Q1 (Sep 2026)",
+    "Source"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Free cash flow as reported, $M",
+      "1,303",
+      "(820)",
+      "10-K; Q1 release"
+     ]
+    },
+    {
+     "cells": [
+      "Dividends paid, $M",
+      "1,195",
+      "about 306 `[Derived]`",
+      "XBRL; $0.66 × 464M"
+     ]
+    },
+    {
+     "cells": [
+      "Share repurchases, $M",
+      "1 (+ $29M treasury for awards)",
+      "36 (treasury, awards)",
+      "10-K; Q1 release"
+     ]
+    },
+    {
+     "cells": [
+      "Berry integration and restructuring cash, $M",
+      "about 290",
+      "31",
+      "Q4 and Q1 releases"
+     ]
+    },
+    {
+     "cells": [
+      "Working-capital drag from the Middle East, $M",
+      "about 500 cumulative",
+      "(1,127) outflow in the quarter",
+      "Q4 call; Q1 release"
+     ]
+    },
+    {
+     "cells": [
+      "Capex guide",
+      "$922M (3.9% of sales)",
+      "$301M (4.9%)",
+      "Q4 call: about 5% of sales"
+     ]
+    }
+   ],
+   "note": "Dividends in the September quarter are $0.66 × 464M shares `[Derived]`. From the [Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm), [XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001748790.json) and [Q4 call summary](https://www.webull.com/news/15392714425328640)."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Deal",
+    "~Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "2019",
+      "Bemis",
+      "about $6.8B, all stock",
+      "Expanded the Americas flexibles footprint; synergies delivered and EPS-accretive by FY2022 (prior page, from company releases)",
+      "Good"
+     ]
+    },
+    {
+     "cells": [
+      "Apr 2025",
+      "Berry Global (7.25 Amcor shares per Berry share)",
+      "about $10.4B equity plus Berry debt",
+      "Revenue +57% in FY2026, EPS +13%, shares +57% over FY2023; $285M of $650M synergies in year one",
+      "Too early"
+     ]
+    },
+    {
+     "cells": [
+      "FY2026",
+      "Six non-core divestitures (about $500M of sales), five closed in the second half",
+      "about 6x EBIT per the prior page",
+      "Cut sales about 2% and EBITDA about $21M a quarter; proceeds went to debt",
+      "Mixed"
+     ]
+    },
+    {
+     "cells": [
+      "Pending",
+      "North America Beverage ($1.5B of sales)",
+      "n/a",
+      "Process since late 2025, \"taking longer than expected\"; no buyer named",
+      "Unclear"
+     ]
+    }
+   ],
+   "note": "Bemis and Berry per the prior page's reading of company releases; the [Berry merger completion release](https://www.prnewswire.com/news-releases/amcor-completes-combination-with-berry-global-positioned-to-significantly-enhance-value-for-customers-and-shareholders-302443278.html), [10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm) (7.25 shares per Berry share), [Q4 call summary](https://www.webull.com/news/15392714425328640) and [Q1 call summary](https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/). The $10.4B equity value is carried from the prior page and not re-pulled `[link pending]`."
+  },
+  "capital": {
+   "columns": [
+    "$M",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "FY2022-26"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Net sales",
+      "12,861",
+      "14,544",
+      "14,694",
+      "13,640",
+      "15,009",
+      "23,506",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Adjusted EPS (post-split)",
+      "$3.72",
+      "$4.03",
+      "$3.67",
+      "$3.51",
+      "$3.56",
+      "$4.02",
+      "+0% from FY2022"
+     ]
+    },
+    {
+     "cells": [
+      "Operating cash flow",
+      "1,461",
+      "1,526",
+      "1,261",
+      "1,321",
+      "1,390",
+      "2,151",
+      "7,649"
+     ]
+    },
+    {
+     "cells": [
+      "SBC",
+      "58",
+      "63",
+      "54",
+      "32",
+      "74",
+      "83",
+      "306"
+     ]
+    },
+    {
+     "cells": [
+      "Capex",
+      "468",
+      "527",
+      "526",
+      "492",
+      "580",
+      "922",
+      "3,047"
+     ]
+    },
+    {
+     "cells": [
+      "Free cash flow (CFO − capex) `[Derived]`",
+      "993",
+      "999",
+      "735",
+      "829",
+      "810",
+      "1,229",
+      "4,602"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Dividends",
+      "742",
+      "732",
+      "723",
+      "722",
+      "845",
+      "1,195",
+      "4,217"
+     ]
+    },
+    {
+     "cells": [
+      "Dividends as % of FCF",
+      "75%",
+      "73%",
+      "98%",
+      "87%",
+      "104%",
+      "97%",
+      "92%"
+     ]
+    },
+    {
+     "cells": [
+      "Buybacks",
+      "351",
+      "601",
+      "432",
+      "30",
+      "0",
+      "1",
+      "1,064"
+     ]
+    },
+    {
+     "cells": [
+      "Acquisitions, net of cash",
+      "0",
+      "0",
+      "121",
+      "20",
+      "1,653",
+      "17",
+      "1,811"
+     ]
+    },
+    {
+     "cells": [
+      "Dividends + buybacks as % of owner earnings `[Derived]`",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "**123%**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Net debt",
+      "n/d",
+      "5,715",
+      "6,057",
+      "6,111",
+      "13,271",
+      "12,897",
+      "+7,182"
+     ]
+    },
+    {
+     "cells": [
+      "Diluted shares (M, post-split)",
+      "311.2",
+      "303.2",
+      "295.2",
+      "288.1",
+      "318.6",
+      "463.8",
+      "+53%"
+     ]
+    },
+    {
+     "cells": [
+      "Dividend declared per share",
+      "$2.35",
+      "$2.39",
+      "$2.44",
+      "$2.49",
+      "$2.54",
+      "$2.59",
+      "+8%"
+     ]
+    }
+   ],
+   "note": "FY2021-FY2026 from [10-K XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001748790.json) (annual values from 10-K filings; shares post the 1-for-5 reverse split of January 14, 2026, so pre-split counts are ÷5). Adjusted EPS from the prior page's reading of each year's release and the [FY2026 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm). Net debt FY2022-FY2024 from the prior page and FY2023 as total debt $6,746M less cash $689M `[Derived]`. Owner earnings = CFO − SBC − total capex (all capex treated as maintenance because organic volume is flat), cumulatively $4,296M against $5,281M returned `[Derived]`. FY2026 FCF is CFO less capex (the company's reported FCF is $1,303M). Dividend per share FY2021 from the prior page."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Short-term incentive",
+      "100% performance-based `[weights not read]`",
+      "Safety and financial metrics",
+      "Not read"
+     ]
+    },
+    {
+     "cells": [
+      "Long-term incentive",
+      "80% performance-based",
+      "Adjusted EPS growth (maximum at 15% a year on average), RoAFE of 12% or more in the final year, relative TSR at or above the 75th percentile",
+      "Not read"
+     ]
+    },
+    {
+     "cells": [
+      "**Return on invested capital**",
+      "**0% of ROIC as such**; RoAFE is the return metric",
+      "Return on average funds employed, not tied to the goodwill from the Berry deal",
+      "My ROIC build: 9.0% in FY2026"
+     ]
+    },
+    {
+     "cells": [
+      "Ownership",
+      "CEO 264,573 shares (under 1%); directors 5x cash retainer in five years",
+      "Alignment",
+      "CEO stake about $12M at $45.56"
+     ]
+    }
+   ],
+   "note": "Source: [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000025/amcr-20260929.htm), read only through the ownership table (the excerpt cut off before the Summary Compensation Table, so CEO total pay, pay mix and the STI weights are `[link pending]`). CEO share value is 264,573 × $45.56 `[Derived]`. ROIC from the five-year record."
+  },
+  "promises": {
+   "columns": [
+    "Promised",
+    "Where, when",
+    "Outcome"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "$650M of pre-tax synergies within three years of closing, plus about $280M of growth-synergy sales",
+      "Berry announcement, Nov 2023 (carried from the prior page); reaffirmed on the [Q4 FY2026 call](https://www.webull.com/news/15392714425328640)",
+      "🟢 $285M realized in year one (about 44%); growth awards $140M, rising to $170M of annual sales in the September quarter; Berry Plan net cost about $280M"
+     ]
+    },
+    {
+     "cells": [
+      "Leverage of 3.4-3.5x by June 30, 2026, falling to 2.5-3.0x long term",
+      "Q3 FY2026 call, May 6, 2026 (prior page)",
+      "🟡 3.43x at June 30 on the company's definition; 3.76x at September 30 after the working-capital build; now \"about 3x by the end of 2027\""
+     ]
+    },
+    {
+     "cells": [
+      "FY2026 free cash flow of $1.8-1.9B, cut to $1.5-1.6B in May",
+      "Q2 and Q3 FY2026 releases (prior page)",
+      "🔴 Reported FCF $1,303M, about $200M below the cut outlook per management; adjusted FCF $1,593M"
+     ]
+    }
+   ],
+   "note": "Targets and the guide history from the prior page's reading of the company's releases and calls; outcomes from the [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm), [Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm) and call summaries. Letters FY2021-25 were not read, so the earliest promise is the Berry announcement `[link pending]`."
+  },
+  "five_year": {
+   "columns": [
+    "$M",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "CY2026E"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Net sales",
+      "14,544",
+      "14,694",
+      "13,640",
+      "15,009",
+      "**23,506**",
+      "about 24,660"
+     ]
+    },
+    {
+     "cells": [
+      "Adjusted EBIT",
+      "1,701",
+      "1,608",
+      "1,560",
+      "1,723",
+      "2,813",
+      "about 2,878"
+     ]
+    },
+    {
+     "cells": [
+      "Adjusted EBIT margin",
+      "11.7%",
+      "10.9%",
+      "11.4%",
+      "11.5%",
+      "12.0%",
+      "11.7%"
+     ]
+    },
+    {
+     "cells": [
+      "Adjusted EPS (post-split)",
+      "$4.03",
+      "$3.67",
+      "$3.51",
+      "$3.56",
+      "**$4.02**",
+      "about $3.96 `[Estimate]`"
+     ]
+    },
+    {
+     "cells": [
+      "Operating cash flow",
+      "1,526",
+      "1,261",
+      "1,321",
+      "1,390",
+      "2,151",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Capex",
+      "527",
+      "526",
+      "492",
+      "580",
+      "922",
+      "about 1,235 (5% of sales)"
+     ]
+    },
+    {
+     "cells": [
+      "SBC",
+      "63",
+      "54",
+      "32",
+      "74",
+      "83",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "**Owner earnings** (CFO − SBC − capex) `[Derived]`",
+      "936",
+      "681",
+      "797",
+      "736",
+      "**1,146**",
+      "n/a"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Owner earnings per diluted share `[Derived]`",
+      "$3.09",
+      "$2.31",
+      "$2.77",
+      "$2.31",
+      "**$2.47**",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Dividends + buybacks",
+      "1,333",
+      "1,155",
+      "752",
+      "845",
+      "1,196",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Invested capital (equity + debt + op. leases − cash) `[Derived]`",
+      "10,391",
+      "10,647",
+      "10,594",
+      "26,149",
+      "25,755",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "NOPAT (adj. EBIT × (1 − 18%)) `[Derived]`",
+      "1,395",
+      "1,319",
+      "1,279",
+      "1,413",
+      "2,307",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "**ROIC** `[Derived]`",
+      "13.4%",
+      "12.4%",
+      "12.1%",
+      "5.4% (two months of Berry)",
+      "**9.0%**",
+      "n/a"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "3-year ROIIC (FY2023 to FY2026) `[Derived]`",
+      "n/a",
+      "n/a",
+      "n/a",
+      "n/a",
+      "**6.5%**",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Reinvestment rate ((capex − depreciation + acquisitions) ÷ NOPAT)",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "about 2%",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Diluted shares (M)",
+      "303.2",
+      "295.2",
+      "288.1",
+      "318.6",
+      "463.8",
+      "464.5"
+     ]
+    },
+    {
+     "cells": [
+      "Net share change",
+      "−2.6%",
+      "−2.6%",
+      "−2.4%",
+      "+10.6%",
+      "**+45.6%**",
+      "about 0%"
+     ]
+    },
+    {
+     "cells": [
+      "SBC % of sales",
+      "0.4%",
+      "0.4%",
+      "0.2%",
+      "0.5%",
+      "0.4%",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "SBC ÷ owner earnings",
+      "6.7%",
+      "7.9%",
+      "4.0%",
+      "10.1%",
+      "7.2%",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "FCF ÷ GAAP net income",
+      "1.24",
+      "0.70",
+      "1.14",
+      "1.59",
+      "1.11",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Net debt ÷ adjusted EBITDA",
+      "3.1x",
+      "2.9x",
+      "3.1x",
+      "6.1x (partial-year EBITDA)",
+      "3.5x (company: 3.43x)",
+      "3.6x guide"
+     ]
+    },
+    {
+     "cells": [
+      "Interest coverage (adj. EBIT ÷ interest expense)",
+      "10.7x",
+      "5.5x",
+      "4.5x",
+      "4.4x",
+      "**4.2x**",
+      "n/a"
+     ]
+    },
+    {
+     "cells": [
+      "Nearest maturity wall",
+      "n/d",
+      "n/d",
+      "n/d",
+      "$2.1B",
+      "**$1.7B in 12 months**; $1.7B in year two",
+      "n/a"
+     ]
+    }
+   ],
+   "note": "Revenue, operating cash flow, capex, SBC, equity, debt, leases, cash, shares and interest from [10-K XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001748790.json); adjusted EBIT and EPS from the company's releases ([FY2026](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm); earlier years from the prior page) with FY2022 net debt and EBITDA from the same. **How invested capital was built:** equity + total debt + operating-lease liabilities − cash, the financing side `[Derived]`; NOPAT uses an 18% rate (the adjusted tax rate has run about 18%). FY2025 ROIC is distorted because the balance sheet carries all of Berry and the income statement two months of it. **ROIIC is low (6.5%)**: $15.1B of capital was added for $1.0B of NOPAT, and the capital is the purchase price, not reinvestment. CY2026E is my estimate: Jan-Jun 2026 actuals plus the Q1 result and the midpoint of the $1.70-1.80 transition-period guide `[Estimate]`. Dividends and buybacks FY2022-24 from XBRL (dividends $732M, $723M, $722M; buybacks $601M, $432M, $30M)."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Market growth",
+      "about +1 pt of volume",
+      "Indefinite",
+      "Focus-category volume +3% in the September quarter; October in line",
+      "\"Early stages of unlocking the full potential\" (Konieczny, Aug 12)",
+      "Scaling"
+     ]
+    },
+    {
+     "cells": [
+      "Share gain / growth synergies",
+      "$170M of new annual-sales awards in one quarter",
+      "3 years",
+      "$140M awarded by August; new wins take 12-15 months to reach full revenue",
+      "$280M three-year goal",
+      "Scaling"
+     ]
+    },
+    {
+     "cells": [
+      "Price and mix",
+      "About 0 to (1%)",
+      "n/a",
+      "Q4 FY2026 price/mix about (1%); pass-through about +8% of sales in the September quarter",
+      "Pricing to offset inflation; \"catch up by the end of the December quarter\"",
+      "Proven (pass-through); mix is a headwind"
+     ]
+    },
+    {
+     "cells": [
+      "New geographies",
+      "China over $1B of sales, high-single-digit growth",
+      "5+ yrs",
+      "Share gain in China per Q1 call summary",
+      "Not quantified",
+      "Scaling"
+     ]
+    },
+    {
+     "cells": [
+      "M&A and portfolio",
+      "Berry closed; six divestitures; NA Beverage pending",
+      "1-2 yrs",
+      "Divestitures cut sales about 2% and EBITDA about $21M a quarter",
+      "Exit non-core; no new large M&A before leverage is about 3x",
+      "Proven"
+     ]
+    },
+    {
+     "cells": [
+      "Margin (synergies)",
+      "$285M realized of $650M",
+      "About 18 months",
+      "Berry Plan: $530M procurement, supply chain and G&A, $60M financial, $60M growth by June 2028",
+      "\"Line of sight to double-digit adjusted EPS growth\" in 2027",
+      "Proven, scaling"
+     ]
+    },
+    {
+     "cells": [
+      "Share count",
+      "None: +57% since FY2023",
+      "From about 2028",
+      "No buyback program; 200K shares bought for awards in May at $37.65",
+      "Leverage to about 3x by end of 2027 first",
+      "Option"
+     ]
+    },
+    {
+     "cells": [
+      "Deleveraging (interest)",
+      "Net interest $153M a quarter",
+      "2-3 years",
+      "Net debt up $1.1B in the September quarter; guided to 3.6x at year end",
+      "About 3x by end of 2027",
+      "Option"
+     ]
+    }
+   ],
+   "note": "Sources: [Q4 FY2026 call summary](https://www.webull.com/news/15392714425328640), [Q1 call summary](https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/), [Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm)."
+  },
+  "moat": {
+   "columns": [
+    "Item",
+    "~Read"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Moat mechanism (7 Powers)",
+      "**Scale economies** (a top-five buyer of many polymers; 400+ plants across 40+ countries; about $24B of sales against peers of $2-8B) plus **switching costs** in the specified categories (qualification of a new supplier takes 12-24 months for pharma and food-contact formats, per the prior page). Narrow: most film and container sales are repeat contracts that pass through resin and are re-bid."
+     ]
+    },
+    {
+     "cells": [
+      "Trend",
+      "**Stable, with price/mix as the watch item.** Margin ex pass-through was flat to up 20 basis points in Flexible and down 20 in Rigid in the September quarter, and Rigid margin is up from 8.8% to 11.0% in a year on Berry's mix. Against that, price/mix was about (1%) in the fourth quarter and North America unconverted film volume fell. Scale gains are being **harvested into synergies for owners, not shared**, but customers are taking part of them back in price."
+     ]
+    },
+    {
+     "cells": [
+      "Profit pool",
+      "Customers (global consumer-goods companies, no one above 10% of sales) set the price; resin and energy suppliers set the cost, and the pass-through is lagged. Amcor's margin is a conversion margin of about 12% EBIT on sales that now include a large resin component. The lag is where the margin leaks, as the transition-period guide cut shows."
+     ]
+    },
+    {
+     "cells": [
+      "Customer",
+      "Consumer-goods, pharma, food-service and pet-food producers buying a specified package on one-to-several-year contracts with raw-material pass-through. No customer above 10% in the last three years ([10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm)); retention is not disclosed, but volume has been flat-to-down for three years, so the base is stable and not growing."
+     ]
+    }
+   ],
+   "note": "Sources: [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm), [Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), [Q4 call summary](https://www.webull.com/news/15392714425328640). Switching-cost and qualification claims carried from the prior page's reading of company materials. Mechanism vocabulary from the [7 Powers](../../frameworks/powers.md) note."
+  },
+  "competitors": {
+   "columns": [
+    "Peer",
+    "~Position",
+    "~Threat to Amcor",
+    "Total return, 1 yr"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Amcor (AMCR)**",
+      "About $24B of sales; the largest flexible and rigid consumer-packaging converter",
+      "n/a",
+      "**+13.4%**"
+     ]
+    },
+    {
+     "cells": [
+      "Sonoco (SON)",
+      "Diversified consumer and industrial packaging; metal, paper and plastic",
+      "Competes in rigid and metal closures; a higher-return, less levered rival with a similar dividend",
+      "+21.2%"
+     ]
+    },
+    {
+     "cells": [
+      "Sealed Air (SEE)",
+      "Food and protective packaging (Cryovac)",
+      "Specialty food film",
+      "n/p"
+     ]
+    },
+    {
+     "cells": [
+      "Huhtamaki, Mondi, Constantia, TC Transcontinental",
+      "Regional flexible players in Europe, North America and Asia",
+      "Paper-based and mono-material formats are the long-run substitutes",
+      "n/p"
+     ]
+    },
+    {
+     "cells": [
+      "Glass, aluminum and paperboard",
+      "Substrate substitutes",
+      "Regulation (EU PPWR) and consumer preference shift the mix at the margin over 10-15 years",
+      "n/a"
+     ]
+    }
+   ],
+   "note": "One-year returns are weekly total returns from Nov 28, 2025 to Nov 27, 2026 (prices.py). Peer positions from the prior page's reading of the [ResearchAndMarkets flexible packaging report](https://www.businesswire.com/news/home/20251105222379/en/Flexible-Packaging-Market-Research-Report-2025-2030-A-Highly-Fragmented-Market-Featuring-Amcor-Berry-Global-Mondi-Sealed-Air-Mondi-TC-Sonoco-Huhtamaki-Ahlstrom-Smurfit-Westrock-AptarGroup---ResearchAndMarkets.com); no peer 10-K or call was read this window, so the Trend call is not checked against scuttlebutt `[link pending]`. Sealed Air returned no price series from Yahoo; not pulled for the others."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "⚠️ **The dividend is funded partly by debt**: $4.2B of dividends and $1.1B of buybacks against $4.3B of owner earnings since FY2022; capex rising to 5% of sales",
+      "High",
+      "Med",
+      "No: the 5.8% yield is read as safe",
+      "The board declares less than $0.66 or freezes it (test 3)"
+     ]
+    },
+    {
+     "cells": [
+      "⚠️ **Leverage 3.76x against a 3.9x bank covenant** with $3.4B of notes due by FY2029; the 1.125% euro notes due 2027 refinance at much higher coupons",
+      "High",
+      "Low-Med",
+      "Partly (stock fell to $36.69 in May)",
+      "Leverage above 3.6x at December 31 (test 2)"
+     ]
+    },
+    {
+     "cells": [
+      "⚠️ **Energy and distribution cost lag** `[NEW in the transition quarter]`: gross inflation over $100M in the December quarter, about half offset; transition-period EPS guide cut $0.10",
+      "Med",
+      "High",
+      "Partly",
+      "Adjusted EPS below $1.70 for the transition period or no double-digit 2027 growth (test 1)"
+     ]
+    },
+    {
+     "cells": [
+      "⚠️ **Middle East working-capital build**: about $500M in inventory and receivables",
+      "Med",
+      "Med",
+      "Partly",
+      "Recovery does not begin in the first half of 2027"
+     ]
+    },
+    {
+     "cells": [
+      "Berry synergies handed back through price/mix of about (1%)",
+      "High",
+      "Med",
+      "Partly",
+      "Price/mix stays negative while synergy delivery runs on plan: the customer is taking the savings"
+     ]
+    },
+    {
+     "cells": [
+      "North America Beverage not sold, or sold cheaply",
+      "Med",
+      "Med",
+      "Not priced",
+      "No sale by the end of 2027 and volume keeps falling"
+     ]
+    },
+    {
+     "cells": [
+      "$12.1B of goodwill ($6.1B Rigid) against a $21B market cap",
+      "Med",
+      "Low",
+      "No",
+      "Rigid margin falls below 10% for two quarters, which would put the April 1 test in play"
+     ]
+    },
+    {
+     "cells": [
+      "EU PPWR (recycled content, PFAS limits from August 2026)",
+      "Med",
+      "Med",
+      "Partly",
+      "Compliance capex pushes capex above 5% of sales"
+     ]
+    }
+   ],
+   "note": "Risk factors from the [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm) Item 1A (listed Middle East conflict, AI, ESG regulation and tariff risks; I did not diff against FY2025, so only the transition-quarter items are tagged NEW), the [Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000031/amcr-20260930.htm) and the [Q1 call summary](https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/), filtered for decision materiality. Covenant and goodwill from the 10-K; dividend arithmetic from the capital-allocation table."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "📅 Dec 16, 2026",
+      "$0.66 dividend paid (record Nov 25)",
+      "First payment at the new rate; the board's next declaration is the test-3 evidence"
+     ]
+    },
+    {
+     "cells": [
+      "📅 Dec 31, 2026",
+      "End of the six-month transition period",
+      "Leverage guided to about 3.6x; adjusted FCF about +$800M in the December quarter"
+     ]
+    },
+    {
+     "cells": [
+      "📅 February 2027 (date not announced)",
+      "Transition-period results and calendar 2027 outlook",
+      "Tests 1 and 2: adjusted EPS at or above $1.70 and a double-digit 2027 guide"
+     ]
+    },
+    {
+     "cells": [
+      "📅 2027",
+      "North America Beverage sale or JV",
+      "About $0.9-1.6B of debt reduction; the old page's 4.5x EBIT line"
+     ]
+    },
+    {
+     "cells": [
+      "📅 Mid-2027",
+      "First calendar-year half under the new reporting",
+      "Net debt at or below $13.0B; working-capital recovery of more than $500M"
+     ]
+    },
+    {
+     "cells": [
+      "📅 End of 2027",
+      "Leverage about 3.0x; most of the $650M synergies realized",
+      "Buybacks can restart after this"
+     ]
+    }
+   ],
+   "note": "Sources: [Q1 release](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), [Q1 call summary](https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/), [Q4 call summary](https://www.webull.com/news/15392714425328640). The February 2027 date is not announced; Amcor reported the December 2025 quarter on February 4, 2026."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Price path",
+      "$39.93 (May 8) → closing low $36.69 (May 15) → $47.40 (Aug 11) → $48.50 (Nov 4) → $45.84 (Nov 5, -5.5% after the guide cut) → $42.35 (Nov 20) → **$45.56** (Nov 27). 52-week range $36.25-$50.94 (intraday)."
+     ]
+    },
+    {
+     "cells": [
+      "Analysts",
+      "13 analysts, consensus Buy, mean target **$49.07** `[Analyst consensus]` ([StockAnalysis](https://stockanalysis.com/stocks/amcr/statistics/)). Recent actions I could verify only through a search summary: Wells Fargo Hold $43 (Jul 15), BMO initiated at Hold (July), Morgan Stanley Hold $42 (May 14); no actions in November found."
+     ]
+    },
+    {
+     "cells": [
+      "Short interest",
+      "23.03M shares, 5.0% of float, down from 23.49M the month before ([StockAnalysis](https://stockanalysis.com/stocks/amcr/statistics/), date not given). Down from 7.85% in April `[prior page]`."
+     ]
+    },
+    {
+     "cells": [
+      "Insiders",
+      "No open-market purchase or sale found. The Form 4s read were vesting and tax withholding: CFO Scherger on Nov 10 (12,615 shares withheld at $45.14), COO Galvez on Nov 22 (2,147 withheld at $42.46). Three other filings were not opened. Consensus and insiders do not set the verb."
+     ]
+    },
+    {
+     "cells": [
+      "Valuation",
+      "11.5× my CY2026E adjusted EPS of $3.96; StockAnalysis forward P/E 11.3, EV/EBITDA 10.4, yield 5.8% (annualized $2.64)."
+     ]
+    }
+   ],
+   "note": "[Yahoo Finance](https://finance.yahoo.com/quote/AMCR/) (prices, 52-week range) and [StockAnalysis](https://stockanalysis.com/stocks/amcr/statistics/) (consensus, short interest, multiples); Form 4s from [EDGAR](https://www.sec.gov/Archives/edgar/data/1748790/000154687726000010/xslF345X06/form4-11122026_091120.xml); analyst actions from Investing.com via a search summary `[link pending]`."
+  }
+ },
+ "scenarios": {
+  "note": "Exit multiples apply to CY2031 adjusted EPS (SBC is expensed in it, so EPS is close to owner earnings; it excludes amortization of acquired intangibles, which is non-cash). Base year is calendar 2026: revenue about $24.7B (Jan-Jun 2026 actuals of $12.3B plus the September quarter of $6.1B and an estimated $6.2B for the December quarter), adjusted EBIT about $2.88B (11.7%), tax 18%, 464.5M diluted shares, and adjusted EPS of about $3.96, within 1% of the $3.94 the guide midpoint implies `[Derived]`. The corporate cost line in the model includes corporate costs of 0.6% of sales plus net interest (about $0.61B in the base year), so its percentage of sales falls as interest falls. Priced-in is solved along Bear→Base and Hurdle along Base→Bull at 11.5×. The Bear carries the dividend at today's rate in the return math; a reset would lower the yield leg further. Built with Claude."
+ },
+ "model_build": {
+  "note": "CY2026E is estimated from actuals and the transition-period guide `[Management guidance]` midpoint; later years are the author's Base `[Estimate]`. The corporate line includes net interest."
+ },
+ "return_math": {
+  "compounding": "Base per-share earnings growth [[Base.cagr]] + [[yield]] dividend = **[[compounding]]**. The Base multiple (11.5×) equals the stock's multiple on CY2026E EPS, so re-rating adds nothing and none of the return depends on it.",
+  "price_implied": "At 10%, spot needs CY2031 EPS of [[Priced-in.eps]] at 11.5× ([[Priced-in.cagr]] a year), more than my Bear and less than my Base. Perpetual cross-check: about $1.6B of adjusted free cash flow plus $0.55B of after-tax interest is $2.15B of unlevered cash on a $35.9B EV, a 6.0% yield, which at 10% prices about 4% growth forever `[Derived]`.",
+  "epv": "$33 a share: FY2026 adjusted free cash flow of $1,593M less SBC of $83M, about $1.5B, capitalized at 10% with no growth, on 464M shares `[Derived]`. About 29% of the price pays for growth, which is the synergies and deleveraging. The Bear ([[Bear.value]]) sits at the floor because it assumes the synergies are given back to customers and interest.",
+  "base_rate": "The Bull needs about 3.5% nominal revenue growth (about 1.5% real) from a base in the $12-25B bucket, where 36% of companies have achieved 5% real and the median is 2.9% ([compounding.md](../../../frameworks/compounding.md)): Plausible on revenue, and the Bull's 12% EPS growth comes from margin, interest and buybacks, not sales. The Base's 2.5% nominal is below the median.",
+  "terminal_growth": "Implied perpetual growth at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]; all below the 4.5% Treasury, and the Bear's negative figure fits its story.",
+  "year_ten": "At year ten Amcor is a 2% to 3% grower in nominal sales, so the return is the yield, the synergies and the interest saved, not growth. The 11.5× terminal multiple is the multiple the stock trades on today, so it is not doing the work.",
+  "rr_note": ". The Bear is a 28% fall to a 9.5× multiple on lower EPS, not a ruin path; the Bull's 13× is still below the pre-Berry multiple.",
+  "note": "Computed rows come from model.json."
+ },
+ "sources": [
+  {
+   "label": "Q1 transition-quarter 8-K and earnings release (Nov 4, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm"
+  },
+  {
+   "label": "Q1 transition-quarter Form 10-Q (Nov 5, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000031/amcr-20260930.htm"
+  },
+  {
+   "label": "Q4 FY2026 8-K earnings release (Aug 12, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm"
+  },
+  {
+   "label": "FY2026 Form 10-K (Aug 14, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A, Sep 29, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000025/amcr-20260929.htm"
+  },
+  {
+   "label": "Q4 FY2026 call transcript (Webull/Motley Fool, Aug 12, 2026), summary",
+   "url": "https://www.webull.com/news/15392714425328640"
+  },
+  {
+   "label": "Q1 transition-quarter call highlights (MarketBeat, Nov 5, 2026), summary",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-amcor-q1-earnings-call-highlights-2026-11-05/"
+  },
+  {
+   "label": "Q1 call highlights (Nasdaq)",
+   "url": "https://www.nasdaq.com/articles/amcor-q1-earnings-call-highlights"
+  },
+  {
+   "label": "Q3 FY2026 earnings call transcript (Motley Fool, May 6, 2026)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/amcor-amcr-q3-2026-earnings-transcript/"
+  },
+  {
+   "label": "Berry merger completion release (Apr 30, 2025)",
+   "url": "https://www.prnewswire.com/news-releases/amcor-completes-combination-with-berry-global-positioned-to-significantly-enhance-value-for-customers-and-shareholders-302443278.html"
+  },
+  {
+   "label": "FY2025 Q4 earnings release",
+   "url": "https://www.prnewswire.com/news-releases/amcor-reports-fiscal-2025-q4-results-expects-strong-earnings-growth-in-fiscal-2026-302529997.html"
+  },
+  {
+   "label": "FY2024 earnings release",
+   "url": "https://www.prnewswire.com/news-releases/amcor-reports-fiscal-2024-results-and-provides-outlook-for-fiscal-2025-302223329.html"
+  },
+  {
+   "label": "SEC XBRL company facts, Amcor plc",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001748790.json"
+  },
+  {
+   "label": "Form 4: Scherger (Nov 10, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000154687726000010/xslF345X06/form4-11122026_091120.xml"
+  },
+  {
+   "label": "Form 4: Galvez (Nov 22, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000169467226000008/xslF345X06/form4-11242026_091122.xml"
+  },
+  {
+   "label": "Yahoo Finance: AMCR",
+   "url": "https://finance.yahoo.com/quote/AMCR/"
+  },
+  {
+   "label": "StockAnalysis: AMCR statistics",
+   "url": "https://stockanalysis.com/stocks/amcr/statistics/"
+  },
+  {
+   "label": "Flexible packaging market report (ResearchAndMarkets, Nov 2025)",
+   "url": "https://www.businesswire.com/news/home/20251105222379/en/Flexible-Packaging-Market-Research-Report-2025-2030-A-Highly-Fragmented-Market-Featuring-Amcor-Berry-Global-Mondi-Sealed-Air-Mondi-TC-Sonoco-Huhtamaki-Ahlstrom-Smurfit-Westrock-AptarGroup---ResearchAndMarkets.com"
+  }
+ ]
+}

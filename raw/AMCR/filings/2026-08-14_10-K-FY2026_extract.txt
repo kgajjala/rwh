@@ -1,0 +1,9 @@
+EXTRACT (WebFetch of https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm, three 100K windows; summaries).
+
+462,345,690 ordinary shares at 8/12/2026. No customer above 10% of net sales in the last three fiscal years. About 75,000 employees. R&D about $170M.
+Debt: total $14,012M (current 15, short-term 135, long-term 13,862); cash 1,115; net debt 12,897. Revolver $3.75B limit, $1.29B drawn, $2.46B undrawn; about 15% of debt variable. Covenant: leverage ratio no more than 3.9x (4.25x for twelve months after an acquisition over $375M); secured debt capped at 15.0% of tangible assets.
+Goodwill $12,075M ($6,056M Rigid); annual test April 1; no headroom figure read. Net periodic pension cost $31M.
+Berry Plan: about $530M pre-tax procurement, supply chain and G&A synergies, $60M financial, $60M growth by June 30, 2028; net cash cost about $280M. FY26 charges: $104M employee-related, $26M other restructuring, $45M restructuring-related, $19M fixed-asset, plus $51M integration.
+Repurchases: 200K shares in May 2026 at $37.65 to satisfy share-based vesting; no public program; treasury purchases $29M in the year. Dividends paid $1,195M.
+MD&A: the Middle East conflict (began February 2026) "has had an unprecedented impact on the cost of certain raw materials." Flexible volumes about -1%, Rigid about -3% for FY26; pass-through added $240M to Flexible sales.
+Fiscal year-end change to Dec 31 effective July 1, 2026; six-month transition report.

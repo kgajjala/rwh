@@ -4,6 +4,35 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-29] — v7 Migration (Q4 FY2026, September-quarter guide cut)
+
+**Trigger**: Material events since the 2026-05-10 baseline: [Q4 FY2026 release (Aug 12)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm), [FY2026 10-K (Aug 14)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm), [September-quarter release and guide cut (Nov 4)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), [10-Q (Nov 5)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000031/amcr-20260930.htm), [DEF 14A (Sep 29)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000025/amcr-20260929.htm). Page rebuilt as a v7 deep dive.
+**Sources**: raw/AMCR/ (extracts and SOURCES.md gap log); XBRL company facts; Yahoo and StockAnalysis for price and consensus.
+
+### Scorecard
+- FY2026 synergies at least $220M — ✅ Pass — $285M realized per the Q4 call (release: about $240M of EBIT benefit)
+- FY2028 synergy run-rate not cut below $500M — ✅ Pass — $650M reaffirmed
+- No dividend cut — ✅ Pass — raised to $0.66 a quarter
+- Leverage below 3.5x by June 2026 — ✅ Pass — 3.43x at June 30 (3.76x at September 30)
+- North America Beverage sold at 4.5x EBIT or better — 🟡 Pending — no sale, talks "taking longer than expected"
+- Volume not negative for 4+ quarters — ✅ Pass — Q4 +0.5%, September quarter +1%
+
+### Changed
+- Price $39.93 → $45.56 (+14%); 52-week range $36.25–$50.94; yield 6.5% → 5.8% ($2.64 annualized)
+- Valuation rebuilt on a calendar-2026 base and a CY2031 terminal year: Bull $91 (20%) / Base $61 (50%) / Bear $33 (30%); the old page's Bull/Base/Bear were $85/$58/$28 at 25/50/25
+- Bear odds 25% → 30% on leverage 3.76x against a 3.9x covenant, capex stepping up to about 5% of sales, and dividends of $5.3B against $4.3B of owner earnings over five years
+- Transition-period (Jul-Dec 2026) adjusted EPS guide cut to $1.70–$1.80 from $1.80–$1.90; calendar 2027 double-digit EPS growth reaffirmed
+- Outsider grade: Steward (not Outsider), unchanged
+
+### Status
+- **Thesis**: Unchanged (synergies stronger, cash weaker)
+- **PW EV**: $57 → $58 · **PW return/yr**: n/a (old page used price-only R/R) → 10.9% (hurdle 13%) · **R/R**: 3.6:1 (was about 3.8:1 price-only) · **BAIT**: Double (B+A) → Single (A), Moderate
+- **Verbs**: non-holder Initiate → Watch (entry ≤$41) · holder Hold → Hold. The change is driven by price (a zone crossed), with one new fact: capex at about 5% of sales.
+
+**Next trigger**: Transition-period results and calendar 2027 outlook, February 2027 (date not announced).
+
+---
+
 ## [2026-05-10] — v2 Initial Ingest
 
 **Trigger**: First-run Workflow A ingest. Live data as of 2026-05-08/09; Q3 FY2026 earnings (May 6, 2026) is the most recent earnings event.

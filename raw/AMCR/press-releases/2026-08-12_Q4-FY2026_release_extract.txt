@@ -1,0 +1,9 @@
+EXTRACT (WebFetch summary of 8-K Ex-99.1, https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm). Not verbatim.
+
+Q4 FY26 / FY26 ($M, PY Q4 / FY25): net sales 6,398 / 23,506 (5,082 / 15,009). GAAP NI 389 / 1,106; GAAP EPS 0.83 / 2.38. Adj EBITDA 1,045 / 3,673. Adj EBIT 836 / 2,813 (611 / 1,723). Adj NI 570 / 1,863. Adj EPS 1.23 / 4.02 (1.00 / 3.56). FCF 1,396 / 1,303; adjusted FCF FY26 1,593 (about 290 of Berry transaction and integration costs).
+Segments adj EBIT FY26: Flexible 1,789 (13.9%), Rigid 1,176 (11.0%), Other (152). Q4: Flexible 533 (15.1%), Rigid 352 (12.3%), Other (48). Segment sales FY26: Flexible 12,829, Rigid 10,677. Q4: 3,525 and 2,873.
+Volumes: FY26 total (2%); Q4 +0.5% vs combined legacy; price/mix about (1%) in Q4. Net sales Q4 +26%: acquired net of divestitures +19%, pass-through +6%, FX +2%.
+Synergies: about 100 in Q4, about 240 FY26 in the release (call: 115 and 285 realized). Net debt 12,897 at 6/30/26 (13,271 a year earlier).
+Outlook: transition period (Jul 1 to Dec 31, 2026) adj EPS 1.80-1.90; leverage 3.5-3.6x at 12/31/26 (net debt over LTM adj EBITDA plus SBC). No calendar 2027 guide in the release.
+Dividend 65.0 cents quarterly; ex 9/4, paid 9/24/26. No new buyback program.
+CEO quote: "We delivered strong operating performance in the fourth quarter despite a challenging macro environment."

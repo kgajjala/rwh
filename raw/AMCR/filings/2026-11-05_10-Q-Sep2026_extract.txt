@@ -1,0 +1,4 @@
+EXTRACT (WebFetch of https://www.sec.gov/Archives/edgar/data/1748790/000174879026000031/amcr-20260930.htm; summary).
+
+Cash 832 (1,115 at 6/30). Total debt about 14.84B (79 current, 174 short-term, 14,590 long-term); net debt about 14.01B (company-reported 14,011). Senior unsecured bonds carrying 12,171, fair value 11,846. Commercial paper net borrowing 1,143 in the quarter; $300M 3.100% notes redeemed Sept 15, 2026. 462,345,690 shares at 11/3/2026.
+Assets held for sale $34M (North America Beverage not mentioned). Restructuring, transaction and integration $62M in the quarter; liability $118M; remaining transition-period cash about $35-45M; Berry Plan net cost about $280M through June 30, 2028.

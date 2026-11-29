@@ -1,0 +1,4 @@
+EXTRACT (WebFetch of https://www.sec.gov/Archives/edgar/data/1748790/000174879026000025/amcr-20260929.htm; excerpt cut off in the ownership table).
+
+Meeting Nov 11, 2026: ten director nominees (nine independent); PwC for the period ending 12/31/2026; say-on-pay; renewal of the buyback authorization for ordinary shares and CDIs; approval of the 2026 Omnibus Management Share Plan. Chair Graeme Liebelt not standing; Mr. Long elected Chairman after the meeting; Stephen Sterrett Deputy Chairman.
+STI: "100% performance-based, determined by safety and financial metrics" (weights not read). LTI: "80% performance-based"; maximum vesting needs adjusted EPS growth of 15% a year on average, RoAFE of 12% or more in the final year, and relative TSR at or above the 75th percentile. No ROIC metric (RoAFE is the return metric). CEO owns 264,572.6 shares (under 1%). Directors: 5x cash retainer within five years.

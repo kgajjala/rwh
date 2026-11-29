@@ -1,0 +1,7 @@
+EXTRACT (WebFetch summary of 8-K Ex-99.1, https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm). Not verbatim.
+
+Quarter ended 9/30/2026 vs prior year: net sales 6,129 vs 5,745 (+7%, +6% cc; divestitures -2%, pass-through +8%, volume +1%, price/mix about 0, FX +1%). Flexible 3,359 (adj EBIT 414, 12.3%; 13.6% ex pass-through dilution); Rigid 2,770 (303, 10.9%); Other (28). Adj EBITDA 883 vs 909; adj EBIT 689 vs 687; adj NI 440 vs 448; adj EPS 0.95 vs 0.97; GAAP EPS 0.52 vs 0.57. Diluted shares 464.6M. Net interest 153. Adj tax rate 18%.
+Adjusted FCF (789) vs (228); reported (820) after 31 of integration; working capital outflow (1,127) (resin volatility tied to the Middle East conflict); capex 301.
+Net debt 14,011 (12,897 at 6/30). Berry synergy about 50 in the quarter; on track for the $650M three-year target.
+Outlook: transition-period adj EPS 1.70-1.80 (from 1.80-1.90), timing of energy and distribution cost pass-through; leverage about 3.6x at 12/31/26; "we do not expect these higher costs to impact 2027 results."
+Dividend raised to 66.0 cents; record 11/25, paid 12/16/26. Treasury purchases for share plans $36M; no buyback program.

@@ -4,6 +4,33 @@
 
 ---
 
+## [2026-11-29] — Q2 and Q3 2026 earnings, v7 migration
+
+**Trigger**: Q2 2026 (Aug 5) and Q3 2026 (Nov 4) beat-and-raise prints, with the stock up 112% since the May 10 page. Material event on a pre-v7 page, so the update was done as a full v7 deep dive with these events as its first update note ([update note](report/updates/2026-11-29.md)).
+**Sources**: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm), [Q2 2026 release](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000047/exhibit991pressreleaseofsh.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm), [DEF 14A](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm), Form 4s, AGM and waiver 8-Ks; extracts and gap log in `raw/SN/` (SOURCES.md).
+
+### Scorecard
+- Q2 adjusted gross margin recovers above Q1's 49.2% — 🔴 Fail — 48.7% in Q2; Q3's 55.9% was refund-lifted, about −100 bps without it
+- No two consecutive quarters below 8% growth; adjusted EBITDA margin ≥15% — ✅ Pass — +22.2% and +21.2%; 15.0% and 23.3%
+- No controlling-holder secondary above $1B below $110 — ✅ Pass — private sale by Chairman Wang on Jul 10 near $150, size undisclosed
+
+### Changed
+- Page migrated from v3 (v2.14 layout) to v7; one-segment company modelled by four categories; valued on owner earnings because adjusted EPS excludes SBC; legacy sections replaced by the deep dive.
+- Price $111.67 → $236.98 (Nov 27 close; 52-week $94.94–$237.69, 0.3% below the high). Multiple on FY2026 adjusted EPS about 18.5× → 35×.
+- FY2026 guide: sales +11.5–12.5% → +18–19%; adjusted EPS $6.00–6.10 → $6.65–6.75.
+- Scenarios (5-year, FY2031): Bull $210 → $287, Base $145 → $188, Bear $75 → $67 (probabilities 30/50/20 → 25/50/25); margin carried at 15.5% in the Base because Q3's gross margin was refund-lifted.
+- Moat trend Narrow, widening → Narrow, stable (ex-refund gross margin −100 bps). BAIT Triple → Double (B+A). Outsider grade unchanged (Outsider-leaning; buyback was countercyclical).
+- New flags: material weaknesses in internal control (FY2025 10-K), receivables at 95 days, nine-month OCF $107M vs net income $590M, SBC 2.3% of sales, CEO sale of 113,156 shares at ~$221 on Nov 6.
+
+### Status
+- **Thesis**: Weakened on valuation, strengthened on growth; business quality unchanged to better, margin of safety gone
+- **PW EV**: $150 → $182 · **PW return/yr**: +6.0% → −5.1% (hurdle 13%) · **R/R**: 2.7 → 0.3 · **BAIT**: Triple → Double
+- **Verbs**: non-holder Watch (entry ≤$99) · holder Trim. Change driven by price (zone crossed) and by new evidence on margin and cash conversion.
+
+**Next trigger**: Q4 FY2026 release and FY2027 guide (Feb 2027, date TBA); FY2026 10-K (Mar 2027).
+
+---
+
 ## [2026-05-10] — Earnings Q1 2026 + v2.14 Schema Migration
 
 **Trigger**: Q1 2026 earnings reported May 6, 2026 (beat + raise). Lazy migration from v2.9 → v2.14 per user request.

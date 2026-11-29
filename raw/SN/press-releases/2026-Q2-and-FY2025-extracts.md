@@ -1,0 +1,7 @@
+# Q2 2026 (Aug 5 2026): labelled extract
+Net sales $1,765.5M (+22.2%); Cleaning $522.0M +4.1%; C&B $499.0M +36.5%; Food Prep $458.6M +13.3%; Beauty & HE $285.8M +65.3%; Domestic $1,141.9M +15.5%; International $623.6M +36.6%. GAAP GM 48.7%; adj GM 48.7% (-70 bps). Adj op income $231.5M (13.1%); adj EBITDA $264.9M (15.0%); adj EPS $1.26 (+29.9%); GAAP EPS $0.92.
+Guide raised: sales +16-17% (from 11.5-12.5%); adj EPS $6.45-6.55 (from 6.00-6.10); adj EBITDA $1,357-1,369M. ~$0.15 of EPS raise and ~$30M of EBITDA raise = expected net tariff refund. Buybacks Q2 815,233 sh $99.7M (avg $122.29). Cash $779.8M; debt $718.9M; inventory $1,143.6M.
+# FY2025 / Q4 2025 (Feb 11 2026)
+FY2025 net sales $6,399.2M (+15.7%); adj GM 49.4%; GAAP op income $920.3M; adj op income $1,022.9M (16.0%); adj EBITDA $1,135.5M (17.7%); adj EPS $5.28 (+20.8%); GAAP EPS $4.94. Categories FY25: Cleaning $2,205.8M; C&B $1,816.3M; Food Prep $1,550.7M; Beauty & HE $826.3M. Domestic $4,306.6M; International $2,092.6M. OCF $634.1M. $750M buyback authorized (Feb 11 2026). Initial FY2026 guide: sales +10-11%, adj EPS $5.90-6.00, adj EBITDA $1,270-1,280M.
+# FY2024 release comps (FY2023)
+FY2023 net sales $4,253.7M; adj EBITDA $719.7M; adj EPS $3.22; adj GM 46.9%. Categories FY23: Cleaning $1,819.5M; C&B $1,441.6M; Food Prep $653.6M; Beauty & HE $339.0M; Domestic $3,018.0M; International $1,235.7M. FY2024 adj EPS $4.37; adj EBITDA $951.1M.

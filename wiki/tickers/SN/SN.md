@@ -1,550 +1,457 @@
 # SN — SharkNinja, Inc.
 
-**Schema**: v3.0
-**Last Updated**: 2026-05-10
-**Status**: Active
-**Live Price**: **$111.67** (May 9, 2026 close) — [Yahoo Finance](https://finance.yahoo.com/quote/SN)
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $236.98 verified Nov 27, 2026 close (half-day session) ([Yahoo](https://finance.yahoo.com/quote/SN/)) · 52-wk $94.94–$237.69 · 100th %ile · −0.3% from high
+> **Type** Consumer-products platform (Shark and Ninja brands), outsourced manufacturing, sold through retail, marketplaces and direct · **Stage** Scaling · **Cyclical** No · **Competence** Core
+
+## Verdict
+
+**An excellent growth business priced as if nothing can go wrong: at 35 times this year's adjusted EPS the probability-weighted case pays -5.1% a year against the 13% hurdle, and the price sits at 0.3% below its 52-week high.**
+
+🟡 **Non-holder: Watch (entry ≤$99)** · 🔴 **Holder: Trim**
+
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY26E adjusted P/E | Yield | BAIT | Moat | Next |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **$182** | **-5.1% (<13%)** | 10.1% | 0.3:1 | ≤$99 | $182–$287 | ≥$287 | ≈35× | 0.0% | Double (B+A) | Narrow, stable | 📅 Feb 2027 (Q4, date TBA) |
+
+**Breaks if**: Q4 adjusted gross margin falls by more than the ~100 bps guided once refunds are gone, or domestic growth drops below 10% against the toughest holiday compare, which would show the 21% quarters were refund- and reinvestment-aided.
+
+## The Call
+
+Since I last looked on May 10 the business has delivered: sales growth went from 15.6% to 22.2% and 21.2%, the FY2026 adjusted EPS guide rose from $6.05 (midpoint) to $6.70, international is growing 25–37% and the buyback bought most of its shares near $122. The stock went from $112 to $237, so the multiple went from about 18× to about 35×. At $237 even a Bear weight of 0% does not earn an ordinary 9% a year; the price needs FY2031 adjusted EPS of about $19.31, roughly 25.8% a year, against my Base of $10.39 and Bull of $14.82. What the market has right: sales momentum, category expansion and a company that raises guidance every quarter. What it may have wrong: Q3's 55.9% gross margin was lifted by about $134M of tariff refunds, management guided Q4 adjusted gross margin down about 100 bps and Q4 adjusted EBITDA up only about 9%, nine-month operating cash flow was $107M against $590M of net income, and SBC has roughly tripled as a share of sales. The PW case is worth $182 and returns -5.1% a year with R/R of 0.3:1; it clears 13% only at about $99. This is a Watch for a non-holder and a Trim for a holder: the verb changed on price (the stock doubled), while the evidence on growth strengthened and the evidence on margin and cash weakened, as the update note explains.
+
+## What I'd Have To Be Wrong About
+
+1. **That the margin holds once the refund is gone.** Test: in the Q4 FY2026 release (Feb 2027), adjusted gross margin down no more than about 100 bps year over year and an FY2027 guide that grows adjusted EBITDA dollars faster than net sales. **If Fail →** move 10 points from Bull to Bear (PW EV $160, -7.5%/yr) → stays **Watch**, entry $87.
+2. **That domestic growth stays in double digits through the hardest compare.** Test: in the Q4 FY2026 release (Feb 2027), domestic net sales growth ≥10% against the social-commerce comparison, an FY2027 net sales guide of at least +10%, and Q1 FY2027 (May 2027) domestic growth ≥8%. **If Fail →** Base FY2031 owner earnings per share cut to ≈$6.80, growth near 7% (PW EV $170, -6.4%/yr) → stays **Watch**, entry $92.
+3. **That earnings turn into cash and the books are clean.** Test: in the FY2026 10-K (March 2027), operating cash flow ≥$600M including the October refund receipt, year-end inventory growth no faster than net sales growth, and the unremediated material weaknesses in revenue and receivables, and inventory and cost of sales, reported as remediated. **If Fail →** move 10 points from Base to Bear (PW EV $170, -6.4%/yr) → stays **Watch**, entry $92; the Outsider grade is reviewed.
+
+## Latest update: 2026-11-29 · Two beat-and-raise quarters, a doubled stock and a halved margin of safety
+
+- Adjusted gross margin recovers above Q1's 49.2% in Q2 — 🔴 Fail — Q2 adjusted gross margin 48.7% (−70 bps); Q3's 55.9% was refund-lifted, about −100 bps without it
+- No two consecutive quarters below 8% growth, EBITDA margin ≥15% — ✅ Pass — Sales +22.2% and +21.2%; adjusted EBITDA margin 15.0% and 23.3%
+- No controlling-holder secondary above $1B at a price under $110 — ✅ Pass — Chairman Wang sold part of his stake privately on Jul 10 (size undisclosed) with the stock near $150; no registered offering
+
+This note covers everything since the May 10 page: the Q2 print on August 5, the annual meeting on June 18, the chairman's July stock sale, the Q3 print on November 4 and a stock that went from $111.67 to $236.98. The page itself has been rebuilt as a full deep dive, so this note only says what changed and what it did to the verdict.
+
+**The numbers against expectations.** Sales growth was 22.2% in Q2 and 21.2% in Q3 (15.6% in Q1), and the FY2026 guide went from +11.5–12.5% and $6.00–6.10 adjusted EPS in May to +18–19% and $6.65–6.75. International grew 36.6% and 25.2%. Q3 adjusted EPS was $2.34, up 56%, but about $0.74 of it was refunds of tariffs paid in 2026 under the IEEPA duties ([Q3 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm)). Without them nine-month adjusted EPS grew about 18%, in line with sales. Q4 is guided to adjusted EBITDA up about 9% and adjusted gross margin down about 100 basis points, so profit growth drops to the low single digits before management's promised leverage in 2027.
+
+**What I did not like.** Nine-month operating cash flow was $107 million against $590 million of net income; inventory is up 42.5% since December; SBC is 2.3% of sales against 0.7% in FY2025; the FY2025 10-K reports unremediated material weaknesses in revenue, receivables, inventory and cost of sales. The CEO sold 113,156 shares at about $221 on November 6, two days after earnings ([Form 4](https://www.sec.gov/Archives/edgar/data/1957132/000090883426000509/xslF345X06/form4.xml)), and the chairman sold part of his stake privately on July 10 under a one-time blackout waiver ([8-K](https://www.sec.gov/Archives/edgar/data/1957132/000110465926082783/tm2620293d1_8k.htm)).
+
+**What I did like.** The buyback was countercyclical: $99.7 million at $122 in Q2, $50.0 million at $171 in Q3. Management disclosed the refund by year and excluded the 2025 part from adjusted results. The annual meeting passed say-on-pay by 115.5 million to 9.2 million votes.
+
+**The scorecard.** The May page's three standing tests resolve as follows: adjusted gross margin recovery after Q1 failed (48.7% in Q2; Q3's 55.9% was refund-lifted and about −100 bps without it); the growth and EBITDA-margin floor passed with a wide margin; and no registered secondary by the controlling holder passed. I have replaced them with three new tests on the margin without refunds, domestic growth and cash conversion.
+
+**Verdict and bias check.** The non-holder verb moves from Initiate to Watch and the holder verb from Hold to Trim; PW EV is about $182 against $150 in May, but the price is $237. Incentive: none of the inputs behind the change come from someone paid to hold the view, though sell-side targets at $250 moved the other way. Consistency: with no previous page I would write Watch at this price. Social proof: analyst targets clustered around the price, and I ignored them. Deprival: the May Initiate was right and is up 112%; I am not trying to recoup anything. Availability: the Q3 refund was the loudest number, so I checked it against the nine-month record and the cash flow. This change was driven by **price** (the zone crossed from below the entry to above the PW EV), and by new **evidence** that weakened the margin and cash conversion, while the evidence on growth strengthened. The Priced-in case needs $19.31 of FY2031 adjusted EPS, 25.8% a year of owner-earnings growth, which is more than my Bull of $14.82.
+
+**Positioning.** Fifteen analysts, 13 Strong Buy and 2 Buy, mean target $249.58; short interest 8.6% of float, down 14% month over month; consensus FY2027 adjusted EPS is $7.90. None of this moves a verb.
+
+**Appearances.** The IR events calendar was not read and no CEO or CFO appearance transcripts beyond the earnings calls were found for this window; I cannot say none occurred. No standalone shareholder letter exists.
 
 ---
 
-## Summary
+## Deep Dive: SharkNinja: A Better Business, a Much Higher Price
 
-**Thesis**: SharkNinja is a serial-innovation consumer-products platform compounding revenue at double digits with 17%+ adj EBITDA margins — Q1 2026 delivered +15.6% sales growth and a guidance raise to +11.5–12.5% for FY26, while tariff rates fell (Vietnam/SEA countries to 10% from 20%) and international accelerated to +31.6%. At $111.67 with 5-year PW EV ≈$150 (+34%, ≈2.7:1 R/R), the asymmetry remains Initiate-grade.
-🟢 **Non-holder**: Initiate · 🟡 **Holder**: Hold / Add on weakness
+*SharkNinja has raised its FY2026 earnings guide three times since February, and the stock has doubled since my last look in May. What does $237 assume that the business has not yet shown?*
 
-### Scenario Table (5-year terminal, FY2030E)
+**Contents**: [Business Overview](#business-overview) · [The Quarter Under the Refund](#the-quarter-under-the-refund) · [International, Social Commerce and the Hit Machine](#international-social-commerce-and-the-hit-machine) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-| 52-wk range | Now (+%ile) | Bear | Entry | Base / PW EV | Trim | Bull | R/R |
-|---|---|---|---|---|---|---|---|
-| $80.69 – $133.99 | $111.67 (≈40%) | $75 | <$110 | $145 / **$150** | $165 – $210 | $210 | **≈2.7:1** |
+On November 4, 2026, SharkNinja reported third-quarter sales of $1,976 million, up 21.2%, and raised its full-year adjusted EPS guide to $6.65–6.75, the third raise since February. The stock closed that day at $219.25, up 4.1%. By November 27 it was $236.98, within 0.3% of its 52-week high and 112% above the $111.67 I used when I last looked on May 10. Over the same weeks the S&P 500 went nowhere.
 
-### KPI Strip
+The business earned some of that. In May the guide for adjusted EPS had a midpoint of $6.05. It is $6.70 now, 11% higher. Sales growth went from 15.6% in the first quarter to 22.2% and then 21.2%. International grew 36.6% and 25.2%. The stock rose ten times as much as the estimate. In May it traded at 18.5 times this year's adjusted EPS; at $237 it trades at about 35 times.
 
-| BAIT | Moat | FY26E P/E | FCF Yield | Short Interest | Next catalyst |
+SharkNinja has been a very good investment since it was spun out of JS Global in July 2023. A buyer that month has made about 5.7 times their money including dividends, the S&P 500 about 1.7 times, and Whirlpool, the incumbent most associated with kitchens, has lost 78%.
+
+![Total return index from July 2023 = 100 for SharkNinja, Whirlpool and the S&P 500](report/charts/since_spin.svg)
+
+*Total return including dividends, monthly, July 31, 2023 (the month SharkNinja listed) = 100. Source: Yahoo Finance adjusted closes. Built with Claude.*
+
+| Date | SharkNinja | Whirlpool | S&P 500 |
+|---|---|---|---|
+| 2023-07 | 100 | 100 | 100 |
+| 2024-02 | 131 | 78 | 112 |
+| 2024-09 | 263 | 80 | 128 |
+| 2025-04 | 195 | 59 | 124 |
+| 2025-11 | 236 | 63 | 154 |
+| 2026-06 | 368 | 32 | 169 |
+| 2026-11 | 573 | 22 | 166 |
+
+So the question for the next five years is a different one from May's. Then I asked whether a growing consumer-products platform was cheap after a tariff scare. Now I ask what it takes to earn a 13% return from a price that already assumes the growth continues and the margin holds. The part of the answer that matters most is the quality of the most recent quarter, so I take that first: how much of Q3 was tariff refunds, and what the cash flow says. Then comes the second debate, international growth, social commerce and whether new hit products keep arriving. After that I look at management, capital allocation and incentives, and I finish with valuation. The price is high enough that I treat the valuation as the argument and the business as the premise.
+
+### Business Overview
+
+SharkNinja designs, markets and sells small appliances under two brands. Shark makes vacuums, robot vacuums, steam cleaners and, since 2022, hair tools and skin care. Ninja makes air fryers, blenders, coffee and espresso machines, ice-cream makers and grills. The company does not make anything itself. Third-party factories do, mostly in China, Vietnam, Malaysia, Thailand, Indonesia and Cambodia, and the products reach buyers through more than 180 retailers and distributors, Amazon, direct sites and, increasingly, social commerce. It reports one segment but splits sales two ways, and I show both.
+
+| $ Million | FY2023 | FY2024 | FY2025 | Q3 2025 | Q3 2026 |
 |---|---|---|---|---|---|
-| **Triple** (A-Strong; B/I/T Moderate) | **Narrow, Widening** | ≈18.5× ($111.67 / $6.05 mid) | ≈5–6% | 4.0% of shares | Q2 2026 (≈Aug 2026) |
-
-### Why / Why not / Next read
+| **Net sales by category** |  |  |  |  |  |
+|  Cleaning (Shark floorcare, robots) | 1,820 | 2,064 | 2,206 | 593 | 617 |
+|  Cooking and Beverage (Ninja) | 1,442 | 1,718 | 1,816 | 438 | 598 |
+|  Food Preparation | 654 | 1,179 | 1,551 | 410 | 486 |
+|  Beauty and Home Environment | 339 | 569 | 826 | 189 | 276 |
+| **Net sales** | 4,254 | 5,529 | 6,399 | 1,630 | 1,976 |
+|  Growth | +14.4% | +30.0% | +15.7% | +22.0% | **+21.2%** |
+| **Net sales by geography** |  |  |  |  |  |
+|  Domestic (U.S. and Canada) | 3,018 | 3,796 | 4,307 | 1,100 | 1,314 |
+|  International | 1,236 | 1,733 | 2,093 | 529 | 663 |
+|  International share | 29.0% | 31.3% | 32.7% | 32.5% | **33.5%** |
+| **Profit (adjusted, non-GAAP)** |  |  |  |  |  |
+|  Adjusted EBITDA | 720 | 951 | 1,136 | 317 | 461 |
+|  Adjusted EBITDA margin | 17.2% | 17.2% | 17.7% | 19.4% | **23.3%** |
+|  Adjusted gross margin | 46.9% | 49.1% | 49.4% | 50.3% | **55.9%** |
+| **Adjusted EPS** | $3.22 | $4.37 | $5.28 | $1.50 | **$2.34** |
+|  GAAP diluted EPS | $1.20 | $3.11 | $4.94 | $1.33 | $2.39 |
 
-🟢 **Why**:
-- Q1 2026 beat + FY26 guide raised (sales to +11.5–12.5%; EPS to $6.00–6.10) even as tariff rates on SEA countries dropped from 20% → 10% — partial benefit flowing through 2H
-- International +31.6% in Q1 (vs. +23.2% in 2H 2025); beauty +40.8% — two-pillar diversification working ahead of schedule
-- Operational supply-chain pivot complete (≈100% US volume non-China capable); combined with lower SEA tariff rates, the tariff overhang is structurally receding
+*Company reporting is one segment; categories and geography are disclosure splits and profit by category is not disclosed. Q3 2025 category and geography figures are [Derived] from reported Q3 2026 growth rates. FY2023 adjusted EBITDA margin is on adjusted sales of $4,176M. Source: [FY2025 release](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm), [FY2024 release](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2024-results/), [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm). Built with Claude.*
 
-⚠️ **Why not**:
-- Adj GM down 100 bps to 49.2% in Q1 — tariff drag (at lower rates, not zero) plus resin-cost pressure; full relief deferred to 2H
-- Buyback pace very modest ($18.5M / 193K shares in Q1) vs. $750M authorization — opportunistic stance leaves capital return as a theoretical rather than near-term floor
-- JS Global (≈40%+) secondary overhang unresolved; stock –16.7% from 52-wk high
+The table says three things. First, growth is not spread evenly. Cleaning, the oldest business, grew 4.1% in Q3; Cooking and Beverage grew 36.6% on the Luxe Café espresso machine and the Crispi; Beauty and Home Environment grew 45.8% from a small base. Second, the mix is moving toward newer categories, as the chart below shows. Third, international is a third of sales and rising, with the U.K. alone 13.6%.
 
-📅 **Next read**: Q2 2026 earnings (≈Aug 2026) — Q2 GM recovery trajectory vs. 1H tariff drag, international mix vs. 40% target, new-category reveal (two 2026 categories: one launched per Q1 call, one TBD), buyback pace acceleration
+![Share of net sales by category, FY2023 to Q3 2026](report/charts/category_mix.svg)
 
----
+*Share of net sales by category. Profit by category is not disclosed. Source: company releases. Built with Claude.*
 
-## Business Overview
+| Period | Cleaning | Cooking and Beverage | Food Preparation | Beauty and Home Environment | Total ($M) |
+|---|---|---|---|---|---|
+| FY2023 | 1,820 (43%) | 1,442 (34%) | 654 (15%) | 339 (8%) | 4,255 |
+| FY2024 | 2,064 (37%) | 1,718 (31%) | 1,179 (21%) | 569 (10%) | 5,530 |
+| FY2025 | 2,206 (34%) | 1,816 (28%) | 1,551 (24%) | 826 (13%) | 6,399 |
+| Q3 2026 | 617 (31%) | 598 (30%) | 486 (25%) | 276 (14%) | 1,977 |
 
-SharkNinja (NYSE: SN) is a global designer and marketer of differentiated consumer products under two flagship brands — **Shark** (cleaning, beauty, home environment) and **Ninja** (cooking, food prep, beverages, outdoor). The company spun off from Hong-Kong-listed JS Global Lifestyle in **July 2023** and trades as a Cayman-incorporated foreign private issuer (files Form 20-F, not 10-K). The model is "asset-lite manufacturing": SN designs and markets, contract manufacturers build. Originally ≈70% China-manufactured at IPO, by Q4 2025 management confirmed *"we have the ability to manufacture nearly 100% of our US volume outside of China"* — a structural re-engineering executed in under three years.
+A few accounting points matter before the debate. SharkNinja guides on adjusted numbers that exclude stock-based compensation, amortization and restructuring, and, since Q3, the refunds of tariffs paid on 2025 imports. Adjusted EPS therefore overstates what an owner keeps; nine-month SBC was $119.6 million, 2.3% of sales, against $44 million, 0.7% of sales, in all of FY2025. Revenue is also lumpy by quarter: the fourth quarter is a third of the year, which is why year-end receivables of $1.67 billion look large (95 days of sales, up from 84). And customers matter. In FY2025 Amazon, Costco and Walmart each exceeded 10% of sales and together made up 45.7% ([FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm)); in the first nine months of 2026 one unnamed customer was 22.7% of sales and 28.8% of receivables ([Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm)).
 
-**Brand-level franchise**:
-- **Shark** — cleaning leader (vacuums, steam mops, robot vacuums) since 2003; expanding into **beauty** (FlexStyle hair styler 2022; **TrioGlow skincare** global launch 2025; **ChillPill** personal cooling 2026) and home environment (fans, heaters, air purifiers; **BlastBoss** outdoor air system 2026).
-- **Ninja** — kitchen disruptor (blenders, air fryers, multi-cookers); category-creation wins include **CREAMi** (frozen dessert, 2022), **Woodfire** (outdoor pellet grill, 2022), **Slushi** (frozen beverage, 2024), **Fireside 360** (smokeless fire pit, 2025), and **Luxe Café** espresso machine + **Crispi** (2026). Now at **39 total subcategories**.
+### The Quarter Under the Refund
 
-**Q1 2026 results** ([SharkNinja Q1 2026 press release](https://ir.sharkninja.com/news/news-details/2026/SharkNinja-Reports-First-Quarter-2026-Results/default.aspx), May 6, 2026; [transcript](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/)): Net sales **$1,412.8M** (+15.6% YoY; +12.7% constant currency), domestic +8.4%, international **+31.6%**; adj EBITDA **$235.4M** (+17.5%) at **16.7% margin**; adj diluted EPS **$1.09** (+25.3%). Tariff headwind: adj GM –100 bps to 49.2% (partially offset by mix and cost efficiencies). Buyback: $18.5M deployed / 193,135 shares repurchased.
+Here is where the last four quarters stand.
 
-**FY2026 guide (raised post-Q1)**: net sales **+11.5–12.5%** (prior +10–11%); adj EBITDA **$1.29–1.30B** (prior $1.27–1.28B, +13.5–14.5%); adj EPS **$6.00–6.10** (prior $5.90–6.00); capex $190–210M. Guide reflects partial tailwind from tariff-rate reduction (Vietnam/SEA from 20% to 10% effective in 2026), partially offset by resin cost pressures. China tariff rate unchanged.
+| Quarterly, year over year | Q4 2025 | Q1 2026 | Q2 2026 | Q3 2026 | Q4 2026 implied |
+|---|---|---|---|---|---|
+| Net sales ($M) | 2,101 | 1,413 | 1,766 | 1,976 | ~2,400–2,460 |
+| Net sales growth | +17.6% | +15.6% | +22.2% | **+21.2%** | +14% to +17% |
+| Domestic growth | +15.7% | +8.4% | +15.5% | +19.4% | n/d |
+| International growth | +21.4% | +31.6% | +36.6% | +25.2% | re-accelerate (mgmt) |
+| Adjusted gross margin | 48.2% | 49.2% | 48.7% | **55.9%** | ~−100 bps y/y |
+| Adjusted gross margin, change y/y | +40 bps | −100 bps | −70 bps | +560 bps (about −100 bps without refunds) | ~−100 bps |
+| Adjusted EBITDA ($M) | 395 | 235 | 265 | 461 | ~418–429 |
+| Adjusted EBITDA growth | +36.0% | n/d | +18.6% | +45.7% | **~+9%** |
+| Adjusted EPS | $1.93 | $1.09 | $1.26 | **$2.34** | ~$1.97–2.07 |
+| Adjusted EPS growth | +37.9% | +25.3% | +29.9% | +56.0% | ~+2% to +7% |
 
----
+*Q4 2026 implied is the FY2026 guide ($6.65–6.75 adjusted EPS, $1,380–1,391M adjusted EBITDA, +18–19% sales) minus nine-month actuals, a [Derived] range; management said at the high end Q4 sales grow about 17% and adjusted EBITDA about 9%. Source: quarterly releases ([Q3](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm), [Q2](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000047/exhibit991pressreleaseofsh.htm), [FY2025](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm)), Q3 call via [MarketBeat](https://www.marketbeat.com/instant-alerts/transcript-sharkninja-q3-earnings-call-highlights-2026-11-08/). Built with Claude.*
 
-## Pivotal Investment Question
+The pattern is the debate. Sales growth has been above 20% for two quarters and is guided to 14–17% in Q4. Adjusted gross margin was 49.2%, 48.7% and then 55.9%, and is guided about 100 basis points lower year over year in Q4. Adjusted EPS growth was +30% and +56% and is guided to +2% to +7% in Q4. Something other than the operating business moved Q3.
 
-> With the China-manufacturing-tariff overhang structurally de-risked (≈100% US volume non-China capable + SEA tariff rates now halved to 10%), does SN's rolling-innovation flywheel sustain 10%+ revenue growth and 17%+ adj EBITDA margins through 2028 — extending the dual-brand franchise into beauty, outdoor, personal care, and international (toward 40% of mix) — at which point the ≈18–19× P/E multiple is structurally defensible and bull-case re-rate to 22× drives $185+?
+#### Management's narrative
 
-Q1 2026 validates the thesis on international (+31.6%, ahead of plan) and innovation (39 subcategories, beauty +40.8%) but raises the GM recovery question: adj GM at 49.2% (–100 bps) confirms tariff drag was real in 1H even at reduced SEA rates; 2H recovery depends on sourcing mix normalization and resin-cost stabilization. The bear case pivots from pure tariff (mostly resolved) to product-cycle execution: a failed new category + JS Global secondary at <$110 + Amazon channel friction re-rates to 14–15×.
+Management's case is that scale is compounding. CEO Mark Barrocas said in the Q3 release that growth marked "our second consecutive quarter above 20%" and framed the company as a "Consumer Technology company operating at hyperscale," adding: "Scale drives success, and success builds more scale." Barrocas said on the November 4 call that the base business made the largest contribution to growth, and the CFO, Adam Quigley, said that in 2027 the objective is to grow adjusted EBITDA dollars faster than net sales dollars. The company says it is reinvesting part of the refund in retail activation, media, technology and AI, which is why Q4 profit is guided to grow more slowly than sales.
 
----
+I give that case its due. Sales growth of 21% on a $6.4 billion base is exceptional, and it came from the base business and from international, not from one product. Management raised the guide in May, August and November rather than holding back. It also did something unusual with the refund: it told investors how large it was, split it by year, and excluded the part earned on 2025 imports from adjusted results.
 
-## Key Stats Snapshot
+#### Poking holes in it
 
-| Metric | Value | Notes |
-|--------|-------|-------|
-| Live Price | **$111.67** | May 9, 2026 close ([Yahoo Finance](https://finance.yahoo.com/quote/SN)) |
-| 52-Week High | $133.99 | –16.7% from high |
-| 52-Week Low | $80.69 | (updated per Yahoo Finance May 2026) |
-| % From 52-Wk High | –16.7% | |
-| % Above 52-Wk Low | +38.4% | |
-| Market Cap | ≈$15.8B | ≈142M ordinary shares ([Q1 2026 PR](https://ir.sharkninja.com/news/news-details/2026/SharkNinja-Reports-First-Quarter-2026-Results/default.aspx)) |
-| Q1 2026 Net Sales | **$1,412.8M** | +15.6% YoY (+12.7% cc) |
-| Q1 2026 Domestic / Intl | $916M / $497M | +8.4% / +31.6% |
-| Q1 2026 Adj EBITDA | **$235.4M** | +17.5%; 16.7% margin |
-| Q1 2026 Adj GM | 49.2% | –100 bps YoY (tariff + resin) |
-| Q1 2026 Adj Diluted EPS | **$1.09** | +25.3%; beat est. $1.01 |
-| FY2026 Guide — Sales | **+11.5–12.5%** | Raised from +10–11% post-Q1 |
-| FY2026 Guide — Adj EBITDA | **$1.29–1.30B** | +13.5–14.5%; raised |
-| FY2026 Guide — Adj EPS | **$6.00–6.10** | Raised from $5.90–6.00 |
-| FY2026 P/E (adj, mid) | ≈18.5× | $111.67 / $6.05 |
-| FY2026 Capex Guide | $190–210M | Unchanged |
-| Buyback Authorization | **$750M** ($18.5M deployed Q1) | 193,135 shares repurchased Q1 2026 |
-| Short Interest | ≈4.0% of shares outstanding | 5.72M sh; 2.88 days-to-cover ([stockanalysis.com](https://stockanalysis.com/stocks/sn/statistics/)) |
-| Analyst Consensus | Strong Buy | 7 Buy / 1 Hold / 0 Sell ([stockanalysis.com](https://stockanalysis.com/stocks/sn/forecast/)) |
-| Median Target | $145 | High $161 (Canaccord) / Low $101 |
-| Next Earnings | ≈Aug 2026 (est.) | Q2 2026 |
-| JS Global Ownership | ≈40%+ | Controlling-shareholder overhang |
+The first hole is the refund itself. The CFO said plainly on the call that "The primary driver of the Q3 gross margin expansion is the recognition of refund claims" and that without it gross margin would have been down about 100 basis points. Here is the arithmetic.
 
----
+| Q3 2026, $ Million | Reported | Refund effect | Without 2026 refund |
+|---|---|---|---|
+| Adjusted gross margin | 55.9% | **+680 bps** ($134.3M ÷ $1,976M) | ≈49.1% |
+| Adjusted operating income | 425.5 | 134.3 | ≈291.2 (14.7% of sales vs 17.7% a year ago) |
+| Adjusted EPS | $2.34 | ≈$0.74 after 22.5% tax | ≈$1.60 (+7% vs $1.50) |
+| Nine-month adjusted EPS | $4.68 | ≈$0.74 | ≈$3.94 (+18% vs $3.34), roughly the pace of sales (+19.9%) |
+| GAAP gross margin | 59.2% | +$243.8M of claims (2025 and 2026 duties), less $45.2M owed to factory partners | — |
 
-## Section 1 — Annual Financial Metrics
+*[Derived] columns assume the 22.5% tax rate and that none of the $134.3M was reinvested; management says part was, which would raise the underlying figures. 2025-duty refunds ($109.6M in Q3, about $35.8M more in Q4) are excluded from adjusted results. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm); author's arithmetic. Built with Claude.*
 
-### Annual Trend (time in columns, metrics in rows)
+Nine-month adjusted EPS excluding the 2026-duty refund grew about 18%, in line with sales growth of 19.9%. That is a good result, but it shows no operating leverage, and the leverage is what a 35 times multiple is paying for. The company's own Q4 guide, with EBITDA up about 9% on sales up 14–17%, agrees. Management says this is timing of reinvestment and that 2027 will bring leverage back. That may be right. The test I set below is whether the FY2027 guide says so with numbers.
 
-| Metric | FY2022 | FY2023 | FY2024 | FY2025 (est.) | FY2026 Guide (raised) |
-|--------|--------|--------|--------|---------------|----------------------|
-| Net Sales | $3.7B | $4.25B | **$5.53B** | ≈$6.85B | $7.64–7.71B (+11.5–12.5%) |
-| YoY Growth | — | +14.7% | **+30.0%** | +24% | +11.5–12.5% |
-| Adj GM | ≈46% | ≈47% | ≈48% | ≈48% | ≈48–49% (2H recovery) |
-| Adj EBITDA | ≈$520M | ≈$720M | **$951M** | ≈$1.13B | $1.29–1.30B |
-| Adj EBITDA Margin | ≈14% | ≈17% | **17.2%** | ≈16.5% | ≈17% |
-| Adj Diluted EPS | — | ≈$2.85 | ≈$4.30 | ≈$5.30 | $6.00–6.10 |
-| Cash & Equivalents | — | ≈$300M | ≈$385M | $777M | — |
-| Capex | — | ≈$140M | ≈$165M | ≈$180M | $190–210M |
-| Diluted Shares (M) | ≈140 | ≈140 | ≈141 | ≈142 | ≈143 (buyback pace modest Q1) |
+The second hole is cash. Through nine months SharkNinja earned $590 million of GAAP net income and generated $107 million of operating cash flow, then spent $125 million on capital equipment: free cash flow was about −$17 million. Inventory ended September at $1,428 million, up 42.5% since December and 23.3% year over year, against sales up 19.9%. Part of the shortfall will reverse, because $186 million of tariff refund claims were collected in October. But over FY2023–25 owner earnings were only 62% to 78% of GAAP net income, and in FY2025 they were $0.48 billion, or $3.36 a share, against adjusted EPS of $5.28.
 
-*Sources: [SN Q4 2024 release](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2024-results/) (FY24 verified $5.53B / $951M); [SN Q4 2025 release](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2025-results/); [SN Q1 2026 release](https://ir.sharkninja.com/news/news-details/2026/SharkNinja-Reports-First-Quarter-2026-Results/default.aspx) (May 6, 2026); FY25 trajectory inferred from Q4 print + qtr cadence. FY22 / FY23 tagged [Estimate] — pre-IPO standalone restatements.*
+The third hole is the books. The FY2025 10-K says management found material weaknesses in internal control over financial reporting that remain unremediated, including in revenue and receivables, inventory and cost of sales, IT general controls and the close process, and that disclosure controls were not effective at December 31, 2025. I did not read the Q3 10-Q's controls section, so I do not know whether they have been fixed. Those are exactly the accounts where the cash conversion is weak. I am not alleging misstatement; I am saying the margin of safety in the numbers is thinner than usual for a company at this price.
 
-### Quarterly Trajectory
+The fourth hole is dependence. The three largest retailers were 45.7% of FY2025 sales. When a customer is 23% of sales and 29% of receivables, price increases are negotiated, and management said it delayed its own because the refund arrived. The Q4 gross margin guide is down 100 basis points, so the delayed increase is part of why.
 
-| Metric | Q1 2025 | Q2 2025 | Q3 2025 | Q4 2025 | **Q1 2026** |
-|--------|---------|---------|---------|---------|------------|
-| Net Sales | ≈$1.4B | ≈$1.55B | ≈$1.78B | **$2.10B** | **$1,412.8M** |
-| YoY Growth | +25% | +20% | +22% | +17.6% | **+15.6%** (+12.7% cc) |
-| Adj GM | — | — | — | ≈49.3% | **49.2%** (–100 bps) |
-| Adj EBITDA | ≈$215M | ≈$240M | ≈$280M | **$395M** | **$235.4M** |
-| Adj EBITDA Margin | — | — | — | 18.8% | **16.7%** |
-| Adj EPS | ≈$1.05 | ≈$1.20 | ≈$1.25 | **$1.93** | **$1.09** (+25.3%) |
-| Domestic / Intl growth | — | — | — | +15.7% / +21.4% | +8.4% / **+31.6%** |
-| Comment | Strong start | Intl +20%+ | Holiday pre-build | Tariff drag begins | Beat; guide raised; GM –100bps tariff/resin |
+Here is an illustrative unit-economics table, per $100 of sales, to show what the debate does to what an owner keeps.
 
-*Q1 2026 source: [SN Q1 2026 press release](https://ir.sharkninja.com/news/news-details/2026/SharkNinja-Reports-First-Quarter-2026-Results/default.aspx) and [Q1 2026 earnings call transcript](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/).*
+| Per $100 of net sales | FY2025 actual | FY2026E guide | FY2026E without 2026 refund | Base FY2031 | Bear FY2031 |
+|---|---|---|---|---|---|
+| Adjusted operating income | $16.0 | $16.4 | $14.6 | $15.5 | $12.5 |
+| Less stock-based compensation | −$0.7 | −$2.1 | −$2.1 | −$1.5 | −$1.6 |
+| Operating profit after SBC | $15.3 | $14.3 | $12.5 | $14.0 | $10.9 |
+| **After tax at 22.5% (owner profit)** | **$11.9** | **$11.1** | **$9.7** | **$10.9** | **$8.4** |
+| Market value per $100 of FY2026E sales (at $237) | — | $440 | — | — | — |
+| Market value ÷ owner profit | — | ≈40× | ≈45× | — | — |
 
-### Primary Source: 20-F MD&A — FY2024 (Cross-Year Read)
+*[Estimate]/[Derived]. FY2025 SBC is the $44M in [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json) (0.7% of sales); FY2026E uses nine-month SBC of $119.6M from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm), about 2.1% of full-year sales, which includes market-cap-vesting RSUs; the refund strip is the $134.3M of 2026-duty refunds as a share of FY2026E sales (1.8 points). Terminal columns come from model.json. Built with Claude.*
 
-SN files **Form 20-F** as a Cayman-incorporated foreign private issuer (not 10-K). The FY2024 20-F ([SEC EDGAR HTML](https://www.sec.gov/Archives/edgar/data/1957132/000195713225000006/sharkninja-20241231.htm); direct fetch returned 403 — `[link pending]` full text extraction; key data triangulated from earnings release). FY2024 highlights synthesized from primary sources:
+On these assumptions, the FY2026 guide earns about $11.10 of after-tax owner profit per $100 of sales, down from $11.90 in FY2025, because SBC tripled as a share of sales. Without the refund it is about $9.70. My Base case settles at $10.90 and my Bear at $8.40. Paying $440 of market value for each $100 of sales means paying about 40 times owner profit.
 
-- **Adj net sales +32.4% to $5.53B** — fastest growth year as a public company; broad-based across cleaning, cooking, beauty, outdoor categories.
-- **Gross margin +320 bps** (reported); +220 bps adj — cumulative result of cost-engineering, scale, and category mix toward higher-GM beauty.
-- **Adj EBITDA +32.2% to $951.1M (17.2% margin)** — operating leverage on the 32% revenue line.
+Where I come out: management is right that the business is growing and that the refund was partly reinvested. The market is wrong to read Q3 as a new earnings level. The cash flow and the Q4 guide say the underlying business earns roughly what it did in FY2025 on 20% more sales, which is a fine result at a price of $150 and an uncomfortable one at $237.
 
-The arc from FY2023 → FY2024 → FY2025 (≈+15% → +30% → +24%) is the cleanest evidence that the dual-brand category-creation playbook is durable across launch vintages (FlexStyle 2022, CREAMi 2022, Slushi 2024, TrioGlow 2025). The deceleration into FY2026 +10–11% guide reflects (a) tougher comp, (b) front-half tariff drag, and (c) the optimization-year framing Barrocas articulated on the Q4 call (*"2026 represents our first full year of optimization"*).
+#### Three rings of sales
 
----
+The company does not disclose profit by category, so I sort sales by how exposed each part is to the problems above.
 
-## Section 2 — Revenue Mix & Geographic Split
+| Ring | Share of Q3 2026 sales | Q3 growth | Main threat | Exposure |
+|---|---|---|---|---|
+| **1 · Floorcare and the mature core** (Cleaning) | 31% | +4.1% | Dyson, iRobot and private label; tariffs on a China-heavy supply base; slow growth | Moderate; this ring funds the rest and is a #1 U.S. brand |
+| **2 · The kitchen engine** (Cooking and Beverage, Food Preparation) | 55% | +36.6% and +18.3% | Hit-product saturation (air fryer, CREAMi, Luxe Café, Crispi); Amazon, Costco and Walmart pricing power | High; most of the growth and the multiple rest here |
+| **3 · New categories** (Beauty and Home Environment) | 14% | +45.8% | A fashion cycle in hair and skin care; entry of established beauty brands | High on cycle risk; small base |
 
-### Revenue by Category (FY2025 estimate)
+*Shares of net sales, not profit: SharkNinja does not disclose profit by category. Exposure assessments are the author's. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm). Built with Claude.*
 
-| Category | FY25 Share | Growth Profile | Brand | Notes |
-|----------|------------|----------------|-------|-------|
-| Cooking (air fryer, blender, multi-cooker, CREAMi) | ≈32% | Mid-teens | Ninja | Hero category; CREAMi cycle continuing |
-| Cleaning (vacuum, robot, steam) | ≈25% | High-single | Shark | Mature; refresh cycle |
-| Beauty & Hair (FlexStyle, TrioGlow) | ≈10% | High | Shark | Newer; expanded with TrioGlow skincare 2025 |
-| Food Prep | ≈9% | Mid-teens | Ninja | |
-| Outdoor (Woodfire, propane grill, Fireside 360) | ≈6% | High | Ninja "Adventure" | New 2025 SKUs added |
-| Beverages (Slushi, CREAMi-adjacent) | ≈6% | High | Ninja | Slushi launched 2024 |
-| Home Environment (fans, heaters, purifiers) | ≈7% | Mid-teens | Shark | |
-| Personal Care / Other | ≈5% | High | Both | TAM expansion |
+The kitchen engine is the part the multiple depends on, and it is also where hit-product risk lives. Cleaning is steady and funds the rest. Beauty is small but grows fastest, and fashion cycles in hair and skin care can turn quickly.
+
+### International, Social Commerce and the Hit Machine
+
+The second debate is whether SharkNinja can keep producing growth outside the U.S. and outside traditional retail. The evidence is good. International grew 36.6% in Q2 and 25.2% in Q3 and is guided to reaccelerate in Q4. Spain and Italy are converting from distributors to direct operations, with Mexico as the model: Barrocas said about half of Spain and Italy product this holiday will be sold only through direct, social and Amazon channels. TikTok Shop was live in seven countries at the end of Q2 and is guided to 14 before the holidays; Barrocas said that for every dollar of on-platform sales the company sees about two dollars off-platform. Management's TAM estimate is about $130 billion, and it plans two new subcategories in 2027 on top of the 41 it has entered.
+
+I have two reservations. First, this strategy runs on new hits. The air fryer, the CREAMi, Luxe Café and Crispi each lift the company for a few years before competitors and private labels copy them, and the Q3 growth of 36.6% in Cooking and Beverage came from two products. The Base case assumes the engine keeps working at a slowing rate: sales growth fading from 18% this year to about 10% a year over five. The Bear assumes the hits fade and the three big retailers take back margin. Second, international growth does not by itself change the margin. The company says the direct model earns more, and I believe it, but a tariff-exposed supply chain, 10–12.5% minimum duties and a 38-market footprint add costs. The company's tariff assumption holds only through 2026.
+
+### Management, Capital Allocation and Incentives
+
+Mark Barrocas has been CEO since 2008 and has run SharkNinja since long before the spin. Over that time the record is strong: revenue was $3.7 billion in FY2022 and $6.4 billion in FY2025 (+72%), and GAAP operating income rose from $0.32 billion to $0.92 billion. Chairman CJ Xuning Wang, the founder of JS Global, controlled about 38.6% of voting power as of February 2026 and may appoint a director while he holds 30%. All directors are independent except Wang, Barrocas and Barney Wang. In July the board approved a one-time waiver of the trading blackout so that Wang could sell part of his stake privately.
+
+There are no acquisitions to grade since the spin, and the only dividend was $150 million paid to the former parent before it. Here is the cash.
+
+| $ Billion | Revenue | YoY | Adj. EPS | OCF | Capex | FCF | Dividends | Buybacks | Acquisitions | Total debt | Dil. shares (M) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| FY2021 | 3.7 | — | n/a | 0.23 | 0.05 | 0.18 | 0.0 | 0.0 | 0.0 | n/a | 139 |
+| FY2022 | 3.7 | −0.3% | n/a | 0.21 | 0.08 | 0.13 | 0.0 | 0.0 | 0.0 | 0.44 | 139 |
+| FY2023 | 4.3 | +14.4% | $3.22 | 0.28 | 0.12 | 0.16 | 0.15 (pre-spin) | 0.0 | 0.0 | 0.80 | 139 |
+| FY2024 | 5.5 | +30.0% | $4.37 | 0.45 | 0.14 | 0.31 | 0.0 | 0.0 | 0.0 | 0.78 | 141 |
+| FY2025 | 6.4 | +15.7% | $5.28 | 0.63 | 0.15 | 0.49 | 0.0 | 0.0 | 0.0 | 0.74 | 142 |
+| 9M FY2026 | 5.2 | +19.9% | $4.68 | 0.11 | 0.12 | −0.02 | 0.0 | 0.17 | 0.0 | 0.71 | 141.8 |
+| **Cumulative FY2021–9M 2026** |  |  |  | 1.90 | 0.66 | 1.24 | 0.15 | 0.17 | 0.0 | +$0.27B since FY2022 | +2.8M |
 
-### Revenue by Geography (FY24 → FY25 trajectory)
+*Capex is purchases of property and equipment. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json); FY2026 from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm); adjusted EPS from releases. Debt is current plus non-current long-term debt. The FY2023 dividend was paid before the July 2023 spin. Built with Claude.*
 
-| Region | FY24 Share | FY25 Share | Q4 2025 Growth | Notes |
-|--------|------------|------------|----------------|-------|
-| United States (domestic) | ≈67% | ≈65% | +15.7% | Slowing relative to intl |
-| International | ≈33% | ≈35% | +21.4% | UK +7.3% (air-fryer drag); Mexico triple-digit |
+Two things stand out. The first is that from FY2021 through the first nine months of 2026 the company generated $1.24 billion of free cash flow and added $0.27 billion of debt since FY2022, so the balance sheet's improvement in FY2025 came from earnings, not from distributions; the 2026 inventory build has since turned it back to net debt of about $0.22 billion. The second is the buyback. The board authorized $750 million in February; the company bought $99.7 million in Q2 at an average of $122.29 and $50.0 million in Q3 at $170.57, and slowed as the stock rose. That is the countercyclical pattern the [Outsiders](../../frameworks/outsiders.md) framework looks for, in a small sample. I leave the grade at Outsider-leaning: one authorization, spent in proportion to value, from a company that does not borrow to do it.
 
-**Forward-looking shifts**:
-- **Direct-operator transition** in Nordics, Poland, Benelux complete; Spain + Italy planned 2026 — moves intl from distributor model to direct (higher GM, more shelf control).
-- **2H 2025 international +23.2% vs 1H +17.3%** (Adam Quigley, Q4 call) — acceleration.
-- Management targets **40%+ international by 2028**.
+#### The incentives
 
----
+From the [2026 proxy](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm):
 
-## Section 3 — Competitive Moat & Landscape
+| Component | Size / weight | What it pays for | Status |
+|---|---|---|---|
+| **Annual cash bonus** | Target 200% of salary ($2.76M) | 40% adjusted net sales growth, 60% adjusted net profit growth | Paid $3.27M (118.5% of target) for FY2025: sales +15.7% vs an 11.0% target, net profit +21.6% vs 14.0% |
+| **"Exceptional leadership" bonus** | $13.0M, FY2025 | Discretionary, not tied to a published formula | Paid; 73% of FY2025 total pay of $17.8M |
+| **Time and performance RSUs** | Annual grant | 15% adjusted net sales, 70% adjusted net profit, 15% adjusted operating cash inflows (3 years) | Grants before 2026 paid 100% of target |
+| **Market-based RSUs (Jan 2, 2026)** | Up to 100,000 shares for one named executive (Shah); CEO grant size not read | Market capitalization thresholds within five years | Vesting depends on the stock price; thresholds not in the extract I read |
+| **Return on invested capital** | 0% | Not a metric | — |
 
-### Moat Verdict: **Narrow but Widening**
+*Source: [DEF 14A, Apr 27, 2026](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm) (first 100K characters of 298K read; the market-cap thresholds footnote was truncated) and a Form 4 footnote. Pay is for growth and profit dollars, with no capital-efficiency metric. Built with Claude.*
 
-**Sources**:
-- **Innovation cadence** — *25+ new products / year*; the dominant moat. Category-creation wins (CREAMi, Slushi, Woodfire, FlexStyle, TrioGlow, Fireside 360) demonstrate the consumer-insight + fast-iteration system works across very different categories. No peer matches the cadence.
-- **Dual-brand equity** — Shark (cleaning) and Ninja (cooking) both have high unaided awareness in the US; the dual-brand structure lets SN extend each brand's franchise without category collision (Shark into beauty, Ninja into outdoor).
-- **Retail shelf share** — top-seller status in 30+ Amazon subcategories; major shelf at Costco / Target / Walmart / Best Buy; QVC halo. Shelf is hard to displace.
-- **Supply-chain optionality** — *the FY26-relevant moat upgrade*: ability to manufacture ≈100% of US volume outside China is a real competitive edge most peers lack. Tariff-resilience is now a moat *source*, not just a risk mitigator.
-- **Asset-lite ROIC** — ≈25%+ vs. 10–15% for traditional appliance peers (WHR, NWL).
+Pay is for growth in sales and profit dollars, and for market capitalization on the new RSUs. Nothing pays for return on capital or cash per share. That matters because the incentives reward exactly what the stock now rewards. In the week after earnings, with the stock near a record and his market-cap-linked units in play, he sold 113,156 shares at about $221, roughly $25 million, two days after earnings; the Chief Commercial Officer sold another 40,000. They still hold 1.57 million and 0.46 million shares respectively. I do not read the sales as a signal on their own, since 10b5-1 status was not visible in the filing text I read, but a large discretionary bonus of $13 million, SBC at 2.3% of sales and market-cap vesting are a package that deserves watching.
 
-**Vulnerabilities**:
-- Categories are not durable franchises — shelf can be challenged by Dyson (premium), Bissell (cleaning), KitchenAid / Cuisinart (cooking).
-- Innovation pipeline must keep delivering — single missed cycle would compress growth.
-- Amazon ≈30%+ of revenue — channel concentration risk.
-- JS Global ≈40%+ ownership — secondary-offering overhang.
+So is Barrocas the right manager? On product, speed and execution, yes, and the record shows it. On controls and capital discipline I would like more evidence: the unremediated material weaknesses sit under his watch, and the buyback is the only real allocation decision so far.
 
-### Competitive Landscape
+### Valuation and Model Assumptions
 
-Named direct peers, market share, and how SN's moat differs:
-
-| Peer | Ticker | Category Overlap | Approx. US Share / Read | Threat Vector |
-|------|--------|------------------|--------------------------|---------------|
-| **Newell Brands** | [NWL](https://stockanalysis.com/stocks/nwl/) | Crock-Pot, Sunbeam, Mr. Coffee | Mid-single in cooking; declining | Legacy brands; weak innovation cadence; balance-sheet constrained |
-| **Helen of Troy** | [HELE](https://stockanalysis.com/stocks/hele/) | OXO, Hot Tools, Hydro Flask | Mid-single in beauty + housewares | Better diversified than NWL; trades at ≈9× EBITDA on flat growth |
-| **Whirlpool** | [WHR](https://stockanalysis.com/stocks/whr/) | Major appliances + small | Large in major appliance; small in countertop | Capital-heavy; 9% margins; not an innovation peer |
-| **iRobot** | [IRBT](https://stockanalysis.com/stocks/irbt/) | Robot vacuum (Roomba) | ≈50%+ US robot vac (declining) | Going-concern risk; SN robot vac actively taking share |
-| **Breville** | BRG.AX (ASX) | Premium small kitchen | ≈mid-single US premium tier | Strong premium brand; narrower SKU set |
-| **Traeger** | [COOK](https://stockanalysis.com/stocks/cook/) | Pellet grills | ≈30–40% pellet-grill share | Direct overlap with Ninja Woodfire — most direct outdoor competitor |
-| **Dyson** | private | Premium vacuum + beauty hair | ≈10–15% premium vacuum; FlexStyle competitor | Genuine innovator at premium tier; the one peer that can match cadence |
-| **De'Longhi** | DLG.MI | Espresso, kitchen | International strength | International overlap, especially Europe |
-| **Conair / Cuisinart** | private | Personal care + cooking | Mid-single | Legacy; weak innovation |
-
-**How SN's moat differs (and the evidence)**:
-- **Cadence**: 25+ launches / year is roughly 3× HELE / NWL combined. Evidence: CREAMi (2022) → Slushi (2024) → TrioGlow (2025) → Fireside 360 (2025) — four category-creation products in three years.
-- **Cross-category brand transfer**: Shark moved from cleaning → beauty (FlexStyle 2022) → skincare (TrioGlow 2025). Most peers cannot transfer brand equity across categories — Shark's sustained category wins demonstrate this is a real capability, not luck.
-- **Supply-chain optionality**: ≈100% non-China-capable US volume is a structural edge vs. NWL / HELE / IRBT (all heavily China-exposed). This converts a former *vulnerability* into a *moat source* relative to peers facing the same tariff regime.
-- **International growth runway**: 2H 2025 intl +23.2% with direct-operator transitions still in progress; HELE / NWL show flat international.
-
-**Tail-risk read**: Dyson is the only peer that can challenge on innovation; it is well-capitalized (private) and could escalate in beauty / cleaning premium. iRobot is wounded but could re-emerge under new ownership.
-
----
-
-## Section 4 — Management & Leadership
-
-**Mark Barrocas** — President & CEO since 2008 (17-year tenure). Product-led; consistent execution; on the Q4 2025 call cited *"the great financial crisis, COVID-19 pandemic, component shortages, and tariff-related upheaval of 2025"* as the four macro stress tests SN has navigated. Board includes him as President + CEO since 2023 spin.
-
-**Adam Quigley** — CFO. Took over CFO role; clear guidance discipline (FY26 guide came in narrow band; capex range $190–210M is tight). *Note: prior wiki incorrectly listed the CFO as "Patraic Reagan" — corrected to Adam Quigley as of Q4 2025 call.*
-
-**CJ Xuning Wang** — Chairperson; founder of JS Global Lifestyle (parent pre-spin); described in [SN governance materials](https://ir.sharkninja.com/governance/board-of-directors/default.aspx) as "Refounder and Chairman." Engineer / inventor background. Holds significant ordinary shares via JS Global.
-
-**JS Global controlling-shareholder structure**: ≈40%+ ownership post-IPO via JS Global. Multiple secondary offerings have been digested without major price impact, but the overhang remains a discrete risk.
-
-### Capital Allocation Track Record
-
-**[Outsider grade](../../frameworks/outsiders.md) — Outsider-leaning**: Inaugural $750M authorization (≈4.6% of cap) from a strong balance sheet ($777M cash); stated as "opportunistic" (management's word on Q1 call); no dividend; M&A is selective tuck-in only. $18.5M deployed in Q1 is slow, but management explicitly prioritizing organic reinvestment first — consistent with Outsider sequencing logic. Too early to call Outsider outright (one authorization, cautious pacing), but the philosophy is right.
-
-- **Buyback** — 🟢 **Inaugural $750M share repurchase program** authorized Feb 2026 (Q4 call). Represents ≈4.6% of $16.3B market cap. First-ever for SN as a public company. Stated dual purpose: opportunistic repurchases + offset SBC dilution.
-- **Dividend** — none.
-- **M&A** — selective tuck-ins; not a major consolidator.
-- **Capex** — light (asset-lite); FY26 $190–210M range mostly tooling + R&D.
-- **Cash position** — $777M (+100% YoY); strong balance sheet to fund buyback + supply-chain capex.
-
-### Recent Management Commentary — Primary Source Synthesis
-
-*Pattern note*: SN does not publish a standalone CEO shareholder letter (per Core Rule #19 Pattern C). Sub-5-year coverage applies — SN has been public only since July 2023, so available primary-source management framework comes from quarterly earnings calls, press releases, and 20-F front matter. The Q1 2026 call (May 6, 2026) is the latest articulation; it is the primary incremental framework update vs. the Q4 2025 (Feb 11, 2026) call.
-
-#### Verbatim quotes mapped to investment relevance
-
-- 🟢 **Tariff tailwind materializing** — Barrocas, [Q1 2026 call](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/) (2026-05-06): *"Tariffs have come down since our last call, you know, that present the benefit to us."*
-  - **Investment relevance**: SEA tariff rates (Vietnam/Indonesia/Thailand/Malaysia/Cambodia) dropped from 20% to 10% between Q4 and Q1 calls. The prior thesis was built on an operationally de-risked scenario at the 20% rate — the rate cut is incremental upside. The 2H GM recovery thesis now has a hard catalyst.
-- 🟢 **International inflection confirmed** — Barrocas, [Q1 2026 call](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/): *"Our international growth accelerated to almost 32%, with broad-based strength across geographies."*
-  - **Investment relevance**: +31.6% international in Q1 2026 vs. +21.4% in Q4 2025 — not deceleration but re-acceleration. Mexico transition to direct model cited as "outstanding"; UK 18% growth.
-- 🟡 **Buyback stance** — Quigley, [Q1 2026 call](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/): *"We will continue to utilize the authorization opportunistically when we feel it is appropriate while steadfastly reinvesting into the business as our priority."*
-  - **Investment relevance**: $18.5M deployed in Q1 vs. $750M authorization is slow pace (≈2.5%). Capital return is real but not a near-term EPS lever. Management prioritizing organic reinvestment.
-- 🟢 **Innovation pipeline expanding** — Barrocas, [Q1 2026 call](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/): *"We remain on track to enter another new subcategory in 2026, in line with our goal of adding two per year."*
-  - **Investment relevance**: One new category confirmed launched (ChillPill personal cooling / BlastBoss outdoor air system), one more coming 2H 2026. At 39 total subcategories vs. ≈37 at end of FY2025, the expansion cadence is intact.
-
-#### Prior-period (Q4 2025) quotes retained for arc context
-
-- 🟢 **Supply chain pivot** — Barrocas, [Q4 2025 call](https://www.fool.com/earnings/call-transcripts/2026/02/11/sharkninja-sn-q4-2025-earnings-call-transcript/) (2026-02-11): *"Today, we have the ability to manufacture nearly 100% of our US volume outside of China."*
-- 🟢 **Optimization framing** — Barrocas, [Q4 2025 call](https://www.fool.com/earnings/call-transcripts/2026/02/11/sharkninja-sn-q4-2025-earnings-call-transcript/): *"2026 represents our first full year of optimization."*
-
-#### Multi-year strategic-framework arc (post-spin)
-
-| FY | Stated framework focus | Evidence |
-|----|------------------------|----------|
-| FY2023 (spin) | "Establish standalone identity; prove dual-brand model can compound" | Q4 2023 release: +14.7% revenue; first standalone earnings |
-| FY2024 | "Scale the international + category-extension flywheel" | +30% revenue; FlexStyle global rollout; outdoor / Woodfire expansion |
-| FY2025 | "Engineer the supply chain out of China; protect GM through mix" | Q4 25: 100% US-volume non-China capability; GM held at 48% despite tariff |
-| FY2026 (guide) | "Optimization year — digest supply-chain transition; layer capital return" | $750M buyback; $190–210M capex; 10–11% guide |
-
-The arc shows a deliberate progression: identity → scale → resilience → capital return. Each year's framework was articulated in advance and delivered.
-
----
-
-## Section 5 — Strategic Growth Initiatives
-
-1. **Manufacturing diversification — already executed**: ≈100% US volume now manufacturable outside China (Vietnam / Thailand / Indonesia / Cambodia / Malaysia). SEA tariff rates dropped 20% → 10% in early 2026, providing incremental 2H GM tailwind beyond original thesis.
-2. **International expansion to 40%+**: direct-operator transitions in Nordics, Poland, Benelux done; Spain + Italy in progress 2026; UK +18% Q1 2026; Mexico "outstanding" post-direct-model transition. Q1 2026 intl +31.6% — ahead of "low 20s" CFO target, confirming acceleration.
-3. **Category extension — two in 2026**: Q1 2026 launched Shark **ChillPill** (personal cooling) and Shark **BlastBoss** (outdoor air blaster); SN at 39 total subcategories. Second new category in H2 2026. Ninja **Luxe Café** espresso + **Crispi** driving cooking growth.
-4. **Adventure / outdoor build-out**: Ninja Woodfire + propane grill + Fireside 360 establishing presence in outdoor cooking — direct competition with Traeger (COOK) and Weber.
-5. **Beauty extension**: Shark FlexStyle + TrioGlow skincare + ChillPill personal cooling — beauty & home environment grew **+40.8% in Q1 2026**, the fastest category in the portfolio.
-6. **Inaugural $750M buyback**: $18.5M deployed in Q1 at opportunistic pace; authorization intact; priority is organic reinvestment per CFO.
-7. **Premium tier development**: higher-priced "Pro" SKUs lifting ARM at retail; Ninja Luxe Café at premium espresso price point.
-
----
-
-## Section 6 — Key Risks
-
-Materiality-filtered per Core Rule #23 — boilerplate dropped; rows tied to thesis-break triggers, not-priced-in dynamics, peer-differentiated risks, or large discretionary investments.
-
-| Risk | Impact | Probability | Priced In? | Notes |
-|------|--------|-------------|------------|-------|
-| ⚠️ Failed major product launch (CREAMi-class flop) | High | 25% | Partial | Innovation flywheel is the moat; one missed cycle compresses growth materially. Tied to thesis-break trigger #3. **Now primary risk after tariff de-escalation.** |
-| ⚠️ Gross margin recovery fails in 2H 2026 | Medium-High | 30% | **Not fully priced** | Q1 2026 adj GM –100 bps despite SEA tariff rate cut. Resin-cost headwind (Barrocas Q1 call) may offset tariff savings; sustained 2H recovery is the key watch item. |
-| ⚠️ JS Global secondary >$1B at <$110 | Medium | 35% | Partial | ≈40%+ controlling stake; secondary at <$110 is a thesis-break trigger given stock now near $111. |
-| ⚠️ Tariff re-escalation (SEA rates back to 20%+) | Medium | 20% | Largely priced | SEA rates now 10% (was 20%); China unchanged elevated. Re-escalation to 20%+ would re-add ≈100bps GM drag. *Less probable than prior framing given policy trajectory.* |
-| ⚠️ Amazon channel policy change / private-label pressure | Medium | 30% | Partial | Amazon ≈30%+ of revenue; SN-differentiated since few peers have similar concentration |
-| ⚠️ Buyback pace remains de minimis | Low-Medium | 40% | Priced | Only $18.5M of $750M deployed in Q1. "Opportunistic" language signals no urgency. Capital-return thesis is a call option, not a floor. |
-| ⚠️ Dyson premium-tier counterstrike in beauty / cleaning | Medium | 35% | Partial | Dyson is the only peer that can match cadence |
-| Recession compresses discretionary durables | Medium | 25% | Largely priced | 52-wk low $80.69 = rough stress test |
-
-### 5-Year Risk Factor Evolution — Synthesis (Rule #21)
-
-SN has only filed two annual 20-Fs as a standalone (FY2023 and FY2024). The directionally important risk-factor evolution across that brief window: **tariff/trade language was elevated and made specific between FY2023 and FY2024**, and **manufacturing-concentration language was re-worded from "primarily China" toward "diversifying across Southeast Asia"** — both consistent with management's operational pivot already underway. JS-Global controlling-shareholder language has remained heavily emphasized. The thesis-relevant read: 20-F evolution to date confirms the supply-chain pivot is a deliberate multi-year strategic priority, not a reactive scramble. Full FY2024 20-F text extraction is `[link pending]` (SEC EDGAR HTML fetch returned 403); the synthesis here is triangulated from earnings releases and management commentary.
-
----
-
-## Section 7 — Industry-Specific Macro Analysis
-
-**Small appliance / housewares TAM**: ≈$60–80B globally; US ≈$25B. SN at ≈$6.85B is ≈10% US share + growing international — material runway in addressable categories (especially beauty + outdoor + personal care).
-
-**US-China trade-policy regime**: Q1 2026 update — tariff rates on Vietnam, Indonesia, Thailand, Malaysia, and Cambodia dropped from 20% to 10% (Barrocas, [Q1 2026 call](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/)). China rate remains elevated. SN's pre-emptive supply-chain transition means **escalation is far less impactful than 2024-vintage framing implied** — most of the China-exposure tail risk has been engineered out. The SEA rate cut is an incremental 2H 2026 tailwind beyond what was modeled in original guidance. Re-escalation back to 20% for SEA countries is the remaining tail risk (rated 20% probability in §6).
-
-**Consumer macro**: Discretionary durables sensitive to home equity + housing turnover (vacuums) + disposable income (cooking gadgets / gift cycles). Inflation moderation 2025–2026 net supportive.
-
-**Retail consolidation**: Big-box (Target / Best Buy / Walmart) disciplined on shelf; Amazon dominates DTC. SN's premium shelf positions are a defensible asset — retailers privilege brands that bring incremental category traffic, which the SN launch cadence reliably does.
-
----
-
-## Section 8 — Valuation & Comparable Analysis
-
-### Current Multiples (May 9, 2026, $111.67 / ≈$15.8B market cap)
-
-| Metric | Value | Notes |
-|--------|-------|-------|
-| EV / Revenue (FY26E mid) | ≈2.0× | At ≈$7.67B raised midpoint |
-| EV / EBITDA (FY26E mid) | ≈12.0× | At $1.295B raised midpoint |
-| P/E Adj (FY26E mid) | ≈18.5× | At $6.05 raised midpoint |
-| P/E Adj (FY27E est.) | ≈16× | At ≈$7.00 (≈+15% growth assumed) |
-| FCF Yield (est.) | ≈5–6% | At ≈$0.9B FCF |
-| Analyst Consensus Median | $145 | ([stockanalysis.com](https://stockanalysis.com/stocks/sn/forecast/)) |
-| High / Low Target | $161 (Canaccord) / $101 (low) | |
-| Implied Upside (consensus) | +30% to median; +44% to high | |
-
-### Peer Comparable Set (FY2026E)
-
-| Company | Ticker | EV/EBITDA | EBITDA Margin | Growth | Note |
-|---------|--------|-----------|---------------|--------|------|
-| **SN** | SN | **≈12.0×** | **17%** | **+11.5–12.5%** | Premium justified (guide raised post-Q1) |
-| Helen of Troy | HELE | ≈9× | 14% | +3% | Slow-growth comp |
-| Newell Brands | NWL | ≈9× | 11% | flat | Legacy |
-| Whirlpool | WHR | ≈7× | 9% | flat | Major-appliance, capital-heavy |
-| Yeti | YETI | ≈10× | 17% | +6% | Premium consumer comp |
-| Traeger | COOK | ≈8× | 12% | +5% | Direct outdoor competitor |
-| Breville | BRG.AX | ≈14× | 14% | +8% | Premium cooking |
-
-**Assessment**: SN trades at the top of the comparable peer set on EV/EBITDA (≈12.0×), justified by the highest growth + margin combination in the group and the only peer with a credible category-extension playbook. The ≈12.0× FY26E EBITDA multiple is *defensible* given the raised +11.5–12.5% guide; *expensive* only if GM recovery fails in 2H or a product cycle misses. Consensus median $145 implies +30% upside from $111.67. The post-Q1 sell-off has actually improved the entry multiple vs. April.
-
----
-
-## Section 9 — Catalyst & Sentiment Tracker
-
-### Live Price & Positioning (2026-05-10)
-
-- **Price**: $111.67 (May 9, 2026 close)
-- **52-week range**: $80.69 – $133.99
-- **% from 52-wk high**: –16.7%
-- **% above 52-wk low**: +38.4%
-- **Market cap**: ≈$15.8B
-
-### Analyst Consensus (May 2026)
-
-- **Aggregate**: 🟢 Strong Buy (7 Buy, 1 Hold, 0 Sell) per [stockanalysis.com](https://stockanalysis.com/stocks/sn/forecast/)
-- **Median target**: $145
-- **Range**: $101 (low) – $161 (Canaccord)
-- **Implied upside from $111.67**: +30% to median; +44% to high
-- *Note: Jefferies high target of $200 appears to have rolled off the panel; current high is Canaccord at $161.*
-
-### Recent Analyst Actions (since Apr 26, 2026)
-
-| Date | Firm | Action | Target | Note |
-|------|------|--------|--------|------|
-| 2026-05-07 | JPMorgan | PT raised $144 → $146 | $146 | Post-Q1 beat; maintained Buy ([stockanalysis.com](https://stockanalysis.com/stocks/sn/forecast/)) |
-| 2026-05-04 | Canaccord Genuity | PT raised $160 → $161 | $161 | Pre-Q1; maintained Strong Buy ([Investing.com](https://www.investing.com/news/analyst-ratings/canaccord-raises-sharkninja-stock-price-target-on-q1-expectations-93CH-4656074)) |
-| 2026-04-17 | JPMorgan | PT cut $152 → $144 | $144 | Tariff caution `[link pending]` |
-| 2026-Q1 | Jefferies | Reaffirmed Buy | $200 | Bull case; target may have lapsed panel |
-| 2026-early-May | Oppenheimer | PT raised $140 → $145 | $145 | Post-Q1 beat ([MarketBeat](https://www.marketbeat.com/stocks/NYSE/SN/forecast/)) |
-
-### Short Interest
-
-- **Latest**: ≈4.0% of shares outstanding (5.72M shares); 2.88 days-to-cover per [stockanalysis.com](https://stockanalysis.com/stocks/sn/statistics/)
-- **Trend**: modest uptick vs. prior 3.7% — not alarming; reflects market hedging post-Q1 sell-off
-- **Interpretation**: 🟡 Low/modest. Does not amplify upside materially.
-
-### Insider Activity (Last 90 Days)
-
-| Date | Insider | Action | Size | Note |
-|------|---------|--------|------|------|
-| 2026-04-16 | Wang Xuning (Chairperson) | RSU vest | 461,334 sh | Equity comp (not open-market) |
-| 2026-03 | Adam Quigley (CFO) | Open-market sale | 2,620 sh @ ≈$114.36 | Small; routine |
-| 2026-02-28 | Mark Barrocas (CEO) | RSU vest / tax withhold | 467,909 sh vested; 182,904 withheld | Tax-cover disposal @$122.87; not open-market sell |
-| 2026-02-28 | Neil Shah (CCO) | RSU exercise | 73,016 sh | Routine |
-| 2026-02-28 | Pedro Lopez-Baldrich (CLO) | RSU vest / tax withhold | 43,680 sh vested; 19,581 withheld | Tax-cover @$122.87 |
-
-*Sources: [stocktitan.net Form 4 filings](https://www.stocktitan.net/sec-filings/SN/), [OpenInsider](http://openinsider.com/)*
-
-**Net signal**: 🟡 Neutral — all transactions are equity-comp vesting or routine tax-cover disposals; no open-market cluster purchases or sales. JS Global secondary remains the key overhang.
-
-### Recent Corporate News (Since Apr 26, 2026)
-
-- **[2026-05-06] [Earnings]** — ✅ Q1 2026 delivered: Rev $1,412.8M (+15.6%), Adj EBITDA $235.4M (+17.5%, 16.7% margin), Adj EPS $1.09 (+25.3%, beat $1.01 est.); FY26 guide raised to +11.5–12.5% / $6.00–6.10 EPS; Shark ChillPill + BlastBoss launched (now 39 total subcategories); buyback $18.5M deployed. ([SN Q1 2026 press release](https://ir.sharkninja.com/news/news-details/2026/SharkNinja-Reports-First-Quarter-2026-Results/default.aspx); [Q1 transcript](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/))
-- **[2026-05-07]** — Stock –2.4% pre-market post-print; closed ≈$111.67 vs. ≈$113 prior session — modest sell-on-news despite beat + guide raise (likely GM –100bps disappointment + light buyback pace).
-- **[2026-05-07]** — JPMorgan raised PT $144 → $146; Oppenheimer raised PT $140 → $145.
-- **[2026-05-04]** — Canaccord raised PT $160 → $161 ahead of Q1 print.
-- **[Prior] [2026-04-17]** — JPMorgan PT cut $152 → $144 on tariff caution `[link pending]`
-- **[Prior] [2026-02-11]** — Q4 2025 / FY2025: Rev $2.1B (+17.6%), Adj EBITDA $395M (+36%), Adj EPS $1.93; inaugural $750M buyback authorized. ([SN Q4 2025 PR](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2025-results/))
-
-### Upcoming Catalysts
-
-| Date | Event | Why It Matters |
-|------|-------|----------------|
-| 📅 **≈Aug 2026** (est.) | **Q2 2026 earnings** | GM recovery pace vs. 1H tariff drag; intl growth vs. 40% mix target; buyback acceleration; new-category reveal #2 |
-| H2 2026 | Holiday product launch slate | Innovation pipeline; SKU count toward 45 subcategories |
-| Q1 2027 (est.) | FY2025 20-F filing / FY2026 filing cycle | Risk-factor diff; segment granularity |
-| ⚠️ Ongoing | Tariff policy developments | SEA rates now 10% (from 20%); China still at elevated level; any reversal is downside risk |
-| Ongoing | JS Global secondary action | Overhang; any block trade <$110 is a thesis-break trigger |
-
----
-
-## Section 10 — BAIT Framework
-
-### B — Behavioral: **Moderate**
-
-–16.7% from 52-wk highs; stock sold off 2.4% pre-market post a beat + guide raise — classic sell-the-news on GM compression (–100 bps adj GM). Sentiment is positive on consensus (+30% upside to median) but the near-term behavioral dynamic is that the market is anchoring on GM miss rather than the guide raise and international re-acceleration. **The residual behavioral edge: market perceives tariff exposure as still present (correct) but underweights that (a) SEA rates are now 10% not 20% and (b) international's +31.6% is well above the "low 20s" CFO target — both are Q2 upside catalysts.**
-
-### A — Analytical: **Moderate-Strong**
-
-- **International re-acceleration under-modeled** — Q1 +31.6% vs. "low 20s" CFO guidance; beauty +40.8%. Sell-side models likely assumed mid-20s international for full year.
-- **SEA tariff rate cut** (20% → 10%) is a 2H 2026 GM tailwind not embedded in pre-Q1 models; Q1 GM drag was partly one-time sourcing mix and resin; structural rate is lower.
-- **Two new 2026 categories** not fully valued bottom-up; each historical category-creation (CREAMi, FlexStyle) has delivered $200M+ run-rates within two years.
-- **Buyback optionality** — $731.5M remaining; if management accelerates from Q1's $18.5M pace, EPS accretion is not in consensus.
-
-### I — Informational: **Moderate**
-
-- Q1 2026 transcript details on Mexico direct-model transition ("outstanding") and UK +18% are underdiscussed in aggregator summaries.
-- ChillPill and BlastBoss category-level revenue run-rate disclosure will be a Q2 catalyst.
-- 20-F FY2025 text full extraction still `[link pending]` — potential informational edge on risk-factor and segment granularity.
-
-### T — Technical: **Moderate**
-
-- Trading $111.67 — below the prior ≈$115 support level post-Q1 sell-off.
-- 200DMA support ≈$105 — attractive entry zone.
-- Short interest 4.0% of shares; 2.88 days-to-cover; benign.
-- $128–130 overhead supply zone (prior resistance + prior JPM target).
-
-### BAIT Verdict
-
-🟢 **Triple-lens** (A Moderate-Strong; B Moderate; I Moderate; T Moderate). Conviction: **Moderate-High**. Q1 2026 does not change the A-lens edge materially — sell-side is now somewhat better informed on supply-chain de-risking but still not fully modeling international re-acceleration or SEA tariff tailwind. The B-lens opportunity is the Q1 sell-on-news reaction to a beat-and-raise.
-
----
-
-## Section 11 — Bull / Bear / Base Cases
-
-*All scenarios are 5-year terminal (end-2030E). Probabilities sum to 100%. Per Rule #24.*
-
-### 🟢 Bull Case — $210 by 2030 (+88%, ≈14% CAGR) — **Probability: 30%**
-
-- 2030 revenue $11.5B (CAGR ≈11%)
-- Adj EBITDA margin 19.5% ($2.24B)
-- Adj EPS $12.00
-- 17.5× P/E (slight compression from current 18.5× on scale)
-- $750M buyback substantially executed; share count ≈135M
-- SEA tariff rates stabilize at 10%; GM normalizes to 50%+ by 2028
-- **Requires**: international 40%+ mix achieved by 2027; 4+ new categories at $200M+ run-rate; beauty + outdoor build as durable pillars; Dyson/Amazon disruption contained
-
-### 🟡 Base Case — $145 by 2030 (+30%, ≈5.4% CAGR) — **Probability: 50%**
-
-- 2030 revenue $9.5B (CAGR ≈7%)
-- Adj EBITDA margin 17.5% ($1.66B)
-- Adj EPS $8.50
-- 17× P/E (modest compression)
-- **Requires**: FY26 guide holds (+11.5–12.5%); 2H GM recovery delivers; JS Global overhang digested slowly; innovation cadence ≈25 products/yr
-
-### 🔴 Bear Case — $75 by 2030 (–33%, ≈–8% CAGR) — **Probability: 20%**
-
-- Product cycle miss on a next-gen category + GM fails to recover in 2H 2026 + JS Global secondary at <$100
-- 2030 revenue $8.5B (CAGR ≈4%)
-- Adj EBITDA margin 13%
-- Adj EPS $5.50
-- 13.5× P/E (re-rating to legacy-appliance peer multiple)
-
----
-
-## Section 12 — Probability-Weighted Expected Value
-
-| Scenario | Terminal (2030E) Price | Probability | PW Contribution |
-|----------|------------------------|-------------|-----------------|
-| Bull | $210 | 30% | $63.00 |
-| Base | $145 | 50% | $72.50 |
-| Bear | $75 | 20% | $15.00 |
-| **PW EV (5-yr)** | | | **≈$150** |
-
-| Current Price | PW EV | Return (5-yr) | Annualized |
-|---------------|-------|---------------|------------|
-| $111.67 | $150 | **+34%** | ≈+6.0%/yr |
-
-### Risk/Reward Interpretation (per Rule #24)
-
-Anchored to Section 11 Bull / Bear terminals vs. current $111.67:
-
-- **Bull upside**: ($210 − $111.67) / $111.67 = **+88%**
-- **Bear downside**: ($75 − $111.67) / $111.67 = **–33%**
-- **Headline R/R**: **≈2.7:1** (Bull / Bear), favorable
-
-**Interpretation**: Q1 2026 updated scenarios: Bull raised (from $185 → $210, 5-yr vs. prior 3-yr; international re-acceleration + SEA tariff tailwind add ≈1 yr of additional compounding); Bear raised slightly (from $80 → $75 at 5-yr as GM-recovery-failure risk becomes the dominant bear path rather than China tariff). PW EV ≈$150 vs. $111.67 spot = +34% / ≈6.0%/yr annualized. R/R improved to ≈2.7:1 from prior 1.9:1 on 3-yr basis. **§13 entry, trim, and exit zones derive mechanically from this PW EV per Rule #24.**
-
-*Note: Prior wiki used 3-year (2028) terminal horizon. Migrated to 5-year (2030E) per Rule #24 v2.14. Prior PW EV was $144 on 3-yr; new PW EV is $150 on 5-yr, directionally consistent.*
-
----
-
-## Section 13 — Recommendation & Bottom Line
-
-**Thesis in one sentence**: SharkNinja is a serial-innovation consumer-products platform that delivered a Q1 2026 beat-and-raise (+15.6% sales, +31.6% international, FY26 guide raised to +11.5–12.5%) while SEA tariff rates halved (20% → 10%), de-risking the prior central overhang and setting up a 2H GM recovery — at $111.67 with 5-year PW EV ≈$150 (+34%) and R/R ≈2.7:1, the setup is Initiate-grade.
-
-**For a non-holder**: 🟢 **Initiate** at $111.67 — the post-Q1 sell-off (–2.4% pre-market on a beat + raise) is the entry. PW EV of $150 provides +34% over 5 years; entry zone $95–110 is now current. Add meaningfully at $95–105 on further weakness.
-
-**For a current holder**: 🟢 **Hold / Add on weakness**. Below $105 is an Add zone aligned to 200DMA. FY26 guide is raised; tariff situation structurally improved; GM recovery is the 2H watch item.
-
-🎯 **Attractive entry zone**: **$95 – $110** (rationale: ≤PW EV − 27% MoS; ≈15–18× FY26E EPS; near 200DMA; cushions GM-recovery-failure scenario; current price $111.67 is at the top edge of this zone)
-
-🎯 **Trim zone**: **$165 – $210** (rationale: approaching Bull case terminal value of $210; P/E expansion toward 20–22× FY26E implies $120–130 in FY26, so $165+ implies re-rate + multi-year compounding = right to take size off)
-
-🔴 **Exit / avoid zone**: **>$210** (rationale: exceeds 5-yr Bull scenario terminal; requires sustained 22×+ P/E on FY30E — not asymmetric at that price)
-
-**Thesis-break triggers** ⚠️ (would force re-rating toward Reduce / Exit):
-
-- ⚠️ FY26 guide cut at any quarterly print (raised post-Q1 — any reversal is a break)
-- ⚠️ Q2 2026 adj GM fails to recover — stays at or below 49.2% — signals resin/tariff headwinds are structural, not 1H transient
-- ⚠️ Two consecutive quarters of <8% revenue growth
-- ⚠️ A major product launch (next CREAMi-class) commercial flop in H2 2026 slate
-- ⚠️ JS Global secondary >$1B at <$110 (now at the current price — highly relevant trigger)
-- ⚠️ Adj EBITDA margin compresses below 15% in any quarter
-- ⚠️ Amazon channel policy change reducing SN shelf placement materially
-- ⚠️ SEA tariff rates re-escalate back to 20%+ AND management signals insufficient margin offset
-- ≈≈⚠️ Pause / removal of $750M buyback authorization≈≈ — reduced priority given Q1 demonstrated pace is opportunistic/slow; not a near-term floor
-
-📅 **Next review trigger**: **Q2 2026 earnings (≈Aug 2026)**. Key items: (1) Q2 adj GM vs. 49.2% Q1 — does 2H recovery begin?, (2) international growth pace vs. Q1's +31.6% and "low 20s" CFO guide — is +31% an aberration or new run-rate?, (3) second new 2026 category announcement, (4) buyback pace acceleration (or lack thereof), (5) any tariff policy developments on China rate.
-
----
+The model builds the four categories separately, each with a growth rate and one adjusted operating margin, then deducts interest and tax to adjusted EPS. FY2026 is calibrated to the November guide. Because adjusted EPS excludes SBC, the exit multiple applies to owner earnings per share, which is adjusted EPS less after-tax SBC, after an 85% cash conversion that is above the 62–78% recent history because slower growth ties up less working capital. The exit multiple is 24 times owner earnings in the Base, which implies perpetual growth of about 4.6%, below the 4.85% 10-year Treasury yield. Here is the Base case, with inputs highlighted:
+
+| $ Billion | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
+|---|---|---|---|---|---|---|
+| **Cleaning revenue** | 2.3 | 2.4 | 2.5 | 2.6 | 2.7 | 2.8 |
+|  YoY growth | 4.0% | **4.0%** | **4.0%** | **4.0%** | **4.0%** | **4.0%** |
+|  Operating margin | 16.4% | 16.2% | 16.0% | 15.9% | 15.7% | **15.5%** |
+|  Operating profit | 0.38 | 0.39 | 0.40 | 0.41 | 0.42 | 0.43 |
+| **Cooking and Beverage revenue** | 2.3 | 2.6 | 2.9 | 3.2 | 3.6 | 4.1 |
+|  YoY growth | 12.0% | **12.0%** | **12.0%** | **12.0%** | **12.0%** | **12.0%** |
+|  Operating margin | 16.4% | 16.2% | 16.0% | 15.9% | 15.7% | **15.5%** |
+|  Operating profit | 0.38 | 0.42 | 0.46 | 0.51 | 0.57 | 0.63 |
+| **Food Preparation revenue** | 1.8 | 2.0 | 2.1 | 2.4 | 2.6 | 2.9 |
+|  YoY growth | 10.0% | **10.0%** | **10.0%** | **10.0%** | **10.0%** | **10.0%** |
+|  Operating margin | 16.4% | 16.2% | 16.0% | 15.9% | 15.7% | **15.5%** |
+|  Operating profit | 0.29 | 0.32 | 0.34 | 0.37 | 0.41 | 0.44 |
+| **Beauty and Home Environment revenue** | 1.2 | 1.4 | 1.6 | 1.8 | 2.1 | 2.4 |
+|  YoY growth | 15.0% | **15.0%** | **15.0%** | **15.0%** | **15.0%** | **15.0%** |
+|  Operating margin | 16.4% | 16.2% | 16.0% | 15.9% | 15.7% | **15.5%** |
+|  Operating profit | 0.20 | 0.23 | 0.26 | 0.29 | 0.33 | 0.38 |
+| Corporate and other | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) |
+| **Total revenue** | 7.6 | 8.3 | 9.1 | 10.0 | 11.0 | 12.1 |
+| **Operating profit** | 1.24 | 1.35 | 1.46 | 1.59 | 1.73 | 1.88 |
+|  Operating margin | 16.4% | 16.2% | 16.0% | 15.9% | 15.7% | 15.5% |
+| Net income | 0.95 | 1.03 | 1.12 | 1.22 | 1.33 | 1.45 |
+| Diluted shares (B) | 0.142 | 0.141 | 0.141 | 0.140 | 0.140 | 0.139 |
+|  Net share change | — | -0.4% | -0.4% | -0.4% | -0.4% | -0.4% |
+|  SBC (% of revenue) | 2.1% | 2.0% | 1.9% | 1.7% | 1.6% | 1.5% |
+| **Adjusted EPS** | $6.71 | $7.30 | $7.96 | $8.69 | $9.50 | $10.39 |
+|  YoY growth | — | 8.9% | 9.0% | 9.2% | 9.3% | 9.4% |
+| **Owner earnings per share (after SBC)** | $4.83 | $5.31 | $5.84 | $6.43 | $7.09 | $7.82 |
+
+*Base case. Highlighted cells are inputs; one margin input applies to all four categories because the company reports one segment. FY2026 is calibrated to the November guide ($6.65–6.75 adjusted EPS, +18–19% sales); the category split of FY2026 is an estimate. Source: author's model (model.json). Built with Claude. Bold cells are model inputs.*
+
+In the Base, sales grow about 10% a year, fading from 18% in FY2026, and the adjusted margin settles at 15.5%, below FY2025's 16.0% because tariffs stay and the refund does not recur. Owner earnings per share grow 10.1% a year to $7.82, which is adjusted EPS of $10.39. At 24 times, a share is worth about $188 in FY2031. The Bull needs about 14% sales growth and an 18.5% margin; the Bear has growth near 3% and a 12.5% margin.
+
+| Case | Prob. | 3P | Cleaning growth / margin | Cooking and Beverage growth / margin | Food Preparation growth / margin | Beauty and Home Environment growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bull** | 25% | Plausible | +6.0% / 18.5% | +16.0% / 18.5% | +13.0% / 18.5% | +20.0% / 18.5% | -0.8% | $11.47 | 18.9% | 25.0× owner earnings | $287 | 3.9% | 4.8% | New subcategories keep arriving at two a year, international passes 40% of sales, price increases resume and operating leverage lifts the adjusted margin to 18.5% by FY2031 (about 14% a year revenue growth); 25 times owner earnings, capped so implied growth stays under the 10-year Treasury. |
+| **Base** | 50% | Probable | +4.0% / 15.5% | +12.0% / 15.5% | +10.0% / 15.5% | +15.0% / 15.5% | -0.4% | $7.82 | 10.1% | 24.0× owner earnings | $188 | -4.6% | 4.6% | Growth fades from the FY2026 pace of about 18% to a five-year average near 10%; the margin settles at 15.5%, below FY2025's 16.0%, because tariffs stay at 10 to 12.5% and the refund benefit does not recur; 24 times owner earnings. |
+| **Bear** | 25% | Probable | +0.0% / 12.5% | +4.0% / 12.5% | +3.0% / 12.5% | +6.0% / 12.5% | +0.4% | $4.17 | -2.9% | 16.0× owner earnings | $67 | -22.4% | 2.6% | A hit cycle fades (air fryer, CREAMi and Luxe Café saturate), the three largest retailers (45.7% of FY2025 sales) take margin back, tariffs stay; growth about 3% and the margin 12.5%; the multiple returns to 16 times, a normal level for a consumer-durables company. |
+| **Priced-in (9%/yr)** | — | diagnostic | +7.6% / 20.9% | +19.2% / 20.9% | +15.4% / 20.9% | +24.0% / 20.9% | -1.1% | $15.19 | 25.8% | 24.0× owner earnings | $365 | 9.0% | 4.6% | Solved along Base → Bull for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +8.7% / 22.6% | +21.4% / 22.6% | +17.1% / 22.6% | +26.8% / 22.6% | -1.3% | $18.19 | 30.4% | 24.0× owner earnings | $437 | 13.0% | 4.6% | Solved along Base → Bull for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  |  | $182 | -5.1% |  |  |
+
+*Annual return = price change to the FY2031 value, with no dividend. Values apply the exit multiple to owner earnings per share (adjusted EPS less after-tax SBC, after an 85% cash conversion), because adjusted EPS excludes SBC. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved along the Base→Bull path at a 24× exit. Source: author's model. Built with Claude.*
+
+| Return math |  |
+|---|---|
+| PW return/yr vs. hurdle | **-5.1% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$99. 10-year Treasury 4.85%; the hurdle sits 8.2 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 10.1% + 0.0% dividend = **10.1%**. Re-rating subtracts 14.7 points from the Base return: the multiple compresses. |
+| Optionality | None valued. |
+| Price-implied expectations | At 9%, spot needs $19.31 of per-share earnings in the terminal year (25.8% a year) at 24×. |
+| EPV floor | $23–59 per share (three-year average owner earnings of $0.29B ÷ 9% ≈ $23; enterprise basis at a 15.5% margin on FY2025 sales, after tax and SBC, plus net cash ≈ $59). At least three-quarters of the price pays for growth that has not happened yet. The Bear ($67) sits just above the top of the EPV range because it keeps ~3% growth. |
+| Base rate / 3P | The Bull needs ~14% nominal (~11–12% real) sales growth for five years from a $7–12B base; about 15% of companies in that bucket have reached 10% real growth and 7.6% reached 15%, so it is plausible rather than probable. The Base (~10% nominal, ~7% real) is near the 40.6% that reach 5% real. |
+| Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 4.8%; Base 4.6%; Bear 2.6%. All below the risk-free rate. |
+| Break-even and price-implied Bear odds | Break-even <0% against 25% assigned; price-implied <0% at 9%. |
+| Year ten | Probably still growing at year ten only if two new subcategories a year keep working; by FY2031 the Base grows ~7% and the terminal multiple still does part of the work. |
+| R/R | **0.3:1** (Bull +21% / Bear −72%) |
+
+*Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude.*
+
+The price is higher than any of my scenarios supports. To earn an ordinary 9% a year at a 24 times exit, SharkNinja would need FY2031 adjusted EPS of about $19.31, growth of 25.8% a year in owner earnings, far above my Bull of $14.82. In scenario terms no Bear probability helps: the Bull-and-Base mix alone is worth less than $237 grown at 9%. To earn 13% a year it would need about $22.92 of adjusted EPS, 30.4% growth a year. Weighting Bull 25%, Base 50% and Bear 25% gives $182, a return of -5.1% a year and an entry price of $99. The business compounds owner earnings at about 10.1% at a flat multiple; the negative return comes entirely from the multiple falling from about 35 times to 24 times. Even the Bull, worth $287, earns only 3.9% a year.
+
+I tested whether I was too harsh. Valuing the Base on adjusted EPS at 26 times, the way the sell side does, gives about $270 and a return of about 2.6% a year; the stock needs both the adjusted-EPS convention and a multiple near today's for the Bull. Consensus has FY2027 adjusted EPS of $7.90, 16.7% above FY2026; my Base has FY2027 at $7.30, because the Q4 guide implies single-digit profit growth first.
+
+### Final Words
+
+SharkNinja is a better business than it was in May. Sales are growing at 20%, international is working, the buyback was spent when the stock was cheap, and management raises guidance when it has the evidence. If I had to pick a consumer-products company to own the business of in five years, I would pick this one over most of its peers.
+
+But the stock paid for all of that and for years more. At $237 the price assumes a margin that is growing, not shrinking, when ex-refund gross margin is down 100 basis points; cash flow that catches up with earnings; hit products that keep arriving; and no change in how three retailers treat their suppliers. The probability-weighted case returns -5.1% a year, and the stock is 0.3% from its high with every analyst at Buy and targets at $250. For someone who does not own it, the verb is Watch, with an entry price of about $99. For someone who owns it, the verb is Trim, because the price is above the probability-weighted value and below the Bull.
+
+What would change my mind? Three tests, fixed now with their consequences. A Q4 gross margin no worse than guided and an FY2027 guide with EBITDA leverage would show that the margin is real. Domestic growth of at least 10% would show that the hits are not fading. A 10-K with operating cash flow above $600 million and the material weaknesses remediated would show that earnings turn into cash. All three together would raise my Base probability, but they would not make a $237 stock cheap.
+
+*The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
+
+### Appendix: The Numbers
+
+The tables below carry the framework's required numbers. The argument for each is made in the chapters above.
+
+#### Five-year record
+
+| $B, except per share | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 |
+|---|---|---|---|---|---|
+| Revenue | 3.73 | 3.72 | 4.25 | 5.53 | **6.40** |
+| Operating margin (GAAP) | 11.8% | 8.6% | 8.8% | 11.6% | **14.4%** |
+| Adjusted EPS | n/a | n/a | $3.22 | $4.37 | **$5.28** |
+| GAAP diluted EPS | $2.38 | $1.67 | $1.20 | $3.11 | $4.94 |
+| Operating cash flow | 0.23 | 0.21 | 0.28 | 0.45 | 0.63 |
+| Capex | 0.05 | 0.08 | 0.12 | 0.14 | 0.15 |
+| Maintenance capex (est.) | 0.05 | 0.08 | 0.10 | 0.09 | 0.11 |
+| **Owner earnings** | 0.17 | 0.12 | 0.13 | 0.27 | **0.48** |
+| Owner earnings per share | $1.20 | $0.86 | $0.94 | $1.93 | **$3.36** |
+| Owner earnings ÷ GAAP net income | 50% | 51% | 78% | 62% | 68% |
+| Dividends | 0.0 | 0.0 | 0.15 (pre-spin) | 0.0 | 0.0 |
+| Buybacks | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Net debt incl. leases | n/a | 0.24 | 0.72 | 0.58 | **0.12** |
+| Invested capital | n/a | 2.07 | 2.20 | 2.51 | 2.80 |
+| **ROIC** (NOPAT at ~23%) | n/a | 11.9% | 13.1% | 19.6% | **25.6%** |
+| **3-yr incremental ROIC** | — | — | — | — | **64%** (NOPAT +$0.47B on +$0.73B of capital) |
+| Reinvestment rate (3-yr, Δ invested capital ÷ NOPAT) | — | — | — | — | 49% |
+| SBC % of revenue | 0.4% | 0.2% | 1.1% | 1.5% | 0.7% (9M FY2026: 2.3%) |
+| FCF conversion (FCF ÷ net income) | 55% | 54% | 95% | 70% | 70% |
+| Net debt ÷ adjusted EBITDA | — | — | 1.0× | 0.6× | 0.1× |
+| Interest coverage (EBIT ÷ interest) | n/d | n/d | n/d | n/d | n/d (9M FY2026: ~24×) |
+| Receivable days (year-end receivables ÷ sales × 365) | n/d | 75 | 85 | 84 | **95** |
+| Diluted shares (M) | 139 | 139 | 139 | 141 | **142** |
+| Net share change | — | 0.0% | 0.0% | +1.4% | +0.7% |
+| SBC ÷ owner earnings | 8% | 5% | 36% | 31% | 9% |
+
+*Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json); adjusted EPS from releases. Capital rows are [Derived]: invested capital = equity + debt + operating leases (FY2023 on) − cash, FY2022 without leases; NOPAT = GAAP operating income × (1 − 23%), a normalized rate because FY2023's reported rate was 43%; owner earnings = CFO − SBC − maintenance capex (capex less 3.75% × Δ revenue); ROIIC runs FY2022 to FY2025 and is flattered by a low base and by growth that came from working capital the equity build only partly captures. FY2021 predates the spin and uses carve-out financials. Net debt falls because cash rose, not because owner earnings did. Cycle position: FY2025 operating margin of 14.4% is the top of a 5-year range of 8.6–14.4%, and earlier years were depressed by pandemic-era freight and a pre-spin cost base, so I do not read it as a cycle peak. Built with Claude.*
+
+#### Growth levers
+
+| Lever | Contribution now | Runway | Evidence | Management intent | Stage |
+|---|---|---|---|---|---|
+| Market growth | ~2–3 pts | Long | Management's TAM estimate is about $130B (Q3 call); small-appliance categories grow low single digits | Keep adding categories | Proven |
+| Share gain | **+21.2%** sales | 3–5 yrs | Floorcare +4%, kitchen +18–37%, beauty +46%; Shark is the #1 U.S. floorcare brand (Circana, per 10-K) | Grow faster than category | Proven |
+| Price and mix | ~0 | Resuming | Price increases were delayed once the refund was visible; management expects them to resume exiting 2026 | Resume increases late 2026 and into 2027 | Option |
+| Attach / new products | Largest | Ongoing | 41 subcategories today; Luxe Café, Crispi, skincare, fans; two more subcategories planned for 2027 | Two new subcategories a year | Proven |
+| New geographies | International 33.5% of Q3 sales | 5+ yrs | Spain and Italy converting from distributors to direct; Mexico as the model; TikTok Shop live in 7 countries at Q2, 14 by holiday | International reaccelerates in Q4 | Scaling |
+| M&A | 0 | — | No acquisitions since the 2023 spin | None stated | Option |
+| Margin | −100 bps gross (ex-refund) | 2–3 yrs | Opex leverage is the 2027 goal: adjusted EBITDA dollars faster than sales | "Grow adjusted EBITDA dollars faster than net sales" in 2027 | Scaling |
+| Share count | −0.4%/yr (Base) | 5 yrs | $169.7M bought in 9M FY2026 against SBC of $119.6M; $580M left | Use "opportunistically" | Scaling |
+
+*Source: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm), [Q3 call summaries](https://www.marketbeat.com/instant-alerts/transcript-sharkninja-q3-earnings-call-highlights-2026-11-08/), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm); stage and runway are the author's. The one-segment company does not disclose contribution by lever. Built with Claude.*
+
+#### Moat, customer and profit pool
+
+| Read | Call | Evidence |
+|---|---|---|
+| Mechanism | **Branding** + **process power** (a repeatable product-development and supply-chain engine) | Two brands each above $1B; 41 subcategories entered, two more a year planned; revenue +30% in FY2024 and +21% in Q3 2026; products are made by third parties in six countries, so the edge is design, speed and marketing, not a factory |
+| Trend | **Stable**, not widening | Sales +21% shows share gain, but gross margin ex-refund is down about 100 bps and price increases were deferred; I moved this from widening in May because the margin evidence does not support it |
+| Profit pool | **Shared with the big three retailers** | Amazon, Costco and Walmart were 45.7% of FY2025 sales; Customer A was 22.7% of nine-month sales and 28.8% of receivables; TikTok Shop and direct shift some power back to the brand |
+| Customer | Households replacing or adding small appliances | Repeat is a product-cycle story, not a subscription; the 10-K cites 180+ retailers; no retention or CAC data are disclosed; advertising is 9.9% of sales |
+
+*7 Powers vocabulary (Helmer). Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm) and [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm); assessments are the author's. Built with Claude.*
+
+#### Competitors
+
+| Competitor | Position | Threat |
+|---|---|---|
+| **Dyson** | Premium floorcare and hair care, private | Medium; sets the premium price ceiling in both Shark's cleaning and beauty rings |
+| **iRobot, Roborock, Ecovacs** | Robot vacuums | Medium; Cleaning grew only +4.1% in Q3 |
+| **Whirlpool (KitchenAid), De'Longhi, Breville** | Established kitchen brands; Whirlpool's total return since July 2023 was −78% | Low-Med; incumbents have ceded share, which is evidence for SharkNinja's pace |
+| **Retailer private label** | Amazon, Costco and Walmart own brands | Medium; the same three customers are 45.7% of sales |
+
+*Threat reads are the author's and not primary; Whirlpool's return is from Yahoo Finance adjusted closes (see the opening chart). No competitor results were read for this refresh, a gap. Built with Claude.*
+
+#### Promises ledger
+
+| Promised | Where, when | Outcome |
+|---|---|---|
+| FY2026: sales +10–11%, adjusted EPS $5.90–6.00, 2026 as a "first full year of optimization" | [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm), Feb 11, 2026 | 🟢 Guide raised three times to +18–19% and $6.65–6.75; adjusted EBITDA +22% vs sales +18.5% at the midpoint |
+| Use the $750M buyback "opportunistically," no debt | Same release | 🟢 $169.7M bought, $99.7M of it in Q2 at $122 and $50.0M in Q3 at $171; no borrowing; $580M left |
+| Grow adjusted EBITDA dollars faster than sales in 2027; enter two new subcategories | Q3 2026 call, Nov 4, 2026 | 🟡 Pending; Q4 EBITDA guided +9% against sales +14–17% |
+
+*SharkNinja listed in July 2023 and has held no investor day that I found, so the ledger holds the most recent explicit commitments rather than ones three to five years old. Source: releases and call summaries cited in Sources. Built with Claude.*
+
+#### Risks and triggers
+
+| Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
+|---|---|---|---|---|
+| ⚠️ **Refund-flattered margin**: $134M of Q3 adjusted profit was 2026-duty refunds | High | Med | 🔴 **No**: the stock rose after the print | Q4 adjusted gross margin worse than −100 bps, or an FY2027 guide with no EBITDA leverage (test 1) |
+| ⚠️ **Earnings do not become cash, and the books are not clean**: nine-month OCF $107M, inventory +42.5% since December, receivables 95 days, material weaknesses in revenue, receivables, inventory and cost of sales | High | Med | 🔴 **No** | FY2026 OCF under $600M or weaknesses not remediated (test 3). The FY2025 10-K lists the weaknesses as unremediated at Dec 31, 2025; I did not check their status in the Q3 10-Q |
+| ⚠️ **Retailer concentration**: Amazon, Costco, Walmart 45.7% of sales; one customer 22.7% | High | Low-Med | 🟡 Partly | Loss of shelf or a price-matching demand from one of three |
+| ⚠️ **Hit-cycle fade**: Cooking and Beverage +36.6% on a few products | High | Med | 🔴 **No**: multiple assumes more hits | Domestic growth under 10% (test 2) |
+| ⚠️ **Controlling holder and conflicts**: Chairman Wang controls ~38.6% of votes; JS Global is a licensee, supplier and counterparty; he sold privately under a one-time blackout waiver in July | Med | Med | 🟡 Partly | A registered secondary below $200, or a related-party dispute |
+| ⚠️ **Pay tied to market cap and SBC**: SBC 2.3% of nine-month sales vs 0.7% in FY2025; market-cap RSUs; $13M discretionary bonus | Med | High | 🔴 **No**: adjusted EPS excludes it | SBC above 2% of sales without buybacks that offset it |
+
+*Filtered for materiality (risks that are worse here than at peers, not priced in, tied to a test, or a large bet). Assessments are the author's. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm), [DEF 14A](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm). Built with Claude.*
+
+Reflexive loop: none today; the company has no funding need. Ruin path: none; the $709 million term loan matures July 20, 2028 against $488 million of cash, $495 million of undrawn revolver and the $186 million refund received in October. The one loop to watch is Talent: SBC and market-cap RSUs get more expensive in shares if the stock falls.
+
+#### Catalysts
+
+| Date | Catalyst | Why it matters |
+|---|---|---|
+| ✅ Jun 18 | AGM: all seven directors re-elected; say-on-pay passed 115.5M to 9.2M; annual say-on-pay chosen | Governance clean; two directors drew 20–27M against |
+| ✅ Jul 10 | Chairman Wang sells part of his stake privately under a one-time blackout waiver ([8-K](https://www.sec.gov/Archives/edgar/data/1957132/000110465926082783/tm2620293d1_8k.htm)) | Controlling-holder supply, size undisclosed |
+| ✅ Aug 5 | Q2: sales +22.2%, guide raised to +16–17% and EPS $6.45–6.55 | Growth inflects; refund first included in guide |
+| ✅ Oct | $186.1M of refund claims received in cash | Q4 operating cash flow tailwind |
+| ✅ Nov 4 | Q3: sales +21.2%, adjusted EPS $2.34, guide to +18–19% and $6.65–6.75 | Stock +4.1% on the day, then +8% more by Nov 27 |
+| 📅 Holiday 2026 | TikTok Shop live in 14 countries; Spain and Italy about half direct, social or Amazon only | Tests the direct and social model on the biggest quarter |
+| 📅 Feb 2027 | Q4 FY2026 and FY2027 guide (date TBA) | Tests 1 and 2: margin without refunds, domestic growth |
+| 📅 Mar 2027 | FY2026 10-K | Test 3: cash flow and the material weaknesses |
+
+*Source: company filings and releases listed in Sources. Future dates are estimates from last year's calendar. Built with Claude.*
+
+#### Sentiment and positioning
+
+| Signal | Read |
+|---|---|
+| Analysts | 15 analysts: 13 Strong Buy, 2 Buy, 0 Hold; mean target $249.58, 5% above the price; Stifel initiated at $255 and UBS at $259 `[Analyst consensus]` |
+| Short interest | 7.44M shares, 8.6% of float, down 14% from 8.68M the month before; 5.3% of shares outstanding |
+| Insiders | CEO Barrocas sold 113,156 shares at about $221 on Nov 6, two days after earnings (≈$25M, 1.57M shares left); CCO Shah sold 40,000 at about $223 on Nov 6 and 50,000 at about $186 on Aug 26; no open-market buys |
+| Price | $236.98 is 0.3% below the $237.69 high; +112% since May 8; 52-week low $94.94; the S&P 500 is −0.8% over the same weeks |
+| Estimates | Consensus FY2026 adjusted EPS $6.77 and FY2027 $7.90 (+16.7%) vs the Q4 guide implying +2% to +7% `[Analyst consensus]` |
+
+*Context only; none of it moves a verb. Source: [StockAnalysis forecast](https://stockanalysis.com/stocks/sn/forecast/), [statistics](https://stockanalysis.com/stocks/sn/statistics/), Form 4s on [EDGAR](https://www.sec.gov/Archives/edgar/data/1957132/000090883426000512/xslF345X06/form4.xml). Built with Claude.*
+
+Appearances (R9): the IR events calendar was not read; I found no CEO or CFO appearance transcripts for May–November 2026 beyond the three earnings calls, and I cannot say whether any took place. There is no standalone shareholder letter (SharkNinja listed in July 2023). The full verbatim Q3 call transcript was not obtained; quotes come from secondary transcripts.
 
 ### Sources
 
-- [SharkNinja Investor Relations](https://ir.sharkninja.com/) (press releases, board info)
-- [SharkNinja Q1 2026 press release](https://ir.sharkninja.com/news/news-details/2026/SharkNinja-Reports-First-Quarter-2026-Results/default.aspx) (May 6, 2026)
-- [SharkNinja Q1 2026 earnings call transcript — Motley Fool](https://www.fool.com/earnings/call-transcripts/2026/05/06/sharkninja-sn-q1-2026-earnings-call-transcript/)
-- [Investing.com Q1 2026 transcript summary](https://www.investing.com/news/transcripts/earnings-call-transcript-sharkninja-beats-q1-2026-earnings-expectations-93CH-4671757)
-- [SharkNinja Q4 2025 / FY2025 press release](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2025-results/) (Feb 11, 2026)
-- [SharkNinja Q4 2024 / FY2024 press release](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2024-results/) (Feb 13, 2025)
-- [SharkNinja Q4 2025 earnings call transcript — Motley Fool](https://www.fool.com/earnings/call-transcripts/2026/02/11/sharkninja-sn-q4-2025-earnings-call-transcript/)
-- [SharkNinja FY2024 20-F — SEC EDGAR HTML](https://www.sec.gov/Archives/edgar/data/1957132/000195713225000006/sharkninja-20241231.htm) (`[link pending]` — direct fetch returned 403; key data triangulated from press releases)
-- [Yahoo Finance — SN](https://finance.yahoo.com/quote/SN) (live price 2026-05-09)
-- [stockanalysis.com — SN forecast](https://stockanalysis.com/stocks/sn/forecast/) (analyst consensus May 2026)
-- [stockanalysis.com — SN statistics](https://stockanalysis.com/stocks/sn/statistics/) (short interest May 2026)
-- [MarketBeat — SN](https://www.marketbeat.com/stocks/NYSE/SN/) (analyst consensus, earnings calendar)
-- [Canaccord raises PT — Investing.com](https://www.investing.com/news/analyst-ratings/canaccord-raises-sharkninja-stock-price-target-on-q1-expectations-93CH-4656074)
-- [MarketBeat — SN forecast](https://www.marketbeat.com/stocks/NYSE/SN/forecast/) (Oppenheimer PT raise)
-- JPMorgan PT cut April 17, 2026 `[link pending]`
-- JPMorgan PT raise May 7, 2026 `[link pending]`
-- [stocktitan.net — SN Form 4 filings](https://www.stocktitan.net/sec-filings/SN/) (insider activity)
-- [OpenInsider — SN](http://openinsider.com/) (insider activity)
-- [SEC EDGAR — SharkNinja filings index](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001957132&type=&dateb=&owner=include&count=40)
+[Q3 2026 release (8-K, Nov 4, 2026)](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm) · [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm) · [Q2 2026 release (8-K, Aug 5, 2026)](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000047/exhibit991pressreleaseofsh.htm) · [FY2025 / Q4 release (Feb 11, 2026)](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm) · [FY2024 release (FY2023 comparisons)](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2024-results/) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm) · [2026 proxy statement (DEF 14A)](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm) · [8-K, AGM results (Jun 18, 2026)](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm) · [8-K, blackout waiver for Chairman Wang (Jul 13, 2026)](https://www.sec.gov/Archives/edgar/data/1957132/000110465926082783/tm2620293d1_8k.htm) · [Q3 2026 call, Benzinga transcript via Webull](https://www.webull.com/news/15866000926546944) · [Q3 2026 call highlights, MarketBeat](https://www.marketbeat.com/instant-alerts/transcript-sharkninja-q3-earnings-call-highlights-2026-11-08/) · [Form 4, CEO sale (Nov 6, 2026)](https://www.sec.gov/Archives/edgar/data/1957132/000090883426000512/xslF345X06/form4.xml) · [SEC XBRL company facts (SN)](https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json) · [Yahoo Finance](https://finance.yahoo.com/quote/SN/) · [StockAnalysis: statistics and forecast](https://stockanalysis.com/stocks/sn/statistics/) · [FRED 10-year Treasury (DGS10)](https://fred.stlouisfed.org/series/DGS10)
+
+---
+
+*Analysis, not personal investment advice. Every figure traces to a linked primary source or carries a tag ([Estimate], [Analyst consensus], [Management guidance], [Derived]). No position sizing by design. Built from [report/](report/) by kg-investment-analysis v7; edit the sources there, not this file.*

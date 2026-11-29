@@ -1,0 +1,6 @@
+# SharkNinja Q3 2026 release (Nov 4 2026): labelled extract (summary of primary doc)
+Net sales $1,976.4M (+21.2%) vs $1,630.2M; 9M $5,154.7M (+19.9%). GAAP GM 59.2%; adj GM 55.9% (Q3'25 50.3%). Operating income GAAP $442.9M; adj $425.5M (+47.2%). Net income $338.4M; adj NI $330.9M. Diluted EPS $2.39; adj EPS $2.34 (+56.0%). Adj EBITDA $461.3M (23.3%). 9M adj EPS $4.68 vs $3.34.
+Categories Q3: Cleaning $617.2M +4.1%; Cooking & Beverage $597.7M +36.6%; Food Prep $485.5M +18.3%; Beauty & Home Environment $276.1M +45.8%. Domestic $1,313.7M +19.4%; International $662.7M +25.2%. US 61.9% of sales; UK 13.6%.
+FY2026 guide: net sales +18-19% (prior 16-17%); adj EPS $6.65-6.75 (prior 6.45-6.55); adj EBITDA $1,380-1,391M; tax 22-23%; diluted shares ~142.0M; capex $190-210M.
+Tariff refunds (IEEPA): $243.8M claims accepted recognized (GAAP GM); $109.6M for 2025 duties excluded from adjusted; $134.3M for 2026 duties included in adjusted GM; $45.2M payable to factory partners; ~$35.8M more for 2025 duties expected Q4. Outlook assumes tariffs 10% (Indonesia, Malaysia, Cambodia) and 12.5% (China, Vietnam, Thailand).
+Cash $487.8M; debt $708.8M; inventory $1,428.2M; 9M OCF $107.4M; 9M capex $124.6M. Buybacks Q3 293,132 sh $50.0M (avg $170.57); 9M 1,301,500 sh $169.7M (avg $130.38); ~$580M remains of $750M.

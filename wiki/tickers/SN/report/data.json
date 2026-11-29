@@ -1,0 +1,1373 @@
+{
+ "meta": {
+  "ticker": "SN",
+  "company": "SharkNinja, Inc.",
+  "title": "SharkNinja: A Better Business, a Much Higher Price",
+  "dek": "SharkNinja has raised its FY2026 earnings guide three times since February, and the stock has doubled since my last look in May. What does $237 assume that the business has not yet shown?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 236.98,
+  "price_note": "Nov 27, 2026 close (half-day session)",
+  "price_url": "https://finance.yahoo.com/quote/SN/",
+  "range52": [
+   94.94,
+   237.69
+  ],
+  "type": "Consumer-products platform (Shark and Ninja brands), outsourced manufacturing, sold through retail, marketplaces and direct",
+  "stage": "Scaling",
+  "cyclical": "No",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#0b5c8c",
+   "dark": "#7cc4ee"
+  },
+  "html_name": "SN-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../SN.md"
+ },
+ "verdict": {
+  "sentence": "An excellent growth business priced as if nothing can go wrong: at 35 times this year's adjusted EPS the probability-weighted case pays [[pw_return]] a year against the 13% hurdle, and the price sits at 0.3% below its 52-week high.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🔴",
+   "verb": "Trim"
+  },
+  "breaks_if": "Q4 adjusted gross margin falls by more than the ~100 bps guided once refunds are gone, or domestic growth drops below 10% against the toughest holiday compare, which would show the 21% quarters were refund- and reinvestment-aided.",
+  "multiple_label": "FY26E adjusted P/E",
+  "multiple": "≈35×",
+  "bait": "Double (B+A)",
+  "moat": "Narrow, stable",
+  "next": "Feb 2027 (Q4, date TBA)",
+  "price_implies": "~[[Priced-in.cagr]] owner-earnings growth"
+ },
+ "call": "Since I last looked on May 10 the business has delivered: sales growth went from 15.6% to 22.2% and 21.2%, the FY2026 adjusted EPS guide rose from $6.05 (midpoint) to $6.70, international is growing 25–37% and the buyback bought most of its shares near $122. The stock went from $112 to $237, so the multiple went from about 18× to about 35×. At $237 even a Bear weight of 0% does not earn an ordinary 9% a year; the price needs FY2031 adjusted EPS of about [[Priced-in.eps]], roughly [[Priced-in.cagr]] a year, against my Base of [[Base.eps]] and Bull of [[Bull.eps]]. What the market has right: sales momentum, category expansion and a company that raises guidance every quarter. What it may have wrong: Q3's 55.9% gross margin was lifted by about $134M of tariff refunds, management guided Q4 adjusted gross margin down about 100 bps and Q4 adjusted EBITDA up only about 9%, nine-month operating cash flow was $107M against $590M of net income, and SBC has roughly tripled as a share of sales. The PW case is worth [[pw_ev]] and returns [[pw_return]] a year with R/R of [[rr]]; it clears 13% only at about [[entry]]. This is a Watch for a non-holder and a Trim for a holder: the verb changed on price (the stock doubled), while the evidence on growth strengthened and the evidence on margin and cash weakened, as the update note explains.",
+ "tests": [
+  {
+   "claim": "That the margin holds once the refund is gone.",
+   "test": "in the Q4 FY2026 release (Feb 2027), adjusted gross margin down no more than about 100 bps year over year and an FY2027 guide that grows adjusted EBITDA dollars faster than net sales.",
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry [[test1.entry]].",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That domestic growth stays in double digits through the hardest compare.",
+   "test": "in the Q4 FY2026 release (Feb 2027), domestic net sales growth ≥10% against the social-commerce comparison, an FY2027 net sales guide of at least +10%, and Q1 FY2027 (May 2027) domestic growth ≥8%.",
+   "if_fail": "Base FY2031 owner earnings per share cut to ≈$6.80, growth near 7% (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]].",
+   "shift": {
+    "case": "Base",
+    "eps": 6.8
+   }
+  },
+  {
+   "claim": "That earnings turn into cash and the books are clean.",
+   "test": "in the FY2026 10-K (March 2027), operating cash flow ≥$600M including the October refund receipt, year-end inventory growth no faster than net sales growth, and the unremediated material weaknesses in revenue and receivables, and inventory and cost of sales, reported as remediated.",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, entry [[test3.entry]]; the Outsider grade is reviewed.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Two beat-and-raise quarters, a doubled stock and a halved margin of safety",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Adjusted gross margin recovers above Q1's 49.2% in Q2",
+     "result": "fail",
+     "evidence": "Q2 adjusted gross margin 48.7% (−70 bps); Q3's 55.9% was refund-lifted, about −100 bps without it"
+    },
+    {
+     "test": "No two consecutive quarters below 8% growth, EBITDA margin ≥15%",
+     "result": "pass",
+     "evidence": "Sales +22.2% and +21.2%; adjusted EBITDA margin 15.0% and 23.3%"
+    },
+    {
+     "test": "No controlling-holder secondary above $1B at a price under $110",
+     "result": "pass",
+     "evidence": "Chairman Wang sold part of his stake privately on Jul 10 (size undisclosed) with the stock near $150; no registered offering"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "Q3 2025",
+    "Q3 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Net sales by category**",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Cleaning (Shark floorcare, robots)",
+      "1,820",
+      "2,064",
+      "2,206",
+      "593",
+      "617"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Cooking and Beverage (Ninja)",
+      "1,442",
+      "1,718",
+      "1,816",
+      "438",
+      "598"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Food Preparation",
+      "654",
+      "1,179",
+      "1,551",
+      "410",
+      "486"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Beauty and Home Environment",
+      "339",
+      "569",
+      "826",
+      "189",
+      "276"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net sales",
+      "4,254",
+      "5,529",
+      "6,399",
+      "1,630",
+      "1,976"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Growth",
+      "+14.4%",
+      "+30.0%",
+      "+15.7%",
+      "+22.0%",
+      "**+21.2%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Net sales by geography**",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Domestic (U.S. and Canada)",
+      "3,018",
+      "3,796",
+      "4,307",
+      "1,100",
+      "1,314"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "International",
+      "1,236",
+      "1,733",
+      "2,093",
+      "529",
+      "663"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "International share",
+      "29.0%",
+      "31.3%",
+      "32.7%",
+      "32.5%",
+      "**33.5%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Profit (adjusted, non-GAAP)**",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA",
+      "720",
+      "951",
+      "1,136",
+      "317",
+      "461"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA margin",
+      "17.2%",
+      "17.2%",
+      "17.7%",
+      "19.4%",
+      "**23.3%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted gross margin",
+      "46.9%",
+      "49.1%",
+      "49.4%",
+      "50.3%",
+      "**55.9%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EPS",
+      "$3.22",
+      "$4.37",
+      "$5.28",
+      "$1.50",
+      "**$2.34**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "GAAP diluted EPS",
+      "$1.20",
+      "$3.11",
+      "$4.94",
+      "$1.33",
+      "$2.39"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Company reporting is one segment; categories and geography are disclosure splits and profit by category is not disclosed. Q3 2025 category and geography figures are [Derived] from reported Q3 2026 growth rates. FY2023 adjusted EBITDA margin is on adjusted sales of $4,176M. Source: [FY2025 release](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm), [FY2024 release](https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2024-results/), [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Quarterly, year over year",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 implied"
+   ],
+   "rows": [
+    [
+     "Net sales ($M)",
+     "2,101",
+     "1,413",
+     "1,766",
+     "1,976",
+     "~2,400–2,460"
+    ],
+    [
+     "Net sales growth",
+     "+17.6%",
+     "+15.6%",
+     "+22.2%",
+     "**+21.2%**",
+     "+14% to +17%"
+    ],
+    [
+     "Domestic growth",
+     "+15.7%",
+     "+8.4%",
+     "+15.5%",
+     "+19.4%",
+     "n/d"
+    ],
+    [
+     "International growth",
+     "+21.4%",
+     "+31.6%",
+     "+36.6%",
+     "+25.2%",
+     "re-accelerate (mgmt)"
+    ],
+    [
+     "Adjusted gross margin",
+     "48.2%",
+     "49.2%",
+     "48.7%",
+     "**55.9%**",
+     "~−100 bps y/y"
+    ],
+    [
+     "Adjusted gross margin, change y/y",
+     "+40 bps",
+     "−100 bps",
+     {
+      "v": "−70 bps",
+      "cls": "neg"
+     },
+     "+560 bps (about −100 bps without refunds)",
+     {
+      "v": "~−100 bps",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Adjusted EBITDA ($M)",
+     "395",
+     "235",
+     "265",
+     "461",
+     "~418–429"
+    ],
+    [
+     "Adjusted EBITDA growth",
+     "+36.0%",
+     "n/d",
+     "+18.6%",
+     "+45.7%",
+     "**~+9%**"
+    ],
+    [
+     "Adjusted EPS",
+     "$1.93",
+     "$1.09",
+     "$1.26",
+     "**$2.34**",
+     "~$1.97–2.07"
+    ],
+    [
+     "Adjusted EPS growth",
+     "+37.9%",
+     "+25.3%",
+     "+29.9%",
+     "+56.0%",
+     {
+      "v": "~+2% to +7%",
+      "cls": "neg"
+     }
+    ]
+   ],
+   "note": "Q4 2026 implied is the FY2026 guide ($6.65–6.75 adjusted EPS, $1,380–1,391M adjusted EBITDA, +18–19% sales) minus nine-month actuals, a [Derived] range; management said at the high end Q4 sales grow about 17% and adjusted EBITDA about 9%. Source: quarterly releases ([Q3](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm), [Q2](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000047/exhibit991pressreleaseofsh.htm), [FY2025](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm)), Q3 call via [MarketBeat](https://www.marketbeat.com/instant-alerts/transcript-sharkninja-q3-earnings-call-highlights-2026-11-08/). Built with Claude."
+  },
+  "refund": {
+   "columns": [
+    "Q3 2026, $ Million",
+    "Reported",
+    "Refund effect",
+    "Without 2026 refund"
+   ],
+   "rows": [
+    [
+     "Adjusted gross margin",
+     "55.9%",
+     "**+680 bps** ($134.3M ÷ $1,976M)",
+     "≈49.1%"
+    ],
+    [
+     "Adjusted operating income",
+     "425.5",
+     "134.3",
+     "≈291.2 (14.7% of sales vs 17.7% a year ago)"
+    ],
+    [
+     "Adjusted EPS",
+     "$2.34",
+     "≈$0.74 after 22.5% tax",
+     "≈$1.60 (+7% vs $1.50)"
+    ],
+    [
+     "Nine-month adjusted EPS",
+     "$4.68",
+     "≈$0.74",
+     "≈$3.94 (+18% vs $3.34), roughly the pace of sales (+19.9%)"
+    ],
+    [
+     "GAAP gross margin",
+     "59.2%",
+     "+$243.8M of claims (2025 and 2026 duties), less $45.2M owed to factory partners",
+     "—"
+    ]
+   ],
+   "note": "[Derived] columns assume the 22.5% tax rate and that none of the $134.3M was reinvested; management says part was, which would raise the underlying figures. 2025-duty refunds ($109.6M in Q3, about $35.8M more in Q4) are excluded from adjusted results. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm); author's arithmetic. Built with Claude."
+  },
+  "unit": {
+   "columns": [
+    "Per $100 of net sales",
+    "FY2025 actual",
+    "FY2026E guide",
+    "FY2026E without 2026 refund",
+    "Base FY2031",
+    "Bear FY2031"
+   ],
+   "rows": [
+    [
+     "Adjusted operating income",
+     "$16.0",
+     "$16.4",
+     "$14.6",
+     "$15.5",
+     "$12.5"
+    ],
+    [
+     "Less stock-based compensation",
+     "−$0.7",
+     "−$2.1",
+     "−$2.1",
+     "−$1.5",
+     "−$1.6"
+    ],
+    [
+     "Operating profit after SBC",
+     "$15.3",
+     "$14.3",
+     "$12.5",
+     "$14.0",
+     "$10.9"
+    ],
+    {
+     "cells": [
+      "After tax at 22.5% (owner profit)",
+      "**$11.9**",
+      "**$11.1**",
+      "**$9.7**",
+      "**$10.9**",
+      "**$8.4**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Market value per $100 of FY2026E sales (at $237)",
+     "—",
+     "$440",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Market value ÷ owner profit",
+     "—",
+     "≈40×",
+     "≈45×",
+     "—",
+     "—"
+    ]
+   ],
+   "note": "[Estimate]/[Derived]. FY2025 SBC is the $44M in [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json) (0.7% of sales); FY2026E uses nine-month SBC of $119.6M from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm), about 2.1% of full-year sales, which includes market-cap-vesting RSUs; the refund strip is the $134.3M of 2026-duty refunds as a share of FY2026E sales (1.8 points). Terminal columns come from model.json. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of Q3 2026 sales",
+    "Q3 growth",
+    "Main threat",
+    "~Exposure"
+   ],
+   "rows": [
+    [
+     "**1 · Floorcare and the mature core** (Cleaning)",
+     "31%",
+     "+4.1%",
+     "Dyson, iRobot and private label; tariffs on a China-heavy supply base; slow growth",
+     "Moderate; this ring funds the rest and is a #1 U.S. brand"
+    ],
+    [
+     "**2 · The kitchen engine** (Cooking and Beverage, Food Preparation)",
+     "55%",
+     "+36.6% and +18.3%",
+     "Hit-product saturation (air fryer, CREAMi, Luxe Café, Crispi); Amazon, Costco and Walmart pricing power",
+     "High; most of the growth and the multiple rest here"
+    ],
+    [
+     "**3 · New categories** (Beauty and Home Environment)",
+     "14%",
+     "+45.8%",
+     "A fashion cycle in hair and skin care; entry of established beauty brands",
+     "High on cycle risk; small base"
+    ]
+   ],
+   "note": "Shares of net sales, not profit: SharkNinja does not disclose profit by category. Exposure assessments are the author's. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm). Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "YoY",
+    "Adj. EPS",
+    "OCF",
+    "Capex",
+    "FCF",
+    "Dividends",
+    "Buybacks",
+    "Acquisitions",
+    "Total debt",
+    "Dil. shares (M)"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "3.7",
+     "—",
+     "n/a",
+     "0.23",
+     "0.05",
+     "0.18",
+     "0.0",
+     "0.0",
+     "0.0",
+     "n/a",
+     "139"
+    ],
+    [
+     "FY2022",
+     "3.7",
+     "−0.3%",
+     "n/a",
+     "0.21",
+     "0.08",
+     "0.13",
+     "0.0",
+     "0.0",
+     "0.0",
+     "0.44",
+     "139"
+    ],
+    [
+     "FY2023",
+     "4.3",
+     "+14.4%",
+     "$3.22",
+     "0.28",
+     "0.12",
+     "0.16",
+     "0.15 (pre-spin)",
+     "0.0",
+     "0.0",
+     "0.80",
+     "139"
+    ],
+    [
+     "FY2024",
+     "5.5",
+     "+30.0%",
+     "$4.37",
+     "0.45",
+     "0.14",
+     "0.31",
+     "0.0",
+     "0.0",
+     "0.0",
+     "0.78",
+     "141"
+    ],
+    [
+     "FY2025",
+     "6.4",
+     "+15.7%",
+     "$5.28",
+     "0.63",
+     "0.15",
+     "0.49",
+     "0.0",
+     "0.0",
+     "0.0",
+     "0.74",
+     "142"
+    ],
+    [
+     "9M FY2026",
+     "5.2",
+     "+19.9%",
+     "$4.68",
+     "0.11",
+     "0.12",
+     {
+      "v": "−0.02",
+      "cls": "neg"
+     },
+     "0.0",
+     "0.17",
+     "0.0",
+     "0.71",
+     "141.8"
+    ],
+    {
+     "cells": [
+      "Cumulative FY2021–9M 2026",
+      "",
+      "",
+      "",
+      "1.90",
+      "0.66",
+      "1.24",
+      "0.15",
+      "0.17",
+      "0.0",
+      "+$0.27B since FY2022",
+      "+2.8M"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Capex is purchases of property and equipment. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json); FY2026 from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm); adjusted EPS from releases. Debt is current plus non-current long-term debt. The FY2023 dividend was paid before the July 2023 spin. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size / weight",
+    "What it pays for",
+    "~Status"
+   ],
+   "rows": [
+    [
+     "**Annual cash bonus**",
+     "Target 200% of salary ($2.76M)",
+     "40% adjusted net sales growth, 60% adjusted net profit growth",
+     "Paid $3.27M (118.5% of target) for FY2025: sales +15.7% vs an 11.0% target, net profit +21.6% vs 14.0%"
+    ],
+    [
+     "**\"Exceptional leadership\" bonus**",
+     "$13.0M, FY2025",
+     "Discretionary, not tied to a published formula",
+     "Paid; 73% of FY2025 total pay of $17.8M"
+    ],
+    [
+     "**Time and performance RSUs**",
+     "Annual grant",
+     "15% adjusted net sales, 70% adjusted net profit, 15% adjusted operating cash inflows (3 years)",
+     "Grants before 2026 paid 100% of target"
+    ],
+    [
+     "**Market-based RSUs (Jan 2, 2026)**",
+     "Up to 100,000 shares for one named executive (Shah); CEO grant size not read",
+     "Market capitalization thresholds within five years",
+     "Vesting depends on the stock price; thresholds not in the extract I read"
+    ],
+    [
+     "**Return on invested capital**",
+     "0%",
+     "Not a metric",
+     "—"
+    ]
+   ],
+   "note": "Source: [DEF 14A, Apr 27, 2026](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm) (first 100K characters of 298K read; the market-cap thresholds footnote was truncated) and a Form 4 footnote. Pay is for growth and profit dollars, with no capital-efficiency metric. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "3.73",
+     "3.72",
+     "4.25",
+     "5.53",
+     "**6.40**"
+    ],
+    [
+     "Operating margin (GAAP)",
+     "11.8%",
+     "8.6%",
+     "8.8%",
+     "11.6%",
+     "**14.4%**"
+    ],
+    [
+     "Adjusted EPS",
+     "n/a",
+     "n/a",
+     "$3.22",
+     "$4.37",
+     "**$5.28**"
+    ],
+    [
+     "GAAP diluted EPS",
+     "$2.38",
+     "$1.67",
+     "$1.20",
+     "$3.11",
+     "$4.94"
+    ],
+    [
+     "Operating cash flow",
+     "0.23",
+     "0.21",
+     "0.28",
+     "0.45",
+     "0.63"
+    ],
+    [
+     "Capex",
+     "0.05",
+     "0.08",
+     "0.12",
+     "0.14",
+     "0.15"
+    ],
+    [
+     "Maintenance capex (est.)",
+     "0.05",
+     "0.08",
+     "0.10",
+     "0.09",
+     "0.11"
+    ],
+    [
+     "**Owner earnings**",
+     "0.17",
+     "0.12",
+     "0.13",
+     "0.27",
+     "**0.48**"
+    ],
+    [
+     "Owner earnings per share",
+     "$1.20",
+     "$0.86",
+     "$0.94",
+     "$1.93",
+     "**$3.36**"
+    ],
+    [
+     "Owner earnings ÷ GAAP net income",
+     "50%",
+     "51%",
+     "78%",
+     "62%",
+     "68%"
+    ],
+    [
+     "Dividends",
+     "0.0",
+     "0.0",
+     "0.15 (pre-spin)",
+     "0.0",
+     "0.0"
+    ],
+    [
+     "Buybacks",
+     "0.0",
+     "0.0",
+     "0.0",
+     "0.0",
+     "0.0"
+    ],
+    [
+     "Net debt incl. leases",
+     "n/a",
+     "0.24",
+     "0.72",
+     "0.58",
+     "**0.12**"
+    ],
+    [
+     "Invested capital",
+     "n/a",
+     "2.07",
+     "2.20",
+     "2.51",
+     "2.80"
+    ],
+    [
+     "**ROIC** (NOPAT at ~23%)",
+     "n/a",
+     "11.9%",
+     "13.1%",
+     "19.6%",
+     "**25.6%**"
+    ],
+    [
+     "**3-yr incremental ROIC**",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**64%** (NOPAT +$0.47B on +$0.73B of capital)"
+    ],
+    [
+     "Reinvestment rate (3-yr, Δ invested capital ÷ NOPAT)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "49%"
+    ],
+    [
+     "SBC % of revenue",
+     "0.4%",
+     "0.2%",
+     "1.1%",
+     "1.5%",
+     "0.7% (9M FY2026: 2.3%)"
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "55%",
+     "54%",
+     "95%",
+     "70%",
+     "70%"
+    ],
+    [
+     "Net debt ÷ adjusted EBITDA",
+     "—",
+     "—",
+     "1.0×",
+     "0.6×",
+     "0.1×"
+    ],
+    [
+     "Interest coverage (EBIT ÷ interest)",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d (9M FY2026: ~24×)"
+    ],
+    [
+     "Receivable days (year-end receivables ÷ sales × 365)",
+     "n/d",
+     "75",
+     "85",
+     "84",
+     {
+      "v": "**95**",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Diluted shares (M)",
+     "139",
+     "139",
+     "139",
+     "141",
+     "**142**"
+    ],
+    [
+     "Net share change",
+     "—",
+     "0.0%",
+     "0.0%",
+     "+1.4%",
+     "+0.7%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "8%",
+     "5%",
+     "36%",
+     "31%",
+     "9%"
+    ]
+   ],
+   "note": "Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json); adjusted EPS from releases. Capital rows are [Derived]: invested capital = equity + debt + operating leases (FY2023 on) − cash, FY2022 without leases; NOPAT = GAAP operating income × (1 − 23%), a normalized rate because FY2023's reported rate was 43%; owner earnings = CFO − SBC − maintenance capex (capex less 3.75% × Δ revenue); ROIIC runs FY2022 to FY2025 and is flattered by a low base and by growth that came from working capital the equity build only partly captures. FY2021 predates the spin and uses carve-out financials. Net debt falls because cash rose, not because owner earnings did. Cycle position: FY2025 operating margin of 14.4% is the top of a 5-year range of 8.6–14.4%, and earlier years were depressed by pandemic-era freight and a pre-spin cost base, so I do not read it as a cycle peak. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Contribution now",
+    "Runway",
+    "~Evidence",
+    "Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "~2–3 pts",
+     "Long",
+     "Management's TAM estimate is about $130B (Q3 call); small-appliance categories grow low single digits",
+     "Keep adding categories",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "**+21.2%** sales",
+     "3–5 yrs",
+     "Floorcare +4%, kitchen +18–37%, beauty +46%; Shark is the #1 U.S. floorcare brand (Circana, per 10-K)",
+     "Grow faster than category",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "~0",
+     "Resuming",
+     "Price increases were delayed once the refund was visible; management expects them to resume exiting 2026",
+     "Resume increases late 2026 and into 2027",
+     "Option"
+    ],
+    [
+     "Attach / new products",
+     "Largest",
+     "Ongoing",
+     "41 subcategories today; Luxe Café, Crispi, skincare, fans; two more subcategories planned for 2027",
+     "Two new subcategories a year",
+     "Proven"
+    ],
+    [
+     "New geographies",
+     "International 33.5% of Q3 sales",
+     "5+ yrs",
+     "Spain and Italy converting from distributors to direct; Mexico as the model; TikTok Shop live in 7 countries at Q2, 14 by holiday",
+     "International reaccelerates in Q4",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "0",
+     "—",
+     "No acquisitions since the 2023 spin",
+     "None stated",
+     "Option"
+    ],
+    [
+     "Margin",
+     "−100 bps gross (ex-refund)",
+     "2–3 yrs",
+     "Opex leverage is the 2027 goal: adjusted EBITDA dollars faster than sales",
+     "\"Grow adjusted EBITDA dollars faster than net sales\" in 2027",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "−0.4%/yr (Base)",
+     "5 yrs",
+     "$169.7M bought in 9M FY2026 against SBC of $119.6M; $580M left",
+     "Use \"opportunistically\"",
+     "Scaling"
+    ]
+   ],
+   "note": "Source: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm), [Q3 call summaries](https://www.marketbeat.com/instant-alerts/transcript-sharkninja-q3-earnings-call-highlights-2026-11-08/), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm); stage and runway are the author's. The one-segment company does not disclose contribution by lever. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Branding** + **process power** (a repeatable product-development and supply-chain engine)",
+     "Two brands each above $1B; 41 subcategories entered, two more a year planned; revenue +30% in FY2024 and +21% in Q3 2026; products are made by third parties in six countries, so the edge is design, speed and marketing, not a factory"
+    ],
+    [
+     "Trend",
+     "**Stable**, not widening",
+     "Sales +21% shows share gain, but gross margin ex-refund is down about 100 bps and price increases were deferred; I moved this from widening in May because the margin evidence does not support it"
+    ],
+    [
+     "Profit pool",
+     "**Shared with the big three retailers**",
+     "Amazon, Costco and Walmart were 45.7% of FY2025 sales; Customer A was 22.7% of nine-month sales and 28.8% of receivables; TikTok Shop and direct shift some power back to the brand"
+    ],
+    [
+     "Customer",
+     "Households replacing or adding small appliances",
+     "Repeat is a product-cycle story, not a subscription; the 10-K cites 180+ retailers; no retention or CAC data are disclosed; advertising is 9.9% of sales"
+    ]
+   ],
+   "note": "7 Powers vocabulary (Helmer). Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm) and [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm); assessments are the author's. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "FY2026: sales +10–11%, adjusted EPS $5.90–6.00, 2026 as a \"first full year of optimization\"",
+     "[Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm), Feb 11, 2026",
+     "🟢 Guide raised three times to +18–19% and $6.65–6.75; adjusted EBITDA +22% vs sales +18.5% at the midpoint"
+    ],
+    [
+     "Use the $750M buyback \"opportunistically,\" no debt",
+     "Same release",
+     "🟢 $169.7M bought, $99.7M of it in Q2 at $122 and $50.0M in Q3 at $171; no borrowing; $580M left"
+    ],
+    [
+     "Grow adjusted EBITDA dollars faster than sales in 2027; enter two new subcategories",
+     "Q3 2026 call, Nov 4, 2026",
+     "🟡 Pending; Q4 EBITDA guided +9% against sales +14–17%"
+    ]
+   ],
+   "note": "SharkNinja listed in July 2023 and has held no investor day that I found, so the ledger holds the most recent explicit commitments rather than ones three to five years old. Source: releases and call summaries cited in Sources. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Refund-flattered margin**: $134M of Q3 adjusted profit was 2026-duty refunds",
+     "High",
+     "Med",
+     "🔴 **No**: the stock rose after the print",
+     "Q4 adjusted gross margin worse than −100 bps, or an FY2027 guide with no EBITDA leverage (test 1)"
+    ],
+    [
+     "⚠️ **Earnings do not become cash, and the books are not clean**: nine-month OCF $107M, inventory +42.5% since December, receivables 95 days, material weaknesses in revenue, receivables, inventory and cost of sales",
+     "High",
+     "Med",
+     "🔴 **No**",
+     "FY2026 OCF under $600M or weaknesses not remediated (test 3). The FY2025 10-K lists the weaknesses as unremediated at Dec 31, 2025; I did not check their status in the Q3 10-Q"
+    ],
+    [
+     "⚠️ **Retailer concentration**: Amazon, Costco, Walmart 45.7% of sales; one customer 22.7%",
+     "High",
+     "Low-Med",
+     "🟡 Partly",
+     "Loss of shelf or a price-matching demand from one of three"
+    ],
+    [
+     "⚠️ **Hit-cycle fade**: Cooking and Beverage +36.6% on a few products",
+     "High",
+     "Med",
+     "🔴 **No**: multiple assumes more hits",
+     "Domestic growth under 10% (test 2)"
+    ],
+    [
+     "⚠️ **Controlling holder and conflicts**: Chairman Wang controls ~38.6% of votes; JS Global is a licensee, supplier and counterparty; he sold privately under a one-time blackout waiver in July",
+     "Med",
+     "Med",
+     "🟡 Partly",
+     "A registered secondary below $200, or a related-party dispute"
+    ],
+    [
+     "⚠️ **Pay tied to market cap and SBC**: SBC 2.3% of nine-month sales vs 0.7% in FY2025; market-cap RSUs; $13M discretionary bonus",
+     "Med",
+     "High",
+     "🔴 **No**: adjusted EPS excludes it",
+     "SBC above 2% of sales without buybacks that offset it"
+    ]
+   ],
+   "note": "Filtered for materiality (risks that are worse here than at peers, not priced in, tied to a test, or a large bet). Assessments are the author's. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm), [DEF 14A](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Jun 18",
+     "AGM: all seven directors re-elected; say-on-pay passed 115.5M to 9.2M; annual say-on-pay chosen",
+     "Governance clean; two directors drew 20–27M against"
+    ],
+    [
+     "✅ Jul 10",
+     "Chairman Wang sells part of his stake privately under a one-time blackout waiver ([8-K](https://www.sec.gov/Archives/edgar/data/1957132/000110465926082783/tm2620293d1_8k.htm))",
+     "Controlling-holder supply, size undisclosed"
+    ],
+    [
+     "✅ Aug 5",
+     "Q2: sales +22.2%, guide raised to +16–17% and EPS $6.45–6.55",
+     "Growth inflects; refund first included in guide"
+    ],
+    [
+     "✅ Oct",
+     "$186.1M of refund claims received in cash",
+     "Q4 operating cash flow tailwind"
+    ],
+    [
+     "✅ Nov 4",
+     "Q3: sales +21.2%, adjusted EPS $2.34, guide to +18–19% and $6.65–6.75",
+     "Stock +4.1% on the day, then +8% more by Nov 27"
+    ],
+    [
+     "📅 Holiday 2026",
+     "TikTok Shop live in 14 countries; Spain and Italy about half direct, social or Amazon only",
+     "Tests the direct and social model on the biggest quarter"
+    ],
+    [
+     "📅 Feb 2027",
+     "Q4 FY2026 and FY2027 guide (date TBA)",
+     "Tests 1 and 2: margin without refunds, domestic growth"
+    ],
+    [
+     "📅 Mar 2027",
+     "FY2026 10-K",
+     "Test 3: cash flow and the material weaknesses"
+    ]
+   ],
+   "note": "Source: company filings and releases listed in Sources. Future dates are estimates from last year's calendar. Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Dyson**",
+     "Premium floorcare and hair care, private",
+     "Medium; sets the premium price ceiling in both Shark's cleaning and beauty rings"
+    ],
+    [
+     "**iRobot, Roborock, Ecovacs**",
+     "Robot vacuums",
+     "Medium; Cleaning grew only +4.1% in Q3"
+    ],
+    [
+     "**Whirlpool (KitchenAid), De'Longhi, Breville**",
+     "Established kitchen brands; Whirlpool's total return since July 2023 was −78%",
+     "Low-Med; incumbents have ceded share, which is evidence for SharkNinja's pace"
+    ],
+    [
+     "**Retailer private label**",
+     "Amazon, Costco and Walmart own brands",
+     "Medium; the same three customers are 45.7% of sales"
+    ]
+   ],
+   "note": "Threat reads are the author's and not primary; Whirlpool's return is from Yahoo Finance adjusted closes (see the opening chart). No competitor results were read for this refresh, a gap. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "15 analysts: 13 Strong Buy, 2 Buy, 0 Hold; mean target $249.58, 5% above the price; Stifel initiated at $255 and UBS at $259 `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "7.44M shares, 8.6% of float, down 14% from 8.68M the month before; 5.3% of shares outstanding"
+    ],
+    [
+     "Insiders",
+     "CEO Barrocas sold 113,156 shares at about $221 on Nov 6, two days after earnings (≈$25M, 1.57M shares left); CCO Shah sold 40,000 at about $223 on Nov 6 and 50,000 at about $186 on Aug 26; no open-market buys"
+    ],
+    [
+     "Price",
+     "$236.98 is 0.3% below the $237.69 high; +112% since May 8; 52-week low $94.94; the S&P 500 is −0.8% over the same weeks"
+    ],
+    [
+     "Estimates",
+     "Consensus FY2026 adjusted EPS $6.77 and FY2027 $7.90 (+16.7%) vs the Q4 guide implying +2% to +7% `[Analyst consensus]`"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [StockAnalysis forecast](https://stockanalysis.com/stocks/sn/forecast/), [statistics](https://stockanalysis.com/stocks/sn/statistics/), Form 4s on [EDGAR](https://www.sec.gov/Archives/edgar/data/1957132/000090883426000512/xslF345X06/form4.xml). Built with Claude."
+  }
+ },
+ "charts": {
+  "since_spin": {
+   "type": "line",
+   "file": "series/since_spin.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600
+   ],
+   "tableEvery": 6,
+   "aria": "Total return index from July 2023 = 100 for SharkNinja, Whirlpool and the S&P 500",
+   "note": "Total return including dividends, monthly, July 31, 2023 (the month SharkNinja listed) = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "category_mix": {
+   "type": "bar100",
+   "keys": [
+    "Cleaning",
+    "Cooking and Beverage",
+    "Food Preparation",
+    "Beauty and Home Environment"
+   ],
+   "unit": "$M",
+   "valueLabel": "Net sales",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2023",
+     "values": [
+      1820,
+      1442,
+      654,
+      339
+     ]
+    },
+    {
+     "label": "FY2024",
+     "values": [
+      2064,
+      1718,
+      1179,
+      569
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      2206,
+      1816,
+      1551,
+      826
+     ]
+    },
+    {
+     "label": "Q3 2026",
+     "values": [
+      617,
+      598,
+      486,
+      276
+     ]
+    }
+   ],
+   "aria": "Share of net sales by category, FY2023 to Q3 2026",
+   "note": "Share of net sales by category. Profit by category is not disclosed. Source: company releases. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; one margin input applies to all four categories because the company reports one segment. FY2026 is calibrated to the November guide ($6.65–6.75 adjusted EPS, +18–19% sales); the category split of FY2026 is an estimate. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value, with no dividend. Values apply the exit multiple to owner earnings per share (adjusted EPS less after-tax SBC, after an 85% cash conversion), because adjusted EPS excludes SBC. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved along the Base→Bull path at a 24× exit. Source: author's model. Built with Claude."
+ },
+ "return_math": {
+  "epv": "$23–59 per share (three-year average owner earnings of $0.29B ÷ 9% ≈ $23; enterprise basis at a 15.5% margin on FY2025 sales, after tax and SBC, plus net cash ≈ $59). At least three-quarters of the price pays for growth that has not happened yet. The Bear ($67) sits just above the top of the EPV range because it keeps ~3% growth.",
+  "base_rate": "The Bull needs ~14% nominal (~11–12% real) sales growth for five years from a $7–12B base; about 15% of companies in that bucket have reached 10% real growth and 7.6% reached 15%, so it is plausible rather than probable. The Base (~10% nominal, ~7% real) is near the 40.6% that reach 5% real.",
+  "year_ten": "Probably still growing at year ten only if two new subcategories a year keep working; by FY2031 the Base grows ~7% and the terminal multiple still does part of the work.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 release (8-K, Nov 4, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm"
+  },
+  {
+   "label": "Q3 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm"
+  },
+  {
+   "label": "Q2 2026 release (8-K, Aug 5, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000047/exhibit991pressreleaseofsh.htm"
+  },
+  {
+   "label": "FY2025 / Q4 release (Feb 11, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm"
+  },
+  {
+   "label": "FY2024 release (FY2023 comparisons)",
+   "url": "https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2024-results/"
+  },
+  {
+   "label": "FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm"
+  },
+  {
+   "label": "8-K, AGM results (Jun 18, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm"
+  },
+  {
+   "label": "8-K, blackout waiver for Chairman Wang (Jul 13, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000110465926082783/tm2620293d1_8k.htm"
+  },
+  {
+   "label": "Q3 2026 call, Benzinga transcript via Webull",
+   "url": "https://www.webull.com/news/15866000926546944"
+  },
+  {
+   "label": "Q3 2026 call highlights, MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-sharkninja-q3-earnings-call-highlights-2026-11-08/"
+  },
+  {
+   "label": "Form 4, CEO sale (Nov 6, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000090883426000512/xslF345X06/form4.xml"
+  },
+  {
+   "label": "SEC XBRL company facts (SN)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001957132.json"
+  },
+  {
+   "label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/SN/"
+  },
+  {
+   "label": "StockAnalysis: statistics and forecast",
+   "url": "https://stockanalysis.com/stocks/sn/statistics/"
+  },
+  {
+   "label": "FRED 10-year Treasury (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  }
+ ],
+ "vars": {}
+}

@@ -1,0 +1,160 @@
+{
+ "spot": 236.98,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "risk_free": 0.0485,
+ "segment_names": {
+  "CLN": "Cleaning",
+  "CKB": "Cooking and Beverage",
+  "FPR": "Food Preparation",
+  "BHE": "Beauty and Home Environment"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.142,
+  "corp_pct": 0.0,
+  "other": -0.015,
+  "tax": 0.225,
+  "segments": {
+   "CLN": {
+    "rev": 2.3,
+    "margin": 0.164
+   },
+   "CKB": {
+    "rev": 2.3,
+    "margin": 0.164
+   },
+   "FPR": {
+    "rev": 1.775,
+    "margin": 0.164
+   },
+   "BHE": {
+    "rev": 1.208,
+    "margin": 0.164
+   }
+  },
+  "sbc_pct": 0.021,
+  "eps_excludes_sbc": true,
+  "oe_conversion": 0.85
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 25,
+   "basis": "owner",
+   "corp_pct": 0.0,
+   "tax": 0.225,
+   "dilution": 0.006,
+   "buyback": 0.014,
+   "sbc_pct": 0.014,
+   "segments": {
+    "CLN": {
+     "g": 0.06,
+     "m": 0.185
+    },
+    "CKB": {
+     "g": 0.16,
+     "m": 0.185
+    },
+    "FPR": {
+     "g": 0.13,
+     "m": 0.185
+    },
+    "BHE": {
+     "g": 0.2,
+     "m": 0.185
+    }
+   },
+   "tier": "Plausible",
+   "story": "New subcategories keep arriving at two a year, international passes 40% of sales, price increases resume and operating leverage lifts the adjusted margin to 18.5% by FY2031 (about 14% a year revenue growth); 25 times owner earnings, capped so implied growth stays under the 10-year Treasury."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 24,
+   "basis": "owner",
+   "corp_pct": 0.0,
+   "tax": 0.225,
+   "dilution": 0.006,
+   "buyback": 0.01,
+   "sbc_pct": 0.015,
+   "segments": {
+    "CLN": {
+     "g": 0.04,
+     "m": 0.155
+    },
+    "CKB": {
+     "g": 0.12,
+     "m": 0.155
+    },
+    "FPR": {
+     "g": 0.1,
+     "m": 0.155
+    },
+    "BHE": {
+     "g": 0.15,
+     "m": 0.155
+    }
+   },
+   "tier": "Probable",
+   "story": "Growth fades from the FY2026 pace of about 18% to a five-year average near 10%; the margin settles at 15.5%, below FY2025's 16.0%, because tariffs stay at 10 to 12.5% and the refund benefit does not recur; 24 times owner earnings."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 16,
+   "basis": "owner",
+   "corp_pct": 0.0,
+   "tax": 0.225,
+   "dilution": 0.007,
+   "buyback": 0.003,
+   "sbc_pct": 0.016,
+   "segments": {
+    "CLN": {
+     "g": 0.0,
+     "m": 0.125
+    },
+    "CKB": {
+     "g": 0.04,
+     "m": 0.125
+    },
+    "FPR": {
+     "g": 0.03,
+     "m": 0.125
+    },
+    "BHE": {
+     "g": 0.06,
+     "m": 0.125
+    }
+   },
+   "tier": "Probable",
+   "story": "A hit cycle fades (air fryer, CREAMi and Luxe Caf\u00e9 saturate), the three largest retailers (45.7% of FY2025 sales) take margin back, tariffs stay; growth about 3% and the margin 12.5%; the multiple returns to 16 times, a normal level for a consumer-durables company."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 24,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 24,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ }
+}

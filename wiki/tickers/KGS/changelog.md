@@ -4,6 +4,16 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-11-14 → 2026-11-29
+**Snapshot**: price $42.53 (Nov 27 close; −4.8% vs $44.69) · 52-wk $34.38–$77.68, −45.2% from high · short interest 7.10% of float (7.15M sh, down from 7.83M prior month) · consensus PT $72.50, Strong Buy, 15 analysts [Analyst consensus] · [Yahoo](https://finance.yahoo.com/quote/KGS/)
+**Dismissed**: EDGAR shows no 8-K since the Nov 9 earnings 8-K (and the Nov 5 Reg FD); only Form 4/144 filings, one Form 4 on Nov 18 whose owner could not be read (gap, below threshold of any cluster seen); the Nov 11–12 director buys are already logged; Simply Wall St pieces are recaps of the Q3 print; no ERCOT/Texas policy, power-contract, equity or debt action found; no analyst cluster found.
+
+**Recommendation**: Unchanged on the page (Watch ≤$43 / Hold). Spot $42.53 is now below the $43 entry and PW return/yr recomputes to about 13.3% on unchanged model inputs, so the stored verb is stale at this price; the next material event re-derives it. **Next trigger**: 📅 late Feb 2027 Q4 print (FY2027 capex plan, leverage ≤3.5×, any turbine contract).
+
+---
+
 ## [2026-11-14] — Q3 2026 earnings · price $44.69
 
 **Trigger**: Q3 print Nov 9; stock −23% from Sep 16, +10% from Nov 6.

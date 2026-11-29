@@ -4,6 +4,16 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-10-31 → 2026-11-29
+**Snapshot**: price $12.18 (Nov 27 close, +0.2% vs $12.16; range $10.33 close on Nov 20 to $14.06 on Nov 4) · 52-wk $10.28–$22.69, −46.3% from high, 15th %ile ([Yahoo chart data](https://finance.yahoo.com/quote/RIVN/)) · short interest ~13–15% of float, trend rising `[Estimate]` (Benzinga, differing methods; FINRA not re-pulled) · consensus target ~$17.84 (Benzinga, 15 Buy / 7 Hold / 5 Sell) vs $13.31 (TipRanks) `[Analyst consensus]`
+**Dismissed**: Class B conversion 8-K (Nov 15 trigger, filed Nov 17, [EDGAR](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000073/rivn-20261115.htm)): 3.9M ten-vote shares became one-vote Class A at the IPO fifth anniversary and were retired; share count unchanged at about 1,459.9M, so no dilution or cash effect · Seaport Global initiation (Buy, $18, Nov 24) and Stifel reiterate ($22, Nov 9): a single initiation, not a cluster · Also (e-bike spinoff) delivery pause: outside the core model · Form 4s filed Nov 17 (four) and Nov 24 (one): not read, OpenInsider unreachable, no transaction size known `[link pending]` · No equity or convertible offering, no new guidance, no appearances found; Dec 9 Autonomy and AI Day is the next scheduled disclosure.
+
+**Recommendation**: Unchanged (non-holder Watch, entry ≤$5.57; holder Trim; PW EV $10.26, −3.4%/yr at $12.18 against the 13% hurdle, so the verb is not stale). All three "Wrong About" tests remain 🟡 Pending (test 3: the stock is 1.5% above the $12 line, with no offering since July). **Next trigger**: 📅 Dec 9 Autonomy and AI Day · early-January Q4 deliveries (bar 23,193) · February Q4 print.
+
+---
+
 ## [2026-10-31] — Q3 2026 earnings (Oct 29) · migrated v6.0 → v7.0
 
 **Trigger**: Q3 2026 results and call, Oct 29 after the close. Price $12.42 (Oct 16) → $11.45 (Oct 29, a new 52-week low) → **$12.16** (Oct 30, +6.2% on the print). A material event on a v6 page, so the update is a full v7 deep dive ("The Car Works. Who Pays for the Loss?").

@@ -24,3 +24,8 @@ Rivian Automotive (CIK 0001874178). Updated 2026-10-31 for the Q3 2026 print (Oc
 - **Short interest** from StockAnalysis (Oct 30); FINRA settlement-date data not re-pulled.
 - Form 4s read from OpenInsider's table, not the XML; its price column is unreliable.
 - WebFetch returns summaries, not verbatim text, for some pages.
+
+## Quiet-week sweep (2026-11-29)
+
+- Price/range from Yahoo chart API (curl, works); Class B conversion 8-K read via WebFetch (https://www.sec.gov/Archives/edgar/data/1874178/000187417826000073/rivn-20261115.htm), no extract stored.
+- Gaps: Form 4s of Nov 17 and Nov 24 not read (OpenInsider unreachable to scripts and WebFetch); short interest and consensus from Benzinga search snippets, not FINRA; Q3 10-Q still unread.

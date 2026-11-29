@@ -1,0 +1,1352 @@
+{
+ "meta": {
+  "ticker": "LOW",
+  "company": "Lowe's Companies, Inc.",
+  "title": "Lowe's: A Fair Price for a Margin That Has Not Yet Turned",
+  "dek": "Six quarters of positive comps, two margin cuts and a $10 billion bet on home builders later, Lowe's is up 32% from its October low. At [[price]], what does the price already assume?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 236.46,
+  "price_note": "Nov 27, 2026 1:00 PM ET close, half-day session (Yahoo Finance, cross-checked StockAnalysis $236.46)",
+  "price_url": "https://finance.yahoo.com/quote/LOW/",
+  "range52": [
+   178.45,
+   293.06
+  ],
+  "type": "Home improvement retail (stores × sales per store × margin) plus Pro building-products distribution (FBM, ADG)",
+  "stage": "Mature compounder at a cyclical low, levered by an acquisition",
+  "cyclical": "Yes (housing turnover and remodeling); terminal margins are set inside the 11% to 13.4% range of recent years",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#004990",
+   "dark": "#8ab8ea"
+  },
+  "html_name": "LOW-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../LOW.md"
+ },
+ "verdict": {
+  "sentence": "Lowe's is a good retailer whose margin has fallen for three years and whose $10.1 billion acquisition of home-builder suppliers has not yet reported an earnings number; it compounds at about [[compounding]] a year at a flat multiple, but the probability-weighted value of [[pw_ev]] returns [[pw_return]] a year against the 13% hurdle, so non-holders wait for [[entry]] and holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "Q4 FY2026 results (late February 2027) show negative comparable sales, an underlying gross margin below 31.5% once tariff refunds are removed, or an FY2027 adjusted EPS guide below the $12.25 of this year.",
+  "multiple_label": "FY26E P/E",
+  "multiple": "20.1× GAAP, 19.3× adj. [Derived]",
+  "bait": "Single (A), Moderate",
+  "moat": "Narrow, stable",
+  "next": "Dec 9, 2026 Analyst and Investor Conference; Q4 FY2026 results, late Feb 2027 (date not announced)",
+  "compounding": "[[compounding]] (Base EPS growth plus yield; re-rating [[rerating]]/yr)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "Lowe's sales are growing 8% to 9% on acquisitions and its adjusted EPS about 1.5%, all of it from tariff refunds. Comparable sales rose 0.2% in the second quarter and 1.8% in the third, but adjusted EPS excluding $0.45 of tariff refunds was $7.05 for the two quarters against $7.39 a year earlier, and the full-year guide of about $12.25 is below last year's $12.28. Operating margin has fallen from 13.4% in fiscal 2023 to a guided 11.1%, and management twice cut its margin outlook, blaming tariff reinvestment, fuel and mix, none of which reverse with housing. The $10.1 billion of FBM and ADG has reported no earnings number, only $96 million of amortization a quarter. The stock fell from $293 in February to $178.45 in October and is now [[price]]. At that price it needs FY2031 EPS of [[Priced-in.eps]] at 19 times to earn 9% a year, [[Priced-in.cagr]], which is my Base ([[Base.eps]]), not my Bull ([[Bull.eps]]). The price implies Bear odds of [[implied_bear]] against my 30%, so it is not expensive. But the Base compounds at [[compounding]] a year at a flat multiple, short of 13% before any re-rating, and the probability-weighted value of [[pw_ev]] returns [[pw_return]]. The entry that clears 13% is [[entry]], about the October low. The verb is not probability-fragile: the return stays below the hurdle even with no weight on the Bear. The December 9 investor conference is the first chance to see an FBM and ADG earnings number and a 2027 margin plan; the Q4 print in late February settles the rest.",
+ "tests": [
+  {
+   "claim": "That the margin has stopped falling.",
+   "test": "Lowe's guides FY2027 adjusted EPS with a midpoint of at least **$12.75** (4% above this year's $12.25) and adjusted operating margin of at least **11.7%**, at the December 9 conference or with the Q4 release in late February 2027 ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm), [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/)).",
+   "shift": {
+    "case": "Base",
+    "value": 312.3
+   },
+   "if_fail": "Base retail margin stays at 11.8% instead of recovering to 12.3% (Base $312; PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]]). A holder holds: the lower Base still sits above the price."
+  },
+  {
+   "claim": "That FBM and ADG earn their cost of capital.",
+   "test": "Lowe's discloses FBM and ADG EBITDA of at least **$600M** for FY2026 (the purchase price implies $657M for FBM alone) at the December 9 conference or in the FY2026 10-K, due March 2027 ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm)). No disclosure by the 10-K counts as a fail.",
+   "shift": {
+    "case": "Base",
+    "value": 316.7
+   },
+   "if_fail": "Pro distribution grows 2% at a 1.5% margin in the Base (Base $317; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]]). A holder holds: the segment is 8% of sales, but the $10.1B price makes a write-down a capital-allocation failure, which the Steward grade already reflects."
+  },
+  {
+   "claim": "That comparable sales stay positive without the tariff-refund reinvestment.",
+   "test": "Comparable sales are positive in both Q4 FY2026 (late February 2027) and Q1 FY2027 (May 2027), against a Q4 guide of 'slightly positive' and about 200 basis points of January weather and storm lapping ([Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]]). A holder holds unless both quarters are negative with gross margin below 31.5%, which is the old pre-committed Exit line."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q2 and Q3 FY2026: two margin cuts, comps still positive, and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "FBM EBITDA at least $400M annualized by FY2027 (standing test)",
+     "result": "pending",
+     "evidence": "Lowe's discloses only $96M of quarterly amortization, no FBM or ADG sales or EBITDA; the first look may come at the Dec 9 conference. Replaced by the FBM and ADG earnings test"
+    },
+    {
+     "test": "Not two consecutive quarters of negative comps absent a recession (standing test)",
+     "result": "pass",
+     "evidence": "Comps **+0.2%** in Q2 and **+1.8%** in Q3, the fifth and sixth positive quarters. Replaced by the comps-without-refunds test"
+    },
+    {
+     "test": "Gross margin not below 31.5% for two consecutive quarters (standing test)",
+     "result": "pass",
+     "evidence": "**33.04%** in Q2 and **32.95%** in Q3, but Q3 includes about 110 bps of tariff refund, so the underlying figure was near 31.9% `[Derived]`. Replaced by the margin-stopped-falling test"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Billion",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Net sales (reported)",
+     "83.7",
+     "86.3",
+     "≈92.5 `[Management guidance]`"
+    ],
+    [
+     "Retail, ex-FBM and ADG",
+     "83.7",
+     "≈83.9 `[Derived]`",
+     "≈84.6 `[Derived]`"
+    ],
+    [
+     "Pro distribution and installation (FBM from Oct 9, 2025; ADG from Jun 2025)",
+     "—",
+     "≈2.4 `[Derived]`",
+     "≈7.9 `[Derived]`"
+    ],
+    {
+     "cells": [
+      "**Operating income (GAAP)**",
+      "10.47",
+      "10.15",
+      "≈10.27 `[Derived]`"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating margin (GAAP)",
+     "12.5%",
+     "11.8%",
+     "≈11.1% `[Management guidance]`"
+    ],
+    [
+     "Adjusted operating margin",
+     "n/d",
+     "12.1%",
+     "≈11.5% `[Management guidance]`"
+    ],
+    [
+     "Net interest",
+     "1.31",
+     "1.41",
+     "≈1.5 `[Management guidance]`"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$12.23",
+     "$11.85",
+     "≈$11.75 `[Management guidance]`"
+    ],
+    [
+     "Adjusted EPS",
+     "n/d",
+     "$12.28",
+     "≈$12.25 `[Management guidance]`"
+    ]
+   ],
+   "note": "Fiscal years end late January; FY2025 ended Jan 30, 2026. Lowe's reports one segment: the retail and Pro-distribution split is my reconstruction from nine-month sales growth of $6.1B (comparable sales explain about $0.3B) and the $8.8B and $1.3B purchase prices, and is an estimate. Sources: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm), [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/60667/000006066726000130/low-20261030.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm), [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json). Built with Claude."
+  },
+  "quarters": {
+   "columns": [
+    "",
+    "Q4 FY2025",
+    "Q1 FY2026",
+    "Q2 FY2026",
+    "Q3 FY2026"
+   ],
+   "rows": [
+    [
+     "Net sales ($B)",
+     "20.6",
+     "23.1",
+     "26.0",
+     "22.8"
+    ],
+    [
+     "Total sales growth",
+     "+10.8%",
+     "+10.3%",
+     "+8.3%",
+     "+9.3%"
+    ],
+    [
+     "Comparable sales",
+     "+1.3%",
+     "+0.6%",
+     "+0.2%",
+     "**+1.8%**"
+    ],
+    [
+     "Comparable ticket / transactions",
+     "n/d",
+     "n/d",
+     "+2.3% / −2.1%",
+     "+3.5% / −1.7%"
+    ],
+    [
+     "Online sales growth",
+     "+10.5%",
+     "+15.5%",
+     "+15.7%",
+     "+17.4%"
+    ],
+    [
+     "Gross margin",
+     "n/d",
+     "≈32.7%",
+     "33.04% (33.81% a year earlier)",
+     "**32.95%** (34.19%)"
+    ],
+    [
+     "Adjusted EPS",
+     "$2.96",
+     "$3.03",
+     "$4.40",
+     "$3.10"
+    ],
+    [
+     "Tariff refund in EPS",
+     "—",
+     "—",
+     "$0.11",
+     "$0.34"
+    ],
+    {
+     "cells": [
+      "**Adjusted EPS ex refunds** `[Derived]`",
+      "$2.96",
+      "$3.03",
+      "**$4.29**",
+      "**$2.76**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Adjusted EPS, year earlier",
+     "n/d",
+     "n/d",
+     "$4.33",
+     "$3.06"
+    ],
+    [
+     "Share repurchases ($M)",
+     "n/d",
+     "≈366",
+     "0",
+     "0"
+    ]
+   ],
+   "note": "Comparable sales are on a base that excludes FBM and ADG until they are owned for a full year. Q2 ticket and transaction figures are as reported by [Retail TouchPoints](https://www.retailtouchpoints.com/?p=621091); Q3 from the [call transcript](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/). Sources: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm), [Q2 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000113/exhibit991-07312026.htm), [Q1 FY2026 release](https://www.prnewswire.com/news-releases/lowes-reports-first-quarter-2026-sales-and-earnings-results-302776841.html). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Unit economics (FY2026E)",
+    "Value",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Unit of value",
+     "A store: 1,762 stores, 197.0M sq ft of selling space",
+     "Lowe's has opened few stores since 2018 and plans 10 to 15 a year"
+    ],
+    [
+     "Retail sales per store",
+     "≈$48M `[Derived]`",
+     "$84.6B ÷ 1,760 stores"
+    ],
+    [
+     "Retail sales per selling sq ft",
+     "≈$430 `[Derived]`",
+     "$84.6B ÷ 196M sq ft"
+    ],
+    [
+     "Retail operating profit per store",
+     "≈$5.7M `[Derived]`",
+     "11.8% margin, my reconstruction"
+    ],
+    [
+     "Invested capital per store",
+     "≈$19M `[Derived]`",
+     "$33.3B at FY2025 year end ÷ 1,760, including FBM and ADG"
+    ],
+    [
+     "Gross margin / SG&A (Q3)",
+     "32.95% / 19.04% of sales",
+     "Down 124 bps / leveraged 95 bps year on year"
+    ],
+    [
+     "Growth split (Q3)",
+     "Comps +1.8%: ticket +3.5%, transactions −1.7%",
+     "Price and mix, not more customers"
+    ],
+    [
+     "Return on invested capital (company-defined)",
+     "22.9% (Q3)",
+     "Mine is 23.2% for FY2025 on year-end capital"
+    ]
+   ],
+   "note": "Sources: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm), [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/) (store count, ROIC, ticket and transactions). Per-store figures divide full-year estimates by the year-end store count and are estimates. Built with Claude."
+  },
+  "unit": {
+   "columns": [
+    "Change to retail, from the FY2026E run-rate",
+    "Comps −2%",
+    "Comps +2%",
+    "Margin −50 bps",
+    "Margin +50 bps",
+    "Margin back to 13.4%"
+   ],
+   "rows": [
+    [
+     "Change in retail sales ($B)",
+     "−1.69",
+     "+1.69",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Change in operating income ($B)",
+     "−0.34",
+     "+0.34",
+     "−0.42",
+     "+0.42",
+     "+1.35"
+    ],
+    {
+     "cells": [
+      "**Change in EPS**",
+      "**−$0.46**",
+      "**+$0.46**",
+      "**−$0.57**",
+      "**+$0.57**",
+      "**+$1.83**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Share of $11.75 GAAP EPS",
+     "−3.9%",
+     "+3.9%",
+     "−4.9%",
+     "+4.9%",
+     "+15.6%"
+    ],
+    [
+     "What it takes",
+     "Another year like 2023",
+     "Housing turnover recovers",
+     "Tariffs and fuel keep winning",
+     "Base margin in 2031",
+     "Bull-case margin, the 2023 peak"
+    ]
+   ],
+   "note": "Illustration on a base of $84.6B of retail sales and an 11.8% retail margin. Incremental margin on comparable sales assumed at 20% `[Estimate]`; EPS change = operating income change × (1 − 24.5%) ÷ 561M shares. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~What it is",
+    "~Share of sales",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "1. Repair, replacement and Pro retail",
+     "Appliances, HVAC, water heaters, windows, roofing, MRO and contractor orders",
+     "≈47% `[Estimate]`",
+     "Low. Appliance comp the strongest since 2021; Home Services comps positive ten quarters"
+    ],
+    [
+     "2. Discretionary DIY and projects",
+     "Kitchens, flooring, décor, outdoor living, seasonal",
+     "≈44% `[Estimate]`",
+     "High to medium. Homeowners approving smaller projects; boards still report 'pressure' in kitchens and flooring"
+    ],
+    [
+     "3. FBM commercial",
+     "Data centers, stadiums, hotels, universities",
+     "≈4% `[Estimate]`",
+     "Low to medium. 55% of FBM; tied to non-residential construction"
+    ],
+    [
+     "4. FBM residential and ADG",
+     "Single-family new construction supply and installation",
+     "≈5% `[Estimate]`",
+     "Highest. 'Really tough right now' (Ellison, Q3); bought near the top of housing activity"
+    ]
+   ],
+   "note": "Shares are my estimates from the Q3 call (FBM roughly 55% commercial), the second-quarter coverage (ADG almost entirely residential) and derived segment sales; Lowe's does not report them. Sources: [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/), [Retail TouchPoints](https://www.retailtouchpoints.com/?p=621091). Built with Claude."
+  },
+  "units": {
+   "columns": [
+    "FBM and ADG",
+    "~What is known",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "FBM price",
+     "$8.8B at about 13.4× EBITDA, closed October 2025",
+     "Implies about $657M EBITDA `[Derived]`"
+    ],
+    [
+     "ADG price",
+     "$1.32B, closed June 2025",
+     "≈100% residential new construction"
+    ],
+    [
+     "FBM end markets",
+     "About 55% commercial, 45% residential",
+     "Commercial work includes data centers, stadiums, hotels, universities"
+    ],
+    [
+     "Derived sales, FY2026E",
+     "≈$7.9B",
+     "8.5% of sales `[Derived]`"
+    ],
+    [
+     "Amortization",
+     "$96M a quarter; $0.50 a year after tax",
+     "The gap between GAAP $11.75 and adjusted $12.25"
+    ],
+    [
+     "Derived margin",
+     "≈3.2% after amortization, ≈8.1% before `[Derived]`",
+     "Distribution runs far below retail's 11.8%"
+    ],
+    [
+     "Intangibles / goodwill, Oct 30, 2026",
+     "$5.45B / $4.10B",
+     "$9.5B of the $10.1B purchase is on the balance sheet as non-physical assets"
+    ],
+    [
+     "Disclosure",
+     "None on sales, EBITDA or margin",
+     "The test I set for December 9"
+    ]
+   ],
+   "note": "Sources: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm) (amortization, balance sheet), [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/), [Q2 coverage](https://www.retailtouchpoints.com/?p=621091), [FBM acquisition release](https://www.prnewswire.com/news-releases/lowes-completes-acquisition-of-foundation-building-materials-302579636.html). Derived values are estimates. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Decision",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "FY2021–22",
+     "Buybacks at the COVID peak",
+     "$27.1B ($13.0B + $14.1B)",
+     "Share count fell from 699M to 631M diluted; done at record sales and record margin, a pattern that does not look countercyclical",
+     "Mixed"
+    ],
+    [
+     "FY2023–24",
+     "Buybacks after the rate shock",
+     "$10.2B ($6.1B + $4.1B)",
+     "Share count fell to 568M; closer to the trough in sales",
+     "Good"
+    ],
+    [
+     "Jun 2025",
+     "Artisan Design Group",
+     "$1.32B",
+     "Residential installation; no earnings disclosed",
+     "Too early"
+    ],
+    [
+     "Oct 2025",
+     "Foundation Building Materials",
+     "$8.8B at 13.4× EBITDA",
+     "Bought at peak construction earnings; residential weakness acknowledged in August 2026; no earnings disclosed",
+     "Unclear, risk of Poor"
+    ],
+    [
+     "2026",
+     "Debt repayment instead of buybacks",
+     "$2.4B repaid, $0.37B bought",
+     "No purchases in Q2 or Q3 including at $179 in October; leverage target 2.75× in 2027",
+     "Prudent, not countercyclical"
+    ]
+   ],
+   "note": "Share counts and cash amounts from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json); 2026 amounts from the [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm). Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$B",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M FY2026",
+    "Cumulative"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "96.2",
+     "97.1",
+     "86.4",
+     "83.7",
+     "86.3",
+     "71.8",
+     "521.5"
+    ],
+    [
+     "YoY",
+     "+7.4%",
+     "+0.8%",
+     "−11.0%",
+     "−3.1%",
+     "+3.1%",
+     "+9.3%",
+     ""
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$12.04",
+     "$10.17",
+     "$13.20",
+     "$12.23",
+     "$11.85",
+     "$10.14",
+     ""
+    ],
+    [
+     "Operating cash flow",
+     "10.11",
+     "8.59",
+     "8.14",
+     "9.62",
+     "9.86",
+     "8.69",
+     "55.0"
+    ],
+    [
+     "SBC",
+     "0.23",
+     "0.22",
+     "0.21",
+     "0.22",
+     "0.25",
+     "n/d",
+     "1.1"
+    ],
+    [
+     "Capex",
+     "1.85",
+     "1.83",
+     "1.96",
+     "1.93",
+     "2.21",
+     "1.66",
+     "11.4"
+    ],
+    {
+     "cells": [
+      "**Free cash flow**",
+      "8.26",
+      "6.76",
+      "6.18",
+      "7.70",
+      "7.65",
+      "7.03",
+      "43.6"
+     ],
+     "cls": "tot"
+    },
+    [
+     "FCF margin",
+     "8.6%",
+     "7.0%",
+     "7.2%",
+     "9.2%",
+     "8.9%",
+     "9.8%",
+     "8.4%"
+    ],
+    [
+     "Dividends",
+     "1.98",
+     "2.37",
+     "2.53",
+     "2.57",
+     "2.64",
+     "2.05",
+     "14.1"
+    ],
+    [
+     "% of FCF",
+     "24%",
+     "35%",
+     "41%",
+     "33%",
+     "34%",
+     "29%",
+     "32%"
+    ],
+    [
+     "Buybacks",
+     "13.01",
+     "14.12",
+     "6.14",
+     "4.05",
+     "0.21",
+     "0.37",
+     "37.9"
+    ],
+    [
+     "% of FCF",
+     "158%",
+     "209%",
+     "99%",
+     "53%",
+     "3%",
+     "5%",
+     "87%"
+    ],
+    [
+     "Acquisitions",
+     "—",
+     "—",
+     "—",
+     "—",
+     "10.09",
+     "0.04",
+     "10.1"
+    ],
+    [
+     "Net debt, ex-leases (period end)",
+     "22.9",
+     "31.5",
+     "34.5",
+     "33.2",
+     "38.5",
+     "33.8",
+     ""
+    ],
+    [
+     "Diluted shares (M)",
+     "699",
+     "631",
+     "584",
+     "568",
+     "560",
+     "560",
+     ""
+    ],
+    [
+     "Net share change",
+     "−6.8%",
+     "−9.7%",
+     "−7.4%",
+     "−2.7%",
+     "−1.4%",
+     "0.0%",
+     "−25% from 750M in FY2020"
+    ]
+   ],
+   "note": "Cumulative covers FY2021 through nine months of FY2026. FY2020 revenue was $89.6B and diluted shares 750M. FY2026 net debt is debt of $37.5B less cash and short-term investments of $3.7B at Oct 30, 2026. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json), [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm). Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Annual incentive",
+     "Target set as a multiple of salary; weights not captured",
+     "Operating income and sales equally weighted; Pro sales growth and inventory turnover also named",
+     "FY2025 payout not captured `[link pending]`"
+    ],
+    [
+     "Performance share units",
+     "Long-term awards; CEO pay is 79% long-term and 73% performance-based",
+     "ROIC, with a relative total-shareholder-return modifier",
+     "Weights and FY2025 payout not captured `[link pending]`"
+    ],
+    [
+     "Return on invested capital",
+     "Part of the long-term plan",
+     "The proxy says the ROIC metric is 'aligned with creating long-term value for shareholders'",
+     "Company ROIC 22.9% (Q3), down from the high-30s"
+    ]
+   ],
+   "note": "Source: the [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm); only the proxy summary section could be read, so metric weights and payout percentages are not captured and are logged as a gap. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "Promised",
+    "Where, when",
+    "Outcome"
+   ],
+   "rows": [
+    [
+     "2025 scenario planning: sales $82B to $87B, operating margin 12.0% to 12.7%, ROIC about 30% in the moderate case",
+     "December 2024 investor update ([Retail Dive](https://www.retaildive.com/news/lowes-marketplace-store-growth-investor-day/735381), secondary summary)",
+     "Sales $86.3B (high end, helped by acquisitions), adjusted operating margin 12.1% (inside), ROIC 23% (miss, because $10.1B of acquisitions entered the base)"
+    ],
+    [
+     "About $1B of annual cost savings from the next productivity programs; Pro penetration of 30% reached",
+     "Dec 2024 strategy day ([press release](https://corporate.lowes.com/newsroom/press-releases/lowes-unveils-2025-total-home-strategy-drive-long-term-growth-and-market-share-12-11-24))",
+     "Pro share not updated since; operating margin down 130 bps in FY2025 and a further 70 bps guided"
+    ],
+    [
+     "Operating margin and ROIC to rise 50 to 100 bps a year as the market recovers",
+     "December 2024 investor update (secondary summary)",
+     "Margin fell instead; the pre-condition, a housing recovery, has not arrived"
+    ]
+   ],
+   "note": "The December 2024 targets are from secondary summaries because Lowe's investor-relations slides could not be fetched; the 2022 investor-day targets were not found. Sources linked in each row. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Net sales",
+     "96.2",
+     "97.1",
+     "86.4",
+     "83.7",
+     "**86.3**",
+     "**≈92.5**"
+    ],
+    [
+     "Comparable sales",
+     "+6.9%",
+     "−0.1%",
+     "−3.2%",
+     "−4.1%",
+     "+0.2%",
+     "≈+0.5%"
+    ],
+    [
+     "Operating income (GAAP)",
+     "12.09",
+     "10.16",
+     "11.56",
+     "10.47",
+     "10.15",
+     "≈10.27"
+    ],
+    [
+     "Operating margin",
+     "12.6%",
+     "10.5%",
+     "13.4%",
+     "12.5%",
+     "**11.8%**",
+     "≈11.1%"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$12.04",
+     "$10.17",
+     "$13.20",
+     "$12.23",
+     "$11.85",
+     "≈$11.75"
+    ],
+    [
+     "Owner earnings (FCF as proxy)",
+     "8.26",
+     "6.76",
+     "6.18",
+     "7.70",
+     "7.65",
+     "≈7.9 `[Estimate]`"
+    ],
+    [
+     "Owner earnings per share",
+     "$11.82",
+     "$10.71",
+     "$10.58",
+     "$13.56",
+     "$13.66",
+     "≈$14.1 `[Estimate]`"
+    ],
+    [
+     "Maintenance capex (est. = D&A, ex-amortization)",
+     "1.66",
+     "1.77",
+     "1.72",
+     "1.73",
+     "1.94",
+     ""
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "98%",
+     "105%",
+     "80%",
+     "111%",
+     "115%",
+     ""
+    ],
+    [
+     "Diluted shares (M)",
+     "699",
+     "631",
+     "584",
+     "568",
+     "560",
+     "≈561"
+    ],
+    [
+     "Net share change",
+     "−6.8%",
+     "−9.7%",
+     "−7.4%",
+     "−2.7%",
+     "−1.4%",
+     "0.0%"
+    ],
+    [
+     "SBC % of revenue",
+     "0.24%",
+     "0.23%",
+     "0.24%",
+     "0.26%",
+     "0.29%",
+     ""
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "2.8%",
+     "3.3%",
+     "3.4%",
+     "2.9%",
+     "3.2%",
+     ""
+    ],
+    [
+     "Buybacks vs SBC ($B)",
+     "13.0 vs 0.23",
+     "14.1 vs 0.22",
+     "6.1 vs 0.21",
+     "4.1 vs 0.22",
+     "0.2 vs 0.25",
+     ""
+    ],
+    [
+     "Invested capital `[Derived]`",
+     "22.7",
+     "21.3",
+     "23.7",
+     "23.1",
+     "33.3",
+     "≈31.9 (Q3)"
+    ],
+    [
+     "NOPAT (EBIT × (1 − tax))",
+     "9.11",
+     "7.23",
+     "8.77",
+     "7.95",
+     "7.73",
+     ""
+    ],
+    [
+     "**ROIC** (NOPAT ÷ year-end capital)",
+     "**40.1%**",
+     "**33.9%**",
+     "**37.0%**",
+     "**34.4%**",
+     "**23.2%**",
+     ""
+    ],
+    [
+     "3-yr incremental ROIC",
+     "n/d",
+     "n/d",
+     "n/m",
+     "n/m (NOPAT fell)",
+     "**4%** (FY2022 to FY2025)",
+     ""
+    ],
+    [
+     "Reinvestment rate (capex + acquisitions − D&A) ÷ NOPAT",
+     "0%",
+     "−2%",
+     "0%",
+     "−1%",
+     "**131%**",
+     ""
+    ],
+    [
+     "Net debt ÷ EBITDA (ex-leases)",
+     "1.6×",
+     "2.6×",
+     "2.6×",
+     "2.7×",
+     "**3.1×**",
+     "≈2.8× (Q3)"
+    ],
+    [
+     "Interest coverage (EBIT ÷ net interest)",
+     "n/d",
+     "9.0×",
+     "8.4×",
+     "8.0×",
+     "7.2×",
+     "≈6.8×"
+    ]
+   ],
+   "note": "Invested capital = shareholders' equity (negative) + long-term debt including current maturities + operating lease liabilities − cash − short-term investments `[Derived]`; tax at the effective rate. Owner earnings are free cash flow, because SBC is small. Owner earnings per share divide by diluted shares. Cycle position: FY2025 operating margin of 11.8% is the third-lowest of the six years shown and 1.6 points below the 13.4% peak (median 12.5%); reinvestment rate is the share of NOPAT put into capex and acquisitions beyond depreciation. FY2026E is guidance and the author's estimate. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm), [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm). Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "≈0 pts",
+     "Indefinite, low",
+     "Existing-home sales near 4M against a 5.5M norm; housing stock older than 40 years",
+     "'Recover gradually' (Ellison, Q2)",
+     "Proven"
+    ],
+    [
+     "Share gain (Pro, online, Home Services)",
+     "+1 to +2 pts",
+     "5+ yrs",
+     "Comps positive six quarters in a flat market; online +17.4%; Home Services ten quarters",
+     "Pro and loyalty relaunch; combined share with Home Depot under 30% of a $1T market",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "−0.5 pt of margin",
+     "Near term",
+     "Gross margin −124 bps in Q3; appliance and outdoor power mix; tariff reinvestment",
+     "'Not going to chase' low-margin lines",
+     "Proven, negative"
+    ],
+    [
+     "Attach and new products",
+     "≈+1 pt",
+     "5+ yrs",
+     "Mylow AI with 3× conversion, marketplace, Home Services",
+     "Agentic commerce, AI planning",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "None",
+     "—",
+     "US only since the Canada exit",
+     "10 to 15 new stores a year",
+     "Option"
+    ],
+    [
+     "M&A",
+     "+8.5% of sales",
+     "3 yrs",
+     "FBM about 15 new branches in 2026, tuck-ins at lower multiples",
+     "Self-funded 'with excess cash'",
+     "Scaling, unproven earnings"
+    ],
+    [
+     "Margin",
+     "−0.7 pt in FY2026",
+     "3+ yrs",
+     "11.8% against a 13.4% peak; $1B savings program",
+     "'Planning for a pretty robust dive around 2027' (Sink)",
+     "Option"
+    ],
+    [
+     "Share count",
+     "−1.4% (FY2025), 0% (2026)",
+     "Restarts 2027",
+     "Buybacks paused for debt repayment; leverage target 2.75× in 2027",
+     "No buyback figure given",
+     "Option"
+    ]
+   ],
+   "note": "Sources: [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/), [Q3 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm), [Q2 coverage](https://www.retailtouchpoints.com/?p=621091). Contributions are estimates. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Scale economies** (about $80B of purchasing) and **brand**, with **switching costs** among Pro customers (loyalty, trade credit)",
+     "Appliance category strength, private brands, Pro rewards relaunched in 2025"
+    ],
+    [
+     "Trend",
+     "**Stable**",
+     "Comps positive six quarters and online growing 17% in a flat market, against margin down 130 bps in two years; I read it as unchanged share and a worse cost structure"
+    ],
+    [
+     "Who captures the margin",
+     "Suppliers and tariffs, this year",
+     "Gross margin −124 bps in Q3 (−235 ex refund); management is reinvesting refunds in price"
+    ],
+    [
+     "Customer block",
+     "Homeowners (about 70% of retail sales) and Pro contractors (about 30%)",
+     "Pro penetration of 30% announced Dec 2024; repeat and CAC not disclosed; last price rise and volume response not disclosed"
+    ],
+    [
+     "Scale economies shared",
+     "Partly: Lowe's reinvests in price when competitors cut",
+     "Q2: rivals' seasonal price cuts tied by Ellison to their refund dollars, 'transitory'"
+    ]
+   ],
+   "note": "Sources: [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/), [Q2 coverage](https://www.retailtouchpoints.com/?p=621091), [Dec 2024 strategy day](https://corporate.lowes.com/newsroom/press-releases/lowes-unveils-2025-total-home-strategy-drive-long-term-growth-and-market-share-12-11-24). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Home Depot (HD)**",
+     "Larger, with SRS and GMS in Pro distribution; stock $362.15; total return since July 2018 +125% against Lowe's +178%",
+     "Pro share and the building-materials platform; the benchmark for Lowe's margin"
+    ],
+    [
+     "**Menards, Ace, True Value** (private or cooperative)",
+     "Regional or convenience formats",
+     "Local price competition; no national threat"
+    ],
+    [
+     "**Amazon, Walmart**",
+     "Catalog and delivery; Walmart's wider delivery push",
+     "Small-ticket DIY and consumables, not heavy building materials"
+    ],
+    [
+     "**Distributors and installers** (Beacon, GMS under Home Depot, regional)",
+     "Compete with FBM and ADG",
+     "FBM's 370 branches against larger rivals with longer builder relationships"
+    ]
+   ],
+   "note": "Total return from [Yahoo Finance](https://finance.yahoo.com/quote/LOW/history/) via prices.py (July 2018 to Nov 27, 2026). Market positions as summarized in the earlier Lowe's page; Ellison put the two big boxes at under 30% of a $1T addressable market on the [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/). Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Housing stays frozen**: turnover near 4M, rates above 6%, discretionary projects delayed",
+     "High",
+     "Med-High",
+     "Partly (stock −19% from the February high)",
+     "Q4 comps negative (test 3) and no 2027 recovery in the guide"
+    ],
+    [
+     "⚠️ **Tariffs, fuel and mix keep absorbing the leverage**: diesel near $6, refunds reinvested in price",
+     "High",
+     "High",
+     "**Not priced in**: the stock still carries 20× earnings",
+     "FY2027 guide below $12.25 or underlying gross margin below 31.5% (test 1)"
+    ],
+    [
+     "⚠️ **FBM and ADG earn below cost**: bought at 13.4× for a residential cycle, no earnings disclosed",
+     "Medium",
+     "Medium-High",
+     "Partly",
+     "No disclosure by the FY2026 10-K or EBITDA below $600M (test 2)"
+    ],
+    [
+     "⚠️ **Leverage delays buybacks**: 3.1× debt to EBITDA, $3.1B due in a year",
+     "Medium",
+     "Medium",
+     "Mostly",
+     "Buybacks do not restart in 2027; the Base assumes 2.5% a year"
+    ],
+    [
+     "**Home Depot widens the Pro gap**",
+     "Medium",
+     "Medium",
+     "Mostly",
+     "Pro comps lag HD for four quarters"
+    ],
+    [
+     "**The December 9 conference disappoints**: margin plan, no FBM numbers",
+     "Low",
+     "Medium",
+     "Partly",
+     "The 2027 plan has margin flat or down"
+    ]
+   ],
+   "note": "Item 1A risk-factor language was not reviewed in full: the FY2025 10-K could be reached only through summaries, so the new-versus-prior-year tag is not applied (gap logged). Sources: [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 **Dec 9, 2026, 8 a.m. ET**",
+     "Analyst and Investor Conference, New York, with webcast",
+     "First look at a 2027 margin plan and possibly FBM and ADG earnings (tests 1 and 2)"
+    ],
+    [
+     "📅 Jan 30, 2027",
+     "Boltz becomes president of the Lowe's Foundation; Vagell runs merchandising",
+     "Merchandising owns the gross-margin and tariff-reinvestment decisions"
+    ],
+    [
+     "📅 **Late Feb 2027**",
+     "Q4 FY2026 results and FY2027 outlook (date not announced; last year Feb 25)",
+     "All three tests; January weather lapping of about 200 bps"
+    ],
+    [
+     "📅 Mar 2027",
+     "FY2026 10-K",
+     "FBM and ADG disclosure test"
+    ],
+    [
+     "📅 Monthly",
+     "Existing-home sales, mortgage rates",
+     "The housing recovery the Bull needs"
+    ]
+   ],
+   "note": "Sources: [conference announcement](https://www.placera.se/pressmeddelanden/lowe-s-companies-lowe-s-companies-inc-to-host-2026-analyst-and-investor-conference-on-dec-9-20261119), [Aug 28 8-K](https://www.sec.gov/Archives/edgar/data/60667/000006066726000119/low-20260828.htm), [Nov 13 8-K](https://www.sec.gov/Archives/edgar/data/60667/000006066726000122/low-20261113.htm). Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$236.46 on Nov 27; 52-week range $178.45 (Oct 5) to $293.06 (Feb 12); +32% from the low, −19% from the high; market cap $132.7B; EV $171B (≈14× FY2025 EBITDA) ([StockAnalysis](https://stockanalysis.com/stocks/low/statistics/))"
+    ],
+    [
+     "Analysts",
+     "35, consensus Buy; mean target $249.91, median $255, range $190 to $290 ([StockAnalysis](https://stockanalysis.com/stocks/low/forecast/)). After Q3: Citi Buy $260, Truist Buy $240, Guggenheim Buy $275, Bernstein Buy $270, KGI downgrade to Hold $231 (Nov 20). No cluster of three rating changes in a week"
+    ],
+    [
+     "Short interest",
+     "2.0% of float, up 3.4% in a month `[StockAnalysis]`: benign"
+    ],
+    [
+     "Insiders",
+     "Insider ownership 0.12%. Form 4 filings could not be read (www.sec.gov blocks scripts); no open-market buy was seen in secondary sources"
+    ],
+    [
+     "Appearances",
+     "None found in the window beyond the two earnings calls; the IR events page could not be fetched. One upcoming event: Dec 9"
+    ],
+    [
+     "BAIT",
+     "Single (A), Moderate: 20× earnings and a 2.1% yield are fair, but the stock is no longer near its low (B) and Pro, FBM and 2027 plans are undisclosed (I); technicals weak below the 200-day average of $221 until this week (T)"
+    ],
+    [
+     "Rates",
+     "10-year Treasury 4.85% (FRED DGS10, context only)"
+    ]
+   ],
+   "note": "Sources as linked. Built with Claude."
+  }
+ },
+ "charts": {
+  "tr_ellison": {
+   "type": "line",
+   "file": "series/tr_ellison.json",
+   "baseline": 100,
+   "yTicks": [
+    100,
+    150,
+    200,
+    250,
+    300
+   ],
+   "tableEvery": 12,
+   "aria": "Total return of Lowe's, Home Depot and the S&P 500 from July 2018, when Marvin Ellison became chief executive, to November 27, 2026",
+   "note": "Monthly total return, dividends reinvested, July 2018 (Ellison's start) = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/LOW/history/) via prices.py. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "Retail",
+    "Pro distribution and installation"
+   ],
+   "unit": "$B",
+   "valueLabel": "Amount",
+   "prefix": "$",
+   "suffix": "B",
+   "rows": [
+    {
+     "label": "Sales, FY2026E",
+     "values": [
+      84.6,
+      7.9
+     ]
+    },
+    {
+     "label": "Operating income, FY2026E",
+     "values": [
+      10.0,
+      0.25
+     ]
+    }
+   ],
+   "aria": "Share of FY2026 estimated sales and GAAP operating income from retail and from Pro distribution and installation",
+   "note": "Author's reconstruction from guidance: sales $92.5B, GAAP operating margin 11.1%, Pro distribution at about 3.2% after $0.38B of amortization `[Estimate]`. Lowe's reports one segment. Sources: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm). Built with Claude."
+  }
+ },
+ "sources": [
+  {
+   "label": "Q3 FY2026 results, 8-K Ex-99.1 (Nov 18, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm"
+  },
+  {
+   "label": "Q3 FY2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000130/low-20261030.htm"
+  },
+  {
+   "label": "Q3 FY2026 earnings call transcript (Singju Post)",
+   "url": "https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Q2 FY2026 results, 8-K Ex-99.1 (Aug 19, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000113/exhibit991-07312026.htm"
+  },
+  {
+   "label": "Q2 FY2026 call coverage (Retail TouchPoints)",
+   "url": "https://www.retailtouchpoints.com/?p=621091"
+  },
+  {
+   "label": "Q1 FY2026 results (May 20, 2026)",
+   "url": "https://www.prnewswire.com/news-releases/lowes-reports-first-quarter-2026-sales-and-earnings-results-302776841.html"
+  },
+  {
+   "label": "FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm"
+  },
+  {
+   "label": "2026 DEF 14A",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm"
+  },
+  {
+   "label": "8-K: five executive appointments (Aug 28, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000119/low-20260828.htm"
+  },
+  {
+   "label": "8-K: merchandising leadership change (Nov 13, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000122/low-20261113.htm"
+  },
+  {
+   "label": "Analyst and Investor Conference announcement (Nov 19, 2026)",
+   "url": "https://www.placera.se/pressmeddelanden/lowe-s-companies-lowe-s-companies-inc-to-host-2026-analyst-and-investor-conference-on-dec-9-20261119"
+  },
+  {
+   "label": "FBM acquisition completion release",
+   "url": "https://www.prnewswire.com/news-releases/lowes-completes-acquisition-of-foundation-building-materials-302579636.html"
+  },
+  {
+   "label": "Dec 2024 Total Home strategy day",
+   "url": "https://corporate.lowes.com/newsroom/press-releases/lowes-unveils-2025-total-home-strategy-drive-long-term-growth-and-market-share-12-11-24"
+  },
+  {
+   "label": "Dec 2024 investor update summary (Retail Dive)",
+   "url": "https://www.retaildive.com/news/lowes-marketplace-store-growth-investor-day/735381"
+  },
+  {
+   "label": "SEC XBRL company facts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json"
+  },
+  {
+   "label": "StockAnalysis forecast",
+   "url": "https://stockanalysis.com/stocks/low/forecast/"
+  },
+  {
+   "label": "StockAnalysis statistics",
+   "url": "https://stockanalysis.com/stocks/low/statistics/"
+  },
+  {
+   "label": "Yahoo Finance quote",
+   "url": "https://finance.yahoo.com/quote/LOW/"
+  },
+  {
+   "label": "FRED 10-year Treasury (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  },
+  {
+   "label": "Base rates (compounding.md)",
+   "url": "../../../frameworks/compounding.md"
+  }
+ ],
+ "vars": {},
+ "scenarios": {
+  "note": "Exit multiples apply to FY2031 GAAP EPS (SBC is 0.3% of sales, so EPS is close to owner earnings). Retail carries the corporate overhead; Pro distribution margins are after acquisition amortization of about $0.38B a year. Net interest of $1.5B falls 2% a year. Priced-in is solved along Bear→Base at 19× and the Hurdle along Base→Bull at 19×; the discount rate is 9% for a mature retailer. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026E is guidance (sales $92.5B, GAAP operating margin 11.1%, net interest $1.5B, tax 24.5%) split into retail and Pro distribution by the author `[Estimate]`; later years are the author's Base `[Estimate]`."
+ },
+ "return_math": {
+  "price_implied": "At 9%, spot needs FY2031 EPS of [[Priced-in.eps]] at 19× ([[Priced-in.cagr]] a year), the same as my Base; the perpetual cross-check is about $8B of free cash flow on a $171B EV, a 4.7% yield, which at 9% prices about 4.3% growth forever `[Derived]`.",
+  "epv": "$131 a share: FY2026E net income of about $6.6B capitalized at 9% with no growth on 561M shares `[Derived]`. About 45% of the price pays for growth. The Bear ([[Bear.value]]) sits above the floor because it still grows sales 1.5% a year.",
+  "base_rate": "The Bull needs about 5.4% nominal revenue growth a year for five years from $92.5B, roughly 3% real. In Mauboussin's >$50B bucket the median real growth is 1.5% and 27% of companies clear 5% real, so the Bull is **Plausible**, above the median. The Base's 3.5% nominal (about 1% real) is just below the median: Probable ([compounding.md](../../../frameworks/compounding.md)).",
+  "terminal_growth": "Implied perpetual growth at 9%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]. All three are below the 4.85% Treasury, but the Bull's multiple requires growth of 4% forever, which is only credible if the housing stock keeps aging; I use 21× rather than the 25× of 2021.",
+  "year_ten": "At year ten Lowe's is a mature retailer with a distribution business and growth from housing replacement, share gain and an older housing stock, about 3% to 4% a year. The 19× exit is below today's 20×, so the terminal multiple is not doing the work; margin recovery and buybacks are.",
+  "rr_note": ". The Bear is a frozen housing market plus a write-down in FBM, not a balance-sheet failure; the 3.1× leverage is manageable.",
+  "note": "Computed rows come from model.json."
+ }
+}

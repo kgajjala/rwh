@@ -4,6 +4,31 @@ Append-only event log. Most recent entry first.
 
 ---
 
+## [2026-11-29] — Q2/Q3 FY2026 earnings and v7 migration
+
+**Trigger**: Q2 FY2026 (Aug 19) and Q3 FY2026 (Nov 18) results; two margin-guide cuts; five-executive reshuffle; Dec 9 investor conference announced. Page migrated from v3.0 to a v7 full deep dive.
+**Sources**: [Q3 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm) · [Q2 release](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000113/exhibit991-07312026.htm) · [Q3 call](https://singjupost.com/lowes-companies-inc-low-q3-2026-earnings-call-transcript/) · [Q2 coverage](https://www.retailtouchpoints.com/?p=621091) · raw/LOW/ (extracts, SOURCES.md gap log) · [Yahoo Finance](https://finance.yahoo.com/quote/LOW/)
+
+### Scorecard
+- FBM EBITDA ≥ $400M annualized by FY2027 — 🟡 Pending — not disclosed; $96M/qtr amortization only
+- Not two consecutive negative comps — ✅ Pass — +0.2% Q2, +1.8% Q3
+- Gross margin ≥ 31.5% — ✅ Pass — 33.04% / 32.95%, but about 31.9% ex ~110 bps of tariff refund
+
+### Changed
+- Spot $214 → $236.46 (52-wk $178.45–$293.06, −19% from high); FY2026E GAAP EPS guide ≈$11.75 (adj ≈$12.25) vs $12.25–$12.75 adj range at ingest
+- Adjusted operating margin guide 11.6–11.8% → ≈11.5%; Base retail margin 12.3%; scenarios rebuilt on a two-segment model (Bull $460 20% / Base $327 50% / Bear $186 30%)
+- Valued under the 13% hurdle rule: the old Initiate rested on a discount to PW EV at about a 10.7% return; entry now $185 (was $260)
+- New tests: FY2027 margin/EPS guide, FBM/ADG EBITDA disclosure, Q4/Q1 comps; BAIT Double → Single (A); Outsider grade unchanged (Steward)
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $322 → $311 · **PW return/yr**: ≈10.7% → 7.7% (hurdle 13%) · **R/R**: 4.9 → 4.4 · **BAIT**: Double (B+A) → Single (A)
+- **Verbs**: non-holder Watch (was Initiate) · holder Hold
+
+**Next trigger**: Dec 9, 2026 Analyst and Investor Conference; Q4 FY2026 results (late Feb 2027).
+
+---
+
 ## [2026-05-31] — v3.0 Initial Ingest
 
 **Trigger**: Workflow A — first-run ingest per CLAUDE.md

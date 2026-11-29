@@ -87,7 +87,7 @@
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
 | 19c | AMCR | Moderate (income-compounder) | Double (B+A) | PW EV $58 vs. $45.56 = **+28%** + 5.8% div; **10.9%/yr vs the 13% hurdle**; R/R 3.6:1. Dividend ≈ owner earnings, leverage 3.76x | 🟡 **Watch (entry ≤$41) / Hold** | Transition-period results + CY2027 outlook — Feb 2027 |
 | 20 | RH | Moderate | Double (B-Strong, T-Mod via 35.6% short) | PW EV $196 vs. $111.10 = **+76%**; **12.0%/yr vs the 13% hurdle** (fragile); R/R 3.5:1. $2.4B loans due Oct 2028 | 🟡 **Watch (entry ≤$106) / Hold** | Q3 FY2026 — ~Dec 10, 2026 |
-| 20b | LOW | Moderate (housing-recovery + FBM integration call) | Double (B+A-Mod) | PW EV $322 vs. $214 = **+50% (5yr / ~10.7%/yr)**; R/R **~4.9:1** (Bull $500 +134% / Bear $155 –28%) — #2 US home improvement near 52-wk low; ~17× FY26E P/E (6× discount to HD); housing lock-in + FBM ($8.8B, 13.4× EBITDA) integration risk priced in; Dividend King (63 consec. raises) | **Initiate / Hold-Add**; entry ≤$260 | Q2 FY2026 — ~Aug 2026 |
+| 20b | LOW | Moderate (housing-recovery + FBM integration call) | Single (A) | PW EV $311 vs. $236.46 = **+32%**; **7.7%/yr vs the 13% hurdle**; R/R 4.4:1. Margin down three years, FBM/ADG earnings undisclosed | 🟡 **Watch (entry ≤$185) / Hold** | Investor Conference Dec 9, 2026; Q4 late Feb 2027 |
 | 21 | CELH | Moderate (post-Q1 mixed) | Double (B-Strong, I-Mod) | PW EV $48 vs. $30.21 = **+57%**; **9.5%/yr vs the 13% hurdle**; R/R 3.8:1. Revenue per retail dollar 55¢→51¢ | 🟡 **Watch (entry ≤$26) / Hold** | Q4/FY2026 + 2027 outlook — late Feb 2027 |
 | 22b | CMG | **Moderate** | **Single (B)** | PW EV $42 vs. **$31.89** = **+31%**, no dividend; **5.6%/yr vs the 13% hurdle**. Traffic held (+0.8%) but restaurant margin 23.3% and Q4 guided under 22%; the 16% rebound outran the value | 🟡 **Watch / Hold**; entry **≤$23** | 📅 Q4 + FY27 guide — early Feb 2027 |
 | 23 | FIG | Moderate (Claude Design overhang) | Double (B+I) | PW EV $27.54 vs. $17.73 = **+55%**; **9.2%/yr vs the 13% hurdle**; R/R 4.9:1. Stock comp 43% of revenue | 🟡 **Watch (entry ≤$14.95) / Hold** | Q4 2026 + FY2027 guide — Feb 2027 |
@@ -239,7 +239,7 @@
 | EBAY | **$103.41** (9/4/26) | $60 (18%) | $130 (50%) | $195 (32%) | **~$138** | **+33.6% (5yr / ~6.0%/yr) + 1.2% div; R/R 2.1:1** |
 | CHWY | **$18.27** (9/25/26) | $14 (30%) | $37 (50%) | $60 (20%) | **~$34.70** | **+90% (5yr); 13.7%/yr vs 13% hurdle; R/R 9.8:1** |
 | DKS | **$164.41** (11/27/26) | $111 (25%) | $235 (55%) | $356 (20%) | **~$228** | **+39% + 3.0% div (5yr) = 9.8%/yr vs 13% hurdle; R/R 3.6:1** |
-| LOW | $214 (5/30/26) | $155 (30%) | $350 (50%) | $500 (20%) | ~$322 | +50% (5yr / ~10.7%/yr); R/R ~4.9:1 |
+| LOW | **$236.46** (11/27/26) | $186 (30%) | $327 (50%) | $460 (20%) | **~$311** | **+32% (5yr); 7.7%/yr vs 13% hurdle; R/R 4.4:1** |
 | BKNG | **$150.39** (11/27/26) | $106 (30%) | $264 (50%) | $370 (20%) | **~$238** | **+58% (5yr); 10.7%/yr vs 13% hurdle; R/R 4.9:1** |
 | BRK.B | **$580.79** (11/27/26) | $426 (25%) | $700 (50%) | $942 (25%) | **~$704** | **+21% (5yr); 3.9%/yr vs 13% hurdle; R/R 2.3:1** |
 | LLY | **$1,392.38** (11/27/26) | $651 (25%) | $1,491 (50%) | $2,145 (25%) | **~$1,445** | **+4% (5yr); 1.2%/yr vs 13% hurdle; R/R 1.0:1** |

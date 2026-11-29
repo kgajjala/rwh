@@ -1,0 +1,57 @@
+{
+ "spot": 236.46,
+ "dps": 5.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "GAAP EPS",
+ "segment_names": {
+  "RT": "Home improvement retail, ex-FBM and ADG",
+  "PD": "Pro distribution and installation (FBM, ADG)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.5605,
+  "corp_pct": 0.0,
+  "other": -1.5,
+  "tax": 0.245,
+  "segments": {
+   "RT": {"rev": 84.6, "margin": 0.1184},
+   "PD": {"rev": 7.9, "margin": 0.032}
+  },
+  "sbc_pct": 0.0027,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": -0.02,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.2, "pe": 21, "basis": "eps", "tax": 0.245,
+   "dilution": 0.002, "buyback": 0.035,
+   "segments": {"RT": {"g": 0.05, "m": 0.133}, "PD": {"g": 0.09, "m": 0.06}},
+   "tier": "Plausible",
+   "story": "Existing-home sales return toward 5 million by 2028 as mortgage rates settle near 5.5%, deferred projects are released (John Burns puts the backlog at $20B to $50B) and Pro and online keep taking share, so retail sales grow about 5% a year. FBM and ADG compound at 9% as single-family starts recover and branches are added, and their margin rises to 6% after amortization. Retail operating margin returns to 13.3%, close to the 13.4% of FY2023 and FY2024. Leverage reaches 2.75 times in 2027 and buybacks retire 3.5% of the shares a year. FY2031 EPS times 21, below Home Depot's multiple."
+  },
+  "Base": {
+   "role": "base", "prob": 0.5, "pe": 19, "basis": "eps", "tax": 0.245,
+   "dilution": 0.002, "buyback": 0.025,
+   "segments": {"RT": {"g": 0.033, "m": 0.123}, "PD": {"g": 0.06, "m": 0.045}},
+   "tier": "Probable",
+   "story": "Housing turnover recovers slowly. Retail comps run about 2% with Pro and online ahead of DIY, new stores add about 1 point, and sales grow about 3.3% a year. Operating margin recovers from 11.8% to 12.3% but not to the old peak, because tariff reinvestment, fuel and the appliance and outdoor power equipment mix absorb part of the leverage (management and UBS on the Q3 call). FBM and ADG grow 6% with branch additions, and their margin after amortization rises to 4.5%. Net interest falls 2% a year as debt is repaid to 2.75 times; buybacks restart in 2027 and retire 2.5% a year. FY2031 EPS times 19, a little below the 20 times the stock carries today and below the 22 to 25 of the pre-2022 years."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.3, "pe": 15, "basis": "eps", "tax": 0.25,
+   "dilution": 0.003, "buyback": 0.013,
+   "segments": {"RT": {"g": 0.015, "m": 0.11}, "PD": {"g": 0.02, "m": 0.015}},
+   "tier": "Probable",
+   "story": "Mortgage rates stay above 6% and turnover stays near 4 million into 2029. Retail sales grow 1.5% a year, margin slips to 11% as tariffs, fuel and promotions keep absorbing the gross-margin gain, and FBM and ADG, 45% and 100% residential-exposed, grow 2% at a 1.5% margin after amortization, so the $10.1B of acquisitions earns below its cost of capital. Debt paydown, not buybacks, takes the cash; shares fall 1% a year. FY2031 EPS times 15, the multiple of the 2022 rate shock."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (9%/yr)", "target_return": 0.09, "pe": 19, "path": ["Bear", "Base"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 19, "path": ["Base", "Bull"]}
+ },
+ "optionality": []
+}

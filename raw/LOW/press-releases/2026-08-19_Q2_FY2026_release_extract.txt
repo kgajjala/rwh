@@ -1,0 +1,4 @@
+EXTRACT (WebFetch summary) of 8-K Ex-99.1, https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000113/exhibit991-07312026.htm
+Q2 FY2026: sales 25,956 vs 23,959 (+8.3%); comps +0.2%; online +15.7%; GM 33.04% vs 33.81%; operating income 3,549 (13.67%) vs 3,469; net earnings 2,399; diluted EPS 4.27; adjusted 4.40 vs 4.33 (+1.6%), incl. 0.11 IEEPA tariff refund (80M); acquisition amortization 96M pre-tax (0.13 net).
+6M: OCF 7,009; capex 1,063; debt repayment 2,397; repurchases 366; dividends 1,346; cash 3,172.
+Outlook (new vs previous): sales 92.0B (92-94); comps flat (flat to +2%); op margin 11.2% (11.2-11.4); adj op margin 11.6% (11.6-11.8); EPS 11.75 (11.75-12.25); adj EPS 12.25 (12.25-12.75); capex up to 2.5B. 1,761 stores.

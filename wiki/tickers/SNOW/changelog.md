@@ -4,6 +4,19 @@ Append-only event log. Newest first.
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 quiet week
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$131) / Trim
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — No Material Events
 
 **Window**: 2026-10-24 → 2026-11-29

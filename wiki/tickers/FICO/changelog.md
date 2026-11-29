@@ -1,5 +1,18 @@
 # FICO — Changelog
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-10-27 Q4 FY26 print
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch / Hold (entry ≤$561)
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-10-27] — Initial ingest (Workflow A, schema v7.0)
 
 **Trigger**: User asked for an analysis of FICO a week before the Q4 FY2026 print (Nov 4), after two falls in four weeks: -26.5% on Sep 29 (FHFA single pricing grid) and -13.2% on Oct 26 (Preferred Program at a flat $10). The stock closed at $708.07, 62% below its October 2025 high. Deep dive: "The Toll Booth and the Regulator."

@@ -1,6 +1,6 @@
 # ZG — Zillow Group, Inc. (Class A ZG, Class C Z)
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Paused — since 2026-11-29
 > **Price** $30.98 verified Z class C close, Nov 27, 2026 (half-day session); ZG class A closed $31.26; cross-checked on StockAnalysis and roic.ai ([Yahoo](https://finance.yahoo.com/quote/Z/)) · 52-wk $26.67–$77.07 · 9th %ile · −59.8% from high
 > **Type** Two-sided housing marketplace (listings audience, rentals, agent connections, mortgage origination) · **Stage** Cyclical platform transition · **Cyclical** Yes · **Competence** Core
 

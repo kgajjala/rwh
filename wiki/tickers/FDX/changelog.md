@@ -4,6 +4,19 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 v7 migration
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$229) / Hold
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## 2026-11-29 — Migration to v7 (Q3 calendar-2026 print, guide raise, buyback, InPost, CFO)
 
 **Trigger**: First print on the new December fiscal year ([Q3 CY2026 release, Oct 28](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm)), with a guide raise, a $2.0B buyback, a $1.4B Supply Chain sale, a $2.5B InPost stake and a new CFO. Material event on a pre-v7 page, so done as a v7 full deep dive (Workflow A) with the window as its first update note.

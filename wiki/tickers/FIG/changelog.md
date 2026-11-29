@@ -4,6 +4,19 @@
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 v7 migration
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$14.95) / Hold
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — Material Event: Q1/Q2/Q3 2026 prints; v7 migration (full deep dive)
 
 **Trigger**: three earnings prints since the last entry ([Q1, May 14](https://www.sec.gov/Archives/edgar/data/1579878/000162828026035087/q126pressrelease.htm), [Q2, Aug 5](https://www.sec.gov/Archives/edgar/data/1579878/000162828026053331/q226pressrelease.htm), [Q3, Nov 4](https://www.sec.gov/Archives/edgar/data/1579878/000162828026070133/q326pressrelease.htm)), lock-up expiry (Aug 7), CMO and CPO departures (Aug), agent GA (Oct 6). Page rebuilt as a v7 full deep dive with the window as its first update note.

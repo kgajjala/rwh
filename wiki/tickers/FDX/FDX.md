@@ -1,6 +1,6 @@
 # FDX — FedEx Corporation
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Paused — since 2026-11-29
 > **Price** $311.60 verified Nov 27, 2026 1:00 PM ET close, half-day session (Yahoo Finance, cross-checked StockAnalysis $311.60) ([Yahoo](https://finance.yahoo.com/quote/FDX/)) · 52-wk $214.34–$345.37 · 74th %ile · −9.8% from high
 > **Type** Logistics network (integrated parcel and express): packages × yield per package × cost per package · **Stage** Mature, self-help: margin repair and capital return, not unit growth · **Cyclical** Yes (freight and trade sensitive; terminal margins are through-cycle) · **Competence** Core
 

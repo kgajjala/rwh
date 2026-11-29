@@ -4,6 +4,19 @@
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 v7 migration
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$27) / Hold
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — Material Events + v7 Migration
 
 **Trigger**: Q2 2026 print (2026-08-05), FTC settlement (2026-08-24, order entered 2026-08-28), Zillow Offers securities class action settlement (2026-10-27), Q3 2026 print and flat Q4 guide (2026-11-04). Page migrated from v3.0 to a v7 full deep dive.

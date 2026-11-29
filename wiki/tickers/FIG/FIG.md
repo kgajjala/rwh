@@ -1,6 +1,6 @@
 # FIG — Figma, Inc.
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Paused — since 2026-11-29
 > **Price** $17.73 verified Nov 27, 2026 close ([Yahoo](https://finance.yahoo.com/quote/FIG/)) · 52-wk $15.71–$40.28 · 8th %ile · −56.0% from high
 > **Type** Collaborative design software (seats plus AI credits), one segment · **Stage** Early growth (profitable before stock comp, loss-making after it) · **Cyclical** No · **Competence** Edge
 

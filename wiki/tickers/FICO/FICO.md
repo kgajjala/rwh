@@ -1,6 +1,6 @@
 # FICO — Fair Isaac Corporation
 
-> **Schema** v7.0 · **Updated** 2026-10-27 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-10-27 · **Status** Paused — since 2026-11-29
 > **Price** $708.07 verified Oct 26, 2026 close, matched on Yahoo Finance and Motley Fool; about $704–710 in early trading Oct 27 ([Yahoo](https://finance.yahoo.com/quote/FICO/)) · 52-wk $586.05–$1,858.91 · 10th %ile · −61.9% from high
 > **Type** Credit-score royalty (mortgage-heavy) and decision software · **Stage** Mature compounder · **Cyclical** No (mortgage-volume exposed) · **Competence** Edge
 

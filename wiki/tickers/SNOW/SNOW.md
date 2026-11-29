@@ -1,6 +1,6 @@
 # SNOW — Snowflake Inc.
 
-> **Schema** v7.0 · **Updated** 2026-10-24 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-10-24 · **Status** Paused — since 2026-11-29
 > **Price** $325.43 verified Oct 23, 2026 close ([Yahoo](https://finance.yahoo.com/quote/SNOW/)) · 52-wk $118.30–$384.56 · 78th %ile · −15.4% from high
 > **Type** Consumption-priced cloud data platform (AI Data Cloud) · **Stage** High growth, pre-owner-earnings · **Cyclical** No · **Competence** Edge
 
@@ -314,7 +314,7 @@ I value Snowflake on owner earnings, not on the non-GAAP earnings the company re
 |  SBC (% of revenue) | 29.2% | 26.1% | 22.9% | 19.8% | 16.6% | 13.5% |
 | **Non-GAAP EPS** | $2.32 | $3.15 | $4.22 | $5.58 | $7.30 | $9.47 |
 |  YoY growth | — | 36.0% | 33.9% | 32.2% | 30.9% | 29.8% |
-| **Owner earnings per share (after SBC)** | $-0.86 | $0.01 | $1.24 | $2.92 | $5.18 | $8.18 |
+| **Owner earnings per share (after SBC)** | −$0.86 | $0.01 | $1.24 | $2.92 | $5.18 | $8.18 |
 
 *Base case. Highlighted cells are inputs; margins and expense ratios move linearly from the FY2027 estimate to the FY2032 input. Two row labels are the engine's generic ones and mean something specific here: the per-segment "operating margin" is the **gross margin**, and "Corporate and other" is **total operating expense**, both on a non-GAAP basis. The exit multiple applies to **owner earnings per share**, not to non-GAAP EPS, because Snowflake's non-GAAP measure excludes stock-based compensation. Owner earnings = non-GAAP net income × 1.30 cash-conversion − after-tax SBC; the 1.30 factor reflects cash taxes far below the book rate and capital expenditure under 1% of revenue. Source: author's model (model.json). Built with Claude. Bold cells are model inputs.*
 

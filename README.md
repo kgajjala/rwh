@@ -36,7 +36,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [AMZN](wiki/tickers/AMZN/AMZN.md) | Active | 2026-11-29 | AWS +39% and record margins, but trailing FCF is −$42B on debt-funded capex. PW EV $389 returns 8.9%/yr vs 13%; **Watch** ≤$211, Hold. |
 | [BKNG](wiki/tickers/BKNG/BKNG.md) | Active | 2026-11-29 | Watch/Hold. AI-agent toll fear has the stock at $150, but PW EV $238 returns only 10.7%/yr against the 13% hurdle; entry ≤$136. |
 | [BRK.B](wiki/tickers/BRK.B/BRK.B.md) | Active | 2026-11-29 | Watch / Hold. Safe succession and a fortress balance sheet, but GEICO profit −45% and ~22x look-through earnings leave PW EV $704 returning 3.9%/yr vs the 13% hurdle. |
-| [CELH](wiki/tickers/CELH/CELH.md) | Active | 2026-11-29 | Watch: retail sales grow 15%, but margin leaks to PepsiCo's system; PW EV $48 returns 9.5%/yr at $30.21 vs 13% hurdle; entry ≤$26. |
+| [CELH](wiki/tickers/CELH/CELH.md) | Paused | 2026-11-29 | Watch: retail sales grow 15%, but margin leaks to PepsiCo's system; PW EV $48 returns 9.5%/yr at $30.21 vs 13% hurdle; entry ≤$26. |
 | [CHWY](wiki/tickers/CHWY/CHWY.md) | Active | 2026-09-25 | Autoship-driven pet e-commerce at 8× EBITDA; 13.7%/yr just clears the 13% hurdle if margins keep expanding. **Initiate**; entry ≤$18.83. |
 | [CMG](wiki/tickers/CMG/CMG.md) | Active | 2026-10-31 | Q3 traffic held (+0.8%) but restaurant margin missed (23.3%, Q4 guided <22%); after a 16% rebound PW return is 5.6%/yr vs 13%. **Watch / Hold**; entry ≤$23. |
 | [CPNG](wiki/tickers/CPNG/CPNG.md) | Active | 2026-11-04 | 🟡 **Watch (entry ≤$10.42) / Hold** — Q3 hit guidance and customers are back, but cash and the KFTC moved the wrong way; PW EV $19.20 pays 4.7%/yr, under the 13% hurdle. |
@@ -45,9 +45,9 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [DIS](wiki/tickers/DIS/DIS.md) | Active | 2026-11-29 | Watch (≤$102) / Hold. Earnings beat every guide but the stock sits at its high; PW EV $175 returns 8.1%/yr vs the 13% hurdle. |
 | [DKS](wiki/tickers/DKS/DKS.md) | Active | 2026-11-28 | Q3 proved the core and the buyback ($903M at $134), but at $164 the PW case returns 9.8%/yr vs the 13% hurdle. **Watch**; entry ≤$142. |
 | [EBAY](wiki/tickers/EBAY/EBAY.md) | Active | 2026-09-07 | Q2 beat and guide raised; Focus Categories crossed **40% of GMV** (+26%). Stock round-tripped a rejected **$125** GameStop bid to flat. **Initiate / Add**; PW EV $138. |
-| [FDX](wiki/tickers/FDX/FDX.md) | Active | 2026-11-29 | FedEx is earning more (guide $18.00–$18.60), but at 17× adjusted EPS the PW EV of $394 returns only 6.3%/yr vs the 13% hurdle; **Watch** ≤$229. |
-| [FICO](wiki/tickers/FICO/FICO.md) | Active | 2026-10-27 | Mortgage-score toll frozen at $10 against a $1 rival; even the Base misses the hurdle. PW return 7.8%/yr vs 13%. **Watch / Hold**; entry ≤$561. |
-| [FIG](wiki/tickers/FIG/FIG.md) | Active | 2026-11-29 | Watch. Seats and 131% retention are strong, but stock comp is 43% of revenue; PW return 9.2%/yr vs 13% hurdle, entry ≤$14.95. |
+| [FDX](wiki/tickers/FDX/FDX.md) | Paused | 2026-11-29 | FedEx is earning more (guide $18.00–$18.60), but at 17× adjusted EPS the PW EV of $394 returns only 6.3%/yr vs the 13% hurdle; **Watch** ≤$229. |
+| [FICO](wiki/tickers/FICO/FICO.md) | Paused | 2026-10-27 | Mortgage-score toll frozen at $10 against a $1 rival; even the Base misses the hurdle. PW return 7.8%/yr vs 13%. **Watch / Hold**; entry ≤$561. |
+| [FIG](wiki/tickers/FIG/FIG.md) | Paused | 2026-11-29 | Watch. Seats and 131% retention are strong, but stock comp is 43% of revenue; PW return 9.2%/yr vs 13% hurdle, entry ≤$14.95. |
 | [HD](wiki/tickers/HD/HD.md) | Active | 2026-11-29 | Great retailer, margin falling, CEO changing; stock +31% off the October low. PW case returns 6.6%/yr vs 13%; **Watch**, entry ≤$269. |
 | [HOOD](wiki/tickers/HOOD/HOOD.md) | Active | 2026-11-27 | Halved since December, but 33× adjusted EPS still prices most of the Bull: PW return 5.0% misses 13%. **Watch / Hold**; entry ≤$46. |
 | [INTU](wiki/tickers/INTU/INTU.md) | Active | 2026-11-29 | **Initiate**: a $172M Credit Karma guide cut drove a 12.8% one-day drop to 11.8× earnings; PW EV $515 returns 19.3%/yr vs the 13% hurdle; entry ≤$340. |
@@ -73,17 +73,17 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [SHOP](wiki/tickers/SHOP/SHOP.md) | Active | 2026-11-05 | 🟡 **Watch (entry ≤$113) / Hold** — Q3 grew 32% and every new agent checks out on Shop Pay, but ≈80× owner earnings pays 6.4%/yr vs 13%. |
 | [SKYD](wiki/tickers/SKYD/SKYD.md) | Active | 2026-11-18 | Bought Warner Bros. Discovery with $87B of debt; synergies roughly cover the new $6B interest bill. PW return 6.5%/yr vs 13%. **Watch / Hold**; entry ≤$5.04. |
 | [SN](wiki/tickers/SN/SN.md) | Active | 2026-11-29 | Excellent growth business (sales +21%) at 35× adjusted EPS, 0.3% off its high; PW EV $182 returns −5.1%/yr vs 13% hurdle. **Watch** ≤$99 / Trim. |
-| [SNOW](wiki/tickers/SNOW/SNOW.md) | Active | 2026-10-24 | AI didn't eat the warehouse, it fed it — growth went 29%→37%. But owner earnings are still negative and PW return is −5.8%/yr. **Watch / Trim**; entry ≤$131. |
+| [SNOW](wiki/tickers/SNOW/SNOW.md) | Paused | 2026-10-24 | AI didn't eat the warehouse, it fed it — growth went 29%→37%. But owner earnings are still negative and PW return is −5.8%/yr. **Watch / Trim**; entry ≤$131. |
 | [SPCX](wiki/tickers/SPCX/SPCX.md) | Active | 2026-11-29 | **Watch**: the Flight 15 ship catch and Apollo's $40B lease don't change the model; $134 returns 10.5%/yr on a $220 PW EV, below the 13% hurdle; entry ≤$120. |
 | [SPOT](wiki/tickers/SPOT/SPOT.md) | Active | 2026-11-29 | Spotify compounds earnings ~18%/yr, but at $620 (51× normalized EPS) PW return is 0.6%/yr vs 13% hurdle; **Watch** ≤$346, Hold. |
 | [TREX](wiki/tickers/TREX/TREX.md) | Active | 2026-11-29 | Trex grew 26% after dropping its biggest distributor, but the price already pays for the Bull case; PW return is 3.2%/yr against the 13% hurdle. **Watch**, entry ≤$35. |
 | [TSLA](wiki/tickers/TSLA/TSLA.md) | Active | 2026-10-22 | Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B) but robotaxi economics still undisclosed; $386 needs more than my Bull. PW EV $295. **Watch / Trim**; entry ≤$160. |
 | [UBER](wiki/tickers/UBER/UBER.md) | Active | 2026-09-07 | Bookings +22% on flat invested capital at a 6.3% FCF yield; Delivery Hero and a buyback cut 83% are the test. PW EV $178, 18.6%/yr clears the hurdle. **Initiate/Add**. |
 | [UNH](wiki/tickers/UNH/UNH.md) | Active | 2026-11-19 | CRUSH sell-off (−15%) is two-thirds fear, but the price only reached fair: PW return 8.8% misses 13%. **Watch / Hold**; entry ≤$288. |
-| [WING](wiki/tickers/WING/WING.md) | Active | 2026-11-29 | Watch/Hold: three guide cuts and AUV −10% leave a 36×-earnings stock needing the Bull; PW EV $150 returns −0.1%/yr vs the 13% hurdle; entry ≤$84. |
-| [ZG](wiki/tickers/ZG/ZG.md) | Active | 2026-11-29 | Zillow's audience share is at a record and Rentals is growing, but Preferred and 7% rates cut growth; PW return 10.0%/yr vs 13% hurdle. **Watch** ≤$27; holders Hold. |
+| [WING](wiki/tickers/WING/WING.md) | Paused | 2026-11-29 | Watch/Hold: three guide cuts and AUV −10% leave a 36×-earnings stock needing the Bull; PW EV $150 returns −0.1%/yr vs the 13% hurdle; entry ≤$84. |
+| [ZG](wiki/tickers/ZG/ZG.md) | Paused | 2026-11-29 | Zillow's audience share is at a record and Rentals is growing, but Preferred and 7% rates cut growth; PW return 10.0%/yr vs 13% hurdle. **Watch** ≤$27; holders Hold. |
 
-*55 tickers (51 Active / 4 Paused).*
+*55 tickers (44 Active / 11 Paused).*
 
 ## Frameworks Used
 

@@ -1,6 +1,6 @@
 # WING — Wingstop Inc.
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Paused — since 2026-11-29
 > **Price** $156.75 verified Nov 27, 2026 1:00 PM ET close, half-day session (Yahoo Finance, cross-checked StockAnalysis $156.75) ([Yahoo](https://finance.yahoo.com/quote/WING/)) · 52-wk $95.82–$302.80 · 29th %ile · −48.2% from high
 > **Type** Franchise royalty (asset-light QSR; ~98% franchised): units × AUV × royalty rate · **Stage** Growth compounder turning mature: unit growth intact, same-store sales negative · **Cyclical** No (consumer-sensitive, not cyclical in the margin sense) · **Competence** Core · 🔁 **High-ROIIC compounder** (no Trim zone)
 

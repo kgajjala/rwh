@@ -4,6 +4,19 @@
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 v7 migration
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$84) / Hold
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — Migration to v7 (Material Events: Q2 and Q3 FY2026)
 
 **Trigger**: Two earnings prints and two guidance cuts since the last entry (Q2 FY2026, July 29: same-store sales −7.5%, guide −4% to −6%; Q3 FY2026, October 28: −5.4%, guide −6.5% to −7%, domestic AUV $1.848M vs $2.061M, unit guide cut to 14.4–14.7%), plus the May 21 say-on-pay vote (50.4%), an executive departure and an August director appointment. The page was rebuilt as a v7 full deep dive (Workflow A) with these events as its first update note; the old eight-section page is replaced.

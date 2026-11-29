@@ -4,6 +4,19 @@
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 v7 migration (Q2/Q3 2026 prints)
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$26) / Hold
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — Q2 and Q3 2026 prints, brand-led reorganization; v3 → v7 migration
 
 **Trigger**: Q2 2026 results ([call](https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), Aug 6; stock −18.5%) and Q3 2026 results ([release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [10-Q](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm), Nov 5); President/COO departure (Aug 10); September insider purchases; Strong Arm settlement. Page rebuilt as a v7 deep dive.

@@ -1,6 +1,6 @@
 # CELH — Celsius Holdings, Inc.
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Paused — since 2026-11-29
 > **Price** $30.21 verified Nov 27, 2026 close, half-day session (Yahoo, cross-checked StockAnalysis $30.21) ([Yahoo](https://finance.yahoo.com/quote/CELH/)) · 52-wk $23.56–$59.31 · 19th %ile · −49.1% from high
 > **Type** Consumer staples: multi-brand functional energy drinks (three brands, one distributor) · **Stage** Scaling, acquisition-built; organic growth uneven · **Cyclical** No (margin follows aluminum and diesel, demand does not) · **Competence** Core
 

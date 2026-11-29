@@ -74,34 +74,27 @@
 | 10i | UNH | **Moderate** | **Double** (B+A) | PW EV $471 vs. $349.91 = **+35%** + 2.65% yield; **8.8%/yr vs the 13% hurdle**. CRUSH took $62 for a ≈$7 risk-weighted bill; spot now prices ≈32% Bear odds against my 30% | 🟡 **Watch (entry ≤$288) / Hold** | 📅 2027 outlook — by Dec 31; Fifth Circuit RADV ruling |
 | 10j | SPCX | **Low-Moderate** | **Single** (I) | PW EV $220 vs. $133.59 = **+65%**; **10.5%/yr vs the 13% hurdle**; R/R 3.6:1. Flight 15 ship catch; Apollo $40B lease | 🟡 **Watch (entry ≤$120) / Hold** | Tesla meeting Dec 3; Q4 late Jan 2027 |
 | 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $119 vs. $84.00 = **+41%**, no dividend; **7.2%/yr vs the 13% hurdle**. $14B of AI-cloud contracts at a ~13% IRR, $3.5B of 2026 capex, owner earnings at a five-year low | 🟡 **Watch (entry ≤$64) / Hold** | 📅 Q4 ~Feb 2027 |
-| 11 | ZG | Moderate (post-Q1; FTC overhang) | Single (B) | PW EV $50 vs. $30.98 = **+61%**; **10.0%/yr vs the 13% hurdle**; R/R 3.6:1. Q3 miss, 2026 growth guide cut to 10–11% | 🟡 **Watch (entry ≤$27) / Hold** | Q4 2026 + 2027 guide — mid-Feb 2027 |
 | 12 | SN | Low | Double (B+A) | PW EV $182 vs. $236.98 = **−23%**; **−5.1%/yr vs the 13% hurdle**; R/R 0.3:1. 35× adjusted EPS | 🔴 **Watch (entry ≤$99) / Trim** | Q4 FY2026 + FY2027 guide — Feb 2027 |
 | 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
 | 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
 | 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $638 vs. $620.38 = **+3%**; **0.6%/yr vs the 13% hurdle**; R/R 1.0:1. 51× normalized EPS | 🟡 **Watch (entry ≤$346) / Hold** | Q4/FY2026 + 20-F — early Feb 2027 |
 | 15 | RKT | Low | None | PW EV $11.81 vs. $15.06 = **−22%**; **−4.7%/yr vs the 13% hurdle**; R/R 0.6:1. Q4 guide −15% QoQ | 🔴 **Watch (entry ≤$6.41) / Trim** | Q4 2026 + Q1 guide — late Feb 2027 |
 | 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $15.23 = **+26%**; **4.7%/yr vs the 13% hurdle**. Customers back and Q3 on guidance; negative TTM FCF and a possible KFTC split of WOW from Eats keep the state in charge of the multiple | 🟡 **Watch (entry ≤$10.42) / Hold** | 📅 KFTC Eats/WOW decisions; Q4 late Feb 2027 |
-| 16b | FICO | **Low-Moderate** | **Single** (B) | PW EV $1,033 vs. $708.07 = **+46%**; **7.8%/yr vs the 13% hurdle**; the Base alone earns 11.3%. Mortgage royalties, 55% of segment profit, are frozen at $10 against a $1 rival; leverage 3.7× against a 4.0× covenant from Dec 31 | 🟡 **Watch (entry ≤$561) / Hold** | 📅 Q4 FY26 and FY27 guide Nov 4 |
 | 17 | NFLX | Moderate | Double (B+A) | PW EV $113 vs. $60.93 = **+86%**; **13.2%/yr vs the 13% hurdle** (fragile); R/R 10.2:1 | 🟢 **Initiate (entry ≤$61) / Add** | Q4 2026 + 2027 outlook — Jan 2027 |
 | 19 | TREX | Low | None | PW EV $64 vs. $54.58 = **+17%**; **3.2%/yr vs the 13% hurdle**; R/R 1.6:1. ROIC 26%→16% | 🟡 **Watch (entry ≤$35) / Hold** | Q4 2026 + FY2027 guide — late Feb 2027 |
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
 | 19c | AMCR | Moderate (income-compounder) | Double (B+A) | PW EV $58 vs. $45.56 = **+28%** + 5.8% div; **10.9%/yr vs the 13% hurdle**; R/R 3.6:1. Dividend ≈ owner earnings, leverage 3.76x | 🟡 **Watch (entry ≤$41) / Hold** | Transition-period results + CY2027 outlook — Feb 2027 |
 | 20 | RH | Moderate | Double (B-Strong, T-Mod via 35.6% short) | PW EV $196 vs. $111.10 = **+76%**; **12.0%/yr vs the 13% hurdle** (fragile); R/R 3.5:1. $2.4B loans due Oct 2028 | 🟡 **Watch (entry ≤$106) / Hold** | Q3 FY2026 — ~Dec 10, 2026 |
 | 20b | LOW | Moderate (housing-recovery + FBM integration call) | Single (A) | PW EV $311 vs. $236.46 = **+32%**; **7.7%/yr vs the 13% hurdle**; R/R 4.4:1. Margin down three years, FBM/ADG earnings undisclosed | 🟡 **Watch (entry ≤$185) / Hold** | Investor Conference Dec 9, 2026; Q4 late Feb 2027 |
-| 21 | CELH | Moderate (post-Q1 mixed) | Double (B-Strong, I-Mod) | PW EV $48 vs. $30.21 = **+57%**; **9.5%/yr vs the 13% hurdle**; R/R 3.8:1. Revenue per retail dollar 55¢→51¢ | 🟡 **Watch (entry ≤$26) / Hold** | Q4/FY2026 + 2027 outlook — late Feb 2027 |
 | 22b | CMG | **Moderate** | **Single (B)** | PW EV $42 vs. **$31.89** = **+31%**, no dividend; **5.6%/yr vs the 13% hurdle**. Traffic held (+0.8%) but restaurant margin 23.3% and Q4 guided under 22%; the 16% rebound outran the value | 🟡 **Watch / Hold**; entry **≤$23** | 📅 Q4 + FY27 guide — early Feb 2027 |
-| 23 | FIG | Moderate (Claude Design overhang) | Double (B+I) | PW EV $27.54 vs. $17.73 = **+55%**; **9.2%/yr vs the 13% hurdle**; R/R 4.9:1. Stock comp 43% of revenue | 🟡 **Watch (entry ≤$14.95) / Hold** | Q4 2026 + FY2027 guide — Feb 2027 |
-| 24 | WING | **Lower-Moderate** (post-Q1 thesis-break + 5-firm cluster confirmed) | Triple (B-Strong, A-Mod, **T-Weak**) | PW EV $150 vs. $156.75 = **−5%**; **−0.1%/yr vs the 13% hurdle**; R/R 1.3:1. Three guide cuts, AUV −10% | 🟡 **Watch (entry ≤$84) / Hold** | Q4 FY2026 — late Feb 2027 |
 | 27 | LULU | **Low-Moderate** *(was Moderate)* | Double (B+T) | PW EV $128 vs. $108.01 = **+19%**; **3.5%/yr vs the 13% hurdle**; R/R 2.7:1. Americas profit still falling | 🟡 **Watch (entry ≤$70) / Hold** | Q3 FY2026 — Dec 8, 2026 |
 | 28b | HD | Moderate | None | PW EV $441 vs. $362.15 = **+22%**; **6.6%/yr vs the 13% hurdle**; R/R 3.4:1. Margin guide down, new CEO | 🟡 **Watch (entry ≤$269) / Hold** | Q4 FY2026 + FY2027 guide — late Feb 2027 |
-| 28c | FDX | Moderate (post-spin de-conglomeration; execution-gated) | Single (A), Moderate | PW EV $394 vs. $311.60 = **+26%**; **6.3%/yr vs the 13% hurdle**; R/R 2.4:1. Network 2.0 priced in | 🟡 **Watch (entry ≤$229) / Hold** | Q4 CY2026 + 2027 outlook — late Jan/Feb 2027 |
 | 30 | SBUX | **Moderate** | **Single** (A) | PW EV $114 vs. $103.67 = **+10%** + 2.43% yield; **4.4%/yr vs the 13% hurdle**. Margin walk proven, FY27 EPS guided $3.15–3.25, buyback resumes; at 32× the price still needs near-Bull EPS | 🟡 **Watch (entry ≤$69) / Hold** | 📅 Q1 FY27 — Jan 27, 2027 (tentative) |
 | 31 | KGS | Moderate | **Double (B+A)** | PW EV $64 vs. **$44.69** = **+43%** + 4.6% div ≈ **11.9%/yr**, below the 13% hurdle; probability-fragile. Record Q3, 3.1× leverage; new-build power and Texas policy unproven | 🟡 **Watch / Hold**; entry **≤$43** | 📅 Q4 — **late Feb 2027** (FY2027 capex plan) |
 | 32 | DASH | Low-Moderate (core strong; deal unproven) | Double (B+A) | PW EV **$241** (5-yr) vs. $178.26 = **+35%** (6.2%/yr); R/R **2.2:1**; Q3 orders +28%, Adj EBITDA $1.06B; $17B Instacart not in the cases | **Watch / Hold**; entry ≤$131 | Q4 2026 — **~mid-Feb 2027** |
 | 33 | DELL | Low-Moderate | Single (A), Moderate | PW EV $433 vs. $316.96 = **+37%**; **7.3%/yr vs the 13% hurdle**; R/R 2.1:1. 70% of profit in traditional servers | 🟡 **Watch (entry ≤$244) / Hold** | Q4 FY27 + FY28 outlook — late Feb 2027 |
 | 33b | RIVN | **Low-Moderate** | **Single** (B) | PW EV $10.26 vs. $12.16 = **−16%**, no dividend; **−3.4%/yr vs the 13% hurdle**; R/R 1.0:1. Record Q3 and a raised guide, but $1.1B burned in the quarter and shares grow ~6%/yr; the price needs the Bull | 🟡 **Watch** / 🔴 **Trim**; entry ≤$5.57 | 📅 Autonomy & AI Day Dec 9; Q4 Feb 2027 |
 | 33c | TSLA | **Moderate** | None | PW EV $295 vs. $386.47 = **−24%**, no dividend; **−5.3%/yr vs the 13% hurdle**; R/R 0.5:1. Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B); robotaxi economics still undisclosed | 🟡 **Watch (entry ≤$160)** / 🔴 **Trim** | 📅 NHTSA reply Oct 30; ACEA Sep–Dec; Q4 late Jan |
-| 33d | SNOW | **Moderate** | **Single** (A) | PW EV $241 vs. $325.43 = **−26%**, no dividend; **−5.8%/yr vs the 13% hurdle**; R/R 0.3:1. The AI bear case was beaten — growth 29%→37% — but owner earnings have never been positive | 🟡 **Watch (entry ≤$131)** / 🔴 **Trim** | 📅 Q3 FY2027 — Dec 2, 2026 |
 | 33e | NXPI | **Moderate** | None | PW EV $292 vs. $234.92 = **+24%** + 1.7% div; **6.2%/yr vs the 13% hurdle**; R/R 2.1:1. A narrow-moat auto and industrial chip franchise; the 2026 recovery is about half cycle, and 20× owner earnings in 2031 leaves the return short even at a flat multiple (10.2%) | 🟡 **Watch (entry ≤$171) / Hold** | 📅 Q3 results Oct 27 (after the close) |
 | 33f | SKYD | **Low-Moderate** | **Single** (B) | PW EV $8.14 vs. $6.83 = **+19%** + 2.9% div; **6.5%/yr vs the 13% hurdle**; R/R 2.0:1 but Bear ≈$0.51. Synergies roughly pay the new ≈$6B interest bill; cable shrinks underneath | 🟡 **Watch (entry ≤$5.04) / Hold** | 📅 Q4 + FY2027 guide **~early Mar 2027** |
 | 35 | PG | **Low** *(was Moderate)* | Single (A, weak) | PW EV $171 vs. $172.86 = **−1%**; **2.3%/yr vs the 13% hurdle**; R/R 1.0:1. Re-rated to 24.7× | 🔴 **Watch (entry ≤$104) / Trim** | Q2 FY2027 — late Jan 2027 |
@@ -232,7 +225,6 @@
 
 | Ticker | Current Price | Bear (prob) | Base (prob) | Bull (prob) | PW Expected Value | Upside |
 |--------|--------------|-------------|-------------|-------------|-------------------|--------|
-| SNOW | **$325.43** (10/23/26) | $105 (25%) | $204 (45%) | $396 (30%) | **~$241** | **−26% (5yr); −5.8%/yr vs 13% hurdle; R/R 0.3:1** |
 | SKYD | **$6.83** (11/18/26) | $0.51 (30%) | $8.20 (50%) | $19.44 (20%) | **~$8.14** | **+19% + 2.9% div (5yr) = 6.5%/yr vs 13% hurdle; R/R 2.0:1** |
 | NVDA | **$162.98** (11/17/26, AH) | $105 (25%) | $268 (50%) | $537 (25%) | **~$300** (incl. +$5 options) | **+84% + 0.6% div (5yr) = 13.6%/yr vs 13% hurdle; R/R 6.4:1** |
 | NXPI | **$234.92** (10/23/26) | $135 (25%) | $296 (50%) | $441 (25%) | **~$292** | **+24% + 1.7% div (5yr) = 6.2%/yr vs 13% hurdle; R/R 2.1:1** |
@@ -243,11 +235,9 @@
 | BKNG | **$150.39** (11/27/26) | $106 (30%) | $264 (50%) | $370 (20%) | **~$238** | **+58% (5yr); 10.7%/yr vs 13% hurdle; R/R 4.9:1** |
 | BRK.B | **$580.79** (11/27/26) | $426 (25%) | $700 (50%) | $942 (25%) | **~$704** | **+21% (5yr); 3.9%/yr vs 13% hurdle; R/R 2.3:1** |
 | LLY | **$1,392.38** (11/27/26) | $651 (25%) | $1,491 (50%) | $2,145 (25%) | **~$1,445** | **+4% (5yr); 1.2%/yr vs 13% hurdle; R/R 1.0:1** |
-| WING | **$156.75** (11/27/26) | $60 (—) | — | $280 (—) | **~$150** | **−5% (5yr); −0.1%/yr vs 13% hurdle; R/R 1.3:1** |
 | HOOD | **$67.12** (11/27/26) | $27 (30%) | $79 (45%) | $144 (25%) | **~$85** (incl. +$6 Chain/international line) | **+27% (5yr); 5.0%/yr vs 13% hurdle; R/R 1.9:1** |
 | UNH | **$349.91** (11/18/26) | $278 (30%) | $513 (50%) | $706 (20%) | **~$471** (incl. −$10 CRUSH line) | **+35% (5yr); 8.8%/yr vs 13% hurdle; R/R 5.0:1** |
 | SCHW | **$89.73** (10/26/26) | $70 (25%) | $162 (50%) | $232 (25%) | **~$157** | **+75% (5yr); 13.2%/yr vs 13% hurdle; R/R 7.2:1** |
-| FICO | **$708.07** (10/26/26) | $383 (35%) | $1,212 (45%) | $1,768 (20%) | **~$1,033** | **+46% (5yr); 7.8%/yr vs 13% hurdle; R/R 3.3:1** |
 | RKT | **$15.06** (11/27/26) | $2.89 (25%) | $11.04 (50%) | $22.27 (25%) | **~$11.81** | **−22% (5yr); −4.7%/yr vs 13% hurdle; R/R 0.6:1** |
 | SHOP | **$153.03** (11/4/26) | $77 (25%) | $208 (50%) | $324 (25%) | **~$208** | **+36% (5yr); 6.4%/yr vs 13% hurdle; R/R 2.2:1** |
 | DASH | $178.26 | $64 (25%) | $237 (50%) | $425 (25%) | ~$241 | +35% (5yr, 6.2%/yr); R/R 2.2:1 |
@@ -267,10 +257,8 @@
 | SPCX | **$133.59** (11/27/26) | $28 (25%) | $146 (50%) | $511 (25%) | **~$220** | **+65% (5yr); 10.5%/yr vs 13% hurdle; R/R 3.6:1** |
 | CMG | **$31.89** (10/30/26) | $19 (30%) | $45 (50%) | $68 (20%) | **~$42** | **+31% (5yr); 5.6%/yr vs 13% hurdle; R/R 2.7:1** |
 | ONON | **$31.79** (11/27/26) | $22 (25%) | $58 (50%) | $92 (25%) | **~$57** | **+80% (5yr); 12.5%/yr vs 13% hurdle; R/R 5.9:1** |
-| ZG | **$30.98** (11/27/26) | $12 (30%) | $54 (50%) | $98 (20%) | **~$50** | **+61% (5yr); 10.0%/yr vs 13% hurdle; R/R 3.6:1** |
 | SN | **$236.98** (11/27/26) | $67 (25%) | $188 (50%) | $287 (25%) | **~$182** | **−23% (5yr); −5.1%/yr vs 13% hurdle; R/R 0.3:1** |
 | TREX | **$54.58** (11/27/26) | $30.7 (25%) | $65.8 (50%) | $93.4 (25%) | **~$64** | **+17% (5yr); 3.2%/yr vs 13% hurdle; R/R 1.6:1** |
-| FDX | **$311.60** (11/27/26) | $182 (30%) | $390 (50%) | $620 (20%) | **~$394** | **+26% (5yr); 6.3%/yr vs 13% hurdle; R/R 2.4:1** |
 | CPNG | **$15.23** (11/3/26) | $7.50 (35%) | $19.30 (45%) | $34.50 (20%) | **~$19.20** | **+26% (5yr / 4.7%/yr); R/R 2.5:1** |
 | TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |
 | DELL | **$316.96** (11/27/26) | $130 (30%) | $479 (45%) | $717 (25%) | **~$433** | **+37% (5yr); 7.3%/yr vs 13% hurdle; R/R 2.1:1** |
@@ -323,3 +311,10 @@ Conviction Ranking and weekly updates until resumed via
 | ACLS | 2026-05-18 | User-directed pause; no longer tracking | Watch / Hold | Pre-pause state: PW EV $180 (5-yr), R/R ~2:1 spot / ~3:1 entry $95–115. Q1 beat + Q2 guide above; Veeco merger awaiting China SAMR — unmonitored until resume. |
 | LNTH | 2026-05-10 | User-directed pause; no longer tracking | Watch / Hold | Pre-pause state: PW EV $96 (5-yr), R/R 1.5:1 spot / 3.6:1 at entry $65–78. Strategic pivot to pure radiodiagnostics under way; LNTH-2501 PDUFA June 29 / MK-6240 Aug 13 binaries unmonitored until resume. |
 | MP | 2026-05-18 | User-directed pause; no longer tracking | Initiate dips $55–68 / Hold | Pre-pause state: PW EV $86 (5-yr), R/R 2.5:1. Q1 huge beat (NdPr 917 MT record +63% YoY) + 10X groundbreaking; mine-to-magnet ramp through 2028 unmonitored until resume. |
+| ZG | 2026-11-29 | User-directed pause | Watch (≤$27) / Hold | Pre-pause state: PW EV $50 (5-yr), 10.0%/yr vs 13% hurdle, R/R 3.6:1. Q4 2026 + 2027 guide (mid-Feb 2027) unmonitored until resume. |
+| WING | 2026-11-29 | User-directed pause | Watch (≤$84) / Hold | Pre-pause state: PW EV $150 (5-yr), −0.1%/yr vs 13% hurdle, R/R 1.3:1. Q4 FY2026 (late Feb 2027) unmonitored until resume. |
+| SNOW | 2026-11-29 | User-directed pause | Watch (≤$131) / Trim | Pre-pause state: PW EV $241 (5-yr); −5.8%/yr at $325 on the Oct 24 page. Q3 FY27 (Dec 2) unmonitored until resume. |
+| FIG | 2026-11-29 | User-directed pause | Watch (≤$14.95) / Hold | Pre-pause state: PW EV $27.54 (5-yr), 9.2%/yr vs 13% hurdle, R/R 4.9:1. Q4 2026 + FY2027 guide (Feb 2027) unmonitored until resume. |
+| FICO | 2026-11-29 | User-directed pause | Watch / Hold (entry ≤$561) | Pre-pause state: PW return 7.8%/yr vs 13% hurdle (Oct 27 page). Unmonitored until resume. |
+| FDX | 2026-11-29 | User-directed pause | Watch (≤$229) / Hold | Pre-pause state: PW EV $394 (5-yr), 6.3%/yr vs 13% hurdle, R/R 2.4:1. Q4 CY2026 + 2027 outlook unmonitored until resume. |
+| CELH | 2026-11-29 | User-directed pause | Watch (≤$26) / Hold | Pre-pause state: PW EV $48 (5-yr), 9.5%/yr vs 13% hurdle, R/R 3.8:1. Q4 + 2027 outlook (late Feb 2027) unmonitored until resume. |

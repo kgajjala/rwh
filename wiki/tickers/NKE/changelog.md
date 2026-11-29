@@ -4,6 +4,19 @@
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 v7 migration
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$29) / Hold
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — Q1 FY2027 + Full Stride Ahead Investor Day: Earnings Reset Guided, PW Return 8.0% vs 13% Hurdle; Page Migrated to v7
 
 **Trigger**: 102-day window (2026-08-19 → 2026-11-29). Q1 FY2027 results and the FY2027 guide (Oct 1), the Pace cost program, the Investor Day and FY2031 framework (Nov 17), a permanent chief accounting officer (Nov 9). Material event on a pre-v7 page, so done as a v7 full deep dive.

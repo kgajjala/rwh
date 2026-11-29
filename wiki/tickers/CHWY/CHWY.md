@@ -1,6 +1,6 @@
 # CHWY — Chewy, Inc.
 
-> **Schema** v5.0 · **Updated** 2026-09-25 · **Status** Active
+> **Schema** v5.0 · **Updated** 2026-09-25 · **Status** Paused — since 2026-11-29
 > **Price** $18.27 verified Sep 25, 2026, 4:00 PM EDT close ([Yahoo](https://finance.yahoo.com/quote/CHWY/)) · 52-wk $17.40–$40.55 · ~4th %ile · **−54.9% from high**
 > **Type** Replenishment e-commerce — US online pet food, pharmacy and vet care · **Stage** Mature compounder
 

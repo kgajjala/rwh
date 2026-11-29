@@ -1,6 +1,6 @@
 # AMCR — Amcor plc
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Paused — since 2026-11-29
 > **Price** $45.56 verified Nov 27, 2026 close (Yahoo Finance; cross-checked StockAnalysis $45.56) ([Yahoo](https://finance.yahoo.com/quote/AMCR/)) · 52-wk $36.25–$50.94 · 63rd %ile · −10.6% from high
 > **Type** Process manufacturer of consumer packaging (flexible films and rigid containers): margin-on-conversion with raw-material pass-through · **Stage** Mature ex-growth (post-merger integration; the return is the yield plus synergies) · **Cyclical** No (consumer staples end markets; destocking cost about 1 point of margin in FY2023-24) · **Competence** Core
 

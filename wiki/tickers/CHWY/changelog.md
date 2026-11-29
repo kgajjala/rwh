@@ -1,5 +1,18 @@
 # CHWY — Changelog
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 quiet week
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Initiate (≤$18.83) / Add on the stale v5 page; ~11%/yr at $20.37
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — No Material Events
 
 **Window**: 2026-09-25 → 2026-11-29

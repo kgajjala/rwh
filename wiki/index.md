@@ -5,14 +5,14 @@ substantial wiki change. Each entry: link, one-line summary, last updated, statu
 
 **Schema**: v7.0 (current) — one Markdown `[TICKER].md` per ticker: decision front matter plus a long-form deep dive, built from
 `report/` sources by the kg-investment-analysis skill (CLAUDE.md §4), position-agnostic; v3–v6 pages migrate on their next material event.
-Active / Paused status governs weekly-update coverage (R14). 10 tickers Paused (ACLS, CELH, FDX, FICO, FIG, LNTH, MP, SNOW, WING, ZG —
+Active / Paused status governs weekly-update coverage (R14). 13 tickers Paused (ACLS, AMCR, CELH, FDX, FICO, CHWY, FIG, LNTH, MP, NKE, SNOW, WING, ZG —
 user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ---
 
 ## Tickers
 
-*Alphabetical. 57 tickers covered (47 Active / 10 Paused).*
+*Alphabetical. 57 tickers covered (44 Active / 13 Paused).*
 
 | Ticker | Status | Company | Moat | Conviction | Last Updated | Summary |
 |--------|--------|---------|------|-----------|--------------|---------|
@@ -21,12 +21,12 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [ACN](tickers/ACN/ACN.md) | Active | Accenture plc | Wide, narrowing on price | Moderate | 2026-11-29 | 🟡 **Watch (≤$168) / Hold** — The price now pays for the Investor Day framework, and organic growth is ~3%. **PW EV $272: +13% up / −44% down.** Next: Dec 17 Q1. |
 | [ADBE](tickers/ADBE/ADBE.md) | Active | Adobe | Wide, narrowing | Moderate | 2026-10-21 | 🟡 **Watch (entry ≤$216) / Hold**. A free funnel and paused pricing defend the creative seat; organic ARR is slowing toward 8% and the buyback does half the compounding. **PW EV $398: +56% up / −30% down.** |
 | [AKAM](tickers/AKAM/AKAM.md) | Active | Akamai | Narrow, mixed | Moderate | 2026-11-29 | 🟡 **Watch (≤$60) / Hold** — $14B AI-cloud contracts earn ~the hurdle; $2.5B new converts and a looser covenant weaken funding. **PW EV $111: +22% up / −53% down.** |
-| [AMCR](tickers/AMCR/AMCR.md) | Active | Amcor plc | Narrow-and-widening (post-Berry duopoly) | Moderate | 2026-11-29 | 🟡 **Watch (≤$41) / Hold** — Synergies run ahead of plan, but dividend ≈ owner earnings, capex rising to 5% of sales, leverage 3.76x vs 3.9x covenant. **PW EV $58: +28% up / −28% down.** |
+| [AMCR](tickers/AMCR/AMCR.md) | Paused | Amcor plc | Narrow-and-widening (post-Berry duopoly) | Moderate | 2026-11-29 | 🟡 **Watch (≤$41) / Hold** — Synergies run ahead of plan, but dividend ≈ owner earnings, capex rising to 5% of sales, leverage 3.76x vs 3.9x covenant. **PW EV $58: +28% up / −28% down.** |
 | [AMZN](tickers/AMZN/AMZN.md) | Active | Amazon | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$211) / Hold** — AWS accelerating with a $578B backlog, but trailing FCF is −$42B and debt is $181B; re-rating, not compounding, misses the hurdle. **PW EV $389: +53% up / −45% down.** |
 | [BKNG](tickers/BKNG/BKNG.md) | Active | Booking Holdings | Wide | High | 2026-11-29 | 🟡 **Watch (≤$136) / Hold** — Operations intact (Q3 room nights +6.7%) but Q4 guide soft, SEO falling, $9.9B debt-funded buyback at $177. **PW EV $238: +58% up / −30% down.** |
 | [BRK.B](tickers/BRK.B/BRK.B.md) | Active | Berkshire Hathaway | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$382) / Hold** — Succession is safe and non-insurance profit is up 13%, but GEICO underwriting fell 45% two quarters running and buybacks add little at $581. **PW EV $704: +21% up / −27% down.** |
 | [CELH](tickers/CELH/CELH.md) | Paused | Celsius Holdings | Narrow | Moderate | 2026-11-29 | 🟡 **Watch (≤$26) / Hold** — Retail sales +15%, but revenue per retail dollar fell 55¢→51¢ and gross margin to 46.8%; flagship shrinking. **PW EV $48: +57% up / −47% down.** |
-| [CHWY](tickers/CHWY/CHWY.md) | Active | Chewy | Narrow, stable | Moderate | 2026-09-25 | 🟢 **Initiate (entry ≤$18.83) / Add** — subscription pet staples at 8× EBITDA; the return rests on margin rising to ~9%, not re-rating, with a sponsor overhang. **PW EV $34.70: +90% up / −23% down.** |
+| [CHWY](tickers/CHWY/CHWY.md) | Paused | Chewy | Narrow, stable | Moderate | 2026-09-25 | 🟢 **Initiate (entry ≤$18.83) / Add** — subscription pet staples at 8× EBITDA; the return rests on margin rising to ~9%, not re-rating, with a sponsor overhang. **PW EV $34.70: +90% up / −23% down.** |
 | [CMG](tickers/CMG/CMG.md) | Active | Chipotle Mexican Grill | Narrow, narrowing | Moderate | 2026-10-31 | 🟡 **Watch (entry ≤$23) / Hold** — Q3 traffic held but the restaurant margin missed and Q4 is guided under 22%; the 16% rebound leaves the price above value. **PW EV $42: +31% up / −42% down.** |
 | [CPNG](tickers/CPNG/CPNG.md) | Active | Coupang | Wide | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$10.42) / Hold** — Customers are back, but cash, Taiwan losses and Korean regulators weigh; Eats fined ₩300.8B, WOW ruling pending. **PW EV $19.20: +18% up / −54% down.** |
 | [DASH](tickers/DASH/DASH.md) | Active | DoorDash | Narrow | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$131) / Hold** — Strong core, but a $17B Instacart bet to feed DashMart; $1.8B term loan signed, rating pending. **PW EV $241: +43% up / −62% down.** |
@@ -48,7 +48,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [MP](tickers/MP/MP.md) | Paused | MP Materials | Wide-Strategic | Moderate-High | 2026-05-10 | **v2.9→v2.14** + Q1 huge beat (rev $90.6M +49%, NdPr 917 MT Q1 record, +63% YoY; Magnetics +306%); **10X campus groundbreaking confirmed with full DoW support**; HREE separation commissioning Q2; cash $1.74B; Wedbush PT $90→$100; PW EV $86 (5-yr); R/R 2.5:1; **Initiate dips $55–68 / Hold** |
 | [MSFT](tickers/MSFT/MSFT.md) | Active | Microsoft | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$373) / Hold** — Best franchise, but capex is 35% of revenue, incremental returns are falling and $329B of leases have not started. **PW EV $664: +35% up / −33% down.** |
 | [NFLX](tickers/NFLX/NFLX.md) | Active | Netflix | Wide | Moderate | 2026-11-29 | 🟢 **Initiate / Add** — Growth slowed to +12% and ads missed, but the price still works. **PW EV $113: +86% up / −16% down.** Entry ≤$61; fragile (13.2% vs 13%). |
-| [NKE](tickers/NKE/NKE.md) | Active | Nike | Wide, stressed | Moderate | 2026-11-29 | 🟡 **Watch (≤$29) / Hold** — Earnings reset guided: FY27 EPS $1.15–1.35, FY31 target $3.00–3.50; the price already pays for my Base. **PW EV $45: +19% up / −35% down.** |
+| [NKE](tickers/NKE/NKE.md) | Paused | Nike | Wide, stressed | Moderate | 2026-11-29 | 🟡 **Watch (≤$29) / Hold** — Earnings reset guided: FY27 EPS $1.15–1.35, FY31 target $3.00–3.50; the price already pays for my Base. **PW EV $45: +19% up / −35% down.** |
 | [NVDA](tickers/NVDA/NVDA.md) | Active | NVIDIA | Wide, narrowing at the largest buyers | Moderate (fragile) | 2026-11-17 | 🟢 **Initiate (≤$167) / Add**, probability-fragile. FY2028 raised to +75%, but every big buyer now has a second chip and Nvidia's guarantees reach $118B. PW EV $300: +84% up / −36% down |
 | [NXPI](tickers/NXPI/NXPI.md) | Active | NXP Semiconductors | Narrow, stable | Moderate | 2026-11-29 | 🟡 **Watch (≤$171) / Hold** — Q3 beat and a 59% margin guide confirmed the recovery, and a $5B buyback is authorized, but the price has paid for it. **PW EV $294: +16% up / −46% down.** |
 | [ONON](tickers/ONON/ONON.md) | Active | On Holding | Narrow | **Mod-High** | 2026-11-29 | 🟡 **Watch (≤$31) / Hold** — Margin proved full-price discipline; the Q3 beat leaned on one-time tariff refunds and growth is decelerating. $1B buyback authorized, unexecuted. **PW EV $57: +80% up / −32% down.** |
@@ -87,7 +87,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | BKNG | **$150.39** (11/27/26) | −31.9% (near 52-wk low) | Triple (B+A-Strong) | 🟡 **Watch (entry ≤$136) / Hold**; PW EV $238; 10.7%/yr vs 13% hurdle |
 | BRK.B | **$580.79** (11/27/26) | −2.7% (near 52-wk high) | Triple (B+I-Strong, A-Mod) | 🟡 **Watch (entry ≤$382) / Hold**; PW EV $704; 3.9%/yr vs 13% hurdle |
 | CELH | *(Paused 2026-11-29)* | — | — | — |
-| CHWY | **$18.27** (9/25/26) | −54.9% (~4th %ile) | **Double (B+A)** | 🟢 **Initiate / Add**; entry ≤$18.83; PW EV $34.70; 13.7%/yr vs 13% hurdle |
+| CHWY | *(Paused 2026-11-29)* | — | — | — |
 | CMG | **$31.89** (10/30/26) | −23.0% (32nd %ile) | **Single (B)** | 🟡 **Watch / Hold**; entry ≤$23; PW EV $42; 5.6%/yr vs 13% hurdle |
 | CPNG | **$16.33** (11/27/26) | −41% | Single (B) | 🟡 **Watch (entry ≤$10.42) / Hold**; PW EV $19.20; 3.3%/yr vs 13% hurdle |
 | DASH | **$167.90** (11/27/26) | −29.7% (26th %ile) | Double (B+A; Low-Mod) | 🟡 **Watch (entry ≤$131) / Hold**; PW EV $241; 7.5%/yr vs 13% hurdle |
@@ -108,7 +108,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | MP | *(Paused 2026-05-18)* | — | — | — |
 | MSFT | **$492.85** (11/27/26) | −11.9% | **Quadruple (B+A+T-Strong, I-Mod)** | 🟡 **Watch (entry ≤$373) / Hold**; PW EV $664; 6.9%/yr vs 13% hurdle |
 | NFLX | **$60.93** (11/27/26) | −44.5% (8th %ile) | Double (B+A) | 🟢 **Initiate (entry ≤$61) / Add**; PW EV $113; 13.2%/yr vs 13% hurdle (fragile) |
-| NKE | **$37.32** (11/27/26) | −46.0% (14th %ile) | Double (B+A, Moderate) | 🟡 **Watch (entry ≤$29) / Hold**; PW EV $44.55; 8.0%/yr vs 13% hurdle |
+| NKE | *(Paused 2026-11-29)* | — | — | — |
 | NVDA | **$162.98** (11/17/26, after hours, post-print) | −33.0% (15th %ile) | Double (B+A; Mod) | 🟢 **Initiate (≤$167) / Add**, fragile; PW EV $300; 13.6%/yr vs 13% hurdle; R/R 6.4:1 |
 | NXPI | **$253.19** (11/27/26) | −25.5% | **None** | 🟡 **Watch (entry ≤$171) / Hold**; PW EV $294; 4.6%/yr vs 13% hurdle |
 | ONON | **$31.79** (11/27/26) | −37.8% (22nd %ile) | Double (B+A) | 🟡 **Watch (entry ≤$31) / Hold**; PW EV $57; 12.5%/yr vs 13% hurdle |

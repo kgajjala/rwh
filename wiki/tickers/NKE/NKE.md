@@ -1,6 +1,6 @@
 # NKE — NIKE, Inc.
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Paused — since 2026-11-29
 > **Price** $37.32 verified Nov 27, 2026 close ([Yahoo](https://finance.yahoo.com/quote/NKE/)) · 52-wk $31.97–$69.14 · 14th %ile · −46.0% from high
 > **Type** Global branded athletic footwear and apparel (brand and wholesale product) · **Stage** turnaround · **Cyclical** Yes · **Competence** Core
 

@@ -4,6 +4,19 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-29] — Paused (Workflow C.1)
+
+**Trigger**: User-directed pause — no longer tracking this ticker.
+**Last Active Baseline**: 2026-11-29 v7 migration
+
+### Status
+- **Thesis**: Unchanged (frozen at pre-pause state)
+- **Verbs at pause**: Watch (≤$41) / Hold
+
+**Next trigger**: none while Paused; `resume {t}` runs a catch-up.
+
+---
+
 ## [2026-11-29] — v7 Migration (Q4 FY2026, September-quarter guide cut)
 
 **Trigger**: Material events since the 2026-05-10 baseline: [Q4 FY2026 release (Aug 12)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000020/amcor4q2026ex991-june302026.htm), [FY2026 10-K (Aug 14)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm), [September-quarter release and guide cut (Nov 4)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm), [10-Q (Nov 5)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000031/amcr-20260930.htm), [DEF 14A (Sep 29)](https://www.sec.gov/Archives/edgar/data/1748790/000174879026000025/amcr-20260929.htm). Page rebuilt as a v7 deep dive.

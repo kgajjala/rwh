@@ -32,12 +32,12 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [ACN](wiki/tickers/ACN/ACN.md) | Active | 2026-11-29 | **Watch** (entry ≤$168). Stock doubled from the June low; the Oct 14 framework is now priced. PW EV $272 returns 5.2%/yr vs the 13% hurdle; organic growth ~3%. |
 | [ADBE](wiki/tickers/ADBE/ADBE.md) | Active | 2026-10-21 | Pricing paused and creative tools given away; the buyback carries a 9.2%/yr return, below the 13% hurdle. **Watch**; entry ≤$216. |
 | [AKAM](wiki/tickers/AKAM/AKAM.md) | Active | 2026-11-29 | **Watch/Hold.** $2.5B of converts fail the financing test; PW EV $111 returns 4.1%/yr at $90.62 vs the 13% hurdle; entry ≤$60. |
-| [AMCR](wiki/tickers/AMCR/AMCR.md) | Active | 2026-11-29 | Watch / Hold. Berry synergies ahead ($285M), but the 5.8% dividend uses about 90% of free cash flow, leverage 3.76x. PW EV $58 returns 10.9%/yr vs 13% hurdle. |
+| [AMCR](wiki/tickers/AMCR/AMCR.md) | Paused | 2026-11-29 | Watch / Hold. Berry synergies ahead ($285M), but the 5.8% dividend uses about 90% of free cash flow, leverage 3.76x. PW EV $58 returns 10.9%/yr vs 13% hurdle. |
 | [AMZN](wiki/tickers/AMZN/AMZN.md) | Active | 2026-11-29 | AWS +39% and record margins, but trailing FCF is −$42B on debt-funded capex. PW EV $389 returns 8.9%/yr vs 13%; **Watch** ≤$211, Hold. |
 | [BKNG](wiki/tickers/BKNG/BKNG.md) | Active | 2026-11-29 | Watch/Hold. AI-agent toll fear has the stock at $150, but PW EV $238 returns only 10.7%/yr against the 13% hurdle; entry ≤$136. |
 | [BRK.B](wiki/tickers/BRK.B/BRK.B.md) | Active | 2026-11-29 | Watch / Hold. Safe succession and a fortress balance sheet, but GEICO profit −45% and ~22x look-through earnings leave PW EV $704 returning 3.9%/yr vs the 13% hurdle. |
 | [CELH](wiki/tickers/CELH/CELH.md) | Paused | 2026-11-29 | Watch: retail sales grow 15%, but margin leaks to PepsiCo's system; PW EV $48 returns 9.5%/yr at $30.21 vs 13% hurdle; entry ≤$26. |
-| [CHWY](wiki/tickers/CHWY/CHWY.md) | Active | 2026-09-25 | Autoship-driven pet e-commerce at 8× EBITDA; 13.7%/yr just clears the 13% hurdle if margins keep expanding. **Initiate**; entry ≤$18.83. |
+| [CHWY](wiki/tickers/CHWY/CHWY.md) | Paused | 2026-09-25 | Autoship-driven pet e-commerce at 8× EBITDA; 13.7%/yr just clears the 13% hurdle if margins keep expanding. **Initiate**; entry ≤$18.83. |
 | [CMG](wiki/tickers/CMG/CMG.md) | Active | 2026-10-31 | Q3 traffic held (+0.8%) but restaurant margin missed (23.3%, Q4 guided <22%); after a 16% rebound PW return is 5.6%/yr vs 13%. **Watch / Hold**; entry ≤$23. |
 | [CPNG](wiki/tickers/CPNG/CPNG.md) | Active | 2026-11-29 | **Watch/Hold.** Korea fined Eats ₩300.8B and a criminal complaint is proposed; at $16.33 the PW case pays 3.3%/yr vs 13%. Entry ≤$10.42. |
 | [DASH](wiki/tickers/DASH/DASH.md) | Active | 2026-11-29 | DoorDash's core is stronger, but the $17B Instacart deal is debt-funded; at $167.90 PW EV $241 returns 7.5%/yr vs the 13% hurdle. **Watch** (≤$131) / Hold. |
@@ -59,7 +59,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [MP](wiki/tickers/MP/MP.md) | Paused | 2026-05-10 | Q1 huge beat — rev $90.6M (+49%, beat $75M by 21%); adj EPS $0.03 vs. –$0.01; consolidated rev+PPA $132.9M; adj EBITDA $36.6M (2nd consecutive positive). NdPr 917 MT Q1 record (+63% YoY, annualizes to 3,668 MT vs. 2,599 FY25). Magnetics +306% YoY. **10X campus groundbreaking confirmed Q1 with full DoW support**; HREE separation commissioning Q2; cash $1.74B. Wedbush PT $90→$100. v2.9→v2.14. PW EV $86 (5-yr); R/R 2.5:1. **Initiate dips $55–68 / Hold**. |
 | [MSFT](wiki/tickers/MSFT/MSFT.md) | Active | 2026-11-29 | Watch: demand is real (Azure +48%, backlog $677B) but $492.85 already prices my Base; PW EV $664 returns 6.9%/yr vs the 13% hurdle; entry ≤$373. |
 | [NFLX](wiki/tickers/NFLX/NFLX.md) | Active | 2026-11-29 | Down 54% from its peak at $61, Netflix still clears the hurdle; PW EV $113 returns 13.2%/yr, but only just. **Initiate** (entry ≤$61), probability-fragile. |
-| [NKE](wiki/tickers/NKE/NKE.md) | Active | 2026-11-29 | Watch (entry ≤$29) / Hold. FY27 EPS reset to $1.15–1.35; PW case returns 8.0%/yr at $37.32 vs the 13% hurdle; the $1.64 dividend exceeds EPS. |
+| [NKE](wiki/tickers/NKE/NKE.md) | Paused | 2026-11-29 | Watch (entry ≤$29) / Hold. FY27 EPS reset to $1.15–1.35; PW case returns 8.0%/yr at $37.32 vs the 13% hurdle; the $1.64 dividend exceeds EPS. |
 | [NVDA](wiki/tickers/NVDA/NVDA.md) | Active | 2026-11-17 | Q3 beat, FY2028 raised to ~75%, but share falls as custom chips scale; PW EV $300 returns 13.6%/yr at $162.98: **Initiate** (≤$167) / Add, probability-fragile. |
 | [NXPI](wiki/tickers/NXPI/NXPI.md) | Active | 2026-11-29 | Good franchise; the Q3 print confirmed the recovery, but $253 already pays for it. PW EV $294 returns 4.6%/yr vs the 13% hurdle; **Watch** ≤$171, Hold. |
 | [ONON](wiki/tickers/ONON/ONON.md) | Active | 2026-11-29 | Full price held and margins hit a record, but Q3 was refund-flattered; PW return 12.5%/yr vs 13% hurdle. **Watch** ≤$31, Hold. |
@@ -83,7 +83,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [WING](wiki/tickers/WING/WING.md) | Paused | 2026-11-29 | Watch/Hold: three guide cuts and AUV −10% leave a 36×-earnings stock needing the Bull; PW EV $150 returns −0.1%/yr vs the 13% hurdle; entry ≤$84. |
 | [ZG](wiki/tickers/ZG/ZG.md) | Paused | 2026-11-29 | Zillow's audience share is at a record and Rentals is growing, but Preferred and 7% rates cut growth; PW return 10.0%/yr vs 13% hurdle. **Watch** ≤$27; holders Hold. |
 
-*55 tickers (45 Active / 10 Paused).*
+*55 tickers (42 Active / 13 Paused).*
 
 ## Frameworks Used
 

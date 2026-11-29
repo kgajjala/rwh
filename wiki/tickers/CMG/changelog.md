@@ -4,6 +4,16 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-10-31 → 2026-11-29
+**Snapshot**: price $37.32 (+17% vs $31.89 at the last update; Nov 27 close, Yahoo and StockAnalysis agree) · 52-wk range $27.31–$41.42 (9.9% below the high) · short interest 2.6% of float (−14.8% MoM) · consensus Buy, target $40.65 [Analyst consensus]
+**Dismissed**: Q3 10-Q (Oct 29) already covered by the Q3 update; one Form 4 on Nov 2 (not read); analyst target cuts after the print and a UBS "crowded long" note are context only; no 8-K, buyback news, guidance change or CEO/CFO appearance found (web search only, conference calendars not checked).
+
+**Recommendation**: Unchanged. Non-holder Watch (entry ≤$23) / holder Hold. At $37.32 the stored PW EV of $42 returns about 2.3%/yr (was 5.6% at $31.89), so the verb is not stale; the rally widens the gap to the 13% hurdle. Model not re-run. **Next trigger**: Q4 FY2026, FY2027 guide and 10-K, Feb 2, 2027.
+
+---
+
 ## [2026-10-31] — Q3 2026 earnings (Oct 28) · stock +16% in a week
 
 **Trigger**: Q3 2026 results and call, Oct 28 after the close. Price $27.52 (Oct 23) → **$31.89** (Oct 30 close; +8.9% on Oct 29).

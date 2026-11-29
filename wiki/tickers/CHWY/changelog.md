@@ -1,5 +1,14 @@
 # CHWY — Changelog
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-09-25 → 2026-11-29
+**Snapshot**: price $20.37 (+11.5% vs $18.27) at the Nov 27 close ([Yahoo](https://finance.yahoo.com/quote/CHWY/)) · 52-wk $17.40–$37.34, ~15th %ile, −45.5% from high (the Oct 2025 peak has rolled out of the window) · short interest 24.99M shares, 11.2% of float, down from 29.24M a month earlier ([StockAnalysis](https://stockanalysis.com/stocks/chwy/statistics/)) · consensus Buy, $28.35 target [Analyst consensus]
+**Dismissed**: no 8-K since the Sep 9 Q2 print and none for a block sale off the Sep 14 S-3ASR; Form 4s are routine (CEO Singh sold 26,230 shares, ~$0.56M, under a 10b5-1 plan on Nov 2 plus tax withholding on Oct 30 vests; CFO Deppe tax withholding only; CAO Billings 10b5-1 sales of ~$0.1M and ~$0.36M, all under $1M); 13G/13G-A filings are passive holders; CHWY announced its Q3 FY2026 call date (Dec 9) and the Chewy Claus campaign. No appearances found in the window; none scheduled. Q3 FY2026 is not yet reported, so no standing test can be scored.
+
+**Recommendation**: Unchanged; page not rebuilt and still v5.0 (migrates to v7 on the Q3 print). Reference only: at $20.37 the Sep 25 PW EV of $34.70 implies ~11.2%/yr, below the 13% hurdle and above the $18.83 entry, so the price now sits in the Watch / Hold zone.
+**Next trigger**: Q3 FY2026 earnings, Dec 9, 2026 (migrate to v7 then) — or any BC Partners block sale.
+
 ## [2026-09-25] — Initial Ingest (Workflow A, v5.0)
 
 **Trigger**: owner request to add CHWY with a deep-research ingest. Stock at $18.27, ~4th percentile of its 52-week range, after the Sep 9 Q2 print, a two-firm downgrade cluster and a new selling-stockholder shelf.

@@ -1,0 +1,144 @@
+{
+ "spot": 30.98,
+ "dps": 0.0,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "FS": "For Sale (Residential + Mortgages)",
+  "RO": "Rentals + Other"
+ },
+ "actual": {
+  "year": 2025,
+  "segments": {
+   "FS": {
+    "rev": 1.903,
+    "op": 0.552
+   },
+   "RO": {
+    "rev": 0.68,
+    "op": 0.299
+   }
+  },
+  "corp": -0.359,
+  "ni": 0.44,
+  "shares": 0.254,
+  "eps": 1.73
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.2255,
+  "corp_pct": 0.167,
+  "other": 0.04,
+  "tax": 0.21,
+  "segments": {
+   "FS": {
+    "rev": 1.975,
+    "margin": 0.3
+   },
+   "RO": {
+    "rev": 0.878,
+    "margin": 0.45
+   }
+  },
+  "sbc_pct": 0.105,
+  "eps_excludes_sbc": true,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 20,
+   "basis": "owner",
+   "corp_pct": 0.125,
+   "tax": 0.22,
+   "sbc_pct": 0.075,
+   "dilution": 0.035,
+   "buyback": 0.06,
+   "segments": {
+    "FS": {
+     "g": 0.12,
+     "m": 0.38
+    },
+    "RO": {
+     "g": 0.17,
+     "m": 0.5
+    }
+   },
+   "tier": "Plausible",
+   "story": "Mortgage rates settle near 6% and existing-home sales climb back toward 5M by 2029; Preferred reaches 100% and delivers the promised 35% more revenue per connection; For Sale grows 12% a year, Rentals and Other 17% to about $1.9B; contribution margins 38% and 50%, overhead 12.5% of revenue, stock compensation 7.5%; net buybacks 2.5% a year; 20x owner earnings."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 18,
+   "basis": "owner",
+   "corp_pct": 0.14,
+   "tax": 0.22,
+   "sbc_pct": 0.085,
+   "dilution": 0.035,
+   "buyback": 0.05,
+   "segments": {
+    "FS": {
+     "g": 0.075,
+     "m": 0.34
+    },
+    "RO": {
+     "g": 0.14,
+     "m": 0.48
+    }
+   },
+   "tier": "Probable",
+   "story": "2027 is flat for housing and the Preferred transition finishes mid-year; a slow thaw from 2028 takes For Sale to $2.8B (7.5% a year) with half of the promised Preferred uplift, Rentals and Other grow 14% a year to $1.7B; margins 34% and 48%, fixed costs grow about 6% a year, stock compensation falls to 8.5% of revenue; net buybacks 1.5% a year; 18x owner earnings."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 13,
+   "basis": "owner",
+   "corp_pct": 0.155,
+   "tax": 0.22,
+   "sbc_pct": 0.095,
+   "dilution": 0.04,
+   "buyback": 0.035,
+   "segments": {
+    "FS": {
+     "g": 0.01,
+     "m": 0.26
+    },
+    "RO": {
+     "g": 0.08,
+     "m": 0.42
+    }
+   },
+   "tier": "Probable",
+   "story": "Rates stay near 7% into 2029; Preferred lifts revenue per connection little or loses agents, so For Sale is flat at $2.1B; Redfin's return and Apartments.com slow Rentals to 8% a year; margins stay at 26% and 42%, stock compensation stays near 9.5% of revenue and buybacks only offset it; 13x owner earnings."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.1,
+   "pe": 18,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 18,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "risk_free": 0.0485,
+ "optionality": []
+}

@@ -70,7 +70,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [UBER](tickers/UBER/UBER.md) | Active | Uber Technologies | Wide (network + scale), widening | High | 2026-09-07 | 🟢 **Initiate / Add** — bookings +22% on flat invested capital at a 6.3% FCF yield; Delivery Hero and a paused buyback are the open test. **PW EV $178: +134% up / −27% down.** |
 | [UNH](tickers/UNH/UNH.md) | Active | UnitedHealth Group | Wide, narrowing | Moderate | 2026-11-19 | 🟡 **Watch / Hold** — Fell 15% on CMS's RADV clawback proposal; the bill is ≈$7/share risk-weighted, so the fall overshot, but it landed at fair, not cheap. **PW EV $471: +35% up / −20% down.** |
 | [WING](tickers/WING/WING.md) | Active | Wingstop | Narrow | Lower-Moderate | 2026-11-29 | 🟡 **Watch (≤$84) / Hold** — Franchise still compounds EPS ~11%/yr, but three guide cuts and AUV −10% leave a 36× P/E needing the Bull. **PW EV $150: −5% vs spot / −61% down.** |
-| [ZG](tickers/ZG/ZG.md) | Active | Zillow Group | Wide consumer / Narrow agent | Moderate | 2026-05-10 | **v2.9→v2.14** + Q1 (May 6) rev $708M (+18%) beat / EBITDA $182M (26%) beat; **record $626M Q1 buyback**; Showcase 4.3% (from 1.7%); mortgage +96%; Q2 guide incl. $20M FTC trial costs; **FTC motion-to-dismiss DENIED May 7** — risk escalated; Zillow+Realtor.com Preview May 5; PW EV $75 (5-yr); R/R ~4:1; **Initiate <$50 / Hold (selective add $38–45)** |
+| [ZG](tickers/ZG/ZG.md) | Active | Zillow Group | Wide consumer / Narrow agent | Moderate | 2026-11-29 | 🟡 **Watch (≤$27) / Hold** — Record audience share and Rentals offset a pay-at-close Preferred transition into 7% rates; stock comp halves owner EPS. **PW EV $50: +61% up / −60% down.** |
 
 ---
 
@@ -130,7 +130,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | UBER | **$75.76** (9/4/26) | –25.7% (~28th %ile) | Triple (B+A+I; T Weak) | 🟢 **Initiate / Add**; entry ≤$96; PW EV $178; R/R 12.2:1 |
 | UNH | **$349.91** (11/18/26) | −24.2% (46th %ile) | **Double (B+A; Mod)** | 🟡 **Watch / Hold**; entry ≤$288; PW EV $471; 8.8%/yr vs 13% hurdle |
 | WING | **$156.75** (11/27/26) | −48.2% | Triple (B-Strong, A-Mod, T-Weak) | 🟡 **Watch (entry ≤$84) / Hold**; PW EV $150; −0.1%/yr vs 13% hurdle |
-| ZG | $45.41 | –51.6% | Triple (B+A-Strong, I-Mod) | Initiate / Add; entry $38–50 |
+| ZG | **$30.98** (11/27/26) | −59.8% (9th %ile) | Single (B) | 🟡 **Watch (entry ≤$27) / Hold**; PW EV $50; 10.0%/yr vs 13% hurdle |
 
 ---
 

@@ -1,0 +1,10 @@
+Zillow Group 10-Q for the quarter ended Sept 30, 2026 (filed 2026-11-04), https://www.sec.gov/Archives/edgar/data/1617640/000161764026000069/z-20260930.htm ; WebFetch summary of characters 0-100,000 of 118,848.
+Balance sheet ($M, Sep 30 2026 vs Dec 31 2025): cash 602 vs 768; short-term investments 105 vs 527; mortgage loans HFS 423 vs 386; master repurchase borrowings 392 vs 364; lease liabilities 16 current + 72 non-current vs 14 + 79; goodwill 2,823; equity 4,229 vs 4,884. No convertible notes outstanding.
+Master repurchase lines: $750M capacity, $392M drawn, recourse only to Zillow Home Loans, maturing Feb-Sep 2027. $500M revolver to Jan 30 2031 (+$250M accordion), undrawn.
+Shares at Oct 28 2026: Class A 41,398,278; Class B 6,217,447; Class C 177,904,929 (total 225.5M).
+Repurchases: authorizations $4.8B cumulative, $1.1B remaining. 9M 2026: Class A 4,836K shares for $219M; Class C 14,816K for $627M. Q3: 539K Class C for $20M at $36.81. June 3 2026 amendment bars repurchases if any holder would exceed 45% of voting power.
+ZO securities class action (Jaeger): stipulated settlement Oct 27 2026, $212.5M cash, accrued; expected insurance receivable $48M; $165M charged to G&A net. No admission of liability.
+FTC/States v. Zillow and Redfin: stipulated final order entered Aug 28 2026; partnership continues through at least June 30 2030. IBM patent case dismissed Aug 18 2026. Breidert securities class action (filed Jun 9 2026, Redfin partnership): amended complaint due Jan 11 2027; loss reasonably possible, not estimable. Derivative suits stayed.
+Restructuring (announced Aug 4 2026, about 7% of headcount): $32M in Q3, $68M for 9M ($43M cash severance, rest accelerated SBC); no further costs expected.
+Contract assets 304 current + 26 non-current (212 + 18 at year-end); average remaining recognition period for Zillow Preferred contract assets 5 months. Deferred revenue 53 vs 69.
+Segment table: Q3 revenue 724, loss from operations (161); 9M revenue 2,204, loss from operations (135).

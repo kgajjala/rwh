@@ -1,0 +1,21 @@
+Extract of Zillow Group Q3 2026 release (Exhibit 99.1, 8-K filed 2026-11-04), https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm
+$M            Q3'26  Q3'25  9M'26  9M'25
+Revenue        724    676   2,204  1,929
+Residential    419    435   1,334  1,286
+Mortgages       70     53     218    142
+Rentals        220    174     612    462
+Other           15     14      40     39
+Net income    (158)    10    (116)    20   (incl. $165M ZO securities class action settlement, net of expected insurance)
+Adj EBITDA     182    165     556    473   (Q1'26 revised from 182 to 198 to exclude FTC Matter costs)
+Adj net inc    124    113     387    319
+Adj dil EPS   0.55   0.44   1.68   1.25
+Adj FCF         46    107     269    295
+OCF            162    105     373    296
+Capex (PPE)    (34)   (32)   (104)  (105)
+Intangibles     (9)    (8)    (28)  (123)
+SBC             74     99     230    295
+D&A             64     67     194    199
+Impairment & restructuring 32 / 2 / 68 / 2 ; FTC Matter litigation costs 8 / - / 34 / -
+Diluted shares (K): Q3'26 225,305; Q3'25 256,243; 9M'26 229,589
+Metrics: avg monthly unique users 215M (-3% YoY); visits 2.3B (-5%); 77% of category unique visitors (Comscore); purchase loan origination volume $2.0B (+55%); industry purchase mortgage origination -4% (company est.); residential real estate industry +1% (NAR).
+Cash and investments $707M.

@@ -81,7 +81,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [UBER](wiki/tickers/UBER/UBER.md) | Active | 2026-09-07 | Bookings +22% on flat invested capital at a 6.3% FCF yield; Delivery Hero and a buyback cut 83% are the test. PW EV $178, 18.6%/yr clears the hurdle. **Initiate/Add**. |
 | [UNH](wiki/tickers/UNH/UNH.md) | Active | 2026-11-19 | CRUSH sell-off (−15%) is two-thirds fear, but the price only reached fair: PW return 8.8% misses 13%. **Watch / Hold**; entry ≤$288. |
 | [WING](wiki/tickers/WING/WING.md) | Active | 2026-11-29 | Watch/Hold: three guide cuts and AUV −10% leave a 36×-earnings stock needing the Bull; PW EV $150 returns −0.1%/yr vs the 13% hurdle; entry ≤$84. |
-| [ZG](wiki/tickers/ZG/ZG.md) | Active | 2026-05-10 | Q1 (May 6) rev $708M (+18%) beat / adj EBITDA $182M (26% margin) beat / GAAP NI $46M; Showcase 4.3% penetration (from 1.7%); mortgage origination +96% to $1.5B. **$626M record Q1 buyback** (13.5M shares). Q2 guide $750–765M / $150–165M EBITDA incl. $20M FTC trial costs. **FTC motion-to-dismiss DENIED May 7** — risk escalated. Zillow+Realtor.com Preview syndication May 5 (75% portal reach). v2.9→v2.14. PW EV $75 (5-yr); R/R ~4:1. **Initiate <$50 / Hold (selective add $38–45)**. |
+| [ZG](wiki/tickers/ZG/ZG.md) | Active | 2026-11-29 | Zillow's audience share is at a record and Rentals is growing, but Preferred and 7% rates cut growth; PW return 10.0%/yr vs 13% hurdle. **Watch** ≤$27; holders Hold. |
 
 *55 tickers (51 Active / 4 Paused).*
 

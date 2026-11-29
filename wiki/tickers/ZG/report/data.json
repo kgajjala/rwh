@@ -1,0 +1,1462 @@
+{
+ "meta": {
+  "ticker": "ZG",
+  "company": "Zillow Group, Inc. (Class A ZG, Class C Z)",
+  "title": "Zillow, Paid When the House Closes",
+  "dek": "Zillow is moving its largest business from selling leads up front to taking a fee when the house closes, in the weakest housing market in a generation. The stock is 60% below its December high. Is Preferred a better business or only a slower one, and what is the company worth after paying its people in stock?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 30.98,
+  "price_note": "Z class C close, Nov 27, 2026 (half-day session); ZG class A closed $31.26; cross-checked on StockAnalysis and roic.ai",
+  "price_url": "https://finance.yahoo.com/quote/Z/",
+  "range52": [
+   26.67,
+   77.07
+  ],
+  "type": "Two-sided housing marketplace (listings audience, rentals, agent connections, mortgage origination)",
+  "stage": "Cyclical platform transition",
+  "cyclical": "Yes",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#0b5fd9",
+   "dark": "#7fb0ff"
+  },
+  "html_name": "ZG-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../ZG.md"
+ },
+ "verdict": {
+  "sentence": "Zillow's audience share is at a record and Rentals is a second engine, but at $30.98 the price already asks for almost the Base case, owner earnings after stock compensation are about half of adjusted earnings, and the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "Q3 2027 For Sale revenue (Residential plus Mortgages) comes in below the $489M of Q3 2026 after Preferred is at 100% of connections, which would mean the new model is a smaller business and not only a slower one.",
+  "multiple_label": "FY26E adj. P/E",
+  "multiple": "≈16× (35× owner)",
+  "bait": "B only",
+  "moat": "Wide on audience, stable",
+  "next": "Mid-Feb 2027 (Q4)",
+  "price_implies": "~[[Priced-in.cagr]] owner-EPS growth"
+ },
+ "call": "Zillow has the audience: 77% of category visitors, an all-time high, in a quarter when category traffic fell 10%. It also has Rentals at 30% of revenue and growing, and a software stack on 90% of tours. The stock fell 60% from its high anyway because mortgage rates rose almost 100 basis points in a quarter, Preferred makes revenue arrive after closings, and the Q4 guide is flat with an 18% EBITDA margin. At $30.98 it costs 16 times adjusted EPS, 35 times owner earnings, and free cash flow after stock compensation is near zero. To earn an ordinary 10% a year the price needs 2031 owner EPS of about [[Priced-in.owner_eps]], a little under my Base of [[Base.owner_eps]]; to earn 13% it needs [[Hurdle.owner_eps]]. The probability-weighted case is worth [[pw_ev]] and returns [[pw_return]] a year; it clears 13% only at [[entry]], and the break-even Bear odds of [[breakeven_bear]] sit 13 points below the 30% I assign, so the verb is not fragile but is close. The number that proves or breaks it is For Sale revenue in Q3 2027 against $489M.",
+ "tests": [
+  {
+   "claim": "That Preferred is a better business, not a slower one.",
+   "test": "Q3 2027 For Sale revenue (Residential plus Mortgages) above the $489M of Q3 2026, with Preferred at 100% of connections, at the November 2027 print; the February 2027 release should show the Q1 residential decline narrowing from the 9–15% guided for Q4.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.15
+   },
+   "if_fail": "move 15 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]]."
+  },
+  {
+   "claim": "That stock compensation and costs fall as promised.",
+   "test": "FY2026 stock compensation at or below $310M in the 10-K (February 2027), fixed costs growing no faster than inflation, and no repurchase above $45 a share before the Q1 2027 10-Q.",
+   "shift": {
+    "case": "Base",
+    "eps": 2.4
+   },
+   "if_fail": "Base 2031 owner EPS cut to about $2.40 (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]; the Outsider grade falls to Anti-Outsider if a second large buyback is made above $45."
+  },
+  {
+   "claim": "That Rentals stays the growth engine after Redfin returns.",
+   "test": "Rentals revenue growth of at least 18% in both Q1 and Q2 2027 and multifamily properties of at least 85,000 by the Q2 2027 print, with Redfin's relaunch due in 1H 2027.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, entry [[test3.entry]]."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Two prints, an FTC settlement and a flat Q4 guide: the stock is 25% below the last page",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "The FTC trial produces a forced unwind of the Redfin rental-syndication deal",
+     "result": "fail",
+     "evidence": "Settled Aug 24 before trial; the order removes the nine-year non-compete and Redfin relaunches within six months, though the partnership runs to 2030 and Rentals grew 26% in Q3"
+    },
+    {
+     "test": "Revenue growth at or above 12% in Q2 and Q3 2026",
+     "result": "fail",
+     "evidence": "Q2 +18%, Q3 +7% ($724M against a $745–760M outlook); full-year guide cut from mid-teens to 10–11%"
+    },
+    {
+     "test": "Zillow.com visitors not down more than 10% for two quarters",
+     "result": "pass",
+     "evidence": "Unique users −2% in Q2 and −3% in Q3; 77% of category visitors per Comscore"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2024",
+    "FY2025",
+    "9M 2025",
+    "9M 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Residential**",
+      "1,593",
+      "1,704",
+      "1,286",
+      "1,334",
+      "−9% to −15% YoY"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Mortgages**",
+      "145",
+      "199",
+      "142",
+      "218",
+      "Down low single digits"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Rentals**",
+      "453",
+      "630",
+      "462",
+      "612",
+      "About +26%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Other**",
+      "44",
+      "50",
+      "39",
+      "40",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Total revenue",
+      "2,236",
+      "2,583",
+      "1,929",
+      "2,204",
+      "635–665"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "YoY growth",
+      "+15%",
+      "+16%",
+      "",
+      "+14%",
+      "≈0%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA",
+      "498",
+      "622",
+      "473",
+      "556",
+      "100–135"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA margin",
+      "22%",
+      "24%",
+      "25%",
+      "25%",
+      "18% at midpoint"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "FY2024 segment revenue is derived from FY2025 amounts and growth rates `[Derived]` and may be off by a few million. FY2025 segment revenue, FY2024–FY2025 adjusted EBITDA and Q1 2026 are from the [Q4 2025 release](https://www.prnewswire.com/news-releases/zillow-group-reports-fourth-quarter-and-full-year-2025-financial-results-302684089.html) and [Q1 2026 release](https://www.prnewswire.com/news-releases/zillow-group-reports-first-quarter-2026-financial-results-302764351.html); nine-month figures and Q4 guide from the [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm) and call. 9M 2026 EBITDA reflects the revised Q1 ($198M). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Results ($M)**",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue",
+      "708",
+      "772",
+      "724",
+      "**635–665**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "YoY growth",
+      "+18%",
+      "+18%",
+      "+7%",
+      "≈0%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Residential",
+      "450",
+      "465",
+      "419",
+      "−9% to −15% YoY"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Mortgages",
+      "64",
+      "84",
+      "70",
+      "Down low single digits"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Rentals",
+      "183",
+      "209",
+      "220",
+      "≈212 (+26%)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA",
+      "198",
+      "176",
+      "182",
+      "100–135"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "EBITDA margin",
+      "28%",
+      "23%",
+      "25%",
+      "18% at midpoint"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Drivers**",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Preferred share of buyer connections",
+      "n/d",
+      "61%",
+      "67%",
+      "More than 75% by year-end; 100% in 1H 2027"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Preferred headwind to residential growth",
+      "n/d",
+      "n/d",
+      "≈600 bps",
+      "900–1,000 bps"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Average monthly unique users",
+      "n/d",
+      "239M (−2%)",
+      "215M (−3%)",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Purchase loan volume ($B)",
+      "1.5",
+      "2.2 (+95%)",
+      "2.0 (+55%)",
+      "Up high single digits YoY"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Industry purchase originations, YoY",
+      "n/d",
+      "≈0%",
+      "−4%",
+      "−10% to −15%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Showcase, % of new listings",
+      "4.3%",
+      "n/d",
+      "5.4%",
+      "—"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Q1 EBITDA is as revised in the Q3 release (from $182M). Q2 Preferred share is from trade-press accounts of the Q2 call ([StockStory](https://www.financialcontent.com/article/stockstory-2026-8-8-zg-q2-deep-dive-product-integration-and-cost-restructuring-shape-outlook), [CoinCentral](https://coincentral.com/zillow-z-stock-drops-13-after-surprise-loss-and-weak-guidance/)); Q3 and Q4 figures are from the [Q3 call](https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter) and [release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm). Q4 Rentals is Q4 2025 revenue of $168M `[Derived]` grown 26%. n/d means not disclosed or not retrieved. Built with Claude."
+  },
+  "unit_economics": {
+   "columns": [
+    "Revenue per connection vs. legacy",
+    "Connection revenue at 100% Preferred ($M)",
+    "Change vs. legacy ($M)",
+    "EBITDA change at 60% flow-through ($M)",
+    "Share of 2026E EBITDA (~$672M)"
+   ],
+   "rows": [
+    [
+     "**+35% (management)**",
+     "1,890",
+     "+490",
+     "+294",
+     "+44%"
+    ],
+    [
+     "+17.5% (my Base, half)",
+     "1,645",
+     "+245",
+     "+147",
+     "+22%"
+    ],
+    [
+     "+15%",
+     "1,610",
+     "+210",
+     "+126",
+     "+19%"
+    ],
+    [
+     "0%",
+     "1,400",
+     "0",
+     "0",
+     "0%"
+    ],
+    [
+     "−15% (agents defect or conversion falls)",
+     "1,190",
+     "−210",
+     "−126",
+     "−19%"
+    ],
+    [
+     "**Reported so far**",
+     "Q3 residential −4% with a 600 bps Preferred headwind; no revenue-per-connection disclosure",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "note": "Illustration, not a forecast `[Estimate]`. The $1.4B connection base is 2025 Residential revenue of $1.70B less the more than $300M that management says Showcase, listing media and seller solutions contribute (Q3 call). The 60% flow-through is my assumption. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "What is in it",
+    "~2026E revenue",
+    "~Share of contribution",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "**1. Rentals and Other**",
+     "Multifamily and long-tail rental listings",
+     "$878M",
+     "≈40%",
+     "Low: not tied to closings; exposed to Redfin's relaunch"
+    ],
+    [
+     "**2. Software, Showcase, listing media**",
+     "Follow Up Boss, ShowingTime, dotloop, Showcase, new construction",
+     "≈$300M",
+     "≈15%",
+     "Low to medium: follows listing counts and agent productivity"
+    ],
+    [
+     "**3. Connections**",
+     "Premier Agent and Preferred buyer connections",
+     "≈$1,400M",
+     "≈41%",
+     "High: this is the debate, and the housing market"
+    ],
+    [
+     "**4. Mortgages**",
+     "Zillow Home Loans purchase lending",
+     "$273M",
+     "≈3%",
+     "Medium: rate-driven volume, early in per-loan profit"
+    ]
+   ],
+   "note": "2026E revenue is nine months reported plus the Q4 guide midpoint. Contribution shares are my estimates `[Estimate]` from the model's margin split (For Sale 30%, Rentals and Other 45%) allocated by revenue line; Zillow does not disclose segment profit. Built with Claude."
+  },
+  "rentals_trend": {
+   "columns": [
+    "",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    [
+     "Rentals revenue ($M)",
+     "183",
+     "209",
+     "220",
+     "≈212"
+    ],
+    [
+     "YoY growth",
+     "+42%",
+     "+31%",
+     "+26%",
+     "≈+26%"
+    ],
+    [
+     "Multifamily revenue growth",
+     "+57%",
+     "+42%",
+     "+35%",
+     "n/d"
+    ],
+    [
+     "Multifamily properties",
+     "76,000",
+     "n/d",
+     "81,000 (+17%)",
+     "n/d"
+    ],
+    [
+     "Share of total revenue",
+     "26%",
+     "27%",
+     "30%",
+     "≈33%"
+    ]
+   ],
+   "note": "Source: [Q1 release](https://www.prnewswire.com/news-releases/zillow-group-reports-first-quarter-2026-financial-results-302764351.html), [Q2 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000050/q22026991.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm) and call. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Deal",
+    "~When and what",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "**Trulia and dotloop**",
+     "2015; goodwill rose to $1.9B that year ([XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001617640.json))",
+     "Built the audience and transaction base; goodwill of $2.8B is still on the balance sheet against GAAP operating losses",
+     "Mixed"
+    ],
+    [
+     "**Zillow Offers**",
+     "2018 to Nov 2021; home-buying with the balance sheet",
+     "Wound down; operating cash flow was −$3.2B in 2021 and +$4.5B in 2022 as inventory sold; $212.5M securities settlement agreed Oct 2026",
+     "Poor"
+    ],
+    [
+     "**ShowingTime**",
+     "2021; $497M paid for acquisitions that year (XBRL)",
+     "Tours on more than 90% of homes for sale (Q3 call)",
+     "Good"
+    ],
+    [
+     "**Follow Up Boss**",
+     "2023; $433M paid for acquisitions that year (XBRL)",
+     "About 141,000 monthly active users, +16% (Q3 call); the CRM behind Preferred",
+     "Good"
+    ],
+    [
+     "**Redfin rentals partnership**",
+     "Feb 2025; $100M paid to Redfin",
+     "FTC order Aug 2026 removed the non-compete; Redfin relaunches; partnership runs to at least June 30, 2030 (10-Q)",
+     "Mixed"
+    ]
+   ],
+   "note": "Acquisition dollars are the XBRL line PaymentsToAcquireBusinessesNetOfCashAcquired and may include small deals. Sources: [10-Q](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000069/z-20260930.htm), [8-K](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000063/z-20261027.htm), [FTC](https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-secures-order-resolving-antitrust-concerns-zillow-redfin-agreement). Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "Operating cash flow",
+    "SBC",
+    "Capex (PP&E)",
+    "Buybacks",
+    "Acquisitions",
+    "Diluted shares (B)",
+    "GAAP net income"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "2.13",
+     "(3.18)",
+     "0.31",
+     "0.07",
+     "0.30",
+     "0.50",
+     "0.262",
+     "(0.53)"
+    ],
+    [
+     "FY2022",
+     "1.96",
+     "4.50",
+     "0.45",
+     "0.12",
+     "0.95",
+     "0.00",
+     "0.242",
+     "(0.10)"
+    ],
+    [
+     "FY2023",
+     "1.95",
+     "0.35",
+     "0.45",
+     "0.14",
+     "0.42",
+     "0.43",
+     "0.234",
+     "(0.16)"
+    ],
+    [
+     "FY2024",
+     "2.24",
+     "0.43",
+     "0.45",
+     "0.14",
+     "0.30",
+     "0.01",
+     "0.234",
+     "(0.11)"
+    ],
+    [
+     "FY2025",
+     "2.58",
+     "0.37",
+     "0.39",
+     "0.13",
+     "0.67",
+     "0.00",
+     "0.254",
+     "0.02"
+    ],
+    [
+     "9M 2026",
+     "2.20",
+     "0.37",
+     "0.23",
+     "0.10",
+     "0.85",
+     "0.00",
+     "0.230",
+     "(0.12)"
+    ],
+    {
+     "cells": [
+      "Cumulative",
+      "",
+      "",
+      "2.28",
+      "0.70",
+      "3.49",
+      "0.94",
+      "−14% since 2021",
+      ""
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001617640.json) and the [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm). 2021 and 2022 operating cash flow is distorted by the Zillow Offers inventory build and sale. 2025 diluted shares include dilutive securities because the company was GAAP-profitable that year. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~What it pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Base salary**",
+     "CEO $853,875 (2025)",
+     "Fixed",
+     "Raised 3.5%"
+    ],
+    [
+     "**Cash bonus**",
+     "None: \"no formal cash incentive program\"",
+     "—",
+     "—"
+    ],
+    [
+     "**Restricted stock units**",
+     "$4.0M granted to the CEO in 2025",
+     "Time-vested over four years; no performance test",
+     "Value follows the share price"
+    ],
+    [
+     "**Options**",
+     "$2.2M to the CEO; at least 25% of each award",
+     "Share-price appreciation, ten-year term",
+     "Plan-wide weighted-average exercise price $49.83 against $30.98"
+    ],
+    [
+     "**Return on invested capital**",
+     "0%",
+     "Not in any plan",
+     "Return on invested capital about 1% ex-settlement"
+    ],
+    [
+     "**Voting control**",
+     "Barton 36.2% and Frink 23.5% of votes",
+     "Co-Executive Chairmen, paid as executives ($6.9M and $6.8M in 2025)",
+     "Class C non-voting in most matters"
+    ]
+   ],
+   "note": "Source: [2026 proxy statement](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000031/z-20260415.htm); the compensation tables and ownership were read, not the full CD&A narrative. 2024 say-on-pay was about 78% For; the 2025 vote was not retrieved. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Earnings ($B)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue",
+      "2.13",
+      "1.96",
+      "1.95",
+      "2.24",
+      "2.58",
+      "2.20"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA",
+      "n/d",
+      "≈0.39",
+      "≈0.43",
+      "0.50",
+      "0.62",
+      "0.56"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP operating income",
+      "0.24",
+      "(0.09)",
+      "(0.27)",
+      "(0.20)",
+      "(0.03)",
+      "(0.14), +0.03 ex-settlement"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP net income",
+      "(0.53)",
+      "(0.10)",
+      "(0.16)",
+      "(0.11)",
+      "0.02",
+      "(0.12)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted free cash flow",
+      "n/d",
+      "n/d",
+      "≈0.25",
+      "0.31",
+      "0.42",
+      "0.27"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Capital and returns ($B)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Equity",
+      "5.34",
+      "4.48",
+      "4.53",
+      "4.85",
+      "4.88",
+      "4.23"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Convertible debt",
+      "1.32",
+      "1.66",
+      "1.00",
+      "0.00",
+      "0.00",
+      "0.00"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Cash and short-term investments",
+      "2.83",
+      "3.36",
+      "2.81",
+      "1.86",
+      "1.30",
+      "0.71"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Goodwill",
+      "2.37",
+      "2.37",
+      "2.82",
+      "2.82",
+      "2.82",
+      "2.82"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Invested capital `[Derived]`",
+      "4.00",
+      "2.95",
+      "2.85",
+      "3.09",
+      "3.68",
+      "3.61"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ROIC on average capital, GAAP operating income `[Derived]`",
+      "n/m",
+      "−2.7%",
+      "−9.3%",
+      "−6.6%",
+      "−1.0%",
+      "+1.1% annualized ex-settlement"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "3-year ROIIC",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m (operating income negative in four of five years)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Capex and intangibles, % of revenue",
+      "4.9%",
+      "7.1%",
+      "8.5%",
+      "7.6%",
+      "10.3%",
+      "6.0%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Quality and dilution**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "SBC ($B) / % of revenue",
+      "0.31 / 14.6%",
+      "0.45 / 23.0%",
+      "0.45 / 23.2%",
+      "0.45 / 20.0%",
+      "0.39 / 15.1%",
+      "0.23 / 10.4%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted FCF less SBC ($B) `[Derived]`",
+      "n/d",
+      "n/d",
+      "(0.20)",
+      "(0.14)",
+      "0.03",
+      "0.04"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Buybacks vs. SBC ($B)",
+      "0.30 vs 0.31",
+      "0.95 vs 0.45",
+      "0.42 vs 0.45",
+      "0.30 vs 0.45",
+      "0.67 vs 0.39",
+      "0.85 vs 0.23"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Diluted shares (B) / change",
+      "0.262",
+      "0.242 / −7.6%",
+      "0.234 / −3.3%",
+      "0.234 / 0.0%",
+      "0.254 / +8.5%",
+      "0.230 / −9.4% vs FY2025"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net debt / EBITDA",
+      "Net cash",
+      "Net cash",
+      "Net cash",
+      "Net cash",
+      "Net cash",
+      "Net cash ($0.71B before the $0.21B settlement)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Interest coverage",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Nearest maturity wall",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Warehouse lines $392M, Feb–Sep 2027; revolver 2031 undrawn"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Sources: [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001617640.json), the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000069/z-20260930.htm) and [Q3 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm). Adjusted EBITDA for FY2022–2023 and adjusted free cash flow for FY2023–2025 are from the prior page's reading of the Q4 releases and are approximate. Invested capital is equity plus convertible debt plus leases less cash and short-term investments. Interest coverage is not meaningful with no financial debt. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Negative: purchase originations −4% in Q3, guided −10% to −15% in Q4; rental demand +20%",
+     "Cyclical; needs rates well below 7%",
+     "[Q3 call](https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter)",
+     "Plan as if housing does not improve",
+     "Option"
+    ],
+    [
+     "Share gain",
+     "Positive: 77% of category visitors; for-sale revenue ahead of originations by 400 bps (600 ex-Preferred)",
+     "Three years of outperformance so far",
+     "Q3 call",
+     "Outgrow the industry",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "Negative now (600 to 1,000 bps headwind); claimed +35% revenue per connection later",
+     "Transition ends 1H 2027",
+     "Q3 call",
+     "Preferred at 100% by 1H 2027",
+     "Scaling, economics unproven"
+    ],
+    [
+     "Attach and new products",
+     "Zillow Home Loans purchase originations +53% in 2025, more than +50% in 2026; adoption about 20% in the oldest markets; Showcase 5.4%",
+     "Five years or more",
+     "Q3 call and release",
+     "Grow adoption; AI mode to all signed-in users",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "None",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "M&A",
+     "None in 2026; Redfin deal amended by FTC order",
+     "Opportunistic",
+     "10-Q",
+     "Keeps flexibility for M&A",
+     "Option"
+    ],
+    [
+     "Margin",
+     "EBITDA margin flat at about 25% for 2026; fixed costs −8%; Q4 guide 18%",
+     "Fixed costs to grow with inflation",
+     "Q3 call",
+     "Variable costs track revenue",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "−3.2% over twelve months; $846M of buybacks in nine months against $230M of SBC",
+     "Authorization $1.1B left",
+     "10-Q",
+     "Opportunistic buybacks",
+     "Proven but expensive"
+    ]
+   ],
+   "note": "Stage: proven, scaling or option. Sources as linked and the [Q3 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Network economies** (audience brings listings and advertisers, which bring audience) plus **branding**",
+     "77% of category unique visitors, about 80% of traffic direct, first-choice brand for 43% of renters (Q3 call)"
+    ],
+    [
+     "Trend",
+     "**Stable on audience, narrowing on the old agent model**",
+     "Share at a record while unique users fall 3%; Preferred replaces auction pricing with a fee at closing"
+    ],
+    [
+     "Profit pool",
+     "Agents keep the commission; Zillow takes a share of the lead and, with Preferred, of the closing",
+     "Preferred fee paid when the transaction closes; mortgage and software attach"
+    ],
+    [
+     "Customer",
+     "Buyers, sellers and renters are the audience; agents, landlords and lenders pay",
+     "70% of US buyers and sellers are active on Zillow; 1 in 4 buyers connects; 17M households moved into a rental in 2025 against 4.8M homes sold (Q3 call)"
+    ]
+   ],
+   "note": "Power names from the [7 Powers](../../frameworks/powers.md) vocabulary. Sources: [Q3 call](https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**CoStar (Homes.com, Apartments.com)**",
+     "Stock down 54% in total return since Aug 2024 (Yahoo Finance)",
+     "High in rentals through Apartments.com; Homes.com spend has not moved Comscore share"
+    ],
+    [
+     "**Realtor.com (News Corp)**",
+     "Receives Zillow Preview listings",
+     "Medium; cooperative on Preview, a rival for agents"
+    ],
+    [
+     "**Redfin (owned by Rocket)**",
+     "Must restart rental advertising within six months of the FTC order; keeps syndicating Zillow listings",
+     "Medium for Rentals growth"
+    ],
+    [
+     "**Google**",
+     "Local Services Ads for real estate; AI search",
+     "Low so far (\"not really seeing any impact\"), but the one that could change traffic"
+    ],
+    [
+     "**Rocket Mortgage and other lenders**",
+     "Compete with Zillow Home Loans for buyers",
+     "Medium; Zillow's loan officers originate about twice the industry average per loan officer (management, Q2)"
+    ]
+   ],
+   "note": "Sources: [FTC order](https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-secures-order-resolving-antitrust-concerns-zillow-redfin-agreement), [Q3 call](https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter), [Yahoo Finance](https://finance.yahoo.com/quote/CSGP/). Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "A housing super-app that earns more per buyer through agents, mortgage and software",
+     "2022 reset onward (Barton, Wacksman)",
+     "🟢 Zillow Home Loans purchase originations +53% in 2025 and guided above +50% for 2026; Mortgages revenue about $273M in 2026E against $145M in 2024"
+    ],
+    [
+     "FY2026 revenue growth in the mid-teens with EBITDA margin expansion",
+     "Q1 2026 letter, May 6, 2026",
+     "🔴 Now 10–11% growth and a flat margin, five points lower after two quarters"
+    ],
+    [
+     "The Redfin rental deal is pro-competitive and will win at trial",
+     "2025 to Aug 2026",
+     "🟡 Settled hours before trial; the non-compete is gone; partnership continues to 2030"
+    ],
+    [
+     "Tighter costs: SBC down more than 15% in 2026",
+     "Q2 2026 outlook",
+     "🟢 SBC −25% in Q3; guide raised to more than 20%"
+    ]
+   ],
+   "note": "Sources: [Q3 call](https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter), [Q1 2026 release](https://www.prnewswire.com/news-releases/zillow-group-reports-first-quarter-2026-financial-results-302764351.html), [FTC](https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-secures-order-resolving-antitrust-concerns-zillow-redfin-agreement). The Q2 SBC outlook is as described on the Q3 call. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Preferred lifts revenue by less than the claimed 35% per connection, or agents leave**: unverified, and partly selection",
+     "High",
+     "Med",
+     "Partly (stock −60% from the high)",
+     "Q3 2027 For Sale revenue below $489M"
+    ],
+    [
+     "⚠️ **Rates stay near 7% and purchase originations fall again in 2027**: Q4 guide is −10% to −15%",
+     "High",
+     "Med–High",
+     "Partly",
+     "Q1 2027 residential guide worse than −15%"
+    ],
+    [
+     "⚠️ **Rentals growth falls below the high teens as Redfin returns**: 42%, 31%, 26% this year",
+     "Med–High",
+     "Med",
+     "Partly",
+     "Rentals growth under 18% in 1H 2027"
+    ],
+    [
+     "**Stock compensation and buyback discipline**: $300M a year of SBC against about $30M of FCF after it; $846M bought at about $43",
+     "Medium",
+     "High",
+     "Partly",
+     "FY2026 SBC above $310M"
+    ],
+    [
+     "**AI and search change how buyers start**: Google Local Services Ads, agentic search",
+     "Medium",
+     "Low–Med",
+     "No",
+     "Direct traffic share below 70% or unique users down more than 10% for two quarters"
+    ],
+    [
+     "**Controlled company**: Barton and Frink hold 59.7% of the votes; Class C is non-voting",
+     "Medium",
+     "n/a",
+     "No",
+     "A large stock-funded or related-party deal against minority interests"
+    ],
+    [
+     "**Legal tail**: Breidert securities suit on the Redfin partnership; derivative suits",
+     "Low–Med",
+     "Med",
+     "Partly",
+     "Amended complaint (due Jan 11, 2027) survives a motion to dismiss"
+    ],
+    [
+     "**Warehouse lines**: $392M, recourse only to Zillow Home Loans, mature Feb–Sep 2027",
+     "Low",
+     "Low",
+     "n/a",
+     "Lines not renewed"
+    ]
+   ],
+   "note": "Item 1A filtered to risks that are worse here than for peers, unpriced, or tied to a trigger (R11); the FY2025 10-K risk factors were read only in part, so no risk is tagged new. Sources: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000069/z-20260930.htm), [Q3 call](https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter), [2026 proxy](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000031/z-20260415.htm). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Nov 4",
+     "Q3 2026 results ([release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm))",
+     "Q4 guide flat; the old page's tests resolved"
+    ],
+    [
+     "📅 **Dec 2026 to Jan 2027**",
+     "$212.5M settlement paid into escrow within 20 business days of preliminary approval",
+     "Cash and investments fall from $707M to about $495M, with $48M of insurance to come"
+    ],
+    [
+     "📅 Jan 11, 2027",
+     "Amended complaint due in the Breidert securities suit",
+     "Legal tail"
+    ],
+    [
+     "📅 **Mid-Feb 2027 (est.)**",
+     "Q4 2026 results and the first 2027 guide",
+     "Preferred above 75%, SBC, Q1 revenue guide; test 2"
+    ],
+    [
+     "📅 1H 2027",
+     "Preferred at 100% of connections; Redfin rental relaunch deadline",
+     "Clean comparisons begin; test 3"
+    ],
+    [
+     "📅 Nov 2027 (est.)",
+     "Q3 2027 results",
+     "Test 1: For Sale revenue above $489M"
+    ]
+   ],
+   "note": "Dates marked est. are inferred from the usual calendar; Zillow had not published them. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "7 polled, consensus Hold, mean target $35.50, 14.6% above the price `[Analyst consensus]`; JPMorgan cut to $62 from $76 on Aug 11; KeyBanc downgraded to Sector Weight on Nov 9"
+    ],
+    [
+     "Short interest",
+     "11.45M shares, 5.1% of shares and 5.5% of float, down from 12.80M the month before; 2.4 days to cover"
+    ],
+    [
+     "Insiders",
+     "7.85% owned by insiders; Barton and Frink hold 59.7% of votes; Form 4s not readable from sec.gov, no open-market purchases found"
+    ],
+    [
+     "Valuation",
+     "Market cap $7.0B; EV about $6.5B after the settlement; 16× FY26E adjusted EPS, 35× owner EPS, EV/EBITDA about 9.6×"
+    ],
+    [
+     "Rates",
+     "10-year Treasury 4.85% (Nov 25); 30-year mortgage 7.21% (Nov 25)"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/z/statistics/) (Nov 27), [Benzinga](https://kr.benzinga.com/quote/Z/price-targets) and [FMP](https://site.financialmodelingprep.com/market-news/keybanc-downgrades-zillow-amid-housing-slowdown) for target changes, [FRED](https://fred.stlouisfed.org/series/DGS10). Built with Claude."
+  }
+ },
+ "charts": {
+  "since_ceo": {
+   "type": "line",
+   "file": "series/since_ceo.json",
+   "baseline": 100,
+   "yTicks": [
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    200
+   ],
+   "tableEvery": 10,
+   "aria": "Total return index from August 2, 2024 = 100 for Zillow, CoStar and the S&P 500",
+   "note": "Total return including dividends, weekly, August 2, 2024 (the Friday before Jeremy Wacksman was named CEO) = 100. Source: Yahoo Finance adjusted closes, Z class C. Built with Claude."
+  },
+  "rev_mix": {
+   "type": "bar100",
+   "keys": [
+    "Residential",
+    "Mortgages",
+    "Rentals",
+    "Other"
+   ],
+   "unit": "$M",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2024",
+     "values": [
+      1593,
+      145,
+      453,
+      44
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      1704,
+      199,
+      630,
+      50
+     ]
+    },
+    {
+     "label": "9M 2026",
+     "values": [
+      1334,
+      218,
+      612,
+      40
+     ]
+    }
+   ],
+   "aria": "Share of revenue by segment, FY2024 to nine months 2026",
+   "note": "Share of revenue, not profit: Zillow does not report segment profit. FY2024 is derived from FY2025 growth rates `[Derived]`. Source: company releases and the [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000069/z-20260930.htm). Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; margins are contribution margins that I allocated between For Sale and Rentals plus Other `[Estimate]` and move linearly from the FY2026 estimate to the FY2031 input; corporate and other is fixed cost and depreciation, net income adds interest income of about $0.04B and is taxed at 21–22%, and owner earnings take stock compensation out. FY2025A is estimated from the Q4 2025 release and nine-month trends. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value; Zillow pays no dividend. Probabilities apply to Bull, Base and Bear; Priced-in and Hurdle rows are solved along the Base to Bull path at 18× owner earnings. Per-share earnings shown are adjusted EPS (before stock compensation); the exit multiple applies to owner earnings per share. Source: author's model. Built with Claude."
+ },
+ "return_math": {
+  "compounding": "Base owner earnings per share grow [[Base.cagr]] a year, from about $0.88 to [[Base.owner_eps]], but the multiple falls from about 35× to 18× as stock compensation shrinks against profit, so the Base return is [[Base.return]]. Re-rating takes away from the Base; none of the return comes from the multiple rising. The 27% is a flat-multiple figure, not a return anyone earns at today's multiple.",
+  "epv": "About $11 a share: 2026 adjusted net income of about $0.44B less $0.24B of after-tax stock compensation is about $0.20B of owner earnings, ÷ 10% = $2.0B or $8.9 a share, plus about $2.4 a share of net cash after the $212.5M settlement. About two-thirds of the price pays for growth. The Bear ([[Bear.value]]) sits just above this floor because it still grows.",
+  "base_rate": "Revenue of about $2.85B puts Zillow in the $2–3B bucket, where 50.7% of companies grew real sales at least 5% a year over five years, 23.8% at least 10% and 11.8% at least 15% ([`compounding.md`](../../frameworks/compounding.md)). The Base's 9.7% nominal total revenue growth (about 7% real) sits on the 5%-to-10% rung, roughly one company in three. The Bull's 13.6% nominal (about 11% real) sits just above the 10% rung, about one in four, and needs housing to turn.",
+  "year_ten": "In the Base the business is still growing at year ten, in the high single digits, because Rentals compounds and For Sale follows housing; the 18× is a mature-marketplace multiple, so the multiple is not doing the work. In the Bull the 20× assumes the Preferred uplift and operating leverage persist, so the multiple does more.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm"
+  },
+  {
+   "label": "Q3 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764026000069/z-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call transcript (roic.ai)",
+   "url": "https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter"
+  },
+  {
+   "label": "Q2 2026 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000050/q22026991.htm"
+  },
+  {
+   "label": "Q2 2026 call summary (StockStory)",
+   "url": "https://www.financialcontent.com/article/stockstory-2026-8-8-zg-q2-deep-dive-product-integration-and-cost-restructuring-shape-outlook"
+  },
+  {
+   "label": "Q2 2026 reaction (CoinCentral)",
+   "url": "https://coincentral.com/zillow-z-stock-drops-13-after-surprise-loss-and-weak-guidance/"
+  },
+  {
+   "label": "Q1 2026 earnings release (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/zillow-group-reports-first-quarter-2026-financial-results-302764351.html"
+  },
+  {
+   "label": "Q4 2025 earnings release (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/zillow-group-reports-fourth-quarter-and-full-year-2025-financial-results-302684089.html"
+  },
+  {
+   "label": "FTC order resolving the Zillow-Redfin agreement",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-secures-order-resolving-antitrust-concerns-zillow-redfin-agreement"
+  },
+  {
+   "label": "8-K: ZO securities class action settlement (Oct 27, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764026000063/z-20261027.htm"
+  },
+  {
+   "label": "8-K: Chief Accounting Officer change (Sep 16, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764026000060/z-20260916.htm"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764026000031/z-20260415.htm"
+  },
+  {
+   "label": "FY2025 Form 10-K (read in part)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764026000015/z-20251231.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, Zillow Group",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001617640.json"
+  },
+  {
+   "label": "Jeremy Wacksman promoted to CEO (Aug 7, 2024)",
+   "url": "https://zillowgroup.com/news/press/zillow-group-promotes-jeremy-wacksman-to-ceo"
+  },
+  {
+   "label": "Real Estate News: Zillow misses on revenue in Q3 (Nov 4, 2026)",
+   "url": "https://www.realestatenews.com/2026/11/04/zillow-misses-on-revenue-in-q3-bets-on-preferred-program"
+  },
+  {
+   "label": "Inman: Preferred will handle all buyer connections by early 2027 (Nov 4, 2026)",
+   "url": "https://www.inman.com/2026/11/04/zillow-ceo-preferred-will-handle-all-buyer-connections-by-early-2027/"
+  },
+  {
+   "label": "StockAnalysis: Zillow statistics and forecast (Nov 27, 2026)",
+   "url": "https://stockanalysis.com/stocks/z/statistics/"
+  },
+  {
+   "label": "KeyBanc downgrade (Nov 9, 2026)",
+   "url": "https://site.financialmodelingprep.com/market-news/keybanc-downgrades-zillow-amid-housing-slowdown"
+  },
+  {
+   "label": "Yahoo Finance: Z",
+   "url": "https://finance.yahoo.com/quote/Z/"
+  },
+  {
+   "label": "FRED: 30-year mortgage rate",
+   "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+  },
+  {
+   "label": "FRED: 10-year Treasury yield",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  }
+ ],
+ "vars": {}
+}

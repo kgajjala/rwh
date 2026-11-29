@@ -4,6 +4,33 @@
 
 ---
 
+## [2026-11-29] — Material Events + v7 Migration
+
+**Trigger**: Q2 2026 print (2026-08-05), FTC settlement (2026-08-24, order entered 2026-08-28), Zillow Offers securities class action settlement (2026-10-27), Q3 2026 print and flat Q4 guide (2026-11-04). Page migrated from v3.0 to a v7 full deep dive.
+**Sources**: [Q3 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000069/z-20260930.htm), [Q3 call](https://www.roic.ai/quote/Z/transcripts/2026-year/3-quarter), [Q2 release](https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000050/q22026991.htm), [FTC order](https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-secures-order-resolving-antitrust-concerns-zillow-redfin-agreement), [8-K Oct 27](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000063/z-20261027.htm), [2026 proxy](https://www.sec.gov/Archives/edgar/data/1617640/000161764026000031/z-20260415.htm); stored extracts in raw/ZG/, gaps in raw/ZG/SOURCES.md.
+
+### Scorecard
+- FTC trial forces an unwind of the Redfin rental-syndication deal — 🔴 Fail — settled before trial; nine-year non-compete removed, Redfin relaunches within six months, partnership runs to 2030; Rentals still +26% in Q3
+- Revenue growth at or above 12% in Q2 and Q3 — 🔴 Fail — Q2 +18%, Q3 +7% ($724M vs. $745–760M outlook); FY guide cut from mid-teens to 10–11%
+- Zillow.com visitors not down more than 10% for two quarters — ✅ Pass — unique users −2% and −3%; 77% of category visitors (Comscore)
+
+### Changed
+- Page rebuilt as a v7 deep dive; valuation now on owner earnings (SBC about $300M a year, adjusted EPS $1.93 vs. owner EPS $0.88 for 2026E).
+- Scenarios (5-year, FY2031): Bull $98 (20%) / Base $54 (50%) / Bear $12 (30%); Bear probability up from 25% after the Q3 miss.
+- Outsider grade Outsider-leaning → Steward (not Outsider): $846M of buybacks in 9M 2026 at about $43 average, $626M of it in Q1 near $46, only $20M in Q3; stock now $31.
+- BAIT Triple (B/A/I) → Behavioral only; Informational edge gone with the FTC case closed and no disclosure of revenue per connection.
+- Cash and investments $1.3B → $707M; $212.5M settlement still to be paid (about $48M insured).
+- CEO start date corrected to Aug 7, 2024 (prior page said Nov 2024).
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $75 → $50 · **PW return/yr**: n/a (old page: ~13% at $41.43) → 10.0% (hurdle 13%) · **R/R**: ~4:1 → 3.6:1 · **BAIT**: Triple → B only
+- **Verbs**: non-holder Watch (entry ≤$27) · holder Hold
+
+**Next trigger**: Q4 2026 results (mid-February 2027); the 2027 guide and Preferred above 75% of connections.
+
+---
+
 ## [2026-05-10] — Q1 2026 Earnings + v2.14 Migration
 
 **Trigger**: Q1 2026 earnings print (2026-05-06); FTC motion-to-dismiss denied (2026-05-07); Zillow + Realtor.com Preview syndication announcement (2026-05-05). Weekly Workflow B with lazy v2.9 → v2.14 schema migration.

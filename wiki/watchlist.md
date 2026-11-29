@@ -74,7 +74,7 @@
 | 10i | UNH | **Moderate** | **Double** (B+A) | PW EV $471 vs. $349.91 = **+35%** + 2.65% yield; **8.8%/yr vs the 13% hurdle**. CRUSH took $62 for a ≈$7 risk-weighted bill; spot now prices ≈32% Bear odds against my 30% | 🟡 **Watch (entry ≤$288) / Hold** | 📅 2027 outlook — by Dec 31; Fifth Circuit RADV ruling |
 | 10j | SPCX | **Low-Moderate** | **Single** (I) | PW EV $220 vs. $147.79 = **+49%**, no dividend; **8.3%/yr vs the 13% hurdle**. Compute revenue $7.6B in Q3 and a $33–37B Q1 guide, but the price already pays for my Base | 🟡 **Watch (entry ≤$120) / Hold** | 📅 Starship Flight 15 (Nov); Q4 print late Jan |
 | 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $119 vs. $84.00 = **+41%**, no dividend; **7.2%/yr vs the 13% hurdle**. $14B of AI-cloud contracts at a ~13% IRR, $3.5B of 2026 capex, owner earnings at a five-year low | 🟡 **Watch (entry ≤$64) / Hold** | 📅 Q4 ~Feb 2027 |
-| 11 | ZG | Moderate (post-Q1; FTC overhang) | Triple (B+A-Strong, I-Mod) | PW EV $75 (5-yr); R/R ~4:1 — Q1 beat-and-buyback ($626M record) + Showcase 4.3%; FTC motion-to-dismiss DENIED May 7 escalates risk | **Initiate <$50** / **Hold (selective add $38–45)** | Q2 2026 — early Aug 2026 |
+| 11 | ZG | Moderate (post-Q1; FTC overhang) | Single (B) | PW EV $50 vs. $30.98 = **+61%**; **10.0%/yr vs the 13% hurdle**; R/R 3.6:1. Q3 miss, 2026 growth guide cut to 10–11% | 🟡 **Watch (entry ≤$27) / Hold** | Q4 2026 + 2027 guide — mid-Feb 2027 |
 | 12 | SN | Low | Double (B+A) | PW EV $182 vs. $236.98 = **−23%**; **−5.1%/yr vs the 13% hurdle**; R/R 0.3:1. 35× adjusted EPS | 🔴 **Watch (entry ≤$99) / Trim** | Q4 FY2026 + FY2027 guide — Feb 2027 |
 | 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
 | 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
@@ -267,7 +267,7 @@
 | SPCX | **$147.79** (10/20/26) | $28 (25%) | $146 (50%) | $510 (25%) | **~$220** (incl. $13 optionality) | **+49% (5yr); 8.3%/yr vs 13% hurdle; R/R 3.0:1** |
 | CMG | **$31.89** (10/30/26) | $19 (30%) | $45 (50%) | $68 (20%) | **~$42** | **+31% (5yr); 5.6%/yr vs 13% hurdle; R/R 2.7:1** |
 | ONON | **$29.10** (8/27/26) | $25 (25%) | $56 (50%) | $85 (25%) | **~$55.50** (5-yr) | **+91% (~13.8%/yr); R/R ~13.6:1** ⚠️ spot-inflated |
-| ZG | $45.41 | $32 (20%) | $65 (50%) | $115 (30%) | ~$68 | +50% (3yr); R/R ~3:1 |
+| ZG | **$30.98** (11/27/26) | $12 (30%) | $54 (50%) | $98 (20%) | **~$50** | **+61% (5yr); 10.0%/yr vs 13% hurdle; R/R 3.6:1** |
 | SN | **$236.98** (11/27/26) | $67 (25%) | $188 (50%) | $287 (25%) | **~$182** | **−23% (5yr); −5.1%/yr vs 13% hurdle; R/R 0.3:1** |
 | TREX | **$54.58** (11/27/26) | $30.7 (25%) | $65.8 (50%) | $93.4 (25%) | **~$64** | **+17% (5yr); 3.2%/yr vs 13% hurdle; R/R 1.6:1** |
 | FDX | ~$297 (6/24/26) | $230 (25%) | $380 (50%) | $500 (25%) | ~$372 | +25% (5yr / ~4.6%/yr) + ~1.6% div; R/R ~3:1 |

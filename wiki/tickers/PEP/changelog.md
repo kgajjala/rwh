@@ -4,6 +4,17 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-10-14 → 2026-11-29
+**Snapshot**: price $144.60 (+12.6% vs. the $128.38 page mark; Nov 27 close, [Yahoo](https://finance.yahoo.com/quote/PEP/)) · 52-wk $123.47–$171.48, 44th %ile, −15.7% from high · short interest ~2.1% of float (Oct 14: 1.71%; [Ortex](https://app.ortex.com/s/Nasdaq/PEP) Nov 6) · consensus mean target ~$141.59, 6 Buy / 17 Hold / 1 Sell ([Koyfin via Stocktwits](https://stocktwits.com/news-articles/markets/equity/pep-stock-downgraded-by-bernstein-as-analyst-sees-earnings-misses-warns-of-multiple-compression/cNbatoiR9W0))
+**Dismissed**: Bernstein downgrade to Underperform, target $128 (Nov 17) is a single firm, not a cluster, and an input rather than a reason · ~1,000 North American roles cut (WSJ, Nov 9) fits the existing restructuring and unquantified cost programme · Oct 16 8-K 8.01 and Oct 13 424B2 (euro notes) and Nov 20 S-3ASR shelf are routine financing · Form 4s Oct 16, Oct 23, Nov 12 and a Form 144 Oct 21 not read (sec.gov blocked to scripts; see [SOURCES](../../../raw/PEP/SOURCES.md)) · no appearances found in the window; Elliott-committed supply-chain review update still pending ("late 2026") · no dividend action (the annual raise comes with the February print).
+
+**Standing tests**: all three still Pending (Feb 2027). The 12.6% rebound with no new fundamental evidence does not resolve any.
+**Recommendation**: Unchanged. Verb not stale: at $144.60 the $175 PW EV returns ~8.0%/yr (3.9% price + ~4.1% yield) against the 13% hurdle, so Watch (entry ≤$117) and Hold are firmer than at $128. **Next trigger**: supply-chain review update (overdue) or the Q4/FY2026 release with FY2027 guidance, early February 2027.
+
+---
+
 ## [2026-10-14] — Q3 2026 earnings · guidance cut · both kill criteria fail
 
 **Trigger**: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm), Oct 8. FY2026 core cc EPS guidance cut to +1–2%.

@@ -1,0 +1,58 @@
+{
+ "spot": 620.38,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "EPS (IFRS, normalized finance income)",
+ "segment_names": {"Premium": "Premium", "Ads": "Ad-Supported"},
+ "actual": {
+  "year": 2025,
+  "segments": {"Premium": {"rev": 16.89, "op": 5.70}, "Ads": {"rev": 1.93, "op": 0.32}},
+  "corp": -3.61,
+  "ni": 2.42,
+  "shares": 0.2054,
+  "eps": 11.51
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.2085,
+  "corp_pct": 0.186,
+  "other": 0.23,
+  "tax": 0.25,
+  "segments": {"Premium": {"rev": 19.28, "margin": 0.349}, "Ads": {"rev": 2.05, "margin": 0.18}},
+  "sbc_pct": 0.018,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 25, "basis": "eps",
+   "corp_pct": 0.160, "tax": 0.25, "sbc_pct": 0.017, "dilution": 0.012, "buyback": 0.033,
+   "segments": {"Premium": {"g": 0.14, "m": 0.395}, "Ads": {"g": 0.13, "m": 0.26}},
+   "tier": "Plausible",
+   "story": "Management's 2030 framework is met a year late: revenue compounds 14% (mid-teens in constant currency less a currency haircut), Premium gross margin reaches 39.5% on price, add-ons and audiobooks, advertising gross margin 26%, operating costs fall to 16% of revenue so the operating margin is about 22%; buybacks retire 3.3% of shares a year; 25x earnings."
+  },
+  "Base": {
+   "role": "base", "prob": 0.50, "pe": 24, "basis": "eps",
+   "corp_pct": 0.168, "tax": 0.25, "sbc_pct": 0.017, "dilution": 0.012, "buyback": 0.027,
+   "segments": {"Premium": {"g": 0.11, "m": 0.375}, "Ads": {"g": 0.10, "m": 0.22}},
+   "tier": "Probable",
+   "story": "Subscribers grow 6% a year and price and add-ons another 5, so Premium revenue grows 11% and advertising 10%; Premium gross margin reaches 37.5% and the blended gross margin about 36%, operating costs ease to 16.8% of revenue and the operating margin is about 19%, just short of the 20% target; buybacks retire 2.7% of shares a year; 24x earnings."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.25, "pe": 17, "basis": "eps",
+   "corp_pct": 0.180, "tax": 0.25, "sbc_pct": 0.017, "dilution": 0.012, "buyback": 0.022,
+   "segments": {"Premium": {"g": 0.07, "m": 0.34}, "Ads": {"g": 0.05, "m": 0.18}},
+   "tier": "Probable",
+   "story": "The label renewals around 2027 to 2028 take the surplus from price increases and add-ons, Premium gross margin stalls near 34%, price rises meet elasticity and revenue grows 7%; AI and cloud costs stay high and the operating margin is about 14.6%, today's level; buybacks slow to 2.2% of shares a year; 17x earnings."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (9%/yr)", "target_return": 0.09, "pe": 24, "path": ["Base", "Bull"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 24, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.0485
+}

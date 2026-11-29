@@ -78,7 +78,7 @@
 | 12 | SN | Low | Double (B+A) | PW EV $182 vs. $236.98 = **−23%**; **−5.1%/yr vs the 13% hurdle**; R/R 0.3:1. 35× adjusted EPS | 🔴 **Watch (entry ≤$99) / Trim** | Q4 FY2026 + FY2027 guide — Feb 2027 |
 | 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
 | 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
-| 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $680 (5-yr) vs. $489.93 = **+39%** (~7%/yr); R/R **~5:1** (Bull $850 / Bear $420) — May 21 Investor Day 2030 targets (35–40% GM, >20% op margin, 1B MAU) + landmark UMG AI-covers deal de-risked label/AI; **+17% to ~$490 closed the deep-value entry** | **Watch** / **Hold** | Q2 2026 — late July 2026 |
+| 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $638 vs. $620.38 = **+3%**; **0.6%/yr vs the 13% hurdle**; R/R 1.0:1. 51× normalized EPS | 🟡 **Watch (entry ≤$346) / Hold** | Q4/FY2026 + 20-F — early Feb 2027 |
 | 15 | RKT | Low | None | PW EV $11.81 vs. $15.06 = **−22%**; **−4.7%/yr vs the 13% hurdle**; R/R 0.6:1. Q4 guide −15% QoQ | 🔴 **Watch (entry ≤$6.41) / Trim** | Q4 2026 + Q1 guide — late Feb 2027 |
 | 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $15.23 = **+26%**; **4.7%/yr vs the 13% hurdle**. Customers back and Q3 on guidance; negative TTM FCF and a possible KFTC split of WOW from Eats keep the state in charge of the multiple | 🟡 **Watch (entry ≤$10.42) / Hold** | 📅 KFTC Eats/WOW decisions; Q4 late Feb 2027 |
 | 16b | FICO | **Low-Moderate** | **Single** (B) | PW EV $1,033 vs. $708.07 = **+46%**; **7.8%/yr vs the 13% hurdle**; the Base alone earns 11.3%. Mortgage royalties, 55% of segment profit, are frozen at $10 against a $1 rival; leverage 3.7× against a 4.0× covenant from Dec 31 | 🟡 **Watch (entry ≤$561) / Hold** | 📅 Q4 FY26 and FY27 guide Nov 4 |
@@ -279,7 +279,7 @@
 | LULU | **$100.25** (9/4/26) | $60 (35%) | $135 (45%) | $230 (20%) | **~$128** | **+27% (5yr / ≈+5.0%/yr), no dividend; R/R 3.2:1** |
 | KGS | **$44.69** (11/13/26) | $25 (30%) | $67 (55%) | $131 (15%) | **~$64** | **+43% + 4.6% div (5yr) = 11.9%/yr vs 13% hurdle; R/R 4.4:1** |
 | SBUX | **$103.67** (10/30/26) | $67 (25%) | $122.50 (50%) | $145 (25%) | **~$114** | **+10% + 2.43% div (5yr); 4.4%/yr vs 13% hurdle; R/R 1.1:1** |
-| SPOT | $489.93 (5/21/26) | $398 blend (25%) | $660 (40%) | $907 blend (35%) | ~$680 | +39% (5yr / ~7%/yr); R/R ~5:1 |
+| SPOT | **$620.38** (11/27/26) | $293 (25%) | $664 (50%) | $933 (25%) | **~$638** | **+3% (5yr); 0.6%/yr vs 13% hurdle; R/R 1.0:1** |
 
 *Horizons noted in last column. SPOT migrated to 5-yr terminal (Rule #26) post-Investor-Day: Bull blend = (Bull $850 × 25% + Bull+ $1,050 × 10%) / 35% = $907; Bear blend = (Bear $420 × 20% + Bear+ $310 × 5%) / 25% = $398. INTU migrated 3-yr → 5-yr terminal (Rule #24) at the Q4 FY26 print and restated on the new SBC-inclusive non-GAAP EPS basis.*
 

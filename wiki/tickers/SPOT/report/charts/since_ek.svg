@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<defs><clipPath id="plot"><rect x="48" y="40" width="598" height="312"/></clipPath></defs>
+<rect x="48" y="12" width="14" height="3" rx="1.5" fill="#2a78d6"/>
+<text x="68" y="17" fill="#6f6e69">Spotify</text>
+<rect x="126.4" y="12" width="14" height="3" rx="1.5" fill="#eb6834"/>
+<text x="146.4" y="17" fill="#6f6e69">S&amp;P 500</text>
+<rect x="204.8" y="12" width="14" height="3" rx="1.5" fill="#1baf7a"/>
+<text x="224.8" y="17" fill="#6f6e69">Netflix</text>
+<line x1="48" x2="640" y1="346.0" y2="346.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="350.0" text-anchor="end" fill="#6f6e69">60</text>
+<line x1="48" x2="640" y1="296.0" y2="296.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="300.0" text-anchor="end" fill="#6f6e69">70</text>
+<line x1="48" x2="640" y1="246.0" y2="246.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="250.0" text-anchor="end" fill="#6f6e69">80</text>
+<line x1="48" x2="640" y1="196.0" y2="196.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="200.0" text-anchor="end" fill="#6f6e69">90</text>
+<line x1="48" x2="640" y1="146.0" y2="146.0" stroke="#8a8a8a" stroke-opacity="0.6" stroke-width="1"/>
+<text x="40" y="150.0" text-anchor="end" fill="#6f6e69">100</text>
+<line x1="48" x2="640" y1="96.0" y2="96.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="100.0" text-anchor="end" fill="#6f6e69">110</text>
+<line x1="48" x2="640" y1="46.0" y2="46.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="50.0" text-anchor="end" fill="#6f6e69">120</text>
+<text x="48.0" y="370" text-anchor="start" fill="#6f6e69">2025-12</text>
+<polyline clip-path="url(#plot)" points="48.0,146.0 61.2,154.0 74.3,184.5 87.5,214.5 100.6,207.0 113.8,218.0 126.9,284.5 140.1,254.0 153.2,226.0 166.4,205.5 179.6,162.5 192.7,204.5 205.9,240.0 219.0,241.5 232.2,238.5 245.3,187.0 258.5,203.0 271.6,268.0 284.8,288.5 298.0,272.0 311.1,201.0 324.3,220.0 337.4,221.0 350.6,233.5 363.7,252.5 376.9,235.5 390.0,237.0 403.2,233.0 416.4,218.0 429.5,228.5 442.7,207.0 455.8,189.5 469.0,177.5 482.1,182.0 495.3,196.0 508.4,210.0 521.6,209.5 534.8,241.5 547.9,193.0 561.1,192.0 574.2,146.0 587.4,138.0 600.5,130.0 613.7,122.0 626.8,152.5 640.0,115.0" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="115.0" r="4" fill="#2a78d6"/>
+<polyline clip-path="url(#plot)" points="48.0,146.0 61.2,151.0 74.3,143.5 87.5,145.0 100.6,147.0 113.8,145.0 126.9,146.0 140.1,152.0 153.2,146.5 166.4,149.0 179.6,159.0 192.7,166.5 205.9,175.0 219.0,185.5 232.2,152.5 245.3,130.0 258.5,127.5 271.6,122.5 284.8,110.5 298.0,109.0 311.1,104.5 324.3,96.5 337.4,110.5 350.6,107.5 363.7,115.0 376.9,96.5 390.0,105.0 403.2,108.0 416.4,102.0 429.5,83.0 442.7,80.5 455.8,88.5 469.0,86.0 482.1,85.0 495.3,89.5 508.4,90.0 521.6,83.0 534.8,84.0 547.9,77.5 561.1,89.0 574.2,91.0 587.4,94.5 600.5,109.5 613.7,95.5 626.8,142.5 640.0,114.5" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="114.5" r="4" fill="#eb6834"/>
+<polyline clip-path="url(#plot)" points="48.0,146.0 61.2,164.5 74.3,172.5 87.5,180.0 100.6,190.0 113.8,204.0 126.9,211.0 140.1,239.0 153.2,229.5 166.4,136.5 179.6,122.0 192.7,141.5 205.9,160.0 219.0,151.5 232.2,101.0 245.3,131.0 258.5,156.5 271.6,159.0 284.8,183.0 298.0,185.5 311.1,177.0 324.3,190.5 337.4,211.0 350.6,221.0 363.7,255.5 376.9,257.5 390.0,281.0 403.2,275.0 416.4,266.5 429.5,253.5 442.7,232.5 455.8,225.0 469.0,213.5 482.1,232.0 495.3,236.5 508.4,266.0 521.6,269.5 534.8,291.0 547.9,274.0 561.1,272.5 574.2,297.5 587.4,317.5 600.5,310.5 613.7,317.0 626.8,345.5 640.0,323.5" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="323.5" r="4" fill="#1baf7a"/>
+<text x="649.0" y="118.5" fill="#6f6e69">S&amp;P 500 106</text>
+<text x="649.0" y="133.5" fill="#6f6e69">Spotify 106</text>
+<text x="649.0" y="327.5" fill="#6f6e69">Netflix 64</text>
+</svg>

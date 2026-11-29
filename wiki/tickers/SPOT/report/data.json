@@ -1,0 +1,1486 @@
+{
+ "meta": {
+  "ticker": "SPOT",
+  "company": "Spotify Technology S.A.",
+  "title": "Spotify: Paying for the Margin Before It Arrives",
+  "dek": "Spotify did what it said for three quarters, its operating costs are rolling over and the stock is up 43% from the close before the May Investor Day. At $620.38 the price already assumes the 2030 margin targets are met and then some. What is a 788-million-user platform worth when the labels still take two-thirds of every euro?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 620.38,
+  "price_note": "Nov 27, 2026 close (half-day session), cross-checked on StockAnalysis",
+  "price_url": "https://finance.yahoo.com/quote/SPOT/",
+  "range52": [
+   405.0,
+   635.0
+  ],
+  "type": "Subscription audio platform (music, podcasts, audiobooks), EUR reporter, net cash",
+  "stage": "Mature compounder, margin-expansion phase",
+  "cyclical": "No",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#1a7f4b",
+   "dark": "#5fd08f"
+  },
+  "html_name": "SPOT-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../SPOT.md"
+ },
+ "verdict": {
+  "sentence": "Spotify is compounding earnings at about 18% a year in my Base case, but at $620.38 the price already pays for it: the probability-weighted case returns [[pw_return]] a year against the 13% hurdle, and the multiple, not the business, is the problem.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "Operating expenses are still growing faster than 15% a year in the Q1 2027 guide, which would mean the 2026 cloud, AI and marketing spend is the new base and not a peak.",
+  "multiple_label": "FY27E P/E (consensus)",
+  "multiple": "≈37×",
+  "bait": "2 strong / 2 moderate",
+  "moat": "Wide, widening",
+  "next": "Early Feb 2027 (Q4 and FY2026)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "Spotify did what it said. Subscribers beat guidance in Q2 and Q3 (306 million, up 9%), gross margin hit a record for a third quarter (33.0%, up 136 basis points), operating income met or beat its guide each time, and the company bought back $1.1 billion of stock this year, enough to cancel the dilution from stock pay. The stock agreed: it is up 43% from the close before the Investor Day (27% from its close), 11% on the day of the Q3 print alone, and $620.38 is 2% below its high. The trouble is the starting multiple. On this year's normalized earnings of about $12 a share the stock is 51 times; to earn an ordinary 9% a year it needs 2031 earnings of [[Priced-in.eps]], above even my Bull case ([[Bull.eps]]), and for 13% it needs [[Hurdle.eps]]. My Base compounds earnings at [[Base.cagr]] a year, because margins rise toward the 20% target on a business growing 11%, but the multiple falls from 51 times to 24 and the return is [[Base.return]]. The probability-weighted case is worth [[pw_ev]] and returns [[pw_return]] a year; it clears 13% only at [[entry]], about where the stock stood in February. No Bear probability, even zero, gets the Base-and-Bull mix to 13%, so the verb is not fragile. Great business, full price.",
+ "tests": [
+  {
+   "claim": "That the 2026 cloud, AI and marketing spend is a peak and not the new base.",
+   "test": "At the Q4 call in early February, operating income at or above the €820M guide with gross margin at or above 33.8%, and a Q1 2027 guide that implies operating-expense growth under 15%. Fail means the Base operating-expense ratio stays near 18.4% of revenue instead of falling to 16.8%.",
+   "shift": {
+    "case": "Base",
+    "eps": 25.43
+   },
+   "if_fail": "Base 2031 EPS cut to about $25.4 (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]]."
+  },
+  {
+   "claim": "That the labels do not take the margin the next renewals could add.",
+   "test": "Total gross margin of at least 35% in the Q4 2027 print (early February 2028), with no major-label renewal announced in 2027 that Spotify describes as a rate increase. Fail means the Base Premium gross margin stalls near 34% and I move 10 points from Base to Bear.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry falls to [[test2.entry]]."
+  },
+  {
+   "claim": "That price increases and add-ons raise revenue per user without breaking subscriber growth.",
+   "test": "Premium subscriber growth of at least 8% in every quarter of 2027 while constant-currency Premium ARPU growth stays at or above 5%; fail means price is buying revenue with churn and the Bull's 14% growth is out of reach.",
+   "shift": {
+    "from": "Bull",
+    "to": "Base",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Base (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Three prints and a re-rating: Q2 and Q3 on plan, opex peaking, the stock up 27% since the Investor Day close",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "NA Premium subscribers fall more than 2% sequentially (Q2 2026)",
+     "result": "pass",
+     "evidence": "Subscribers grew in every region in Q3 and net adds were 7M in Q2 and 6M in Q3, each 1M above guidance"
+    },
+    {
+     "test": "Premium gross margin below 33% for two quarters",
+     "result": "pass",
+     "evidence": "34.9% in Q2 and 34.5% in Q3, both up on a year earlier"
+    },
+    {
+     "test": "Core UMG, Sony and Warner renegotiation lands label-favorable",
+     "result": "pending",
+     "evidence": "All three renewed in 2025 with terms undisclosed; nothing in 2026 changes them, and Merlin joined the AI-covers deal on Aug 4"
+    },
+    {
+     "test": "AI add-on or tier fails to launch or be adopted within 12 months",
+     "result": "pending",
+     "evidence": "Licensing is in place (UMG May 21, Merlin Aug 4) but no add-on price or launch date; Audiobooks+ at 1.5M subscribers"
+    },
+    {
+     "test": "Operating cash flow negative for two quarters",
+     "result": "pass",
+     "evidence": "Operating cash flow €816M in Q2 and €740M in Q3"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "€ Million",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Premium revenue",
+      "3,835",
+      "4,020",
+      "4,148",
+      "4,331",
+      "4,487",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Ad-Supported revenue",
+      "437",
+      "511",
+      "385",
+      "446",
+      "482",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Total revenue",
+      "4,272",
+      "4,531",
+      "4,533",
+      "4,777",
+      "4,969",
+      "about 5,200"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Gross profit",
+      "1,351",
+      "1,499",
+      "1,495",
+      "1,596",
+      "1,639",
+      "about 1,758 `[Derived]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Gross margin",
+      "31.6%",
+      "33.1%",
+      "33.0%",
+      "33.4%",
+      "33.0%",
+      "33.8%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Premium gross margin",
+      "33.2% `[Derived]`",
+      "n/d",
+      "n/d",
+      "34.9%",
+      "34.5%",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Ad-Supported gross margin",
+      "17.7% `[Derived]`",
+      "n/d",
+      "n/d",
+      "19.1%",
+      "18.7%",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating expenses",
+      "769",
+      "798",
+      "780",
+      "941",
+      "967",
+      "about 938 `[Derived]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "582",
+      "701",
+      "715",
+      "655",
+      "672",
+      "820"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "13.6%",
+      "15.5%",
+      "15.8%",
+      "13.7%",
+      "13.5%",
+      "15.8%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Free cash flow",
+      "806",
+      "834",
+      "824",
+      "797",
+      "735",
+      "n/d"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "From the [Q3 2026 shareholder deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf) and the [Q2 2026 deck](https://s29.q4cdn.com/175625835/files/doc_financials/2026/q2/Q2-2026-Shareholder-Deck-FINAL.pdf). Premium and Ad-Supported are restated for the January 2026 reclassification of some revenue from Ad-Supported to Premium. Q3 2025 segment margins are Q3 2026 less the reported year-on-year change `[Derived]`; the Q4 guide's gross profit and operating expenses are its revenue times gross margin, less guided operating income `[Derived]`. Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Users (millions)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Monthly active users",
+      "713",
+      "751",
+      "761",
+      "777",
+      "788",
+      "818"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Premium subscribers",
+      "281",
+      "290",
+      "293",
+      "300",
+      "306",
+      "316"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Subscriber net adds",
+      "n/d",
+      "9",
+      "3",
+      "7",
+      "6",
+      "10"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Price and cost per subscriber**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Premium ARPU (€ a month)",
+      "4.53 `[Derived]`",
+      "n/d",
+      "n/d",
+      "n/d",
+      "4.95",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ARPU growth, reported / constant currency",
+      "",
+      "",
+      "",
+      "",
+      "+9.3% / +7.5%",
+      ""
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating-expense growth, reported",
+      "",
+      "",
+      "",
+      "+3%",
+      "+26%",
+      "about +17% `[Derived]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating-expense growth ex currency and social charges",
+      "",
+      "",
+      "",
+      "+19%",
+      "+19%",
+      "n/d"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Source: [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf), [Q2 deck](https://s29.q4cdn.com/175625835/files/doc_financials/2026/q2/Q2-2026-Shareholder-Deck-FINAL.pdf). Q3 2025 ARPU is Q3 2026 ARPU divided by 1.093. Q4 net adds are guided 316M less 306M. Q4 operating-expense growth is guided operating costs (about €938M) against €798M. Built with Claude."
+  },
+  "unit_economics": {
+   "columns": [
+    "Case (one Premium subscriber, one month)",
+    "Revenue",
+    "Cost of revenue",
+    "Gross profit",
+    "Gross margin",
+    "vs. 34.5% today"
+   ],
+   "rows": [
+    [
+     "**Q3 2026 actual**",
+     "€4.95",
+     "€3.24",
+     "€1.71",
+     "34.5%",
+     "—"
+    ],
+    [
+     "Price and mix +10%, rights holders take 70% of the extra",
+     "€5.45",
+     "€3.59",
+     "€1.86",
+     "34.1%",
+     "-0.4 pts"
+    ],
+    [
+     "Same, they take 62% (about the average payout) `[Estimate]`",
+     "€5.45",
+     "€3.55",
+     "€1.90",
+     "34.8%",
+     "+0.3 pts"
+    ],
+    [
+     "Same, they take 52% (what Q3 implies) `[Derived]`",
+     "€5.45",
+     "€3.50",
+     "€1.95",
+     "35.7%",
+     "+1.2 pts"
+    ],
+    [
+     "Same, they take 40%",
+     "€5.45",
+     "€3.44",
+     "€2.00",
+     "36.8%",
+     "+2.3 pts"
+    ],
+    [
+     "Same, they take 25%",
+     "€5.45",
+     "€3.37",
+     "€2.08",
+     "38.2%",
+     "+3.7 pts"
+    ],
+    [
+     "**Four years of +5% a year, they take 52%**",
+     "€6.02",
+     "€3.80",
+     "€2.22",
+     "36.9%",
+     "+2.4 pts"
+    ]
+   ],
+   "note": "Illustration, not a forecast. Starts from Q3 2026 Premium ARPU of €4.95 and a 34.5% Premium gross margin ([Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf)). The cost line rises by the stated share of every extra euro of revenue; the share Q3 implies is the rise in cost per subscriber (€0.22) over the rise in ARPU (€0.42) from Q3 2025 `[Derived]`. The 62% row assumes music rights holders take about the average share of revenue `[Estimate]`; Spotify does not disclose the split. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "What is in it",
+    "~Size in the Base, FY2031 operating profit",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "**1. Today's profit**",
+     "FY2026E operating income of about $3.1B (€2.86B) at a 14.7% margin",
+     "$3.1B, 45%",
+     "Low until the next renewals; multi-year terms signed in 2025"
+    ],
+    [
+     "**2. Growth at today's margin**",
+     "Subscribers and price growth at the 14.7% margin the company earns now",
+     "$2.1B, 31%",
+     "Medium: price rises are shared with rights holders at roughly half the extra revenue"
+    ],
+    [
+     "**3. Margin expansion**",
+     "The move from 14.7% to the Base's 19.3%: music cost leverage, audiobooks, advertising, add-ons and operating-cost restraint",
+     "$1.7B, 24%",
+     "High: this is the ring the label share and the cloud and AI bill decide"
+    ]
+   ],
+   "note": "Built from model.json: FY2031 Base operating income of $6.9B on revenue of $35.8B, split by what a constant 14.7% margin would give (rings 1 and 2) and the remainder `[Derived]`. Converted at $1.095 to the euro. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "€ Billion",
+    "Revenue",
+    "Operating income",
+    "Free cash flow",
+    "SBC",
+    "Capex",
+    "Buybacks",
+    "Exchangeable notes repaid",
+    "Cash and short-term investments",
+    "Diluted shares (M)"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "9.67",
+     "0.09",
+     "0.27",
+     "0.22",
+     "0.09",
+     "0.09",
+     "0",
+     "3.50",
+     "194"
+    ],
+    [
+     "FY2022",
+     "11.73",
+     "(0.66)",
+     "(0.09)",
+     "0.38",
+     "0.03",
+     "0.00",
+     "0",
+     "3.35",
+     "196"
+    ],
+    [
+     "FY2023",
+     "13.25",
+     "(0.45)",
+     "0.70",
+     "0.32",
+     "0.01",
+     "0",
+     "0",
+     "4.21",
+     "195"
+    ],
+    [
+     "FY2024",
+     "15.67",
+     "1.37",
+     "2.29",
+     "0.27",
+     "0.02",
+     "0",
+     "0",
+     "7.45",
+     "207"
+    ],
+    [
+     "FY2025",
+     "17.19",
+     "2.20",
+     "2.87",
+     "0.25",
+     "0.06",
+     "0.44",
+     "0",
+     "9.47",
+     "211"
+    ],
+    [
+     "9M 2026",
+     "14.28",
+     "2.04",
+     "2.36",
+     "about 0.26",
+     "0.03",
+     "0.85",
+     "1.30",
+     "9.89 (Sep 30)",
+     "208.6 (Q3)"
+    ],
+    {
+     "cells": [
+      "**FY2021 to 9M 2026**",
+      "",
+      "",
+      "**8.40**",
+      "",
+      "",
+      "**1.38**",
+      "**1.30**",
+      "",
+      ""
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Revenue, operating income, SBC, capex, buybacks and shares from the [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001639920.json) (IFRS, euros; share count is the adjusted weighted average) and the [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf); free cash flow is Spotify's own non-IFRS measure, which is operating cash flow less capex. 9M 2026 buybacks are €306M, €232M and €313M by quarter; the notes were repaid in Q1. 9M SBC is the Q2 and Q3 charges plus an estimate for Q1 `[Estimate]`. Acquisition spend is not in the XBRL extract and is omitted. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~What it pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Co-CEO and executive equity** (options and RSUs)",
+     "Not retrieved. A third-party estimate puts Norström's total pay near €12M to €16M, almost all equity `[Estimate]`",
+     "Not disclosed in the sources I could read; stock-linked",
+     "SBC of €87M in Q3 (1.8% of revenue)"
+    ],
+    [
+     "**Social charges on SBC**",
+     "€22M in Q3, €1M in Q2, €(16)M a year earlier",
+     "Payroll tax that rises and falls with the share price",
+     "Moves operating income by about €20M a quarter with the stock"
+    ],
+    [
+     "**Return on invested capital**",
+     "0%",
+     "No ROIC, FCF-per-share or capital-allocation metric found in what I could read",
+     "Operating capital is about zero, so the metric would not bind"
+    ],
+    [
+     "**Director awards**",
+     "$340,000 a director, options, RSUs or cash, 2026 to 2031 plan; the founders and co-CEOs are excluded",
+     "Board service",
+     "About 12% voted against director pay at the April 15 AGM (carried from the earlier page)"
+    ],
+    [
+     "**Control**",
+     "Ek and Lorentzon hold beneficiary certificates with extra votes; insiders own about 15% `[Analyst consensus]`",
+     "Founder control, not an incentive",
+     "Ek has sold roughly $750M of stock since 2023 (carried from the earlier page, not refreshed)"
+    ]
+   ],
+   "note": "I could not read the executive remuneration policy or the 20-F's compensation section in this pass; the [2026 AGM filing](https://www.sec.gov/Archives/edgar/data/1639920/000114036126008076/ny20063044x1_ex99-1.htm) covers director pay only. SBC and social charges from the [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf); ownership from [StockAnalysis](https://stockanalysis.com/stocks/spot/statistics/). Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "$100 billion of annual revenue, a 40% gross margin and a 20% operating margin by 2030, and 1 billion users",
+     "[Investor Day](https://techcrunch.com/2022/06/08/spotify-hypes-the-revenue-potential-of-podcasts-and-audiobooks-at-its-second-investor-day-event), June 2022, Daniel Ek (as reported by [Reuters via Fool](https://www.fool.com/investing/2022/06/16/3-takeaways-from-spotifys-2022-investor-day))",
+     "🔴 FY2026E revenue is about €19.5B, gross margin 33% and operating margin 14.7%; users are 788M. Replaced in May 2026 by 35 to 40% and above 20%, with no revenue figure"
+    ],
+    [
+     "Operating costs would peak in Q3 2026 after about €200M of extra marketing and AI spend, and 2026 margins would improve",
+     "Q2 call, Aug 4, 2026, CFO Christian Luiga",
+     "✅ Operating-expense growth was 26% in Q3; the Q4 guide implies about 17%; Q1 to Q3 plus the Q4 guide imply a full-year operating margin of about 14.7% against 12.8% in 2025"
+    ],
+    [
+     "1 billion monthly users before 2030, and mid-teens revenue growth to 2030",
+     "[Investor Day recap](https://newsroom.spotify.com/2026-05-21/investor-day-recap/), May 21, 2026",
+     "🟡 788M users and 14% constant-currency revenue growth in Q3; too early"
+    ]
+   ],
+   "note": "Sources as linked; outcomes from the [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf). Guidance record: operating income €655M against a €630M guide in Q2 and €672M against €670M in Q3, subscribers 1M above guide in both, so I grade the quarterly guide a consistent (small) beater. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Item",
+    "~When and what",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "**Podcast roll-up** (Gimlet, Anchor, Parcast, The Ringer)",
+     "2019 to 2022",
+     "About €800M of goodwill and content write-downs through 2023 (carried from the earlier page); podcast gross margin now improving",
+     "Poor"
+    ],
+    [
+     "**Joe Rogan exclusive**",
+     "2020, reported near $200M; 2024 renewal non-exclusive",
+     "Exclusivity dropped; the show also sits on YouTube",
+     "Mixed"
+    ],
+    [
+     "**Layoffs of about 17%**",
+     "Dec 2023",
+     "Operating margin went from −3.4% in 2023 to 8.7% in 2024 and 12.8% in 2025; headcount flat since, 7,284 now",
+     "Good"
+    ],
+    [
+     "**Exchangeable notes**",
+     "$1.5B issued 2021, €1.3B repaid in cash Q1 2026",
+     "Repaid at maturity with cash; no debt left",
+     "Good"
+    ],
+    [
+     "**Buybacks**",
+     "Resumed Aug 2025; 10M-share authorization approved Apr 15, 2026",
+     "$1.1B bought through Oct 21 (about 3M shares in all, 1.5% of the count), enough to cancel 2026 dilution",
+     "Good, timing unproven"
+    ],
+    [
+     "**Direct publishing licenses**",
+     "UMPG (Jan 2025), Warner Chappell (Feb 2025), Sony Music Publishing (Sep 2025)",
+     "Terms undisclosed; the bundle was re-cut so audiobooks are costed separately",
+     "Unclear"
+    ],
+    [
+     "**AI covers and remixes licensing**",
+     "UMG May 21, Merlin Aug 4, 2026",
+     "Rights secured and opt-in; Sony and Warner not yet; no price or launch date",
+     "Too early"
+    ]
+   ],
+   "note": "Sources: [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf), [Q2 deck](https://s29.q4cdn.com/175625835/files/doc_financials/2026/q2/Q2-2026-Shareholder-Deck-FINAL.pdf), [UMG](https://newsroom.spotify.com/2025-01-26/universal-music-group-spotify-expansion), [Warner](https://newsroom.spotify.com/2025-02-06/warner-music-group-spotify-agreement), [Sony](https://www.musicweek.com/labels/read/sony-music-group-and-spotify-reveal-expanded-global-licensing-deals-with-direct-publishing-agreement/092681), [Merlin](https://newsroom.spotify.com/2026-08-04/merlin-spotify-licensing-agreements-fan-made-covers-remixes/); older items carried from the previous page and not re-verified. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "LTM to Q3 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Earnings (€)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue (€B)",
+      "9.67",
+      "11.73",
+      "13.25",
+      "15.67",
+      "17.19",
+      "18.81"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Gross margin",
+      "26.8%",
+      "24.9%",
+      "25.6%",
+      "30.1%",
+      "32.0%",
+      "33.1%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating costs % of revenue",
+      "25.8%",
+      "30.6%",
+      "29.0%",
+      "21.4%",
+      "19.2%",
+      "18.5%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "1.0%",
+      "−5.6%",
+      "−3.4%",
+      "8.7%",
+      "12.8%",
+      "14.6%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net income attributable (€B)",
+      "(0.03)",
+      "(0.43)",
+      "(0.53)",
+      "1.14",
+      "2.21",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Free cash flow (€B)",
+      "0.27",
+      "(0.09)",
+      "0.70",
+      "2.29",
+      "2.87",
+      "3.19"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "MAU (M, year end)",
+      "406",
+      "489",
+      "602",
+      "675",
+      "751",
+      "788"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Premium subscribers (M, year end)",
+      "180",
+      "205",
+      "236",
+      "263",
+      "290",
+      "306"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Balance sheet and returns**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Cash and short-term investments (€B)",
+      "3.50",
+      "3.35",
+      "4.21",
+      "7.45",
+      "9.47",
+      "9.89"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Debt, exchangeable notes (€B)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "1.46",
+      "0"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Lease liabilities (€B)",
+      "0.62",
+      "0.61",
+      "0.56",
+      "0.54",
+      "0.50",
+      "about 0.46"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating capital (€B) `[Derived]`",
+      "1.53",
+      "1.78",
+      "1.56",
+      "1.04",
+      "1.11",
+      "0.96"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating profit after tax at 25% (€B) `[Derived]`",
+      "0.07",
+      "(0.49)",
+      "(0.34)",
+      "1.02",
+      "1.65",
+      "2.06"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ROIC on average operating capital `[Derived]`",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "about 150%",
+      "n/m (above 100%)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "3-year ROIIC `[Derived]`",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m (capital fell as profit rose)",
+      "n/m"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Reinvestment rate `[Derived]`",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "about 4%",
+      "about 0%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Quality and dilution**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "SBC (€M) / % of revenue",
+      "223 / 2.3%",
+      "381 / 3.2%",
+      "321 / 2.4%",
+      "267 / 1.7%",
+      "247 / 1.4%",
+      "about 345 / 1.8% (Q3 run rate)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "SBC ÷ owner earnings (FCF less SBC) `[Derived]`",
+      "n/m",
+      "n/m",
+      "86%",
+      "13%",
+      "9%",
+      "about 12%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Free cash flow ÷ operating income",
+      "n/m",
+      "n/m",
+      "n/m",
+      "168%",
+      "131%",
+      "116%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Buybacks vs. SBC (€M)",
+      "89 vs 223",
+      "2 vs 381",
+      "0 vs 321",
+      "0 vs 267",
+      "439 vs 247",
+      "851 (9M) vs about 260"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Diluted shares (M)",
+      "194",
+      "196",
+      "195",
+      "207",
+      "211",
+      "208.6 (Q3)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net share change",
+      "n/a",
+      "+1%",
+      "−1%",
+      "+6%",
+      "+2%",
+      "−1% on FY2025"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net debt ÷ EBITDA",
+      "net cash",
+      "net cash",
+      "net cash",
+      "net cash",
+      "net cash",
+      "net cash €9.4B"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Interest cover",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m (net interest income)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Nearest maturity",
+      "",
+      "",
+      "",
+      "",
+      "€1.46B notes, due 2026",
+      "none; leases only"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "From the [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001639920.json), the [FY2025 20-F](https://content.edgar-online.com/ExternalLink/EDGAR/0001628280-26-006874.html) and the [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf). Operating capital is PP&E + right-of-use assets + goodwill + (trade receivables − trade payables) `[Derived]`; it leaves out accrued royalties (€2.6B) and deferred revenue (€0.8B), which would make it negative, so ROIC is not meaningful and the business grows with almost no reinvestment: capex was €61M in 2025. FY2022 and FY2023 are the pre-profit years. LTM free cash flow is the sum of the last four quarters; LTM operating margin is €2.74B on €18.81B. Net cash is cash and short-term investments less leases (and notes in 2025); long-term investments of €1.07B are excluded. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Streaming music subscribers growing high single digits",
+     "Long; emerging markets are the unit engine",
+     "Subscribers +9% with growth in every region",
+     "1 billion users before 2030",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "MAU +11% against a large base",
+     "Years",
+     "788M MAU; Apple, YouTube and Amazon are bundled features",
+     "Keep widening",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "ARPU +7.5% in constant currency in Q3, mostly price",
+     "Several years, but shared with rights holders",
+     "US individual plan $11.99 to $12.99 in Feb 2026, the fourth straight year",
+     "\"The more value we deliver, the more pricing power we will have\" (Norström, Q2 call)",
+     "Proven"
+    ],
+    [
+     "Attach and new products",
+     "Audiobooks+ at 1.5M subscribers; AI add-ons licensed, not launched",
+     "3 to 5 years",
+     "Audiobooks to 180+ markets by year-end 2026; UMG and Merlin AI licenses",
+     "Tiered add-ons in 2027, no date or price",
+     "Scaling / option"
+    ],
+    [
+     "New geographies",
+     "Audiobooks and Partner Program entering 35+ markets",
+     "Long",
+     "Partner Program and Creator Memberships live in October",
+     "Expand",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "None of note",
+     "n/a",
+     "Net cash €9.4B",
+     "Cash held for \"acquisitions or opportunistic buybacks\" (Q3 call, as summarized)",
+     "Option"
+    ],
+    [
+     "Margin",
+     "Gross margin +136 bps; operating margin flat in 2026 on the cost bulge",
+     "4 more years to the 20% target",
+     "Q4 guide: 33.8% gross, €820M operating income",
+     "35 to 40% gross and above 20% operating by 2030",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "Buybacks cancel dilution; −1% net in 2026",
+     "Open-ended",
+     "$1.1B bought through Oct 21; 10M-share authorization",
+     "\"Return of excess cash\" initiated (Luiga, Q3 call)",
+     "Proven"
+    ]
+   ],
+   "note": "Sources: [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf), [Q2 transcript](https://www.fool.com/earnings/call-transcripts/2026/08/11/spotify-spot-q2-2026-earnings-call-transcript/), [Q3 call page](https://www.earningswhispers.com/transcript/SPOT/Q32026), [price rise](https://9to5google.com/2026/01/15/spotify-us-subscribers-price-hike-all-plans-2026/), [Investor Day](https://newsroom.spotify.com/2026-05-21/investor-day-recap/). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Network economies** (listeners and creators) with **switching costs** in playlists and taste history",
+     "788M MAU, 306M subscribers; Taste Profile now lets users edit what Spotify knows about them; creators earn through the Partner Program"
+    ],
+    [
+     "Trend",
+     "**Widening**",
+     "Subscribers +9% on a 306M base while Apple, Amazon and YouTube grow inside bundles; price rises passed the Q1 elasticity scare"
+    ],
+    [
+     "Profit pool",
+     "Rights holders keep about two-thirds of revenue (cost of revenue is 67% of the total); Spotify keeps 33% and spends 18.5% on operating costs",
+     "Music payouts were about $11B in 2025 (carried from the earlier page); pricing power is shared, and who captures the extra is the debate"
+    ],
+    [
+     "Customer",
+     "Individuals and families in 180+ markets; paying users are the profit engine",
+     "Retention not disclosed; last price rise $11.99 to $12.99 (US, Feb 2026) with subscribers still growing; Q3 ARPU €4.95"
+    ]
+   ],
+   "note": "Sources: [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf), [Q3 release](https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/), [price rise](https://9to5google.com/2026/01/15/spotify-us-subscribers-price-hike-all-plans-2026/). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Apple Music**",
+     "About 12% of global subscribers (2024, [MIDiA](https://www.midiaresearch.com/blog/music-subscriber-market-shares-2024-slowdown-what-slowdown)); hardware bundle",
+     "Medium: cannot chase ARPU without annoying hardware buyers"
+    ],
+    [
+     "**YouTube Music**",
+     "About 10%; bundled with YouTube Premium",
+     "Medium: unlimited capital, weaker personalization"
+    ],
+    [
+     "**Amazon Music**",
+     "About 10%; bundled with Prime",
+     "Low to medium"
+    ],
+    [
+     "**Tencent Music**",
+     "About 14%; China",
+     "Low outside China"
+    ],
+    [
+     "**AI assistants as front doors**",
+     "Spotify now integrates with agents (Muse); Norström and Söderström say listening is not shifting",
+     "Medium and unpriced: the agent could own the relationship and Spotify become a licensed back end"
+    ]
+   ],
+   "note": "Subscriber shares are 2024 estimates from [MIDiA](https://www.midiaresearch.com/blog/music-subscriber-market-shares-2024-slowdown-what-slowdown), carried from the earlier page and not refreshed; the Spotify share was 32%. Agent integration from the [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf). Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Label step-up at the next renewals**: all three majors and Merlin renewed in 2025 on undisclosed multi-year terms; management calls the cycle a \"two-year rhythm\"",
+     "High",
+     "Med",
+     "🔴 No",
+     "Total gross margin below 35% in Q4 2027, or a renewal Spotify calls a rate increase"
+    ],
+    [
+     "⚠️ **Operating costs do not roll over**: Q3 operating expenses +26% (19% ex currency); cloud and AI spend is a new fixed cost",
+     "High",
+     "Med",
+     "Partly: the stock rose on the Q4 guide",
+     "Q1 2027 guide implies operating-expense growth above 15%"
+    ],
+    [
+     "⚠️ **Multiple compression on a good business**: 51 times FY2026E normalized earnings, 37 times consensus FY2027",
+     "High",
+     "High",
+     "🔴 No: it is the thesis against the stock",
+     "Not a business break; it sets the return, not the quality"
+    ],
+    [
+     "**Price elasticity**: four straight US price rises; Q1 2026 North America subscribers fell sequentially (earlier page)",
+     "Medium",
+     "Low–Med",
+     "Partly",
+     "Premium subscriber growth under 8% in any 2027 quarter"
+    ],
+    [
+     "**Agents as the front door**: a third-party assistant owns the listening request",
+     "Medium",
+     "Low–Med",
+     "🔴 No",
+     "MAU net adds below 5M in a quarter other than Q1, with agent traffic cited"
+    ],
+    [
+     "**Currency**: euro reporter, dollar stock; EUR/USD 1.094 now against 1.133 on Sep 30",
+     "Medium",
+     "High",
+     "Partly",
+     "Sustained euro weakness cuts the dollar value of the model by the same percentage"
+    ],
+    [
+     "**App-store fees and EU rules** (Apple DMA)",
+     "Low–Med",
+     "Low",
+     "Mostly",
+     "US ruling reverses the 2025 gains"
+    ]
+   ],
+   "note": "Item 1A filtered to risks worse here than for peers, unpriced, or tied to a trigger (R11); the year-over-year Item 1A diff was not redone in this pass. Reflexive loops: social charges rise with the share price (about €20M a quarter) and equity is the pay currency, but there is no funding loop and no ruin path: net cash €9.4B, no debt, no covenant. Sources: [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf), [Q3 call page](https://www.earningswhispers.com/transcript/SPOT/Q32026), [FY2025 20-F](https://content.edgar-online.com/ExternalLink/EDGAR/0001628280-26-006874.html). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Oct 22",
+     "Q3 2026 results ([deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf))",
+     "Subscribers 306M, gross margin 33.0%, Q4 guide €820M; stock +11%"
+    ],
+    [
+     "📅 Early Dec",
+     "Wrapped 2026 (est.)",
+     "Engagement and new-subscriber spike; Spotify 20 was the biggest signup day in its history"
+    ],
+    [
+     "📅 Year-end",
+     "Audiobooks in 180+ markets; Audiobooks+ add-on tiers",
+     "First non-music revenue line outside music royalty rates"
+    ],
+    [
+     "📅 Early Feb 2027 (est.)",
+     "Q4 and FY2026 results and the 20-F",
+     "Tests 1 and 3; first 2027 guide on operating expenses; last year's was Feb 10"
+    ],
+    [
+     "📅 2027",
+     "AI covers and remixes add-on launch; Sony and Warner AI licenses",
+     "Test of the add-on price and of whether labels share the upside"
+    ],
+    [
+     "📅 Apr 2027 (est.)",
+     "AGM and Q1 2027 results",
+     "Opex growth under 15% is the Breaks-if line"
+    ]
+   ],
+   "note": "Dates marked est. are inferred from this year's calendar; Spotify has not published them. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "41 polled: 21 Strong Buy, 11 Buy, 9 Hold, 0 Sell; average target $636.6, range $450–$746 `[Analyst consensus]`; Oct 26 Bernstein $625→$725; Nov 2 Citi $620→$715; Nov 23 Morgan Stanley $700; Nov 27 Erste upgraded to Buy ([StockAnalysis](https://stockanalysis.com/stocks/spot/forecast/)). MarketScreener lists a Jefferies cut to $650 from $750 on Nov 2, which I could not confirm"
+    ],
+    [
+     "Estimates",
+     "FY2026 revenue €19.5B, EPS €11.86; FY2027 revenue €22.4B, EPS €15.24, up 28% `[Analyst consensus]` ([StockAnalysis](https://stockanalysis.com/stocks/spot/forecast/))"
+    ],
+    [
+     "Short interest",
+     "3.30M shares, 2.1% of float, down 5% on the prior month ([StockAnalysis](https://stockanalysis.com/stocks/spot/statistics/))"
+    ],
+    [
+     "Insiders",
+     "Spotify is a foreign private issuer and files no Form 4s; I did not refresh the earlier page's notes (Ek about $750M sold since 2023; co-CEO option sales in April)"
+    ],
+    [
+     "Rates",
+     "10-year Treasury 4.85% (Nov 25, [FRED](https://fred.stlouisfed.org/series/DGS10)); EUR/USD about 1.094"
+    ],
+    [
+     "Price context",
+     "52-week range $405.00–$635.00; 2.3% below the high; $525.34 to $583.66 on Oct 22 (+11.1%); $489.93 on May 21, the Investor Day"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Built with Claude."
+  }
+ },
+ "charts": {
+  "long_run": {
+   "type": "line",
+   "file": "series/long_run.json",
+   "baseline": 100,
+   "yTicks": [
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240,
+    260
+   ],
+   "tableEvery": 6,
+   "aria": "Total return index from November 2021 = 100 for Spotify, Netflix and the S&P 500",
+   "note": "Total return including dividends, monthly, November 26, 2021 = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "since_ek": {
+   "type": "line",
+   "file": "series/since_ek.json",
+   "baseline": 100,
+   "yTicks": [
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120
+   ],
+   "tableEvery": 8,
+   "aria": "Total return index from December 26, 2025 = 100 for Spotify, Netflix and the S&P 500",
+   "note": "Total return including dividends, weekly, December 26, 2025 (the last Friday before the co-CEOs took over on January 1) = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case, in dollars at $1.095 to the euro. Highlighted cells are inputs. Segment margins are gross margins; operating costs (R&D, sales and marketing, G&A) are the share of revenue shown on the corporate line; the margins move linearly from the FY2026 estimate to the FY2031 input. Other income is about $0.23B of interest on the cash pile, held flat, and the tax rate is 25%. EPS is IFRS and excludes fair-value and investment gains, which swung net income from €899M to €518M between Q3 2025 and Q3 2026 and are not earnings power. SBC is a cost inside operating expenses, so EPS already bears it. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value; Spotify pays no dividend. Probabilities apply to Bull, Base and Bear; Priced-in and Hurdle rows are solved along the Base to Bull path at 24× earnings. The Bull's 25× is the most the terminal-growth check allows at a 9% discount rate. Source: author's model. Built with Claude."
+ },
+ "return_math": {
+  "epv": "About $175 a share: FY2026E operating income of $3.13B after 25% tax, capitalized at 9% with no growth ($26.1B), plus net cash of about $10.3B, over 208.5 million shares. About 72% of the price pays for growth. The Bear ([[Bear.value]]) sits well above it because it still assumes 7% growth and a 17× multiple.",
+  "base_rate": "Revenue of $21B sits in the $12–25B bucket of the base-rate table, where 15.0% of companies grew real sales at least 10% a year over five years and 6.8% at least 15% ([`compounding.md`](../../frameworks/compounding.md)). The Base's 11% nominal (about 8% real) is better than the median company in that bucket (about 3% real) but is not unusual, since 36% grew at least 5% real; the Bull's 14% nominal (about 11% real) is a little under one company in six (15.0% grew at least 10% real), so I read it as plausible and not probable.",
+  "year_ten": "In the Base, subscribers are still growing about 6% at year five and price and add-ons carry the rest, so growth at year ten is high single digits; 24× is below the multiple a business growing that fast earns today, so the terminal multiple is not doing the work. In the Bull the 25× rests on margin above 22% and mid-teens growth together.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 shareholder deck (Oct 22, 2026)",
+   "url": "https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf"
+  },
+  {
+   "label": "Q3 2026 earnings release",
+   "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
+  },
+  {
+   "label": "Q2 2026 shareholder deck (Aug 4, 2026)",
+   "url": "https://s29.q4cdn.com/175625835/files/doc_financials/2026/q2/Q2-2026-Shareholder-Deck-FINAL.pdf"
+  },
+  {
+   "label": "Q2 2026 earnings release",
+   "url": "https://newsroom.spotify.com/2026-08-04/spotify-q2-2026-earnings/"
+  },
+  {
+   "label": "Q2 2026 earnings call transcript (Motley Fool)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/spotify-spot-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Q3 2026 earnings call page (EarningsWhispers)",
+   "url": "https://www.earningswhispers.com/transcript/SPOT/Q32026"
+  },
+  {
+   "label": "Q3 2026 call summary (Business Insider Japan)",
+   "url": "https://www.businessinsider.jp/article/2610-earnings-spotify-technology-sa-q3-2026-earnings-call-summary/"
+  },
+  {
+   "label": "Music Business Worldwide on Q3 2026",
+   "url": "https://musicbusinessworldwide.com/spotify-is-on-course-for-a-3-3b-annual-operating-profit-in-2026-after-adding-6m-subscribers-in-q3"
+  },
+  {
+   "label": "Investor Day recap (May 21, 2026)",
+   "url": "https://newsroom.spotify.com/2026-05-21/investor-day-recap/"
+  },
+  {
+   "label": "Fortune on the 2030 targets and the CFO (May 26, 2026)",
+   "url": "https://fortune.com/2026/05/26/spotify-aim-1-billion-users-20-percent-operating-margins-2030-cfo/"
+  },
+  {
+   "label": "UMG AI covers and remixes license (May 21, 2026)",
+   "url": "https://newsroom.spotify.com/2026-05-21/universal-music-group-spotify-licensing-agreements-fan-made-covers-remixes/"
+  },
+  {
+   "label": "Merlin AI covers and remixes license (Aug 4, 2026)",
+   "url": "https://newsroom.spotify.com/2026-08-04/merlin-spotify-licensing-agreements-fan-made-covers-remixes/"
+  },
+  {
+   "label": "UMG multi-year renewal (Jan 2025)",
+   "url": "https://newsroom.spotify.com/2025-01-26/universal-music-group-spotify-expansion"
+  },
+  {
+   "label": "Warner Music Group renewal (Feb 2025)",
+   "url": "https://newsroom.spotify.com/2025-02-06/warner-music-group-spotify-agreement"
+  },
+  {
+   "label": "Sony Music renewal (Sep 2025, Music Week)",
+   "url": "https://www.musicweek.com/labels/read/sony-music-group-and-spotify-reveal-expanded-global-licensing-deals-with-direct-publishing-agreement/092681"
+  },
+  {
+   "label": "2022 Investor Day (TechCrunch)",
+   "url": "https://techcrunch.com/2022/06/08/spotify-hypes-the-revenue-potential-of-podcasts-and-audiobooks-at-its-second-investor-day-event"
+  },
+  {
+   "label": "US price rise, Feb 2026 (9to5Google)",
+   "url": "https://9to5google.com/2026/01/15/spotify-us-subscribers-price-hike-all-plans-2026/"
+  },
+  {
+   "label": "FY2025 Form 20-F",
+   "url": "https://content.edgar-online.com/ExternalLink/EDGAR/0001628280-26-006874.html"
+  },
+  {
+   "label": "SEC XBRL company facts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639920.json"
+  },
+  {
+   "label": "2026 AGM filing (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126008076/ny20063044x1_ex99-1.htm"
+  },
+  {
+   "label": "Ek, Evolving How We Lead (Sep 30, 2025)",
+   "url": "https://newsroom.spotify.com/2025-09-30/daniel-ek-letter-evolving-how-we-lead/"
+  },
+  {
+   "label": "Yahoo Finance quote",
+   "url": "https://finance.yahoo.com/quote/SPOT/"
+  },
+  {
+   "label": "StockAnalysis statistics",
+   "url": "https://stockanalysis.com/stocks/spot/statistics/"
+  },
+  {
+   "label": "StockAnalysis forecast",
+   "url": "https://stockanalysis.com/stocks/spot/forecast/"
+  },
+  {
+   "label": "FRED 10-year Treasury",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  }
+ ],
+ "vars": {}
+}

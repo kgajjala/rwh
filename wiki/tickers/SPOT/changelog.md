@@ -4,6 +4,36 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-29] — Material Events (v7 Migration): Q2 and Q3 2026 Prints, Merlin AI Deal, Re-rating to $620
+
+**Trigger**: Two earnings prints since the 2026-05-22 baseline ([Q2, Aug 4](https://newsroom.spotify.com/2026-08-04/spotify-q2-2026-earnings/); [Q3, Oct 22](https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/): subscribers 306M, gross margin 33.0%, operating income EUR 672M, Q4 guide EUR 820M), the Aug 4 Merlin AI covers-and-remixes license, and a stock move from $490 to $620.38 (+11.1% on Oct 22). Page migrated from v3.0 to a v7 full deep dive.
+**Sources**: [Q3 deck](https://investors.spotify.com/files/content_files/Q3-2026-Shareholder-Deck-FINAL.pdf) and [Q2 deck](https://s29.q4cdn.com/175625835/files/doc_financials/2026/q2/Q2-2026-Shareholder-Deck-FINAL.pdf) (stored in raw/SPOT/shareholder-letters/), [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001639920.json) (raw/SPOT/xbrl/), call extracts and Investor Day coverage listed in raw/SPOT/SOURCES.md. Gaps: no verbatim Q2/Q3 transcripts, executive pay policy not read, Item 1A diff not redone, no Form 4s (foreign private issuer).
+
+### Scorecard
+- NA Premium subscribers not down more than 2% sequentially (Q2) — ✅ Pass — subscribers grew in every region; net adds 7M (Q2) and 6M (Q3), each 1M above guide
+- Premium gross margin not below 33% for two quarters — ✅ Pass — 34.9% (Q2), 34.5% (Q3)
+- Core UMG/Sony/WMG renegotiation not label-favorable — 🟡 Pending — all three renewed in 2025, terms undisclosed; nothing new in 2026
+- AI add-on launched or adopted within 12 months — 🟡 Pending — UMG and Merlin licenses in place; no price or launch date
+- Operating cash flow not negative two quarters — ✅ Pass — EUR 816M (Q2), EUR 740M (Q3)
+
+### Changed
+- Method: 5-year terminal horizon, 13% hurdle, PW EV from a Premium/Ad-Supported model with a normalized-earnings base (FY2026E EPS about $12.09); entry now derived from the hurdle ($540 old margin-of-safety entry -> $346)
+- Cases: Bull $933 (25%) / Base $664 (50%) / Bear $293 (25%); old Bull+ and Bear+ tiers dropped; terminal multiples 25x / 24x / 17x capped by the terminal-growth check
+- Label-renewal timing: all three majors and Merlin renewed in 2025 (old page placed the cycle in 2026-2028); next cycle read as 2027-2028, built into test 2
+- Operating costs: Q3 opex +26% (19% ex FX and social charges), Q4 guide implies about +17%; operating margin 13.5% in Q3 against 13.6%, FY2026E about 14.7% against 12.8%
+- Capital: $1.1B of buybacks through Oct 21, 2026 (dilution neutralized), EUR 1.3B exchangeable notes repaid, net cash about EUR 9.4B
+- Outsider grade: Reforming -> **Reinvestor** (buybacks steady, not shown to be countercyclical)
+- Three new tests: opex peak (Feb 2027), label cycle (Q4 2027), price vs subscriber growth (2027)
+
+### Status
+- **Thesis**: Unchanged (business on plan, price higher)
+- **PW EV**: $680 -> $638 · **PW return/yr**: ~7% -> 0.6% (hurdle 13%) · **R/R**: ~5.1 -> 1.0 · **BAIT**: no change (2 strong / 2 moderate)
+- **Verbs**: non-holder Watch (entry <=$346) · holder Hold
+
+**Next trigger**: Q4 and FY2026 results and 20-F, early February 2027 (opex guide for Q1 2027).
+
+---
+
 ## [2026-05-22] — AGM Results + Investor Day (2030 targets) + Landmark UMG AI Licensing Deal
 
 **Trigger**: Three material events since the 2026-05-01 baseline: (1) the **April 15 AGM** results were published (all resolutions passed, incl. 10M-share buyback); (2) the **May 21 Investor Day** set 2030 long-term targets; and (3) a **May 21 landmark UMG licensing deal** for fan-made AI covers/remixes. Stock re-rated +17% over two days to ~$490–520.

@@ -53,3 +53,8 @@ Tesla publishes a quarterly "Update" deck/letter with each earnings release.
 - Yahoo Finance live quote: https://finance.yahoo.com/quote/TSLA
 - Analyst consensus: https://stockanalysis.com/stocks/tsla/forecast/
 - Electrek Q1 2026 coverage: https://electrek.co/2026/04/22/tesla-tsla-q1-2026-financial-results/
+
+## 2026-11-29 quiet-week scan
+
+- sec.gov EDGAR submissions JSON (data.sec.gov): no 8-K after Oct 21; DEFA14A series Oct 29-Nov 23.
+- Gaps: short interest, Form 4s, ACEA Sept/Oct, NHTSA Oct 30 reply, and the Nov 18 Musk remarks were not fetched at primary level (search snippets only). Conflicting after-hours/Nov 27 quotes ($400.00 on Yahoo vs $426.60 on one search result); Yahoo used.

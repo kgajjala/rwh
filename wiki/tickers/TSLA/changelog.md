@@ -4,6 +4,18 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-10-22 → 2026-11-29
+**Snapshot**: price $400.00 (Nov 27 close, +3.5% vs $386.47 at the Q3 update; [Yahoo](https://finance.yahoo.com/quote/TSLA/)) · 52-wk $297.38-$498.83, 19.8% below the high · short interest not retrieved (gap) · consensus about $383 on TipRanks (Hold, 34 analysts) and $410 on StreetInsider, which conflict `[Analyst consensus]`
+**Dismissed**: no 8-K since the Oct 21 Q3 update (the only filings are DEFA14A proxy solicitations and a 13G/A); no merger terms, the annual meeting (Dec 3) ballot has no merger item and Musk said Nov 18 that his options should rest on Tesla performance; unsupervised robotaxi launch in San Antonio Nov 9 (an expansion of a service already counted, still no fleet size or cost per mile); a second Optimus line at Giga Texas (report, no unit count); single analyst moves (Stifel to $508, Barclays Overweight $450, Mizuho to $475, HSBC and UBS Sell), not a cluster. No appearance that disclosed new strategy detail was found. NHTSA reply (due Oct 30), ACEA September/October data and Form 4s were not retrieved and are logged as gaps.
+
+**Scorecard** (unchanged, all Pending): robotaxi economics (no fleet or cost per mile) · Optimus unit count (none) · Europe model-year gap (data not retrieved).
+
+**Recommendation**: Unchanged, non-holder Watch (entry ≤$160) / holder Trim. At $400 the Oct 22 PW EV of $295 returns about -5.9%/yr (from -5.3%) and R/R is about 0.4:1; the verb is not stale, the higher price only widens the gap to the zones. **Next trigger**: annual meeting Dec 3 and any merger terms; Q4 update (late Jan 2027).
+
+---
+
 ## [2026-10-22] — Earnings Q3 2026
 
 **Trigger**: Q3 2026 results, Oct 21 ([Q3 Update, 8-K Ex-99.1](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm)); call recap via [Yahoo Finance](https://finance.yahoo.com/markets/stocks/article/tesla-q3-preview-delivery-outlook-cash-flow-and-a-dash-of-merger-speculation-on-tap-160637755.html). Full transcripts returned 403/404; call details rest on one recap (logged as a gap).

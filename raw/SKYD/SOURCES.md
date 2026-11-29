@@ -19,3 +19,4 @@ Skydance Corporation (f/k/a Paramount Skydance, PSKY; f/k/a Paramount Global, PA
 - Price-history series (`prices.py`): Yahoo chart API blocked from the sandbox; chart built from StockAnalysis daily closes.
 - Letters (R9): Paramount Skydance has no standalone annual letter; quarterly shareholder letters exist on IR (not fetchable).
 - Appearances (R9) swept Oct 6–Nov 18: earnings call Nov 9; no CEO conference or podcast transcripts found in the window. Investor Day scheduled 1H 2027.
+- 2026-11-29 quiet-week scan: price/52-wk/consensus from StockAnalysis (Nov 27 close); short interest 3.3% from Benzinga (Oct 30, stale); Musk stake via DealBook (Nov 18) per FandomWire/Variety secondary; no newer 8-K located; Form 4 and EDGAR filing index not read (sec.gov blocked).

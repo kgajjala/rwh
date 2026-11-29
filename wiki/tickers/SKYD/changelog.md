@@ -1,5 +1,15 @@
 # SKYD — Changelog
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-11-18 → 2026-11-29
+**Snapshot**: price $6.62 (−3.1% vs $6.83; Nov 27 close, [StockAnalysis](https://stockanalysis.com/stocks/skyd/); Yahoo not used) · 52-wk $6.17–$16.05, −58.8% from high · short interest 3.3% (Benzinga, Oct 30 update; no newer figure found) · consensus Hold (24 analysts), mean target $8.92
+**Dismissed**: Ellison's DealBook Summit remarks confirming Musk as a shareholder (Nov 18; reported ≈$1B stake, amount unconfirmed, no new equity issued by the company) · DC Studios leadership change (announced Nov 9, Latcham starts Dec 1) · voluntary buyouts and executive exits (Oct 26 onward, within the $6B synergy plan) · World Cup rights withdrawal · UBS upgrade to Neutral, target $7 (cut from $8) and Freedom Broker target cut to $8.50 (single-firm actions, no cluster) · no 8-K, financing, regulatory or guidance event found; no Form 4 read (gap). No CEO appearance with new strategy or pricing detail beyond the Nov 9 letter and call, already on the page.
+
+**Re-price at spot only (stored model, no input change)**: PW EV $8.14 → **7.2%/yr** at $6.62 (6.5% at $6.83; hurdle 13%) · Entry ≤$5.06 (yield 3.0% at the new spot; $5.04 stored) · R/R 2.1:1 (Bull +194% / Bear −92%) · PW EV +23% up / Bear −92% down. Bear $0.51 (30%) · Base $8.20 (50%) · Bull $19.44 (20%). Verb and zone have **not** crossed: spot is above entry and below PW EV, so non-holder Watch (≤$5.06), holder Hold. Break-even Bear probability is still near 3–4%.
+
+**Recommendation**: Unchanged. **Next trigger**: 📅 Q4 2026 print with FY2027 guidance and pro forma financials (~early March 2027), test 1.
+
 ## [2026-11-18] — Initial ingest (v7.0, Workflow A)
 
 **Trigger**: User request to add SKYD. Skydance Corporation (f/k/a Paramount Skydance, PSKY) closed its Warner Bros. Discovery acquisition on Oct 6, 2026 and reported Paramount's last standalone quarter on Nov 9.

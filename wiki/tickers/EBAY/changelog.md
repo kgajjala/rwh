@@ -4,6 +4,41 @@
 
 ---
 
+## [2026-11-29] — Q3 2026 Print, 9% Restructuring, v7 Migration
+
+**Trigger**: 12-week window, baseline 2026-09-07. Oct 20 8-K (Q3 above guide, ~9% workforce cut); Q3 print Oct 28. Page migrated from v4.0 to a v7 full deep dive with the window as its first update note.
+**Sources**: [Q3 8-K Ex-99.1](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm) ([extract](../../../raw/EBAY/press-releases/2026-10-28_Q3-2026-results_EXTRACT.txt)) · [Oct 22 8-K](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000205/ebay-20261020.htm) ([extract](../../../raw/EBAY/press-releases/2026-10-22_8-K_restructuring-and-Q3-preannouncement_EXTRACT.txt)) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000212/ebay-20260930.htm) · [Q3 call](../../../raw/EBAY/transcripts/2026-10-28_Q3-2026-call_EXTRACT.txt) · [Form 4 sweep](../../../raw/EBAY/filings/2026-Q3_Form4-sweep_EXTRACT.txt) · [SOURCES.md](../../../raw/EBAY/SOURCES.md)
+
+### Scorecard
+- Agentic commerce does not decouple long-tail GMV from the focus categories — 🟡 Pending — focus +24%, rest of marketplace about +5%, total organic +13%; Q4 still to come
+- EU de minimis absorbable vs the 10-12% GMV guide — ✅ Pass — total FXN GMV +16% against 10-12%; international organic slowed to +4% (from +6%, +10%), carried into the new tests
+- GameStop 13D/A or withdrawal by year-end — 🟡 Pending — nothing filed since Jul 17
+
+### Changed
+- **Schema**: v4.0 → **v7.0** (deep dive, model, tests rebuilt; legacy sections replaced)
+- **Price**: $103.41 → **$113.33** (+9.6%); 52-wk **$78.03–$127.74** (high Nov 5); −11.3% from high
+- **Q3**: GMV $23.17B (+15%, +16% FXN, 13% organic); revenue $3.206B (+14%); non-GAAP EPS $1.51 (+12%); non-GAAP op margin 26.3% (27.0%); take rate −20 bp; US GMV +27% (22% organic), international +4%
+- **Guide**: FY26 GMV $91.5-91.9B, EPS $6.25-6.30; Q4 EPS $1.48-1.53, organic GMV +8-10%, organic revenue +5-7%, implied take rate ~13.5% (−50 bp)
+- **Restructuring**: ~9% of workforce, $130-150M cash charge, mostly Q4; no savings disclosed **[NEW]**
+- **Depop**: closed Jul 30 at $1.4B; US GMV more than doubled pro forma; 4 pts of Q4 GMV growth
+- **eBay Live**: now "multibillion-dollar" annualized run rate, triple-digit growth
+- **Capital**: Q3 buyback $689M at ~$106; ~$2B planned for 2026; Q4 dividend $0.31
+- **Insiders**: six officers sold ~$31M Aug-Nov, no buys **[NEW]**
+- **Consensus**: Hold, mean target $127.11; short interest 13.58M (3.09%)
+- **Scenarios** (owner-EPS basis, FY2031E): Bull $194 / 30%, Base $135 / 50%, Bear $51 / 20% (was $195/$130/$60 at 32/50/18 on non-GAAP EPS)
+- **Moat trend**: widening → stable (take rate falling); BAIT Single (A Strong) → A only (Moderate)
+- **Outsider grade**: unchanged (Outsider); buybacks 171% of FCF over FY22-25, share count -16%, but timing is a pace, not countercyclical
+
+### Status
+- **Thesis**: Unchanged (business stronger, price now fully reflects it)
+- **PW EV**: $138 → **$136** · **PW return/yr**: n/a → **4.8%** (hurdle 13%) · **R/R**: 2.1:1 → **1.3:1** · **BAIT**: Single (A Strong) → A only (Moderate)
+- **Verbs**: Initiate / Add → 🟡 **Watch (entry ≤$78) / Hold**. Driven by the method (13% hurdle on owner earnings) and price, not by bad news
+
+**Next trigger**: GameStop 13D/A by Dec 31; Q4 print and FY27 guide ≈Feb 2027 (tests 1-3).
+
+---
+
+
 ## [2026-09-07] — Q2 2026 + GameStop $125 Bid (backfilled) + v4.0 Migration
 
 **Trigger**: 14-week window, baseline 2026-05-31. Q2 printed Aug 5 (beat, guide raised). Separately, a **$125/share GameStop proposal made May 3 and rejected May 12 was never recorded here** — the 2026-05-31 entry was a format-only rewrite, so the bid, the 13D/A and the annual-meeting vote all passed unlogged. Backfilled below.

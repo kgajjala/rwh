@@ -44,7 +44,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [DELL](wiki/tickers/DELL/DELL.md) | Active | 2026-11-29 | Watch/Hold: 10.7× the $29.68 FY27 EPS guide after a 47% drawdown, but PW return is 7.3%/yr vs the 13% hurdle; entry ≤$244. |
 | [DIS](wiki/tickers/DIS/DIS.md) | Active | 2026-11-29 | Watch (≤$102) / Hold. Earnings beat every guide but the stock sits at its high; PW EV $175 returns 8.1%/yr vs the 13% hurdle. |
 | [DKS](wiki/tickers/DKS/DKS.md) | Active | 2026-11-28 | Q3 proved the core and the buyback ($903M at $134), but at $164 the PW case returns 9.8%/yr vs the 13% hurdle. **Watch**; entry ≤$142. |
-| [EBAY](wiki/tickers/EBAY/EBAY.md) | Active | 2026-09-07 | Q2 beat and guide raised; Focus Categories crossed **40% of GMV** (+26%). Stock round-tripped a rejected **$125** GameStop bid to flat. **Initiate / Add**; PW EV $138. |
+| [EBAY](wiki/tickers/EBAY/EBAY.md) | Active | 2026-11-29 | **Watch/Hold.** GMV is growing 15%, but the take rate is falling and $113 already pays 22.6× owner earnings; PW EV $136 returns 4.8%/yr vs the 13% hurdle; entry ≤$78. |
 | [FDX](wiki/tickers/FDX/FDX.md) | Paused | 2026-11-29 | FedEx is earning more (guide $18.00–$18.60), but at 17× adjusted EPS the PW EV of $394 returns only 6.3%/yr vs the 13% hurdle; **Watch** ≤$229. |
 | [FICO](wiki/tickers/FICO/FICO.md) | Paused | 2026-10-27 | Mortgage-score toll frozen at $10 against a $1 rival; even the Base misses the hurdle. PW return 7.8%/yr vs 13%. **Watch / Hold**; entry ≤$561. |
 | [FIG](wiki/tickers/FIG/FIG.md) | Paused | 2026-11-29 | Watch. Seats and 131% retention are strong, but stock comp is 43% of revenue; PW return 9.2%/yr vs 13% hurdle, entry ≤$14.95. |

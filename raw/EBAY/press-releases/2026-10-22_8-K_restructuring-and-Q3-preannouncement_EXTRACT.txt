@@ -1,0 +1,9 @@
+EXTRACT (WebFetch summary) of eBay Form 8-K, signed Oct 22, 2026, event date Oct 20, 2026
+Source: https://www.sec.gov/Archives/edgar/data/1065088/000106508826000205/ebay-20261020.htm
+
+Item 2.02: eBay expects Q3 2026 results above the guidance ranges given in August. No figures given.
+Item 2.05: restructuring plan announced Oct 20, 2026 to align teams with top strategic priorities.
+- Workforce reduction about 9% of current global workforce; number of employees not stated.
+- GAAP pre-tax charges $130M to $150M, substantially all severance and post-employment benefits; most in Q4 2026; all cash.
+- Employee actions substantially complete by end of Q1 2027, subject to local law and consultation.
+- Savings expected to fund strategic and operating initiatives; no savings amount disclosed.

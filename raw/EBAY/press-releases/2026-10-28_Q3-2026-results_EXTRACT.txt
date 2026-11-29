@@ -1,0 +1,16 @@
+EXTRACT (WebFetch summary of a Finviz copy) of eBay Q3 2026 earnings release, 8-K filed Oct 28, 2026 (Ex-99.1)
+Primary: https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm (not fetched directly; www.sec.gov blocked to scripts, summary came via Finviz copy)
+
+Q3 2026 vs Q3 2025 ($M): revenue 3,206 vs 2,820 (+14%, +13% FX-neutral); GMV 23,166 vs 20,105 (+15%, +16% FXN); GAAP op income 616 vs 571 (19.2% margin); non-GAAP op income 843 vs 760 (26.3% vs 27.0%); non-GAAP EPS $1.51 vs $1.35 (+12%); GAAP diluted EPS continuing $1.11 vs $1.27; diluted shares 453M vs 467M; non-GAAP tax rate 17.5%.
+GMV: US 12,545 (+27%), international 10,621 (+4%). Revenue: international 43% of total (48% a year ago).
+Advertising 607 total; first-party 575 (+16%). Active buyers 147M (+10%; ex Depop and Tise 136M, +1%).
+Cash flow: operating cash flow 875, capex 126, FCF 749 (vs 803). 9M FCF 1,973 vs 1,006.
+Balance sheet Sep 30: cash 1,166; short-term investments 809; long-term investments 2,171; short-term debt 1,599; long-term debt 5,134; goodwill 5,242; equity 4,412; total assets 18,006.
+Capital returned Q3: 827 (repurchases about 689, about 6M shares; dividends 138). Remaining authorization about $1.3B.
+9M 2026: revenue 9,429; non-GAAP op income 2,643 (28.0%); non-GAAP EPS $4.77 vs $4.09; repurchases cash 1,473; dividends 415; notes repaid 750.
+Q4 guide: revenue $3.19-3.24B (+7-9% FXN); GMV $23.7-24.1B (+12-14% FXN); non-GAAP EPS $1.48-1.53; GAAP EPS $0.82-0.87; restructuring charge $130-150M in Q4.
+FY2026 guide: revenue $12.62-12.67B; GMV $91.5-91.9B; non-GAAP EPS $6.25-6.30; GAAP EPS $4.26-4.31; stock comp and payroll tax $695-705M; restructuring $212-232M.
+Dividend $0.31 declared for Q4 (record Dec 4, payable Dec 18).
+Depop closed July 30, 2026, $1.4B cash (net outflow in investing 1,321).
+Release does not mention GameStop. Adopted ASU 2025-06 (internal-use software) Jan 1, 2026 with full retrospective restatement.
+Highlights: eBay Live GMV multibillion-dollar annualized, triple-digit growth; TCGplayer passed $1B TTM GMV; Authenticity Guarantee expanded (coins, lower-priced cards, luxury in 23 EU countries).

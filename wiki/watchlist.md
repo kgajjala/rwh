@@ -59,7 +59,7 @@
 | 4b | UBER | **High** (capital-allocation pivot is the open test) | Triple (B+A+I; T Weak) | PW EV $178 vs. $75.76 = **+134% (5yr / 18.6%/yr)**; R/R **12.2:1** (Bull $330 / Bear $55); Q2 bookings +22%, Delivery Hero offer €41.50 all cash, Q2 buyback cut to $510M | 🟢 **Initiate** / 🟢 **Add**; entry ≤$96 | 📅 Q3 — Nov 3, 2026; DH acceptance ends Nov 5 |
 | 5 | AMZN | Moderate (operating case strong, earnings quality and FCF now the constraint) | Single (I), Moderate | PW EV $389 vs. $254.12 = **+53%**; **8.9%/yr vs the 13% hurdle**; R/R 2.9:1. Trailing FCF −$42B, debt-funded capex | 🟡 **Watch (entry ≤$211) / Hold** | Q4 FY2026 — early Feb 2027; FTC trial Feb 9 |
 | 6 | LLY | Moderate | Single (A) | PW EV $1,445 vs. $1,392.38 = **+4%**; **1.2%/yr vs the 13% hurdle**; R/R 1.0:1. Multiple must fall 37×→22× | 🟡 **Watch (entry ≤$802) / Hold** | Q4 + FY2027 guide — early Feb 2027 |
-| 8c | EBAY | Moderate-High | Single (A-Strong) | PW EV $138 (5-yr) vs. $103.41 = **+33.6%** (~6.0%/yr) + 1.2% div; **R/R 2.1:1** — Q2 beat and guide raised, Focus Categories past 40% of GMV, and a rejected $125 bid handed back | 🟢 **Initiate / Add**; entry ≤$117 | 📅 Q3 2026 — ≈late Oct |
+| 8c | EBAY | Moderate-High | Single (A, Moderate) | PW EV $136 vs. $113.33 = **+20%**; **4.8%/yr vs the 13% hurdle**; R/R 1.3:1. Take rate falling | 🟡 **Watch (entry ≤$78) / Hold** | GameStop 13D/A by Dec 31; Q4 ~Feb 2027 |
 | 10d | PEP | **Moderate** | **Single** (B) | PW EV $175 vs. $127.30 = **+38%** + 4.65% yield; **11.3%/yr vs the 13% hurdle**. Both Oct 8 kill criteria failed: guide cut to +1–2% core cc EPS; NA snacks revenue −0.3% despite share gains | 🟡 **Watch (entry ≤$117) / Hold** | 📅 Q4 + FY27 guide — early Feb 2027 |
 | 9e | DIS | Moderate | Single (I) | PW EV $175 vs. $127.24 = **+37%**; **8.1%/yr vs the 13% hurdle**; R/R 2.7:1. Stock at its high | 🟡 **Watch (entry ≤$102) / Hold** | Q1 FY2027 — early Feb 2027 |
 | 9f | ONON | Moderate | Double (B+A) | PW EV $57 vs. $31.79 = **+80%**; **12.5%/yr vs the 13% hurdle** (fragile); R/R 5.9:1. Q3 beat refund-flattered | 🟡 **Watch (entry ≤$31) / Hold** | Cloudsurfer 3 wide release Jan 2027; Q4 early Mar 2027 |
@@ -228,7 +228,7 @@
 | SKYD | **$6.83** (11/18/26) | $0.51 (30%) | $8.20 (50%) | $19.44 (20%) | **~$8.14** | **+19% + 2.9% div (5yr) = 6.5%/yr vs 13% hurdle; R/R 2.0:1** |
 | NVDA | **$162.98** (11/17/26, AH) | $105 (25%) | $268 (50%) | $537 (25%) | **~$300** (incl. +$5 options) | **+84% + 0.6% div (5yr) = 13.6%/yr vs 13% hurdle; R/R 6.4:1** |
 | NXPI | **$234.92** (10/23/26) | $135 (25%) | $296 (50%) | $441 (25%) | **~$292** | **+24% + 1.7% div (5yr) = 6.2%/yr vs 13% hurdle; R/R 2.1:1** |
-| EBAY | **$103.41** (9/4/26) | $60 (18%) | $130 (50%) | $195 (32%) | **~$138** | **+33.6% (5yr / ~6.0%/yr) + 1.2% div; R/R 2.1:1** |
+| EBAY | **$113.33** (11/27/26) | $51 (20%) | $135 (50%) | $194 (30%) | **~$136** | **+20% (5yr); 4.8%/yr vs 13% hurdle; R/R 1.3:1** |
 | CHWY | **$18.27** (9/25/26) | $14 (30%) | $37 (50%) | $60 (20%) | **~$34.70** | **+90% (5yr); 13.7%/yr vs 13% hurdle; R/R 9.8:1** |
 | DKS | **$164.41** (11/27/26) | $111 (25%) | $235 (55%) | $356 (20%) | **~$228** | **+39% + 3.0% div (5yr) = 9.8%/yr vs 13% hurdle; R/R 3.6:1** |
 | LOW | **$236.46** (11/27/26) | $186 (30%) | $327 (50%) | $460 (20%) | **~$311** | **+32% (5yr); 7.7%/yr vs 13% hurdle; R/R 4.4:1** |

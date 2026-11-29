@@ -1,0 +1,1350 @@
+{
+ "meta": {
+  "ticker": "EBAY",
+  "company": "eBay Inc.",
+  "title": "eBay, Paying for Growth",
+  "dek": "eBay's gross merchandise volume is growing 15% for the first time in years, but the take rate is falling and profit is growing slower than volume. At $113.33 the market already pays about 22.6 times owner earnings, and the probability-weighted case returns less than half of a 13% hurdle.",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 113.33,
+  "price_note": "Nov 27, 2026 1:00 pm EST close (shortened session after Thanksgiving); StockAnalysis shows the same $113.33 and $113.52 after hours",
+  "price_url": "https://finance.yahoo.com/quote/EBAY/",
+  "range52": [
+   78.03,
+   127.74
+  ],
+  "type": "Capital-light two-sided marketplace: commission and advertising, no inventory",
+  "stage": "Mature growth, re-accelerating (collectibles, Live, Depop)",
+  "cyclical": "No",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#0b5fd9",
+   "dark": "#7fb0ff"
+  },
+  "html_name": "EBAY-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../EBAY.md"
+ },
+ "verdict": {
+  "sentence": "eBay has grown GMV 15% or more for three quarters and raised its guide, but profit is growing slower than volume and at $113.33 the stock pays about [[owner_pe]] owner earnings, so the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "organic GMV growth falls below 8% in Q4 2026 or below 6% in Q1 2027 while non-GAAP operating margin stays under 25.7%, which would mean the volume is slowing before the take rate recovers.",
+  "multiple_label": "FY26 P/E",
+  "multiple": "≈18.0× guide",
+  "bait": "A only (Moderate)",
+  "moat": "Narrow, stable",
+  "next": "≈Feb 2027 (Q4 print, FY27 guide)",
+  "price_implies": "~[[Priced-in.cagr]] owner EPS growth to FY2031"
+ },
+ "call": "The market has priced a good business at a full price: at $113.33 eBay trades at 18.0 times its $6.28 FY2026 non-GAAP EPS guide, 11% below its November 5 high of $127.74. What it has right is the growth. GMV grew 15% in Q3 for the third quarter running, eBay beat its guide and announced a 9% cut in staff the same week, and Live, Motors and fashion are all growing fast. What I think it has not weighed is what each dollar of that GMV earns. The take rate fell 20 basis points in Q3 and the Q4 guide implies about 50 basis points, non-GAAP operating income is guided up 6% to 10% on GMV up 12% to 14%, and Depop supplies four of those points of GMV. The number that decides it is owner earnings, which deduct the 5.5% of revenue paid in stock: about [[owner_eps0]] a share this year, so the price is [[owner_pe]]. My Base grows that [[Base.cagr]] a year to [[Base.owner_eps]], a compounding rate at a flat multiple of [[compounding]], but a multiple of 17 on a business growing 6% changes the annual return by [[rerating]]. That gives a Base return of [[Base.return]] and a probability-weighted [[pw_ev]], or [[pw_return]] a year against the 13% hurdle. The Bear, [[Bear.value]] at 20%, is a flat marketplace at 12 times owner earnings, and the risk-reward is [[rr]]. Verb: Watch for a non-holder with entry at or below [[entry]], Hold for a holder. The Bull ([[Bull.value]]) carries a terminal-growth flag. On capital allocation, eBay bought back $689 million of stock at about $106 in Q3 while six officers sold about $31 million; the Outsider grade stays Outsider.",
+ "tests": [
+  {
+   "claim": "That the core marketplace keeps growing volume at a high-single-digit rate without Depop.",
+   "test": "Organic FX-neutral GMV growth of at least 8% in Q4 2026 (guide 8% to 10%, reported about February 2027) and at least 6% in Q1 2027 (about late April 2027); below that, Depop and trading cards were carrying the 15%.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.15
+   },
+   "if_fail": "move 15 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]]."
+  },
+  {
+   "claim": "That volume turns into profit: the take-rate drop is mostly accounting and timing.",
+   "test": "Q4 2026 non-GAAP operating margin of at least 25.7% and a first FY2027 guide that implies non-GAAP operating income growth of at least 6% (about February 2027); below that, the take-rate loss is structural and the Base margin of 28% is too high.",
+   "shift": {
+    "case": "Base",
+    "eps": 6.8
+   },
+   "if_fail": "Base FY2031 owner EPS cut to $6.80 from [[Base.owner_eps]] (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]."
+  },
+  {
+   "claim": "That international survives the cross-border cost step-up and Vinted.",
+   "test": "International organic FX-neutral GMV growth of at least 3% in Q4 2026 and Q1 2027 (it was 10%, 6% and 4% in the last three quarters); below that, the EU de minimis change and zero-fee rivals are eroding the half of GMV outside the U.S.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, entry [[test3.entry]]."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "A beat, a 9% cut and an 11% fall from the high: growth at 15%, profit at 11%",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Agentic commerce does not decouple long-tail GMV from the focus categories",
+     "result": "pending",
+     "evidence": "Focus categories +24%, the rest of the marketplace about +5% and total organic GMV +13% in Q3, so no stall yet; the test also covers Q4"
+    },
+    {
+     "test": "EU de minimis absorbable: international growth within 3 to 4 points of the 10% to 12% GMV guide",
+     "result": "pass",
+     "evidence": "Total FX-neutral GMV +16% against the 10% to 12% guide; international organic slowed to +4% from +6% and +10%, carried into the new tests"
+    },
+    {
+     "test": "GameStop 13D/A or withdrawal by year-end",
+     "result": "pending",
+     "evidence": "No filing since July 17 through Nov 27; 9.8% stake unchanged as far as filed"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Billion unless stated",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 guide",
+    "FY2026 guide"
+   ],
+   "rows": [
+    [
+     "GMV",
+     "20.11",
+     "21.24",
+     "22.20",
+     "22.40",
+     "**23.17**",
+     "23.7–24.1",
+     "91.5–91.9"
+    ],
+    [
+     "GMV growth, as reported",
+     "+10%",
+     "+10%",
+     "+18%",
+     "+15%",
+     "+15% (+16% FXN, +13% organic)",
+     "+12–14% FXN (+8–10% organic)",
+     "≈+14% FXN"
+    ],
+    [
+     "Revenue",
+     "2.820",
+     "2.965",
+     "3.089",
+     "3.134",
+     "**3.206**",
+     "3.19–3.24",
+     "12.62–12.67"
+    ],
+    [
+     "Revenue growth, as reported",
+     "+9%",
+     "+15%",
+     "+19%",
+     "+15%",
+     "+14% (+11% organic)",
+     "+7–9% FXN (+5–7% organic)",
+     "+12–13% FXN"
+    ],
+    [
+     "Take rate (revenue ÷ GMV) `[Derived]`",
+     "14.03%",
+     "13.96%",
+     "13.92%",
+     "13.99%",
+     "13.84%",
+     "≈13.5%",
+     "≈13.8%"
+    ],
+    [
+     "Advertising revenue",
+     "n/d",
+     "n/d",
+     "n/d",
+     "0.596",
+     "0.607 (first-party 0.575, +16%)",
+     "n/d",
+     "n/d"
+    ],
+    [
+     "Non-GAAP operating income",
+     "0.760",
+     "n/d",
+     "0.907 `[Derived]`",
+     "0.893 `[Derived]`",
+     "0.843",
+     "0.82–0.85",
+     "3.46–3.49"
+    ],
+    [
+     "Non-GAAP operating margin",
+     "27.0%",
+     "n/d",
+     "29.4%",
+     "28.5%",
+     "26.3%",
+     "25.7–26.2%",
+     "≈27.5% `[Derived]`"
+    ],
+    [
+     "Non-GAAP EPS ($)",
+     "1.35",
+     "1.43 `[Derived]`",
+     "1.66",
+     "1.60",
+     "1.51",
+     "1.48–1.53",
+     "6.25–6.30"
+    ],
+    [
+     "Free cash flow",
+     "0.803",
+     "n/d",
+     "0.898 `[Derived]`",
+     "0.326",
+     "0.749",
+     "n/g",
+     "n/g"
+    ]
+   ],
+   "note": "Sources: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm), [Q2 2026 release](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000174/exhibit991erebayq22026.htm) and the Q3 call. Q1 and Q2 operating income are backed out of the nine-month total ($2.643B) and the Q2 margin of 28.5%; Q4 2025 EPS is the FY2025 recast EPS of about $5.52 (from the 13.6% consensus growth) less nine months of $4.09; Q1 free cash flow is nine months ($1.973B) less Q2 and Q3. Q3 active buyers were 147M (136M excluding Depop and Tise, +1%). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "U.S. GMV ($B)",
+     "9.87",
+     "10.72",
+     "11.50",
+     "11.69",
+     "**12.55**"
+    ],
+    [
+     "U.S. growth, as reported",
+     "+13%",
+     "+19%",
+     "+27%",
+     "+24%",
+     "+27% (+22% organic)"
+    ],
+    [
+     "International GMV ($B)",
+     "10.23",
+     "10.52",
+     "10.69",
+     "10.71",
+     "10.62"
+    ],
+    [
+     "International growth, as reported",
+     "+7%",
+     "+2%",
+     "+10%",
+     "+6%",
+     "+4%"
+    ],
+    [
+     "U.S. share of GMV `[Derived]`",
+     "49.1%",
+     "50.5%",
+     "51.8%",
+     "52.2%",
+     "**54.2%**"
+    ],
+    [
+     "Take rate `[Derived]`",
+     "14.03%",
+     "13.96%",
+     "13.92%",
+     "13.99%",
+     "13.84%"
+    ]
+   ],
+   "note": "Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm) (quarterly U.S. and international GMV table); take rate is revenue ÷ GMV. Built with Claude."
+  },
+  "unit_economics": {
+   "columns": [
+    "Scenario on the FY2026 guide",
+    "GMV ($B)",
+    "Take rate",
+    "Revenue ($B)",
+    "Operating income ($B)",
+    "Operating margin",
+    "EPS",
+    "vs guide"
+   ],
+   "rows": [
+    [
+     "**As guided**",
+     "91.7",
+     "13.79%",
+     "12.64",
+     "3.48",
+     "27.5%",
+     "$6.29",
+     "—"
+    ],
+    [
+     "Take rate 30 bp lower, same GMV and costs",
+     "91.7",
+     "13.49%",
+     "12.37",
+     "3.20",
+     "25.9%",
+     "$5.78",
+     "-8%"
+    ],
+    [
+     "Marketing 1 point of revenue higher",
+     "91.7",
+     "13.79%",
+     "12.64",
+     "3.35",
+     "26.5%",
+     "$6.06",
+     "-4%"
+    ],
+    [
+     "Restructuring savings of $200M kept",
+     "91.7",
+     "13.79%",
+     "12.64",
+     "3.67",
+     "29.1%",
+     "$6.65",
+     "+6%"
+    ],
+    [
+     "GMV 10% lower at the same take rate",
+     "82.5",
+     "13.79%",
+     "11.38",
+     "2.72",
+     "23.9%",
+     "$4.91",
+     "-22%"
+    ],
+    [
+     "GMV 10% lower and take rate 30 bp lower",
+     "82.5",
+     "13.49%",
+     "11.13",
+     "2.47",
+     "22.2%",
+     "$4.45",
+     "-29%"
+    ]
+   ],
+   "note": "Illustration `[Estimate]`. Starts from the guide midpoints (GMV $91.7B, revenue $12.645B, non-GAAP operating income $3.475B), other income of −$20M, a 17.5% tax rate and 453.5M diluted shares. Lost revenue from lower volume falls through at 60% (my estimate; non-GAAP gross margin is 73%); take-rate loss falls through at 100%; the $200M of savings is my estimate, not a company figure. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "What is in it",
+    "~Q3 2026 size",
+    "Growth",
+    "The threat",
+    "Exposure"
+   ],
+   "rows": [
+    [
+     "**1. Advertising and the mature U.S. core**",
+     "Promoted Listings, first-party ads, U.S. fees outside the focus categories",
+     "Ads revenue $607M (19% of revenue); first-party $575M",
+     "+16% ads",
+     "Ad density limits; agents routing discovery away from eBay",
+     "Low to medium: highest margin per dollar `[Estimate]`"
+    ],
+    [
+     "**2. Focus Categories**",
+     "Collectibles and trading cards, Motors, luxury and refurbished",
+     "With C2C and recommerce, 72% of GMV excluding Depop; focus categories alone +24%",
+     "+24%",
+     "Card cycle and comparisons; Whatnot and Fanatics in cards",
+     "High: this is where the stock is decided"
+    ],
+    [
+     "**3. International core**",
+     "UK, Germany, Australia, France, Italy and the rest",
+     "GMV $10.62B; 43% of revenue (48% a year ago)",
+     "+4% organic",
+     "EU de minimis and parcel fees, Vinted, FX",
+     "Medium to high"
+    ],
+    [
+     "**4. Depop, Live and C2C investment**",
+     "Depop, eBay Live, C2C relaunch in France and Italy",
+     "Depop: four points of Q4 GMV growth; Live: multibillion-dollar run rate",
+     "Triple digits (Live, Depop U.S.)",
+     "Lower take rate, subsidised shipping, marketing spend",
+     "High on margin, low on size"
+    ]
+   ],
+   "note": "eBay reports one segment and no profit by business, so the rings are ordered by exposure to the debate and carry no profit shares. Sources: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm) and the Q3 call. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Deal",
+    "~When and what",
+    "Verdict",
+    "Why"
+   ],
+   "rows": [
+    [
+     "**Depop**",
+     "Jul 30, 2026, $1.4B cash from Etsy",
+     "Too early",
+     "Q3 U.S. GMV more than doubled; $1.39B of the price is goodwill and intangibles; accretion promised for 2028"
+    ],
+    [
+     "**TCGplayer**",
+     "2022, about $295M [link pending]",
+     "Good",
+     "Passed $1B trailing-twelve-month GMV in Q3 2026"
+    ],
+    [
+     "**Goldin**",
+     "2024 [link pending]",
+     "Good so far",
+     "Record GMV quarter in Q3 2026; terms not recalled"
+    ],
+    [
+     "**Classifieds sale to Adevinta**",
+     "2021, $2.5B cash and a stake [link pending]",
+     "Good",
+     "The retained stake (Aurelia, 8.3%) is carried at $473M after $194M of distributions in Q1 2026"
+    ],
+    [
+     "**StubHub and eBay Korea sales**",
+     "2020 at $4.05B and 2021 at about $3B [link pending]",
+     "Good",
+     "Sold non-core assets at full prices and funded buybacks"
+    ],
+    [
+     "**GameStop proposal**",
+     "May 3, 2026, $125 a share, about $56B, half stock",
+     "Rejected",
+     "Board: neither credible nor attractive; 9.8% stake kept"
+    ]
+   ],
+   "note": "Deal terms are from the public record and the prior page; items marked [link pending] were not re-read in this refresh. Depop accounting from the Q3 2026 10-Q (Note 3). Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "Operating cash flow",
+    "SBC",
+    "Capex",
+    "Buybacks",
+    "Dividends",
+    "Acquisitions",
+    "Diluted shares (B)",
+    "GAAP net income"
+   ],
+   "rows": [
+    [
+     "FY2022",
+     "9.795",
+     "2.254",
+     "0.494",
+     "0.449",
+     "3.143",
+     "0.489",
+     "0.208",
+     "0.558",
+     "−1.269 (equity-stake losses)"
+    ],
+    [
+     "FY2023",
+     "10.112",
+     "2.426",
+     "0.575",
+     "0.456",
+     "1.401",
+     "0.528",
+     "0.038",
+     "0.533",
+     "2.767"
+    ],
+    [
+     "FY2024",
+     "10.283",
+     "2.414",
+     "0.588",
+     "0.458",
+     "3.149",
+     "0.533",
+     "0.013",
+     "0.501",
+     "1.975"
+    ],
+    [
+     "FY2025",
+     "11.100",
+     "1.959",
+     "0.607",
+     "0.525",
+     "2.500",
+     "0.531",
+     "0.208",
+     "0.468",
+     "2.031"
+    ],
+    [
+     "9M FY2026",
+     "9.429",
+     "2.394",
+     "≈0.511",
+     "≈0.421",
+     "1.473",
+     "0.415",
+     "≈1.32 (Depop)",
+     "0.455",
+     "1.559"
+    ],
+    {
+     "cells": [
+      "**Cumulative FY2022–FY2025**",
+      "—",
+      "9.053",
+      "2.264",
+      "1.888",
+      "10.193",
+      "2.081",
+      "0.467",
+      "−16.1% shares",
+      "6.504"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: SEC XBRL company-facts (`raw/EBAY/xbrl/annual.json`) for FY2022 to FY2025; nine months from the Q3 release and 10-Q. Capex for 2026 is operating cash flow less free cash flow `[Derived]`. Buybacks plus dividends over FY2022–FY2025 are 171% of free cash flow ($12.3B against $7.2B). Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "What it pays for",
+    "Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Annual and long-term incentive metrics**",
+     "Not read: the 2026 proxy CD&A was not retrieved",
+     "n/d",
+     "Gap logged in the source log"
+    ],
+    [
+     "**Return on invested capital**",
+     "Not confirmed as a metric",
+     "n/d",
+     "My derived ROIC is about 34% on the Sep 30, 2026 balance sheet"
+    ],
+    [
+     "**Stock compensation**",
+     "$173M in Q3, $511M in nine months; 5.5% of revenue",
+     "Retention and alignment",
+     "Excluded from non-GAAP EPS; deducted in my owner earnings"
+    ],
+    [
+     "**Capital return**",
+     "About $2B of buybacks planned for 2026; 90% to 100% of normalized free cash flow returned `[trade-press summary of the call]`",
+     "Shareholder return by pace",
+     "$1.47B repurchased in nine months, $689M in Q3 at about $106"
+    ],
+    [
+     "**Restructuring and executive bonuses**",
+     "Non-GAAP adjustment line: $102M in nine months 2026",
+     "Cost of the 2026 cuts",
+     "$130M to $150M more expected in Q4"
+    ]
+   ],
+   "note": "Sources: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm); Q3 2026 10-Q; [DEF 14A](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065088&type=DEF+14A) not read for this refresh. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "What happened"
+   ],
+   "rows": [
+    [
+     "Q3 FX-neutral GMV growth of 10% to 12%",
+     "Q2 call, Aug 5, 2026 (prior page)",
+     "Delivered nearly 16%; the quarter was pre-announced as above guidance on Oct 20"
+    ],
+    [
+     "FY2026 FX-neutral GMV growth of 11.5% to 12.5%",
+     "Q2 release, Aug 5, 2026",
+     "Now about 14% (GMV $91.5B to $91.9B)"
+    ],
+    [
+     "Depop operating-income accretion by 2028",
+     "Alford, Q2 call, Aug 2026",
+     "Not yet measurable; Depop profit is not disclosed; U.S. GMV more than doubled in Q3"
+    ],
+    [
+     "About $2B of repurchases in 2026",
+     "Q3 call, Oct 28, 2026",
+     "$1.47B in nine months; on pace"
+    ]
+   ],
+   "note": "Guidance grade: **Consistent beater**. The deciding number is Q3 GMV at nearly 16% against a 10% to 12% guide, with EPS above the high end of guidance. eBay publishes no shareholder letter, so the ledger covers the last four months of calls only; earlier promises are not re-read here. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M FY2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Earnings ($B)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue",
+      "10.420",
+      "9.795",
+      "10.112",
+      "10.283",
+      "11.100",
+      "9.429"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP operating income",
+      "2.923",
+      "2.350",
+      "1.941",
+      "2.318",
+      "2.277",
+      "1.903"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP operating margin",
+      "28.1%",
+      "24.0%",
+      "19.2%",
+      "22.5%",
+      "20.5%",
+      "20.2%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP diluted EPS",
+      "$20.54 (Classifieds gain)",
+      "−$2.27",
+      "$5.19",
+      "$3.94",
+      "$4.34",
+      "$3.43"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Non-GAAP diluted EPS",
+      "n/d",
+      "$4.21",
+      "$4.24",
+      "$4.91 (as first reported)",
+      "≈$5.52 recast `[Derived]`",
+      "$4.77"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Cash, quality and dilution ($B)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Operating cash flow",
+      "2.657",
+      "2.254",
+      "2.426",
+      "2.414",
+      "1.959",
+      "2.394"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Capex",
+      "0.444",
+      "0.449",
+      "0.456",
+      "0.458",
+      "0.525",
+      "≈0.421"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Free cash flow",
+      "2.213",
+      "1.805",
+      "1.970",
+      "1.956",
+      "1.434",
+      "1.973"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "FCF margin",
+      "21.2%",
+      "18.4%",
+      "19.5%",
+      "19.0%",
+      "12.9%",
+      "20.9%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Stock compensation",
+      "0.477",
+      "0.494",
+      "0.575",
+      "0.588",
+      "0.607",
+      "≈0.511"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "SBC % of revenue",
+      "4.6%",
+      "5.0%",
+      "5.7%",
+      "5.7%",
+      "5.5%",
+      "5.4%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Owner earnings (FCF less SBC) `[Derived]`",
+      "1.736",
+      "1.311",
+      "1.395",
+      "1.368",
+      "0.827",
+      "1.462"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "SBC ÷ free cash flow",
+      "22%",
+      "27%",
+      "29%",
+      "30%",
+      "42%",
+      "26%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Diluted shares (B)",
+      "0.663",
+      "0.558",
+      "0.533",
+      "0.501",
+      "0.468",
+      "0.455"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net share change",
+      "n/d",
+      "−15.8%",
+      "−4.5%",
+      "−6.0%",
+      "−6.6%",
+      "−2.8%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Buybacks ÷ SBC",
+      "14.8×",
+      "6.4×",
+      "2.4×",
+      "5.4×",
+      "4.1×",
+      "2.9×"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Returns and survivability**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Invested capital `[Derived]`",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "$8.3B at Sep 30, 2026"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ROIC (non-GAAP NOPAT ÷ invested capital)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "≈34% trailing twelve months"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "3-year ROIIC",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m: capital base shrank"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Reinvestment rate ((capex + acquisitions) ÷ NOPAT)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "≈28%",
+      "≈80% (Depop)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net debt ÷ EBITDA / interest coverage",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "≈0.9× / ≈13×"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Nearest maturity",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "$1.6B current debt at Sep 30, 2026"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Sources: SEC XBRL company-facts for FY2021 to FY2025 (operating income, EPS, cash flow, SBC, buybacks, shares); Q3 2026 release and 10-Q for nine months and the balance sheet. Invested capital is equity ($4.41B) plus debt ($6.73B) plus operating leases (about $0.43B at year-end 2025) less cash and non-equity investments ($3.3B), `[Derived]`; trailing non-GAAP operating income of about $3.42B (nine months plus Q4 2025 backed out of the Q4 guide) taxed at 17.5%. XBRL lacks the cash and investment series for 2023 to 2025, so earlier ROIC is n/d; ROIIC is not meaningful because buybacks outran free cash flow and shrank the equity base. Interest coverage uses about $0.25B of trailing interest. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "Evidence",
+    "Management's intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Secular shift to resale: 47% of surveyed consumers buy secondhand monthly, up from 35% (eBay's own survey)",
+     "5+ years",
+     "Recommerce grew more than 20% in Q3",
+     "\"Tremendous runway\"",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "Focus Categories +24% against about +5% for the rest of the marketplace",
+     "3–5 years; cards slowing",
+     "Collectibles the largest contributor; Motors and luxury fashion double-digit",
+     "Authenticity Guarantee widened (coins, lower-priced cards, EU luxury)",
+     "Proven, but cards are lapping"
+    ],
+    [
+     "Price and mix",
+     "Negative: take rate −20 bp in Q3, about −50 bp implied for Q4",
+     "Until Depop and UK shipping are lapped",
+     "Live, C2C and lower-priced electronics earn less per dollar",
+     "\"Some of which are temporary\"",
+     "Headwind"
+    ],
+    [
+     "Attach and new products",
+     "Ads at about 2.7% of GMV; first-party +16%; managed shipping, vault, Pay by Bank",
+     "3+ years",
+     "Promoted Listings on 1.3B of 2.7B listings; Pay by Bank to Germany and France",
+     "AI placement engine, video ads",
+     "Scaling"
+    ],
+    [
+     "New geographies and formats",
+     "eBay Live at a multibillion-dollar run rate, triple-digit growth; C2C relaunch in France and Italy",
+     "3+ years",
+     "Live in seven markets; international +4%",
+     "Self-serve onboarding, multi-streaming",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "Depop: four points of Q4 GMV growth",
+     "2028 accretion promised",
+     "U.S. GMV more than doubled pro forma",
+     "Manage eBay and Depop as a portfolio",
+     "Option"
+    ],
+    [
+     "Margin",
+     "Q3 26.3%, Q4 guide 25.7–26.2%",
+     "Through Q1 2027",
+     "9% headcount cut, $130–150M charge, no savings figure",
+     "Fund investment and protect margin",
+     "Option"
+    ],
+    [
+     "Share count",
+     "Net −2.6% a year in the Base",
+     "Ongoing",
+     "Diluted shares 453M in Q3 against 467M a year earlier",
+     "About $2B of buybacks in 2026",
+     "Proven"
+    ]
+   ],
+   "note": "Sources: Q3 call and release; consensus from [StockAnalysis](https://stockanalysis.com/stocks/ebay/forecast/). Adjacency test: Depop shares customers (secondhand fashion) and shipping scale with eBay's C2C core; Live shares sellers and authentication. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Network economies** in liquidity for one-off, used and collectible inventory, plus **counter-positioning** against first-party retail, backed by authentication",
+     "Authenticity Guarantee has inspected more than 20M items; Iannone: Authenticity Guarantee surpassed 20 million cumulative items in July"
+    ],
+    [
+     "Trend",
+     "**Stable.** Last page: widening",
+     "Focus categories +24%, but the take rate is down 20 bp and the Q4 guide implies about 50 bp; Vinted entering the U.S. and Whatnot growing in live"
+    ],
+    [
+     "Value-chain capture",
+     "eBay takes about 13.8% of GMV; sellers keep the rest and shipping subsidies come out of eBay's revenue",
+     "Depop's shipping investments are booked as contra revenue (Alford)"
+    ],
+    [
+     "Customer",
+     "16M enthusiast buyers supply more than 70% of GMV at about $3,700 a year each; U.S. active buyers +6% organic, global +1%",
+     "Q3 call; retention not disclosed"
+    ]
+   ],
+   "note": "Sources: Q3 call and release; [Fortune, Aug 6](../../../raw/EBAY/appearances/2026-08-06_Fortune_Iannone-AI-agents.txt). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "Read"
+   ],
+   "rows": [
+    [
+     "**Whatnot**",
+     "$8B of live GMV in 2025, roughly doubling (prior page)",
+     "Sharpest threat in cards and collectibles; eBay Live is now \"multibillion-dollar\" but still undisclosed in dollars"
+    ],
+    [
+     "**Vinted**",
+     "Zero-fee C2C fashion in Europe, now entering the U.S.",
+     "Wells Fargo cut eBay to Underweight in August on the cost of defending Depop"
+    ],
+    [
+     "**Amazon**",
+     "Dominant in new retail",
+     "Mismatched to used and one-off inventory; competes at the commodity edge"
+    ],
+    [
+     "**Fanatics and Topps**",
+     "Licensed cards, vertically integrated",
+     "Volume migration risk in eBay's highest-margin vertical"
+    ],
+    [
+     "**StockX, GOAT, TikTok Shop**",
+     "Authenticated sneakers; social commerce",
+     "Narrow or low-trust; a threat only if authentication follows"
+    ]
+   ],
+   "note": "Share data is from the prior page's research and press reports, not re-read in this refresh. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Priced in?",
+    "Trigger"
+   ],
+   "rows": [
+    [
+     "⚠️ **Take rate keeps falling faster than ads and services can offset**: −20 bp in Q3, about −50 bp implied for Q4",
+     "High",
+     "Partly",
+     "Q4 operating margin below 25.7% or FY2027 guide with profit growth below 6% (test 2)"
+    ],
+    [
+     "⚠️ **Collectibles cycle**: trading cards are the largest growth contributor and management expects them to moderate in 2027",
+     "High",
+     "No",
+     "Organic GMV below 8% in Q4 or 6% in Q1 2027 (test 1)"
+    ],
+    [
+     "⚠️ **International and cross-border**: organic +4% and slowing; EU €150 de minimis exemption ended Jul 1 with a handling fee from November `[MATERIALIZED]`",
+     "Medium to high",
+     "Partly",
+     "International organic below 3% (test 3)"
+    ],
+    [
+     "⚠️ **Agentic commerce disintermediation**: eBay banned third-party AI shopping agents (Fortune, Aug 6) and bets discovery stays on its own surfaces",
+     "High",
+     "No",
+     "Focus categories grow while total GMV stalls"
+    ],
+    [
+     "⚠️ **Depop and Vinted**: $1.4B of mostly goodwill; Vinted entering the U.S.",
+     "Medium",
+     "Partly",
+     "Depop marketing spend rises without GMV outrunning it; accretion slips past 2028"
+    ],
+    [
+     "⚠️ **GameStop**: 9.8% holder with no stated plan since July",
+     "Medium",
+     "Partly",
+     "13D/A showing a sale (supply) or a withdrawal; none filed through Nov 27"
+    ],
+    [
+     "**Insider selling**: six officers sold about $31M in August to November, none bought",
+     "Low",
+     "n/a",
+     "Continued selling after a fall; a CEO or CFO purchase would be a positive signal"
+    ],
+    [
+     "**Restructuring execution**: 9% cut, $130–150M charge, finished by end of Q1 2027",
+     "Low to medium",
+     "Partly",
+     "Marketplace execution problems or a second round"
+    ]
+   ],
+   "note": "Sources: Q3 call and 8-K of Oct 22; FY2025 10-K risks carried from the prior page (not re-read; Q3 10-Q Item 1A not retrieved, so `[NEW in Q3 10-Q]` tags are not assigned). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Oct 20",
+     "[8-K](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000205/ebay-20261020.htm): 9% workforce cut and Q3 above guide",
+     "Stock to $121.19"
+    ],
+    [
+     "✅ Oct 28",
+     "[Q3 2026 results](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm)",
+     "Beat; Q4 guide shows take-rate and margin pressure"
+    ],
+    [
+     "📅 Dec 4 and Dec 18",
+     "Q4 dividend of $0.31, record and payable dates",
+     "Dividend $1.24 a year, 1.1% yield"
+    ],
+    [
+     "📅 **By Dec 31**",
+     "GameStop 13D/A or withdrawal",
+     "Option or overhang"
+    ],
+    [
+     "📅 **≈Feb 2027 (est.)**",
+     "Q4 2026 results and the first FY2027 guide",
+     "Tests 1, 2 and 3: organic GMV ≥8%, margin ≥25.7%, international ≥3%"
+    ],
+    [
+     "📅 End of Q1 2027",
+     "Restructuring substantially complete",
+     "Whether savings show in the margin"
+    ],
+    [
+     "📅 **≈late Apr 2027 (est.)**",
+     "Q1 2027 results",
+     "Second read on all three tests"
+    ],
+    [
+     "📅 2028",
+     "Depop operating-income accretion",
+     "Commitment on the record"
+    ]
+   ],
+   "note": "Dates marked est. are inferred from last year's calendar; eBay's investor-relations events page was not retrievable. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "32 polled, consensus Hold (8 Strong Buy, 4 Buy, 18 Hold, 2 Strong Sell), mean target $127.11 (+12.2%), low $71, high $153 `[Analyst consensus]`; after the print JPMorgan $107→$125 Hold, Truist $115→$133 Hold, Susquehanna $110→$125 Hold, Argus $133→$138 Buy, BMO $150 Buy"
+    ],
+    [
+     "Consensus estimates",
+     "FY2026 revenue $12.65B and EPS $6.27; FY2027 revenue $13.57B (+7.2%) and EPS $6.88 (+9.8%) `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "13.58M shares, 3.09% of shares outstanding (3.45% of float), 3.3 days to cover, down from 15.78M in August"
+    ],
+    [
+     "Insiders",
+     "Six officers sold about $31M from August to November (Iannone four times, Sweetnam, Rawashdeh, Loeger, Boone, Spencer); no purchases; directors received small grants Nov 1"
+    ],
+    [
+     "Valuation",
+     "Market cap $49.75B; enterprise value $54.99B; 18.0× the FY2026 EPS guide (StockAnalysis forward P/E 17.1); trailing FCF $2.41B; buyback yield 3.8%; dividend $1.24, 1.09%"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Sources: [StockAnalysis statistics](https://stockanalysis.com/stocks/ebay/statistics/) and [forecast](https://stockanalysis.com/stocks/ebay/forecast/); [Form 4 sweep](../../../raw/EBAY/filings/2026-Q3_Form4-sweep_EXTRACT.txt). Built with Claude."
+  }
+ },
+ "charts": {
+  "year": {
+   "type": "line",
+   "file": "series/since_bid.json",
+   "baseline": 100,
+   "yTicks": [
+    80,
+    100,
+    120,
+    140,
+    160,
+    180
+   ],
+   "tableEvery": 8,
+   "aria": "Total return index from November 28, 2025 = 100 for eBay, Etsy and the S&P 500",
+   "note": "Total return including dividends, weekly, November 28, 2025 = 100. eBay peaked at about 149 in the week of November 6 and ended at 138; the GameStop proposal was May 3 and the Q3 print October 28. Source: Yahoo Finance adjusted closes via prices.py. Built with Claude."
+  },
+  "gmv_mix": {
+   "type": "bar100",
+   "keys": [
+    "U.S.",
+    "International"
+   ],
+   "unit": "$M",
+   "valueLabel": "GMV",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "Q3 2025",
+     "values": [
+      9870,
+      10233
+     ]
+    },
+    {
+     "label": "Q4 2025",
+     "values": [
+      10721,
+      10516
+     ]
+    },
+    {
+     "label": "Q1 2026",
+     "values": [
+      11503,
+      10694
+     ]
+    },
+    {
+     "label": "Q2 2026",
+     "values": [
+      11688,
+      10710
+     ]
+    },
+    {
+     "label": "Q3 2026",
+     "values": [
+      12545,
+      10621
+     ]
+    }
+   ],
+   "aria": "Share of GMV from the U.S. and international, Q3 2025 to Q3 2026",
+   "note": "Share of GMV, not profit: eBay reports no profit by region. Q3 2026 U.S. includes Depop. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm). Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; the margin moves linearly from the FY2026 guide to the FY2031 input. Owner EPS deducts stock compensation at 5.3% of revenue by FY2031. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value plus the 1.1% dividend yield. Probabilities apply to Bull, Base and Bear; the Bear carries 20% because the price already assumes earnings growth, collectibles are cyclical and the take rate is falling. Built with Claude."
+ },
+ "return_math": {
+  "compounding": "Base owner EPS grows [[Base.cagr]] a year, from [[owner_eps0]] to [[Base.owner_eps]], helped by about 2.6% a year of net share shrinkage, and the multiple moves from [[owner_pe]] to 17×, so the Base return is [[Base.return]]. The multiple takes more than it gives: the business compounds at about [[compounding]] a year at a flat multiple, and the re-rating moves it by [[rerating]].",
+  "epv": "About $40 a share: a through-cycle non-GAAP operating margin of 23% (the Bear level) on $12.6B of revenue is $2.9B; less $20M of other items, 18% tax and the after-tax cost of stock compensation is about $1.8B of owner earnings, which at a 10% rate is $18B, or about $40 a share on 453.5M shares. That floor keeps the revenue and gives up four points of margin. The Bear ([[Bear.value]]) sits above it because it uses 12× and grows no worse than flat.",
+  "base_rate": "Revenue of $12.6B puts eBay in the $12B to $25B bucket, where 36.1% of companies grew real sales at least 5% a year over five years and 15.0% at least 10% ([`compounding.md`](../../frameworks/compounding.md)). The Base's 6.2% nominal growth (about 3.7% real) sits under the first rung. The Bull's 9% nominal (about 6.5% real) needs a result about one company in three has managed, and eBay has done 14% in 2026 only with an acquisition and a card boom.",
+  "year_ten": "In the Base the business is still growing about 5% at year ten from eBay Live, ads and C2C, with the multiple closer to a mature marketplace's than a growth company's. In the Bull it grows near 9% to FY2031 on Depop, Live and ads, and the 19× multiple does some of the work. In neither does the terminal multiple carry more than the earnings.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/exhibit991erebayq32026.htm"
+  },
+  {
+   "label": "Form 8-K, Oct 22, 2026: restructuring and Q3 pre-announcement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000205/ebay-20261020.htm"
+  },
+  {
+   "label": "Q3 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000212/ebay-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call transcript (Benzinga)",
+   "url": "https://www.benzinga.com/news/26/10/62680567/ebay-q3-2026-earnings-call-transcript"
+  },
+  {
+   "label": "Q3 2026 call summary with Q&A themes (Value Added Resource)",
+   "url": "https://valueaddedresource.net/ebay-q3-2026-earnings"
+  },
+  {
+   "label": "Q2 2026 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000174/exhibit991erebayq22026.htm"
+  },
+  {
+   "label": "Iannone on banning AI shopping agents (Fortune, Aug 6, 2026)",
+   "url": "https://fortune.com/2026/08/06/ebay-ceo-jamie-iannone-ai-tools-ai-buyers-shopping-agents-earnings/"
+  },
+  {
+   "label": "GameStop SCHEDULE 13D/A, Jul 17, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312526307988/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "label": "FY2025 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, CIK 1065088",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065088.json"
+  },
+  {
+   "label": "Form 4 filings, Aug 4 to Nov 25, 2026 (EDGAR)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065088&type=4"
+  },
+  {
+   "label": "StockAnalysis: statistics (price, short interest, EV)",
+   "url": "https://stockanalysis.com/stocks/ebay/statistics/"
+  },
+  {
+   "label": "StockAnalysis: forecast (consensus, targets, rating changes)",
+   "url": "https://stockanalysis.com/stocks/ebay/forecast/"
+  },
+  {
+   "label": "Yahoo Finance: EBAY price history",
+   "url": "https://finance.yahoo.com/quote/EBAY/history/"
+  }
+ ],
+ "vars": {
+  "owner_pe": "22.6×",
+  "owner_eps0": "$5.02"
+ }
+}

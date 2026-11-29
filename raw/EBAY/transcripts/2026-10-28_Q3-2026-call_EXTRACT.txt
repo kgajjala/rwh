@@ -1,0 +1,25 @@
+EXTRACT: verbatim passages from the eBay Q3 2026 earnings call (Oct 28, 2026), read in the browser from the Benzinga transcript (prepared remarks only; the page carries no Q&A)
+https://www.benzinga.com/news/26/10/62680567/ebay-q3-2026-earnings-call-transcript
+Note: the Benzinga page mislabels the CFO as "Steve Priest"; the CFO is Peggy Alford (in seat since May 2025).
+
+Jamie Iannone (CEO): "Our key strategic priorities, including focus categories, consumer-to-consumer or C2C, and recommerce, grew GMV by approximately 20% in aggregate and now represent 72% of our total GMV excluding Depop."
+Iannone: "Focus category GMV grew 24% in Q3, led by collectibles, eBay Motors, fashion, and refurbished goods."
+Iannone: "eBay Live delivered another record quarter and is generating GMV at a multibillion-dollar annualized run rate. GMV growth remained well into the triple digits year over year, similar to recent quarters..."
+Iannone on Depop: "Depop's GMV growth outperformed our expectations in Q3, including US GMV, monthly active users, and sold items more than doubling year over year on a pro forma basis."
+Iannone: "Overall, we are managing eBay and Depop as a portfolio, preserving each brand's distinct experience and allocating investment toward opportunities that generate the strongest long-term returns for the combined company."
+Alford (CFO): "GMV grew nearly 16% to $23.2 billion on a total FXN basis and increased 13% on an organic FXN basis as Depop added nearly 3 points of growth."
+Alford: "Our overall take rate declined by 20 basis points year over year, reflecting faster growth in eBay Live and C2C, ongoing category and ASP mix shifts, and the inclusion of Depop."
+Alford: "Collectibles GMV growth remains strong in the U.S. but decelerated moderately as we lapped last year's robust growth."
+Alford: "Our 16 million enthusiast buyers ... contribute over 70% of the GMV on our marketplace. ... Global spend per enthusiast buyer ... increasing to approximately $3,700 on a trailing 12-month basis."
+Alford: "U.S. active buyer growth remains strong at 6% year over year organically, or 13% on a pro forma basis including Depop."
+Alford: "International GMV grew nearly 4% year over year in Q3 on an organic FXN basis."
+Alford: "Sales and marketing expense increased in the third quarter, driven by targeted investments in our strategic priorities, including Depop."
+Alford: "We repurchased approximately $690 million of eBay shares in Q3 at an average price of roughly $106 ... ended the period with cash and fixed income investments of $3.3 billion and gross debt of $6.7 billion."
+Alford on Q4: "We expect GMV growth to outpace revenue growth in Q4 due to a few factors, some of which are temporary. First, Depop is operating at a lower take rate than our core marketplace ... Second, the transition of UK managed shipping from a gross to net revenue model ... Third, ongoing business, ASP, and category mix shifts continue to apply pressure to our take rate."
+Alford: "consolidated non-GAAP operating income growth to be between 6% and 10% year over year in Q4, which implies non-GAAP operating margin between 25.7% and 26.2%."
+Alford on the layoffs: "last week we announced a difficult decision to reduce our workforce by approximately 9% to better align our talent and resources, streamline our operations, and help create the capacity required to invest in our highest growth initiatives."
+Alford: "we continue to target roughly $2 billion of stock repurchases for the full year"
+Alford on 2027: "we are planning our business around healthy consolidated year-over-year growth across GMV, revenue, non-GAAP operating income, and non-GAAP earnings per share."
+Q4 guide per Alford: organic GMV growth about 8-10%, Depop attributing 4 points to total FXN GMV growth; organic revenue growth 5-7%.
+Q&A (from Value Added Resource summary, not verbatim): BMO (Pitz) on organic buyer acquisition; Morgan Stanley (Feather) on Depop marketing; Wells Fargo (Gawrelski) on Vinted in the US, Iannone: US C2C fashion is "a large and underpenetrated market", "not a winner-take-all". Trading card growth expected to moderate in 2027; plan to return 90-100% of normalized FCF.
+https://valueaddedresource.net/ebay-q3-2026-earnings

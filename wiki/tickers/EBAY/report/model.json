@@ -1,0 +1,59 @@
+{
+ "spot": 113.33,
+ "dps": 1.24,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Non-GAAP EPS",
+ "segment_names": {"EBAY": "eBay consolidated (marketplace, Live, Depop)"},
+ "actual": {
+  "year": 2025,
+  "segments": {"EBAY": {"rev": 11.1, "op": 3.11}},
+  "corp": 0.0,
+  "ni": 2.58,
+  "shares": 0.468,
+  "eps": 5.52
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.4535,
+  "corp_pct": 0.0,
+  "other": -0.02,
+  "tax": 0.175,
+  "segments": {"EBAY": {"rev": 12.645, "margin": 0.2748}},
+  "sbc_pct": 0.055,
+  "eps_excludes_sbc": true,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.30, "pe": 19, "basis": "owner",
+   "corp_pct": 0.0, "tax": 0.18, "sbc_pct": 0.05, "dilution": 0.013, "buyback": 0.043,
+   "segments": {"EBAY": {"g": 0.09, "m": 0.30}},
+   "tier": "Plausible",
+   "story": "Focus Categories, C2C, Live and Depop keep GMV growing at about 10% a year and the take rate holds near 13.5% as advertising reaches 3% of GMV, so revenue grows 9% a year to about $19.5B; the 9% restructuring and marketing efficiency lift the non-GAAP operating margin to 30%; buybacks of about 4.3% of shares a year against 1.3% dilution; 19x owner earnings, about 15x non-GAAP EPS."
+  },
+  "Base": {
+   "role": "base", "prob": 0.50, "pe": 17, "basis": "owner",
+   "corp_pct": 0.0, "tax": 0.18, "sbc_pct": 0.053, "dilution": 0.013, "buyback": 0.039,
+   "segments": {"EBAY": {"g": 0.062, "m": 0.28}},
+   "tier": "Probable",
+   "story": "Trading cards moderate and Depop's drag fades: revenue grows 6.2% a year (7% in FY2027, about 5.5% by FY2031) to about $17.1B, in line with the consensus FY2027 path; the non-GAAP operating margin edges from 27.5% to 28% as restructuring savings offset Depop and shipping investment; eBay keeps buying back about $2B a year, a net share shrink of about 2.6% a year; 17x owner earnings, about 14x non-GAAP EPS."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.20, "pe": 12, "basis": "owner",
+   "corp_pct": 0.0, "tax": 0.18, "sbc_pct": 0.055, "dilution": 0.013, "buyback": 0.028,
+   "segments": {"EBAY": {"g": 0.0, "m": 0.23}},
+   "tier": "Probable",
+   "story": "The collectibles cycle turns, Vinted and Whatnot take the C2C and live share, agents route discovery around eBay and the take rate keeps falling: revenue is flat at about $12.6B and the non-GAAP margin falls to 23% as eBay spends to defend volume; buybacks slow to 2.8% of shares; 12x owner earnings, about 9.5x non-GAAP EPS, the multiple of a no-growth marketplace."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (10%/yr)", "target_return": 0.1, "pe": 17, "path": ["Bear", "Base"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 17, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.045,
+ "optionality": []
+}

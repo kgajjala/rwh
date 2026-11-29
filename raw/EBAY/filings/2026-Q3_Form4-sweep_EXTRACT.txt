@@ -1,0 +1,11 @@
+Form 4 sweep, Aug 4 - Nov 25, 2026. Read from the XML (form4.xml) via the built-in browser on the sec.gov origin, 25 filings.
+Open-market sales (code S), all direct; no open-market purchases (P) by any officer or director:
+- Iannone (CEO): Sep 8-9 ~16.2K sh at $100-105.6; Oct 5-6 ~22.2K sh at $105-107; Nov 5-6 ~18.2K sh at $121.7-126.9; Nov 23-24 ~35.0K sh at $112.8-118.4.
+- Sweetnam (Chief Commercial Officer): Aug 18 1,014 at $101.39 (10b5-1); Nov 20 36,354 at $118.48; Nov 23 35,570 at $117.34.
+- Rawashdeh (CTO): Nov 20 40,710 sh at $115.54-119.70 after exercising 38,288.
+- Loeger (Chief Growth Officer): Nov 10 41,649 sh at ~$123.
+- Boone (Chief People Officer): Nov 11 31,000 sh at $123.37.
+- Spencer (Chief Accounting Officer): Oct 30 2,366 sh at $121.86.
+Code F (tax withholding) on Sep 15 and Nov 15 vestings; code A grants to directors Nov 1 (Chennapragada 185, Traquina 253, Rowe 222 shares).
+Accessions: 0001065088-26-000184 through -000237.
+Total of the sales listed above is roughly $31M (my arithmetic from the share counts and prices; mid-range prices used where a range is given).

@@ -1,0 +1,104 @@
+{
+ "spot": 17.73,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Non-GAAP EPS",
+ "segment_names": {
+  "PLAT": "Figma platform"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.551,
+  "corp_pct": 0.0,
+  "other": 0.07,
+  "tax": 0.145,
+  "segments": {
+   "PLAT": {
+    "rev": 1.498,
+    "margin": 0.107
+   }
+  },
+  "sbc_pct": 0.42,
+  "eps_excludes_sbc": true,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 38,
+   "basis": "owner",
+   "tax": 0.21,
+   "sbc_pct": 0.14,
+   "share_change": 0.005,
+   "segments": {
+    "PLAT": {
+     "g": 0.24,
+     "m": 0.34
+    }
+   },
+   "tier": "Plausible",
+   "story": "Seats keep expanding and AI credits become a second revenue line: revenue compounds 24% to about $4.4B, non-GAAP margin reaches 34% as inference cost per message falls, and stock comp drops to 14% of revenue."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.45,
+   "pe": 38,
+   "basis": "owner",
+   "tax": 0.21,
+   "sbc_pct": 0.18,
+   "share_change": 0.01,
+   "segments": {
+    "PLAT": {
+     "g": 0.19,
+     "m": 0.3
+    }
+   },
+   "tier": "Plausible",
+   "story": "Growth fades from 33% (the Q4 guide) to the low teens, 19% a year to about $3.6B; non-GAAP margin 30%, stock comp 18% of revenue; owner margin 12%."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 38,
+   "basis": "owner",
+   "tax": 0.21,
+   "sbc_pct": 0.25,
+   "share_change": 0.02,
+   "value_override": 11.0,
+   "segments": {
+    "PLAT": {
+     "g": 0.08,
+     "m": 0.15
+    }
+   },
+   "tier": "Probable",
+   "story": "AI-native tools (frontier-lab design products, coding agents) cap seat growth; revenue slows to 8% a year (about $2.2B), inference cost holds margin at 15% and stock comp at 25%, so owner earnings stay negative. Valued at 2.3x sales plus about $1.5B of cash, about $11 a share."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 38,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 38,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "risk_free": 0.0485
+}

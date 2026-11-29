@@ -1,0 +1,9 @@
+[Labelled extract, read 2026-11-29 in the built-in browser from https://www.sec.gov/Archives/edgar/data/1579878/000162828026070272/fig-20260930.htm (10-Q filed 2026-11-04)]
+Shares outstanding 9/30/26: Class A 457.2M + Class B 77.9M = 535.05M (12/31/25: 513.0M). Q3 weighted basic 532.4M; non-GAAP diluted 550.8M.
+Remaining performance obligations $677.5M (substantial majority within 12 months). Deferred revenue $626.6M.
+Revenue by billing address, Q3 2026: United States $182.8M (47%), International $208.6M (53%); 9M: US $508.6M, International $586.3M.
+9M cost of revenue +57% (+$74.9M): +$90.3M technical infrastructure and hosting relating to AI and usage, +$6.6M payment processing, offset by a $27.6M fall in employee-related costs.
+Unrecognized SBC: RSUs $1.4B over 3.4 years (excluding CEO awards); RSAs $45.3M over 2.9 years. 9M tax-withholding net settlement: 7.9M shares withheld.
+Lock-up: extended lock-up agreements (August 2025) expired at the commencement of trading on August 7, 2026.
+Risk factors (new or notable): MD&A says AI inference and model-training spend will negatively impact gross and operating margins; in February 2026 Figma replaced Anthropic's Claude (used for AI features in its government offerings) after the US government designated Anthropic a supply-chain risk.
+Customers: no customer >=10% of revenue. Net Dollar Retention 131% at 9/30/26 and 131% at 9/30/25.

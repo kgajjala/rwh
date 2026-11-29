@@ -1,0 +1,3 @@
+[Labelled extract, read 2026-11-29 from https://www.sec.gov/Archives/edgar/data/1579878/000162828026035087/q126pressrelease.htm (Ex-99.1, 8-K filed 2026-05-14)]
+Q1 2026: revenue $333.4M (+46% y/y; Q4 2025 was +40%, Q3 2025 +38%). GAAP operating loss $(137.4)M; non-GAAP operating income $52.1M (16%). OCF $97.3M; FCF $88.6M (27%, after a $56M annual bonus payment). Non-GAAP net income $56.5M ($0.10 diluted). NDR 139%, highest in over two years. 15,218 customers >$10K ARR (+37%); 1,525 >$100K (+48%); ~690,000 paid customers (+54%). ~60% of >$100K customers used Make weekly. AI credit limits for all seats from March 18, 2026.
+Outlook: Q2 revenue $348-350M; FY2026 revenue $1.422-1.428B (+35%); FY non-GAAP operating income $125-135M (9%).

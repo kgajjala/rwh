@@ -4,6 +4,32 @@
 
 ---
 
+## [2026-11-29] — Material Event: Q1/Q2/Q3 2026 prints; v7 migration (full deep dive)
+
+**Trigger**: three earnings prints since the last entry ([Q1, May 14](https://www.sec.gov/Archives/edgar/data/1579878/000162828026035087/q126pressrelease.htm), [Q2, Aug 5](https://www.sec.gov/Archives/edgar/data/1579878/000162828026053331/q226pressrelease.htm), [Q3, Nov 4](https://www.sec.gov/Archives/edgar/data/1579878/000162828026070133/q326pressrelease.htm)), lock-up expiry (Aug 7), CMO and CPO departures (Aug), agent GA (Oct 6). Page rebuilt as a v7 full deep dive with the window as its first update note.
+**Sources**: raw/FIG/ (Q3 and Q1 call transcripts, Q3 prepared remarks, release and 10-Q extracts, Stratechery and All-In appearance extracts, SOURCES.md gap log); [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1579878/000162828026070272/fig-20260930.htm); [2026 proxy](https://www.sec.gov/Archives/edgar/data/1579878/000162828026026641/fig-20260421.htm).
+
+### Scorecard
+- Q1 2026 revenue ≥$310M and NDR ≥120% — ✅ Pass — $333.4M, NDR 139%
+- Lock-up expiries clear without a further 30%+ drawdown — 🔴 Fail — Aug 7 close $23.29 to a $15.71 low on Nov 20 (−32.5%), driven by the Q2 and Q3 prints
+- No named large-enterprise displacement by Claude Design or Google — 🟡 Pending — none disclosed; NDR 139% to 131%
+
+### Changed
+- Spot $20.66 → $17.73; 52-week range $16.60–$142.92 → $15.71–$40.28 (8th percentile, −56% from high)
+- Valuation basis moved to owner earnings (stock comp charged: $475M in 9M 2026, 43% of revenue); Bull/Base/Bear $55/$28/$7 at 25/45/30 → $50.39/$25.87/$11.00 at 25/45/30; single-segment model, 38× exit on FY2031 owner EPS
+- FY2026 revenue guide $1.37B (inferred) → $1.497–1.499B; non-GAAP operating income guide $158–163M; NDR 139% → 136% → 131%; net new $10K customers 1,357 → 746 → 602; non-GAAP gross margin 89% → 83% (9M)
+- BAIT Triple (B/A/I) → Double (B/I): analytical edge weak once stock comp is charged; Outsider grade unchanged (Reinvestor); Moat Narrow-Widening → switching costs plus collaboration, stable but contested
+- Three new kill criteria (gross margin and FY2027 margin guide; NDR and $100K customer adds; SBC below 38% of revenue), all resolving with the Q4 print in February 2027
+
+### Status
+- **Thesis**: Weakened (price-adjusted: the business strengthened, the owner-earnings view is weaker than the non-GAAP view)
+- **PW EV**: $28.45 → $27.54 · **PW return/yr**: 7% → 9.2% (hurdle 13%) · **R/R**: ≈5:1 → 4.9:1 · **BAIT**: Triple → Double (B/I)
+- **Verbs**: non-holder Watch (entry ≤$14.95) · holder Hold (was Initiate / Hold-Add)
+
+**Next trigger**: Q4 2026 print and FY2027 guide, February 2027 (date not announced).
+
+---
+
 ## [2026-05-10] — Workflow B Weekly Incremental + v2.14 Full Migration
 
 **Trigger**: Weekly incremental (baseline 2026-04-26); full v2.8 → v2.14 schema migration. Q1 2026 earnings not yet reported (confirmed 2026-05-14 post-close). Material events in window: Anthropic Claude Design launch (2026-04-17), FIG –16% in April, short interest +27.5% MoM, BTIG initiation (Hold), insider activity (CEO/CTO sales, Director $36.5M buy), Make kits/attachments product update.

@@ -18,3 +18,8 @@ Gaps (not fabricated):
 - FY2025 10-K Item 1A diff not run in this update; the Q3 10-Q says no material change in risk factors.
 - 10-K Item 7 for FY2021–FY2024 not re-read; the five-year record comes from XBRL.
 - Earlier raw files (Q2 release, Q2 10-Q, 2026 circular, Q2 call notes) are from the 2026-09-23 update.
+
+## 2026-11-29 (quiet-week check, nothing stored)
+- EDGAR submissions JSON (data.sec.gov): no 8-K after Nov 3; Form 4 Nov 13 is Shopify Strategic Holdings reporting Klaviyo, not an insider sale.
+- Price and range: Yahoo quote page, $141.78 Nov 27 close; short interest and consensus: StockAnalysis (no settlement date shown).
+- Gaps: Black Friday remarks read via a 24/7 Wall St. write-up only; BFCM merchant-sales release not yet out.

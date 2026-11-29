@@ -4,6 +4,16 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-11-05 → 2026-11-29
+**Snapshot**: price $141.78 (−7.3% vs $153.03 on Nov 4; Nov 27 half-day close, [Yahoo](https://finance.yahoo.com/quote/SHOP/)) · 52-wk $94.00–$180.88, 21.6% below high · short interest 17.58M shares, 1.46% of float (18.92M prior) · consensus Buy (54 analysts), mean target $177.18 ([StockAnalysis](https://stockanalysis.com/stocks/shop/statistics/)) · PW EV $208 gives about 8.0%/yr at this price (hurdle 13%).
+**Dismissed**: Form 4 (Nov 13) is Shopify's own Klaviyo holding vehicle, not an officer sale; no 8-K since Nov 3 (only the S-3ASR and 10-Q on Nov 3); Black Friday morning snapshot from Finkelstein (agent-driven Shop app sales ≈3.3× a year ago, no dollar figure) repeats the Q3 call's 3.3× order growth and does not test any standing test; a Cathie Wood sale is a fund trim, not insider activity; no scheduled appearance found. The full BFCM merchant-sales release is expected Dec 1.
+
+**Recommendation**: Unchanged — non-holder Watch (entry ≤$113), holder Hold. **Next trigger**: 📅 BFCM merchant-sales release (~Dec 1); Q4 and FY2026 10-K (~mid-February 2027).
+
+---
+
 ## [2026-11-05] — Q3 2026 earnings · migrated v5.0 → v7.0
 
 **Trigger**: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm) and [10-Q](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm), Nov 3; stock −8.7% then +7.3%.

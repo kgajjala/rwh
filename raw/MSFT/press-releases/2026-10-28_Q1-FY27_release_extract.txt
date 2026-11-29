@@ -1,0 +1,7 @@
+EXTRACT (WebFetch summary, not verbatim) of Microsoft FY27 Q1 earnings release, 2026-10-28
+Source: https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast
+Revenue $92,279M (+19%); operating income $45,915M (+21%); GAAP NI $36,629M (+32%); non-GAAP NI $36,422M (+18%); GAAP EPS $4.92; non-GAAP EPS $4.89 (+18%). OpenAI net gain $207M in Q1 FY27 vs net loss $3.1B in Q1 FY26.
+Segments (new): Agents and Infra $76,795M (+25%) OI $40,558M; Devices and Consumer $15,484M (-3%) OI $5,357M.
+Commercial RPO $677B (+73%); Microsoft Cloud $63.9B (+30%); Azure $33,165M (+48%); M365 commercial cloud +17%; Windows OEM and devices -22%.
+OCF $58,000M; PP&E additions $39,367M; repurchases $4,379M; dividends $6,757M; repayments of debt $4,850M. Diluted shares 7,446M.
+Balance sheet 9/30/26: cash $20,281M; ST investments $44,228M; PP&E net $346,844M; LTD $31,090M + current $4,391M; equity $470,509M; total assets $779,403M.

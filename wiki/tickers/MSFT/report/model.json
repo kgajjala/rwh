@@ -1,0 +1,138 @@
+{
+ "spot": 492.85,
+ "dps": 3.92,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "EPS ex-gains",
+ "segment_names": {
+  "AI": "Agents and Infra (Azure, M365 cloud, industry solutions, services)",
+  "DC": "Devices and Consumer (search and ads, XBOX, Windows OEM and devices)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 7.44,
+  "corp_pct": 0.0,
+  "other": -1.0,
+  "tax": 0.195,
+  "segments": {
+   "AI": {
+    "rev": 268.127,
+    "margin": 0.5086
+   },
+   "DC": {
+    "rev": 63.712,
+    "margin": 0.2962
+   }
+  },
+  "sbc_pct": 0.037,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 25,
+   "basis": "eps",
+   "tax": 0.2,
+   "dilution": 0.007,
+   "buyback": 0.012,
+   "segments": {
+    "AI": {
+     "g": 0.17,
+     "m": 0.51
+    },
+    "DC": {
+     "g": 0.02,
+     "m": 0.32
+    }
+   },
+   "tier": "Plausible",
+   "story": "Capacity, not demand, is the limit through FY2028 (RPO $677B, 30% due within 12 months, Azure guided to 49-50%). Agents and Infra compounds about 17% a year to ≈$588B, because Foundry, usage-priced Copilot and GitHub add consumption on top of the seat base, and efficiency gains keep the segment margin at 51% despite the depreciation wave. Devices and Consumer grows 2% at 32%. About 15% a year total, roughly 12% real, which about one company in seventeen at this size has sustained. FY2031 EPS × 25: the higher EPS, not a higher multiple, carries the Bull, because 25 times is already the ceiling of the terminal-growth check."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 25,
+   "basis": "eps",
+   "tax": 0.2,
+   "dilution": 0.007,
+   "buyback": 0.009,
+   "segments": {
+    "AI": {
+     "g": 0.14,
+     "m": 0.48
+    },
+    "DC": {
+     "g": -0.01,
+     "m": 0.3
+    }
+   },
+   "tier": "Probable",
+   "story": "Agents and Infra slows from 25% to the low teens as the backlog converts and the base gets large: ≈$516B by FY2031. Segment margin eases from 50.9% to 48% as depreciation on $115B-$170B a year of capex arrives and Azure mix rises, partly offset by the longer useful life. Devices and Consumer shrinks 1% a year (Windows OEM and XBOX down, search and ads up) at 30%. Company margin holds near 46%, the FY2027 guide. Buybacks only offset stock compensation. FY2031 EPS × 25, about today's forward multiple of 24.6 on FY2027 consensus, and the most the 4.85% terminal-growth check allows."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 18,
+   "basis": "eps",
+   "tax": 0.2,
+   "dilution": 0.007,
+   "buyback": 0.007,
+   "segments": {
+    "AI": {
+     "g": 0.08,
+     "m": 0.4
+    },
+    "DC": {
+     "g": -0.03,
+     "m": 0.26
+    }
+   },
+   "tier": "Probable",
+   "story": "The overbuild Mark Moerdler asked about arrives. OpenAI, about 11% of revenue and a large share of backlog, cannot fund its commitments; token prices fall faster than efficiency gains; $329B of leases not yet commenced plus $116B-$170B a year of short-lived GPUs depreciate faster than revenue grows. Agents and Infra grows 8% to ≈$394B at a 40% margin. EPS is roughly flat on FY2026 for five years and the multiple returns to 18, close to the June 2026 low. FY2031 EPS × 18."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 25,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 25,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": [],
+ "actual": {
+  "year": 2026,
+  "segments": {
+   "AI": {
+    "rev": 268.127,
+    "op": 136.365
+   },
+   "DC": {
+    "rev": 63.712,
+    "op": 18.872
+   }
+  },
+  "corp": 0,
+  "ni": 128.786,
+  "shares": 7.443,
+  "eps": 17.28
+ }
+}

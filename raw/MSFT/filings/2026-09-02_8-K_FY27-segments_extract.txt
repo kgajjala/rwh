@@ -1,0 +1,6 @@
+EXTRACT (WebFetch summary) of 8-K Item 7.01 filed 2026-09-02 with Ex. 99.1 "FY27 Segments and Investor Metrics"
+Source: https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm
+New segments from FY27: Agents and Infra; Devices and Consumer. Recast FY26: A&I revenue $268,127M, OI $136,365M; D&C revenue $63,712M, OI $18,872M. Recast FY25: A&I $218,783M / OI $110,814M; D&C $62,941M / OI $17,714M.
+Recast FY26 revenue lines: Azure $101,938M; M365 cloud $100,299M; Productivity and server licensing $37,285M; Search and advertising $24,835M; XBOX $21,790M; Industry solutions $20,345M; Windows OEM and devices $17,087M; Frontier and support $8,260M.
+Old segments FY26: P&BP $139,996M OI $83,879M; IC $137,791M OI $56,972M; MPC $54,052M OI $14,386M. FY25: P&BP $120,810M OI $69,773M; IC $106,265M OI $44,589M; MPC $54,649M OI $14,166M.
+Restated Azure growth FY26: Q1 40%, Q2 39%, Q3 40%, Q4 42%, FY 40%.

@@ -1,0 +1,335 @@
+Citi 2026 Global TMT Conference 
+
+Jared Spataro, CVP, AI Business Solutions
+
+September 10, 2026
+
+Tyler Radke:
+
+Thanks for joining day 3 of Citi's Tech Conference. I'm Tyler Radke, Citi's co-head of US Software. Very excited to have Microsoft joining us. We have Jared Spataro, who is the CMO of the AI at Work organization. Jared, I know you have a lot under your purview. Appreciate you coming out to the conference. For the folks in the room, everyone knows who Microsoft is, but tell us a little bit more about your day-to-day responsibilities at Microsoft.
+
+Jared Spataro:
+
+Sure. I'm responsible for product marketing. We call it AI at Work, but it's a combination of Microsoft 365. So, you can think of all of the Microsoft 365 suites in the commercial space that would include things like E3, E5, and most recently E7. I'm sure we'll talk about that today. It includes Copilot, Copilot Studio, Power Platform, all of the Dynamics offerings as well. So, all of that together. We've recently just moved the M365 consumer into my purview as well, and that fits with some of the re-segmentation that we've done externally.
+
+Tyler Radke:
+
+Right, right. And you spent nearly two decades at Microsoft across Office, M365, Teams, et cetera. How has that experience shaped your vision for what Copilot is today and where it's going?
+
+Jared Spataro:
+
+Well, if I take a step back for a second, one of the questions we all should ask ourselves at this moment is what does a company stand for in AI? What is your stance? And in many ways, we are work. We are what modern work has come to be in the PC era. So, the way I talk to my team about it is Microsoft owns work like Nike owns sport, the good parts, the bad parts, everything that is work.
+
+So, the last two decades for me has been really just an immersion in how work gets done and what people are frustrated about, what they wish happened differently. And it's provided a really good platform, I think, for us to think about what work will look like and what's being transformed. And I do hope, Tyler, we'll talk a little bit about how work is being transformed because we do have, I think, a clearer view this year than I did last year. Things have come into focus.
+
+Tyler Radke:
+
+Yeah. And I'd love to talk about that and maybe we can weave that into just the evolution of Copilot. I think it came out this AI chat assistant, personal productivity assistant. Now, we're talking a lot more about agents, automating workflows doing that work. So, talk to us about how that evolution of work is changing and also how Copilot is changing alongside that.
+
+Jared Spataro:
+
+Yeah. One of the things we've been doing on the team is trying to understand where work will go, and we really believe that the future's already here just unevenly distributed. We've tried to find a domain where we think it's out front of the rest of knowledge work, and that domain for us has been software development. I don't think anyone would dispute over the last four years that software dev has changed in really, really amazing ways. It started with GitHub Copilot and even just essentially autocorrect or type ahead. It was just little bits of developer productivity, but increasingly has moved to the point that now agents are doing most of the coding if you're on the cutting edge.
+
+The patterns that we've seen in software development we think are very easy to understand. You have an author pattern, you have a director pattern. Those patterns we believe will be replicated in every domain of knowledge work. And we see that today. We see that starting to happen in finance, we see it in legal, we see it in marketing and sales.
+
+So, we have taken our view of what has happened to software development and said, "Well, how will that transfer over into these other knowledge work domains and how can we make sure that Copilot is really the platform that people would use to get that done?" So, today we have chat. We think chat will continue to be a modality people use, but Cowork has become a major driver of the product for us because it's a different way of working. It's a way essentially of using a spec and having an agent go out to do things.
+
+We've also introduced our own implementation of an OpenClaw framework. We call that Scout that allows us to have autonomous agents that 24/7 have their own identity and work. So, we're trying to create Copilot not just as a product, but a platform that people can use to really change the way that work happens.
+
+Tyler Radke:
+
+And across general purpose, but maybe even specific industries as well.
+
+Jared Spataro:
+
+Absolutely.
+
+Tyler Radke:
+
+And different pricing models and everything. The Copilot momentum has been remarkable over the last few earnings calls. What are the main KPIs you track internally to measure success that might be different than just the numbers that we see externally? And what has been the biggest surprise you've seen just from some of this initial adoption?
+
+Jared Spataro:
+
+Well, first I'll talk KPIs and then I'll talk maybe what we're seeing. KPIs for us really get down to the user level and we want to understand user satisfaction with the product. User satisfaction is expressed in a couple of different ways. First, just are people using the product. And we've said publicly in various earnings, including this last one, that we're now at the point where Copilot has the same on a weekly basis, the same adoption profile as Outlook and Teams. That's a really, really big statement. I can't emphasize that enough. We have product market fit with Outlook and Teams. We really feel like we're seeing that in just the end user adoption.
+
+At the same time, we're looking for companies to invest in what we call wall-to-wall types of deployments. So, are they not just doing a pilot, but are they investing for all their information workers? We definitely have seen that. We have seen, for instance, as we look at the momentum of wall-to-wall, that increasing significantly.
+
+And then when we back up, we really look at if customers are able to drive their metrics, the metrics that matter to them with Copilot. And I would say that when it was just chat, a good chat, it was difficult for them to see the KPIs that matter to them in a particular part of the business. But today with the ability to use Cowork and to use agents as a part of the Copilot platform, we definitely see people saying that they're able to drive changes in what's happening. We had a customer, for instance, recently talk to us about how they were able to take a contract process and move it from 30 minutes to three minutes using the Copilot platform. That's a great example of the type of output and results that people are looking for.
+
+Tyler Radke:
+
+Yeah. And you mentioned these wall-to-wall deployments. I think early on there was roadblocks in terms of getting data, states in order, security, et cetera. What has been the main driver of enabling these wall-to-wall deployments? And also, how do customers measure ROI? I mean, you can have finance people, you have HR people, you have salespeople all using it. They might be evaluated on different metrics.
+
+Jared Spataro:
+
+Yeah, let's take a moment just to think about the product. So, the first question is?
+
+Tyler Radke:
+
+Is just around what's enabling wall-to-wall-
+
+Jared Spataro:
+
+Driving the wall-to-wall.
+
+Tyler Radke:
+
+... and the roadblocks people had before, right?
+
+Jared Spataro:
+
+Yeah. First, the product got to be good. The product has to really be there, and it's taken us a while to figure out how to get the different model providers technology in very quickly to the platform. And one thing I'd say, Tyler, it's really important for the audience to understand is that ability to do tech transfer particularly between OpenAI and Anthropic and bring their models in efficiently. And for instance, do same day, we would call it sim-ship with an update to a model, very, very important. That has driven a lot of confidence for people to understand.
+
+The second thing that has happened for us is what we call Work IQ. So, Work IQ is our ability to take the calendar, the email, the files, the Teams meetings, the chats, and essentially process all of that in a semantic way so that Copilot can get access to it very quickly in near real time. That means that immediately, just like you talked about, immediately you have this body of information that almost seems like magic because you really are able to start to have an assistant that understands everything that's happening in your job and in your day. That's been a really big thing.
+
+And then we have really been trying to build up Copilot as a part of a platform where we do more than just Work IQ. We have what we call our Microsoft IQ layer. Fabric IQ is a part of that, Foundry IQ is a part of that, and that's all about essentially doing pre-processing or cooking of the data that goes well beyond the Microsoft estate so that people have access to that data. All of that has made a huge difference. But if I were to put my finger on any one thing, it would just simply be that product quality matters the most. People are trying this out, there are other alternatives, and they want to make sure that they understand how it competes.
+
+One thing I'll say to this group is multi-model is one of the most important differentiators product-wise for us out there. And here's the reason, it's very difficult to choose a model and stick with it today because these models continue to leapfrog over and over. So, while OpenAI looked like a great bet for the first two years of this big opening of the era, all of a sudden over the last nine months, it has been all Anthropic all the time. And yet with the release of Astra, now there's questions if OpenAI is back in the race.
+
+What Copilot allows people to do is to set up a chassis, a platform, and to be able to use the latest models literally with the click of a button. We do the integration work. You don't have to change out your data, you don't have to change your user habits, anything like that. That's very attractive to customers and it really helps to drive a lot of what we're seeing right now. For instance, in the quarter over quarter doubling of our seats was all about that value prop really coming to life for us.
+
+Tyler Radke:
+
+Right. And then on the ROI point, how are you seeing customers measure that and obviously what type of ROI are they getting?
+
+Jared Spataro:
+
+Yeah. ROI for us has really come down to the measures that the business typically already uses for that part of the business. So, it started with adoption metrics, but that's a rough, accrued way to look, are we getting some sort of value? But it really gets down to, for instance, if I look at sales, are we driving higher, for instance, revenue per head in the sales group? In marketing, as we look at unit of work, are we able to decrease costs in our marketing unit of work? I mean, it really gets down to that, which has been nice because we don't have to go and invent things. We essentially will take a look at a process and say, let's apply Copilot to that and see what it does.
+
+Tyler Radke:
+
+Yeah. And as you look forward, I mean, clearly, you're still early innings of the 400 plus million Office 365 users out there, how do you think about the growth vectors for Copilot? Because on one hand, a lot of seats to go after. You talked about deeper industry functionality, and certainly if consumption-based pricing ramps up and we're seeing what some of these other models or other AI companies are able to charge. So, how would you communicate the growth factors for Copilot ahead between those?
+
+Jared Spataro:
+
+Let me talk about three growth opportunities and I'll talk about monetization strategies for us. Really, if I look out into what I see as the opportunity for Copilot, I see three things. Number one, everyday AI and essentially wall-to-wall, every IW, every information worker having some sort of AI. We see companies have budget line items for that. They're going to make a choice between us and competitors out there.
+
+Number two, we see advanced AI. This is a small segment of the population that typically is doing very advanced things in their work and finances to people who are pushing the envelope. And then number three, process reinvention, people who are going after full processes and saying, "Hey, it's really nice to give this to Joe or to Jane, but I want to look at this department and I want to revamp what I'm doing."
+
+When we look at monetization across that, we essentially have what we would call our USL, our user subscription license. And then after that we have our consumption or we call it usage-based billing, UBB. So, we're pretty excited. We think the USL continues to be very important. Our customers tell us that predictability is very important for them to do wall-to-wall type deals with us, and we think we've got a great value prop.
+
+But when we get into advanced AI or process-oriented AI, I'm pretty excited, quite frankly, about consumption because we essentially can tie the value to the monetization strategy or our business model, and we do think that there's a great opportunity for us. The revenue stream for buying business will be a combination of that USL and UBB. It's early days, like you said, but with Cowork in particular, we're starting to get companies, thousands of companies now spending money with us on a consumption basis, and that's very exciting in this space.
+
+Tyler Radke:
+
+Yeah. That'll be key to watch that ramp this year for sure. Consolidation has been a huge strategy for Microsoft over the years. You recently announced E7, which brings together a lot of the great things you had in E5 combining AI functionality. What's the vision for E7 in terms of that consolidation opportunity? Just talk to us a little bit.
+
+Jared Spataro:
+
+Yeah. The three main components in E7 are as follows, M365 E5, M365 Copilot, and what we call Agent 365, which is a control plane for agents. We think of it this way, if you really are trying to re-architect your firm, you're going to do a couple of things. You're generally going to lay down first your productivity suite, that's our E5 offering, and you need to make sure it's secure. Security drives E5 more than anything else. Second thing, you want to enable everybody with everyday AI so they have AI that's plugged into their data that's Copilot. And then third, you really want to start to agentify those processes.
+
+Agent 365 for us is a control plane that allows you to have management control and security control over those agents, and it's a fantastic value prop for us. We've chosen a monetization approach that is different than I think what the industry thought of in the beginning. We actually will cover the person and then all agents that that person interacts with, which is a really interesting approach. It's very much like how we approached the MDM and the MAM market back in the day when everybody was covering the apps on a mobile device and we decided, no, we're going to cover the individual and whatever apps they use on the mobile device that will be covered.
+
+So, it gives us a really interesting place to consolidate in the market, just like you were talking about. And we go in and we essentially sell it as this is the infrastructure you need to drive widespread agentic adoption of the technology.
+
+Tyler Radke:
+
+And I know it's early, but just give the audience a sense of how those conversations are going.
+
+Jared Spataro:
+
+Oh, they've been fantastic. We did something we don't normally do, which is during our Q4, we introduced E7. We had enough signal from the market that we thought that that was important, and at this point we have really good results. We don't break those results out, but it has been an incredibly strong start to E7.
+
+Tyler Radke:
+
+Yeah. We were surprised by some of the E7 we heard of even just in talking to some of your partners out there. So, seems off to a good start. I guess as you think about, maybe just a question, I don't want to go too deep in the numbers here, but just because it's topical, the disclosure changes and we don't need to go into all the line-by-line reconciliation, but just at a high level, what should investors take away from that? Walk us through how you're thinking about the key segments of the business now and what those mean at a high level.
+
+Jared Spataro:
+
+Amy was recently at another conference. She talked a little bit about this, but if I just quickly go through the changes, we essentially split the business of having three reporting segments. We have two, probably familiar with that. They essentially break down into a consumer-facing reporting segment and then more of an AI and agents. We think of it as agents and the infrastructure to run those agents. That means that we have lumped together, as an example, M365 together with Azure. We've also put in that big one. Security and we put our coding assets, so GitHub as well.
+
+You may know that we provided more visibility and clarity on what we're doing with Azure. That's important. I think people want to understand what's happening with Azure. We've recently hit a really important milestone. So, that gives you a big view.
+
+If I come down to my portion of the business just really quickly and talk about what's the thesis behind all of this, we would say the following. What we're starting to see right now is that the personas that we used to think of related to security, to M365 and also to GitHub, all those personas are essentially coming together. You may have heard Satya tease a little bit about this idea of a super app, for instance.
+
+And really the reporting mirrors some of the logic behind the super app that we can bring together coding and we can bring together productivity in a very interesting way. And of course, security has always been a foundation for all of that. So, for us, the changes in reporting really reflect the way that we're running the business today and the things that we think will be important in the future.
+
+Tyler Radke:
+
+Yeah. And that super app being the M365.
+
+Jared Spataro:
+
+Correct. Yeah. So, just to be clear on the super app, we've already taken a step in that direction so I can decode all of that for you. We had two Copilots previously, one for consumer and one for commercial. We very quietly, but very successfully brought those two together in August actually. So, we have one Copilot app now, and that Copilot app allows you to log in and depending on what user ID you log in with, you get the right capabilities. And we've already talked about the fact that coming to that super app soon will be some coding capabilities. Satya's talked about that, so you can watch this space for more on how the super app will evolve.
+
+Tyler Radke:
+
+Yeah. A lot of simplification.
+
+Jared Spataro:
+
+That's right. Yeah, simplifying because I think we now know what the market wants. We can feel the pull on things.
+
+Tyler Radke:
+
+Right. There's been a lot of discussion around Copilot Studio and this idea that you can use assistants or Copilot to manage agents and create your own agentic journey. Talk to us how important Copilot Studio is, what you're seeing from customers there.
+
+Jared Spataro:
+
+First, I think it's amazing that Tyler can keep up with all this stuff. I mean, I'm very impressed with your ability to talk about Copilot Studio. Let me just tell you what Copilot Studio is for us for a moment. Copilot Studio is a product related to Copilot, that's the naming, that allows you, just like Tyler was saying, to create your own agents.
+
+So, you can choose your model, you give it instructions, you plug it into data sources, and you essentially use it to simplify business processes. There is so much promise, we think, in Copilot Studio because it is a low-code way to approach the problem. You certainly can do this pro code where you go in and you start from bare metal and you choose your model and use API pricing.
+
+But Copilot Studio allows us to use everything we learned with the Power Platform and then to present that to customers and say, "Hey, do this." It's very important for us. It was the original consumption driver for us in this business. We've gotten to the point, won't disclose numbers, but we've gotten to the point that it is growing very nicely.
+
+And if I go back to those three customer segments, if we have everyday AI, we have advanced AI, mostly at the individual level, and then you have process-based AI, Copilot Studio is about that third segment. It's about the business process and going in and saying, "Oh, we do a particular, for instance, an RFP process," or "We do a quote to cash process." Copilot Studio allows you to design the agents to run that process, and there's a lot of opportunity.
+
+I will say, I think everybody's tracking this, but Copilot Studio in some ways has just been waiting for the technology to get good enough. And the models we've seen over the last three to six months, man, put together with Copilot Studio, they make all the difference. We've just introduced a new, what we call coding harness in Copilot Studio, which allows you to take all the power of these great models from Anthropic and OpenAI, and customers are giving us rave reviews right now on it.
+
+Tyler Radke:
+
+Yeah. And maybe just quickly touching on the model piece. I mean, you laid out this vision and I think it's compelling, models are leapfrogging each other. Why would you lock in with one model company? You give customers choice running behind the scenes at Microsoft. Maybe also, what are you doing from your own first-party model perspective? How important is that for playing in to Copilot? I'm sure you have tons of data and can optimize certain workflows because you just know that workflow way better than anybody else out there. So, talk about the use of first-party models in your organization.
+
+Jared Spataro:
+
+Yeah. Let's talk broadly about models, and I would put them in the following categories. Frontier models here will come in the United States. We'll talk about after that open-weight models, and then we'll talk about our own. All are very important. The Frontier models we think will continue to push the envelope and what's happening. We love our relationship with them, and what's interesting that I'd say to Tyler and to this group is as we get volume with Copilot, all of a sudden distribution is very important to those model providers.
+
+So, that's an interesting dynamic that you otherwise wouldn't see when Copilot was very small, but at 30 plus million seats and 450 million seats in total to go and get, it's a great distribution angle for those providers. Then if we just quickly hit on open-weight, Tyler didn't talk about this, but open-weight continues to be very important. I don't have to tell you about the improvements in quality and the cost advantage that open-weight seems to offer right now.
+
+And then finally, our own approach at Build this calendar year, we introduced for the first time these models that Mustafa is working on. We're very excited about them. In some places, they're already quite competitive, and he's doing the work to ensure that we will have very competitive models. So, we are definitely investing first party.
+
+Copilot today actually uses a mix of all of those models, and it's interesting because behind the scenes, we're able to use that mix of models to drive our cost down, and that allows us to offer something that we think is really, really unique. We're trying to choose the best model at the right cost profile to give the result that customers want.
+
+Tyler Radke:
+
+Yeah. And this is more of a future of work question, but I think Microsoft as a company has talked about this idea where every employee's going to manage a fleet of agents or a series of agents. What do you think that balance looks like? Am I going to have a team of 100 agents? Is it going to be five? What's that right balance of human to agents as you look out in the future?
+
+Jared Spataro:
+
+Here's what we see. We already have some of this happening, and again, software development offers really a very nice foil. We can look at what's happening there. For the most part, humans are the bottleneck. We can only process so much sophistication. So, for the pattern that we see developing is that there's a handful of agents that a person can manage really well, and those agents need to manage spawned sub-agents to go and do work. So, if I'm honest with you, gosh, I don't know, six to 12 agents can you actually keep track of?
+
+But those agents typically will spawn sub-agents that will go do a bunch of work, and I'll just make this very real for you. Even in our own development of Cowork today, so our Copilot Cowork product, we have roughly about 20 developers who work on that. All the coding is done by a fleet of agents, and each developer manages a handful of agents that do jobs as we develop the product. So, I think the pattern is starting to take shape for us. We think the same thing will happen in knowledge work.
+
+Tyler Radke:
+
+Yeah. No, that's interesting. And where do you think customers are on that jorney? I'm sure most people are very early, but how do you think that plays out? When do we get to that six to 12 number?
+
+Jared Spataro:
+
+Where they're actually managing those types of agents with some high volume of work that's happening?
+
+Tyler Radke:
+
+Yeah.
+
+Jared Spataro:
+
+Most customers are very comfortable with the prompt response experience that you'd have from Copilot or ChatGPT or something like that. That's starting to be widely deployed right now. Cowork is really the state-of-the-art where I would say that the Cowork paradigm is about not writing a prompt any longer, but writing a spec, a specification, and letting the agent both go do that work and spawn subagents to go and do. That is the cutting edge for most companies in knowledge work today. The step after a Cowork delegation is where you design a system, a team of agents, and you just oversee that team. There are people doing that today, but not very many at that point, not knowledge work.
+
+Tyler Radke:
+
+I see, I see. And as you think about just the primary bottlenecks, you're still seeing for broader AI adoption across most companies. And you talked about Work IQ and how that really helped accelerate things in terms of Copilot. I know that's something I use and we have enabled certainly in our version of Copilot. What are the bottlenecks and how are you helping solve those bottlenecks?
+
+Jared Spataro:
+
+Yeah. Great. We've hit a couple times on data as a bottleneck, that absolutely is a case. And so, for us, we're coming up with this, we call it the Microsoft IQ platform. The easiest way to think about this is raw data is hard for an agent to use. They use a lot of tokens, they're very inefficient, so you have to create a semantic layer on top. That's what our IQ platform is meant to do. Work IQ does it for you in the data we own, but a combination of Fabric IQ and Foundry IQ allow you to do that for other data, so that's number one.
+
+The second big thing is that people are trying to understand how they can predictably roll their AI out to people. They love the power of the models. They're not excited, frankly, about rolling out consumption base with no ceiling to that consumption level out to their entire user base. So, they're excited first about a USL that has some predictability to it.
+
+They also are interested in using consumption, but they want to see what we would all call FinOps, financial operations, tight controls so that you have ceilings, really good distribution of decisions so you can have the business funding and making decisions about consumption. That's another big thing that all of us in the industry are working on. We have some capabilities here, but they'll continue to get better this fall.
+
+And then the other thing I'd say is just the rewiring of work, and this is something we don't like to hear, but it takes a bit of time for companies to get budgets in the right place, for companies to really target the right processes, and then for them to start to re-architect the work. And that takes a little bit of time to happen. And so, I know as I've been here over the years in different investor circles, people say, "Hey, can't we see this happen?" And I say, "Of course, we'll move as fast as we can." But the limiter tends to be the ability for people and organizations to absorb the technology, and there's some things that are realities there.
+
+Tyler Radke:
+
+Sure, sure. It does seem like you've definitely hit some breakthroughs though with the doubling of Copilot.
+
+Jared Spataro:
+
+A lot of that has been the fact that we feel like we've hit some of those key technical things that we've talked about. The models have gotten good, and when we sim-ship a model together with whether it's OpenAI or Anthropic, man, that makes a difference. You have the latest Opus model or you have, for instance, the work we're doing with Astra, it makes a huge difference. People see the product quality for sure.
+
+Tyler Radke:
+
+Yeah. And Microsoft and many other software companies have talked about this idea of a forward deployed engineer approach. How important is that in your organization and in your purview?
+
+Jared Spataro:
+
+Incredibly important, but let me explain why. It's so important that at Microsoft as a company, we have this now, the Frontier company that we've created, which essentially is a bunch of forward deployed engineers, FDEs. Again, I can't help but go back to my segmentation. You have everyday AI, you have advanced AI, and then you have process-based AI.
+
+Well, the first one you can do because you're not changing your processes. The second two typically take some imagination and they take some experience with the technology and with the business. That's where FDEs make a huge difference. You can drop an FDE team in and they can say, "Hey, you're in the financial services industry. Let us show you how we've done this with other customers on similar processes." And that's knowledge transfer more than anything else, and it's part of us trying to speed up the process of adoption and absorption of the technology.
+
+Tyler Radke:
+
+Yeah. And on the Frontier firm, I think Satya talked about heavy investment there. What does the vision of a successful Frontier company look like as you go out three to five years?
+
+Jared Spataro:
+
+From our customers?
+
+Tyler Radke:
+
+Yeah.
+
+Jared Spataro:
+
+Our customer base?
+
+Tyler Radke:
+
+Yeah.
+
+Jared Spataro:
+
+Yeah. So, we coined this idea of the Frontier firm. My definition is very straightforward. A Frontier firm is a firm with a new operating model that orchestrates work across humans and agents. So, you really have to pause, look at your business and say, "Hold on, we used to do everything because the only intellectual labor we could get was from people. Now that we have machines that can intellectually do work for us, how do we do that?" And you do have to rethink it.
+
+So, when we look out three to five years, we think many of the structures today that are so built around people, we are so org focused on people, will now be all about how people and agents get the work done together. I will say while the whole world worries about what AI can do to people, we are the for the people company. You'll see that in an advertising campaign that'll run this fall. You'll see that from Brad Smith. We are for the people, and I can't emphasize that enough. We don't see firms that are going to be one, two people, and then a whole bunch of agents running the firm. We think people have an important role to play, but it will be people and agents together orchestrating the work.
+
+Tyler Radke:
+
+Yeah. Jared, the market has just been incredibly noisy over the last year. You have Frontier companies making big claims about attacking larger surface areas in software. You have standalone AI assistance, you have incumbent SaaS companies embedding AI into their platform. Maybe just describe for us the customer conversations as it relates to that, and how does Microsoft have the right to win? What is the defining characteristic that allows Microsoft to cut through that noise?
+
+Jared Spataro:
+
+Yeah. We have a three-part pitch. I know it well I can rattle it off to you here really quickly. Number one, we're all about a platform that essentially is meant to be the easy button to take the most innovative things happening in the industry and to get them quickly and securely into your business. That platform idea for us is really important. Multi-model, like we talked about, is one aspect to that, but the IQ layer, the security layer, all of that play into the platform.
+
+People are excited about what they see in the industry, but I'll be honest with you, as they work with the model providers, they see a lot of immaturity in understanding how you might take those and apply those to a business that's a going concern. So, platform, number one.
+
+Number two is something we don't talk about very often or we haven't historically with our customers. It's been a feature of what we do, but now it's more explicit and that's business model. We actually explicitly will say we are doing business model innovation that we think will be beneficial to you. I'll give you a very specific example. You can now buy consumption with us. So, you essentially can pre-buy consumption that can be used across models, so you can use it across models and across products.
+
+So, the consumption you buy with us can be used across M365 Copilot and GitHub Copilot. And in those places, you can use across OpenAI models and open-weight models and Anthropic models. And that is huge for people. And that business model really helps people understand, not just lock in, but getting really value for what they pay. And then the last thing for us is that we're an ecosystem. We're not just Microsoft. We're trying to create an entire ecosystem that can work on number one and two, and that makes a big difference as customers will need partners to get from here to there.
+
+Tyler Radke:
+
+Yeah. And would you say customers have a bit more clarity now than they did earlier this year when all these announcements were coming out or is it still you're having to educate customers?
+
+Jared Spataro:
+
+About our value prop, you mean?
+
+Tyler Radke:
+
+Yeah, value prop and just in general in terms of buying cycles, et cetera.
+
+Jared Spataro:
+
+Yeah. I think a couple things have happened in the market. Number one, a year ago we all were wondering, could the models actually do economically valuable work? And a year later, nobody wonders that any longer. That's a big difference. Now, we have pull from the market and they're just trying to figure out, man, who do I go to? Number two, I think that there was a while there where the world was all OpenAI all the time, then it was all Anthropic all the time.
+
+And I have to be honest, the best thing that can happen to Microsoft is what's happening right now. All of a sudden OpenAI is back in the race. This idea that like, "Oh, wait a second, man, I can't just do a pre-commit with one of these horses. I've got to figure out how to actually manage the infrastructure and manage my bets." That's been really good. So, that's come into focus for our customers. We've just had to articulate that in a way that they could understand, well, why would a bet on Microsoft make sense for us? So, yeah, I'd say we're making progress. There's more to do.
+
+Tyler Radke:
+
+For sure, for sure. And Jared, in the last couple minutes here, as you look out over the next year, if you're sitting in this chair a year from now and you're certainly welcome back, we won't make you predict where Azure's going to be, but what are the top three goals that you wish, say a year from now, we did these three things and it was successful?
+
+Jared Spataro:
+
+Okay, I've got a couple on my mind. First, a lot of people have questions about our USL, our user subscription license. Is it a thing in this new world where consumption is so important? I'd say it's a thing. Four hundred and fifty plus million information workers out there who are very valuable, so valuable their companies pay for M365. We want to continue to march from the 30 million plus that we announced at the end of last quarter and continue to drive penetration. We think we've got the formula to go and do that.
+
+Second, consumption is a big deal and it's going to really change my business in a significant way. Again, we call that usage-based billing UBB. That should be a major contributor to growth. It's one of the reasons that we've said throughout FY27, you should see increasing quarter-over-quarter growth rates in the business because consumption will really help us out there.
+
+Then third, I would simply say this idea of the platform, and if I had to pick something on the platform, it would be our IQ layer, which is really about getting your data right. We'd be very excited if we could get into that business and help customers really start to derive value from their data. We think we have a very differentiated position because we say to customers, "Man, don't let those model companies suck all of the information and value out of your enterprise. Keep it with you. It's your IP. It's important. Instead, use it, pre-process it, make it available to agents, and then use that to go and drive business transformation." So, those would be the three things I'd be looking for.
+
+Tyler Radke:
+
+Yeah. Exciting stuff. Well, I think we're right at time, Jared. Appreciate the great discussion. Thanks everyone for joining the session and we'll talk to you soon.
+
+Jared Spataro:
+
+Thank you, Tyler.
+
+Tyler Radke:
+
+Thanks.
+
+Jared Spataro:
+
+Thanks everybody.

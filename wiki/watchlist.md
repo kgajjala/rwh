@@ -54,7 +54,7 @@
 
 | Rank | Ticker | Conviction | BAIT Overlap | Asymmetry (PW EV vs. price) | Recommendation (non-holder / holder) | Next Catalyst |
 |------|--------|-----------|--------------|-----------------------------|--------------------------------------|---------------|
-| 4 | MSFT | High (post-Q3-print) | **Quadruple (B+A+T-Strong, I-Mod)** | PW EV $499 vs. $414.42 = +20% (3yr / ~6.3%/yr); R/R ~1.7:1 — Q3 trigger DE-RISKED ✅; $190B FY26 capex strengthens bear-input | **Initiate** / 🟢 **Hold-Add below $420** | Q4 FY26 — late July 2026 |
+| 4 | MSFT | Moderate | **Quadruple (B+A+T-Strong, I-Mod)** | PW EV $664 vs. $492.85 = **+35%**; **6.9%/yr vs the 13% hurdle**; R/R 2.4:1. Capex 35% of revenue, $329B leases not started | 🟡 **Watch (entry ≤$373) / Hold** | Q2 FY2027 — late Jan 2027 |
 | 4b | NVDA | Moderate (probability-fragile) | Double (B+A) | PW EV **$300** (5-yr) vs. $162.98 = **+84%** + 0.6% div = **13.6%/yr**, just over the 13% hurdle; R/R **6.4:1**; break-even Bear 26% vs 25% assigned | 🟢 **Initiate (≤$167) / Add** | Q4 FY2027 **~late Feb 2027**: FY2028 outlook ≥70% and DSO ≤70 (test 1); hyperscale growth; GM ≥71% |
 | 4b | UBER | **High** (capital-allocation pivot is the open test) | Triple (B+A+I; T Weak) | PW EV $178 vs. $75.76 = **+134% (5yr / 18.6%/yr)**; R/R **12.2:1** (Bull $330 / Bear $55); Q2 bookings +22%, Delivery Hero offer €41.50 all cash, Q2 buyback cut to $510M | 🟢 **Initiate** / 🟢 **Add**; entry ≤$96 | 📅 Q3 — Nov 3, 2026; DH acceptance ends Nov 5 |
 | 5 | AMZN | Moderate (operating case strong, earnings quality and FCF now the constraint) | Triple (A-Mod-Strong, I+T-Mod; **B-Weak**) | PW EV **$370** (5-yr) vs. **$264.16** = **+40%** (~7.0%/yr); R/R **2.7:1** (Bull $550 +108% / Bear $160 –39%) — Q2 FY26 was the best operating quarter on record (**AWS +37%**, fastest in 18 qtrs, op income +64% at 39.4% margin, **$496B contracted backlog**, ads +26%, consolidated op income +43%), but reported net income $62.6B **included a ~$50.5B non-cash Anthropic mark** (~2× operating profit) → **21.3× reported vs ~34× clean**; consensus FY27E EPS $10.40 sits *below* FY26E $12.46; **FCF –$7.6B TTM** with capex $200B→**$220B**; **$50B OpenAI investment** vs. OpenAI's $100B/8-yr AWS commitment = demand not independent of Amazon's balance sheet; crossed **$3T Aug 3**, now –8%; **0 Sell ratings across 60 analysts** | **Watch** / **Hold**; entry $230–277 | Q3 FY26 — **Oct 29, 2026** |
@@ -254,7 +254,7 @@
 | PG | **$147.40** (9/2/26) | $126 (30%) | $172 (50%) | $203 (20%) | **~$164** | **+12% (5yr / ≈+2.2%/yr) + 2.98% div; R/R 2.6:1** |
 | PEP | **$127.30** (10/13/26) | $114 (38%) | $194 (40%) | $247 (22%) | **~$175** | **+38% (5yr); 11.3%/yr vs 13% hurdle; R/R 9.0:1** |
 | DIS | $98.84 (7/1/26) | $75 (25%) | $150 (50%) | $210 (25%) | ~$146 | +48% (5yr) + ~1.5% div; R/R ~4.7:1 |
-| MSFT | $424.62 | $360 (20%) | $560 (50%) | $740 (30%) | ~$565 | +33% (3yr / ~10%/yr) |
+| MSFT | **$492.85** (11/27/26) | $331 (25%) | $719 (50%) | $886 (25%) | **~$664** | **+35% (5yr); 6.9%/yr vs 13% hurdle; R/R 2.4:1** |
 | AMZN | **$264.16** (8/19/26) | $160 (25%) | $385 (50%) | $550 (25%) | **~$370** (5-yr) | **+40% (~7.0%/yr); R/R ~2.7:1** |
 | ADBE | **$255.69** (10/21/26) | $179 (35%) | $459 (50%) | $704 (15%) | **~$398** | **+56% (5yr); 9.2%/yr vs 13% hurdle; R/R 5.9:1** |
 | AKAM | **$84.00** (11/6/26) | $42 (30%) | $124 (50%) | $219 (20%) | **~$119** | **+41% (5yr); 7.2%/yr vs 13% hurdle; R/R 3.2:1** |

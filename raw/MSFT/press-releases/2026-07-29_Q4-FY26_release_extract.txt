@@ -1,0 +1,11 @@
+EXTRACT (WebFetch summary, not verbatim) of Microsoft FY26 Q4 earnings release, 2026-07-29
+Source: https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast
+Q4: revenue $90,007M (+18%, +17% cc); operating income $40,603M (+18%); GAAP NI $35,766M (+31%); non-GAAP NI $35,286M (+22%); GAAP EPS $4.81; non-GAAP EPS $4.74 (+23%). Diluted shares 7,443M. Other income $3,444M; tax $8,281M.
+Discrete items vs April guide: +$0.27 EPS ($3.2B Anthropic gain, lower Voluntary Retirement Program expense, offset by XBOX severance and impairment).
+FY26: revenue $331,839M (+18%); operating income $155,237M (+21%); GAAP NI $133,749M; non-GAAP NI $128,786M; GAAP EPS $17.95; non-GAAP EPS $17.28 (+22%).
+Segments (old format) Q4/FY26: P&BP $37,847M / $139,996M (OI $21,900M / $83,879M); IC $39,306M / $137,791M (OI $15,955M / $56,972M); MPC $12,854M / $54,052M (OI $2,748M / $14,386M).
+Microsoft Cloud $59.3B (+27%); commercial RPO $678B (+84%); Azure +43% (>$100B FY); M365 Copilot >30M paid seats.
+OpenAI impact: Q4 +$480M NI (+$0.07); FY26 +$4,963M (+$0.67); FY25 -$3,620M (-$0.49).
+Capex (PP&E additions) Q4 $35,802M; FY26 $115,948M. OCF Q4 $55,441M; FY26 $182,935M. FY26 dividends $26,445M; repurchases $22,271M.
+Balance sheet 6/30/26: cash $20,935M; ST investments $55,908M; total debt $40,294M; equity $442,387M; total assets $758,376M.
+Release has no guidance; guidance on call (see transcripts/2026-07-29_Q4-FY26_earnings-call.txt).

@@ -1,0 +1,167 @@
+Microsoft Ignite – Investor Q&A
+
+Satya Nadella – CEO, Microsoft
+
+Jonathan Neilson – VP, Investor Relations, Microsoft
+
+Tuesday, November 17, 2026
+
+JONATHAN NEILSON: Okay, well, thank you all so much for being here. I know we’re thrilled to have you Ignite this year. And, Satya, thank you for spending time with our investors and analysts. I know they greatly appreciate hearing from you directly. We have a great Q&A session lined up for today, but maybe I can start with the first one, and then we’ll open things up. Lots of news coming out of Ignite today. Maybe if you could share what you’re most excited about and just how you think that reinforces Microsoft’s position going forward.
+
+SATYA NADELLA: Absolutely. Thank you so much, Jonathan, and thank you all for being here. I think the thing that perhaps is a good way to frame and then obviously we’ll go to your questions is there are three, I think, architectural imperatives that I do believe one has to have clear answers to and approaches to for this new platform shift so that it can broadly diffuse.
+
+The first is the design challenge of how do you put human capital still in the loop or on the loop, such that in fact, this technology can be diffused. You just can’t say it’s all automation because remember, even with all – an infinite token budget, still there is someone who is able to get the ROI from it, achieve some market result from it. That’s the design challenge that I think systems, products, and also organizations have to scaffold around it.
+
+The second is of course what’s the future of a firm in a world where the learning, the tacit knowledge that makes the firm, the firm can easily leak from a firm to a model that you don’t control? What are the architectural approaches where you can continue to use the best, the latest, and yet still have your own token capital? That’s kind of the second piece.
+
+And then the third is, I think, what is now becoming empirically unfortunately true, which is models become more capable, and interestingly enough, simultaneously they become less trustworthy. That’s kind of what the issue of scaling laws on one side and the lack of alignment on the other side. That’s kind of what we did is took those three things and say, how do you plumb that or the answers to that into the entirety of what we’re doing, whether it’s how we build Copilot.
+
+I’m excited about, obviously, all the form factors, including Autopilot now in frontier. But quite frankly, the thing that we talked about, the Workspace is probably the first unique form factor at Microsoft where the existing data that you have inside of M365 suddenly starts adding value. This for me, in the last, whatever two weeks that I’ve been using it, both the today in Outlook and Workspaces, it’s kind of like your Work IQ lights up.
+
+I mean, if you think about it, it auto organizes my work streams. It knows what are the various things or I’m getting ready for an investor presentation. It knows which people, which agents, all are related to it, and it brings it together. This is the first time where that organizational data asset that is there, that is with every customer’s tenant lights up.
+
+In fact, if you think about it, we used to be a client company, then we became a cloud company, and now that cloud data meets intelligence and helps organize work effectively. So we’re very excited about that going through.
+
+Then the second aspect was all around this model system. Because if you look at what we’re doing in the IQ layer, we are not only bringing all the context and making sure that the context and the harness, the memory of the organization is separate, but we’re also ensuring that there is a model system and not just a model. And even there, I’m excited about the decision models, because even inside of Microsoft, I was realizing the number of places where we were using LLMs for where it makes no sense.
+
+If you look at that Xbox example I shared, when you can have a 200x, I mean, like when I looked at that number, I was saying, "Oh man, that was the height of stupidity," which is why would you use something where you could have a simple intelligence, imperative or primitive that you can put into your code? I’m thrilled about decision. 
+
+And the way we continue to have frontier models make progress, but I’m also excited about the MAI models. If you look at the way we built these MAI models was to put points on the frontier curve, whether it’s for code or for cyber, that then with the model system allows you to take 95% of your task route with using, by the way, a decision model to an MAI model and then use still frontier models if you need it for the places you need it. That is, I think, evidence.
+
+And I’m really thrilled to even see Artificial Analysis now even put out benchmarks which are for more of the fusion models and these things. Therefore, I think this will become a lot more normal for people to compare as just not the frontier, but what is a real benchmark that gives me the blend that’s most effective for the tasks.
+
+And then the last area is this entire trust stuff from Agent 365 to Perception, and then all the way to Azure primitives. One of the things that GitHub has taught us is, oh my God, you kind of have to rethink every primitive. Because if you look at the architectural work we did underneath GitHub to get that compute and storage separated, and then of course, the git protocol itself to also accommodate for branching that is going to be very efficient for that minimal branch updates that you need to do or the minimal commit updates you need to do.
+
+All of that is informing everything underneath Azure, and I think the Horizon DB I’ve been – it looks like most of my life at Microsoft, I worked on that product. And now here we are where we finally have one of the dreams we’ve always had, which is can you actually bring together analytics and OLTP together into one place? And not only that, now agents can in fact reason over that data in real time, both historical and current. It’s exciting to have all this stuff come together. So maybe I’ll stop there and turn it over to you for your questions.
+
+JONATHAN NEILSON: So lots of hands already, which is great. I expected the same. Maybe we’ll start with Brant. If you could go first, please.
+
+QUESTION: Hi, Satya. Thanks for hosting. Brent Thill, Jefferies. The fears of an AI winter have somewhat settled in with a number of events in the last couple of weeks across multiple industries. I think everyone’s just curious how you’re seeing this, how your customers are feeling, and how you’re leaning into this moment that we’re seeing in the last couple of weeks.
+
+SATYA NADELLA: Yeah. The – so you talked about the AI. Did you call it AI winter?
+
+QUESTION: This year, that things are slowing.
+
+SATYA NADELLA: Got it. Got it. I would say, Brent, for me the thing that has guided us is what is the build that you need in order for ultimately broad diffusion to be the goal? And that is, I think, a little bit of what the market is trying to figure out. Which is what is the shape of what is the progress that we’ve seen today? How sustainable is it? If there’s going to be some challenge, whether it’s political or geopolitical or whatever other things, how do you model that out?
+
+And I think these are all hard things to model out because they are idiosyncratic in nature and things could happen. But the thing is, if you say, what are we really counting on at Microsoft? We are counting on that this is a platform shift that’s secular, that ultimately will be tested by how broadly it’s diffused.
+
+If anything, that’s why I’m so glad at this conference you also get to see just not us speaking up to it, but customers deploying real-world systems and talking about what it means to them. That’s what gives me confidence on the long game. And in the short run, what happens? There are constraints. Whether they’re power constraints, supply constraints, or things that happen overbuild, underbuild, all of them can be happening simultaneously. 
+
+That’s the other challenge. I’m overbuilt in places. Underbuilt in places. The question for us is stay steady and go ultimately to what I think at least is Microsoft’s play. We are a classic platform ecosystem, broad deployment. Certain things that are important for us and – which, by the way, are a reflection of at least what I hear from customers, which is it’s going to be a multi-modal world.
+
+And increasingly in a multi-modal world where customers are going to really want, and that’s one of the reasons why we even did the trusted licensing of models. Because customers are saying, "Look, if the network effects of intelligence are such that ultimately all of the stuff collapses into a one model, what the heck do I do as a firm?" Even a financial services firm.
+
+Increasingly, I think – now I think it’s going – I think the world is waking up, and the economy is waking up to the network effects of intelligence are very different than any digital technology, because otherwise most people would sit around on the sidelines and say, "This is nice competition between tech companies. Who’s winning, who’s losing?" And this is not about just tech competition. This is about the entire economy. And in some sense, you could even say the future of capitalism.
+
+Therefore, that is leading for people asking even the hard questions. And that’s a great thing for at least Microsoft, because we are at our best when people are saying, "Hey, equip me with this stuff that allows me to control my own destiny." That’s what we’re building. And whether the cycle is going to be linear. It never is.
+
+But I feel good about the way we are using our cash, the way we are building, the way we are thinking about the product suite we have. I think this came up even in our last earnings call, when I and Amy sit down and said, "Hey, how are we deploying all of what we’re deploying?" We’re not sitting and deploying it for this one big thing to just hit. We’re deploying it knowing that there is a stack of things.
+
+And in fact, if anything, we want to be balanced and not unnecessarily skewed towards some short-term demand that we don’t believe is long term demand and build for that. We made some choices like that in the past and we continue to optimize around it. So long-winded answer to your question.
+
+JONATHAN NEILSON: Great. Okay. We’ll go next to Karl.
+
+QUESTION: Great. Hi. Satya. Karl Keirstead at UBS. Satya, I wanted to ask you about how you’re thinking about compute allocation. I was listening to you on the "All-In Podcast." By the way, please don’t stop doing podcasts. We love them, Satya. We learn a ton. You made a comment that I don’t want to build for just two labs. That’s on my mind this week and last week as we think about the frontier labs vertically integrating more down into the compute layer and wanting to stand up their own compute. Is that motivating you to perhaps lean into a more diverse compute allocation, so you don’t become too lab centric?
+
+SATYA NADELLA: Yeah, I mean, that was the logic. In fact, one of the first customers I had on Azure was iCloud. And in fact, it was dominating all of us Azure storage. And it was great, but it was not necessarily the thing that you could build a hyperscale business. I think the hyperscale business, at least for me, is about really the long tail of workloads and customers. It’s not even one dominant workload.
+
+I mean, but having like – I mean, for the most part, still ChatGPT runs on Azure and it’s fantastic. We’ve learned a ton from it on what it means to build out the agentic inference fleet or let alone the training side of it. But it can’t be just the only workload. It’s not a business, at least for Microsoft.
+
+Therefore, yeah, I mean, that’s one of the reasons why we were – this goes back for, I think even two years ago. I think the question was asked is, "Oh, Microsoft, why do you have starts and stops?" It is not starts and stops. It was more about reshaping, making sure that we’re not just building a plant for one company as one customer rather, and we want to have that diversity of it. But does it mean we won’t have a couple of big customers? For sure.
+
+The labs are big customers of ours, and they’ll continue to be big customers of ours. But at this point, I want to make sure that we build for what I think a hyperscaler needs to build for a shape of business that makes sense for them.
+
+JONATHAN NEILSON: Great, thanks. I can just pass the mic over to Adam.
+
+QUESTION: Thanks, Jonathan. It’s Adam Wood from Morgan Stanley. Thanks also for me for doing this, Satya. Maybe coming back to the multi-modal world issue and thinking about the frontier labs. They’ve now got model families that span the entire price-performance curve. They’re moving up the stack into harnesses, into vertical solutions. So in theory, a customer could route everything within that one layer. And they’re also doubling down on the compute side very aggressively to stay at the frontier.
+
+Could you just talk a little bit, you talked about fusion at Q1 and multiple models today offering the price performance. What is the reason that you give an enterprise to stay routing through Foundry and Copilot, rather than risk of going to one lab? And how, if you’re not at the frontier, does that impact that decision at all in your view?
+
+SATYA NADELLA: Yeah. The fundamental choice is more the architectural choice inside of the customer or the firm on how you want the coupling. This is where that awakening to the network effects of intelligence and what’s the architectural approach? So for example, if you take that vertically-integrated harness and model and let’s say the app tier. Your memory and your data will not be your data.
+
+Like I saw – with AI, for example, the database, let’s say you chose Oracle or SQL server. By the way, database migrations are pretty painful things, but still it’s your data and you can migrate. In this case, it won’t even be your data because it will be coupled with the model knowing how to use that data. Therefore that’s a choice.
+
+And maybe sometimes you say, "I don’t care. I’ll just take the entire vertical stack because it gives me great performance," but it’s a conscious choice as opposed to you just slipping into it. So in there, I’m saying I believe, and not to the exclusion of that, I think the world will demand a provider of this multi-modal system. And that’s what we want to build. 
+
+You can have OpenAI. You can have Anthropic. You can have open weight, and we will also have our own in-house model, which we will license to you as a trusted partner. And you can route between all of this using something like a decision engine. 
+
+We feel that that is the answer that I think uniquely, we can deliver, and that I think has a place under the sun because it answers the question, what’s the future of the firm if all I do is give my data to one model company? And it’s like, oh, I’m using them for knowledge work, and then the next thing you know is they’re doing your knowledge work. That distinction, if it’s not well understood, is not a problem for Microsoft, it is a problem for the customer.
+
+JONATHAN NEILSON: Great, thank you. We’ll take one from Kirk Matern.
+
+KIRK MATERNE, Evercore: Thank you. Kirk Materne, Evercore ISI. 
+
+Satya, there’s a view that with Google and Amazon, rather, having their own silicon, that that could create a cost advantage for them from an inferencing perspective. Can you just tell us what you’re seeing in Maia and Cobalt that perhaps makes that view a little bit incomplete, perhaps?
+
+SATYA NADELLA: I mean, I think it’s a fantastic thing. The only thing that we are trying, at least my read of our industry, is that if I look at it, what’s the lineage of Broadcom? I think it was at one point at HP. The industry as I’ve grown up in is anyone who thinks you vertically integrate eventually spins off the semiconductor division. It requires one downturn, and it’s spun off. And so, where I look at silicon is really making sure that it composes with what you want to do. 
+
+I remember very distinctly, when I took over Azure, I think Intel was 98% share of compute cores. Then we said, okay, let’s introduce a second supplier, AMD. It kept growing, kept growing. Then we said, let’s build our own, Cobalt. 
+
+I love that balance. I love thinking about – and I want them all to compete, including mine. I don’t want to get the classic problem of getting high on your own supply, which is just because you have it doesn’t mean you should – you have to have it be price competitive. This is just an input. And so, therefore, Cobalt, AMD, Intel are all competing every day for cores. 
+
+Now, here’s the other magical thing: AI makes the workloads go between all of this. All the lock-ins that were there before are no longer lock-ins, and that’s the other great gift. If anything, in fact, yesterday night, I was looking at all of the open-weight models running on Maia 200, unbelievable. The kernel optimizations that AI is doing is able to run everything. We run, obviously, OpenAI models and we run Maia models, and we can continuously hill climb on it.
+
+I feel fantastic about the Maia 300, and we’ll keep going, but again, I just don’t want to win one generation. Silicon is about metronomic progress, continue to make sure that you have a balanced fleet. 
+
+And so, that’s what we want to do, build a fantastic vertical stack of ours, but not get to a point where our vertical stack is the only thing we do, because if AMD shows up with great innovation or NVIDIA shows up with great innovation, or somebody else new to the world says, hey, I’ve figured out how to really stack memory and logic together in some unique way, which I think is going to happen, because everybody is looking at this and saying, wow, the memory threat bottlenecks are crazy. Why not I just bring logic to it and then be great at these transformer matrix multiplication? 
+
+Therefore, if that happens, I want to be in position for that. In fact, I want to be the place where the early adopter of any of it. That’s the approach.
+
+JONATHAN NEILSON: Great, thank you. Maybe take a question now from Samik at J.P. Morgan.
+
+SAMIK CHATTERJEE, J.P. Morgan: Hi, Satya. I’m Samik from J.P. Morgan. 
+
+Maybe just going back to Adam’s question, I mean, Copilot is positioned as the OS for work. Any other competitors, including frontier labs, are trying the same thing. When you’re building today for the future, are you building with the expectation that it’s a winner-take-all market eventually, because enterprises are probably now working with one or two of these platforms or more than that? But do you in the future expect that that will consolidate, and given the variety you have, or the diversification, you win out?
+
+SATYA NADELLA: Yeah, I don’t think it’s a winner take all. It’s more, I think, that you may choose a form factor or two from multiple people, but you’ll choose a couple of things that are, quote unquote, winner take all. 
+
+For example, interesting enough in productivity, if you look back even in M365, there’s only one piece which is singular. It’s email. Everything else, if I look at the inside of the enterprise SharePoint has a lot, but there are other document stores. Teams has a lot, but there are other meeting solutions. 
+
+And so, therefore most people think of it as just all winner take all. It’s not necessarily that, but I think the way, at least, Microsoft’s well positioned with the M365 customers to be able to bring multiple models to it, ensure that sovereignty of their data and their ability to make sure that the models that they want learning from their data are the ones that are learning. That’s, I think, the place where we have a pretty unique way to position ourselves and deliver the goods. And it doesn’t mean that there may not be some amount of penetration in those of other frontier models. 
+
+And here is where, in fact, I think you all do a good set of modeling on ARPU’s. If you look at the ARPU of Cowork, if you just think about it, I was tracking one customer who deployed Cowork. They’re a massive Azure customer; they’re a massive M365 customer, use Sentinel, everything. Just the Cowork revenue for Microsoft is higher than all of the other stuff put together, because it’s expansive. This is one of those things where everything feels zero sum and what have you. 
+
+Weirdly enough, this thing is not really litigating what was the software boundaries of the past. This is completely new, and it’s mostly an OpEx change. It’s how many bips of OpEx move across the Russell 2000 to fund things like Cowork, Autopilot, and what’s that split? I think that’s a way to maybe even think about this, is if the next, whatever, trillion dollars of IT spend shows up that way, where is it coming from? Is it going to come from knowledge work? Is it going to come from science? Is it going to come from what other domains? And then who occupies what in there?
+
+JONATHAN NEILSON: Great. Maybe go to Brad Zelnick.
+
+BRAD ZELNICK, Deutsche Bank: Great. Thanks so much, Satya. Brad Zelnick, Deutsche Bank. Another amazing Ignite. Congrats on a great event. 
+
+I wanted to ask about compute optimizations, which have been an important driver of the business, unlocking more effective capacity to allocate and ultimately push the cost to outcome frontier forward. How would you describe the shape of future productivity from here? How much is left to capture, and how will you go after it? 
+
+SATYA NADELLA: I would say, Brad, it’s a pretty continuous thing. When I think about the compute fleet we have, in some sense, that is the RSI loop that we are trying to build, which is make sure that from the workloads to its utilization is continuously getting better through essentially, optimization of the software stack. Everything, if you’re talking about inference and the GPU part, it’ll be the kernels that are continuously getting better and what have you. And the utilization is getting better in how we allocate and schedule and monetize. 
+
+For example, I mean, just give you a feel for it, at the scale at which we are, we should be able to get a lot of our training stuff to just get scheduled. First of all, we want to be very, very efficient in our pre-training because that’s the approach we are taking. I think I’ve described it at the last earnings call, is we’re being very deliberate in our own in-house model training to basically keep climbing from the bottom and the top. 
+
+That means use the techniques in a way that is optimal to be flop sufficient, and then let’s get all those flops from using even just the diurnal curves across our fleet. And so, that’ll be the type of things that a hyperscaler can and should be able to do to be compute efficient. 
+
+Yeah, so I think it’s a continuous game. In fact, if you think about the amount of time I spend along with the team, pretty much that’s it, which is how do you really ensure that because let’s face it, we are the most capital-intensive business now. And so, we have to be most focused on the efficiency aspect of how you utilize that capital that’s been deployed to get the returns. And so, yeah, I think that’s the entirety of the game.
+
+JONATHAN NEILSON: Great, thanks. I think we probably just have time for maybe just one more question. I’ll maybe go to Michael Turrin.
+
+MICHAEL TURRIN, Wells Fargo: I feel like I just won the auction, Satya. It’s Michael Turrin with Wells. Thanks very much for the time. 
+
+I’m curious if you could talk more about the evolution of the pricing and packaging strategy we’ve seen around Copilot, how customers are justifying the ROI that they’re getting there, and then your perspective. We saw it happen so quickly with coding. What will it take? What are the obstacles you see, and what will it take to get to this broader enterprise diffusion?
+
+SATYA NADELLA: That’s a great one. I feel good now that we’ve cracked both what I think of as the subscription plus usage base, because I think that that was perhaps much needed. And now, given even the model system we’ve built, we can make, quite frankly, two promises to customers, and it goes back to some of the questions I think that were asked even, which is we can promise that, hey, if you want the best, the latest, the greatest, and today for somebody, you have access to it. That’s whether it’s encoding task, whether it’s in Copilot, what have you. That’s the usage-based billing. 
+
+You always have that, but then, do I have essentially a club membership that is going to continue to be incented, that is on the provider side to give me more value every day? You have that as well. In fact, we’re seeing even this nice dynamic where IT funds the subscription and the business funds the usage-based, which I think is a good way to even think about the ROI and the standard issue piece. I think business model wise, I think that works. 
+
+Then you couple that with even this blending of models like fusion, and then I think even inside of usage based, we now have a unique value prop that are you leaving money on the table by not using multiple models. In fact, last night, I was using on a repo in we now have a thing called Projects inside a GitHub, and I issued a task. It was very cool to see it. It was using Astra plus Claude Code plus my new MAI Code 2, all three of them to go complete a task. And I did /cost, and it showed me that, and then I did the simulation. What would it be? And it is good to have that control. 
+
+And so, I feel like even on the UBB side, we now have with fusion the ability to deliver better economics, and then the assurance that there’s no shock to the IT buyer because they can then say, hey, I have a subscription, and they know that the user is going to get more value because the model prices drop, and we can optimize and what have you. I feel, on the business model side, we have the right mix, if you will. 
+
+Thank you all again. Deeply appreciate your questions, comments. We are very, very focused on all your feedback. And one thing I just wanted to end. I know I think Amy is going to spend more time with you tomorrow, as well as a lot of our leaders. 
+
+I think the main thing that I think I urge you all, both on the sell side as well as on the buy side, is to think about the reasoning that, at least, I go through, is why would anyone want something from Microsoft, and answer that. And in many cases, one of the best pieces of advice I ever got was not everybody wants the same thing from everybody. And so, the more you can understand your uniqueness, your brand permission, the more valuable it will be in terms of then meeting those needs. And so, that’s really a little bit of what you see even at Ignite. 
+
+Thank you all very, very much.
+
+(Applause.) 
+
+JONATHAN NEILSON: Great. Well, like I said, thank you all so much for being here. We definitely appreciate you making the trip out to Ignite, and hope that was a great session for you all. 
+
+I know there’s still lots going on. there’s sessions running. There’s the hub experience at the Moscone Center. I know we’ll see many of you all tomorrow. If we don’t see you before then, thank you all so much. I’m sure we’ll engage again, and thank you for being here. 
+
+END

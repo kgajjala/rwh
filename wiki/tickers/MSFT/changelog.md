@@ -4,6 +4,33 @@
 
 ---
 
+## [2026-11-29] — v7 Migration: Q4 FY26, Q1 FY27, segment re-cut and a $25B bond
+
+**Trigger**: Material events since the last entry (2026-05-01), done as a v7 full deep dive: fiscal Q4 and FY2026 results and 10-K (Jul 29), segment re-cut to Agents and Infra / Devices and Consumer (8-K Sep 2), Q1 FY2027 (Oct 28), a $25B ten-tranche note offering (priced Oct 29, 8-K Nov 4), three board 5.02 changes and the 2026 proxy. [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm) · [Q4 FY2026 release](https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast)
+**Sources**: raw/MSFT/ (transcripts, appearances, FY2026 letter, filing extracts); gaps in raw/MSFT/SOURCES.md. Price verified $492.85 (Nov 27 close, Yahoo and StockAnalysis).
+
+### Scorecard
+- Azure growth below +30% for two consecutive quarters — ✅ Pass — +43% then +48%; Q2 guide +49–50% cc
+- FY2027 capex $200B+ without Azure above +40% — ✅ Pass — calendar-2026 guide ≈$170B (from $190B); Azure +48%
+- Copilot paid-seat adds below 2M a quarter for two quarters — ✅ Pass — over 30M seats, adds "more than doubled" sequentially
+- Also resolved: operating margin below 43% (✅ Pass: 45%, 49.8%); OpenAI exclusivity restructured to Microsoft's disadvantage (fired Apr 27, 2026: license now non-exclusive, no visible cost to Azure)
+
+### Changed
+- Report migrated from v3 to v7: 5-year PW EV framework replaces the 12–18 month targets; segment model on the new two-segment structure; three new tests resolve on the Q2 FY2027 report (late Jan 2027)
+- FY2026: revenue $331.8B (+18%), operating income $155.2B (+21%), non-GAAP EPS $17.28; cash capex $115.9B, FCF $67.0B (20% of revenue); ROIC 25.3%, 3-yr incremental ROIC 16.7%
+- New facts: $329.1B of datacenter leases signed, not yet commenced; $25B of notes (first large dollar bond since 2017, press); datacenter lives 15 → 25 years from FY2027; OpenAI license non-exclusive (Apr 27)
+- Board: Hoffman, Johnston and Walmsley not standing (Dec 8 meeting); Collison nominated; Di Sibio joined May 13
+- Outsider grade unchanged: Steward (not Outsider)
+
+### Status
+- **Thesis**: Unchanged (business Strengthened; price now ahead of it)
+- **PW EV**: $499 (12–18m) → $664 (5-yr) · **PW return/yr**: 6.9% (hurdle 13%) · **R/R**: 1.7 → 2.4 · **BAIT**: Quadruple → Single (I), Moderate
+- **Verbs**: non-holder Initiate → Watch (entry ≤$373) · holder Hold/Add<$420 → Hold. Bear $331 (−33%); PW EV +35% up. Evidence moved the value, price (+40% off the Jun 25 low) moved the verb.
+
+**Next trigger**: Q2 FY2027 results, late January 2027 (date not announced); annual meeting Dec 8, 2026.
+
+---
+
 ## [2026-05-01] — Earnings Q3 FY26 — Azure +40% / EPS +23% beat; $190B FY26 capex guide drove −5–6% sell-off; Q3 thesis-break DE-RISKED; PW EV $520→$499
 
 **Trigger**: Q3 FY26 earnings released April 29, 2026 (post-close). Operating beat clean; FY26 capex guide of ~$190B (vs. ~$80–90B Street est.) drove a −5–6% post-print sell-off to ≈$414.42.

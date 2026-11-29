@@ -1,0 +1,4 @@
+EXTRACT (WebFetch summaries) of three Item 5.02 8-Ks
+2026-05-14: Carmine Di Sibio appointed director effective 2026-05-13 (Audit and Compensation Committees). https://www.sec.gov/Archives/edgar/data/789019/000119312526224155/d125909d8k.htm
+2026-06-05: Reid Hoffman (director since 2017) will not stand for re-election at the 2026 annual meeting. https://www.sec.gov/Archives/edgar/data/789019/000119312526258667/d26760d8k.htm
+2026-11-05: Emma Walmsley (director since 2019) will not stand for re-election, notified Nov 4. https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm

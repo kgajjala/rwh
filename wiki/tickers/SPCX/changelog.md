@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-11-29] — Flight 15 ship catch, Apollo $40B GPU lease, price -9.6%
+
+**Trigger**: Starship Flight 15 (Nov 13-14); [8-K Oct 26](https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm) Apollo finance-lease commitment; Nov 4 director resignation ([8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm)).
+**Sources**: [update note](report/updates/2026-11-29.md) · [SOURCES](../../../raw/SPCX/SOURCES.md) · [StockAnalysis](https://stockanalysis.com/stocks/spcx/statistics/)
+
+### Scorecard
+- Compute pricing holds through the build — 🟡 Pending — next read is Q4 print, late January 2027
+- Build funds itself without cheap equity — 🟡 Pending — about $40B of leases, no stock sale found
+- Starship becomes reusable — 🟡 Pending — ship caught Nov 14, booster splashed down; no reflight
+
+### Changed
+- **Price**: $147.79 -> **$133.59** (Nov 27); 24th %ile of the range, -40.8% from high; short interest 3.15% of float
+- **Inputs**: unchanged; only spot moved. Base value $146 now sits above spot
+- **Funding**: Apollo lease adds fixed rent ahead of GPU revenue; fixed rate unset, closing expected before year-end
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $220 -> $220 · **PW return/yr**: 8.3% -> **10.5%** (hurdle 13%) · **R/R**: 3.0 -> **3.6** · **BAIT**: unchanged (Single, I)
+- **Verbs**: non-holder Watch (entry <=$120) · holder Hold
+
+**Next trigger**: Tesla meeting Dec 3 and merger terms; Q4 print late Jan 2027; Flight 16.
+
+---
+
 ## [2026-10-21] — Q3 2026 earnings + Tesla merger committees (v7.0 migration)
 
 **Trigger**: Q3 2026 results and call, Oct 20 ([8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm)); Musk confirmed SpaceX and Tesla special committees are studying a merger. First material event since the v3.0 ingest, so the page migrates to a v7 deep dive.

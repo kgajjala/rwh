@@ -72,7 +72,7 @@
 | 10g | ADBE | **Moderate** | **Double** (B+A) | PW EV $398 vs. $255.69 = **+56%**, no dividend; **9.2%/yr vs the 13% hurdle**. Free funnel and paused pricing defend the creative seat; organic ARR slowing toward 8%; CEO from the smaller business | 🟡 **Watch (entry ≤$216) / Hold** | 📅 MAX Nov 10–12; Q4 + FY27 guide Dec 9 |
 | 10h | ACN | **Moderate** | **Double** (B+A) | PW EV $254 vs. $195.05 = **+30%** + 3.51% yield; **8.9%/yr vs the 13% hurdle**. Bought 3% of itself at ~$131 in the trough; now ~3% organic growth, falling price, $8B of M&A | 🟡 **Watch (entry ≤$161) / Hold** | 📅 FY26 10-K mid-Oct; Q1 FY27 ~Dec 17 |
 | 10i | UNH | **Moderate** | **Double** (B+A) | PW EV $471 vs. $349.91 = **+35%** + 2.65% yield; **8.8%/yr vs the 13% hurdle**. CRUSH took $62 for a ≈$7 risk-weighted bill; spot now prices ≈32% Bear odds against my 30% | 🟡 **Watch (entry ≤$288) / Hold** | 📅 2027 outlook — by Dec 31; Fifth Circuit RADV ruling |
-| 10j | SPCX | **Low-Moderate** | **Single** (I) | PW EV $220 vs. $147.79 = **+49%**, no dividend; **8.3%/yr vs the 13% hurdle**. Compute revenue $7.6B in Q3 and a $33–37B Q1 guide, but the price already pays for my Base | 🟡 **Watch (entry ≤$120) / Hold** | 📅 Starship Flight 15 (Nov); Q4 print late Jan |
+| 10j | SPCX | **Low-Moderate** | **Single** (I) | PW EV $220 vs. $133.59 = **+65%**; **10.5%/yr vs the 13% hurdle**; R/R 3.6:1. Flight 15 ship catch; Apollo $40B lease | 🟡 **Watch (entry ≤$120) / Hold** | Tesla meeting Dec 3; Q4 late Jan 2027 |
 | 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $119 vs. $84.00 = **+41%**, no dividend; **7.2%/yr vs the 13% hurdle**. $14B of AI-cloud contracts at a ~13% IRR, $3.5B of 2026 capex, owner earnings at a five-year low | 🟡 **Watch (entry ≤$64) / Hold** | 📅 Q4 ~Feb 2027 |
 | 11 | ZG | Moderate (post-Q1; FTC overhang) | Single (B) | PW EV $50 vs. $30.98 = **+61%**; **10.0%/yr vs the 13% hurdle**; R/R 3.6:1. Q3 miss, 2026 growth guide cut to 10–11% | 🟡 **Watch (entry ≤$27) / Hold** | Q4 2026 + 2027 guide — mid-Feb 2027 |
 | 12 | SN | Low | Double (B+A) | PW EV $182 vs. $236.98 = **−23%**; **−5.1%/yr vs the 13% hurdle**; R/R 0.3:1. 35× adjusted EPS | 🔴 **Watch (entry ≤$99) / Trim** | Q4 FY2026 + FY2027 guide — Feb 2027 |
@@ -264,7 +264,7 @@
 | NFLX | **$60.93** (11/27/26) | $51 (25%) | $120 (50%) | $163 (25%) | **~$113** | **+86% (5yr); 13.2%/yr vs 13% hurdle; R/R 10.2:1** |
 | RIVN | **$12.16** (10/30/26) | $2 (30%) | $5.90 (45%) | $22 (25%) | **~$10.26** (incl. $1.50 optionality) | **−16% (5yr); −3.4%/yr vs 13% hurdle; R/R 1.0:1** |
 | NKE | **$37.32** (11/27/26) | $24.27 (30%) | $47.05 (50%) | $68.70 (20%) | **~$44.55** | **+19% + 4.4% yield (5yr); 8.0%/yr vs 13% hurdle; R/R 2.4:1** |
-| SPCX | **$147.79** (10/20/26) | $28 (25%) | $146 (50%) | $510 (25%) | **~$220** (incl. $13 optionality) | **+49% (5yr); 8.3%/yr vs 13% hurdle; R/R 3.0:1** |
+| SPCX | **$133.59** (11/27/26) | $28 (25%) | $146 (50%) | $511 (25%) | **~$220** | **+65% (5yr); 10.5%/yr vs 13% hurdle; R/R 3.6:1** |
 | CMG | **$31.89** (10/30/26) | $19 (30%) | $45 (50%) | $68 (20%) | **~$42** | **+31% (5yr); 5.6%/yr vs 13% hurdle; R/R 2.7:1** |
 | ONON | **$31.79** (11/27/26) | $22 (25%) | $58 (50%) | $92 (25%) | **~$57** | **+80% (5yr); 12.5%/yr vs 13% hurdle; R/R 5.9:1** |
 | ZG | **$30.98** (11/27/26) | $12 (30%) | $54 (50%) | $98 (20%) | **~$50** | **+61% (5yr); 10.0%/yr vs 13% hurdle; R/R 3.6:1** |

@@ -3,13 +3,13 @@
   "ticker": "SPCX",
   "company": "Space Exploration Technologies Corp.",
   "title": "SpaceX, Landlord to the AI Boom",
-  "dek": "Four months after the largest IPO in history, renting computers has become SpaceX's biggest business. What does $148 assume about the price of a watt of compute, and what does a Tesla merger do to the answer?",
-  "date": "2026-10-21",
-  "date_long": "October 21, 2026",
+  "dek": "Four months after the largest IPO in history, renting computers has become SpaceX's biggest business. What does $134 assume about the price of a watt of compute, and what does a Tesla merger do to the answer?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
   "status": "Active",
-  "price": 147.79,
-  "price_note": "Oct 20, 2026 close; ≈$161 overnight after the Q3 print",
-  "price_url": "https://finance.yahoo.com/quote/SPCX/",
+  "price": 133.59,
+  "price_note": "Nov 27, 2026 close",
+  "price_url": "https://stockanalysis.com/stocks/spcx/",
   "range52": [
    104.83,
    225.64
@@ -28,7 +28,7 @@
   "report_path": "../SPCX.md"
  },
  "verdict": {
-  "sentence": "SpaceX now earns real money, but at $148 the price already pays for my Base case of a compute business that keeps its pricing; the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
+  "sentence": "SpaceX now earns real money, and at $134 the price sits just under my Base-case value of a compute business that keeps its pricing, so the stock earns about what the Bull's tail adds; the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -39,14 +39,14 @@
   },
   "breaks_if": "Compute rental prices fall faster than the GPUs depreciate. Watch the Q1 2027 print against the $33–37B revenue guide, and the funding of a $35–40B capex quarter without selling stock low.",
   "multiple_label": "P/E on run-rate EPS",
-  "multiple": "≈75×",
+  "multiple": "≈67×",
   "bait": "Single (I)",
   "moat": "Wide in launch and Starlink; none yet in compute",
-  "next": "Tesla Q3 Oct 21; Flight 15 Nov",
+  "next": "📅 Merger terms; Q4 print late Jan 2027; Flight 16 (date open)",
   "price_implies": "~[[Priced-in.cagr]] EPS growth",
   "compounding": "[[Base.cagr]] EPS, but the multiple halves"
  },
- "call": "Q3 settled the first question about SpaceX: the AI build earns money. Super Intelligence revenue rose to $7.6B from $0.8B a year ago, the segment made a profit, and management guided Q1 2027 revenue to $33–37B, roughly a $140B run-rate. The price settled the second question too, in the other direction. At $148, about 75 times run-rate earnings, the stock needs FY2031 EPS near [[Priced-in.eps]] to earn an ordinary 10% a year. That is about 40% of the way from my Base case to my Bull. The Base assumes a 15 GW compute business whose rental price falls to a third of today's scarcity level, and on it the stock earns nothing. So the whole return rests on how long a watt of compute rents for $30–50 a year. Management's answer is that the price per watt is rising and short contracts capture it. Mine is that short contracts cut both ways, and that a $35–40B capex quarter has to be funded at whatever the stock price is. I give the Bear 25%; the price implies [[implied_bear]]. Excellent businesses, a price that leaves no room: [[pw_return]] a year, clearing 13% only at [[entry]].",
+ "call": "Q3 settled the first question about SpaceX: the AI build earns money. Super Intelligence revenue rose to $7.6B from $0.8B a year ago, the segment made a profit, and management guided Q1 2027 revenue to $33–37B, roughly a $140B run-rate. The price settled the second question too, in the other direction. At $134, about 67 times run-rate earnings, the stock needs FY2031 EPS near [[Priced-in.eps]] to earn an ordinary 10% a year. That is about a quarter of the way from my Base case to my Bull. The Base assumes a 15 GW compute business whose rental price falls to a third of today's scarcity level, and on it the stock earns about 2% a year. So the whole return rests on how long a watt of compute rents for $30–50 a year. Management's answer is that the price per watt is rising and short contracts capture it. Mine is that short contracts cut both ways, and that a $35–40B capex quarter has to be funded at whatever the stock price is. I give the Bear 25%; the price implies [[implied_bear]]. Excellent businesses, a price that leaves no room: [[pw_return]] a year, clearing 13% only at [[entry]].",
  "tests": [
   {
    "claim": "That compute pricing holds through the build.",
@@ -70,7 +70,7 @@
   },
   {
    "claim": "That Starship becomes a reusable launch system.",
-   "test": "both stages caught and a ship reflown by June 30, 2027 (Flight 15 in November is the first catch attempt).",
+   "test": "both stages caught and a ship reflown by June 30, 2027 (Flight 15 on Nov 14 caught the ship; the booster splashed down).",
    "if_fail": "move 10 points from Bull to Base (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**, entry [[test3.entry]]; V3 Starlink and Mobile V2 slip a year.",
    "shift": {
     "from": "Bull",
@@ -80,6 +80,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Flight 15 catches the ship, Apollo lease funds $40B of GPUs, and the stock falls 10%",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Compute pricing holds through the build",
+     "result": "pending",
+     "evidence": "no new revenue print; Q4 2026 on late January 2027 against $12B and the $33–37B Q1 guide"
+    },
+    {
+     "test": "The build funds itself without cheap equity",
+     "result": "pending",
+     "evidence": "Apollo commitment of about $40B of GPU finance leases, no common-stock sale found; Q4 capex of $35–40B still to be funded"
+    },
+    {
+     "test": "Starship becomes a reusable launch system",
+     "result": "pending",
+     "evidence": "Flight 15 caught Ship 42 on the tower after 14 orbits, but the booster splashed down; reflight not yet"
+    }
+   ]
+  },
   {
    "date": "2026-10-21",
    "title": "Q3 2026: compute turns profitable, and a Tesla merger is on the table",
@@ -1207,7 +1229,7 @@
     },
     {
      "cells": [
-      "📅 **Oct 21**, after the close",
+      "✅ Oct 21",
       "Tesla Q3 2026 print and call",
       "Tesla's side of the merger; it resets the market ratio"
      ]
@@ -1221,8 +1243,8 @@
     },
     {
      "cells": [
-      "📅 November",
-      "Starship Flight 15: first attempt to catch both stages",
+      "✅ Nov 14",
+      "Starship Flight 15: ship caught, booster splashed down",
       "Test 3"
      ]
     },
@@ -1414,7 +1436,7 @@
   "note": "Annual return = price change to the FY2031 value (no dividend). Probabilities apply to Bull, Base and Bear; competence is Outside, so Bull and Bear each get at least 25%. The Priced-in and Hurdle rows are solved along the Base→Bull path at a 30× exit. Option lines are added to the PW value. Source: author's model. Built with Claude."
  },
  "return_math": {
-  "compounding": "Base run-rate EPS grows [[Base.cagr]] a year to [[Base.eps]], but the multiple falls from about 75× to 30×, so the Base earns about nothing ([[Base.return]] a year). There is no dividend or buyback; net dilution runs 2% a year in the Base. All of the PW return above the Base comes from the Bull's tail, not from compounding at a flat multiple.",
+  "compounding": "Base run-rate EPS grows [[Base.cagr]] a year to [[Base.eps]], but the multiple falls from about 67× to 30×, so the Base earns about 2% ([[Base.return]] a year). There is no dividend or buyback; net dilution runs 2% a year in the Base. All of the PW return above the Base comes from the Bull's tail, not from compounding at a flat multiple.",
   "epv": "About $20–25 a share: run-rate net income of roughly $25B at 85% owner-earnings conversion, capitalized at 10%, plus $51B of net cash. About 85% of the price pays for growth. The Bear ([[Bear.value]]) sits just above EPV because it keeps Starlink growing while compute stalls.",
   "base_rate": "From a $140B run-rate, the Base grows revenue about 18% a year and the Bull about 38%; fewer than 2% of companies above $50B of sales have grown 20% a year in real terms for five years, so the Bull is possible-to-plausible only because the run-rate itself is brand new. The Base is probable only if the 2027 guide holds; it leans on management's own numbers.",
   "year_ten": "In the Bull, still growing at year ten on compute and Starlink Mobile. In the Base the terminal multiple does most of the work, since compute revenue per GW is assumed to fall.",

@@ -1,18 +1,18 @@
 # SPCX — Space Exploration Technologies Corp.
 
-> **Schema** v7.0 · **Updated** 2026-10-21 · **Status** Active
-> **Price** $147.79 verified Oct 20, 2026 close; ≈$161 overnight after the Q3 print ([Yahoo](https://finance.yahoo.com/quote/SPCX/)) · 52-wk $104.83–$225.64 · 36th %ile · −34.5% from high
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $133.59 verified Nov 27, 2026 close ([Yahoo](https://stockanalysis.com/stocks/spcx/)) · 52-wk $104.83–$225.64 · 24th %ile · −40.8% from high
 > **Type** Launch, LEO satellite connectivity and AI compute (Super Intelligence) under one roof · **Stage** Early growth · **Cyclical** No · **Competence** Outside
 
 ## Verdict
 
-**SpaceX now earns real money, but at $148 the price already pays for my Base case of a compute business that keeps its pricing; the probability-weighted case returns 8.3% a year against the 13% hurdle.**
+**SpaceX now earns real money, and at $134 the price sits just under my Base-case value of a compute business that keeps its pricing, so the stock earns about what the Bull's tail adds; the probability-weighted case returns 10.5% a year against the 13% hurdle.**
 
 🟡 **Non-holder: Watch (entry ≤$120)** · 🟡 **Holder: Hold**
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | P/E on run-rate EPS | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$220** | **8.3% (<13%)** | 19.7% EPS, but the multiple halves | 3.0:1 | ≤$120 | $220–$510 | ≥$510 | ≈75× | 0.0% | Single (I) | Wide in launch and Starlink; none yet in compute | 📅 Tesla Q3 Oct 21; Flight 15 Nov |
+| **$220** | **10.5% (<13%)** | 19.7% EPS, but the multiple halves | 3.6:1 | ≤$120 | $220–$510 | ≥$510 | ≈67× | 0.0% | Single (I) | Wide in launch and Starlink; none yet in compute | 📅 📅 Merger terms; Q4 print late Jan 2027; Flight 16 (date open) |
 
 **Breaks if**: Compute rental prices fall faster than the GPUs depreciate. Watch the Q1 2027 print against the $33–37B revenue guide, and the funding of a $35–40B capex quarter without selling stock low.
 
@@ -20,67 +20,42 @@
 
 ## The Call
 
-Q3 settled the first question about SpaceX: the AI build earns money. Super Intelligence revenue rose to $7.6B from $0.8B a year ago, the segment made a profit, and management guided Q1 2027 revenue to $33–37B, roughly a $140B run-rate. The price settled the second question too, in the other direction. At $148, about 75 times run-rate earnings, the stock needs FY2031 EPS near $7.93 to earn an ordinary 10% a year. That is about 40% of the way from my Base case to my Bull. The Base assumes a 15 GW compute business whose rental price falls to a third of today's scarcity level, and on it the stock earns nothing. So the whole return rests on how long a watt of compute rents for $30–50 a year. Management's answer is that the price per watt is rising and short contracts capture it. Mine is that short contracts cut both ways, and that a $35–40B capex quarter has to be funded at whatever the stock price is. I give the Bear 25%; the price implies 12%. Excellent businesses, a price that leaves no room: 8.3% a year, clearing 13% only at $120.
+Q3 settled the first question about SpaceX: the AI build earns money. Super Intelligence revenue rose to $7.6B from $0.8B a year ago, the segment made a profit, and management guided Q1 2027 revenue to $33–37B, roughly a $140B run-rate. The price settled the second question too, in the other direction. At $134, about 67 times run-rate earnings, the stock needs FY2031 EPS near $7.17 to earn an ordinary 10% a year. That is about a quarter of the way from my Base case to my Bull. The Base assumes a 15 GW compute business whose rental price falls to a third of today's scarcity level, and on it the stock earns about 2% a year. So the whole return rests on how long a watt of compute rents for $30–50 a year. Management's answer is that the price per watt is rising and short contracts capture it. Mine is that short contracts cut both ways, and that a $35–40B capex quarter has to be funded at whatever the stock price is. I give the Bear 25%; the price implies 22%. Excellent businesses, a price that leaves no room: 10.5% a year, clearing 13% only at $120.
 
 ## What I'd Have To Be Wrong About
 
-1. **That compute pricing holds through the build.** Test: Q1 2027 revenue (reported late April 2027) inside the $33–37B guide, with Q4 2026 Super Intelligence revenue at or above $12B (late January 2027). **If Fail →** move 10 points from Bull to Bear (PW EV $172, 3.1%/yr) → **Watch**, entry $93.
-2. **That the build funds itself without cheap equity.** Test: through the Q2 2027 10-Q (early August 2027), no common-stock sale beyond employee pay and announced acquisitions above 2% of shares, the investment-grade rating kept, and cash and securities above $40B. **If Fail →** move 10 points from Base to Bear (PW EV $209, 7.1%/yr) → **Watch**, entry $113; the reflexive funding loop is live.
-3. **That Starship becomes a reusable launch system.** Test: both stages caught and a ship reflown by June 30, 2027 (Flight 15 in November is the first catch attempt). **If Fail →** move 10 points from Bull to Base (PW EV $184, 4.5%/yr) → **Watch**, entry $100; V3 Starlink and Mobile V2 slip a year.
+1. **That compute pricing holds through the build.** Test: Q1 2027 revenue (reported late April 2027) inside the $33–37B guide, with Q4 2026 Super Intelligence revenue at or above $12B (late January 2027). **If Fail →** move 10 points from Bull to Bear (PW EV $172, 5.2%/yr) → **Watch**, entry $93.
+2. **That the build funds itself without cheap equity.** Test: through the Q2 2027 10-Q (early August 2027), no common-stock sale beyond employee pay and announced acquisitions above 2% of shares, the investment-grade rating kept, and cash and securities above $40B. **If Fail →** move 10 points from Base to Bear (PW EV $209, 9.3%/yr) → **Watch**, entry $113; the reflexive funding loop is live.
+3. **That Starship becomes a reusable launch system.** Test: both stages caught and a ship reflown by June 30, 2027 (Flight 15 on Nov 14 caught the ship; the booster splashed down). **If Fail →** move 10 points from Bull to Base (PW EV $184, 6.6%/yr) → **Watch**, entry $100; V3 Starlink and Mobile V2 slip a year.
 
-## Latest update: 2026-10-21 · Q3 2026: compute turns profitable, and a Tesla merger is on the table
+## Latest update: 2026-11-29 · Flight 15 catches the ship, Apollo lease funds $40B of GPUs, and the stock falls 10%
 
-- Starlink ARPU stabilizes — ✅ Pass — consumer ARPU $66 → $69 in Q3, the first sequential rise in the disclosed series
-- AI compute revenue arrives on schedule — ✅ Pass — Super Intelligence solutions and infrastructure revenue $7.0B, from $0.36B a year earlier; nameplate 1.7 GW
-- Management explains Cursor and the cash burn — ✅ Pass — Cursor added $608M of revenue in six weeks, but $23B of its $60B price is retention stock pay; Q4 capex guided to $35–40B
+- Compute pricing holds through the build — 🟡 Pending — no new revenue print; Q4 2026 on late January 2027 against $12B and the $33–37B Q1 guide
+- The build funds itself without cheap equity — 🟡 Pending — Apollo commitment of about $40B of GPU finance leases, no common-stock sale found; Q4 capex of $35–40B still to be funded
+- Starship becomes a reusable launch system — 🟡 Pending — Flight 15 caught Ship 42 on the tower after 14 orbits, but the booster splashed down; reflight not yet
 
-SpaceX reported its second quarter as a public company after the close on October 20. Revenue was $14.6 billion, up 161% and about $1.8 billion above the roughly $12.8 billion consensus. Adjusted EBITDA was $8.8 billion, and diluted GAAP EPS was $0.35 against about $0.13 expected ([release](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm)). The stock closed at $147.79 before the print and traded near $161 overnight. This report uses the verified close, and a $161 open would lower the PW return by about two points without changing a verb.
+No earnings print in this window; three things moved the page. The stock closed at $133.59 on November 27, down 9.6% from the $147.79 I used on October 21 and 41% below the $225.64 high ([StockAnalysis](https://stockanalysis.com/stocks/spcx/statistics/)). The 52-week range is carried from the prior page, not re-verified.
 
-| Q3 2026 | Reported | Consensus | Year ago |
-|---|---|---|---|
-| Revenue | **$14.58B** | ≈$12.8B `[Analyst consensus]` | $5.58B |
-| Adjusted EBITDA | **$8.81B** | — | $2.17B |
-| Diluted EPS (GAAP) | **$0.35** | ≈$0.13 `[Analyst consensus]` | $(0.36) |
-| Capex | $19.59B | — | $6.88B |
-| Starlink consumer subscribers | 13.6M | — | 7.2M |
-| Nameplate compute | 1.7 GW | — | 0.6 GW |
+**Flight 15 caught the ship, not the booster.**
+- On November 13–14 Ship 42 reached orbit, deployed 26 Starlink V3 satellites, flew about 14 orbits and was caught by the Pad 2 tower, the first catch of a Starship upper stage ([New Space Economy](https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/)).
+- Booster 22 skipped its tower catch and splashed down in the Gulf after what one outlet attributed to engine underperformance. Reports differ on the cause and SpaceX has not given one that I could find.
+- Test 3 needs both stages caught and a ship reflown by June 30, 2027. Half of it is done; it stays Pending. Flight 16 (Ship 43, Booster 23, first from Florida's pad 39A) has no date.
 
-*Source: Q3 release; consensus from [Benzinga](https://www.benzinga.com/quote/SPCX/earnings-forecasts) before the print.*
+**The funding answer is leases, not stock.** An [8-K filed October 26](https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm) discloses a binding commitment letter with an Apollo-managed lessor to buy GPU pods and lease them to SpaceX under a master finance lease, about $40 billion of principal over 5 to 5.25 years per schedule. Closing is expected before year-end 2026 and lease schedules start in the first half of 2027. This is the first number on how the $35–40 billion capex quarter gets paid for. It keeps test 2 intact, since no common stock is sold, but it adds fixed rent ahead of the GPUs' revenue and I count it as debt in the survivability read. The fixed rate is not yet set.
 
-**What drove it.**
-- **Super Intelligence revenue tripled from Q2 to $7.6 billion.** $608 million of it came from Cursor's first six weeks, and almost all the rest from cloud-services contracts as nameplate compute rose from 1.4 to 1.7 GW. The segment made $431 million of operating profit after $1.2 billion of Cursor stock pay, against a $1.3 billion loss in Q2.
-- **Connectivity grew 69% with a 45% margin**, including about three points of one-time tariff refunds. Consumer ARPU rose for the first time in the disclosed series, to $69 from $66.
-- **Space was roughly breakeven** on $1.8 billion of revenue.
-- **Capex was $19.6 billion and cash fell about $10 billion in the quarter**, to $90 billion of cash and securities.
+**Board.** Director Donald Harrison resigned on November 4 with no stated disagreement ([8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm)). I do not treat it as material to the decision.
 
-**Guidance.**
-- **Q4 capex of $35–40 billion**, about double Q3.
-- **Q1 2027 revenue of $33–37 billion**, which management said reflects "increased visibility into our compute contract pipeline."
-- **The $100 billion December ARR goal**, reaffirmed.
+**Context, not reasons.** Short interest is 137 million shares, 3.15% of float, down 2.8% from the prior month. The consensus target is $256 from 41 analysts, a Buy rating ([StockAnalysis](https://stockanalysis.com/stocks/spcx/statistics/)) `[Analyst consensus]`. I did not check Form 4 filings (gap). I found no merger terms and no CEO appearance with new strategy detail in the window; the Tesla annual meeting on December 3 carries no merger vote.
 
-Management chose to guide a quarter further out than it needed to. That reads as confidence, and it also sets a public bar for test 1.
+**The verdict.** Nothing in the inputs moved, so the scenario values stay where they were and only the price changed. At $133.59 the PW EV of $220 returns 10.5% a year, up from 8.3%, and the R/R is 3.6:1. That is still short of 13%, so the non-holder verb stays **Watch** with entry at $120, and the holder verb stays **Hold**. The price now sits below my Base-case value of $146, which means the Base earns a little over 1.5% a year and the rest of the return is the Bull's tail. The verb is unchanged, so no bias check was needed.
 
-**Management's points.**
-- **Musk on compute.** He was "highly confident" of 10 GW of new compute in 2027 and "would be surprised" by fewer than 13 GW in total by the end of 2027. He prefers short contracts at spot prices because "the value of compute per watt will increase over time."
-- **Johnsen on returns and funding.** Pricing is "slightly above the high end of the $30 to $50 per watt range," with paybacks under a year. Funding will come from operating cash, investment-grade debt and "the whole value chain."
-- **Musk on revenue.** He put end-2027 ARR at "somewhere between $500 billion and $1 trillion." Shotwell's reply on the call was "On that crazy note." I give that path a 2% weight as an option line.
-- **Musk on Tesla.** Both companies formed special committees, he is recused, and the deal is "not a certainty." He framed Tesla's required vote of 50% of all shares as "quite a high hurdle."
-
-**What wasn't answered.** Nobody gave a 2027 capex figure or a funding mix for 10 GW. At industry costs near $40 billion per GW, 10 GW is about $400 billion. No one said how long the GPUs are depreciated over, and no one split cloud revenue by customer. These are the numbers the key debate turns on.
-
-**What it does to the debate.** Q3 resolves the July page's open questions in management's favor: the compute revenue arrived, ARPU turned, and the Cursor cost is now disclosed. It also sharpens the main question. Blended Super Intelligence revenue per gigawatt was about $16.6 billion a year, a third of the headline rental price, and the company is about to more than double its capacity in two quarters. The build is now big enough that SpaceX's own supply moves the price it earns.
-
-**The verdict.** I migrated the page to a segment model based on the guided run-rate, with competence Outside and the Bear weighted at 25%. PW EV is now about $220 a share, up from $185 in July, mostly because the Base starts from a $140 billion run-rate rather than $18.7 billion of 2025 revenue. The price rose about as much, so the PW return is 8.3% against 13%. The non-holder verb stays **Watch**, with entry at about $120, up from $110. The holder verb is **Hold**. The verb is unchanged, so no bias check was needed.
-
-**Appearances in the window (July 13 – October 20).** Two earnings calls (Q2 on August 4 and Q3 on October 20) plus IPO-period media. I found no CEO podcast or conference transcript with strategy detail beyond the calls.
-
-**Merger.** I treat it as an option line: about −$8 a share at 65% for the premium SpaceX would likely pay. The full exchange-ratio analysis is in the [merger study](../../insights/SPCX-TSLA-merger-exchange-ratio-2026-10-21.md).
+**Earlier updates**: [2026-10-21 · Q3 2026: compute turns profitable, and a Tesla merger is on the table](report/updates/2026-10-21.md)
 
 ---
 
 ## Deep Dive: SpaceX, Landlord to the AI Boom
 
-*Four months after the largest IPO in history, renting computers has become SpaceX's biggest business. What does $148 assume about the price of a watt of compute, and what does a Tesla merger do to the answer?*
+*Four months after the largest IPO in history, renting computers has become SpaceX's biggest business. What does $134 assume about the price of a watt of compute, and what does a Tesla merger do to the answer?*
 
 **Contents**: [Business Overview](#business-overview) · [Super Intelligence: A Toll Road or a Commodity?](#super-intelligence-a-toll-road-or-a-commodity) · [Starlink and Starship: The Part That Already Works](#starlink-and-starship-the-part-that-already-works) · [Musk, Capital Allocation and Incentives](#musk-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
@@ -238,7 +213,7 @@ The growth levers are visible. Shotwell said Starlink is contracted on about 12,
 
 I don't underwrite that. But even my Base case has Connectivity compounding about 17% a year from its $26 billion run-rate at a 45% margin. That is a business worth several hundred billion dollars by itself.
 
-What Starlink needs is capacity, and capacity depends on Starship. Flight 14 in September reached orbit for the first time and deployed 26 V3 satellites, adding about 26 terabits per second of downlink, roughly ten Falcon 9 launches' worth on a half-loaded rocket. Flight 15, expected in November, will try to catch both the booster and the ship. Musk called success "more likely than not" and said Starship should fly weekly in the first half of 2027. His Starship timelines have slipped before: the first operational flights were expected years earlier than September 2026. So I treat the 2027 cadence as Bull-case material and make full reuse by mid-2027 my third test.
+What Starlink needs is capacity, and capacity depends on Starship. Flight 14 in September reached orbit for the first time and deployed 26 V3 satellites, adding about 26 terabits per second of downlink, roughly ten Falcon 9 launches' worth on a half-loaded rocket. Flight 15, on November 14, caught the ship on the tower for the first time but skipped the booster catch. Musk called success "more likely than not" and said Starship should fly weekly in the first half of 2027. His Starship timelines have slipped before: the first operational flights were expected years earlier than September 2026. So I treat the 2027 cadence as Bull-case material and make full reuse by mid-2027 my third test.
 
 The Space segment itself matters less than what it enables. Its revenue grew 6% in the third quarter to $1.8 billion and it lost $7 million. SpaceX flew 90% of the world's mass to orbit, China about 6%, everyone else 4%. The segment's job is to make satellites and, eventually, orbital data centers cheap to deploy. On that, its record is the best of any company in this wiki.
 
@@ -349,35 +324,35 @@ In the Base, Super Intelligence grows about 19% a year to roughly $250 billion o
 
 | Case | Prob. | 3P | Super Intelligence growth / margin | Connectivity growth / margin | Space growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Bull** | 25% | Plausible | +41.4% / 35.0% | +26.7% / 50.0% | +14.0% / 20.0% | +1.5% | $14.59 | 49.0% | 35.0× GAAP EPS | $510 | 28.1% | 7.4% | About 30 GW installed by 2031 renting near $20B per GW-year: Super Intelligence revenue about $600B at a 35% operating margin; Starlink compounds about 27% a year from its run-rate as V3 and Mobile V2 fill; Starship makes Space profitable. 35× a business still growing fast. |
-| **Base** | 50% | Probable | +18.7% / 25.0% | +17.0% / 45.0% | +5.0% / 10.0% | +2.0% | $4.87 | 19.7% | 30.0× GAAP EPS | $146 | -0.2% | 7.0% | Management's 13 GW lands about a year late, then about 15 GW renting near $16B per GW-year as GPU prices deflate: Super Intelligence revenue about $250B at a cloud-like 25% margin; Starlink about 17% a year at 45%; 2% a year dilution from stock pay and funding. |
-| **Bear** | 25% | Probable | +2.5% / 12.0% | +9.0% / 35.0% | -3.2% / -5.0% | +4.5% | $1.27 | -8.6% | 22.0× GAAP EPS | $28 | -28.4% | 5.9% | Compute turns into a commodity: rental prices fall faster than chips depreciate, Super Intelligence revenue stalls near $120B at a 12% margin, and the build is funded partly with equity sold low (4.5% a year dilution). Starlink keeps growing but cannot carry the price. |
-| **Priced-in (10%/yr)** | — | diagnostic | +28.4% / 29.3% | +21.1% / 47.1% | +8.8% / 14.3% | +1.8% | $7.93 | 31.9% | 30.0× GAAP EPS | $238 | 10.0% | 7.0% | Solved along Base → Bull for 10%/yr |
-| **Hurdle (13%/yr)** | — | diagnostic | +31.2% / 30.5% | +22.3% / 47.7% | +9.9% / 15.5% | +1.7% | $9.08 | 35.5% | 30.0× GAAP EPS | $272 | 13.0% | 7.0% | Solved along Base → Bull for 13%/yr |
+| **Bull** | 25% | Plausible | +41.4% / 35.0% | +26.7% / 50.0% | +14.0% / 20.0% | +1.5% | $14.59 | 49.0% | 35.0× GAAP EPS | $510 | 30.8% | 7.4% | About 30 GW installed by 2031 renting near $20B per GW-year: Super Intelligence revenue about $600B at a 35% operating margin; Starlink compounds about 27% a year from its run-rate as V3 and Mobile V2 fill; Starship makes Space profitable. 35× a business still growing fast. |
+| **Base** | 50% | Probable | +18.7% / 25.0% | +17.0% / 45.0% | +5.0% / 10.0% | +2.0% | $4.87 | 19.7% | 30.0× GAAP EPS | $146 | 1.8% | 7.0% | Management's 13 GW lands about a year late, then about 15 GW renting near $16B per GW-year as GPU prices deflate: Super Intelligence revenue about $250B at a cloud-like 25% margin; Starlink about 17% a year at 45%; 2% a year dilution from stock pay and funding. |
+| **Bear** | 25% | Probable | +2.5% / 12.0% | +9.0% / 35.0% | -3.2% / -5.0% | +4.5% | $1.27 | -8.6% | 22.0× GAAP EPS | $28 | -26.9% | 5.9% | Compute turns into a commodity: rental prices fall faster than chips depreciate, Super Intelligence revenue stalls near $120B at a 12% margin, and the build is funded partly with equity sold low (4.5% a year dilution). Starlink keeps growing but cannot carry the price. |
+| **Priced-in (10%/yr)** | — | diagnostic | +26.3% / 28.4% | +20.3% / 46.7% | +8.0% / 13.4% | +1.8% | $7.17 | 29.3% | 30.0× GAAP EPS | $215 | 10.0% | 7.0% | Solved along Base → Bull for 10%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +29.1% / 29.6% | +21.4% / 47.3% | +9.1% / 14.6% | +1.8% | $8.20 | 32.8% | 30.0× GAAP EPS | $246 | 13.0% | 7.0% | Solved along Base → Bull for 13%/yr |
 | Option: Orbital compute and Musk's $500B+ ARR path | 2% | possible |  |  |  |  |  |  |  | $900 |  |  | Musk's end-2027 ARR target of $500B–$1T met and sustained, then orbital data centers on a reusable Starship; possible, not plausible |
-| Option: Tesla merger: premium paid to Tesla holders | 65% | possible |  |  |  |  |  |  |  | $-8 |  |  | about a 4% transfer of value to Tesla holders if the deal closes on PW terms (see the merger chapter) |
-| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $220 | 8.3% |  |  |
+| Option: Tesla merger: premium paid to Tesla holders | 65% | possible |  |  |  |  |  |  |  | −$8 |  |  | about a 4% transfer of value to Tesla holders if the deal closes on PW terms (see the merger chapter) |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $220 | 10.5% |  |  |
 
 *Annual return = price change to the FY2031 value (no dividend). Probabilities apply to Bull, Base and Bear; competence is Outside, so Bull and Bear each get at least 25%. The Priced-in and Hurdle rows are solved along the Base→Bull path at a 30× exit. Option lines are added to the PW value. Source: author's model. Built with Claude.*
 
 | Return math |  |
 |---|---|
-| PW return/yr vs. hurdle | **8.3% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$120. 10-year Treasury 5.15%; the hurdle sits 7.9 points above it. |
-| Compounding at a flat multiple | Base run-rate EPS grows 19.7% a year to $4.87, but the multiple falls from about 75× to 30×, so the Base earns about nothing (-0.2% a year). There is no dividend or buyback; net dilution runs 2% a year in the Base. All of the PW return above the Base comes from the Bull's tail, not from compounding at a flat multiple. |
-| Optionality | Orbital compute and Musk's $500B+ ARR path: 2% × $900 = $18.0; Tesla merger: premium paid to Tesla holders: 65% × $-8 = $-5.2 |
-| Price-implied expectations | At 10%, spot needs $7.93 of per-share earnings in the terminal year (31.9% a year) at 30×. |
+| PW return/yr vs. hurdle | **10.5% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$120. 10-year Treasury 5.15%; the hurdle sits 7.9 points above it. |
+| Compounding at a flat multiple | Base run-rate EPS grows 19.7% a year to $4.87, but the multiple falls from about 67× to 30×, so the Base earns about 2% (1.8% a year). There is no dividend or buyback; net dilution runs 2% a year in the Base. All of the PW return above the Base comes from the Bull's tail, not from compounding at a flat multiple. |
+| Optionality | Orbital compute and Musk's $500B+ ARR path: 2% × $900 = $18.0; Tesla merger: premium paid to Tesla holders: 65% × −$8 = −$5.2 |
+| Price-implied expectations | At 10%, spot needs $7.17 of per-share earnings in the terminal year (29.3% a year) at 30×. |
 | EPV floor | About $20–25 a share: run-rate net income of roughly $25B at 85% owner-earnings conversion, capitalized at 10%, plus $51B of net cash. About 85% of the price pays for growth. The Bear ($28) sits just above EPV because it keeps Starlink growing while compute stalls. |
 | Base rate / 3P | From a $140B run-rate, the Base grows revenue about 18% a year and the Bull about 38%; fewer than 2% of companies above $50B of sales have grown 20% a year in real terms for five years, so the Bull is possible-to-plausible only because the run-rate itself is brand new. The Base is probable only if the 2027 guide holds; it leans on management's own numbers. |
 | Terminal-growth check | Implied perpetual growth at 10%: Bull 7.4%, Base 7.0%, Bear 5.9%, all above the 5.15% Treasury, so every case leans on growth beyond year five. I accept the flag for the Bull and Base, whose stories still grow at year five; the Bear's 22× is generous for a business whose compute stalls. |
-| Break-even and price-implied Bear odds | Break-even <0% against 25% assigned; price-implied 12% at 10%. |
+| Break-even and price-implied Bear odds | Break-even 9% against 25% assigned; price-implied 22% at 10%. |
 | Year ten | In the Bull, still growing at year ten on compute and Starlink Mobile. In the Base the terminal multiple does most of the work, since compute revenue per GW is assumed to fall. |
-| R/R | **3.0:1** (Bull +245% / Bear −81%) |
+| R/R | **3.6:1** (Bull +282% / Bear −79%) |
 
 *Computed rows come from model.json; EPV, base rate, year ten and the terminal-growth reading are the author's. Built with Claude.*
 
-At a 10% cost of equity and a 30× exit, the price needs FY2031 EPS of about $7.93, roughly 31.9% growth a year from the run-rate. That is about 40% of the way from my Base to my Bull: a compute business that keeps most of today's pricing while it quadruples in size. In scenario terms, the price implies a 12% chance of the Bear against my 25%.
+At a 10% cost of equity and a 30× exit, the price needs FY2031 EPS of about $7.17, roughly 29.3% growth a year from the run-rate. That is about a quarter of the way from my Base to my Bull: a compute business that keeps most of today's pricing while it quadruples in size. In scenario terms, the price implies a 22% chance of the Bear against my 25%.
 
-To earn 13% a year, SpaceX would need about $9.08 of EPS, more than halfway to the Bull. Weighting the cases 25/50/25 and adding the two option lines (Musk's $500 billion-plus revenue path at 2%, the Tesla premium at minus) gives about $220 a share and 8.3% a year. The price that clears the hurdle on the same cases is about $120. The Bull returns 28.1% a year and carries almost all of the upside; R/R is 3.0:1, but the Base earns nothing. Capitalizing today's earnings with no growth gives about $20–25 a share, so about 85% of the price pays for growth.
+To earn 13% a year, SpaceX would need about $8.20 of EPS, more than halfway to the Bull. Weighting the cases 25/50/25 and adding the two option lines (Musk's $500 billion-plus revenue path at 2%, the Tesla premium at minus) gives about $220 a share and 10.5% a year. The price that clears the hurdle on the same cases is about $120. The Bull returns 30.8% a year and carries almost all of the upside; R/R is 3.6:1, but the Base earns nothing. Capitalizing today's earnings with no growth gives about $20–25 a share, so about 85% of the price pays for growth.
 
 *Confidence note: I cannot judge Starship's path to rapid reuse, or how fast AI-compute rental prices normalize; both are frontier questions, which is why the scenario weights are wide.*
 
@@ -385,9 +360,9 @@ To earn 13% a year, SpaceX would need about $9.08 of EPS, more than halfway to t
 
 SpaceX is better than the market thought in July, when I first wrote about it at $145. The compute business turned profitable a quarter early, Starlink's prices turned up, and management's own revenue targets now look conservative. If you asked me which company in this wiki has the most remarkable set of businesses, I would probably say this one.
 
-But the stock is back near where it was, so the improvement went into a higher bar. At $148 the price already assumes the compute business keeps a good part of its scarcity pricing while it grows several times over, and that it gets funded on good terms. That is possible. Management believes it, and it has delivered on everything financial it has promised so far. It is not a case I would pay for in advance, because the contracts that capture rising prices will also pass on falling ones, and the build is large enough to help make prices fall.
+But the stock is back near where it was, so the improvement went into a higher bar. At $134 the price still assumes the compute business keeps a good part of its scarcity pricing while it grows several times over, and that it gets funded on good terms. That is possible. Management believes it, and it has delivered on everything financial it has promised so far. It is not a case I would pay for in advance, because the contracts that capture rising prices will also pass on falling ones, and the build is large enough to help make prices fall.
 
-What would change my mind? The Q4 and Q1 prints will show whether $33–37 billion of quarterly revenue arrives with its margins intact. The next three quarters will show how a $35–40 billion capex quarter gets financed. Flight 15 and its successors will show whether Starship becomes the cheap, reusable rocket that every long-run plan here assumes. The price at which I would buy on today's cases is about $120. Until then I'll watch, and I'll watch the merger terms as closely as the rockets.
+What would change my mind? The Q4 and Q1 prints will show whether $33–37 billion of quarterly revenue arrives with its margins intact. The next three quarters will show how a $35–40 billion capex quarter gets financed. Flight 15 caught the ship but lost the booster catch, so Flight 16 and its successors will show whether Starship becomes the cheap, reusable rocket that every long-run plan here assumes. The price at which I would buy on today's cases is about $120. Until then I'll watch, and I'll watch the merger terms as closely as the rockets.
 
 Here are the three tests written as kill criteria, each with its consequence fixed in advance:
 
@@ -467,7 +442,7 @@ Cycle position: not meaningful; the company has reported positive operating inco
 
 | Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
 |---|---|---|---|---|
-| ⚠️ **Compute price normalization**: short contracts reprice down as GPU supply catches up | Critical | Med | 🔴 **No**: the price implies 12% Bear odds | Q1 2027 revenue below $33B (test 1) |
+| ⚠️ **Compute price normalization**: short contracts reprice down as GPU supply catches up | Critical | Med | 🔴 **No**: the price implies 22% Bear odds | Q1 2027 revenue below $33B (test 1) |
 | ⚠️ **Funding the build** (reflexive loop): Q4 capex $35–40B against $90B of cash; 2027 plan implies several hundred billion | High | Med | Partly | Equity sold below value or the IG rating lost (test 2) |
 | ⚠️ **Musk key-person and control**: 84% of votes, no key-person insurance, CEO of Tesla too; the charter renounces some corporate opportunities | High | Low | Partly | Musk's time or a conflicted Tesla deal visibly costs SpaceX holders |
 | ⚠️ **Tesla merger premium** paid from SpaceX holders | Med | Med | Partly | A premium above 20%, or a deal without a majority-of-minority vote at Tesla |
@@ -486,9 +461,9 @@ Reflexive loop: **funding**. The compute plan needs outside capital for at least
 | Date | Catalyst | Why it matters |
 |---|---|---|
 | ✅ Oct 20 | Q3 2026 print and call; Q1 2027 guide $33–37B; merger committees disclosed | Update note |
-| 📅 **Oct 21**, after the close | Tesla Q3 2026 print and call | Tesla's side of the merger; it resets the market ratio |
+| ✅ Oct 21 | Tesla Q3 2026 print and call | Tesla's side of the merger; it resets the market ratio |
 | 📅 Oct 25 and Nov 9 | Scheduled lockup releases (per IPO terms) | Supply |
-| 📅 November | Starship Flight 15: first attempt to catch both stages | Test 3 |
+| ✅ Nov 14 | Starship Flight 15: ship caught, booster splashed down | Test 3 |
 | 📅 Dec 3 | Tesla annual meeting (no merger item on the agenda) | Barclays sees terms possibly before it |
 | 📅 Late Jan 2027 | Q4 2026 print: the $100B ARR promise, Q4 SI revenue | Test 1 (first half) |
 | 📅 Late Apr 2027 | Q1 2027 print against the $33–37B guide | Test 1 |

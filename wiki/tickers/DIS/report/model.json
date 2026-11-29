@@ -1,0 +1,59 @@
+{
+ "spot": 127.24,
+ "dps": 2.0,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.0494,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "ENT": "Entertainment (ex A+E)",
+  "SPT": "Sports",
+  "EXP": "Experiences"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 1.731,
+  "corp_pct": 0.0145,
+  "other": -2.328,
+  "tax": 0.22,
+  "segments": {
+   "ENT": {"rev": 45.752, "margin": 0.1054},
+   "SPT": {"rev": 18.342, "margin": 0.1643},
+   "EXP": {"rev": 38.986, "margin": 0.2824}
+  },
+  "sbc_pct": 0.016,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.06,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 19, "basis": "eps", "tax": 0.215,
+   "dilution": 0.007, "buyback": 0.038,
+   "segments": {"ENT": {"g": 0.06, "m": 0.16}, "SPT": {"g": 0.05, "m": 0.17}, "EXP": {"g": 0.08, "m": 0.305}},
+   "tier": "Plausible",
+   "story": "Streaming revenue compounds near 12% a year on international content, a free tier and the Disney+ and Hulu merger, so Entertainment grows 6% and its margin reaches 16% as linear shrinks into a smaller drag. ESPN's direct-to-consumer subscribers offset rights inflation (Sports 5% growth, 17% margin). Experiences grows 8% as the Orlando, Anaheim and cruise capacity opens and earns double-digit returns, with margin at 30.5%. Buybacks retire 3.8% a year. FY2031 adjusted EPS times 19, about where the stock trades on FY2027 earnings."
+  },
+  "Base": {
+   "role": "base", "prob": 0.45, "pe": 17, "basis": "eps", "tax": 0.22,
+   "dilution": 0.007, "buyback": 0.033,
+   "segments": {"ENT": {"g": 0.045, "m": 0.135}, "SPT": {"g": 0.04, "m": 0.16}, "EXP": {"g": 0.065, "m": 0.29}},
+   "tier": "Probable",
+   "story": "Entertainment revenue grows 4.5% a year (streaming up high single digits, linear down high single digits) and its margin widens from 10.5% to 13.5% as the $3 billion efficiency program lands. Sports grows 4% with the margin at 16% after rights inflation. Experiences grows 6.5% and its margin edges up to 29% as new capacity opens and pre-opening costs fade. Net interest and minority share rise 6% a year as payouts run ahead of free cash flow. Buybacks retire 3.3% a year, 2.6% net. FY2031 adjusted EPS times 17, a little below today's multiple on FY2027 consensus."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.30, "pe": 12, "basis": "eps", "tax": 0.225,
+   "dilution": 0.008, "buyback": 0.02,
+   "segments": {"ENT": {"g": 0.015, "m": 0.09}, "SPT": {"g": 0.02, "m": 0.12}, "EXP": {"g": 0.035, "m": 0.25}},
+   "tier": "Probable",
+   "story": "A consumer downturn lands in the middle of a $9 billion-a-year capex program: Experiences grows 3.5% and its margin falls to 25% under pre-opening costs, softer Asia and promotions. Linear erodes faster than streaming grows and a bigger content budget holds Entertainment at 9%. Sports rights inflation caps the margin at 12%. The FCC licence dispute and a leveraged buyback add cost. Buybacks slow to 2% a year. FY2031 adjusted EPS times 12, a legacy-media multiple."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (10%/yr)", "target_return": 0.1, "pe": 17, "path": ["Base", "Bull"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 17, "path": ["Base", "Bull"]}
+ },
+ "optionality": []
+}

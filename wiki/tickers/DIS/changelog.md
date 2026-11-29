@@ -4,6 +4,35 @@ Append-only. Most recent entry first.
 
 ---
 
+## 2026-11-29 — Q3 and Q4 FY2026 results, FCC lawsuit, v7 migration
+
+**Trigger**: Q3 FY2026 results (Aug 5) and Q4/FY2026 results with the FY2026 10-K (Nov 17); the dividend raise to $2.00, a $9B buyback, the retirement of the SVOD operating-income line, and an FCC lawsuit. Page migrated from v3 to a v7 deep dive. [Q4 release](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000056/fy2026_q3xerxex991.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm).
+**Sources**: raw/DIS/press-releases/2026-08-05-Q3-FY2026-results.txt, 2026-11-17-Q4-FY2026-results.txt; raw/DIS/transcripts/2026-08-05-Q3-FY2026-transcript.txt, 2026-11-17-Q4-FY2026-transcript.txt; raw/DIS/filings/DIS-10K-FY2026-full.txt; raw/DIS/xbrl/; gaps in raw/DIS/SOURCES.md.
+
+### Scorecard
+- Streaming margin reaches the 10% FY2026 target — ✅ Pass — 11.5% for the year, 13.6% in Q4
+- Domestic attendance improves and per-capita spending holds above +3% — ✅ Pass — attendance +3% and per-capita +4% in Q3 and Q4 without the 53rd week
+- Sports operating income decline stays within the guided −14% in Q3 — 🔴 Fail on its wording (−17%), not structural (Q4 +53%, FY +7%); no consequence applied
+- Other old triggers: FCC outcome 🟡 Pending (suit filed Aug 18, no ruling found); capital-return discipline ✅ Pass ($9B buyback, dividend +33%)
+
+### Changed
+- **Price** $98.84 → $127.24 (+29%); 52-week range $92.19–$127.48, 0.2% below the high.
+- **FY2026**: revenue $102.3B (+8%), segment operating income $19.7B (+12%), adjusted EPS $7.02 (+18%; +16% without the 53rd week), free cash flow $10.6B, buybacks $9.0B, dividends $2.6B, borrowings $44.5B.
+- **FY2027 guide**: double-digit adjusted EPS growth, segment operating income +~8%, capex ~$9B, free cash flow ~$11B, buybacks ~$9B; Q1 segment operating income ~$5.4B; $3B efficiency program by FY2029.
+- **Disclosure**: SVOD operating income, equity income in Entertainment and consumer products in Experiences all change from Q1 FY2027.
+- **Valuation basis**: moved to the v7 hurdle-derived entry; Bull $263 (25%) / Base $190 (45%) / Bear $78 (30%).
+- **Outsider grade**: Steward (not Outsider) → Outsider-leaning (86M shares retired in FY2026 at about $105).
+- **Netflix** withdrew its Warner Bros. bid in February 2026; Paramount Skydance is the bidder.
+
+### Status
+- **Thesis**: Unchanged (earnings stronger, price caught up)
+- **PW EV**: $146 → $175 · **PW return/yr**: n/a → 8.1% (hurdle 13%) · **R/R**: 4.7 → 2.7 · **BAIT**: Double-triple → Single (I), Moderate
+- **Verbs**: non-holder Watch (entry ≤$102) · holder Hold
+
+**Next trigger**: Q1 FY2027 results, early February 2027 (date not announced): segment operating income against the $5.4B guide.
+
+---
+
 ## 2026-07-01 — v3 Initial Ingest
 
 **Trigger**: User requested a first-run wiki ingest ("run an update for DIS stock"); no prior DIS page, raw/ folder, or wiki reference existed. Workflow A per CLAUDE.md. Timing is material — this ingest lands ~3.5 months after Josh D'Amaro became Disney's CEO (March 18, 2026, succeeding Bob Iger) and captures the first full earnings cycle of the new leadership era.

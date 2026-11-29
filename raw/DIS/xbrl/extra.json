@@ -1,0 +1,50 @@
+{
+ "entity": "WALT DISNEY CO/",
+ "cik": "0001744489",
+ "series": {
+  "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest!": {
+   "2017": 45.004,
+   "2018": 54.393,
+   "2019": 94.773,
+   "2020": 88.728,
+   "2021": 94.31,
+   "2022": 100.135,
+   "2023": 105.501,
+   "2024": 106.739,
+   "2025": 114.008,
+   "2026": 118.705
+  },
+  "NetCashProvidedByUsedInOperatingActivities": {
+   "2016": 13.136,
+   "2017": 12.343,
+   "2018": 14.295,
+   "2023": 9.866,
+   "2024": 13.971,
+   "2025": 18.101,
+   "2026": 19.27
+  },
+  "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": {
+   "2016": 13.136,
+   "2017": 12.343,
+   "2018": 14.295,
+   "2019": 5.984,
+   "2020": 7.616,
+   "2021": 5.566,
+   "2022": 6.002,
+   "2023": 9.866,
+   "2024": 13.971
+  },
+  "OperatingLeaseLiabilityNoncurrent!": {
+   "2019": 2.77,
+   "2021": 2.983,
+   "2022": 3.02,
+   "2023": 3.258,
+   "2024": 2.768,
+   "2025": 2.71,
+   "2026": 2.679
+  },
+  "OperatingLeaseLiability!": {
+   "2019": 3.576
+  }
+ }
+}

@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-11-29] — Instacart Financing 8-K and Price Re-Mark
+
+**Trigger**: [Nov 23 8-K](https://www.sec.gov/Archives/edgar/data/1792789/000114036126045152/ef20086183_8k.htm): $1.792B delayed-draw term loan (SOFR+1.00%, 3-year), revolver $2.0B to $3.5B, bridge cut $13.0B to $11.208B. A debt action under CLAUDE.md §11; price $178.26 to $167.90.
+**Sources**: `raw/DASH/filings/2026-11-23_8-K_financing_EXTRACT.txt`; update note `report/updates/2026-11-29.md`.
+
+### Scorecard
+- New Verticals pays for itself — 🟡 Pending — no new disclosure; Q4 letter (~mid-Feb 2027)
+- Core keeps turning growth into profit — 🟡 Pending — no print in window
+- Deal financed and cleared on announced terms — 🟡 Pending — term loan and revolver signed; no rating, bond financing or antitrust news
+
+### Changed
+- Spot $178.26 to $167.90 (−6%); model inputs unchanged. PW return 6.2% to 7.5%/yr; R/R 2.2 to 2.5; Bear probability implied by price 11% to 17%.
+- Zones unchanged (entry ≤$131, trim $241–425). No rebuild of chapters beyond price references.
+- Gaps: Form 4 amounts (16 Form 4s, 3 Form 144s) not pulled; no analyst cluster found.
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $241 → $241 · **PW return/yr**: 6.2% → 7.5% (hurdle 13%) · **R/R**: 2.2 → 2.5 · **BAIT**: no change
+- **Verbs**: non-holder Watch (entry ≤$131) · holder Hold
+
+**Next trigger**: Q4 2026 results and FY2026 10-K (~mid-Feb 2027); Instacart debt financing, rating, vote and antitrust dates.
+
+---
+
 ## [2026-11-12] — Migration to v7.0: Q3 2026 and the Instacart Agreement
 
 **Trigger**: Q3 2026 results and the definitive agreement to acquire Instacart, both Oct 28–29, 2026: a material event on a v3 page, so the update was done as a v7 full deep dive.

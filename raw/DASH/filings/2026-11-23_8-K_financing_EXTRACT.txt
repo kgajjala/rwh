@@ -1,0 +1,7 @@
+DoorDash 8-K filed 2026-11-23 (Items 1.01, 2.03, 8.01, 9.01). Source: https://www.sec.gov/Archives/edgar/data/1792789/000114036126045152/ef20086183_8k.htm
+Summary extracted via WebFetch (not verbatim):
+- RCF Commitment Increase Supplement dated 2026-11-23: commitments +$1.5B, $2.0B -> $3.5B; senior unsecured; matures 2031-08-05; JPMorgan agent.
+- New $1.792B senior unsecured delayed draw term loan (2026-11-23): funds Instacart (Maplebear) acquisition, refinances certain Instacart debt, fees. Upsizable to $2.0B. Single draw. Matures 3rd anniversary of funding, no amortization, prepayable. Base rate or Term SOFR + 1.00% (steps to 0.875%/0.750% by rating). Ticking fee 0.08-0.10% from 2027-02-25. Credit rating not stated.
+- Item 8.01: $13.0B 364-day bridge commitment (2026-10-28) permanently reduced to $11.208B.
+Market data: DASH close 2026-11-27 $167.90 (prev $166.40), 52-wk $143.30-$239.00 (Yahoo Finance via WebFetch).
+EDGAR submissions index, 2026-11-01..27: 16 Form 4, 3 Form 144 (2026-11-24), 2 Form 425 (11-13, 11-17), 1 SC 13G/A. Amounts/owners not pulled.

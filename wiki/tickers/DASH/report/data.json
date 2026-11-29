@@ -3,12 +3,12 @@
   "ticker": "DASH",
   "company": "DoorDash, Inc.",
   "title": "DoorDash: Buying the Volume for a Warehouse",
-  "dek": "Orders grew 28% and GAAP profit nearly doubled in the quarter the company agreed to pay $17 billion for Instacart. Management says the deal exists to give its own warehouses enough volume to pay. What does $178 assume, and does the volume earn its price?",
-  "date": "2026-11-12",
-  "date_long": "November 12, 2026",
+  "dek": "Orders grew 28% and GAAP profit nearly doubled in the quarter the company agreed to pay $17 billion for Instacart. Management says the deal exists to give its own warehouses enough volume to pay. What does $168 assume, and does the volume earn its price?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
   "status": "Active",
-  "price": 178.26,
-  "price_note": "Nov 11, 2026 close, 4:00 PM EST",
+  "price": 167.9,
+  "price_note": "Nov 27, 2026 close, 4:00 PM EST",
   "price_url": "https://finance.yahoo.com/quote/DASH/",
   "range52": [
    143.3,
@@ -28,7 +28,7 @@
   "report_path": "../DASH.md"
  },
  "verdict": {
-  "sentence": "DoorDash grew orders 28% and agreed to buy Instacart for about $17 billion to give its DashMart warehouses the volume they need, but at $178.26 the probability-weighted case pays [[pw_return]] a year against the 13% hurdle: Watch.",
+  "sentence": "DoorDash grew orders 28% and agreed to buy Instacart for about $17 billion to give its DashMart warehouses the volume they need, but at $167.90 the probability-weighted case pays [[pw_return]] a year against the 13% hurdle: Watch.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -39,13 +39,13 @@
   },
   "breaks_if": "The grocery bet fails to pay: New Verticals is still not gross-profit positive in the Q4 2026 letter, or the Instacart deal closes with DoorDash's investment-grade rating lost or the stock consideration above the 25% cap. Then the largest deal in the company's history buys volume without profit.",
   "multiple_label": "EV / TTM Adj EBITDA",
-  "multiple": "≈21× (≈74× TTM GAAP EPS)",
+  "multiple": "≈20× (≈70× TTM GAAP EPS)",
   "bait": "Double (B+A), Low-Moderate",
   "moat": "Narrow, stable; grocery moat unproven",
   "next": "Q4 ~mid-Feb 2027 · Instacart vote and antitrust clearance (dates TBD)",
   "price_implies": "between the Base and the Bull (GAAP EPS ≈[[Priced-in.eps]] in 2031 for 9%/yr)"
  },
- "call": "The business is stronger than in August. Q3 orders grew 28% (17% without Deliveroo), contribution profit reached 5.2% of GOV and adjusted EBITDA was $1.06 billion, above the midpoint of the guide for the third quarter running. The stock is 24% lower, at $178.26. At that price a 9% return needs GAAP EPS of [[Priced-in.eps]] in 2031 at 24 times, a third of the way from my Base ([[Base.eps]]) to my Bull, and 13% needs [[Hurdle.eps]]. The probability-weighted value is [[pw_ev]], a return of [[pw_return]] a year, and the price that returns 13% is [[entry]]. The price implies a Bear probability of only [[implied_bear]]. What the market may have wrong is the Instacart deal: it is about $17 billion, at least $12.75 billion of it in cash, bought to give a warehouse business, DashMart, volume it cannot disclose the cost of, and DoorDash says it will reinvest more than 100% of the synergies in year one. I value the deal at no value created. The number that proves or breaks it is New Verticals gross profit, which the CFO says is 'pretty close to breakeven' and is committed to turn positive by the end of 2026.",
+ "call": "The business is stronger than in August. Q3 orders grew 28% (17% without Deliveroo), contribution profit reached 5.2% of GOV and adjusted EBITDA was $1.06 billion, above the midpoint of the guide for the third quarter running. The stock is 28% lower, at $167.90. At that price a 9% return needs GAAP EPS of [[Priced-in.eps]] in 2031 at 24 times, a third of the way from my Base ([[Base.eps]]) to my Bull, and 13% needs [[Hurdle.eps]]. The probability-weighted value is [[pw_ev]], a return of [[pw_return]] a year, and the price that returns 13% is [[entry]]. The price implies a Bear probability of only [[implied_bear]]. What the market may have wrong is the Instacart deal: it is about $17 billion, at least $12.75 billion of it in cash, bought to give a warehouse business, DashMart, volume it cannot disclose the cost of, and DoorDash says it will reinvest more than 100% of the synergies in year one. I value the deal at no value created. The number that proves or breaks it is New Verticals gross profit, which the CFO says is 'pretty close to breakeven' and is committed to turn positive by the end of 2026.",
  "tests": [
   {
    "claim": "That New Verticals, DashMart included, pays for itself.",
@@ -80,7 +80,29 @@
  ],
  "updates": [
   {
-   "date": "2026-11-12",
+   "date": "2026-11-29",
+   "title": "Instacart financing is lined up: a $1.79B term loan, a bigger revolver, a smaller bridge; the stock is 6% lower",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "That New Verticals, DashMart included, pays for itself",
+     "result": "pending",
+     "evidence": "No new disclosure; the Q4 2026 letter (about mid-February 2027) is the test"
+    },
+    {
+     "test": "That the core keeps turning growth into profit",
+     "result": "pending",
+     "evidence": "No print in the window; Q4 guide is adjusted EBITDA $0.9–1.1B and GOV $35.4–36.4B"
+    },
+    {
+     "test": "That the deal is financed and cleared on the announced terms",
+     "result": "pending",
+     "evidence": "Nov 23 8-K: $1.792B delayed-draw term loan at SOFR +1.00%, revolver up $1.5B to $3.5B, bridge cut from $13.0B to $11.208B; no rating disclosed, no antitrust news"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
    "title": "Q3 and the $17 billion Instacart agreement: a stronger core, a bigger bet, a lower price",
    "file": "updates/2026-11-12.md",
    "scorecard": [
@@ -1334,7 +1356,7 @@
    "rows": [
     [
      "Price",
-     "$178.26 at the Nov 11 close; 52-week range $143.30–$239.00; market cap ≈$77.7B; was $233.50 on Aug 26, −24%"
+     "$167.90 at the Nov 27 close; 52-week range $143.30–$239.00; market cap ≈$73.2B; was $233.50 on Aug 26, −28%"
     ],
     [
      "Analysts",
@@ -1432,9 +1454,9 @@
   }
  },
  "return_math": {
-  "compounding": "Base GAAP EPS compounds from ≈$2.83 in FY2026 to [[Base.eps]] in FY2031, [[Base.cagr]] a year, with no dividend: that is the compounding rate at a flat multiple, and it is high because FY2026 is a thin-margin base (operating margin ≈7%) that the Base takes to ≈15%. Re-rating takes about 22 points a year off the Base return, because the exit at 24× is far below today's ≈63× FY2026 GAAP EPS. All of the gap to the hurdle is the multiple.",
+  "compounding": "Base GAAP EPS compounds from ≈$2.83 in FY2026 to [[Base.eps]] in FY2031, [[Base.cagr]] a year, with no dividend: that is the compounding rate at a flat multiple, and it is high because FY2026 is a thin-margin base (operating margin ≈7%) that the Base takes to ≈15%. Re-rating takes about 22 points a year off the Base return, because the exit at 24× is far below today's ≈59× FY2026 GAAP EPS. All of the gap to the hurdle is the multiple.",
   "price_implied": "At 9%, spot needs GAAP EPS of [[Priced-in.eps]] in FY2031 at 24×: revenue near $38B and an operating margin near 17%, between my Base and Bull. At 13% it needs [[Hurdle.eps]].",
-  "epv": "Earnings power today is thin on GAAP numbers: TTM operating income of $0.90B taxed at 21% is ≈$0.71B, or ≈$8B capitalized at 9%, plus ≈$4.1B of net cash: ≈$12B, about $28 a share. On adjusted EBITDA less stock compensation and about $0.75B of capex, taxed at 21%, it is ≈$18B, about $42 a share. Neither is a floor for a business that is reinvesting for growth; both show how much of the $178 is growth.",
+  "epv": "Earnings power today is thin on GAAP numbers: TTM operating income of $0.90B taxed at 21% is ≈$0.71B, or ≈$8B capitalized at 9%, plus ≈$4.1B of net cash: ≈$12B, about $28 a share. On adjusted EBITDA less stock compensation and about $0.75B of capex, taxed at 21%, it is ≈$18B, about $42 a share. Neither is a floor for a business that is reinvesting for growth; both show how much of the $168 is growth.",
   "base_rate": "Revenue of ≈$18B sits in the $12–25B bucket. The Base's 15% nominal growth (≈12.5% real) was achieved over five years by about 15% of companies this size; the Bull's 19% (≈16.5% real) by about 7%. Credit Suisse HOLT, 1950–2015, ([Base Rate Book](https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf)); survivorship makes the true odds somewhat lower.",
   "terminal_growth": "Implied perpetual growth on GAAP earnings at 9%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], against a 4.88% ten-year Treasury yield (FRED, Nov 9, 2026). The Bull sits above it, so it is a stretch case.",
   "year_ten": "Still growing at about 10% a year at the end of the Base, and the exit multiple assumes that continues into year ten; if growth falls to mid-single digits the multiple is doing the work.",

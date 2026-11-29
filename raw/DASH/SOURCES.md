@@ -20,3 +20,7 @@ Gaps:
 - Item 1A "self-operated" and "fulfillment services on behalf of third-party merchants" language not diffed against the FY2025 10-K or Q2 2026 10-Q.
 - Q4 2025, Q1 2026 and Q2 2026 call transcripts not re-read verbatim for DashMart; Q2 2026 color rests on the existing Section 5 summary plus a search summary ("10x better" error rates, near-24-hour operation).
 - MBI's McKinsey figures (fulfillment mix, 12–15% penetration ceiling, 2,400–3,000 orders/week dark-store benchmark), Kroger's ~$2.6B charge, and Instacart replacement/shopper-pay estimates were not independently verified.
+
+## 2026-11-29 refresh
+- `filings/2026-11-23_8-K_financing_EXTRACT.txt` — Nov 23 8-K (term loan, RCF, bridge reduction) and Nov 27 price.
+Gaps: Form 4 / Form 144 amounts and owners (Nov 4-27) not pulled; short interest and analyst consensus not verified (no reliable primary source reached); no conference-transcript sweep; DoorDash credit rating not found; HSR and Instacart vote dates not found.

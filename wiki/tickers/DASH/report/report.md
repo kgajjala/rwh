@@ -148,7 +148,7 @@ The Bull is grocery and retail reaching restaurant-like frequency, advertising a
 
 ::return_math
 
-Here is where the price stands. To earn an ordinary 9% a year from $178.26, the stock needs GAAP EPS of [[Priced-in.eps]] in 2031 at 24 times, about a third of the way from my Base to my Bull. To earn 13% it needs [[Hurdle.eps]], three quarters of the way. So the market is already paying for a result better than my Base, though by less than in August when the stock was $233.50.
+Here is where the price stands. To earn an ordinary 9% a year from $167.90, the stock needs GAAP EPS of [[Priced-in.eps]] in 2031 at 24 times, about a third of the way from my Base to my Bull. To earn 13% it needs [[Hurdle.eps]], three quarters of the way. So the market is already paying for a result better than my Base, though by less than in August when the stock was $233.50.
 
 Weighted 25% Bull, 50% Base and 25% Bear, the value is [[pw_ev]] and the annual return is [[pw_return]]. The price at which the same case returns exactly 13% is [[entry]]. The break-even Bear probability is below zero, so the verb is not probability-fragile: even with no Bear the return stays under 13%. All of the shortfall is the multiple. GAAP earnings per share compound at [[compounding]] a year in the Base, a very high rate, because the base is a year of thin margins, and the stock earns far less because the multiple falls from about 63 times this year's earnings to 24 times.
 
@@ -158,7 +158,7 @@ This is an Edge case for me. I can judge the unit economics, the growth and the 
 
 DoorDash is one of the best operating businesses in this book. It grew orders 28% in the latest quarter, converts more of each dollar of GOV into profit each quarter, and holds $6.8 billion of cash. The stock has not rewarded that since 2020 because the multiples were high at the start and the costs between EBITDA and owners are large.
 
-What the market has right is the price of the quality: at $178 it already assumes something between my Base and my Bull. What it may have too little of is the cost of the deal. $17 billion buys volume for a warehouse business whose costs DoorDash will not disclose, in a form that cannot add net profit for a year, closes no earlier than the end of 2027, and arrives with a stock that has fallen from $233.50 in August.
+What the market has right is the price of the quality: at $168 it already assumes something between my Base and my Bull. What it may have too little of is the cost of the deal. $17 billion buys volume for a warehouse business whose costs DoorDash will not disclose, in a form that cannot add net profit for a year, closes no earlier than the end of 2027, and arrives with a stock that has fallen from $233.50 in August.
 
 The verb is Watch for someone who does not own it, with an entry at [[entry]]. For someone who owns it, Hold: the stock is between that entry and my probability-weighted value, the core business is stronger than in August and nothing in the quarter breaks the case. The case for being wrong is the case for any compounder with falling margin of safety. DoorDash may reach the Bull's margins sooner, and the deal may be the grocery franchise Xu says it is.
 

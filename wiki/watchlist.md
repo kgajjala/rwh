@@ -91,7 +91,7 @@
 | 28b | HD | Moderate | None | PW EV $441 vs. $362.15 = **+22%**; **6.6%/yr vs the 13% hurdle**; R/R 3.4:1. Margin guide down, new CEO | 🟡 **Watch (entry ≤$269) / Hold** | Q4 FY2026 + FY2027 guide — late Feb 2027 |
 | 30 | SBUX | **Moderate** | **Single** (A) | PW EV $114 vs. $103.67 = **+10%** + 2.43% yield; **4.4%/yr vs the 13% hurdle**. Margin walk proven, FY27 EPS guided $3.15–3.25, buyback resumes; at 32× the price still needs near-Bull EPS | 🟡 **Watch (entry ≤$69) / Hold** | 📅 Q1 FY27 — Jan 27, 2027 (tentative) |
 | 31 | KGS | Moderate | **Double (B+A)** | PW EV $64 vs. **$44.69** = **+43%** + 4.6% div ≈ **11.9%/yr**, below the 13% hurdle; probability-fragile. Record Q3, 3.1× leverage; new-build power and Texas policy unproven | 🟡 **Watch / Hold**; entry **≤$43** | 📅 Q4 — **late Feb 2027** (FY2027 capex plan) |
-| 32 | DASH | Low-Moderate (core strong; deal unproven) | Double (B+A) | PW EV **$241** (5-yr) vs. $178.26 = **+35%** (6.2%/yr); R/R **2.2:1**; Q3 orders +28%, Adj EBITDA $1.06B; $17B Instacart not in the cases | **Watch / Hold**; entry ≤$131 | Q4 2026 — **~mid-Feb 2027** |
+| 32 | DASH | Low-Moderate (core strong; deal unproven) | Double (B+A) | PW EV $241 vs. $167.90 = **+43%**; **7.5%/yr vs the 13% hurdle**; R/R 2.5:1. $17B debt-funded Instacart bet | 🟡 **Watch (entry ≤$131) / Hold** | Q4 + FY2026 10-K — mid-Feb 2027; Instacart rating/HSR/vote open |
 | 33 | DELL | Low-Moderate | Single (A), Moderate | PW EV $433 vs. $316.96 = **+37%**; **7.3%/yr vs the 13% hurdle**; R/R 2.1:1. 70% of profit in traditional servers | 🟡 **Watch (entry ≤$244) / Hold** | Q4 FY27 + FY28 outlook — late Feb 2027 |
 | 33b | RIVN | **Low-Moderate** | **Single** (B) | PW EV $10.26 vs. $12.16 = **−16%**, no dividend; **−3.4%/yr vs the 13% hurdle**; R/R 1.0:1. Record Q3 and a raised guide, but $1.1B burned in the quarter and shares grow ~6%/yr; the price needs the Bull | 🟡 **Watch** / 🔴 **Trim**; entry ≤$5.57 | 📅 Autonomy & AI Day Dec 9; Q4 Feb 2027 |
 | 33c | TSLA | **Moderate** | None | PW EV $295 vs. $386.47 = **−24%**, no dividend; **−5.3%/yr vs the 13% hurdle**; R/R 0.5:1. Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B); robotaxi economics still undisclosed | 🟡 **Watch (entry ≤$160)** / 🔴 **Trim** | 📅 NHTSA reply Oct 30; ACEA Sep–Dec; Q4 late Jan |
@@ -240,7 +240,7 @@
 | SCHW | **$94.06** (11/27/26) | $70.0 (25%) | $162.4 (50%) | $231.6 (25%) | **~$157** | **+67% (5yr); 12.1%/yr vs 13% hurdle; R/R 5.7:1** |
 | RKT | **$15.06** (11/27/26) | $2.89 (25%) | $11.04 (50%) | $22.27 (25%) | **~$11.81** | **−22% (5yr); −4.7%/yr vs 13% hurdle; R/R 0.6:1** |
 | SHOP | **$153.03** (11/4/26) | $77 (25%) | $208 (50%) | $324 (25%) | **~$208** | **+36% (5yr); 6.4%/yr vs 13% hurdle; R/R 2.2:1** |
-| DASH | $178.26 | $64 (25%) | $237 (50%) | $425 (25%) | ~$241 | +35% (5yr, 6.2%/yr); R/R 2.2:1 |
+| DASH | **$167.90** (11/27/26) | $64.09 (25%) | $236.71 (50%) | $424.75 (25%) | **~$241** | **+43% (5yr); 7.5%/yr vs 13% hurdle; R/R 2.5:1** |
 | PG | **$172.86** (11/27/26) | $123 (30%) | $180 (50%) | $222 (20%) | **~$171** | **−1% (5yr); 2.3%/yr vs 13% hurdle; R/R 1.0:1** |
 | PEP | **$127.30** (10/13/26) | $114 (38%) | $194 (40%) | $247 (22%) | **~$175** | **+38% (5yr); 11.3%/yr vs 13% hurdle; R/R 9.0:1** |
 | DIS | **$127.24** (11/27/26) | $78 (30%) | $190 (45%) | $263 (25%) | **~$175** | **+37% (5yr); 8.1%/yr vs 13% hurdle; R/R 2.7:1** |

@@ -37,3 +37,7 @@ Ingest of 2026-11-06 (Workflow A, v7.0). CIK 1086222.
 - **Short interest month-over-month change**: not retrieved.
 - **S&P / Moody's rating action**: search results conflicted (March 2026 versus September 2026); not verified and not cited.
 - **Scuttlebutt**: no competitor filings read for this ingest.
+
+## 2026-11-29 refresh
+- Read via WebFetch: 8-K Nov 12 (converts), 8-K Nov 9 (covenant, launch), Leighton Form 4; extract in press-releases/2026-11-29_financing-and-insider-sweep_EXTRACT.txt.
+- Gaps: Nov 10 8-K and the pricing press release read in summary only; Q3 10-Q (filed Nov 6) not read; warrant strike on the new hedges not retrieved; no rating-agency action verified; IR events page not retrieved; appearance sweep by web search found none.

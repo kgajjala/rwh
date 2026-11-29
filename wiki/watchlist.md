@@ -73,7 +73,7 @@
 | 10h | ACN | **Moderate** | **Double** (B+A) | PW EV $272 vs. $241.84 = **+13%**; **5.2%/yr vs the 13% hurdle**; R/R 1.7:1. Investor Day framework priced | 🟡 **Watch (entry ≤$168) / Hold** | Q1 FY27 — Dec 17, 2026 |
 | 10i | UNH | **Moderate** | **Double** (B+A) | PW EV $471 vs. $349.91 = **+35%** + 2.65% yield; **8.8%/yr vs the 13% hurdle**. CRUSH took $62 for a ≈$7 risk-weighted bill; spot now prices ≈32% Bear odds against my 30% | 🟡 **Watch (entry ≤$288) / Hold** | 📅 2027 outlook — by Dec 31; Fifth Circuit RADV ruling |
 | 10j | SPCX | **Low-Moderate** | **Single** (I) | PW EV $220 vs. $133.59 = **+65%**; **10.5%/yr vs the 13% hurdle**; R/R 3.6:1. Flight 15 ship catch; Apollo $40B lease | 🟡 **Watch (entry ≤$120) / Hold** | Tesla meeting Dec 3; Q4 late Jan 2027 |
-| 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $119 vs. $84.00 = **+41%**, no dividend; **7.2%/yr vs the 13% hurdle**. $14B of AI-cloud contracts at a ~13% IRR, $3.5B of 2026 capex, owner earnings at a five-year low | 🟡 **Watch (entry ≤$64) / Hold** | 📅 Q4 ~Feb 2027 |
+| 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $111 vs. $90.62 = **+22%**; **4.1%/yr vs the 13% hurdle**; R/R 2.7:1. $2.5B converts fail financing test | 🟡 **Watch (entry ≤$60) / Hold** | Q4 2026 + FY2027 guide — Feb 18, 2027 |
 | 12 | SN | Low | Double (B+A) | PW EV $182 vs. $236.98 = **−23%**; **−5.1%/yr vs the 13% hurdle**; R/R 0.3:1. 35× adjusted EPS | 🔴 **Watch (entry ≤$99) / Trim** | Q4 FY2026 + FY2027 guide — Feb 2027 |
 | 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
 | 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
@@ -247,7 +247,7 @@
 | MSFT | **$492.85** (11/27/26) | $331 (25%) | $719 (50%) | $886 (25%) | **~$664** | **+35% (5yr); 6.9%/yr vs 13% hurdle; R/R 2.4:1** |
 | AMZN | **$254.12** (11/27/26) | $141 (25%) | $387 (50%) | $587 (25%) | **~$389** | **+53% (5yr); 8.9%/yr vs 13% hurdle; R/R 2.9:1** |
 | ADBE | **$255.69** (10/21/26) | $179 (35%) | $459 (50%) | $704 (15%) | **~$398** | **+56% (5yr); 9.2%/yr vs 13% hurdle; R/R 5.9:1** |
-| AKAM | **$84.00** (11/6/26) | $42 (30%) | $124 (50%) | $219 (20%) | **~$119** | **+41% (5yr); 7.2%/yr vs 13% hurdle; R/R 3.2:1** |
+| AKAM | **$90.62** (11/27/26) | $42 (40%) | $124 (40%) | $219 (20%) | **~$111** | **+22% (5yr); 4.1%/yr vs 13% hurdle; R/R 2.7:1** |
 | ACN | **$241.84** (11/27/26) | $136 (30%) | $296 (50%) | $419 (20%) | **~$272** | **+13% (5yr); 5.2%/yr vs 13% hurdle; R/R 1.7:1** |
 | HD | **$362.15** (11/27/26) | $290 (25%) | $448 (55%) | $609 (20%) | **~$441** | **+22% (5yr); 6.6%/yr vs 13% hurdle; R/R 3.4:1** |
 | INTU | **$271.94** (11/27/26) | $218 (30%) | $535 (45%) | $835 (25%) | **~$515** | **+89% (5yr); 19.3%/yr vs 13% hurdle; R/R 10.4:1** |

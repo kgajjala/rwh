@@ -4,6 +4,32 @@
 
 ---
 
+## [2026-11-29] — Material: $2.5B convertible notes, covenant amendment, CEO purchase
+
+**Trigger**: [8-K Nov 12](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm) ($2.5B of 1.00% converts due 2028/2031); [8-K Nov 9](https://www.sec.gov/Archives/edgar/data/1086222/000119312526452631/d137487d8k.htm) (credit agreement Amendment No. 4, offering launch); [Leighton Form 4](https://www.sec.gov/Archives/edgar/data/1086222/000110623226000012/wk-form4_1794605027.xml), Nov 13.
+**Sources**: [source index](../../../raw/AKAM/SOURCES.md) · [update note](report/updates/2026-11-29.md) · [event extract](../../../raw/AKAM/press-releases/2026-11-29_financing-and-insider-sweep_EXTRACT.txt)
+
+### Scorecard
+- Contracts ramp on schedule — 🟡 Pending — no new revenue data; delay on two deals called "a couple of months"
+- Margins bottom in 1H27 — 🟡 Pending — resolves with the February 2027 guide
+- Funded without a dilutive financing — 🔴 Fail — $2.5B of new convertibles in one issue against the $2B limit; consequence applied (Base 50%→40%, Bear 30%→40%); replacement test written (no paper beyond the $2.5B through the FY2027 10-K)
+
+### Changed
+- Spot $84.00 → **$90.62** (Nov 27 close); 52-week $77.37–$165.45, −45% from the high.
+- Converts about $10.1B across seven issues; leverage covenant loosened to 6.25× through March 2027, stepping to 3.75× by March 2028.
+- 💰 CEO bought 30,000 shares at $85.08 (~$2.6M) on Nov 13; no buyback; Outsider grade unchanged (Steward).
+- Short interest 22.09M shares, 15.7% of float, +15% MoM; consensus target $154 → $129.
+- No appearances found in the window; no analyst cluster beyond Nov 6.
+
+### Status
+- **Thesis**: Weakened (financing leg)
+- **PW EV**: $119 → $111 · **PW return/yr**: 7.2% → 4.1% (hurdle 13%) · **R/R**: 3.2 → 2.7 · **BAIT**: unchanged (Single, B)
+- **Verbs**: non-holder Watch (entry ≤$60) · holder Hold
+
+**Next trigger**: Q4 2026 print with the FY2027 guide, Feb 18, 2027 (cloud ≥$120M, margin guide ≥24%).
+
+---
+
 ## [2026-11-06] — Initial ingest (v7.0) · Q3 2026 earnings
 
 **Trigger**: First ingest. [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001086222/000108622226000097/exhibit991-q32026.htm) and call, Nov 5, after the close; $11.6B Anthropic agreement, Sept 24. Stock −9% on Nov 5 (before the print) and +8% on Nov 6.

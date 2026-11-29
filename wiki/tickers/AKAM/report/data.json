@@ -3,15 +3,15 @@
   "ticker": "AKAM",
   "company": "Akamai Technologies, Inc.",
   "title": "Akamai, Betting the Cash Machine on AI",
-  "dek": "A security-and-delivery business that earned $1.5B of operating cash flow a year has signed $14B of seven-year contracts to rent out computers, and is spending $3.5B this year to build them. The stock has halved from May. What does $84 assume about whether the build pays?",
-  "date": "2026-11-06",
-  "date_long": "November 6, 2026",
+  "dek": "A security-and-delivery business that earned $1.5B of operating cash flow a year has signed $14B of seven-year contracts to rent out computers, and is spending $3.5B this year to build them. The stock is 45% below its May high. What does $90.62 assume about whether the build pays?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
   "status": "Active",
-  "price": 84.0,
-  "price_note": "Nov 6, 2026, about 1:07 pm ET",
+  "price": 90.62,
+  "price_note": "Nov 27, 2026 close",
   "price_url": "https://finance.yahoo.com/quote/AKAM/",
   "range52": [
-   76.75,
+   77.37,
    165.45
   ],
   "type": "Distributed cloud and security platform: security, content delivery and cloud infrastructure services",
@@ -39,13 +39,13 @@
   },
   "breaks_if": "Cloud infrastructure revenue is below about $180M a quarter by the Q2 2027 print, or the FY2027 cloud guide of $1.1–1.3B is cut, which would put the >$7.0B FY2028 revenue target out of reach.",
   "multiple_label": "FY26E non-GAAP P/E",
-  "multiple": "≈12.8× (33× GAAP)",
+  "multiple": "≈14.0× (36× GAAP)",
   "bait": "Single (B)",
   "moat": "Narrow, mixed",
   "next": "Feb 2027 (Q4 + FY27 guide)",
   "price_implies": "~[[Priced-in.cagr]] GAAP EPS growth"
  },
- "call": "Akamai has signed $14B of seven-year contracts to rent out compute, led by an $11.6B Anthropic deal, and the stock has gone from $165 in May to $84. I think that is roughly the right price, not a bargain. Management's own numbers put the after-tax return on those contracts at about 13%, and that is the floor price for the biggest customer, while capex this year is $3.5B against $1.5B of operating cash flow. Non-GAAP EPS of about $6.57 also leaves out roughly $3 a share of stock compensation, and owner earnings after SBC and capex fell from $657M in 2021 to $240M in 2025. To earn an ordinary 9% a year the stock needs [[Priced-in.eps]] of GAAP EPS in 2031, a shade above my Base of [[Base.eps]], and the price implies a Bear weight of about [[implied_bear]] against the [[Bear.prob]] I assign, so the market is slightly more optimistic than I am. No Bear weight, however small, earns 13% from $84, so the verb is Watch, and the case clears the hurdle at [[entry]]. The number that will settle it: cloud infrastructure revenue of about $180M a quarter by mid-2027, with non-GAAP operating margin stabilising in the mid-20s.",
+ "call": "Akamai has signed $14B of seven-year contracts to rent out compute, led by an $11.6B Anthropic deal, and the stock has gone from $165 in May to $91. I think that is roughly the right price, not a bargain. Management's own numbers put the after-tax return on those contracts at about 13%, and that is the floor price for the biggest customer, while capex this year is $3.5B against $1.5B of operating cash flow. Non-GAAP EPS of about $6.57 also leaves out roughly $3 a share of stock compensation, and owner earnings after SBC and capex fell from $657M in 2021 to $240M in 2025. To earn an ordinary 9% a year the stock needs [[Priced-in.eps]] of GAAP EPS in 2031, above my Base of [[Base.eps]], and the price implies a Bear weight of about [[implied_bear]] against the [[Bear.prob]] I assign, so the market is more optimistic than I am. No Bear weight, however small, earns 13% from $90.62, so the verb is Watch, and the case clears the hurdle at [[entry]]. The number that will settle it: cloud infrastructure revenue of about $180M a quarter by mid-2027, with non-GAAP operating margin stabilising in the mid-20s.",
  "tests": [
   {
    "claim": "That the $14B of contracts ramp on schedule.",
@@ -67,8 +67,8 @@
    }
   },
   {
-   "claim": "That the build is funded without a dilutive or downgraded financing.",
-   "test": "the $1.15B 0.375% notes due September 1, 2027 repaid from cash, no more than $2B of new debt or equity-linked paper raised through the FY2027 10-K, and no sub-investment-grade rating.",
+   "claim": "That the build is funded without a further dilutive or downgraded financing.",
+   "test": "the $1.15B 0.375% notes due September 1, 2027 repaid at maturity from the November proceeds and cash, no new debt or equity-linked paper beyond the $2.5B sold in November through the FY2027 10-K, and no sub-investment-grade rating.",
    "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**; the Outsider grade is cut to Anti-Outsider if buybacks resume while raising.",
    "shift": {
     "from": "Base",
@@ -78,6 +78,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "A $2.5B convertible, a looser covenant and a CEO purchase: test 3 fails",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Contracts ramp on schedule",
+     "result": "pending",
+     "evidence": "no new revenue data; CEO called the ~2-month delay on two deals 'not a big deal'; resolves February and August 2027"
+    },
+    {
+     "test": "Margins bottom in 1H27 then expand",
+     "result": "pending",
+     "evidence": "no new data; resolves with the February 2027 guide"
+    },
+    {
+     "test": "Funding without a dilutive financing",
+     "result": "fail",
+     "evidence": "$2.5B of new convertibles on Nov 12 against a $2B limit, after a covenant amendment on Nov 5; Base 50%→40%, Bear 30%→40%"
+    }
+   ]
+  },
   {
    "date": "2026-11-06",
    "title": "Q3: $14B of commitments, a cut to this year, and a 2028 target of $7B",
@@ -1270,7 +1292,7 @@
       "⚠️ **One customer carries the build**: $11.6B of the $14B is Anthropic, a private company; the 8-K makes the commitment 'subject to termination terms and service delivery requirements'",
       "High",
       "Low–Med",
-      "🟡 Partly: the stock is 49% below its May high",
+      "🟡 Partly: the stock is 45% below its May high",
       "Anthropic delays, renegotiates or terminates a project plan (test 1)"
      ]
     },
@@ -1285,11 +1307,11 @@
     },
     {
      "cells": [
-      "⚠️ **Financing**: $7.64B of converts; $1.15B due Sept 1, 2027; a holder put on the $1.725B 2033 notes in May 2031 at a $93.01 conversion price; cash and securities fall from $4.2B toward ~$2B by year-end after Q4 capex of ~$2.5B",
+      "⚠️ **Financing**: about $10.1B of converts after the $2.5B sold Nov 12 (1.00% notes due 2028 and 2031, conversion $112.41 and $102.37); $1.15B due Sept 1, 2027; a holder put on the $1.725B 2033 notes in May 2031 at $93.01; the leverage covenant was loosened to 6.25× through March 2027 and steps down to 3.75× by March 2028",
       "High",
       "Med",
       "🔴 **No**: the call says only 'measured incremental financing'",
-      "More than $2B of new paper raised by the FY2027 10-K, or a rating cut (test 3)"
+      "Another issue beyond the $2.5B by the FY2027 10-K, a covenant waiver, or a rating cut (test 3)"
      ]
     },
     {
@@ -1297,7 +1319,7 @@
       "**Earnings quality**: SBC is 10.9% of revenue (about $3 a share against $6.57 of non-GAAP EPS); both bonus and PRSU metrics exclude it",
       "Med",
       "High",
-      "🟡 Partly: the stock trades at 33× GAAP, 13× non-GAAP",
+      "🟡 Partly: the stock trades at 36× GAAP, 14× non-GAAP",
       "Owner earnings per share stay below $2 while the cloud ramps"
      ]
     },
@@ -1363,9 +1385,16 @@
     },
     {
      "cells": [
-      "📅 Nov 2026",
-      "Q3 10-Q (not yet filed when this was written)",
-      "Debt, lease and customer-concentration notes"
+      "✅ Nov 6, 2026",
+      "Q3 10-Q filed",
+      "Debt, lease and customer-concentration notes (not yet read)"
+     ]
+    },
+    {
+     "cells": [
+      "✅ Nov 12, 2026",
+      "$2.5B of 1.00% convertible notes due 2028 and 2031 ([8-K](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm))",
+      "Test 3 fails; funds the 2027 maturity and cloud capex"
      ]
     },
     {
@@ -1408,25 +1437,25 @@
     {
      "cells": [
       "Analysts",
-      "Consensus Buy from 24 analysts (11 Strong Buy, 4 Buy, 8 Hold, 1 Strong Sell), mean target $154.24; Nov 6 cuts include RBC to $85 (Hold) from $135, UBS to $90 from $100, Craig-Hallum to $170 from $190, D.A. Davidson to $125 from $150 `[Analyst consensus]`"
+      "24 analysts, consensus Buy, mean target $128.60 (from $154.24 on Nov 6 after the cuts) `[Analyst consensus]`"
      ]
     },
     {
      "cells": [
       "Short interest",
-      "18.7M shares, 13.0% of shares outstanding, about 3 days to cover (StockAnalysis, Nov 6); prior-month change not retrieved"
+      "22.09M shares, 15.7% of float, up 15% from 19.17M the prior month (StockAnalysis, Nov 29)"
      ]
     },
     {
      "cells": [
       "Insiders (180 days, Form 4 via OpenInsider)",
-      "Six open-market sales, none above $1M (largest: Mani Sundaram, EVP Security, 7,022 shares at $125.62 on Sept 25 ≈ $0.9M); no purchases; no CEO or CFO trades"
+      "**CEO Tom Leighton bought 30,000 shares at $85.08 (about $2.6M) on Nov 13**, his first open-market buy in the Form 4 record I checked, lifting the trust to 2,559,963 shares ([Form 4](https://www.sec.gov/Archives/edgar/data/1086222/000110623226000012/wk-form4_1794605027.xml)); two officer RSU grants on Nov 12; six small sales in the 180 days to Nov 6, none above $1M"
      ]
     },
     {
      "cells": [
       "Holders and rates",
-      "Vanguard 12.7%, BlackRock 6.9%, officers and directors 2.3% (Feb 2026); 10-year Treasury 4.90% (Nov 4) as context only"
+      "Vanguard 12.7%, BlackRock 6.9%, officers and directors 2.3% (Feb 2026); 10-year Treasury 4.90% (Nov 4, not refreshed) as context only"
      ]
     }
    ],
@@ -1559,6 +1588,18 @@
   {
    "label": "CIO Dive: Akamai cloud revenue goal (secondary)",
    "url": "https://www.ciodive.com/news/akamai-public-cloud-infrastructure-revenue-growth/740700/"
+  },
+  {
+   "label": "8-K, Nov 9, 2026: credit agreement Amendment No. 4 and notes launch",
+   "url": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526452631/d137487d8k.htm"
+  },
+  {
+   "label": "8-K, Nov 12, 2026: $2.5B convertible notes closing",
+   "url": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm"
+  },
+  {
+   "label": "Form 4: Leighton purchase, Nov 13, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1086222/000110623226000012/wk-form4_1794605027.xml"
   }
  ],
  "vars": {},

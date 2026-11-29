@@ -1,5 +1,5 @@
 {
- "spot": 84.0,
+ "spot": 90.62,
  "dps": 0.0,
  "discount_rate": 0.09,
  "hurdle": 0.13,
@@ -64,7 +64,7 @@
   },
   "Base": {
    "role": "base",
-   "prob": 0.5,
+   "prob": 0.4,
    "pe": 18,
    "corp_pct": 0.0205,
    "tax": 0.2,
@@ -89,7 +89,7 @@
   },
   "Bear": {
    "role": "bear",
-   "prob": 0.3,
+   "prob": 0.4,
    "pe": 13,
    "corp_pct": 0.0235,
    "tax": 0.21,

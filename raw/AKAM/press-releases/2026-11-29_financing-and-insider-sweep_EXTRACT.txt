@@ -1,0 +1,16 @@
+Extracted 2026-11-29 via WebFetch (sec.gov blocks scripts). Summaries of filings, not verbatim.
+
+8-K filed 2026-11-12 (Items 1.01, 2.03, 3.02, 7.01): $2.5B senior unsecured convertible notes.
+- 2028 notes: $1.25B (incl. $150M option), 1.00%, due 2028-11-15, 8.8963 shares per $1,000 (~$112.41, ~40.0% premium to the $80.29 close on 2026-11-09).
+- 2031 notes: $1.25B, 1.00%, due 2031-11-15, 9.7685 per $1,000 (~$102.37, ~27.5% premium).
+- Cash up to principal on conversion. Note hedges: ~$284.4M net of warrant proceeds. Proceeds: part of the $1.15B 0.375% notes due 2027-09-01, cloud capex, general corporate purposes. Indenture 2026-11-12, U.S. Bank Trust.
+
+8-K filed 2026-11-09 (1.01, 2.03, 8.01): Amendment No. 4 to the 2022 credit agreement (JPMorgan). Max leverage 6.25x at Q4'26 and Q1'27, then 5.75x (Jun'27), 5.00x (Sep'27), 4.50x (Dec'27), 3.75x (Mar'28); secured-subsidiary debt basket cut from 10% to 3.5% of assets through 2028-03-31. Press release: launch of $1.1B + $1.1B converts due 2028/2031.
+
+8-K filed 2026-11-10 (8.01): offering terms, $1.1B per series at launch (summary only).
+
+Form 4, Leighton, filed 2026-11-13: code P, 30,000 shares, weighted average $85.08 ($84.69-$85.55); 2,559,963 held by trust after; also 108,358 via TBL Foundation and 97,975 direct. Form 4s for Karon and Mani, 2026-11-12: code A, 34,658 RSUs each.
+
+Market data 2026-11-29: Yahoo close 2026-11-27 $90.62, 52-wk $77.37-$165.45; StockAnalysis short interest 22.09M (15.67% of float) vs 19.17M prior; 24 analysts, mean target $128.60.
+
+Secondary: TIKR blog quoting Leighton on the delays: "not a big deal, a couple of months of delay".

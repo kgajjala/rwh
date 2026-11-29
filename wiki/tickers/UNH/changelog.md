@@ -4,6 +4,18 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-11-19 → 2026-11-29
+**Snapshot**: price $351.41 (+0.4% vs. $349.91 on Nov 18; +6.3% from the $330.48 Nov 19 close) · 52-wk $255.97–$461.62, 46th %ile, −23.9% from high · short interest 1.45% of float (12.95M sh, −7.6% MoM) · consensus Buy (27), mean target $473.69 ([Yahoo](https://finance.yahoo.com/quote/UNH/), [StockAnalysis](https://stockanalysis.com/stocks/unh/statistics/))
+**Dismissed**: no 8-K since Nov 9 (Madeline Bell to the board); IR press releases Nov 2–18 are a pediatric prior-auth change, the dividend authorization and a rural pharmacy model; no DOJ filing, no Fifth Circuit ruling, no 2027 outlook yet; no analyst cluster found; short interest falling. An investor conference on Nov 30 surfaced in one search snippet, unconfirmed on the IR page (date may be a stale prior-year item); if real, the 2027 outlook may land in the next window. Nov 20–27 closes not individually verified.
+
+**Stored model, spot only** ($471 PW EV unchanged; scenario set from [model_out.json](report/model_out.json)): Bear $278 (30%) · Base $513 (50%) · Bull $706 (20%); CRUSH line −$10 PW. At $351.41: PW return/yr **8.7%** (was 8.8%), entry **$288** (unchanged), R/R **4.9:1** (was 5.0:1), PW EV +34% up / Bear −21% down. Verb and zones unchanged: non-holder Watch (8.7% < 13%; spot is 22% above entry), holder Hold (Trim $471–$706); no zone crossed.
+
+**Recommendation**: Unchanged. **Next trigger**: the 2027 outlook (before year-end, possibly Nov 30), Fifth Circuit *Humana v. Kennedy* ruling, CRUSH comments close Jan 19, 2027.
+
+---
+
 ## [2026-11-19] — CMS CRUSH proposal and a 15% two-day sell-off · page migrated to v7.0
 
 **Trigger**: CMS proposed CRUSH (CMS-6098-P) on Nov 16, codifying extrapolated Medicare Advantage RADV audits from PY2018 with no fee-for-service adjuster ([fact sheet](https://www.cms.gov/newsroom/fact-sheets/comprehensive-regulations-uncover-suspicious-healthcare-crush-proposed-rule-cms-6098-p)). UNH fell from $412.02 to $349.91 (−15.1%) on Nov 17–18. Window also had the Nov 3 midterms, with Democrats winning both chambers.

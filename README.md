@@ -61,7 +61,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [NFLX](wiki/tickers/NFLX/NFLX.md) | Active | 2026-11-29 | Down 54% from its peak at $61, Netflix still clears the hurdle; PW EV $113 returns 13.2%/yr, but only just. **Initiate** (entry ≤$61), probability-fragile. |
 | [NKE](wiki/tickers/NKE/NKE.md) | Active | 2026-11-29 | Watch (entry ≤$29) / Hold. FY27 EPS reset to $1.15–1.35; PW case returns 8.0%/yr at $37.32 vs the 13% hurdle; the $1.64 dividend exceeds EPS. |
 | [NVDA](wiki/tickers/NVDA/NVDA.md) | Active | 2026-11-17 | Q3 beat, FY2028 raised to ~75%, but share falls as custom chips scale; PW EV $300 returns 13.6%/yr at $162.98: **Initiate** (≤$167) / Add, probability-fragile. |
-| [NXPI](wiki/tickers/NXPI/NXPI.md) | Active | 2026-10-25 | Content or cycle: the recovery is half each, and $235 already pays for it. PW return 6.2%/yr misses the 13% hurdle. **Watch / Hold**; entry ≤$171. |
+| [NXPI](wiki/tickers/NXPI/NXPI.md) | Active | 2026-11-29 | Good franchise; the Q3 print confirmed the recovery, but $253 already pays for it. PW EV $294 returns 4.6%/yr vs the 13% hurdle; **Watch** ≤$171, Hold. |
 | [ONON](wiki/tickers/ONON/ONON.md) | Active | 2026-11-29 | Full price held and margins hit a record, but Q3 was refund-flattered; PW return 12.5%/yr vs 13% hurdle. **Watch** ≤$31, Hold. |
 | [PG](wiki/tickers/PG/PG.md) | Active | 2026-11-29 | Volume returned (+4% organic) but the stock re-rated to 24.7× a held guide as the cost headwind grew 40%; PW EV $171 returns 2.3%/yr vs 13%. **Watch** ≤$104 / Trim. |
 | [PEP](wiki/tickers/PEP/PEP.md) | Active | 2026-10-14 | Both Oct 8 kill criteria failed: guide cut to +1–2% core cc EPS, NA snacks revenue down despite share gains. PW return 11.3% misses 13%. **Watch**; entry ≤$117. |

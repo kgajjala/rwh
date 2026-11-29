@@ -52,3 +52,10 @@ Q4 2021 https://www.sec.gov/Archives/edgar/data/0001413447/000141344722000004/nx
 - **Form 4 XML**: not retrievable from EDGAR; insider list taken from SecForm4 aggregation (links in the report).
 - **Investor Day 2024 deck**: not retrieved; targets taken from NXP's Q1 and Q2 2026 slides as reported by Investing.com and Quartr summaries.
 - **Earnings-day CEO/CFO media hit**: none found for Q2 2026.
+
+## Update 2026-11-29 (Workflow B, Q3 2026 print)
+- Q3 2026 release (8-K Ex. 99.1): https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000057/nxp3q26exhibit991.htm (extract via web fetcher)
+- Q3 2026 10-Q: https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000059/nxpi-20260927.htm (not read; figures from the release)
+- Q3 call: Fool, Investing.com, Mitrade summaries (see transcripts/2026-10-27_Q3-2026_call_extract.txt). Machine-generated; discrepancies flagged in the extract.
+- EUR notes pricing (Nov 17) and robotics platform (Nov 9): news search only; 8-K not fetched.
+- Gaps: no dated short-interest or Form 4 data; no post-print analyst target changes; Nov 20/23 price swing unexplained; the $1.5B physical-AI funnel was not updated on the call; 10-Q Item 1A diff not done, so no [NEW in FY26] risk tags checked.

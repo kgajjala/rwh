@@ -1,0 +1,13 @@
+EXTRACT (via web fetcher, 2026-11-29; www.sec.gov blocks scripts) -- not verbatim.
+Source: https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000057/nxp3q26exhibit991.htm  (8-K Ex. 99.1, Q3 2026, quarter ended 2026-09-27)
+
+Revenue $3,786M (+19% YoY, +8% QoQ; +22% YoY ex-MEMS). Auto $2,070M (+7% QoQ, +13% YoY; +17% ex-sensors); Industrial & IoT $802M (+6% / +39%); Mobile $411M (+17% / -4%); Comm Infra & Other $503M (+11% / +54%).
+GAAP GM 57.8%; non-GAAP GM 58.6% (+160 bps YoY). GAAP op income $1,228M (32.4%); non-GAAP $1,406M (37.1%, +330 bps). Non-GAAP opex ~$810M (21.4%).
+GAAP diluted EPS $3.48 (a third-party summary shows $3.36; the release-table figure is used); non-GAAP EPS $4.20 (+35%). Non-GAAP net income $1,065M. Diluted shares 253.8M.
+SBC $114M; restructuring $5M; PPA $36M.
+OCF $1,256M; net capex $50M; non-GAAP FCF $1,206M (31.9% of revenue). Cash $3,943M; gross debt $10,978M (short-term $999M, long-term $9,979M); net debt ~$7,035M [Derived]. Gross leverage 2.0x, net 1.3x.
+Capital return in quarter $359M: dividends $256M, buybacks $103M. New $5B repurchase authorization (October 2026, after quarter end), on top of ~$1.3B remaining.
+Channel inventory 11 weeks (9 a year ago). DIO 148 (156 in Q2), including ~13 days of pre-built inventory. DPO 62, DSO 30, CCC 116.
+
+Q4 2026 guide (low/mid/high): revenue $3,750/3,850/3,950M (-1%/+2%/+4% QoQ; +12/15/18% YoY); non-GAAP GM 58.5/59.0/59.5%; non-GAAP op income $1,374/1,442/1,511M (36.6/37.5/38.3%); non-GAAP EPS $4.14/4.36/4.58; GAAP EPS $3.36/3.57/3.79; non-GAAP tax 17-18%; diluted shares 253.8M.
+Consensus before print: revenue $3.76B, EPS $4.12 (newsquawk). Q4 consensus revenue $3.86B (Zacks/Quartr summary).

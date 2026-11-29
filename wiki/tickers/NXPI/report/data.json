@@ -3,15 +3,15 @@
   "ticker": "NXPI",
   "company": "NXP Semiconductors N.V.",
   "title": "NXP, Content or Cycle",
-  "dek": "The stock is back where it closed the night before its best day on record. What does $235 assume about how much of the recovery is content and how much is the cycle?",
-  "date": "2026-10-25",
-  "date_long": "October 25, 2026",
+  "dek": "The stock has recovered to $253 after a third quarter that beat on every line. What does that price assume about how much of the recovery is content and how much is the cycle?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
   "status": "Active",
-  "price": 234.92,
-  "price_note": "Oct 23, 2026 close",
+  "price": 253.19,
+  "price_note": "Nov 27, 2026 close",
   "price_url": "https://finance.yahoo.com/quote/NXPI/",
   "range52": [
-   183.0,
+   184.68,
    339.95
   ],
   "type": "Analog, microcontroller and processor semiconductors for automotive and industrial, moving to a hybrid fab model",
@@ -28,7 +28,7 @@
   "report_path": "../NXPI.md"
  },
  "verdict": {
-  "sentence": "NXP is a good franchise priced fairly for a recovery that is part content and part cycle: the probability-weighted case pays [[pw_return]] a year against the 13% hurdle, so the answer is to wait for [[entry]] or for proof of the Bull.",
+  "sentence": "NXP is a good franchise whose recovery the October print confirmed and the price has already paid for: the probability-weighted case pays [[pw_return]] a year against the 13% hurdle, so the answer is to wait for [[entry]] or for proof of the Bull.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -37,19 +37,19 @@
    "emoji": "🟡",
    "verb": "Hold"
   },
-  "breaks_if": "Third-quarter non-GAAP gross margin falls below 58.5% while channel inventory climbs above 12 weeks, which would show the 2026 margin was volume and restocking rather than price and mix.",
+  "breaks_if": "The Q1 2027 non-GAAP gross-margin guide comes in below 58%, or channel inventory climbs above 12 weeks, at the Q4 print in early February, which would show the 2026 margin was volume and restocking rather than price and mix.",
   "multiple_label": "2026E non-GAAP P/E",
-  "multiple": "≈15.5×",
+  "multiple": "≈16.6×",
   "bait": "None",
   "moat": "Narrow, stable",
-  "next": "Oct 27 (Q3)",
+  "next": "Dec 1 (UBS conf.); early Feb (Q4)",
   "price_implies": "~[[Priced-in.cagr]] owner EPS growth"
  },
- "call": "At [[price]] and a 20 times owner-earnings exit, NXP needs 2031 non-GAAP EPS of [[Priced-in.eps]] to earn an ordinary 10% a year. That is halfway between my Base of [[Base.eps]] and my Bull of [[Bull.eps]], and no Bear probability gets the stock to 10%. I think the market is mostly right. The business is good and the recovery is real, with a third-quarter guide that implies revenue up 18% and an operating margin near 37%. What I think it underweights is how much of 2026 is cycle. Lead times above 16 weeks, doubled customer escalations and a channel back at 11 weeks all look like an upcycle, and the $3.42 billion of the fourth quarter of 2023, at the previous peak, is only 9% below today's guide. Stock compensation and restructuring leave owner earnings at 65% of non-GAAP EPS, so the 12.8 times the Street pays on 2027 is about 20 times on owner earnings. The probability-weighted case is [[pw_ev]], or [[pw_return]] a year, below the 13% hurdle. The one number that would change the picture is third-quarter gross margin: 58.5% or better with channel inventory at 12 weeks or less says the margin is price and mix. The Bull's 22 times multiple implies perpetual growth above the Treasury yield, which I accept for the one case that is still growing 9% in year five.",
+ "call": "At [[price]] and a 20 times owner-earnings exit, NXP needs 2031 non-GAAP EPS of [[Priced-in.eps]] to earn an ordinary 10% a year. That is about three quarters of the way from my Base of [[Base.eps]] to my Bull of [[Bull.eps]], and no Bear probability gets the stock to 10%. The October print settled the first questions in NXP's favor: a 58.6% gross margin, channel inventory flat at 11 weeks, company-specific drivers growing 30% and a fourth-quarter guide of $3.85 billion at a 59% gross margin. The stock has paid for it. It is up 8% since my first note, and the probability-weighted return has fallen from 6.2% to [[pw_return]] a year. What I still weight as cycle is the other two-thirds of revenue: 80% of the portfolio is on lead times above 16 weeks against 25% a year ago, and 2027 capex rises to about 5% of revenue before the fabs' margin gain arrives. Stock compensation and restructuring leave owner earnings at 65% of non-GAAP EPS, so the 13.8 times the Street paid on 2027 before the print is about 21 times on owner earnings. The $5 billion buyback authorization is intent, not execution: $103 million bought in the third quarter. The probability-weighted case is [[pw_ev]], below the 13% hurdle, and the entry that clears it is [[entry]]. The one number that would change the picture is the first-quarter 2027 gross-margin guide in February: 58% or better with channel inventory at 12 weeks or less says the margin is price and mix. The Bull's 22 times multiple implies perpetual growth above the Treasury yield, which I accept for the one case still growing 9% in year five.",
  "tests": [
   {
    "claim": "That the 2026 recovery is content and pricing, not restocking.",
-   "test": "at the Q3 print (Oct 27), channel inventory ≤12 weeks, days of inventory ≤160 and a Q4 revenue guide midpoint ≥$3.75B; at the Q4 print (early February 2027), a Q1 2027 guide no more than 8% below Q4.",
+   "test": "at the Q4 print (early February 2027), channel inventory ≤12 weeks, days of inventory ≤160 and a Q1 2027 guide no more than 8% below Q4 (the Q3 legs passed on Oct 27: 11 weeks, 148 days, Q4 guide midpoint $3.85B).",
    "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]].",
    "shift": {
     "from": "Base",
@@ -59,7 +59,7 @@
   },
   {
    "claim": "That the margin gain is price and mix, not only volume.",
-   "test": "non-GAAP gross margin ≥58.5% in Q3 (Oct 27) and in the Q4 guide, and a Q1 2027 gross-margin guide ≥58% in early February.",
+   "test": "a Q1 2027 non-GAAP gross-margin guide ≥58% in early February, with Q4 gross margin delivered at ≥58.5% (the Q3 and Q4-guide legs passed on Oct 27: 58.6% and 59.0%).",
    "if_fail": "cut the Base to the five-year median operating margin of 34.6% (owner EPS $13.85; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]].",
    "shift": {
     "case": "Base",
@@ -67,8 +67,8 @@
    }
   },
   {
-   "claim": "That company-specific drivers are a third of revenue and still growing 20% or more.",
-   "test": "on the Q3 call (Oct 27), drivers ≥ one-third of revenue growing ≥20% year on year, the physical-AI funnel above the $1.5B reported in July and data-center revenue on pace for $500M or more in 2026.",
+   "claim": "That company-specific drivers stay a third of revenue and keep growing 20% or more as the comparison hardens.",
+   "test": "at the Q4 print (early February 2027), drivers still ≥ one-third of revenue growing ≥20% year on year, 2026 data-center revenue reported above $500M, and SDV revenue on pace for the $2B 2027 target; at the March 3, 2027 investor day, a physical-AI funnel above the $1.5B reported in July.",
    "if_fail": "move 10 points from Bull to Base (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, the Bull's probability falls from 25% to 15%.",
    "shift": {
     "from": "Bull",
@@ -77,7 +77,30 @@
    }
   }
  ],
- "updates": [],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q3 beat, a 59% margin guide and a $5 billion buyback authorization, with the stock up 8%",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "The 2026 recovery is content and pricing, not restocking (Q3: channel ≤12 weeks, days ≤160, Q4 guide ≥$3.75B; Q1 2027 guide no more than 8% below Q4)",
+     "result": "pending",
+     "evidence": "Q3 legs pass: channel inventory **11 weeks**, days of inventory **148**, Q4 revenue guide midpoint **$3.85B**. The Q1 2027 guide is not yet given (Betz: Q1 is typically down mid-single digits). Narrowed to the Q4 print"
+    },
+    {
+     "test": "The margin gain is price and mix (Q3 and Q4-guide gross margin ≥58.5%; Q1 2027 guide ≥58%)",
+     "result": "pending",
+     "evidence": "Q3 non-GAAP gross margin **58.6%** and the Q4 guide **59.0%** pass; pricing moved from a planned low-single-digit decline to neutral. The Q1 2027 guide is still to come"
+    },
+    {
+     "test": "Company-specific drivers are a third of revenue growing ≥20%, with the physical-AI funnel above $1.5B and data center on pace for $500M",
+     "result": "pass",
+     "evidence": "Drivers grew **30%** at about a third of revenue; 2026 data center now expected above **$500M**. The funnel was not updated on the call, so it carries into the replacement test. Replaced by the Q4 and investor-day test"
+    }
+   ]
+  }
+ ],
  "tables": {
   "segments": {
    "columns": [
@@ -243,7 +266,8 @@
     "FY2025",
     "Q1 2026",
     "Q2 2026",
-    "Q3 2026 guide (mid)"
+    "Q3 2026",
+    "Q4 2026 guide (mid)"
    ],
    "rows": [
     [
@@ -251,7 +275,8 @@
      "12,269",
      "3,181",
      "3,496",
-     "3,750"
+     "3,786",
+     "3,850"
     ],
     {
      "cells": [
@@ -259,7 +284,8 @@
       "−2.7%",
       "+12.2%",
       "+19.5%",
-      "+18% (21% ex-MEMS)"
+      "+19% (22% ex-MEMS)",
+      "+15%"
      ],
      "cls": "sub"
     },
@@ -268,27 +294,31 @@
      "56.8%",
      "57.1%",
      "58.0%",
-     "58.5%"
+     "58.6%",
+     "59.0%"
     ],
     [
      "Non-GAAP operating margin",
      "33.1%",
      "33.1%",
      "35.1%",
-     "36.9%"
+     "37.1%",
+     "37.5%"
     ],
     [
      "Non-GAAP EPS",
      "$11.81",
      "$3.05",
      "$3.61",
-     "$4.11"
+     "$4.20",
+     "$4.36"
     ],
     [
      "Company-specific drivers (share of revenue, growth)",
      "~⅓, ~+10%",
      "~⅓, +18%",
      "~⅓, mid-20s%",
+     "~⅓, 30%",
      "n/g"
     ],
     [
@@ -296,11 +326,13 @@
      "n/g",
      "+10%",
      "high teens",
+     "n/g",
      "n/g"
     ],
     [
      "Channel inventory (weeks)",
      "10",
+     "11",
      "11",
      "11",
      "11 (assumed)"
@@ -310,13 +342,15 @@
      "154",
      "165",
      "156",
-     "n/g"
+     "148 (incl. ~13 prebuild)",
+     "~15 days of prebuild by year end"
     ],
     [
      "Front-end utilization",
      "high 70s",
      "low 80s",
      "low 80s",
+     "mid-80s (H2)",
      "mid-80s (H2)"
     ],
     [
@@ -324,10 +358,11 @@
      "n/g",
      "backlog rising",
      ">16 weeks on much of portfolio; book-to-bill >1",
+     "80% of portfolio >16 weeks (25% a year ago); escalations up sharply",
      "visibility into Q1 2027"
     ]
    ],
-   "note": "n/g = not given. Source: company releases and calls ([Q2 2026 release](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000044/nxp2q26exhibit991.htm), [Q2 call](https://www.marketbeat.com/earnings/reports/2026-7-29-nxp-semiconductors-stock/), [Q1 call](https://www.fool.com/earnings/call-transcripts/2026/04/28/nxp-nxpi-q1-2026-earnings-call-transcript/), [Q4 call](https://www.marketbeat.com/earnings/reports/2026-2-2-nxp-semiconductors-stock/)). Channel weeks for FY2025 are the Q4 2025 figure cited by an analyst on the call. The growth-driver share and growth rates are management's statements, not audited. Built with Claude."
+   "note": "n/g = not given. Source: company releases and calls ([Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000057/nxp3q26exhibit991.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/27/nxp-nxpi-q3-2026-earnings-call-transcript/), [Q2 2026 release](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000044/nxp2q26exhibit991.htm), [Q2 call](https://www.marketbeat.com/earnings/reports/2026-7-29-nxp-semiconductors-stock/), [Q1 call](https://www.fool.com/earnings/call-transcripts/2026/04/28/nxp-nxpi-q1-2026-earnings-call-transcript/), [Q4 call](https://www.marketbeat.com/earnings/reports/2026-2-2-nxp-semiconductors-stock/)). Channel weeks for FY2025 are the Q4 2025 figure cited by an analyst on the call. The growth-driver share and growth rates are management's statements, not audited. Built with Claude."
   },
   "unit": {
    "columns": [
@@ -641,6 +676,22 @@
      "11.0",
      "253.8"
     ],
+    [
+     "Q3 2026",
+     "3.8",
+     "+19%",
+     "$4.20",
+     "1.26",
+     "0.05",
+     "1.21",
+     "0.26",
+     "21%",
+     "0.10",
+     "9%",
+     "0.00",
+     "11.0",
+     "253.8"
+    ],
     {
      "cells": [
       "2021–2025",
@@ -661,7 +712,7 @@
      "cls": "tot"
     }
    ],
-   "note": "FCF is NXP's non-GAAP free cash flow (operating cash flow less net capex); it excludes payments to the VSMC and ESMC joint ventures (about $0.8B in 2025), which are in investing cash flow. Buybacks are cash paid, including tax withholding on RSUs. Total debt at carrying value; 2021–2022 from XBRL, 2023–2025 from the 10-K. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001413447.json), company releases ([Q4 2025](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000003/nxp4q25exhibit991.htm), [Q2 2026](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000044/nxp2q26exhibit991.htm)). The 2021–2025 row sums the flows; dividends and buybacks together are 107% of FCF and 118% of owner earnings, and net debt rose by $3.6B from 2020 to 2025 [Derived]. Built with Claude."
+   "note": "FCF is NXP's non-GAAP free cash flow (operating cash flow less net capex); it excludes payments to the VSMC and ESMC joint ventures (about $0.8B in 2025), which are in investing cash flow. Buybacks are cash paid, including tax withholding on RSUs. Total debt at carrying value; 2021–2022 from XBRL, 2023–2025 from the 10-K. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001413447.json), company releases ([Q4 2025](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000003/nxp4q25exhibit991.htm), [Q2 2026](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000044/nxp2q26exhibit991.htm)). The 2021–2025 row sums the flows; dividends and buybacks together are 107% of FCF and 118% of owner earnings, and net debt rose by $3.6B from 2020 to 2025 [Derived]. Built with Claude. The Q3 2026 row is the single quarter, not year to date; the $5B authorization was added in October after quarter end ([Q3 release](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000057/nxp3q26exhibit991.htm))."
   },
   "incentives": {
    "columns": [
@@ -1459,19 +1510,29 @@
      "Second downgrade after UBS in August"
     ],
     [
-     "📅 **Oct 27**, after the close",
-     "Q3 2026 results and Q4 guide; call at 4:30pm EDT ([announcement](https://finviz.com/news/399191/nxp-semiconductors-announces-conference-call-to-review-third-quarter-2026-financial-results)). Consensus $3.76B and $4.12; guide $3.75B and $4.11",
-     "Tests 1, 2 and 3. Options market implies about ±11%"
+     "✅ Oct 27",
+     "Q3 2026: revenue $3.79B, EPS $4.20, gross margin 58.6%; Q4 guide $3.85B and $4.36; $5B buyback authorization ([release](https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000057/nxp3q26exhibit991.htm))",
+     "Tests 1–3 first legs passed; stock +3.1% into the print, −8% after hours, $251.69 next close"
     ],
     [
-     "📅 Dec 1",
+     "✅ Nov 17",
+     "Priced first euro notes: €500M 4.625% due 2034 and €500M 4.875% due 2037 ([report](https://easternherald.com/press-release/nxp-semiconductors-announces-pricing-of-inaugural-eur-denominated-senior-unsecured-notes-offering/)); use of proceeds not confirmed",
+     "Term funding ahead of 2027 capex of ~5% of revenue"
+    ],
+    [
+     "📅 **Dec 1**",
      "UBS Global Technology and AI Conference, Scottsdale ([NXP events](https://www.nxp.com/company/about-nxp/investor-relations/investor-events:NXP-INVESTOR-EVENTS))",
      "Next off-script CEO or CFO appearance on the calendar"
     ],
     [
      "📅 Early Feb 2027",
      "Q4 2026 results and Q1 2027 guide",
-     "Tests 1 and 2: seasonality and margin"
+     "Tests 1 and 2: Q1 seasonality and margin guide; Test 3 drivers and data center"
+    ],
+    [
+     "📅 **Mar 3, 2027**",
+     "Investor day, Boston; end-market reporting realigned from 2027",
+     "Test 3: physical-AI funnel and 2027 double-digit growth target"
     ],
     [
      "📅 Late 2027",
@@ -1489,19 +1550,19 @@
    "rows": [
     [
      "Analysts",
-     "Buy-leaning: about 30 analysts, mean target ~$306 (Finviz) `[Analyst consensus]`; UBS Neutral $270 (Aug 3), Citi Neutral $260 (Oct 8), Stifel Hold $265, JPMorgan $240. Consensus 2026E EPS $15.11 and 2027E $18.30 ([Yahoo Finance](https://finance.yahoo.com/quote/NXPI/analysis/)); Q3 estimates were revised up 17 to 2 over 30 days"
+     "Buy-leaning at the October snapshot: mean target ~$306 `[Analyst consensus]`, UBS Neutral $270 (Aug 3), Citi Neutral $260 (Oct 8). Post-print target changes and consensus revisions were not retrievable"
     ],
     [
      "Short interest",
-     "6.79M shares, 3.0% of shares outstanding ([StockAnalysis](https://stockanalysis.com/stocks/nxpi/statistics/)); float short 2.7% (Finviz). Date and month-over-month change n/d"
+     "About 3.2% of shares and declining per an undated Benzinga page; no dated figure retrievable"
     ],
     [
      "Insiders (90 days, Form 4)",
-     "No open-market purchases. Sales: Chief People Officer Jensen $0.8M at $240 (Oct 1), COO Micallef $0.2M at $226 (Sep 15). No CEO or CFO sales. Last purchase: director Southern, 225 shares at $225.48 (Dec 3, 2025) ([SecForm4](https://www.secform4.com/insider-trading/1413447.htm))"
+     "Form 4 XML not retrievable after Oct 25. An undated Benzinga page lists net insider selling over the prior 30 days; no CEO or CFO sale identified. Last open-market purchase: director Southern, 225 shares at $225.48 (Dec 3, 2025)"
     ],
     [
      "10-year Treasury",
-     "4.96% (Oct 22, 2026; [FRED](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10)); context for the terminal-growth check only"
+     "4.96% (Oct 22, 2026; [FRED](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10)); not refreshed in this update; context for the terminal-growth check only"
     ],
     [
      "BAIT",
@@ -1778,18 +1839,30 @@
   {
    "label": "Raw-source index and gaps",
    "url": "../../../raw/NXPI/SOURCES.md"
+  },
+  {
+   "label": "Q3 2026 earnings release (8-K Ex. 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001413447/000141344726000057/nxp3q26exhibit991.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call transcript (Motley Fool)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/nxp-nxpi-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Q3 2026 earnings call (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-nxp-beats-q3-2026-estimates-but-shares-fall-after-hours-93CH-4935671"
   }
  ],
  "vars": {
   "Base.owner_eps0": "$9.83"
  },
  "return_math": {
-  "price_implied": "At 10%, spot needs 2031 non-GAAP EPS of [[Priced-in.eps]] (owner earnings per share growing [[Priced-in.cagr]] a year) at a 20× owner-earnings exit, about halfway between the Base and the Bull. The perpetual form, g = r − (unlevered FCF ÷ EV), gives 10% − ($3.1B ÷ $67.0B) ≈ 5.4% [Derived], which is also above the Treasury yield.",
-  "epv": "$88 per share (five-year average owner earnings of $2.2B ÷ 10% ÷ 252M shares; $98 at 9%). 63% of the price pays for growth. EPV on an enterprise basis ÷ invested capital ≈ 1.6×, so NXP is a franchise. The Bear ([[Bear.value]]) sits above EPV because it keeps 1.7% revenue growth and a 15× multiple (implied g [[Bear.g]]); a no-growth Bear would be about $90–100.",
-  "base_rate": "The Bull needs 9.5% nominal revenue growth for five years, about 7% real. For companies with $12–25B of sales, 36% have reached 5% real growth over five years and 15% have reached 10%, so roughly three in ten reach 7%: plausible, not probable. The Base's 6.1% (about 3.5% real) is close to the middle of the reference class (median 2.9%).",
-  "terminal_growth": "Implied perpetual growth on owner earnings at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], against a 4.96% Treasury. ⚠️ The Bull is above it. It is the only case still growing near 9% in year five, and at the Base's 20× the Bull would be worth $401 and the PW EV about $282, which leaves the verb unchanged.",
+  "price_implied": "At 10%, spot needs 2031 non-GAAP EPS of [[Priced-in.eps]] (owner earnings per share growing [[Priced-in.cagr]] a year) at a 20× owner-earnings exit, about three quarters of the way from the Base to the Bull. The perpetual form, g = r − (unlevered FCF ÷ EV), gives 10% − ($3.1B ÷ $70.8B) ≈ 5.6% [Derived], which is also above the Treasury yield.",
+  "epv": "$88 per share (five-year average owner earnings of $2.2B ÷ 10% ÷ 252M shares; $98 at 9%). 65% of the price pays for growth. EPV on an enterprise basis ÷ invested capital ≈ 1.6×, so NXP is a franchise. The Bear ([[Bear.value]]) sits above EPV because it keeps 1.7% revenue growth and a 15× multiple (implied g [[Bear.g]]); a no-growth Bear would be about $90–100.",
+  "base_rate": "The Bull needs 9.5% nominal revenue growth for five years, about 7% real. For companies with $12–25B of sales, 36% have reached 5% real growth over five years and 15% have reached 10%, so roughly three in ten reach 7%: plausible, not probable. The Base's 6.2% (about 3.5% real) is close to the middle of the reference class (median 2.9%).",
+  "terminal_growth": "Implied perpetual growth on owner earnings at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], against a 4.96% Treasury. ⚠️ The Bull is above it. It is the only case still growing near 9% in year five, and at the Base's 20× the Bull would be worth $404 and the PW EV about $284, which leaves the verb unchanged.",
   "year_ten": "Still growing in the Base: automotive content at 7% and Industrial at 8% have runway past 2031 as the S32N and S32K5 ramps run from late 2027, and a 20× owner multiple (about 13× non-GAAP EPS) does little of the work. In the Bull the growth is still near 9% in year five and the multiple is the generous part.",
-  "rr_note": " Spot sits well inside the Bear–Bull range, so the ratio is not mechanically flattered; the PW case still falls short of the hurdle because the Base is only about 26% above spot.",
+  "rr_note": " Spot sits well inside the Bear–Bull range, so the ratio is not mechanically flattered; the PW case still falls short of the hurdle because the Base is only about 18% above spot.",
   "note": "Computed rows come from model.json; EPV, base rate, year ten and the price-implied cross-check are the author's. Built with Claude."
  }
 }

@@ -1,5 +1,5 @@
 {
- "spot": 234.92,
+ "spot": 253.19,
  "dps": 4.056,
  "discount_rate": 0.1,
  "hurdle": 0.13,
@@ -14,25 +14,25 @@
  },
  "base": {
   "year": 2026,
-  "shares": 0.254,
+  "shares": 0.2538,
   "corp_pct": 0.0,
   "other": -0.442,
   "tax": 0.18,
   "segments": {
    "AUTO": {
-    "rev": 7.825,
+    "rev": 7.9,
     "margin": 0.357
    },
    "IIOT": {
-    "rev": 2.983,
+    "rev": 3.015,
     "margin": 0.357
    },
    "MOBILE": {
-    "rev": 1.607,
+    "rev": 1.543,
     "margin": 0.357
    },
    "COMM": {
-    "rev": 1.847,
+    "rev": 1.855,
     "margin": 0.357
    }
   },

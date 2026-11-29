@@ -95,7 +95,7 @@
 | 33 | DELL | Low-Moderate | Single (A), Moderate | PW EV $433 vs. $316.96 = **+37%**; **7.3%/yr vs the 13% hurdle**; R/R 2.1:1. 70% of profit in traditional servers | 🟡 **Watch (entry ≤$244) / Hold** | Q4 FY27 + FY28 outlook — late Feb 2027 |
 | 33b | RIVN | **Low-Moderate** | **Single** (B) | PW EV $10.26 vs. $12.16 = **−16%**, no dividend; **−3.4%/yr vs the 13% hurdle**; R/R 1.0:1. Record Q3 and a raised guide, but $1.1B burned in the quarter and shares grow ~6%/yr; the price needs the Bull | 🟡 **Watch** / 🔴 **Trim**; entry ≤$5.57 | 📅 Autonomy & AI Day Dec 9; Q4 Feb 2027 |
 | 33c | TSLA | **Moderate** | None | PW EV $295 vs. $386.47 = **−24%**, no dividend; **−5.3%/yr vs the 13% hurdle**; R/R 0.5:1. Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B); robotaxi economics still undisclosed | 🟡 **Watch (entry ≤$160)** / 🔴 **Trim** | 📅 NHTSA reply Oct 30; ACEA Sep–Dec; Q4 late Jan |
-| 33e | NXPI | **Moderate** | None | PW EV $292 vs. $234.92 = **+24%** + 1.7% div; **6.2%/yr vs the 13% hurdle**; R/R 2.1:1. A narrow-moat auto and industrial chip franchise; the 2026 recovery is about half cycle, and 20× owner earnings in 2031 leaves the return short even at a flat multiple (10.2%) | 🟡 **Watch (entry ≤$171) / Hold** | 📅 Q3 results Oct 27 (after the close) |
+| 33e | NXPI | **Moderate** | None | PW EV $294 vs. $253.19 = **+16%**; **4.6%/yr vs the 13% hurdle**; R/R 1.6:1. $5B buyback authorized | 🟡 **Watch (entry ≤$171) / Hold** | UBS conf Dec 1; Q4 early Feb 2027; investor day Mar 3, 2027 |
 | 33f | SKYD | **Low-Moderate** | **Single** (B) | PW EV $8.14 vs. $6.83 = **+19%** + 2.9% div; **6.5%/yr vs the 13% hurdle**; R/R 2.0:1 but Bear ≈$0.51. Synergies roughly pay the new ≈$6B interest bill; cable shrinks underneath | 🟡 **Watch (entry ≤$5.04) / Hold** | 📅 Q4 + FY2027 guide **~early Mar 2027** |
 | 35 | PG | **Low** *(was Moderate)* | Single (A, weak) | PW EV $171 vs. $172.86 = **−1%**; **2.3%/yr vs the 13% hurdle**; R/R 1.0:1. Re-rated to 24.7× | 🔴 **Watch (entry ≤$104) / Trim** | Q2 FY2027 — late Jan 2027 |
 
@@ -227,7 +227,7 @@
 |--------|--------------|-------------|-------------|-------------|-------------------|--------|
 | SKYD | **$6.83** (11/18/26) | $0.51 (30%) | $8.20 (50%) | $19.44 (20%) | **~$8.14** | **+19% + 2.9% div (5yr) = 6.5%/yr vs 13% hurdle; R/R 2.0:1** |
 | NVDA | **$162.98** (11/17/26, AH) | $105 (25%) | $268 (50%) | $537 (25%) | **~$300** (incl. +$5 options) | **+84% + 0.6% div (5yr) = 13.6%/yr vs 13% hurdle; R/R 6.4:1** |
-| NXPI | **$234.92** (10/23/26) | $135 (25%) | $296 (50%) | $441 (25%) | **~$292** | **+24% + 1.7% div (5yr) = 6.2%/yr vs 13% hurdle; R/R 2.1:1** |
+| NXPI | **$253.19** (11/27/26) | $136 (25%) | $298 (50%) | $444 (25%) | **~$294** | **+16% (5yr); 4.6%/yr vs 13% hurdle; R/R 1.6:1** |
 | EBAY | **$113.33** (11/27/26) | $51 (20%) | $135 (50%) | $194 (30%) | **~$136** | **+20% (5yr); 4.8%/yr vs 13% hurdle; R/R 1.3:1** |
 | CHWY | **$18.27** (9/25/26) | $14 (30%) | $37 (50%) | $60 (20%) | **~$34.70** | **+90% (5yr); 13.7%/yr vs 13% hurdle; R/R 9.8:1** |
 | DKS | **$164.41** (11/27/26) | $111 (25%) | $235 (55%) | $356 (20%) | **~$228** | **+39% + 3.0% div (5yr) = 9.8%/yr vs 13% hurdle; R/R 3.6:1** |

@@ -1,0 +1,7 @@
+Snapshot 2026-11-29 (Sunday). Last close Fri 2026-11-27: $253.19 (Yahoo chart API, query1.finance.yahoo.com/v8/finance/chart/NXPI).
+Recent closes: Nov 17 252.51; Nov 18 252.47; Nov 19 251.76; Nov 20 235.15; Nov 23 256.03; Nov 24 239.40; Nov 25 242.96; Nov 27 253.19. Oct 23 234.92; Oct 27 253.50; Oct 28 251.69.
+52-week (Yahoo chart, daily highs/lows): low $184.68, high $339.95 (May 2026).
+Short interest: 3.2% and declining per an undated Benzinga sentiment page (no dated figure retrievable). Insiders: Benzinga lists net seller over the prior 30 days (undated); Form 4 XML not retrievable (www.sec.gov 403).
+Analyst actions: none found dated after Oct 8 (Citi Neutral $260); post-print target changes not retrievable. Consensus targets $297-311 (aggregators, undated).
+Other news: Nov 9 unified robotics platform (Neural Axis); Nov 17 priced first EUR notes, EUR500M 4.625% due 2034 and EUR500M 4.875% due 2037, closing ~Nov 24 (https://easternherald.com/press-release/nxp-semiconductors-announces-pricing-of-inaugural-eur-denominated-senior-unsecured-notes-offering/); use of proceeds not confirmed. Nov 20 -6.6% and Nov 23 +8.9% one-day moves: cause not found.
+Appearances since Oct 25: none found in the window (UBS Global Technology & AI Conference on Dec 1 is upcoming).

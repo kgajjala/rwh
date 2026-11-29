@@ -1,0 +1,19 @@
+EXTRACT (via web fetcher, 2026-11-29) -- paraphrased notes, not verbatim; sources are machine-generated transcripts that may contain errors.
+Sources: https://www.fool.com/earnings/call-transcripts/2026/10/27/nxp-nxpi-q3-2026-earnings-call-transcript/ ; https://uk.investing.com/news/stock-market-news/earnings-call-transcript-nxp-beats-q3-2026-estimates-but-shares-fall-after-hours-93CH-4935671 ; https://www.mitrade.com/insights/news/live-news/article-0-2200606-20261028
+(The finviz "5 analyst questions" page returned the Q3 2025 call and was not used.)
+
+CEO Rafael Sotomayor / CFO Bill Betz.
+- Results exceeded the outlook across all end markets; every region grew double digits.
+- Company-specific drivers in automotive and industrial grew 30% YoY, roughly a third of revenue.
+- Auto > $2B for the first time. SDV revenue running above $1.5B annualized; $2B target for 2027. S32K5 first shipments in China as early as Q1 2027; S32N central compute ramps late 2027; full volume for both in 2028. RV Tech (VW/Rivian) standardised its zonal platform on the S32K5.
+- Industrial nearly +50% (transcript gives I&IoT $802M and $820M; release says $802M). AI-enabled processors ~15% of I&IoT processor revenue, more than doubled YoY. First S32K5 humanoid-robotics design win. Discrete NPU volume production 2028. No update to the $1.5B physical-AI funnel in the transcript.
+- Data center: 2026 revenue now expected to exceed the $500M outlook; ~$1B "in a couple of years" (a summary says 2028). Control plane, not power or discrete. Analyst Vivek Arya noted $1B would be under 10% of revenue vs 10-20% at peers; Betz said the buyback should not be read as a retreat from data-center investment.
+- Pricing: 2026 now roughly neutral vs a planned low-single-digit decline; 2027 increases meant to offset input inflation; Sotomayor: erosion pattern should moderate; "pricing power" could come later (Bouvignies COVID-tightness question).
+- Restocking: Sotomayor said they were not seeing it; some Tier 1 OEMs have discussed safety stock. 80% of the portfolio has lead times >16 weeks vs 25% a year ago; escalations up sharply QoQ. Back-end capacity very tight; front end expected tight next year.
+- Inventory: DIO 148 from 156; ~13 days prebuilt for front-end consolidation; year-end target ~15 days.
+- Q1 seasonality (Betz, not guidance): typically down mid-single digits QoQ, mobile down mid-teens.
+- Gross margin: ~59% Q4; 60% during 2027; above 60% in 2028 as VSMC ramps. Betz called the improvement structural.
+- 2027: double-digit revenue growth; capex ~5% of revenue (from ~2% in 2026) for back end and a Malaysia assembly/test site ready 2028; JV losses ~$80M in 2027; end-market reporting realigned from 2027; investor day March 3, 2027 in Boston.
+- VSMC opened Sept 28, ahead of schedule; production shipments 1H27, volume 2028. ESMC MCU/embedded production end of 2027.
+- Capital return: returns below long-term target while prioritising deleveraging and JV funding; buybacks to accelerate in Q4 and 2027; $5B authorization = ~$6.3B total, ~10% of market cap.
+- Market reaction: shares closed $253.50 on Oct 27 (+3.1%); after hours ~-7.6% to $234.25 (Investing.com); Yahoo daily close Oct 28 $251.69.

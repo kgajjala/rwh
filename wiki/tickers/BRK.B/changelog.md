@@ -1,5 +1,33 @@
 # BRK.B — Changelog
 
+## [2026-11-29] — v7 migration: Q2 and Q3 2026 results, Taylor Morrison, Alphabet, chairman change
+
+**Trigger**: material events since 2026-05-10: Q2 results (Aug 8) and Q3 results (Nov 7, [release](https://www.berkshirehathaway.com/news/nov0726.pdf), [10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf)); Taylor Morrison ($6.8B, closed Jul 24); about $17B of Alphabet added in Q2; Warren Buffett to chairman emeritus and Howard Buffett chairman (Sep 18); Abel on CNBC (Sep 2-3); Oregon Supreme Court argument in the PacifiCorp James case (Nov 3). Page rebuilt as a v7 full deep dive.
+**Sources**: raw/BRK.B/filings (Q1-Q3 2026 10-Qs), press-releases (FY2021-FY2025 and Q3 2026 releases), shareholder-letters (FY2022-FY2025), appearances (Mar 5, Sep 2-3); gaps in raw/BRK.B/SOURCES.md (10-K, DEF 14A, Form 4 XML, Q2 release PDF not retrieved).
+
+### Scorecard
+- Cash above $420B by Q3 2026 with no further deal above $20B — ✅ Pass — cash and Treasury bills $356.9B at Sep 30 (peak $397B in March)
+- GEICO Q2 2026 earnings down more than 30% again — 🔴 Fail — GEICO pre-tax underwriting −45% in Q2 ($994M vs $1,821M) and −45% in Q3 ($982M vs $1,773M)
+- Insurance underwriting profit negative in any quarter — ✅ Pass — lowest quarter $1.35B after tax (Q3)
+
+### Changed
+- Price $468.85 → $580.79 (+24%); 52-week range $455-$521 → $464.01-$596.92
+- Valuation basis moved from trailing P/E on operating earnings to look-through operating EPS (operating earnings plus a retained-earnings estimate on the $335.5B stock portfolio); base year FY2026E $25.79 per Class B share
+- Operating earnings 9M 2026 $37.0B (+8%), but the five named lines +1.3%; "Other" +$2.3B on currency; insurance lines −12%, non-insurance lines +13%
+- GEICO combined ratio 82.6% → 90.0% (9M), 91.4% in Q3; loss ratio +5.1 pts and expense ratio +2.5 pts; reserve releases $628M
+- Capital: $14.4B of buybacks in 9M (about $503 a share in Q3, $2B more in October), $16.2B of acquisitions, $11.2B net equity purchases; Alphabet about 106M shares
+- Governance: Howard Buffett chairman; Warren Buffett chairman emeritus; Abel salary $25M, buys Class A with after-tax pay
+- BAIT: Triple → Double (A+I); Outsider grade Outsider → Outsider-leaning (record of eleven months)
+- Three new tests: GEICO combined ratio ≤93% in Q4 2026 and Q1 2027; Q4 buyback price below $575; Oregon Supreme Court affirms the James reversal
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $549 → $704 (new basis, not comparable) · **PW return/yr**: n/a → 3.9% (hurdle 13%) · **R/R**: 2.7 → 2.3 · **BAIT**: Triple → Double (A+I)
+- **Scenarios** (FY2031, look-through EPS × exit multiple): Bear $426 at 25%, Base $700 at 50%, Bull $942 at 25%, plus a cash-deployment option worth $12 in PW EV
+- **Verbs**: non-holder Watch (entry ≤$382) · holder Hold. Previous: Initiate / Hold.
+
+**Next trigger**: Q4 2026 results and 10-K, late February 2027 (GEICO combined ratio, buyback price); Oregon Supreme Court decision in the James case.
+
 ## [2026-05-10] — Q1 2026 Earnings + First Annual Meeting Under Abel + v2.14 Schema Migration
 
 **Trigger**: Q1 2026 earnings released May 2, 2026 (operating earnings +18% YoY to $11.35B; cash record $397B; GEICO –34% YoY; buybacks $235M); Annual Shareholder Meeting May 3, 2026 (Abel's first as CEO); OxyChem acquisition closed Jan 2, 2026. v2.14 lazy migration applied simultaneously.

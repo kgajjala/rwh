@@ -77,7 +77,7 @@
 | 11 | ZG | Moderate (post-Q1; FTC overhang) | Triple (B+A-Strong, I-Mod) | PW EV $75 (5-yr); R/R ~4:1 — Q1 beat-and-buyback ($626M record) + Showcase 4.3%; FTC motion-to-dismiss DENIED May 7 escalates risk | **Initiate <$50** / **Hold (selective add $38–45)** | Q2 2026 — early Aug 2026 |
 | 12 | SN | Moderate-High (Q1 beat-and-raise) | Triple (A-Mod-Strong, B+I+T-Mod) | PW EV $150 (5-yr); R/R 2.7:1 — Q1 (May 6) +15.6% rev / intl +31.6% accelerating; FY26 raised; SEA tariff 20%→10% | **Initiate / Hold-Add weakness**; entry $95–110 | Q2 2026 — Aug 2026 |
 | 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
-| 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $549 (5-yr); R/R 2.7:1 — Q1 op +18%; cash $397B record; Q1 buyback only $235M; first Abel mtg May 3 no deployment target | **Initiate** / **Hold** (softened from Hold-Add) | Q2 2026 — Aug 2026 |
+| 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
 | 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $680 (5-yr) vs. $489.93 = **+39%** (~7%/yr); R/R **~5:1** (Bull $850 / Bear $420) — May 21 Investor Day 2030 targets (35–40% GM, >20% op margin, 1B MAU) + landmark UMG AI-covers deal de-risked label/AI; **+17% to ~$490 closed the deep-value entry** | **Watch** / **Hold** | Q2 2026 — late July 2026 |
 | 15 | RKT | Moderate-High (post-Q1; verb upgrade) | Double (B+A; B-Strong, A-Mod-Strong) | PW EV $25.80 (5-yr); R/R 3.6:1 — Q1 most-profitable in 4 yrs (EBITDA $738M / 26%); Mr. Cooper synergies pulled 1 yr forward; Redfin attach 45% w/ line-of-sight 50% | **Add** / **Hold-Add** (verb upgrade Speculative→Add) | Q2 2026 — Aug 2026 |
 | 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $15.23 = **+26%**; **4.7%/yr vs the 13% hurdle**. Customers back and Q3 on guidance; negative TTM FCF and a possible KFTC split of WOW from Eats keep the state in charge of the multiple | 🟡 **Watch (entry ≤$10.42) / Hold** | 📅 KFTC Eats/WOW decisions; Q4 late Feb 2027 |
@@ -241,7 +241,7 @@
 | DKS | **$164.41** (11/27/26) | $111 (25%) | $235 (55%) | $356 (20%) | **~$228** | **+39% + 3.0% div (5yr) = 9.8%/yr vs 13% hurdle; R/R 3.6:1** |
 | LOW | $214 (5/30/26) | $155 (30%) | $350 (50%) | $500 (20%) | ~$322 | +50% (5yr / ~10.7%/yr); R/R ~4.9:1 |
 | BKNG | **$150.39** (11/27/26) | $106 (30%) | $264 (50%) | $370 (20%) | **~$238** | **+58% (5yr); 10.7%/yr vs 13% hurdle; R/R 4.9:1** |
-| BRK.B | $469.32 | $405 (25%) | $550 (45%) | $650 (30%) | ~$543 | +15.7% (3yr) |
+| BRK.B | **$580.79** (11/27/26) | $426 (25%) | $700 (50%) | $942 (25%) | **~$704** | **+21% (5yr); 3.9%/yr vs 13% hurdle; R/R 2.3:1** |
 | LLY | **$1,392.38** (11/27/26) | $651 (25%) | $1,491 (50%) | $2,145 (25%) | **~$1,445** | **+4% (5yr); 1.2%/yr vs 13% hurdle; R/R 1.0:1** |
 | WING | $165.64 | $130 (35%) | $190 (45%) | $270 (20%) | ~$185 | +12% (18mo) |
 | HOOD | **$67.12** (11/27/26) | $27 (30%) | $79 (45%) | $144 (25%) | **~$85** (incl. +$6 Chain/international line) | **+27% (5yr); 5.0%/yr vs 13% hurdle; R/R 1.9:1** |

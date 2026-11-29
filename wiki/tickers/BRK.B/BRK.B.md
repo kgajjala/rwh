@@ -1,648 +1,532 @@
 # BRK.B — Berkshire Hathaway Inc. (Class B)
 
-> **Schema**: v3.0
-> **Last Updated**: 2026-05-10
-> **Status**: Active
-> **Live Price Verified**: **$468.85** at 2026-05-10 open — [Yahoo Finance](https://finance.yahoo.com/quote/BRK-B)
-> **Ticker Type**: Diversified holding company (insurance float + operating businesses + equity portfolio)
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $580.79 verified Nov 27, 2026 close ([Yahoo](https://finance.yahoo.com/quote/BRK-B/)) · 52-wk $464.01–$596.92 · 88th %ile · −2.7% from high
+> **Type** Insurance-and-operating holding company (float, controlled businesses, equity portfolio) · **Stage** Mature compounder · **Cyclical** Yes (insurance) · **Competence** Core
+
+## Verdict
+
+**A fortress with a safe succession, but at about 22 times look-through earnings, with GEICO's profit down 45% two quarters running, the probability-weighted case pays 3.9% a year against the 13% hurdle.**
+
+🟡 **Non-holder: Watch (entry ≤$382)** · 🟡 **Holder: Hold**
+
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | Look-through P/E (FY26E) | Yield | BAIT | Moat | Next |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **$704** | **3.9% (<13%)** | 5.3% | 2.3:1 | ≤$382 | $704–$942 | ≥$942 | ≈22× | 0.0% | Double (A+I) | Wide, stable | 📅 Late Feb 2027 (Q4, 10-K) |
+
+**Breaks if**: GEICO's combined ratio is not back under 93% by the first-quarter 2027 10-Q, or Berkshire keeps buying its own stock above about $575, which would mean the intrinsic-value discipline has slipped.
+
+## The Call
+
+Greg Abel has done what the market asked. The non-insurance businesses earned $20.0 billion in nine months, up 13%, Berkshire bought back $14.4 billion of stock at about $500, and the stock is up 22% from May. The price now assumes more. To earn even 9% a year from $580.79 Berkshire needs look-through earnings of $42.55 per share by FY2031, more than my Bull case, and the five named operating lines grew only 1.3% in nine months once the foreign-currency swing in "Other" is set aside. The Bear gets 25% because GEICO's underwriting profit fell 45% in both the second and third quarters, with loss ratio up 5 points and expenses up 24%, and because the buyback that supports the stock is price-dependent: at $580.79 it adds about 2% per share for every $100 billion spent, against 16% for a business bought at a 12% return. Break-even Bear odds are below zero, so the verb is not fragile. Good business, safe succession, fair price. The PW case returns 3.9% and clears 13% only at $382, close to book value.
+
+## What I'd Have To Be Wrong About
+
+1. **That GEICO's margin stops falling.** Test: GEICO's combined ratio is at or below 93% in the fourth quarter of 2026 (10-K, late February 2027) and in the first quarter of 2027 (10-Q, early May 2027), with premiums written growing year over year (third quarter: 91.4% and −0.3%). **If Fail →** move 10 points from Base to Bear (PW EV $677, 3.1%/yr) → stays **Watch**, entry falls to $367.
+2. **That the buyback stays price-disciplined.** Test: The average Class B price of repurchases in the fourth quarter of 2026 is below $575 (about 1.6 times book) in the 10-K, and the first quarter of 2027 10-Q shows the same; the third-quarter average was about $503. **If Fail →** buybacks stop mattering: Base FY2031 look-through EPS cut to about $31.20 (shares fall 0.5% a year, not 1.8%; PW EV $682, 3.3%/yr) → stays **Watch**, entry $370; the Outsider grade falls to Reinvestor.
+3. **That PacifiCorp's wildfire liability stays inside its accrual.** Test: The Oregon Supreme Court, which heard argument on November 3, 2026, affirms the April 2026 reversal of the James Phase I verdict, and no quarter through the Q1 2027 10-Q adds more than $500 million to the $2.85 billion cumulative accrual. **If Fail →** move 10 points from Base to Bear (PW EV $677, 3.1%/yr) → stays **Watch**; the 10-Q itself says further material losses are "reasonably possible" and cannot be estimated, so I would also cut the BHE margin in every case.
+
+## Latest update: 2026-11-29 · Eleven months of Abel: stock up 22%, GEICO profit down 45%
+
+- Cash exceeds $420B by Q3 2026 with no further deal above $20B (prior page) — ✅ Pass — cash and Treasury bills peaked at $397B in March and were $357B at September 30; the largest single deal was Alphabet at about $17B.
+- GEICO Q2 2026 earnings fall more than 30% again (prior page) — 🔴 Fail — GEICO pre-tax underwriting profit was $994M against $1,821M in Q2 (−45%) and $982M against $1,773M in Q3 (−45%); the ad-investment framing is wrong.
+- Insurance underwriting profit negative in any quarter (prior page) — ✅ Pass — after-tax underwriting profit was $1.35B in Q3, the lowest of the year.
+
+This is the first update since May 10, 2026, and it rebuilds the page as a full deep dive. The stock closed at $580.79 on November 27, up 24% from the $468.85 on the last page and 22% from the May 8 close of $475.94. The probability-weighted value is $704, which returns 3.9% a year against the 13% hurdle. The non-holder verb moves from Initiate to Watch and the holder verb stays Hold. The cause is the price crossing the entry zone, helped by one of the old page's tests failing.
+
+**What happened in the window**
+
+- **Taylor Morrison.** On May 31 Berkshire agreed to buy the homebuilder for $72.50 a share, about $6.8 billion, a 24% premium. It closed on July 24. Abel said "over time, we expect to unify our site-built homebuilding operations into a combined platform" with Clayton Homes ([Fortune](https://fortune.com/2026/05/31/berkshire-hathaway-acquisition-taylor-morrison-homebuilder-greg-abel/)).
+- **Alphabet.** In the second quarter Berkshire added about $17 billion, including about $10 billion in the company's stock offering at a 6.5% discount, taking the stake to about 106 million shares ([Morningstar](https://www.morningstar.com/stocks/berkshire-hathaway-13f-purchases-outweighed-sales-alphabet-most-traded-q2)). The second-quarter 13F ended a 14-quarter run of net selling.
+- **Q2 results (August 8).** Operating earnings were $13.0 billion against $11.2 billion, with BNSF, BHE and manufacturing up, both insurance lines down and "Other" lifted by a currency swing. Buybacks were $4.5 billion, the most since 2021, and cash was $365.5 billion.
+- **Chairman.** On September 18 Warren Buffett became chairman emeritus and his son Howard took the chair ([NPR](https://www.npr.org/2026/09/18/nx-s1-5973852/warren-buffett-steps-down)).
+- **Q3 results (November 7).** Operating earnings were $12.7 billion against $13.5 billion, down 6%. Insurance underwriting fell 43% to $1.35 billion, BNSF rose 19% to $1.73 billion and manufacturing, service and retailing rose 12%. Buybacks were $9.6 billion at about $503 a share, with about $2 billion more in October. Cash and Treasury bills were $356.9 billion after the Taylor Morrison payment ([Q3 release](https://www.berkshirehathaway.com/news/nov0726.pdf), [Q3 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf)).
+- **13F (November 16).** Net sales of $426 million in the third quarter: Lennar roughly doubled, Delta rose 12%, Bank of America was trimmed, Alphabet was unchanged.
+- **Oregon Supreme Court** heard argument on November 3 in the PacifiCorp James case, after the Court of Appeals reversed the Phase I verdict in April.
+
+**Appearances (R9).** Abel was on CNBC's Squawk Box on September 2 (Alphabet) and from Tokyo on September 3 (Japanese trading houses held for "decades"; housing to hold value over five to ten years, no quick recovery). Berkshire holds no earnings calls and there was no separate Q2 or Q3 appearance. I found no conference or podcast appearance in the window.
+
+**Against expectations.** The Q3 print was weak in underwriting and strong in the businesses. The 8% growth in nine-month operating earnings flatters: the five named lines grew 1.3% and "Other" supplied $2.3 billion of the $2.7 billion increase, mostly from currency gains. The one number that decided the old test is GEICO. Its pre-tax underwriting profit fell 45% in the second quarter and 45% in the third, with the loss ratio at 76.6% and expenses up 24% in nine months. The old page said that a second 30% decline would show the "investing through earnings" framing was wrong. It was.
+
+**What it does to the debate.** I now think the insurance cycle, not succession, is what the stock turns on, and that a buyback at $581 adds 2.3% per share for every $100 billion spent against 3.7% at $503. Abel's capital allocation so far has been sensible and small, so the optionality line carries a 15% chance of a $100 billion deployment at a 15% return.
+
+**Scorecard.** The three triggers on the old page resolve as shown above: cash did not reach $420 billion (pass), GEICO fell 45% again (fail) and no quarter of underwriting was negative (pass). The failed GEICO trigger is replaced by test 1, which sets a floor on the combined ratio, and the other two are replaced by tests on the buyback price and the PacifiCorp ruling.
+
+**Verb and bias check.** Non-holder Watch (entry ≤$382), holder Hold. The verb changed from Initiate, driven by price (the zone the old page called attractive, $455 to $490, was left behind) and by evidence (GEICO and a Priced-in value above my Bull). Bias check: the sell-side is a Hold with a target 2.8% below the price and I did not use it; I would write Watch with no previous page; the analysts' downgrade cluster is one firm, so there is no social proof to follow; the old Initiate at $469 is not a position, so there is no gain or loss to defend; and the five-year record shows a hard market peaking in 2024, so I weighted two quarters against that record and not the reverse. The old page's PW EV of $549 used operating EPS and a 14-to-22 times multiple; the new $704 is on look-through earnings, so the two are not comparable and the change is not a rise in value.
+
+**Outsider grade.** Moves from Outsider to Outsider-leaning on the length of Abel's record, with the buyback at about $500 as the evidence for and the October price the open question.
 
 ---
 
-## Summary
+## Deep Dive: Berkshire Hathaway, Priced for a Safe Succession
 
-**Thesis**: Berkshire Hathaway is a $1T+ permanent-capital fortress now entering Greg Abel's first full year as CEO. Abel's first quarterly print (+18% operating earnings, $397B cash) and first annual meeting confirm operational continuity, but Q1 2026 buybacks of only $235M vs. the $397B cash pile signal measured deployment — the "trapped capital" discount is not yet discharged. The OxyChem acquisition ($9.7B, closed Jan 2026) is the first Abel-era industrial deal; GEICO continues to face elevated claims and competitive pressure.
-🟢 **Non-holder**: Initiate (at current levels) · 🟡 **Holder**: Hold
+*Greg Abel has been CEO for eleven months, the stock is up 22% since May and the non-insurance businesses are growing 13%. But GEICO's profit has fallen 45% two quarters running. What does $581 assume about the insurance engine and the $357 billion of cash?*
 
-### Scenario Table (5-year terminal, FY2030E)
+**Contents**: [Business Overview](#business-overview) · [The Insurance Engine: GEICO's Margin Is Rolling Over](#the-insurance-engine-geicos-margin-is-rolling-over) · [The Cash Pile: What Abel Has Done With It](#the-cash-pile-what-abel-has-done-with-it) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-| 52-wk range | Now (+%ile) | Bear | Entry | Base / PW EV | Trim | Bull | R/R |
-|---|---|---|---|---|---|---|---|
-| $455 – $521 | $469 (≈30%) | $390 | <$490 | $545 / **$549** | $560 – $640 | $680 | **≈2.7:1** |
+On May 3, 2025, Warren Buffett told shareholders in Omaha that he would step down as chief executive at the end of the year and hand the job to Greg Abel ([Morningstar](https://www.morningstar.com/stocks/warren-buffett-plans-step-down-ceo-berkshire-hathaway-end-2025)). Berkshire's Class B shares had closed at $539.80 the day before. On Monday, May 5 they closed at $512.15, down 5.1% ([Yahoo Finance](https://finance.yahoo.com/quote/BRK-B/history/)). Mr. Market was pricing the departure of the most successful allocator of capital in the history of public companies.
 
-### KPI Strip
+Nineteen months later the business has not suffered. Operating earnings were $44.5 billion in 2025, down 6% from a record $47.4 billion, and $37.0 billion in the first nine months of 2026, up 8% ([Q3 2026 release](https://www.berkshirehathaway.com/news/nov0726.pdf)). Abel has bought two large companies, restarted the buyback and added about $17 billion of Alphabet. The stock is $580.79, up 22% from the $475.94 it closed at on May 8 and a little below the $596.92 high it touched in mid-November. Even so, a buyer at the close before the succession announcement has made 7.6% in total, against 30.6% for the S&P 500 and 5.8% for Markel, the nearest thing to a public imitator.
 
-| BAIT | Moat | FY26E P/E | Insurance Float | Cash Pile | Next catalyst |
+![Total return index from May 2, 2025 = 100 for Berkshire Class B, the S&P 500 and Markel](report/charts/since_buffett.svg)
+
+*Total return including dividends, weekly, May 2, 2025 (the close before Buffett's succession announcement) = 100, through November 27, 2026. Source: Yahoo Finance adjusted closes. Built with Claude.*
+
+| Date | Berkshire (Class B) | S&P 500 | Markel |
+|---|---|---|---|
+| 2025-05-02 | 100 | 100 | 100 |
+| 2025-08-08 | 86 | 113 | 102 |
+| 2025-11-07 | 92 | 119 | 108 |
+| 2026-02-06 | 94 | 123 | 112 |
+| 2026-05-15 | 89 | 132 | 98 |
+| 2026-08-28 | 94 | 138 | 97 |
+| 2026-11-27 | 108 | 131 | 106 |
+
+The market has therefore decided that the transition is safe without deciding what Berkshire is worth. At $580.79 the stock trades at 1.6 times book value and about 22 times my estimate of look-through earnings. The question for the next five years is narrower than succession. Berkshire's insurance engine, which supplied 48% of operating earnings in 2024, has started to roll over just as the cash it runs on gets cheaper to hold. And a capital allocator with $357 billion in cash and Treasury bills has to find uses that earn more than 4%, in a year when his own stock has risen 15% above the average price he paid for it in the third quarter.
+
+I start with what Berkshire is and where its profit comes from. Then I take the two debates that decide the stock: whether GEICO's margin loss is a cycle or a new regime, and whether Abel's deployment of the cash pile can add enough per share to matter at this price. After that come management, capital allocation and incentives, and valuation, where I ask what $580.79 already assumes and what has to be true to earn 13% a year from here.
+
+### Business Overview
+
+Berkshire reports operating earnings in six lines. Insurance underwriting is the profit from GEICO, the Berkshire Hathaway Primary Group (commercial lines such as RSUI and MedPro) and Berkshire Hathaway Reinsurance Group. Insurance investment income is what the insurers earn on their cash, Treasury bills and stocks, which are funded by shareholder capital and by float, the $178.5 billion of premiums collected and not yet paid out as claims. BNSF is the railroad. Berkshire Hathaway Energy (BHE) is a group of regulated electric and gas utilities, of which PacifiCorp is the wildfire-exposed one. Manufacturing, service and retailing is the long list of businesses from Precision Castparts and Lubrizol to Pilot, Clayton Homes and, since January, OxyChem. "Other" is everything else, including the parent company's interest income, equity-method earnings from Occidental and Kraft Heinz, corporate costs and currency gains or losses on non-dollar debt.
+
+| $ Million, after tax | FY2023 | FY2024 | FY2025 | 9M 2025 | 9M 2026 |
 |---|---|---|---|---|---|
-| **Triple** (B/I-Strong, A-Mod) | **Wide** (float + permanent capital) | ≈22x | $176.9B (+$0.5B QoQ) | **$397B** (record) | Q2 2026 earnings (≈Aug 2026) |
+| Insurance underwriting | 5,428 | 9,020 | 7,258 | 5,697 | 4,800 |
+| Insurance investment income | 9,567 | 13,670 | 12,513 | 9,441 | 8,472 |
+| BNSF | 5,087 | 5,031 | 5,476 | 4,129 | 4,664 |
+| Berkshire Hathaway Energy | 2,331 | 3,730 | 3,979 | 3,288 | 3,617 |
+| Manufacturing, service and retailing | 13,362 | 13,072 | 13,647 | 10,277 | 11,711 |
+| Other, including equity-method, parent interest and currency | 1,575 | 2,914 | 1,613 | 1,454 | 3,770 |
+| **Operating earnings** | 37,350 | 47,437 | 44,486 | 34,286 | 37,034 |
+|  Year-over-year | +21% | +27% | −6% | — | +8% |
+| Net earnings (includes investment gains) | 96,223 | 88,995 | 66,968 | 47,769 | 57,885 |
+|  Operating earnings per Class B equivalent share | $17.27 | $21.99 | $20.62 | $15.89 | $17.22 |
 
-### Why / Why not / Next read
+*After-tax operating earnings as Berkshire reports them. FY2023 "Other" combines non-controlled businesses ($1,750M) and other (−$175M). 9M 2026 "Other" includes $232M of currency gains on non-dollar debt against $1.3B of losses in 9M 2025. Per-share figures divide by year-end Class A equivalent shares ×1,500 (average for 9M) [Derived]. Source: [Q3 2026 release](https://www.berkshirehathaway.com/news/nov0726.pdf), [FY2025 release](https://www.berkshirehathaway.com/news/feb2826.pdf), [FY2023 release](https://www.berkshirehathaway.com/news/feb2424.pdf). Built with Claude.*
 
-🟢 **Why**:
-- Q1 2026 operating earnings +18% YoY ($11.35B) — first Abel-era print beats the pattern; BNSF and BHE both up YoY
-- OxyChem acquisition ($9.7B, Jan 2026) is Abel's first industrial deal — signals willingness to deploy at scale into industrial chemicals, validates capital-allocation credibility
-- Buybacks resumed March 2026 and continued in Q1 ($235M) — Abel formally signaling current price is below intrinsic value
+Three things stand out. First, 2024 was the peak. Underwriting profit of $9.0 billion and investment income of $13.7 billion came together in one year, and both are lower now. Second, the headline growth in 2026 comes from a line that does not repeat. "Other" was $3.8 billion in the first nine months against $1.5 billion a year earlier, mostly because non-dollar debt swung from a $1.3 billion currency loss to a $0.2 billion gain. The five named lines together grew 1.3%. Third, the non-insurance businesses are doing the work. BNSF, BHE and manufacturing, service and retailing earned $20.0 billion against $17.7 billion, up 13%, while the two insurance lines fell 12%.
 
-⚠️ **Why not**:
-- Q1 2026 buybacks only $235M on $397B cash — pace implies Abel will not compress the cash pile meaningfully in 2026; "trapped capital" discount persists
-- GEICO Q1 2026 earnings –34% YoY ($1.42B vs. $2.17B) driven by rising claim frequency and severity; auto insurance competitive pressure is structural, not one-quarter
-- Cash hit $397B (record) — cash grew $24B in Q1 despite OxyChem; at current T-bill yields that is fine financially but signals no large deployment imminent
+![Share of after-tax operating earnings by group of lines, FY2023 to 9M 2026](report/charts/profit_mix.svg)
 
-📅 **Next read**: Q2 2026 earnings (≈early Aug 2026) — does buyback pace accelerate above $235M/quarter, and does GEICO claims frequency stabilize?
+*Share of after-tax operating earnings, with insurance underwriting and investment income combined and BNSF and BHE combined. Source: Berkshire year-end and Q3 2026 releases. Built with Claude.*
 
----
+| Period | Insurance | BNSF and BHE | Manufacturing, service, retail | Other | Total ($M) |
+|---|---|---|---|---|---|
+| FY2023 | 14,995 (40%) | 7,418 (20%) | 13,362 (36%) | 1,575 (4%) | 37,350 |
+| FY2024 | 22,690 (48%) | 8,761 (18%) | 13,072 (28%) | 2,914 (6%) | 47,437 |
+| FY2025 | 19,771 (44%) | 9,455 (21%) | 13,647 (31%) | 1,613 (4%) | 44,486 |
+| 9M 2026 | 13,272 (36%) | 8,281 (22%) | 11,711 (32%) | 3,770 (10%) | 37,034 |
 
-## Business Overview
+A few accounting points before the debates. Berkshire's net earnings include unrealized gains and losses on its stock portfolio, which GAAP requires and which the company itself calls "usually meaningless" for judging a quarter. Net earnings were $57.9 billion in nine months against operating earnings of $37.0 billion, and I ignore the difference. Operating earnings are stated after tax, and I use them that way throughout. Berkshire reports no stock-based compensation, so there is no gap between reported and owner earnings. Finally, operating earnings leave out the retained earnings of the companies Berkshire holds shares in. On $335.5 billion of equity securities, with Alphabet, American Express, Apple, Bank of America and Coca-Cola making up 65% of it, those retained earnings are a real part of what a shareholder owns. I add an estimate of them, after tax, to get what I call look-through earnings, and value the stock on that. The assumptions are in the valuation chapter.
 
-Berkshire Hathaway is a diversified holding company headquartered in Omaha, Nebraska. As of year-end 2025, Berkshire is a roughly $1.01 trillion enterprise composed of three balance-sheet pillars:
+### The Insurance Engine: GEICO's Margin Is Rolling Over
 
-- **Wholly-owned operating businesses** generating ≈$44.5B of annual after-tax operating earnings (insurance, BNSF Railway, BHE utilities, MSR federation, Pilot, McLane).
-- **$274B publicly-traded equity portfolio** anchored by Apple (22.6%), American Express (20.5%), Bank of America (10.4%), Coca-Cola (10.2%), and Chevron (7.2%) per the [Q4 2025 13F](https://13f.info/13f/000119312525282901-berkshire-hathaway-inc-q3-2025).
-- **$373B of cash + U.S. Treasury bills** ($321B in T-bills alone — ≈5% of the entire U.S. T-bill market) — what management calls the "dry powder."
+Let me start with where things stand.
 
-Insurance is the foundation: GEICO (auto), Berkshire Hathaway Reinsurance Group (BHRG), and Berkshire Hathaway Primary Group (BHPG) together generate **$176B of insurance float** (premiums received but not yet paid as claims, invested at the holding-company level). Float grew $5B in 2025 to a record $176B per the [2025 Annual Report](https://www.berkshirehathaway.com/2025ar/2025ar.pdf).
+| Pre-tax unless noted, $ Million | 9M 2025 | 9M 2026 | Q3 2025 | Q3 2026 |
+|---|---|---|---|---|
+| GEICO premiums earned | 33,080 | 33,882 | 11,264 | 11,405 |
+| GEICO loss and LAE ratio | 70.8% | 75.7% | 71.5% | 76.6% |
+| GEICO expense ratio | 11.8% | 14.3% | 12.8% | 14.8% |
+| **GEICO combined ratio** | 82.6% | 90.0% | 84.3% | 91.4% |
+| GEICO underwriting earnings | 5,767 | 3,392 | 1,773 | 982 |
+| Berkshire Hathaway Primary Group underwriting | 425 | 868 | 506 | 119 |
+| Berkshire Hathaway Reinsurance Group underwriting | 1,227 | 1,868 | 884 | 582 |
+| **Total pre-tax underwriting earnings** | 7,419 | 6,128 | 3,163 | 1,683 |
+| Insurance investment income (after tax) | 9,441 | 8,472 | 3,181 | 2,734 |
 
-The defining 2026 transition: **Warren Buffett stepped down as CEO on Dec 31, 2025**; Greg Abel — who had run all non-insurance operations since 2018 and was named successor in 2021 — took the CEO role on Jan 1, 2026. Buffett remains Chairman. Ajit Jain continues to oversee insurance. Abel's first shareholder letter ([Feb 28, 2026](https://www.berkshirehathaway.com/letters/2025ltr.pdf)) emphasized "fortress balance sheet … in perpetuity" while signaling "intentional and deliberate" capital deployment. **Abel's first major acquisition closed January 2, 2026: OxyChem (Occidental Petroleum's chemicals division) for $9.7B** — making Berkshire a top-three U.S. manufacturer of PVC, chlor-alkali, and calcium chloride. Cash + Treasuries grew to **$397B** by Q1 2026 end despite OxyChem. Buybacks resumed March 4, 2026 (first since May 2024) and continued into Q1 at a combined $235M — modest in scale but high in signal value per Abel's stated discipline.
+*Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf) (segment tables and MD&A). Built with Claude.*
 
----
+#### Management's narrative
 
-## Pivotal Investment Question
+Abel's case, made in his first shareholder letter on February 28, 2026, is that Berkshire's insurers are disciplined and that discipline means giving up volume when prices fall. He was explicit that the cycle had turned:
 
-> **Will Greg Abel deploy the $373B cash hoard at returns equal to or better than Buffett would have — and does the market's "succession discount" (BRK.B at –13.4% from 52-wk high while operating earnings doubled 2021–2025) create a rare cost-basis opportunity in a fortress, or is the "Buffett premium" gone for good?**
+> "We produced a combined ratio of 87.1% across our property and casualty businesses in 2025, comparing favorably with our five-year average of 90.7%, ten-year average of 93.0% and twenty-year average of 92.2%, an exceptional underwriting result for an insurer of our scale."
+> — Greg Abel, CEO, [2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf), February 28, 2026
 
-The answer hinges on three observable proofs over the next 12–24 months:
+On GEICO he described the trade the company had made:
 
-1. **Buyback cadence** — Abel's March 4, 2026 buyback at ≈$469 was the first signal that *he* views this zone as below intrinsic value. Pattern (size, frequency, valuation discipline) is the cleanest proxy for Abel's allocation skill.
-2. **Acquisition pace** — does Abel deploy $30B–$70B into a major acquisition in the next 24 months, or does cash continue to grow toward $400B+?
-3. **Insurance float deployment + GEICO turnaround** — float grew $5B in 2025 but GEICO's competitive position tightened; stabilizing GEICO without sacrificing underwriting discipline is Abel's nearest operational test.
+> "GEICO's broad rate increases in recent years have restored margins but come at the cost of lower retention. Competitors' rate reductions may extend that pressure into 2026. The GEICO team remains focused on pricing risks correctly for both existing and new customers. Restoring retention while maintaining underwriting discipline will take time."
+> — Greg Abel, 2025 shareholder letter
 
----
+And he warned shareholders what a downcycle would look like: "Insurance will continue to be our core. While its performance will ebb and flow with capital conditions in the industry – perhaps dramatically – that heart of Berkshire will only grow stronger over time."
 
-## Key Stats Snapshot
+That is a fair frame and parts of the 2026 numbers fit it. The other two insurers had a good nine months, with the primary group at $868 million of pre-tax underwriting profit against $425 million and the reinsurance group at $1,868 million against $1,227 million, helped by the absence of last year's Los Angeles wildfire loss of about $305 million. A 90.0% combined ratio at GEICO is still a profit. And management is right that in this business float, up from $88 billion in 2015 to $178.5 billion, matters more than any one year's margin.
 
-| Metric | Value | Notes |
+#### Poking holes in it
+
+The first hole is the speed. GEICO's pre-tax underwriting profit fell 45% in the second quarter ($994 million against $1,821 million) and 45% again in the third ($982 million against $1,773 million) ([Q2 10-Q](https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf), [Q3 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf)). The nine-month decline is 41%. The loss ratio rose 5.1 points in the third quarter to 76.6%, on bodily injury claim frequency up four to six percent and severity up nine to eleven percent in the first nine months, and on lower average premium per policy. Those are claims-cost trends. They do not reverse because management values discipline.
+
+The second hole is that the reported loss ratio is flattered. GEICO released $628 million of prior-year reserves in the first nine months of 2026, 1.9 points of premium, against $495 million, 1.5 points, a year earlier. Without the releases the 2026 loss ratio is about 77.6% against 72.3%. A reserve release is a one-time gain, and a year of rising frequency and severity is not a year to count on one.
+
+The third hole is the expense line. GEICO's underwriting expenses grew 24.1% in nine months to $4.8 billion, on commissions and advertising, and its expense ratio rose from 11.8% to 14.3%. That is the cost of buying back customers lost to higher prices, and it pays off only if policy count rises. Premiums written rose 0.8% in nine months and fell 0.3% in the third quarter, "reflecting continued growth in policies-in-force, offset by lower average premiums per policy," in the 10-Q's words. GEICO is cutting price and spending more to be noticed. It is gaining policies while premium dollars stand still.
+
+The fourth hole is the rest of the group, which the letter had already flagged. In the third quarter premiums written fell 7.9% at the primary group, and for the nine months RSUI was down 11.5% and GUARD down 14.5%. The primary group's third-quarter underwriting profit fell from $506 million to $119 million. Abel wrote that the group's "premium growth plateaued" and that Berkshire "will write less property and casualty business for a period of time." That is discipline, and it is also a shrinking book.
+
+To turn this into arithmetic, here is the economics of $100 of GEICO premium. GEICO does not disclose policy-level profit, so I hold the premium base constant at the annualized 2026 level of $45.2 billion and vary only the ratios.
+
+| Per $100 of GEICO earned premium | 9M 2025 (actual) | 9M 2026 (actual) | Q3 2026 (actual) | If loss ratio 80% |
+|---|---|---|---|---|
+| Losses and loss adjustment | $70.8 | $75.7 | $76.6 | $80.0 |
+|  of which prior-year reserve release | ($1.5) | ($1.9) | n/d | $0.0 |
+| Underwriting expenses | $11.8 | $14.3 | $14.8 | $15.0 |
+| **Combined ratio** | 82.6% | 90.0% | 91.4% | 95.0% |
+| **Pre-tax underwriting profit** | $17.4 | $10.0 | $8.6 | $5.0 |
+| On a constant $45.2B of premium, pre-tax ($B) | 7.9 | 4.5 | 3.9 | 2.3 |
+| After tax per Class B share (21% tax, 2.12B shares) | $2.93 | $1.68 | $1.45 | $0.84 |
+
+*Ratios from the Q3 2026 10-Q; premium base is 9M 2026 premiums earned annualized ($33.9B ÷ 0.75). Tax rate, share count and the 80% scenario are author's estimates [Estimate]; reserve releases are the 10-Q's $628M (2026) and $495M (2025) over nine-month premiums. Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude.*
+
+A point of combined ratio is worth about $0.45 billion pre-tax, or about 17 cents per share after tax. The swing from last year's nine-month ratio to this year's costs about $1.25 per share a year, 4.8% of my estimate of look-through earnings. If the loss ratio drifts to 80% with expenses at 15%, GEICO still earns a 5% underwriting margin, which would be a good result for an auto insurer, and the loss against the first nine months of 2025 grows to about $2.10 per share, 8% of look-through earnings. My Base case puts the whole group's after-tax underwriting margin at 5.5% by 2031, below the 6.7% I expect this year and well below 2024.
+
+#### Rings of profit
+
+The central risk here is the underwriting cycle and the short rate that drives float income. Sorted by how exposed each ring of profit is to that risk, using nine months of actuals and my estimate of the fourth quarter:
+
+| Ring | FY2026E after-tax, $B | Share of operating earnings | Threat | Exposure to the insurance debate |
+|---|---|---|---|---|
+| 1. Insurance underwriting | 6.0 | 12% | Soft market, claims frequency and severity, price cuts | Direct |
+| 2. Insurance investment income | 11.1 | 23% | Lower short rates; float flat; cash spent on deals | Indirect: rates and float |
+| 3. Manufacturing, service and retailing | 15.6 | 33% | Consumer and housing demand, tariffs | Low |
+| 4. BNSF and BHE | 10.5 | 22% | Freight volume; PacifiCorp wildfire liability | None to the cycle |
+| 5. Other (parent interest, equity-method, costs) | 4.7 | 10% | Treasury bill yields, Occidental, Kraft Heinz | Indirect: rates |
+
+*Nine months of actuals plus the author's fourth-quarter estimate [Estimate]; operating earnings of about $48.0B. Source: [Q3 2026 release](https://www.berkshirehathaway.com/news/nov0726.pdf). Built with Claude.*
+
+The risk is real and it is concentrated. About 36% of operating earnings sit in the two insurance rings. Manufacturing, the railroad and the utilities, which I think have the more reliable growth, are not exposed to it. That is why my Base case has operating earnings still growing about 3% a year, with the insurers a drag of about half a point.
+
+#### Where I come out
+
+I do not think GEICO is broken. A 90% combined ratio on a $45 billion book is $4.5 billion of pre-tax profit a year, and the float it brings is not going away. But the 2023 to 2025 profits were a hard-market gift, the regime that follows is clearly softer, and there is no evidence yet of a floor. I anchor on the third quarter, not the nine-month average. My first test is a floor for that reason.
+
+### The Cash Pile: What Abel Has Done With It
+
+The second debate is the one the market has argued about since January: what Berkshire does with its cash. Where things stand:
+
+| $ Billion | 9M 2025 | 9M 2026 |
 |---|---|---|
-| Live Price | **$468.85** | 2026-05-10 open ([Yahoo Finance](https://finance.yahoo.com/quote/BRK-B)) |
-| 52-Week Range | $455.19 – $521.26 | 52-wk high updated post-Q4 rally |
-| % From 52-Wk High | –10.1% | |
-| % Above 52-Wk Low | +3.0% | |
-| Market Cap | ≈$1.01T | ≈2.16B Class B-equivalent shares |
-| FY2025 Revenue | $371.4B | Flat YoY |
-| FY2025 Net Earnings | $67.0B | vs. $89.0B in 2024 (mark-to-market driven) |
-| **FY2025 Operating Earnings** | **$44.5B** | vs. $47.4B in 2024 (–6%); Abel's primary metric |
-| **Q1 2026 Operating Earnings** | **$11.35B** | +18% YoY vs. $9.64B Q1 2025; slight miss vs. $11.56B consensus |
-| Q1 2026 Net Earnings | $10.11B | +120% YoY (investment losses narrowed to $1.6B from $6.4B) |
-| FY2025 EPS (diluted, Class B equiv.) | $33.61 | TTM ([Yahoo Finance](https://finance.yahoo.com/quote/BRK-B)) |
-| FY2025 Free Cash Flow | $25.0B | Up from $11.6B in 2024 |
-| Cash + Treasuries (Q1 2026) | **$397B** | $339.3B T-bills + $51.5B cash; record; up from $373B at YE2025 |
-| Insurance Float (Q1 2026) | **$176.9B** | +$0.5B QoQ; record |
-| Equity Portfolio (Q4 2025 13F) | **$274B** | Top 5 = AAPL/AXP/BAC/KO/CVX (≈71% of portfolio) |
-| Q1 2026 Buybacks | **$235M** | Resumed; first since May 2024; modest vs. cash pile |
-| OxyChem Acquisition | **$9.7B closed Jan 2, 2026** | First major Abel-era industrial deal; top-3 U.S. chemicals manufacturer |
-| P/E (TTM, $33.61 EPS) | **13.95×** | Below 5-yr range of ≈17–22× |
-| Beta | 0.62 | Low-vol vs. broad market |
-| Dividend | None | Buffett policy preserved by Abel |
-| Annual Meeting | **Held May 3, 2026** | Abel's first as CEO; Q1 earnings same weekend |
-| Chairman | Warren Buffett | Stepped down as CEO Dec 31, 2025 |
-| CEO | **Greg Abel** | CEO since Jan 1, 2026 |
-| Insurance Lead | Ajit Jain | VC, Insurance Operations |
-| Analyst Consensus | ≈$520 median (12-mo) | ≈3–4 Buy / 1–2 Hold; range $481–$587 ([MarketBeat](https://www.marketbeat.com/stocks/NYSE/BRK-B/forecast/)) |
-| Short Interest | 0.55% of float | 11.9M shares; negligible ([Fintel](https://fintel.io/ss/us/brk.b)) |
+| Operating cash flow | 34.8 | 33.9 |
+| Capital expenditures (incl. equipment held for lease) | (14.7) | (16.1) |
+| Acquisitions, net of cash acquired | (0.9) | (16.2) |
+| Equity securities purchased | (13.4) | (41.8) |
+| Equity securities sold | 24.0 | 30.6 |
+|  Net equity purchases | +10.6 net sold | (11.2) net bought |
+| Treasury stock acquired (cash paid) | — | (13.8) |
 
----
+*Cash flow statement, first nine months. Acquisitions are OxyChem (about $9.4B) and Taylor Morrison (about $6.8B). The Q3 10-Q states $14.4B of treasury stock acquired including September purchases settled in October. Cash, equivalents and Treasury bills net of unsettled purchases: $373B at December 31, 2025, $397B at March 31, $365.5B at June 30 (ii.co.uk) and $356.9B at September 30 (Reuters; $352.3B for insurance and other alone). Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude.*
 
-## Section 1 — Why Does This Company Exist? + Pivotal Investment Question
+#### Management's narrative
 
-**Founding insight (Warren Buffett, 1965)**: Buffett bought Berkshire Hathaway — then a failing New England textile mill — and pivoted it into a holding company. The core insight: insurance float is structurally the cheapest source of investable capital in capitalism. By owning insurers (1967: National Indemnity), Berkshire generates float at *negative* cost (i.e., underwriting profits mean Berkshire is *paid* to hold the money), then invests that float into both publicly-traded equities and wholly-owned businesses. Compounded at ≈6,000× S&P-500-relative over 60 years. The model is a closed loop: insurance → float → businesses → cash → more insurance + more businesses.
+Abel's argument is that patience is a policy and that the cash is a strategic asset. From the same letter:
 
-**Today**: Berkshire is the apex realization of that model — $176B of float at negative cost, supporting $373B of cash + Treasuries, supporting $274B of equity holdings, supporting $44.5B/yr of operating earnings. Each leg supports the others. ≈390,000 employees across hundreds of subsidiaries.
+> "Many times in Berkshire's history, some observers have suggested that our substantial cash position signals a retreat from investing. It does not. We continue to evaluate many opportunities and will remain patient and disciplined in pursuing the right ones for the benefit of our owners."
+> — Greg Abel, 2025 shareholder letter
 
-**Pivotal Investment Question**: see above.
+> "We will buy back Berkshire shares when they trade below our estimate of intrinsic value, conservatively determined, ensuring that repurchases enhance per-share value for continuing owners."
+> — Greg Abel, 2025 shareholder letter
 
----
+On CNBC on March 5, the day after the first repurchase was disclosed, he drew the line the market has used since: "As long as our intrinsic value exceeds the market value, again, conservatively determined, we'll continue to repurchase." On the cash he said "the goal isn't to just take down the amount," and on dividends "we will retain a dollar if we see the opportunity to create more than a dollar for our shareholders" ([CNBC Squawk Box transcript](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-squawk), March 5, 2026).
 
-## Section 2 — Annual Financial Metrics
+He has also acted. Berkshire acquired $14.4 billion of its own shares in nine months, $9.6 billion of it in the third quarter at an average of about $503 per Class B equivalent, and about $2 billion more in October ([Q3 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf), [Business Insurance](https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/)). On Alphabet, Abel told CNBC on September 2 that Alphabet "hadn't set the size, but recommended that we consider 10 billion" and that "I'd recommended 6.5% discount, and we were comfortable with that" ([CNBC](https://www.cnbc.com/2026/09/02/berkshire-ceo-abel-says-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html)). The stake is about 106 million shares, worth about $37 billion.
 
-Source: [Berkshire 2025 Annual Report](https://www.berkshirehathaway.com/2025ar/2025ar.pdf), [Q4 2025 Press Release](https://www.berkshirehathaway.com/news/feb2826.pdf), and [Stock Analysis](https://stockanalysis.com/stocks/brk.b/financials/).
+#### Poking holes in it
 
-### Master Table
+The first hole is the denominator. In nine months Berkshire spent about $14.4 billion on its stock, $16.2 billion on two businesses and $11.2 billion net on other equities, about $42 billion in all. Cash and Treasury bills, net of unsettled purchases, went from $373 billion at the start of the year to $397 billion in March and $357 billion at September 30. That is a change of direction from 2025, when cash rose to above $370 billion, and I think the market is right to give credit and right to ask for more, since the pile is still 90% of its peak.
 
-| Metric | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026E |
+The second hole is price. A buyback is only as good as the price, and Abel's was done at a price Buffett did not take. In 2025 the stock averaged $494 and Berkshire bought nothing. In 2026 it bought $14.4 billion at about $500. Either Abel's estimate of intrinsic value is higher than his predecessor's, or the bar is lower, and the company does not say which. At $503 the stock was about 20 times my estimate of look-through earnings, and retiring shares at that price adds 3.7% to per-share look-through earnings for every $100 billion spent, after counting what the cash would have earned in Treasury bills. At $580.79 the same $100 billion adds 2.3%. Buying a whole business at an 8% after-tax return would add 8.6% and at 12% would add 16%. The arithmetic is below.
+
+| Use of $100B of cash | Look-through EPS after | vs. today | How computed |
+|---|---|---|---|
+| Leave in Treasury bills (about 4.2% pre-tax, 3.3% after tax) | $25.79 | — | Base year FY2026E |
+| Buy back stock at $503 (the Q3 average) | $26.75 | +3.7% | Retires 9.4% of shares; loses $3.3B of bill income |
+| Buy back stock at $580.79 | $26.39 | +2.3% | Retires 8.1% of shares; loses $3.3B of bill income |
+| Buy a business earning 8% after tax | $28.02 | +8.6% | Adds $8.0B, loses $3.3B |
+| Buy a business earning 12% after tax | $29.91 | +16.0% | Adds $12.0B, loses $3.3B |
+
+*Author's arithmetic on the model's FY2026E look-through earnings of $54.7B and 2.12B shares [Derived]; Treasury bill yield from [FRED DTB3](https://fred.stlouisfed.org/series/DTB3) (4.16% on Nov 25, 2026). Built with Claude.*
+
+That is why I read the October purchases, with the stock around $525 to $545, as the edge of the price discipline, and why I make the price of the fourth-quarter buyback my second test. Abel told us the intrinsic-value test is "conservatively determined." If he keeps buying at these prices he is raising the estimate, and I would want to know why.
+
+The third hole is that the acquisitions are small. OxyChem and Taylor Morrison are real businesses bought at fair prices, but together they were 4.5% of the cash. At an 8% to 10% after-tax return on $16.2 billion they add roughly $1.3 to $1.6 billion a year [Estimate], about 3% of operating earnings. And Taylor Morrison breaks the decentralized model. Abel said "over time, we expect to unify our site-built homebuilding operations into a combined platform," which an analyst called "a notable departure" from Berkshire's habit of letting acquisitions run independently ([Fortune](https://fortune.com/2026/05/31/berkshire-hathaway-acquisition-taylor-morrison-homebuilder-greg-abel/)). That may be sensible. It is a different company from the one that stayed out of its subsidiaries' way.
+
+The fourth hole is concentration. Alphabet is one of the five largest holdings, in a portfolio where those five are 65% of the value. Abel's reason is that Berkshire has "a lot of visibility from within our companies as to how we're using AI," which is a fair reason to hold the stock. It is also a stake worth $37 billion, built partly in a company stock offering, in the same technology the market is paying a premium for this year.
+
+#### Where I come out
+
+The market is right that Abel is spending and probably wrong if it thinks the spending changes the per-share arithmetic much at this price. Buying stock at $503 was good for shareholders. Buying it at $580.79 is roughly neutral against Treasury bills once I allow for the chance that intrinsic value is lower than he thinks. What moves the number is a $50 to $100 billion acquisition at a 10% to 12% after-tax return, and the evidence so far is that Abel buys $7 to $9 billion at a time. I carry that outcome as an optionality line worth $12 per share, not in the core case.
+
+### Management, Capital Allocation and Incentives
+
+Abel ran BHE from 2008 to 2018 and then all of Berkshire's non-insurance businesses. The best evidence on him as an operator is that those businesses are growing, as the segment table shows. His record as a capital allocator is eleven months old. Buffett remained chairman until September 18, 2026, when he became chairman emeritus and his son Howard, a director since 1993, took the role. Howard Buffett has no management responsibility, and his job is to preserve the culture ([NPR](https://www.npr.org/2026/09/18/nx-s1-5973852/warren-buffett-steps-down)). Ajit Jain still runs insurance, and Ted Weschler manages about 6% of the investments, including part of the portfolio Todd Combs oversaw.
+
+Buffett's letters set the bar. In the FY2024 letter (February 2025) he wrote, "Berkshire will never prefer ownership of cash-equivalent assets over the ownership of good businesses, whether controlled or only partially owned." On repurchases, in the FY2022 letter, he wrote that "every small bit helps if repurchases are made at value-accretive prices" and that when a company overpays for them "the continuing shareholders lose."
+
+#### Prior record: the deals
+
+| Date | Deal | Price and terms | What happened | Verdict |
+|---|---|---|---|---|
+| Jan 2, 2026 | OxyChem (from Occidental) | About $9.4B cash; Occidental keeps legacy environmental liabilities | Chlor-alkali and PVC chemicals; $1.3B of Q3 revenue and $3.9B in nine months; cyclical, no return read yet | Too early |
+| Jul 24, 2026 | Taylor Morrison | $72.50 a share, $6.8B equity (about $8.5B enterprise value), 24% premium | Homebuilder to be combined with Clayton Homes; management stays | Too early |
+| Q2 2026 | Alphabet | About $17B added in the quarter, about $10B of it in the company's stock offering at a 6.5% discount | About 106M shares worth about $37B; one of the five largest holdings; trades below some purchase prices | Too early |
+| 2025 | Bell Laboratories | Not disclosed | Family-owned rodent-control maker; "We only wish it had been ten times bigger" | Unclear |
+| 2019–2025 | Occidental preferred and warrants | $10B of 8% preferred; $8.5B liquidation value outstanding | Pays 8% a year, redeemable from 2029; OxyChem later bought from the same company | Good |
+| 2013–2015 | Kraft Heinz | — | $8.3B of 2025 impairments across Kraft Heinz and Occidental; Abel: "disappointing … well short of adequate" | Poor |
+
+*Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf), [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf), [Fortune on Taylor Morrison](https://fortune.com/2026/05/31/berkshire-hathaway-acquisition-taylor-morrison-homebuilder-greg-abel/), [CNBC on Alphabet](https://www.cnbc.com/2026/09/02/berkshire-ceo-abel-says-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html), [Morningstar on the Q2 13F](https://www.morningstar.com/stocks/berkshire-hathaway-13f-purchases-outweighed-sales-alphabet-most-traded-q2). Built with Claude.*
+
+#### Capital allocation
+
+| $ Billion | Revenue | Operating earnings | Operating cash flow | Capex | Free cash flow | Buybacks | Buybacks, % of FCF | Acquisitions | Class A equiv. shares (M, year-end) | Net share change |
+|---|---|---|---|---|---|---|---|---|---|---|
+| FY2021 | 276.2 | 27.5 | 39.4 | 13.3 | 26.2 | 27.1 | 103% | 0.5 | 1.477 | — |
+| FY2022 | 302.0 | 30.9 | 37.4 | 15.5 | 21.9 | 7.9 | 36% | 10.6 | 1.460 | −1.2% |
+| FY2023 | 364.5 | 37.4 | 49.2 | 19.4 | 29.8 | 9.2 | 31% | 8.6 | 1.441 | −1.3% |
+| FY2024 | 371.4 | 47.4 | 30.6 | 19.0 | 11.6 | 2.9 | 25% | 0.4 | 1.438 | −0.2% |
+| FY2025 | 371.4 | 44.5 | 46.0 | 20.9 | 25.0 | 0.0 | 0% | 1.1 | 1.438 | 0.0% |
+| 9M 2026 | 301.1 | 37.0 | 33.9 | 16.1 | 17.8 | 14.4 | 81% | 16.2 | 1.419 | −1.3% |
+| **Cumulative, 2021 to 9M 2026** | 1,986.6 | 224.7 | 236.5 | 104.2 | 132.3 | 61.5 | 46% | 37.4 | −4.0% since YE2021 | — |
+
+*Free cash flow is operating cash flow less purchases of property, plant and equipment [Derived]. Revenue, cash flow, capex and acquisitions from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json) and the [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf); buybacks and share counts from the year-end releases ([FY2021](https://www.berkshirehathaway.com/news/feb2622.pdf), [FY2022](https://www.berkshirehathaway.com/news/feb2523.pdf), [FY2023](https://www.berkshirehathaway.com/news/feb2424.pdf), [FY2024](https://www.berkshirehathaway.com/news/feb2225.pdf), [FY2025](https://www.berkshirehathaway.com/news/feb2826.pdf)). Built with Claude.*
+
+The cumulative row says two things. First, from the start of 2021 to September 2026 Berkshire generated $132 billion of free cash flow, spent $61.5 billion on its own shares and $37 billion on acquisitions, and still holds $357 billion of cash and Treasury bills, because retained operating earnings and investment gains compound on top. Shareholders' equity went from $506 billion to $761 billion, so the $1 test is passed easily on the books. Second, the buyback has followed the price in the right direction. It was $27.1 billion in 2021, $7.9 to $9.2 billion in 2022 and 2023, $2.9 billion in 2024, nothing in 2025 and $14.4 billion in 2026 so far, and the share count has fallen 4.0% since the end of 2021.
+
+#### Incentives
+
+| Component | Size | What it pays for | Latest outcome |
+|---|---|---|---|
+| Abel, salary | $25M in 2026 | Running the company; no bonus, stock or option plan reported | Abel put his after-tax pay, about $15.3M, into Class A shares in March 2026 |
+| Ajit Jain, vice chairman | $22M (2025) | Insurance operations | Continues to run insurance |
+| Buffett | $389,488 (2025) | Chairman; $100,000 salary plus security | Chairman emeritus since Sep 18, 2026 |
+| Return on invested capital | 0% | Nothing in the plan pays for it | — |
+| Per-share value or share count | 0% | Nothing in the plan pays for it | Buyback only below Abel's estimate of intrinsic value |
+
+*Reuters-syndicated coverage of the 2026 proxy ([Investing.com](https://investing.com/news/stock-market-news/berkshire-raises-pay-for-buffetts-successor-greg-abel-to-20-million-3340678)); the DEF 14A itself was not read (gap logged in raw/BRK.B/SOURCES.md). Abel purchase: [CNBC transcript](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-squawk). Built with Claude.*
+
+Abel is paid a salary, owns the stock and buys more with his own after-tax pay. There is no bonus formula to game, which suits a company that wants intrinsic value per share, but it also means the incentive is a matter of character. The scale is the problem Abel himself names: "At Berkshire's scale, the math of compounding works against us," he wrote, and the opportunity is "improvement in per-share value over the long term, even when progress comes in smaller increments."
+
+#### Promises ledger
+
+| Promised | Where, when | Outcome |
+|---|---|---|
+| "Berkshire will never prefer ownership of cash-equivalent assets over the ownership of good businesses" | Buffett, [FY2024 letter](https://www.berkshirehathaway.com/letters/2024ltr.pdf), Feb 2025 | Partly kept. Cash and Treasury bills of $357B still exceed $335.5B of listed stocks, but Abel deployed about $42B in nine months. Mixed |
+| Repurchases only "at value-accretive prices" | Buffett, [FY2022 letter](https://www.berkshirehathaway.com/letters/2022ltr.pdf), Feb 2023 | $9.2B in 2023, $2.9B in 2024, nothing in 2025 (average stock price $494), $14.4B in 2026 at about $500. Kept so far |
+| "It won't be long before Greg Abel replaces me as CEO" | Buffett, FY2024 letter, Feb 2025 | Abel became CEO on Jan 1, 2026; Howard Buffett became chairman on Sep 18, 2026. Kept |
+
+*Source: Berkshire shareholder letters; prices from [Yahoo Finance](https://finance.yahoo.com/quote/BRK-B/history/). Built with Claude.*
+
+#### Is Abel the right manager?
+
+I think so, with a caveat about time. His operating record is strong, his stated capital framework is Buffett's, his first two acquisitions were sensible and small, and the buyback was done at a price I would call fair. I grade the management **Outsider-leaning**, one step down from the Outsider grade Buffett earned on a record of decades, because eleven months is a short record. The evidence for the grade is the buyback at about $500 in a quarter before the stock rose 15%, and a willingness to say a major holding was a mistake. The evidence against it is the Alphabet stake, which looks more like a conviction bet than a value purchase, and the October buying at a higher price. My second test checks exactly that.
+
+### Valuation and Model Assumptions
+
+Berkshire is a holding company, so I value it on look-through operating earnings per Class B equivalent share, built from the six reported lines plus an estimate of what the stock portfolio retains. The model works in after-tax dollars, so the tax rate is set to zero. Revenue on each row is the line's reported revenue (premiums earned, railroad revenue and so on). Investment income uses its own after-tax earnings as its "revenue," and the equity portfolio line uses the portfolio's $335.5 billion fair value with a 2.0% after-tax retained look-through yield (about 4% of earnings, less about 1.4% already paid as dividends inside operating earnings, taxed at 21%) [Estimate]. The totals therefore mix revenue and portfolio value, and only the profit lines mean anything. The base year is FY2026E, which is nine months of actuals plus my estimate of an $11 billion fourth quarter. Berkshire pays no dividend, and shares fall only through buybacks.
+
+| $ Billion | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
 |---|---|---|---|---|---|---|
-| Revenue ($B) | 276.2 | 302.0 | 364.5 | 371.43 | 371.44 | ≈378–385 |
-| Revenue Growth YoY % | +12.5% | +9.4% | +20.7% | +1.9% | ≈0.0% | +2–4% |
-| **Operating Earnings ($B)** | **27.6** | **30.9** | **37.4** | **47.4** | **44.5** | *[Mgmt]* not guided |
-| Operating Earnings Growth % | — | +12% | +21% | +27% | –6% | — |
-| Net Earnings ($B) | 89.9 | (22.8) | 96.2 | 89.0 | 67.0 | n/m (mark-to-market) |
-| EPS (Class B equiv., diluted) | $40.4 | $(15.5) | $66.4 | $61.9 | $31.04 | n/m |
-| FCF ($B) | 26.2 | 21.9 | 29.8 | 11.6 | 25.0 | *[Estimate]* ≈25–30 |
+| **Insurance underwriting revenue** | 89.5 | 92.2 | 95.0 | 97.8 | 100.7 | 103.8 |
+|  YoY growth | 3.0% | **3.0%** | **3.0%** | **3.0%** | **3.0%** | **3.0%** |
+|  Operating margin | 6.7% | 6.5% | 6.2% | 6.0% | 5.7% | **5.5%** |
+|  Operating profit | 6.00 | 5.96 | 5.91 | 5.85 | 5.78 | 5.71 |
+| **Insurance investment income revenue** | 11.1 | 11.0 | 10.9 | 10.8 | 10.7 | 10.6 |
+|  YoY growth | -1.0% | **-1.0%** | **-1.0%** | **-1.0%** | **-1.0%** | **-1.0%** |
+|  Operating margin | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | **100.0%** |
+|  Operating profit | 11.10 | 10.99 | 10.88 | 10.77 | 10.66 | 10.56 |
+| **BNSF Railway revenue** | 26.2 | 27.2 | 28.3 | 29.5 | 30.7 | 31.9 |
+|  YoY growth | 4.0% | **4.0%** | **4.0%** | **4.0%** | **4.0%** | **4.0%** |
+|  Operating margin | 23.5% | 23.8% | 24.1% | 24.4% | 24.7% | **25.0%** |
+|  Operating profit | 6.16 | 6.49 | 6.83 | 7.19 | 7.57 | 7.97 |
+| **Berkshire Hathaway Energy revenue** | 24.5 | 25.7 | 27.0 | 28.4 | 29.8 | 31.3 |
+|  YoY growth | 5.0% | **5.0%** | **5.0%** | **5.0%** | **5.0%** | **5.0%** |
+|  Operating margin | 17.8% | 18.0% | 18.3% | 18.5% | 18.8% | **19.0%** |
+|  Operating profit | 4.36 | 4.64 | 4.94 | 5.25 | 5.59 | 5.94 |
+| **Manufacturing, service and retailing revenue** | 237.0 | 247.7 | 258.8 | 270.5 | 282.6 | 295.3 |
+|  YoY growth | 4.5% | **4.5%** | **4.5%** | **4.5%** | **4.5%** | **4.5%** |
+|  Operating margin | 6.6% | 6.7% | 6.8% | 6.8% | 6.9% | **7.0%** |
+|  Operating profit | 15.64 | 16.54 | 17.50 | 18.50 | 19.56 | 20.67 |
+| **Equity portfolio, retained look-through earnings revenue** | 335.5 | 355.6 | 377.0 | 399.6 | 423.6 | 449.0 |
+|  YoY growth | 6.0% | **6.0%** | **6.0%** | **6.0%** | **6.0%** | **6.0%** |
+|  Operating margin | 2.0% | 2.0% | 2.0% | 2.0% | 2.0% | **2.0%** |
+|  Operating profit | 6.71 | 7.11 | 7.54 | 7.99 | 8.47 | 8.98 |
+| Corporate and other | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) |
+| **Total revenue** | 723.8 | 759.4 | 797.0 | 836.4 | 878.0 | 921.8 |
+| **Operating profit** | 49.97 | 51.73 | 53.59 | 55.55 | 57.63 | 59.83 |
+|  Operating margin | 6.9% | 6.8% | 6.7% | 6.6% | 6.6% | 6.5% |
+| Net income | 54.67 | 56.43 | 58.29 | 60.25 | 62.33 | 64.53 |
+| Diluted shares (B) | 2.120 | 2.082 | 2.044 | 2.008 | 1.971 | 1.936 |
+|  Net share change | — | -1.8% | -1.8% | -1.8% | -1.8% | -1.8% |
+| **Look-through operating EPS** | $25.79 | $27.10 | $28.51 | $30.01 | $31.62 | $33.33 |
+|  YoY growth | — | 5.1% | 5.2% | 5.3% | 5.3% | 5.4% |
 
-**Note on mark-to-market**: GAAP net income is dominated by unrealized changes in equity portfolio value (mandated by ASU 2016-01). Buffett — and now Abel — emphasize **operating earnings** as the underlying business metric, since GAAP swings ±$30B+ in any quarter on Apple/AmEx price moves alone.
+*Base case, after-tax dollars. Segment revenue is reported revenue; the investment income row uses its own earnings as revenue and the equity portfolio row uses fair value, so totals mix the two; read the profit lines. Margins are after tax and tax is set to zero; "Operating profit" is after-tax earnings. Net income adds $4.7B a year of "Other" (parent interest, equity-method earnings, corporate costs), held flat; it is shown in the base year but not as a row. Highlighted cells are inputs; margins move linearly to the FY2031 input. Source: author's model (model.json). Built with Claude. Bold cells are model inputs.*
 
-### Balance Sheet Snapshot (YE2025)
+In the Base case, underwriting profit fades from 6.7% to 5.5% of premiums as the cycle softens and investment income slips 1% a year as short rates ease. BNSF and BHE grow earnings about 5% to 6% a year on a better operating ratio and rate-base growth, and manufacturing, service and retailing grows 4.5% with its margin rising to 7%. Buybacks run at about $20 billion a year, 1.8% of the shares. The look-through multiple eases to 21× from about 22 today. That produces $33.33 per share in FY2031, 5.3% a year, and a Base value of $700.
 
-| Item | $B |
+| Case | Prob. | 3P | Insurance underwriting growth / margin | Insurance investment income growth / margin | BNSF Railway growth / margin | Berkshire Hathaway Energy growth / margin | Manufacturing, service and retailing growth / margin | Equity portfolio, retained look-through earnings growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bull** | 25% | Plausible | +4.0% / 7.0% | +0.0% / 100.0% | +5.0% / 27.0% | +6.0% / 19.5% | +7.5% / 7.5% | +9.0% / 2.1% | -2.0% | $39.24 | 8.8% | 24.0× Look-through operating EPS | $942 | 10.2% | 4.6% | Abel keeps buying back stock near $500 and puts another $60B or so into whole businesses at 12% or better after tax, so manufacturing, service and retailing grows 7.5% a year and earns 7.5% after tax. GEICO's price cuts win back policies and underwriting holds a 7% after-tax margin. BNSF reaches a 27% after-tax margin and the equity portfolio compounds at 9%. The market keeps a 24x look-through multiple, close to today. |
+| **Base** | 50% | Probable | +3.0% / 5.5% | -1.0% / 100.0% | +4.0% / 25.0% | +5.0% / 19.0% | +4.5% / 7.0% | +6.0% / 2.0% | -1.8% | $33.33 | 5.3% | 21.0× Look-through operating EPS | $700 | 3.8% | 4.0% | Buybacks run at about $20B a year, retiring 1.8% of the shares, only while the stock sits below Abel's estimate of value. Underwriting normalises to a 5.5% after-tax margin as the cycle softens, short rates drift down so investment income slips 1% a year, BNSF and BHE grow earnings 5% to 6%, and manufacturing, service and retailing grows 4.5% with margin 7%. The multiple eases to 21x look-through earnings, a little below today. |
+| **Bear** | 25% | Probable | +1.0% / 3.5% | -5.0% / 100.0% | +2.0% / 22.5% | +3.0% / 16.0% | +2.0% / 6.2% | +0.0% / 2.0% | -1.0% | $25.08 | -0.6% | 17.0× Look-through operating EPS | $426 | -6.0% | 2.9% | A soft auto and property market and a PacifiCorp-style wildfire bill squeeze underwriting to a 3.5% margin, short rates fall to about 2.5% and investment income drops 5% a year, a recession hits the industrial businesses, and the AI-led equity portfolio goes nowhere for five years. Buybacks slow to 1%. The multiple falls to 17x, the 2022 to 2023 level. |
+| **Priced-in (9%/yr)** | — | diagnostic | +4.5% / 7.8% | +0.5% / 100.0% | +5.5% / 28.0% | +6.5% / 19.8% | +9.0% / 7.8% | +10.5% / 2.2% | -2.1% | $42.55 | 10.5% | 21.0× Look-through operating EPS | $894 | 9.0% | 4.0% | Solved along Base → Bull for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +5.6% / 9.5% | +1.6% / 100.0% | +6.6% / 30.3% | +7.6% / 20.3% | +12.4% / 8.3% | +13.9% / 2.3% | -2.3% | $50.96 | 14.6% | 21.0× Look-through operating EPS | $1,070 | 13.0% | 4.0% | Solved along Base → Bull for 13%/yr |
+| Option: Large-scale deployment of the cash pile at 15% or better after tax (roughly $100B) | 15% | possible |  |  |  |  |  |  |  |  |  |  | $80 |  |  | valued as probability × value, outside the core |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  |  |  |  | $704 | 3.9% |  |  |
+
+*Annual return is the price change to the FY2031 value; Berkshire pays no dividend. Probabilities apply to Bull, Base and Bear; the cash-deployment option is valued separately as probability × value. The Priced-in and Hurdle rows are solved along the Base→Bull path at a 21× exit. Source: author's model. Built with Claude.*
+
+Priced-in: to earn an ordinary 9% a year from $580.79 at 21 times, Berkshire needs $42.55 of look-through earnings per share in FY2031, 10.5% a year. That is more than my Bull case ($39.24), so the price already assumes something better than the best outcome I can build from the businesses and a buyback at today's pace. Hurdle: to earn 13% a year it would need $50.96, 14.6% a year, which would take a large acquisition program on top of the Bull.
+
+The probability-weighted value, with the cash-deployment option as its own line, is $704 and the return is 3.9% a year against the 13% hurdle. The Entry price that returns exactly 13% is $382, about 1.07 times the $357.7 of book value per share. The compounding rate at a flat multiple is 5.3% a year, which is the Base per-share earnings growth with no dividend, and because I let the multiple ease slightly, re-rating subtracts from the return. The break-even Bear odds are below zero, so the verb does not depend on how I weight the Bear.
+
+| Return math |  |
 |---|---|
-| Cash + Cash Equivalents + T-Bills | **$373.3** |
-| Equity Portfolio (fair value) | $274.2 |
-| Insurance Float | $176.0 |
-| Total Assets | ≈$1,150 |
-| Total Long-Term Debt | ≈$120 |
-| Net Cash Position | **+$253** (cash net of debt) |
-| Class A Shares Outstanding | ≈534,000 |
-| Class B-Equivalent Shares (incl. Class A × 1500) | **≈2.16B** |
-| Share Count Trend (2021–2025) | –7% (cumulative buybacks 2021–H1 2024); flat 2025 |
+| PW return/yr vs. hurdle | **3.9% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$382. 10-year Treasury 4.92%; the hurdle sits 8.1 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 5.3% + 0.0% dividend = **5.3%**. Re-rating subtracts 1.5 points from the Base return: the multiple compresses. |
+| Optionality | Large-scale deployment of the cash pile at 15% or better after tax (roughly $100B): 15% × $80 = $12.0 |
+| Price-implied expectations | At 9%, spot needs $42.55 of per-share earnings in the terminal year (10.5% a year) at 21×. |
+| EPV floor | About $287 a share (look-through earnings of $25.79 ÷ 9%), 49% of the price; book value is $357.7. The Bear value of $426 sits above EPV because it keeps about 17 times a flat earnings stream. |
+| Base rate / 3P | The Bull needs revenue growth of about 6.4% a year nominal, roughly 4% real. Among companies with more than $50 billion of sales, 27% achieved 5% real growth over five years ([Base Rate Book](https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf)), so the growth is plausible. 3P tiers: Bull Plausible, Base Probable, Bear Probable. The constraint on the Bull is the 24× multiple, not sales. |
+| Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 4.6%; Base 4.0%; Bear 2.9%. All below the risk-free rate. |
+| Break-even and price-implied Bear odds | Break-even <0% against 25% assigned; price-implied <0% at 9%. |
+| Year ten | Berkshire is still growing at year ten: float grows about 2% a year and the controlled businesses mid-single digits. In the Bull the 24× multiple adds about 1.5 points a year to the return; in the Base the 21× exit costs 1.5 points against today's 22.5×, and each turn of multiple is about $33 a share. |
+| R/R | **2.3:1** (Bull +62% / Bear −27%); the Bear is a re-rating to 17× on flat earnings and does not need a crash in the businesses. |
 
-### Quarterly Trend
+*Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude.*
 
-| Metric | Q3 2025 | Q4 2025 | Q1 2026 |
-|---|---|---|---|
-| Operating Earnings ($B) | 13.5 | 19.2 | **11.35** |
-| Op. Earnings YoY % | +34% | +2.5% | **+18%** |
-| Insurance Underwriting Profit ($B) | 2.4 | 1.56 | **1.72** |
-| — GEICO pre-tax underwriting ($B) | ≈2.0 | ≈1.6 | **1.42** (–34% YoY) |
-| — BHRG P&C re-underwriting ($M) | n/d | n/d | **$637** (vs. $68 prior yr) |
-| — BHPG primary group ($M) | n/d | n/d | **$476** (vs. –$144 loss prior yr) |
-| Insurance Investment Income ($B) | 3.2 | ≈3.7 | **2.26** (–10% YoY) |
-| BNSF After-tax Earnings ($B) | ≈1.35 | ≈1.4 | **1.38** (+14% YoY) |
-| BHE After-tax Earnings ($B) | ≈1.0 | ≈1.0 | **1.11** (+1% YoY) |
-| Cash + Treasuries ($B end of qtr) | 382 | 373 | **397** (record) |
-| Insurance Float ($B end of qtr) | ≈176 | 176.0 | **176.9** |
-| Buybacks ($B) | 0 | 0 | **$0.235** |
+The confidence note. What I cannot judge well is how much of the Alphabet and Japanese trading-house value is retained and recoverable, since it depends on those companies' own payout choices. The equity-portfolio line is 12% of look-through earnings, so the exposure is limited, but it is not nothing.
 
-Sources: [Q1 2026 Earnings Release](https://www.berkshirehathaway.com/news/may0226.pdf); [Q1 2026 10-Q](https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf); [Reinsurance News Q1 2026 coverage](https://www.reinsurancene.ws/berkshire-hathaway-reinsurance-underwriting-earnings-rise-29-to-1-717bn-in-q1-2026/).
+### Final Words
 
-The Q1 2026 +18% operating earnings headline is solid but slightly missed the $11.56B analyst consensus. The beat was driven by reinsurance recovery (BHRG P&C swung from near-breakeven to $637M) and BHPG (primary group swung from –$144M loss to +$476M). The GEICO –34% miss on elevated claims frequency and severity is the key watch item. Insurance investment income declined –10% YoY — the high-rate tailwind is compressing as short rates ease.
+The market has two things right. Succession is safe: Abel is a proven operator, Buffett has handed over cleanly, and the non-insurance businesses earned 13% more than last year. And the balance sheet is a fortress, with $357 billion of cash and Treasury bills and $178.5 billion of float.
 
-### Primary Source: 10-K Segment Detail (Multi-Year MD&A)
+What the market has wrong, or at least early, is the price. It values Berkshire at 1.6 times book and about 22 times look-through earnings while the insurance engine is shrinking and the cash that could replace it has barely been spent. The five named lines grew 1.3% in nine months, the headline 8% comes from currency, and GEICO's profit fell 45% two quarters in a row. At $580.79 the probability-weighted case returns 3.9% a year, and it clears 13% only at $382, which is roughly book value.
 
-Pulled directly from the [Berkshire 2025 Annual Report / 10-K](https://www.berkshirehathaway.com/2025ar/2025ar.pdf) MD&A. Aggregator data flattens the *why* — these figures are the genuine analytical edge. Time in columns; metrics in rows.
+My verdict is Watch for a non-holder and Hold for a holder. A holder should not sell a business of this quality on valuation alone, in a stock where the Base case earns less than the hurdle and the Bear costs about a quarter of the price. A non-holder gets a better price from a bigger deal, a weaker stock, or both.
 
-| Segment / Metric | FY2023 | FY2024 | FY2025 | Multi-year read |
-|---|---|---|---|---|
-| Insurance underwriting profit ($B) | ≈5.4 | ≈9.0 | ≈3.4 | 2024 was a hardening-cycle peak; 2025 –20% YoY reflects *"competition + rising claim cost trends"* (10-K MD&A) |
-| GEICO earnings ($B) | ≈3.6 | ≈7.8 | ≈6.8 | FY2025 –$1B driven by **+$1.4B intentional ad acceleration** to recover share lost to Progressive — explicitly framed by management as investing through earnings |
-| BNSF after-tax earnings ($B) | 5.0 | 5.0 | 5.5 | +8.8% in FY2025 on flat revenue + 3.7% expense reduction; *"lower operating expenses from improved operating efficiencies, lower litigation accruals, and a lower effective income tax rate"* |
-| **BNSF operating margin** | 32.5% | 32.0% | **34.5%** | **+250bps in FY2025** — one of the largest single-year margin expansions in the BRK portfolio |
-| BHE after-tax earnings ($B) | 2.3 | 3.7 | 3.97 | FY2025 +6.7% driven by *"lower wildfire loss accruals at PacifiCorp, reduced earnings attributable to noncontrolling interests, and the impact of real estate brokerage business litigation accruals in 2024"* |
-| Operating earnings (consolidated) | 37.4 | 47.4 | 44.5 | 2021→2025 doubled ($27.6B → $44.5B) — genuine compounding despite size |
+Three things would change my mind, and they are written out with their dates in the three tests.
 
-**Multi-year synthesis** (4–5 year MD&A read):
+*The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
 
-- **BNSF margin expansion is structurally cost-discipline-driven** — 250bps of operating margin lift on a ≈$24B revenue base = ≈$600M run-rate impact, repeatable.
-- **BHE 2025 was the *positive* surprise of the year** — PacifiCorp wildfire reserve normalization is a one-time tailwind, but Buffett's [FY2023 letter](https://www.berkshirehathaway.com/letters/2023ltr.pdf) flag of *"the specter of zero profitability or even bankruptcy"* in BHE-served states is a structural concern not yet fully discharged.
-- **GEICO commentary in the 10-K is unambiguous**: management is voluntarily accelerating ad spend to recover share lost to Progressive. The –$1B earnings hit is investment, not deterioration. Strongly thesis-positive for 2027–2028.
-- **Insurance underwriting –20% for full year FY2025** is a multi-year industry-cycle concern, not a one-quarter blip — and it shows up in the multi-year read (FY2024 ≈$9B → FY2025 ≈$3.4B), not just the headline Q4 number.
+The first is GEICO's combined ratio in the fourth-quarter and first-quarter prints. The second is the average price of the buyback in the 2026 annual report. The third is the Oregon Supreme Court's decision on PacifiCorp's James case, argued on November 3. I would look at this stock again in two circumstances: a price near the entry zone with the buyback running, or a $50 billion acquisition at a visible return.
 
----
+### Appendix: The Numbers
 
-## Section 3 — Geographic Revenue Mix
+#### Five-year record
 
-Berkshire does not report formal geographic revenue segments. Best estimate from [2025 10-K](https://www.berkshirehathaway.com/2025ar/2025ar.pdf):
+| $B, except per share | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | 9M 2026 |
+|---|---|---|---|---|---|---|
+| **Earnings** |  |  |  |  |  |  |
+| Operating earnings | 27.5 | 30.9 | 37.4 | 47.4 | 44.5 | 37.0 |
+|  Year-over-year | — | +12% | +21% | +27% | −6% | +8% |
+| Net earnings | 89.9 | −22.8 | 96.2 | 89.0 | 67.0 | 57.9 |
+| Operating EPS (Class B equivalent, $) | 12.39 | 14.09 | 17.27 | 21.99 | 20.62 | 17.22 |
+| **Return and reinvestment** |  |  |  |  |  |  |
+| Shareholders' equity | 506.2 | 473.4 | 561.3 | 649.4 | 717.4 | 761.4 |
+| Operating earnings ÷ year-end equity | 5.4% | 6.5% | 6.7% | 7.3% | 6.2% | 6.5% |
+| 3-year ROIIC (Δ operating earnings ÷ Δ equity) | — | — | — | 14.0% | 5.6% | — |
+| Reinvestment rate (capex + acquisitions − D&A) ÷ operating earnings | 11% | 49% | 42% | 14% | 19% | 59% |
+| **Insurance** |  |  |  |  |  |  |
+| Float | 147 | 164 | 169 | 171 | 176 | 178.5 |
+| Underwriting profit, after tax | 0.7 | −0.1 | 5.4 | 9.0 | 7.3 | 4.8 |
+| Insurance investment income, after tax | 4.8 | 6.5 | 9.6 | 13.7 | 12.5 | 8.5 |
+| **Quality and survivability** |  |  |  |  |  |  |
+| SBC, % of revenue | none | none | none | none | none | none |
+| FCF conversion (FCF ÷ operating earnings) | 95% | 71% | 80% | 24% | 56% | 48% |
+| Operating earnings ÷ interest expense | 6.6× | 7.1× | 7.5× | 9.1× | 8.8× | — |
+| Net cash after all borrowings | — | — | — | — | 244 | 226 |
+| **Dilution** |  |  |  |  |  |  |
+| Class A equivalent shares, year-end (millions) | 1.477 | 1.460 | 1.441 | 1.438 | 1.438 | 1.419 |
+| Net share change | — | −1.2% | −1.3% | −0.2% | 0.0% | −1.3% |
 
-| Region | Est. Revenue ($B) | % of Total | Notes |
-|---|---|---|---|
-| United States | ≈330 | ≈89% | BNSF (US-only), BHE (US + Alberta), GEICO (US-only), Pilot (US+Canada), most MSR |
-| International | ≈41 | ≈11% | Reinsurance global book (BHRG, Gen Re), Lubrizol global, Precision Castparts global aerospace, ISCAR/IMC, Brooks Sports global. Japan trading-house equity stakes flow through equity portfolio, not consolidated revenue |
+*Operating earnings, float and underwriting from the year-end releases and the Q3 2026 release; revenue, cash flow, equity, interest expense and D&A from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json). Berkshire is a holding company with no disclosed invested capital by segment, so ROIC is not computed. The proxies are operating earnings ÷ equity, and 3-year ROIIC as the change in operating earnings over the change in year-end equity, most of which is Treasury bills and marked-up stocks earning little operating income [Derived]. FY2021 to FY2022 operating earnings use the original releases; FY2022 was later restated to $30.9B. Net cash is cash and Treasury bills (net of unsettled purchases) less all borrowings including BNSF and BHE ($129.1B at YE2025, $130.8B at Sep 30, 2026). Nearest maturity wall: Berkshire parent debt is about $20.4B, with $3.7B repaid in 2026, against $357B of liquidity and a self-imposed $30B floor. Cycle position: insurance pricing is past its peak (softening property, reinsurance and auto), rail volumes are recovering. Built with Claude.*
 
-**Key call-outs**:
+#### Driver tree
 
-- **Japan trading houses** (≈$23B fair value at YE2025; began 2020) is Berkshire's largest non-USD bet. Buffett's most-praised non-US allocation; Abel has indicated continuation.
-- **Reinsurance** is global and gives Berkshire Cat-bond pricing power; Q4 2025 underwriting decline partially driven by intentional discipline (declining underpriced cat business).
-- **No material China direct exposure** — Berkshire exited BYD position in 2022–2024.
+Berkshire's unit of value is float and book value per share. The tree runs from float of $178.5 billion (up $2.1 billion in nine months) and premiums earned of about $89.5 billion a year, through underwriting profit and investment income, to the earnings of the controlled businesses: BNSF, BHE and manufacturing, service and retailing, which earned $20.0 billion in nine months. Add the parent's interest on cash and equity-method earnings, and divide by 2.13 billion Class B equivalents. In 2026 the growth came from more units in manufacturing (OxyChem and Taylor Morrison) and from more per unit at BNSF, whose earnings rose 13% on higher volume. It did not come from insurance.
 
----
+#### Growth levers
 
-## Section 4 — Revenue Mix & Business Model
-
-Berkshire reports six operating segments. FY2025 figures from [2025 Annual Report](https://www.berkshirehathaway.com/2025ar/2025ar.pdf):
-
-| Segment | FY2025 Revenue ($B, est.) | % of Revenue | Op. Earnings ($B, est.) | Op. Margin % | Key Driver |
+| Lever | Contribution now | Runway | Evidence | Management's stated intent | Stage |
 |---|---|---|---|---|---|
-| Insurance — Premiums Earned | ≈95 | ≈26% | 1.6 | ≈1.7% | GEICO (auto), BHRG (reinsurance), BHPG (specialty); Q4 2025 underwriting profit –54% YoY |
-| Insurance — Investment Income | ≈13 | ≈4% | 13 | ≈100% | Yield on float ($176B) + cash/T-bills ($373B); rate-sensitive |
-| Railroad (BNSF) | ≈24 | ≈6% | 5.5 | ≈23% | Volume soft (–4% Q4), revenue flat, cost discipline drove earnings +5–9% |
-| Utilities & Energy (BHE) | ≈26 | ≈7% | 3.97 | ≈15% | Regulated utilities solid; PacifiCorp wildfire overhang |
-| Manufacturing, Service & Retail | ≈165+ | ≈44% | 13+ | ≈7.9% | Precision Castparts, Lubrizol, Marmon, Duracell, See's, Pilot; **+OxyChem (closed Jan 2, 2026, $9.7B acquisition)** |
-| Other / McLane / Pilot adj. | ≈48 | ≈13% | 7 | ≈14% | Distribution, eliminations, holding co. |
-| **Total** | **≈371** | **100%** | **≈44.5** | **≈12.0%** | |
+| Market growth | BNSF, BHE and manufacturing earnings +13% in nine months | 5+ years | BNSF earnings +19% in Q3 on volume | "relentlessly pursue operational excellence" | Proven |
+| Share gain | GEICO policies growing, premiums flat | 2–3 years | Premiums written +0.8% in nine months, average premium down | Restore retention | Scaling |
+| Price and mix | Negative at GEICO; softening in primary and reinsurance | — | Primary premiums written −7.9% in Q3 | Write less business when prices fall | Narrowing |
+| Attach and new products | Taylor Morrison with Clayton; Bell Laboratories | 3–5 years | "Unify our site-built homebuilding operations" | Combined homebuilding platform | Option |
+| New geographies | Japanese trading houses (equity stakes) | Decades | Held "for decades" (Abel, Sep 3) | Increase "at an appropriate time" | Proven |
+| M&A | $16.2B in nine months | Cash of $357B | OxyChem, Taylor Morrison | "Intentional and deliberate" | Scaling |
+| Margin | BNSF margin 34.5% in 2025; $230M per point | 3+ years | Operating margin up from 32.0% | "We will be disappointed if we do not deliver a substantial improvement" | Scaling |
+| Share count | −4.0% since YE2021, −1.3% in 2026 | Price-dependent | $14.4B bought in nine months | Buy below intrinsic value | Scaling |
 
-**Business model evolution**:
+*Source: [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf), [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf), [Abel on CNBC, Sep 2-3 2026](https://www.cnbc.com/2026/09/02/berkshire-ceo-abel-says-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html). Built with Claude.*
 
-- Pre-2010 Berkshire was 60% equity-portfolio + 40% insurance/MSR. Today it's roughly 27% equity-portfolio (mark-to-market) + 73% wholly-owned operating businesses by intrinsic value. **The wholly-owned business is now the core**; equity portfolio is the "spillover" allocation when whole-business deals aren't available.
-- **Insurance margins are cyclical, not secular**. Q4 2025's underwriting profit decline is partially intentional (Berkshire walked from underpriced reinsurance) and partially competitive (GEICO ad-spend pressure).
-- **BNSF + BHE are stable, regulated, capital-intensive cash generators** with single-digit earnings growth — the "boring" core that lets Berkshire sit with $373B in T-bills without quarterly pressure.
-- **MSR diversification is genuinely deep**: aerospace cycle (PCC), truck volumes (Pilot), chemicals (Lubrizol), consumer staples (Duracell), athletic (Brooks), confectionery (See's) — different exposures balance each other.
+#### Moat
 
----
-
-## Section 5 — Competitive Moat
-
-**Rating: Wide and structurally peerless** ([Morningstar Wide Moat](https://www.morningstar.com/stocks/berkshire-hathaway-earnings-strong-insurance-results-continue-lift-revenue-profitability)) — multi-source structural advantages compounded over 60 years that no rival can replicate at this scale.
-
-**Sources** (with primary-source citations from Buffett's letters):
-
-- **Cost-of-float advantage**: $176B of insurance float at *negative* underwriting cost. Buffett's [FY2023 letter](https://www.berkshirehathaway.com/letters/2023ltr.pdf): float *"continues to come at no cost to the company thanks to these sterling underwriting results."* GEICO's direct distribution + scale = lowest expense ratio in U.S. auto insurance.
-- 🟢 **[Outsider grade](../../frameworks/outsiders.md) — Outsider (the exemplar)**: Buffett is literally one of Thorndike's eight — float-funded, decentralized, patient, per-share-obsessed. ⚠️ A *succession discount* applies until Abel's allocator record (vs. operator record) is proven; the Mar 4 2026 buyback is the first proof point.
-- **Capital allocation IP**: 60-year Buffett track record (≈6,000× S&P-relative compounding 1965–2025). The discipline, network, and reputation are partially transferable to Abel; **deal flow access** (private companies that *only* sell to Berkshire — Pilot, Mars/Wrigley, Heinz, OXY preferred) is unique.
-- **Operating-business permanence**: Buffett's [FY2023 letter](https://www.berkshirehathaway.com/letters/2023ltr.pdf) on BNSF: *"A century from now, BNSF will continue to be a major asset of the country and of Berkshire."* This is the verbal expression of permanent-capital advantage. BNSF, BHE, GEICO, Precision Castparts, Pilot all held through cycles, not actively managed for IRR.
-- **"Secret sauce" = time** ([Buffett FY2023](https://www.berkshirehathaway.com/letters/2023ltr.pdf)): time is Berkshire's compounding edge. Q4 2025 13F (trim AAPL/BAC/POOL/AMZN; build CB/CVX/DPZ; new NYT) is moderate activity, within Buffett-era norms — not a regime change under Abel.
-- **Permanent capital**: No external pressure to redeploy; can wait 5+ years for the right deal — structurally inaccessible to public-company peers and most private-equity peers.
-- **Tax-efficient structure**: Equity portfolio gains deferred indefinitely (vs. mutual fund pass-through); reinvested float compounds tax-deferred.
-- **Anti-fragility / reputation**: Designed to *benefit* from crises (2008 GFC, 2020 COVID) — Berkshire is the only liquid white-knight buyer at scale (GE 2008, Goldman 2008, OXY 2020 at preferred-equity terms unavailable to others).
-
-**Vulnerabilities**:
-
-- **Succession risk**: Abel's reputation as a great *operator* of BHE is well-established; his record as a *capital allocator* at the Buffett scale is unproven. The market is paying a "succession discount" until Abel deploys $50B+ of cash visibly and successfully. **First proof point: the March 4, 2026 buyback.**
-- **GEICO competitive lag**: Progressive's Snapshot/telematics + tech-led pricing overtook GEICO on growth in 2023–2025. Q4 2025 +$1.4B in expense (mostly advertising) shows the cost of catch-up.
-- **Cash drag**: $373B at ≈4–5% T-bill yield is *fine* but suboptimal vs. equity returns; every year of non-deployment compounds opportunity cost.
-- **Size**: At $1T+ market cap, returns must moderate. Buffett conceded *"tailwinds are gone"* in the [FY2024 letter](https://www.berkshirehathaway.com/letters/2024ltr.pdf).
-- **Insurance industry cycle softening**: Q4 2025 underwriting profit decline of 54% suggests the 2022–2024 hardening cycle has rolled.
-
-### Competitive Landscape
-
-**Berkshire is structurally peerless in U.S. public markets — no direct comparable exists.** No other public company combines (a) $176B of negative-cost insurance float, (b) $373B of liquid dry powder, (c) ≈$44B/yr of operating earnings from wholly-owned businesses, and (d) a 60-year permanent-capital culture explicitly designed to outlast the founder. The closest analogues are mini-Berkshire structures and large-cap insurance/banking peers — useful for relative valuation context, not for moat comparison:
-
-| Closest analogue | Market Cap | What's similar | What's different |
-|---|---|---|---|
-| Markel Group (MKL) | ≈$25B | Insurance float + equity portfolio + wholly-owned operating businesses ("Markel-style"); explicit Buffett/Munger admiration | 1/40th the scale; lacks deal-flow reputation; no $1T-cap permanent-capital culture |
-| Fairfax Financial (FFH) | ≈$45B | Value-oriented insurance + investments; permanent-capital ethos | Smaller scale; deeper P/E discount reflects more concentrated investment risk |
-| Loews Corp (L) | ≈$20B | Diversified holdco structure (insurance + energy + hotels) | No float-economics advantage; family-controlled, not partner-aligned |
-| Diversified bank insurance peers (JPM, BAC) | $400–700B | Float-equivalent funding base | Constrained by Basel/regulatory capital; no equity-portfolio mark-to-market structure |
-
-**How Berkshire's moat is differentiated**: scale × permanence × deal-flow × culture. Each individual piece is replicable in smaller form (Markel has the structure; FFH has the discipline; banks have funding scale); none combines all four at $1T-cap. The structural uniqueness is the moat.
-
-**Tail risk**: There is no well-capitalized peer currently losing share to Berkshire that could escalate. The competitive risks are *internal* (succession, cash drag, GEICO operations) rather than external.
-
----
-
-## Section 6 — Management & Leadership
-
-| Executive | Role | Tenure | Guidance Pattern | Credibility |
-|---|---|---|---|---|
-| Warren Buffett | Chairman (CEO until Dec 31, 2025) | 60 yrs as Chairman/CEO | Never gave forward guidance — long-term track record only | 🟢 Highest possible |
-| **Greg Abel** | **CEO (effective Jan 1, 2026)** | **CEO 4 months; VC Non-Insurance since 2018; CEO of BHE 2008–2018** | First letter (Feb 28, 2026) signals continuity; first buyback (Mar 4, 2026) signals discipline | 🟡 Operator credibility 🟢, capital-allocator credibility unproven at scale |
-| Ajit Jain | Vice Chairman, Insurance Operations | Since 2018 (BRK insurance since 1986) | Insurance underwriting maestro | 🟢 |
-| Marc Hamburg | CFO | Since 2010 | Conservative, consistent | 🟢 |
-| Charlie Munger | (Deceased Nov 2023) | — | — | — |
-
-**Buffett's verbatim endorsement of Abel** (from [FY2024 letter](https://www.berkshirehathaway.com/letters/2024ltr.pdf), Feb 2025): *"Greg Abel will become the boss at yearend. He is a great manager, a tireless worker and an honest communicator."* Abel *"shares the Berkshire creed"* and has *"vividly shown his ability to act"* when investment opportunities arise.
-
-Buffett's praise is famously understated; *"vividly shown his ability to act"* is among the strongest endorsements he has ever issued for an operating executive. Combined with Abel's $68M+ personal stock purchases (per [FY2022 letter](https://www.berkshirehathaway.com/letters/2022ltr.pdf)) and his March 4, 2026 buyback action at the ≈$465–490 zone, the alignment is real and material.
-
-**Capital allocation track record (Buffett era, 2015–2025)**:
-
-- **Apple stake** (2016–2018, ≈$36B cost, peaked at ≈$170B fair value, trimmed 2024–2025 to ≈$60B): textbook BAIT setup — "scuttlebutt" research convinced Buffett of Apple's consumer-product moat.
-- **Bank rotation through 2024–2025**: trimmed BAC, exited WFC, retained AmEx; reflected post-COVID rate-environment view.
-- **Pilot Travel Centers** (2017 → 2024 full ownership): bought 38.6% in 2017 → 80% in 2023 → full 2024.
-- **OXY preferred + warrants** (2019): deal-flow proof — only Berkshire could have written that check at those terms.
-- **Japan trading houses** (2020 → ongoing, ≈$23B fair value): non-USD allocation that compounded at strong rates.
-- **No major US public-equity new positions in 2024–2025** — the "no buying" was itself a market-cycle call.
-
-**Abel's first 5 months (Jan–May 2026)**:
-
-- **Jan 2**: **OxyChem acquisition closed — $9.7B** — first Abel-era major industrial deal. Top-3 U.S. manufacturer of PVC, chlor-alkali, and calcium chloride. Acquired from Occidental Petroleum. ([BusinessWire](https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem))
-- **Feb 28**: First shareholder letter as CEO. Theme: "fortress balance sheet … in perpetuity"; "intentional and deliberate" capital deployment.
-- **March 4**: **First share buyback since May 2024** — $235M in Q1 total; modest scale but high signaling value at ≈$465–490.
-- **May 2–3**: **Q1 2026 earnings + Annual Shareholder Meeting (Omaha)**. Abel presided over his first "Woodstock for Capitalists" as CEO. Key Abel commentary at the meeting per [CNBC](https://www.cnbc.com/video/2026/05/02/greg-abel-our-capital-allocation-approach-is-aligned-with-our-owners-and-shareholders.html) and [Motley Fool](https://www.fool.com/investing/2026/05/04/berkshire-hathaways-first-annual-meeting-under-gre/):
-  - *"Our capital allocation approach is aligned with our owners and shareholders"* — continuity framing.
-  - Framed $397B cash as *"providing flexibility during a very uncertain time in the market"* — no commitment to specific deployment pace.
-  - Reiterated buybacks happen *"when shares trade below intrinsic value"* — consistent with FY2025 letter; did not increase cadence.
-  - Described Berkshire as *"unique"* in ability to deploy capital across insurance / non-insurance / equities / cash fluidly.
-  - Buffett (Chairman) separately told CNBC that markets are currently *"speculating or even gambling rather than investing"* — validates Abel's cautious stance.
-  - Meeting tone: *"relatively uneventful"* — analysts described continuity rather than disruption (per [Motley Fool](https://www.fool.com/investing/2026/05/04/berkshire-hathaways-first-annual-meeting-under-gre/)).
-  - Post-meeting: analysts remain tepid; need to see Abel deploy $50B+ visibly to drive multiple re-rating. ([CNBC analysis](https://www.cnbc.com/2026/05/04/berkshire-analysts-were-tepid-after-annual-meeting-what-abel-can-do-to-win-them.html))
-
-**Insider ownership**: Buffett retains ≈$140B+ of Class A holdings (lifetime giving via philanthropic gifts). Abel owns ≈$170M+ of BRK directly per the 2025 [DEF 14A](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=DEF+14A) — material alignment but not "founder-level."
-
-**Governance**: Dual-class structure (A vs. B); Buffett's voting power (≈30% via A shares) transitions over decades via philanthropic gifting. Abel does not have voting control. Independent directors include Ron Olson, Susan Decker, Charlotte Guyman, Ken Chenault, Steve Burke, Tom Murphy Jr., Wally Weitz, Meryl Witmer.
-
-### Recent Management Commentary — Primary Source Synthesis
-
-This subsection synthesizes 6 years of primary-source CEO communication: Buffett's last 5 annual shareholder letters (FY2020–FY2024) plus Greg Abel's first letter (FY2025). The full letter index is at [berkshirehathaway.com/letters](https://www.berkshirehathaway.com/letters/letters.html).
-
-#### Verbatim quotes mapped to investment relevance
-
-- **[Buffett, FY2020](https://www.berkshirehathaway.com/letters/2020ltr.pdf)** — *"a patient and level-headed monkey, who constructs a portfolio by throwing 50 darts at a board listing all of the S&P 500, will – over time – enjoy dividends and capital gains, just as long as it never gets tempted to make changes in its original 'selections.'"* → **Investment relevance**: Patience as the central edge. Anchors Abel's stated approach to the $373B cash pile — discipline > activity.
-- **[Buffett, FY2020](https://www.berkshirehathaway.com/letters/2020ltr.pdf)** — *"We count on the American Tailwind and, though it has been becalmed from time to time, its propelling force has always returned."* → **Investment relevance**: Frames the structural macro thesis. Walked back in FY2024 — see below.
-- **[Buffett, FY2021](https://www.berkshirehathaway.com/letters/2021ltr.pdf)** — *"Last year we demonstrated our enthusiasm for Berkshire's spread of properties by repurchasing the equivalent of 80,998 'A' shares, spending $24.7 billion in the process. That action increased your ownership in all of Berkshire's businesses by 5.2% without requiring you to so much as touch your wallet."* → **Investment relevance**: Establishes the buyback playbook. ≈5%/yr share-count reduction is the *secondary* compounding lever when external opportunities are scarce. Abel's March 2026 resumption echoes this framework directly.
-- **[Buffett, FY2022](https://www.berkshirehathaway.com/letters/2022ltr.pdf)** — *"All stock repurchases should be price-dependent. What is sensible at a discount to business-value becomes stupid if done at a premium."* → **Investment relevance**: The operative constraint Abel inherited. **Zero buybacks in FY2025 (with stock $420–540) implies Buffett judged intrinsic value below ≈$420; Abel's March 2026 resumption at ≈$465–490 implies *Abel's* intrinsic-value estimate is *above* this band.** This is the cleanest disclosure of intrinsic value the company ever issues.
-- **[Buffett, FY2023](https://www.berkshirehathaway.com/letters/2023ltr.pdf)** — Munger tribute: *"In reality, Charlie was the 'architect' of the present Berkshire, and I acted as the 'general contractor' to carry out the day-by-day construction of his vision."* → **Investment relevance**: Munger died Nov 2023; Buffett's most generous public attribution cements him as co-architect. Cultural inheritance: "buy great businesses, sit on them forever" was Munger's framework.
-- **[Buffett, FY2023](https://www.berkshirehathaway.com/letters/2023ltr.pdf)** — BNSF: *"A century from now, BNSF will continue to be a major asset of the country and of Berkshire."* → **Investment relevance**: Direct expression of permanent-capital advantage. BNSF held through cycles, not actively managed for IRR.
-- **[Buffett, FY2023](https://www.berkshirehathaway.com/letters/2023ltr.pdf)** — BHE risk: *"The regulatory climate in a few states has raised the specter of zero profitability or even bankruptcy."* → **Investment relevance**: Public flag of PacifiCorp wildfire risk; structural concern not fully discharged even after FY2025 +6.7% BHE recovery.
-- **[Buffett, FY2024 — his last](https://www.berkshirehathaway.com/letters/2024ltr.pdf)** — Abel succession: *"Greg Abel will become the boss at yearend. He is a great manager, a tireless worker and an honest communicator."* And: Abel *"shares the Berkshire creed"* and has *"vividly shown his ability to act"* when investment opportunities arise. → **Investment relevance**: Buffett's strongest and most explicit endorsement of Abel.
-- **[Buffett, FY2024](https://www.berkshirehathaway.com/letters/2024ltr.pdf)** — cash position philosophy: *"Paper money can see its value evaporate if fiscal folly prevails. … Businesses, as well as individuals with desired talents, however, will usually find a way to cope with monetary instability."* And: *"the great majority of [shareholders'] invested money remains in equities, not cash."* → **Investment relevance**: At YE2024 cash was $334.2B. Buffett defended the cash pile but reminded shareholders Berkshire is *primarily* an equity vehicle. Frames Abel's task: keep dry powder, but don't drift into being a Treasury bond fund.
-- **[Buffett, FY2024](https://www.berkshirehathaway.com/letters/2024ltr.pdf)** — Munger lesson: *"Problems require action, however uncomfortable that may be."* Buffett identified the *"cardinal sin"* in business as delaying mistake correction — what Munger termed *"thumb-sucking."* → **Investment relevance**: Buffett's parting management challenge to Abel. The GEICO competitive lag is the obvious test case — the FY2025 +$1.4B ad acceleration is a "no thumb-sucking" response.
-- **[Abel, FY2025 — his first](https://www.berkshirehathaway.com/letters/2025ltr.pdf)** — fortress: *"Berkshire's fortress-like balance sheet, ensuring Berkshire's foundation is never compromised … into perpetuity."* → **Investment relevance**: Continuity signal. The $30B minimum liquidity guideline holds.
-- **[Abel, FY2025](https://www.berkshirehathaway.com/letters/2025ltr.pdf)** — capital allocation: *"My role is to ensure our liquidity levels and capital deployment remain intentional and deliberate."* → **Investment relevance**: Explicit signal that pace will be slower than market expects. Market should not expect a $50B acquisition in 2026 absent a clearly attractive setup.
-- **[Abel, FY2025](https://www.berkshirehathaway.com/letters/2025ltr.pdf)** — buybacks: *"Share repurchases could be another important capital allocation option when shares trade below our estimate of intrinsic value."* → **Investment relevance**: Combined with the March 4, 2026 buyback at ≈$465–490, this is Abel's clearest possible "intrinsic value above current price" disclosure. The buyback resumption *is* the disclosure.
-- **[Abel, FY2025](https://www.berkshirehathaway.com/letters/2025ltr.pdf)** — operations: *"CEOs of operating businesses are expected to relentlessly pursue operational excellence and close performance gaps."* → **Investment relevance**: The most material *cultural* shift signal. Buffett's framework was hands-off. Abel signals more active operational engagement; FY2025 GEICO ad acceleration and BNSF cost-discipline (margin +250bps) are early evidence.
-- **[Abel, FY2025](https://www.berkshirehathaway.com/letters/2025ltr.pdf)** — operational quantification: *"each percentage point improvement in operating margin generates approximately $230 million of incremental operating cash flow."* → **Investment relevance**: First time Berkshire has expressed an explicit operational lever in such concrete terms. Unusual in Buffett letters; signals Abel's operating-CEO mindset. **The 2025 BNSF +250bps margin expansion alone implies ≈$575M of incremental cash flow on Abel's framework — a tangible Year-1 win.**
-
-#### 5-Year Capital Allocation Philosophy Arc
-
-Reading the FY2020 → FY2025 letters in sequence reveals a consistent framework with a real evolutionary thread. Each letter builds on the prior; Abel's first letter is a tight extension of Buffett's framework, not a rupture.
-
-| Year | Cash position | Buyback action | Letter framing |
-|---|---|---|---|
-| **FY2020** | $138B | $24.7B (record) | *"American Tailwind"* / patient-monkey S&P 500 framing |
-| **FY2021** | ≈$144B | **$27B (record)** | *"Every small bit helps if repurchases are made at value-accretive prices"* |
-| **FY2022** | ≈$129B | $7.9B | *"Stupid if done at a premium"* — buyback discipline articulated |
-| **FY2023** | ≈$167B | $9.2B | *"Secret sauce" = time*; Munger tribute (architect/general-contractor) |
-| **FY2024** | **$334B** | $2.9B (mostly H1) | *"Tailwinds are gone"* / Abel succession announcement |
-| **FY2025** | **$373B** | **$0** (first since 1998) | Abel's first: *"intentional and deliberate"* / *"shares below intrinsic value"* |
-| **2026 YTD** | (declining) | **Resumed Mar 4, 2026** | Action without formal commentary — direct execution of FY2022 + FY2025 frameworks |
-
-**Three observations from the arc**:
-
-1. **The cash growth from $138B (YE2020) → $373B (YE2025) is a 5-year demonstration of buyback discipline, not capital-allocation paralysis.** Buffett refused to buy back stock at premiums; the FY2022 *"stupid if done at a premium"* was the explicit rationale. The market read the zero-buyback 2025 as Abel's hesitation. The letter arc shows it was *Buffett's* discipline, with Abel inheriting the framework. Abel's March 2026 buyback at ≈$465–490 is therefore the inflection — *Abel's* assessment that intrinsic value is above this band, applying the same framework.
-2. **The "tailwinds are gone" line in FY2024 is the most material forward-return setter.** Buffett walked back the FY2020 *"American Tailwind"* framing — Berkshire's forward returns will need to come from internal discipline, not external macro. This is the structural cap on the bull case (Section 13) — terminal multiples should be modeled in the 17–20× range, not the 22–25× range.
-3. **Abel's FY2025 letter introduced operational quantification that did not exist in any Buffett letter** — *"each percentage point improvement in operating margin generates approximately $230 million of incremental operating cash flow."* This is **the cultural shift**. Buffett ran Berkshire on a "trust the operating CEOs" framework with rare interference; Abel is signaling explicit operational engagement and concrete margin targets. Early evidence (BNSF +250bps in 2025 = ≈$575M tailwind) is real.
-
-**What this means for the thesis**:
-
-- The "succession discount" is *measurably* unwarranted on framework grounds — Abel is applying Buffett's discipline, not abandoning it. The market is mispricing continuity.
-- Abel's operational quantification ($230M per margin point) is a *new* compounding lever Buffett never explicitly articulated — genuinely incremental upside vs. base case.
-- The forward-return cap (post-tailwinds) is real — bull case multiples should be tempered, but base/bear cases are unchanged.
-
----
-
-## Section 7 — Strategic Growth Initiatives
-
-1. **GEICO technology turnaround + ad acceleration** (multi-year, in progress) — Q4 2025 +$1.4B expense increase (mostly advertising) is investing through earnings to recover share lost to Progressive. Capital commitment: ≈$3–5B/yr incremental ad and tech spend through 2027. Expected delivery: low-single-digit GEICO earnings recovery 2027+, mid-single-digit growth 2028+.
-2. **BNSF productivity + intermodal recovery** — 2025 +8.8% earnings on flat revenue + 3.7% expense reduction; +250bps operating margin. Intermodal volumes were soft in 2025 (–4% Q4); recovery in 2026–2027 is base case. ≈$5B/yr capex.
-3. **BHE renewable + transmission expansion** — Regulated utilities investing $5–7B/yr; PacifiCorp wildfire liabilities now reserved (≈$2.5B+); rate-base growth 5–7%/yr supports mid-single-digit earnings growth long-term.
-4. **Pilot Travel Centers integration** (2024 full ownership) — First full year consolidated 2025; ≈$60B revenue contribution; cross-selling opportunities with BHE (EV charging) and BNSF (intermodal-truck handoff) being explored.
-5. **Cash deployment under Abel** — Largest variable. Q1 2026 deployment: $9.7B OxyChem (closed Jan 2) + $235M buybacks = $9.9B total against $397B cash — pace is modest. Abel's meeting commentary frames the cash pile as strategic optionality, not a problem to be solved urgently. Possibilities for 2026–2027: (a) additional industrial acquisitions $20–50B, (b) accelerated buybacks if stock weakens toward $455–470, (c) larger equity portfolio additions (Japan precedent), (d) preferred-equity rescue deals (OXY/GE template).
-6. **Insurance float growth** — From $171B to $176B in 2025; Berkshire targets steady float growth at +2–4%/yr. Each $1B of new float generates ≈$40–50M of investment income at current T-bill yields.
-7. **International equity allocation expansion** — Japan trading houses (≈$23B at YE2025) are the template. Abel may extend (Korea? UK?). Optionality, not base case.
-
----
-
-## Section 8 — Key Risks
-
-Filtered to risks that are (a) materially differentiated for BRK.B vs. peers, (b) not fully priced in, (c) tied to a thesis-break trigger, or (d) tied to a specific large discretionary investment with uncertain outcomes. Universal corporate boilerplate (cyber, third-party providers, generic regulatory) excluded.
-
-| Risk | Impact | Probability | Priced In? | Notes |
-|---|---|---|---|---|
-| ⚠️ **Abel cash-deployment paralysis** | High | Medium-High | **Not fully priced** | Cash grew to $397B in Q1 2026 (record) despite $9.7B OxyChem + $235M buybacks — cash is net-growing, not compressing. Abel's meeting commentary framed $397B as *"flexibility during uncertain times"* — no target deployment pace disclosed. **Trigger updated**: if cash exceeds $420B by Q3 2026 with no additional large deal announced, "trapped capital" narrative intensifies. **Watch**: quarterly 10-Q cash line. |
-| ⚠️ **GEICO competitive erosion vs. Progressive** | Medium-High | Medium-High | **Partially — worsening** | Q1 2026 GEICO pre-tax earnings $1.42B — **–34% YoY** from $2.17B. Driven by higher claims frequency (property damage, collision, bodily injury) and average severity. Elevated claims suggest the $1.4B FY2025 ad investment has not yet translated to policy mix improvement. **Tied to thesis-break trigger**: if GEICO Q2 2026 earnings decline >30% YoY again, ad-investment framing is wrong. **Watch**: GEICO combined ratio + Progressive COR comparison quarterly. |
-| ⚠️ **PacifiCorp wildfire liability re-escalation** | High | Low-Medium | **Not fully priced** | [Buffett FY2023 letter](https://www.berkshirehathaway.com/letters/2023ltr.pdf) flagged regulatory risk creating *"the specter of zero profitability or even bankruptcy"* in BHE-served states. FY2025 reserves normalized (+6.7% BHE earnings); new fire season could re-open. Differentiated — only ≈$3B-revenue utility holdcos have wildfire-state exposure at this concentration. **Watch**: Western US fire-season weather + state regulatory actions. |
-| ⚠️ **Insurance underwriting cycle softens further** | Medium | Medium-High | Partially | FY2025 underwriting profit –20%; *"competition + rising claim cost trends"* per [10-K MD&A](https://www.berkshirehathaway.com/2025ar/2025ar.pdf). Multi-year industry-cycle concern. Tied to thesis-break trigger (insurance underwriting profit < $0). **Watch**: combined ratios at GEICO + BHRG quarterly. |
-| Fed rate cuts compress T-bill investment income | Medium | Medium | Mostly | $373B at ≈4–5% T-bill yield = ≈$15–18B annualized. 100bps Fed cut ≈ –$3–4B/yr. Already priced as Fed easing path becomes clear. |
-| Major Abel-led acquisition at premium price | Medium | Low-Medium | **Not priced** | If Abel deploys $30B+ at >2× book / >18× normalized earnings → capital-allocation discipline question opens. Inverse risk: market punishes the deal even if accretive. **Differentiated** — only BRK has $373B of discretionary deployment. **Watch**: any acquisition press release in 2026–2027. |
-| Buffett health-related disruption | Low (financial) / Medium (multiple) | Medium-High | Mostly | Buffett 95 years old; now Chairman only. Departure event would cause 3–5% temporary multiple compression. Not thesis-breaking — Abel/Jain succession framework already operational. |
-| ⚠️ **OxyChem integration / commodity cycle** | Low-Medium | Low-Medium | Not yet priced | OxyChem ($9.7B, closed Jan 2026) is first major Abel industrial deal. PVC and chlor-alkali are cyclical commodity chemicals. If chemicals cycle turns negative in 2026–2027, OxyChem earnings could disappoint. Occidental retained legacy tort/environmental liabilities per deal terms — mitigates downside somewhat. **Watch**: OxyChem quarterly earnings contribution in Q2 2026 10-Q. |
-
-**Highest-impact / least-priced combination**: **Abel cash-deployment paralysis** (upgraded to medium-high probability given Q1 2026 $397B record cash — high impact, not fully priced) and **GEICO competitive erosion** (Q1 2026 –34% earnings miss intensifies this risk, moving it from "mostly priced" to "partially priced — worsening"). PacifiCorp wildfire re-escalation remains the tail risk. OxyChem integration is a new, lower-probability watchlist item.
-
-**Multi-year Risk Factor evolution synthesis** (from 5-yr 10-K Item 1A read): Across the FY2020 → FY2024 10-Ks, the most material *added* risk language has been the **PacifiCorp wildfire / climate-driven utility risk** (escalating each year FY2020 → FY2024 as the Oregon and California regulatory frameworks tightened) and the **succession-execution risk** (formalized in FY2023 / FY2024 once Abel was named successor). Notably *absent* from prior Risk Factor disclosures and only obliquely surfaced in MD&A is the **GEICO competitive lag vs. Progressive** — management has framed the response (ad spend, telematics) as operational discipline rather than existential risk, which the Section 5 / 7 commentary suggests is the right framing. The 5-year arc shows management tightening climate/utility-regulation language and acknowledging succession formally — both genuine forward signals, not boilerplate evolution.
-
----
-
-## Section 9 — Industry-Specific Macro Analysis
-
-Berkshire is genuinely diversified — 1–2 macro drivers per segment, with offsetting sensitivities.
-
-**Insurance (Float + Investment Income)**:
-
-- **Interest rates**: Most-positive macro driver currently. $373B in T-bills at ≈4–5% yield generates ≈$15–18B annualized. 100bps Fed cut compresses by ≈$3–4B annualized.
-- **Underwriting cycle**: 2022–2024 hardening cycle softening; if multi-year, underwriting profit moves from +$5–8B/yr toward $1–3B/yr.
-
-**BNSF (Railroad)**:
-
-- **Industrial production + consumer freight**: 2025 volumes –4% Q4; recovery to +1–3% in 2026–2027 is base case.
-- **Diesel costs**: Lower fuel cost in 2025 helped expense discipline.
-
-**BHE (Utilities)**:
-
-- **Interest rates** (cost of capital + allowed return setting): Regulated utilities benefit from higher allowed returns when rates are higher; PacifiCorp wildfire liabilities partially offset.
-- **Renewable demand / electrification**: Multi-decade tailwind; AI data-center power demand a 2025–2030 incremental driver.
-
-**MSR (Precision Castparts, Lubrizol, Pilot, etc.)**:
-
-- **Aerospace cycle (PCC)**: Boeing/Airbus production rates; 737MAX and 787 ramps drive 2026+ recovery.
-- **Trucking volumes (Pilot)**: Mirrors BNSF.
-- **Industrial / chemicals (Lubrizol, Marmon)**: Mid-cycle.
-
-**Equity Portfolio ($274B)**: AAPL (22.6%) on services-attach + iPhone refresh cycle; AXP (20.5%) on cardholder spend + interchange; BAC (10.4%) on NIM; KO (10.2%) defensive; CVX (7.2%) on oil price.
-
-**Net macro stance**: Berkshire is currently *positively* positioned for the high-rate environment (cash + T-bills + insurance float yields), transitioning to *neutral* in a Fed-easing cycle. Worst case: rapid Fed cuts compress T-bill income before equity opportunities emerge.
-
----
-
-## Section 10 — Valuation & Comparable Analysis
-
-**Snapshot** (calculated from verified $468.85 price, 2026-05-10):
-
-| Multiple | Value | Notes |
+| Read | Call | Evidence |
 |---|---|---|
-| Market Cap | ≈$1.01T | ≈2.16B shares × $468.85 |
-| Enterprise Value | ≈$900B | Cash + T-bills ($397B) net of debt (≈$120B) = net cash +$277B; EV lower than market cap |
-| **P/E (TTM EPS $33.61)** | **≈13.95×** | Below 5-yr range of ≈17–22× |
-| P/E (Forward FY2026E) | ≈22× | Consensus |
-| P/B (Price to Book) | ≈1.4× | Book value ≈$330–340/Class B equiv. |
-| EV/Operating Earnings | ≈19.8× | Cash-adjusted; unchanged from prior |
-| Operating Earnings Yield | 4.4% | More representative than P/E |
-| Dividend Yield | 0% | No dividend |
+| Mechanism | Cornered resource: permanent capital and float, with scale and process | $178.5B of float at a negative cost; a $30B liquidity floor; "big investment opportunities can be confidentially shared with us" (2025 letter) |
+| Trend | Stable | P&C combined ratio 87.1% in 2025 against a 93.0% ten-year average, but GEICO's margin fell 7 points in a year |
+| Who captures the margin | Berkshire keeps the float spread; in auto, customers are capturing it back | GEICO average premium per policy is falling while claims severity rises |
+| Customer block | GEICO retention lost after the 2023–2025 rate increases | "Restoring retention while maintaining underwriting discipline will take time" (Abel) |
 
-**Peer comparison** — Berkshire is structurally peerless. Closest analogues:
+*Source: [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf), [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude.*
 
-| Company | Market Cap | P/E (TTM) | P/B | Op. Earnings Yield | Notes |
-|---|---|---|---|---|---|
-| **BRK.B** | **$1.01T** | **15.1×** | **≈1.4×** | **4.4%** | Wide moat, $373B cash, $176B float |
-| Markel Group (MKL) | ≈$25B | ≈18× | ≈1.5× | ≈5% | Mini-Berkshire structure, smaller scale |
-| Fairfax Financial (FFH) | ≈$45B | ≈10× | ≈1.2× | ≈7% | Value-oriented insurance + investments |
-| Loews Corp (L) | ≈$20B | ≈12× | ≈1.1× | ≈5% | Diversified holdco |
-| **S&P 500 composite** | — | ≈21× | ≈3.0× | ≈3.0% | Market average |
+#### Competitors
 
-**Historical multiple anchor**: BRK.B has traded at 17–22× P/E (TTM operating earnings) in the post-2018 era. Current 15.1× TTM P/E is **below the historical band** — a clean 25–30% discount to recent average. Discount is attributable almost entirely to (a) succession-anxiety, (b) cash drag concern, (c) 2025 operating earnings decline. The Q4 2025 operating decline is partially explained by GEICO's intentional ad acceleration and reinsurance discipline — investment, not deterioration.
+| Competitor | Position | Threat |
+|---|---|---|
+| Progressive and Allstate | Faster-growing, more profitable auto insurers; CFRA called GEICO's results weak against both | Price and telematics competition for the customers GEICO lost |
+| Markel | Mini-Berkshire; 5.8% total return since May 2, 2025 against Berkshire's 7.6% | None; a valuation comparison only |
+| Union Pacific and Norfolk Southern | Proposed merger | BNSF's competitive position; Berkshire says it is not interested in buying a rival |
+| Reinsurers and alternative capital | Added capital has pushed property reinsurance prices down | Lower premiums and margins in BHRG |
 
-**Valuation verdict: Discounted (mild)**. Adjusting for $397B of net cash (≈$130/share net cash per Class B), the operating business is implicitly valued at $469 – $130 = **$339/share for ≈$20.60/share of operating EPS = ≈16× implied P/E** — fair to slightly attractive vs. quality peers. The valuation is modestly cheaper than the prior baseline on a cash-adjusted basis, as cash grew faster than share price. 52-wk high dropped from $542 to $521 — the range is compressing, not expanding.
+*Source: [Business Insurance on Q3](https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/), [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf). Built with Claude.*
 
----
+#### Risks
 
-## Section 11 — Catalyst & Sentiment Tracker
+| Risk | Impact | Prob. | Priced in? | Notes and what to watch |
+|---|---|---|---|---|
+| GEICO and the insurance cycle | High | High | Partly | GEICO underwriting profit −45% in Q2 and Q3, loss ratio +5 points, reserve releases of $628M. Watch the Q4 combined ratio (test 1). |
+| PacifiCorp wildfire liability | High | Low–medium | Partly | $2.85B accrued and $566M unpaid at Sep 30; "reasonably possible" further material losses; Oregon Court of Appeals reversed the Phase I verdict in April, Supreme Court argued Nov 3; 1,889 mass-complaint plaintiffs allege up to $30M each (test 3). |
+| Short rates fall | Medium | Medium | Mostly | Insurance investment income −14% in Q3; the three-month bill is 4.2%, so each 100 basis points is roughly $3B of after-tax income on $350B. |
+| Overpaying for a large acquisition or for its own stock | Medium | Low–medium | Not priced | Buying back above about $575, or a $30B-plus deal above 18 times earnings. Watch the 10-K repurchase table (test 2). |
+| Concentration in five stocks (65%) including Alphabet | Medium | Medium | Partly | About $37B in Alphabet, built partly in a company offering; an AI reversal would hit book value, not operating earnings. |
+| Cash drag | Medium | Medium | Partly | $357B earns about 3.3% after tax; each year it is not deployed costs look-through growth. |
 
-**Live price + range + position** (2026-05-10):
+*Item 1A year-over-year diff not performed because the FY2025 10-K could not be fetched; risks drawn from the Q3 2026 10-Q and the 2025 letter (gap logged in raw/BRK.B/SOURCES.md). Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude.*
 
-- Live price: **$468.85** — [Yahoo Finance](https://finance.yahoo.com/quote/BRK-B)
-- 52-week range: $455.19 – $521.26
-- % from 52-wk high: **–10.1%**
-- % above 52-wk low: **+3.0%**
-- YTD return: –6.7%; modest underperformance vs. broad market
+Reflexive loops and ruin paths: a deep equity-market fall and an insurance catastrophe in the same year would test the $30 billion liquidity floor Berkshire has set itself, but the cash on hand covers it many times over, so there is no ruin path on the balance sheet. The reflexive loop that matters is between price and buyback. Berkshire buys more when the stock is cheap, which supports the price, and a policy that stopped would remove the support.
 
-**Analyst consensus** (per [MarketBeat](https://www.marketbeat.com/stocks/NYSE/BRK-B/forecast/), [Stock Analysis](https://stockanalysis.com/stocks/brk.b/forecast/)):
+#### Catalysts
 
-- Coverage: ≈4–6 sell-side analysts (light for $1T-cap; Berkshire discourages sell-side engagement)
-- Median 12-mo price target: **≈$520** (range $481–$587)
-- Rating split: ≈3–4 Buy / 1–2 Hold / 0 Sell
-- Post-annual-meeting tone: analysts remain tepid — consensus view is Abel needs to show $50B+ visible deployment to catalyze re-rating per [CNBC post-meeting analysis](https://www.cnbc.com/2026/05/04/berkshire-analysts-were-tepid-after-annual-meeting-what-abel-can-do-to-win-them.html)
+| Date | Catalyst | Why it matters |
+|---|---|---|
+| 2027, after the Nov 3 argument | Oregon Supreme Court decision in the James case | Test 3; reinstating the verdict would reopen the PacifiCorp exposure |
+| Mid-Feb 2027 | Q4 2026 13F | Portfolio moves; Alphabet and Lennar positions |
+| Late Feb 2027 | FY2026 results, 10-K, Abel's second letter | Q4 GEICO combined ratio (test 1), Q4 buyback price (test 2), cash, 2027 outlook |
+| Early May 2027 | Annual meeting and Q1 2027 10-Q | Second leg of tests 1 and 2 |
+| Any time | An acquisition above $20B | The one event that changes the per-share arithmetic; valued as an option |
 
-**Short interest**: 11.9M shares = **0.55% of float** — negligible ([Fintel](https://fintel.io/ss/us/brk.b)). Not a meaningful signal.
+*Dates after February 2027 follow Berkshire's usual calendar and are not confirmed [Estimate]. Built with Claude.*
 
-**Insider activity (last 90 days)**:
+#### Sentiment
 
-- **No material Form 4 transactions** by Buffett, Abel, Jain, or directors per SEC EDGAR.
-- **Q1 2026 buybacks: $235M total** — first buybacks since May 2024; modest vs. $397B cash pile. Disclosed in [Q1 2026 10-Q](https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf).
-- Buffett's Class A → philanthropic gifting continues on annual schedule (not an investment signal).
+| Signal | Read |
+|---|---|
+| Analysts | Four analysts (S&P Global via StockAnalysis), consensus Hold, average target $564.67, range $510–$628, 2.8% below the price. Argus downgraded to Hold on Nov 20; UBS has a Buy and a $628 target (Oct 22). [Analyst consensus] |
+| Short interest | 12.37M shares, 0.58% of shares outstanding, up 0.2% from the prior month; no as-of date given. |
+| Insiders | Abel bought Class A with his after-tax pay (about $15.3M) in March. No sales found; Form 4 XML not read. |
+| 13F positioning | Q2: bought $23.5B and sold $3.7B, a net buyer, with Alphabet the largest add. Q3: bought $2.37B and sold $2.79B, net seller of $426M, doubling Lennar and trimming Bank of America. |
+| Stock against the market | Record closes in October and a new high of $596.92 on Nov 13; ahead of the S&P by more than 18 points since the end of September. |
 
-**Recent corporate news (since 2026-04-25 baseline)**:
+*Source: [StockAnalysis forecast](https://stockanalysis.com/stocks/brk.b/forecast/), [StockAnalysis statistics](https://stockanalysis.com/stocks/brk.b/statistics/), [Morningstar Q2 13F](https://www.morningstar.com/stocks/berkshire-hathaway-13f-purchases-outweighed-sales-alphabet-most-traded-q2), [Business Insurance](https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/), Q3 13F coverage via Kiplinger and CoinCodex (secondary). Built with Claude.*
 
-- **[2026-05-03] [Annual Meeting]** — Abel presided over first annual shareholder meeting as CEO. Key tone: cautious + continuity. Cash framed as *"flexibility during uncertain times"*; no new strategic commitments. ([CNBC live](https://www.cnbc.com/2026/05/02/warren-buffett-berkshire-hathaway-annual-meeting-2026-live-updates.html), [Sahm Capital summary](https://www.sahmcapital.com/news/content/the-ultimate-summary-7-key-takeaways-from-the-2026-berkshire-hathaway-annual-meeting-2026-05-03))
-- **[2026-05-02] [Earnings — Q1 2026]** — Operating earnings $11.35B (+18% YoY), net earnings $10.1B. Cash record $397B. Buybacks $235M. GEICO –34% YoY. BNSF +14% YoY. BHE +1% YoY. Slight miss vs. $11.56B consensus. ([BusinessWire](https://www.businesswire.com/news/home/20260502322193/en/Berkshire-Hathaway-Inc.-First-Quarter-2026-Earnings-Release), [Investing.com](https://www.investing.com/news/earnings/berkshire-hathaway-posts-18-jump-in-q1-profit-as-cash-pile-nears-400-billion-4654772))
-- **[2026-04-22] [13F]** — Q4 2025 13F: Berkshire trimmed AAPL, BAC, POOL, AMZN; built CB, CVX, DPZ; new stake in NYT. ([24/7 Wall St](https://247wallst.com/investing/2026/04/22/berkshire-hathaway-is-selling-down-these-4-positions-heres-what-that-means-for-investors/))
-- **[2026-03-04] [Capital allocation]** — First buyback since May 2024; Q1 total $235M. ([TheStreet](https://www.thestreet.com/investing/greg-abel-sends-berkshire-investors-a-powerful-new-signal))
-- **[2026-01-02] [Acquisition]** ✅ **OxyChem acquired ($9.7B)** — closed Jan 2, 2026. Abel's first major deal. ([BusinessWire](https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem))
+BAIT: Behavioral weak (the stock is at a record and the succession narrative has turned), Analytical moderate (operating earnings growth excluding currency and "Other" is barely positive, and look-through earnings are not the number analysts use), Informational moderate (the 10-Q shows the reserve releases, the Oregon appeal and the buyback prices), Technical weak. Double (A+I).
 
-**Upcoming catalysts**:
+### Sources
 
-- 📅 **Q2 2026 earnings — ≈early August 2026** — second print under Abel; key read on GEICO trajectory (will Q1's –34% recur?), buyback pace (does $235M become $500M+?), and OxyChem contribution.
-- 💰 **Buyback cadence watch** — Q2 2026 10-Q will disclose H1 buyback total.
-- 🎯 **Major acquisition watch** — Any single transaction >$20B by Abel would be the dominant 2026 catalyst. Cash at $397B and growing.
-- 📅 **Q1 2026 13F — mid-May 2026** — institutional filing deadline; will disclose any new equity positions or continued trimming of AAPL/BAC.
+[Q3 2026 earnings release (Nov 7, 2026)](https://www.berkshirehathaway.com/news/nov0726.pdf) · [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf) · [Q2 2026 10-Q](https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf) · [Q1 2026 10-Q](https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf) · [Q2 2026 release (wire copy)](https://www.financialcontent.com/article/bizwire-2026-8-8-berkshire-hathaway-inc-news-release) · [FY2025 release](https://www.berkshirehathaway.com/news/feb2826.pdf) · [FY2024 release](https://www.berkshirehathaway.com/news/feb2225.pdf) · [FY2023 release](https://www.berkshirehathaway.com/news/feb2424.pdf) · [FY2022 release](https://www.berkshirehathaway.com/news/feb2523.pdf) · [FY2021 release](https://www.berkshirehathaway.com/news/feb2622.pdf) · [Abel 2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf) · [Buffett FY2024 letter](https://www.berkshirehathaway.com/letters/2024ltr.pdf) · [Buffett FY2023 letter](https://www.berkshirehathaway.com/letters/2023ltr.pdf) · [Buffett FY2022 letter](https://www.berkshirehathaway.com/letters/2022ltr.pdf) · [CNBC: Abel on Squawk Box, Mar 5](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-squawk) · [CNBC: Abel on Alphabet, Sep 2](https://www.cnbc.com/2026/09/02/berkshire-ceo-abel-says-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html) · [Fortune: Taylor Morrison](https://fortune.com/2026/05/31/berkshire-hathaway-acquisition-taylor-morrison-homebuilder-greg-abel/) · [Business Insurance: Q3 coverage](https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/) · [Morningstar: Q2 13F](https://www.morningstar.com/stocks/berkshire-hathaway-13f-purchases-outweighed-sales-alphabet-most-traded-q2) · [Morningstar: Buffett succession announcement](https://www.morningstar.com/stocks/warren-buffett-plans-step-down-ceo-berkshire-hathaway-end-2025) · [NPR: Howard Buffett named chairman](https://www.npr.org/2026/09/18/nx-s1-5973852/warren-buffett-steps-down) · [StockAnalysis: forecast](https://stockanalysis.com/stocks/brk.b/forecast/) · [StockAnalysis: statistics](https://stockanalysis.com/stocks/brk.b/statistics/) · [SEC XBRL company facts (BRK)](https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json) · [Yahoo Finance](https://finance.yahoo.com/quote/BRK-B/) · [FRED 10-year and 3-month Treasury yields](https://fred.stlouisfed.org/series/DGS10)
 
 ---
 
-## Section 12 — BAIT Framework
-
-**B — Behavioral**: 🟢 **STRONG**. The "succession discount" remains the dominant sentiment driver, now layered with a "cash overhang / trapped capital" narrative. Q1 2026 operating earnings +18% YoY demonstrates no operational deterioration from the CEO transition — yet the stock is still –10% from 52-wk high. The market is punishing caution (cash +$24B despite OxyChem) rather than celebrating a clean first print. Behavioral mispricing: market wants visible large-scale deployment; Abel is applying Buffett's "don't be stupid at a premium" discipline. The two are incompatible in the short term — that gap *is* the opportunity.
-
-**A — Analytical**: 🟡 **MODERATE**. At ≈13.95× TTM EPS ($33.61), below the 5-yr P/E band of 17–22×. Adjusted for $130/share net cash ($397B cash net of ≈$120B debt), operating-business multiple is ≈16× — fair-to-attractive. GEICO –34% YoY in Q1 2026 is a new negative signal; if Q2 2026 confirms the trend, it compresses the analytical edge. Operating earnings +18% YoY overall is positive, but driven by reinsurance recovery and BHPG swing — less repeatable than GEICO/BNSF/BHE.
-
-**I — Informational**: 🟢 **STRONG**. Three independent informational signals in Q1 2026: (1) OxyChem acquisition ($9.7B) confirms Abel will act on industrial deals at $5–10B scale; (2) $235M buybacks at ≈$465–490 reaffirms intrinsic-value estimate above this zone; (3) Abel's meeting commentary (*"flexibility during uncertain times"*) signals $397B cash is not going anywhere fast — managing expectations downward is itself a form of capital discipline. Under-reported: the Q1 2026 10-Q PacifiCorp wildfire update shows $2.9B cumulative reserves with $577M still unpaid — liability narrowing but not closed.
-
-**T — Technical**: 🟡 **MODERATE**. Stock mid-range between 52-wk low ($455) and high ($521). Buyback support holds the floor at ≈$455–470. No short-squeeze or momentum catalyst. Q2 2026 earnings (≈August) is next event-driven volatility catalyst.
-
-**BAIT Verdict**: 🟢 **Triple Overlap (B+I-Strong, A-Moderate)** — Conviction **Medium**. Behavioral and informational edges intact; GEICO Q1 2026 miss slightly softens the analytical edge (lowered from Medium-High to Medium). Cash-pile trajectory ($397B record) sharpens the "trapped capital" behavioral inefficiency.
-
----
-
-## Section 13 — Bull / Bear / Base Cases
-
-*5-year terminal horizon (FY2030E) per Rule #24. Probabilities updated post-Q1 2026 print and first annual meeting.*
-
-**🐂 Bull Case** ([5-year target: $680] — Probability: 28%):
-
-- Abel deploys $120–200B of cash over 2026–2030 into 2–4 large acquisitions at attractive prices (OxyChem is a $9.7B down payment).
-- GEICO's tech + ad investment delivers 2027–2028 share recovery; GEICO operating earnings recover toward $8–9B by FY2029.
-- Buyback cadence accelerates to $3–5B/qtr once multiple re-rates above intrinsic value.
-- Insurance float grows to $200–210B by YE2029.
-- Operating earnings reach $60–65B by FY2030.
-- Multiple re-rates from 14× toward 18–20× TTM as Abel deploys capital visibly and successfully.
-- **Terminal math**: FY2030 operating EPS ≈$28–30 × 22–24× = $680.
-
-**🐻 Bear Case** ([5-year target: $390] — Probability: 22%):
-
-- Abel deploys minimally; cash grows to $450–500B by YE2028 with no major deal beyond OxyChem.
-- Fed cuts compress T-bill income $5–7B/yr; multiple compresses to 12–13× as "Treasury bond fund" narrative dominates.
-- GEICO –34% YoY in Q1 2026 is the beginning of a multi-year structural decline (Progressive telematics advantage widens).
-- Insurance underwriting cycle softens further; combined ratios rise.
-- Operating earnings stagnate at $40–44B/yr.
-- **Terminal math**: FY2030 operating EPS ≈$19–21 × 18–20× = $390.
-
-**📊 Base Case** ([5-year target: $545] — Probability: 50%):
-
-- Abel deploys ≈$80–120B over 5 years through OxyChem follow-on deals, steady buybacks ($500M–$1B/qtr), and incremental equity additions.
-- GEICO stabilizes by 2027; earnings normalize at $5–6B/yr.
-- Insurance float grows to $190–200B; underwriting profits normalize at $3–5B/yr.
-- T-bill investment income holds $12–14B/yr (Fed at 3.5–4.5%).
-- Operating earnings grow to $52–58B by FY2030.
-- Multiple holds 17–18× (5-yr historical average).
-- **Terminal math**: FY2030 operating EPS ≈$24–25 × 21–22× = $545.
-
-**Probability check**: 28% + 22% + 50% = 100% ✓
-
-**Asymmetry / R/R** (per Rule #24 — Bull midpoint $680 vs. Bear midpoint $390 vs. spot $469):
-
-- Bull upside: ($680 – $469) / $469 = **+45%**
-- Bear downside: ($390 – $469) / $469 = **–16.8%**
-- **R/R ratio: ≈2.7:1** (Bull/Bear)
-- Bear case requires: Abel fails to deploy for 5 years *and* GEICO structural decline *and* Fed cuts compress income *and* multiple compresses further — quadruple-conjunction is low probability.
-
----
-
-## Section 14 — Probability-Weighted Expected Value
-
-**Calculation** (5-year terminal horizon to FY2030E per Rule #24):
-
-| Scenario | Probability | Target Price | Weighted Value |
-|---|---|---|---|
-| Bull | 28% | $680 | $190.40 |
-| Base | 50% | $545 | $272.50 |
-| Bear | 22% | $390 | $85.80 |
-| **PW EV** | **100%** | — | **≈$549** |
-
-**PW EV vs. current price**:
-
-- Current: $468.85
-- PW EV (5-yr): **≈$549**
-- Implied price-only return (5-yr): **+17.1%** = ≈3.2%/yr (price appreciation)
-- **R/R ≈2.7:1** (anchored to Bull/Bear midpoints from Section 13).
-
-**Interpretation**: Price appreciation alone is modest (≈3.2%/yr) — this is not a high-octane compounder. Total return includes: (a) buyback uplift (modest at current $235M/qtr pace ≈ 0.2%/yr; if Abel accelerates to $1B/qtr = ≈1.5%/yr); (b) operating earnings growth compounding into intrinsic value (≈5–7%/yr on base case); (c) any multiple re-rating from 14× toward 17–18× historical mean. Combined, total IRR on base case ≈6–8%/yr — competitive with a quality compounder but not compelling vs. alternatives unless you price in option value on a $397B deployment event. The entry zone is the setup; the catalyst is Abel's first $50B+ deal.
-
----
-
-## Section 15 — Recommendation & Bottom Line
-
-**Thesis in one sentence**: Berkshire Hathaway is a $1T+ permanent-capital fortress printing +18% Q1 2026 operating earnings under Abel, but the cash pile ($397B record, growing despite OxyChem) and a tepid $235M Q1 buyback pace mean the "trapped capital" discount is not yet discharged — the thesis is intact but the timeline for re-rating is longer than the prior baseline assumed.
-
-🟢 **For a non-holder: Initiate** — at $469, the stock still sits in Abel's own buyback zone (≈$465–490), which is the clearest available "below intrinsic value" signal. Q1 2026 +18% operating earnings confirms operational continuity. Entry remains attractive below $490.
-
-🟡 **For a current holder: Hold** — GEICO –34% YoY is a new negative; cash-pile trajectory ($397B, growing) extends the multiple-compression overhang. No thesis-break, but the conviction for adding has softened from April baseline.
-
-**Attractive entry zone**: **$455 – $490** (52-wk low band; ≈13–14× TTM EPS; matches Abel's buyback zone; $397B cash sets floor on intrinsic value)
-
-**Trim zone**: **$560 – $640** (≈18–19× TTM EPS on normalized earnings; above 5-yr forward band; implies Abel-deployment premium priced in)
-
-**Exit / Avoid zone**: **$700+** (>22× without confirmed large-scale deployment)
-
-⚠️ **Thesis-break triggers** (updated post-Q1 2026):
-
-- ≈≈Cash grows above $400B without large deal≈≈ ✅ **TRIGGERED** (cash hit $397B Q1 2026, now at record). Upgraded: if cash exceeds $420B by Q3 2026 with no additional >$20B deployment, "trapped capital" narrative intensifies materially.
-- **GEICO Q2 2026 earnings decline >30% YoY again** → confirms structural erosion, not cyclical adjustment; the FY2025 "investing through earnings" thesis breaks.
-- Major Abel acquisition at price >2× book / >18× normalized earnings → capital-allocation discipline question.
-- Insurance underwriting profit goes negative in any quarter.
-
-📅 **Next review trigger**: **Q2 2026 earnings (≈early August 2026)** — GEICO Q2 trajectory, buyback pace (does $235M become $500M+?), OxyChem first full-quarter earnings contribution, and any M&A announcement.
-
----
-
-## Sources & Citations
-
-**Primary sources**:
-
-- [Berkshire Hathaway 2025 Annual Report (10-K, filed March 2, 2026)](https://www.berkshirehathaway.com/2025ar/2025ar.pdf)
-- [Q1 2026 Press Release (May 2, 2026)](https://www.berkshirehathaway.com/news/may0226.pdf)
-- [Q1 2026 10-Q](https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf)
-- [Q4 2025 Press Release (Feb 28, 2026)](https://www.berkshirehathaway.com/news/feb2826.pdf)
-- [Q3 2025 10-Q (filed Nov 2025)](https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf)
-- [OxyChem Acquisition Completion 8-K (Jan 2, 2026)](https://berkshirehathaway.com/news/jan0226.pdf)
-- [Berkshire Hathaway Reports & Filings page](https://www.berkshirehathaway.com/reports.html)
-
-**Shareholder letters (5-year baseline + Abel's first)**:
-
-- [Buffett FY2020 Letter (Feb 2021)](https://www.berkshirehathaway.com/letters/2020ltr.pdf) — *"American Tailwind"*; record $24.7B buybacks
-- [Buffett FY2021 Letter (Feb 2022)](https://www.berkshirehathaway.com/letters/2021ltr.pdf) — $27B record buybacks; *"every small bit helps"*
-- [Buffett FY2022 Letter (Feb 2023)](https://www.berkshirehathaway.com/letters/2022ltr.pdf) — *"Stupid if done at a premium"*
-- [Buffett FY2023 Letter (Feb 2024)](https://www.berkshirehathaway.com/letters/2023ltr.pdf) — Munger tribute; *"secret sauce" = time*; BNSF century quote
-- [Buffett FY2024 Letter (Feb 2025) — his last](https://www.berkshirehathaway.com/letters/2024ltr.pdf) — Abel succession; *"tailwinds are gone"*
-- [Abel FY2025 Letter (Feb 28, 2026) — his first](https://www.berkshirehathaway.com/letters/2025ltr.pdf) — *"intentional and deliberate"*; operational margin quantification
-- [Letters index page](https://www.berkshirehathaway.com/letters/letters.html)
-
-**Live market data**:
-
-- [Yahoo Finance — BRK-B](https://finance.yahoo.com/quote/BRK-B)
-- [Stock Analysis — BRK.B](https://stockanalysis.com/stocks/brk.b/)
-
-**Coverage and context**:
-
-- [Fortune — Greg Abel takes over (Feb 28, 2026)](https://fortune.com/2026/02/28/berkshire-hathaway-shareholder-letter-greg-abel-not-warren-buffett/)
-- [CNBC — Highlights from Abel's first letter (Mar 1, 2026)](https://www.cnbc.com/2026/03/01/all-the-highlights-from-berkshire-ceo-abels-first-shareholder-letter.html)
-- [CNBC — Q4 2025 earnings recap (Feb 28, 2026)](https://www.cnbc.com/2026/02/28/berkshire-hathaway-brka-q4-2025-earnings.html)
-- [TheStreet — Buyback resumption signal (Mar 2026)](https://www.thestreet.com/investing/greg-abel-sends-berkshire-investors-a-powerful-new-signal)
-- [Fortune — Q3 2025 cash hits $382B (Nov 2025)](https://fortune.com/2025/11/01/warren-buffett-berkshire-hathaway-q3-earnings-cash-pile-382-billion-brk-stock-buybacks/)
-- [Insurance Business Mag — 2025 op earnings + float (Feb 2026)](https://www.insurancebusinessmag.com/us/news/breaking-news/berkshire-hathaways-2025-operating-earnings-slip-as-float-climbs-to-176-billion-566943.aspx)
-- [Stansberry Research — Q4 2025 segment analysis](https://stansberryresearch.com/whitney-tilsons-daily/my-analysis-of-berkshire-hathaways-fourth-quarter-and-full-year-2025-earnings)
-- [Morningstar — Berkshire moat coverage](https://www.morningstar.com/stocks/berkshire-hathaway-earnings-strong-insurance-results-continue-lift-revenue-profitability)
-
-**Portfolio holdings (13F)**:
-
-- [Q3 2025 13F via 13F.info](https://13f.info/13f/000119312525282901-berkshire-hathaway-inc-q3-2025)
-- [Q4 2025 13F via Alert Invest](https://alert-invest.com/top-investors/warren-buffett-portfolio-13f/)
-
-**Analyst targets**:
-
-- [Stock Analysis — BRK.B forecast](https://stockanalysis.com/stocks/brk.b/forecast/)
-- [MarketBeat — BRK.B forecast](https://www.marketbeat.com/stocks/NYSE/BRK-B/forecast/)
-- [Yahoo Finance — BRK-B analysis](https://finance.yahoo.com/quote/BRK-B/analysis/)
+*Analysis, not personal investment advice. Every figure traces to a linked primary source or carries a tag ([Estimate], [Analyst consensus], [Management guidance], [Derived]). No position sizing by design. Built from [report/](report/) by kg-investment-analysis v7; edit the sources there, not this file.*

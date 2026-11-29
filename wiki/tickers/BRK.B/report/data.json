@@ -1,0 +1,1450 @@
+{
+ "meta": {
+  "ticker": "BRK.B",
+  "company": "Berkshire Hathaway Inc. (Class B)",
+  "title": "Berkshire Hathaway, Priced for a Safe Succession",
+  "dek": "Greg Abel has been CEO for eleven months, the stock is up 22% since May and the non-insurance businesses are growing 13%. But GEICO's profit has fallen 45% two quarters running. What does $581 assume about the insurance engine and the $357 billion of cash?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 580.79,
+  "price_note": "Nov 27, 2026 close",
+  "price_url": "https://finance.yahoo.com/quote/BRK-B/",
+  "range52": [
+   464.01,
+   596.92
+  ],
+  "type": "Insurance-and-operating holding company (float, controlled businesses, equity portfolio)",
+  "stage": "Mature compounder",
+  "cyclical": "Yes (insurance)",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#1d4f8c",
+   "dark": "#8fb8ec"
+  },
+  "html_name": "BRK.B-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../BRK.B.md"
+ },
+ "verdict": {
+  "sentence": "A fortress with a safe succession, but at about 22 times look-through earnings, with GEICO's profit down 45% two quarters running, the probability-weighted case pays [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "GEICO's combined ratio is not back under 93% by the first-quarter 2027 10-Q, or Berkshire keeps buying its own stock above about $575, which would mean the intrinsic-value discipline has slipped.",
+  "multiple_label": "Look-through P/E (FY26E)",
+  "multiple": "≈22×",
+  "bait": "Double (A+I)",
+  "moat": "Wide, stable",
+  "next": "Late Feb 2027 (Q4, 10-K)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "Greg Abel has done what the market asked. The non-insurance businesses earned $20.0 billion in nine months, up 13%, Berkshire bought back $14.4 billion of stock at about $500, and the stock is up 22% from May. The price now assumes more. To earn even 9% a year from [[price]] Berkshire needs look-through earnings of [[Priced-in.eps]] per share by FY2031, more than my Bull case, and the five named operating lines grew only 1.3% in nine months once the foreign-currency swing in \"Other\" is set aside. The Bear gets 25% because GEICO's underwriting profit fell 45% in both the second and third quarters, with loss ratio up 5 points and expenses up 24%, and because the buyback that supports the stock is price-dependent: at [[price]] it adds about 2% per share for every $100 billion spent, against 16% for a business bought at a 12% return. Break-even Bear odds are below zero, so the verb is not fragile. Good business, safe succession, fair price. The PW case returns [[pw_return]] and clears 13% only at [[entry]], close to book value.",
+ "tests": [
+  {
+   "claim": "That GEICO's margin stops falling.",
+   "test": "GEICO's combined ratio is at or below 93% in the fourth quarter of 2026 (10-K, late February 2027) and in the first quarter of 2027 (10-Q, early May 2027), with premiums written growing year over year (third quarter: 91.4% and −0.3%).",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That the buyback stays price-disciplined.",
+   "test": "The average Class B price of repurchases in the fourth quarter of 2026 is below $575 (about 1.6 times book) in the 10-K, and the first quarter of 2027 10-Q shows the same; the third-quarter average was about $503.",
+   "if_fail": "buybacks stop mattering: Base FY2031 look-through EPS cut to about $31.20 (shares fall 0.5% a year, not 1.8%; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]; the Outsider grade falls to Reinvestor.",
+   "shift": {
+    "case": "Base",
+    "eps": 31.2
+   }
+  },
+  {
+   "claim": "That PacifiCorp's wildfire liability stays inside its accrual.",
+   "test": "The Oregon Supreme Court, which heard argument on November 3, 2026, affirms the April 2026 reversal of the James Phase I verdict, and no quarter through the Q1 2027 10-Q adds more than $500 million to the $2.85 billion cumulative accrual.",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**; the 10-Q itself says further material losses are \"reasonably possible\" and cannot be estimated, so I would also cut the BHE margin in every case.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Eleven months of Abel: stock up 22%, GEICO profit down 45%",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Cash exceeds $420B by Q3 2026 with no further deal above $20B (prior page)",
+     "result": "pass",
+     "evidence": "cash and Treasury bills peaked at $397B in March and were $357B at September 30; the largest single deal was Alphabet at about $17B."
+    },
+    {
+     "test": "GEICO Q2 2026 earnings fall more than 30% again (prior page)",
+     "result": "fail",
+     "evidence": "GEICO pre-tax underwriting profit was $994M against $1,821M in Q2 (−45%) and $982M against $1,773M in Q3 (−45%); the ad-investment framing is wrong."
+    },
+    {
+     "test": "Insurance underwriting profit negative in any quarter (prior page)",
+     "result": "pass",
+     "evidence": "after-tax underwriting profit was $1.35B in Q3, the lowest of the year."
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million, after tax",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2025",
+    "9M 2026"
+   ],
+   "rows": [
+    [
+     "Insurance underwriting",
+     "5,428",
+     "9,020",
+     "7,258",
+     "5,697",
+     "4,800"
+    ],
+    [
+     "Insurance investment income",
+     "9,567",
+     "13,670",
+     "12,513",
+     "9,441",
+     "8,472"
+    ],
+    [
+     "BNSF",
+     "5,087",
+     "5,031",
+     "5,476",
+     "4,129",
+     "4,664"
+    ],
+    [
+     "Berkshire Hathaway Energy",
+     "2,331",
+     "3,730",
+     "3,979",
+     "3,288",
+     "3,617"
+    ],
+    [
+     "Manufacturing, service and retailing",
+     "13,362",
+     "13,072",
+     "13,647",
+     "10,277",
+     "11,711"
+    ],
+    [
+     "Other, including equity-method, parent interest and currency",
+     "1,575",
+     "2,914",
+     "1,613",
+     "1,454",
+     "3,770"
+    ],
+    {
+     "cells": [
+      "Operating earnings",
+      "37,350",
+      "47,437",
+      "44,486",
+      "34,286",
+      "37,034"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Year-over-year",
+      "+21%",
+      "+27%",
+      {
+       "v": "−6%",
+       "cls": "neg"
+      },
+      "—",
+      {
+       "v": "+8%",
+       "cls": "pos"
+      }
+     ],
+     "cls": "sub"
+    },
+    [
+     "Net earnings (includes investment gains)",
+     "96,223",
+     "88,995",
+     "66,968",
+     "47,769",
+     "57,885"
+    ],
+    {
+     "cells": [
+      "Operating earnings per Class B equivalent share",
+      "$17.27",
+      "$21.99",
+      "$20.62",
+      "$15.89",
+      "$17.22"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "After-tax operating earnings as Berkshire reports them. FY2023 \"Other\" combines non-controlled businesses ($1,750M) and other (−$175M). 9M 2026 \"Other\" includes $232M of currency gains on non-dollar debt against $1.3B of losses in 9M 2025. Per-share figures divide by year-end Class A equivalent shares ×1,500 (average for 9M) [Derived]. Source: [Q3 2026 release](https://www.berkshirehathaway.com/news/nov0726.pdf), [FY2025 release](https://www.berkshirehathaway.com/news/feb2826.pdf), [FY2023 release](https://www.berkshirehathaway.com/news/feb2424.pdf). Built with Claude."
+  },
+  "insurance": {
+   "columns": [
+    "Pre-tax unless noted, $ Million",
+    "9M 2025",
+    "9M 2026",
+    "Q3 2025",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "GEICO premiums earned",
+     "33,080",
+     "33,882",
+     "11,264",
+     "11,405"
+    ],
+    [
+     "GEICO loss and LAE ratio",
+     "70.8%",
+     {
+      "v": "75.7%",
+      "cls": "neg"
+     },
+     "71.5%",
+     {
+      "v": "76.6%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "GEICO expense ratio",
+     "11.8%",
+     {
+      "v": "14.3%",
+      "cls": "neg"
+     },
+     "12.8%",
+     {
+      "v": "14.8%",
+      "cls": "neg"
+     }
+    ],
+    {
+     "cells": [
+      "GEICO combined ratio",
+      "82.6%",
+      "90.0%",
+      "84.3%",
+      "91.4%"
+     ],
+     "cls": "tot"
+    },
+    [
+     "GEICO underwriting earnings",
+     "5,767",
+     {
+      "v": "3,392",
+      "cls": "neg"
+     },
+     "1,773",
+     {
+      "v": "982",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Berkshire Hathaway Primary Group underwriting",
+     "425",
+     "868",
+     "506",
+     "119"
+    ],
+    [
+     "Berkshire Hathaway Reinsurance Group underwriting",
+     "1,227",
+     "1,868",
+     "884",
+     "582"
+    ],
+    {
+     "cells": [
+      "Total pre-tax underwriting earnings",
+      "7,419",
+      "6,128",
+      "3,163",
+      "1,683"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Insurance investment income (after tax)",
+     "9,441",
+     "8,472",
+     "3,181",
+     "2,734"
+    ]
+   ],
+   "note": "Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf) (segment tables and MD&A). Built with Claude."
+  },
+  "geico_unit": {
+   "columns": [
+    "Per $100 of GEICO earned premium",
+    "9M 2025 (actual)",
+    "9M 2026 (actual)",
+    "Q3 2026 (actual)",
+    "If loss ratio 80%"
+   ],
+   "rows": [
+    [
+     "Losses and loss adjustment",
+     "$70.8",
+     "$75.7",
+     "$76.6",
+     "$80.0"
+    ],
+    {
+     "cells": [
+      "of which prior-year reserve release",
+      "($1.5)",
+      "($1.9)",
+      "n/d",
+      "$0.0"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Underwriting expenses",
+     "$11.8",
+     "$14.3",
+     "$14.8",
+     "$15.0"
+    ],
+    {
+     "cells": [
+      "Combined ratio",
+      "82.6%",
+      "90.0%",
+      "91.4%",
+      "95.0%"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Pre-tax underwriting profit",
+      "$17.4",
+      "$10.0",
+      {
+       "v": "$8.6",
+       "cls": "neg"
+      },
+      {
+       "v": "$5.0",
+       "cls": "neg"
+      }
+     ],
+     "cls": "tot"
+    },
+    [
+     "On a constant $45.2B of premium, pre-tax ($B)",
+     "7.9",
+     "4.5",
+     "3.9",
+     "2.3"
+    ],
+    [
+     "After tax per Class B share (21% tax, 2.12B shares)",
+     "$2.93",
+     "$1.68",
+     "$1.45",
+     "$0.84"
+    ]
+   ],
+   "note": "Ratios from the Q3 2026 10-Q; premium base is 9M 2026 premiums earned annualized ($33.9B ÷ 0.75). Tax rate, share count and the 80% scenario are author's estimates [Estimate]; reserve releases are the 10-Q's $628M (2026) and $495M (2025) over nine-month premiums. Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "FY2026E after-tax, $B",
+    "Share of operating earnings",
+    "~Threat",
+    "~Exposure to the insurance debate"
+   ],
+   "rows": [
+    [
+     "1. Insurance underwriting",
+     "6.0",
+     "12%",
+     "Soft market, claims frequency and severity, price cuts",
+     "Direct"
+    ],
+    [
+     "2. Insurance investment income",
+     "11.1",
+     "23%",
+     "Lower short rates; float flat; cash spent on deals",
+     "Indirect: rates and float"
+    ],
+    [
+     "3. Manufacturing, service and retailing",
+     "15.6",
+     "33%",
+     "Consumer and housing demand, tariffs",
+     "Low"
+    ],
+    [
+     "4. BNSF and BHE",
+     "10.5",
+     "22%",
+     "Freight volume; PacifiCorp wildfire liability",
+     "None to the cycle"
+    ],
+    [
+     "5. Other (parent interest, equity-method, costs)",
+     "4.7",
+     "10%",
+     "Treasury bill yields, Occidental, Kraft Heinz",
+     "Indirect: rates"
+    ]
+   ],
+   "note": "Nine months of actuals plus the author's fourth-quarter estimate [Estimate]; operating earnings of about $48.0B. Source: [Q3 2026 release](https://www.berkshirehathaway.com/news/nov0726.pdf). Built with Claude."
+  },
+  "deployment": {
+   "columns": [
+    "$ Billion",
+    "9M 2025",
+    "9M 2026"
+   ],
+   "rows": [
+    [
+     "Operating cash flow",
+     "34.8",
+     "33.9"
+    ],
+    [
+     "Capital expenditures (incl. equipment held for lease)",
+     "(14.7)",
+     "(16.1)"
+    ],
+    [
+     "Acquisitions, net of cash acquired",
+     "(0.9)",
+     {
+      "v": "(16.2)",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Equity securities purchased",
+     "(13.4)",
+     "(41.8)"
+    ],
+    [
+     "Equity securities sold",
+     "24.0",
+     "30.6"
+    ],
+    {
+     "cells": [
+      "Net equity purchases",
+      "+10.6 net sold",
+      "(11.2) net bought"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Treasury stock acquired (cash paid)",
+     "—",
+     "(13.8)"
+    ]
+   ],
+   "note": "Cash flow statement, first nine months. Acquisitions are OxyChem (about $9.4B) and Taylor Morrison (about $6.8B). The Q3 10-Q states $14.4B of treasury stock acquired including September purchases settled in October. Cash, equivalents and Treasury bills net of unsettled purchases: $373B at December 31, 2025, $397B at March 31, $365.5B at June 30 (ii.co.uk) and $356.9B at September 30 (Reuters; $352.3B for insurance and other alone). Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude."
+  },
+  "cash_math": {
+   "columns": [
+    "Use of $100B of cash",
+    "Look-through EPS after",
+    "vs. today",
+    "~How computed"
+   ],
+   "rows": [
+    [
+     "Leave in Treasury bills (about 4.2% pre-tax, 3.3% after tax)",
+     "$25.79",
+     "—",
+     "Base year FY2026E"
+    ],
+    [
+     "Buy back stock at $503 (the Q3 average)",
+     "$26.75",
+     {
+      "v": "+3.7%",
+      "cls": "pos"
+     },
+     "Retires 9.4% of shares; loses $3.3B of bill income"
+    ],
+    [
+     "Buy back stock at $580.79",
+     "$26.39",
+     "+2.3%",
+     "Retires 8.1% of shares; loses $3.3B of bill income"
+    ],
+    [
+     "Buy a business earning 8% after tax",
+     "$28.02",
+     "+8.6%",
+     "Adds $8.0B, loses $3.3B"
+    ],
+    [
+     "Buy a business earning 12% after tax",
+     "$29.91",
+     {
+      "v": "+16.0%",
+      "cls": "pos"
+     },
+     "Adds $12.0B, loses $3.3B"
+    ]
+   ],
+   "note": "Author's arithmetic on the model's FY2026E look-through earnings of $54.7B and 2.12B shares [Derived]; Treasury bill yield from [FRED DTB3](https://fred.stlouisfed.org/series/DTB3) (4.16% on Nov 25, 2026). Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Date",
+    "Deal",
+    "~Price and terms",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Jan 2, 2026",
+     "OxyChem (from Occidental)",
+     "About $9.4B cash; Occidental keeps legacy environmental liabilities",
+     "Chlor-alkali and PVC chemicals; $1.3B of Q3 revenue and $3.9B in nine months; cyclical, no return read yet",
+     "Too early"
+    ],
+    [
+     "Jul 24, 2026",
+     "Taylor Morrison",
+     "$72.50 a share, $6.8B equity (about $8.5B enterprise value), 24% premium",
+     "Homebuilder to be combined with Clayton Homes; management stays",
+     "Too early"
+    ],
+    [
+     "Q2 2026",
+     "Alphabet",
+     "About $17B added in the quarter, about $10B of it in the company's stock offering at a 6.5% discount",
+     "About 106M shares worth about $37B; one of the five largest holdings; trades below some purchase prices",
+     "Too early"
+    ],
+    [
+     "2025",
+     "Bell Laboratories",
+     "Not disclosed",
+     "Family-owned rodent-control maker; \"We only wish it had been ten times bigger\"",
+     "Unclear"
+    ],
+    [
+     "2019–2025",
+     "Occidental preferred and warrants",
+     "$10B of 8% preferred; $8.5B liquidation value outstanding",
+     "Pays 8% a year, redeemable from 2029; OxyChem later bought from the same company",
+     "Good"
+    ],
+    [
+     "2013–2015",
+     "Kraft Heinz",
+     "—",
+     "$8.3B of 2025 impairments across Kraft Heinz and Occidental; Abel: \"disappointing … well short of adequate\"",
+     "Poor"
+    ]
+   ],
+   "note": "Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf), [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf), [Fortune on Taylor Morrison](https://fortune.com/2026/05/31/berkshire-hathaway-acquisition-taylor-morrison-homebuilder-greg-abel/), [CNBC on Alphabet](https://www.cnbc.com/2026/09/02/berkshire-ceo-abel-says-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html), [Morningstar on the Q2 13F](https://www.morningstar.com/stocks/berkshire-hathaway-13f-purchases-outweighed-sales-alphabet-most-traded-q2). Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "Operating earnings",
+    "Operating cash flow",
+    "Capex",
+    "Free cash flow",
+    "Buybacks",
+    "Buybacks, % of FCF",
+    "Acquisitions",
+    "Class A equiv. shares (M, year-end)",
+    "Net share change"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "276.2",
+     "27.5",
+     "39.4",
+     "13.3",
+     "26.2",
+     "27.1",
+     "103%",
+     "0.5",
+     "1.477",
+     "—"
+    ],
+    [
+     "FY2022",
+     "302.0",
+     "30.9",
+     "37.4",
+     "15.5",
+     "21.9",
+     "7.9",
+     "36%",
+     "10.6",
+     "1.460",
+     "−1.2%"
+    ],
+    [
+     "FY2023",
+     "364.5",
+     "37.4",
+     "49.2",
+     "19.4",
+     "29.8",
+     "9.2",
+     "31%",
+     "8.6",
+     "1.441",
+     "−1.3%"
+    ],
+    [
+     "FY2024",
+     "371.4",
+     "47.4",
+     "30.6",
+     "19.0",
+     "11.6",
+     "2.9",
+     "25%",
+     "0.4",
+     "1.438",
+     "−0.2%"
+    ],
+    [
+     "FY2025",
+     "371.4",
+     "44.5",
+     "46.0",
+     "20.9",
+     "25.0",
+     "0.0",
+     "0%",
+     "1.1",
+     "1.438",
+     "0.0%"
+    ],
+    [
+     "9M 2026",
+     "301.1",
+     "37.0",
+     "33.9",
+     "16.1",
+     "17.8",
+     "14.4",
+     "81%",
+     "16.2",
+     "1.419",
+     "−1.3%"
+    ],
+    {
+     "cells": [
+      "Cumulative, 2021 to 9M 2026",
+      "1,986.6",
+      "224.7",
+      "236.5",
+      "104.2",
+      "132.3",
+      "61.5",
+      "46%",
+      "37.4",
+      "−4.0% since YE2021",
+      "—"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Free cash flow is operating cash flow less purchases of property, plant and equipment [Derived]. Revenue, cash flow, capex and acquisitions from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json) and the [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf); buybacks and share counts from the year-end releases ([FY2021](https://www.berkshirehathaway.com/news/feb2622.pdf), [FY2022](https://www.berkshirehathaway.com/news/feb2523.pdf), [FY2023](https://www.berkshirehathaway.com/news/feb2424.pdf), [FY2024](https://www.berkshirehathaway.com/news/feb2225.pdf), [FY2025](https://www.berkshirehathaway.com/news/feb2826.pdf)). Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~What it pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "Abel, salary",
+     "$25M in 2026",
+     "Running the company; no bonus, stock or option plan reported",
+     "Abel put his after-tax pay, about $15.3M, into Class A shares in March 2026"
+    ],
+    [
+     "Ajit Jain, vice chairman",
+     "$22M (2025)",
+     "Insurance operations",
+     "Continues to run insurance"
+    ],
+    [
+     "Buffett",
+     "$389,488 (2025)",
+     "Chairman; $100,000 salary plus security",
+     "Chairman emeritus since Sep 18, 2026"
+    ],
+    [
+     "Return on invested capital",
+     "0%",
+     "Nothing in the plan pays for it",
+     "—"
+    ],
+    [
+     "Per-share value or share count",
+     "0%",
+     "Nothing in the plan pays for it",
+     "Buyback only below Abel's estimate of intrinsic value"
+    ]
+   ],
+   "note": "Reuters-syndicated coverage of the 2026 proxy ([Investing.com](https://investing.com/news/stock-market-news/berkshire-raises-pay-for-buffetts-successor-greg-abel-to-20-million-3340678)); the DEF 14A itself was not read (gap logged in raw/BRK.B/SOURCES.md). Abel purchase: [CNBC transcript](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-squawk). Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "\"Berkshire will never prefer ownership of cash-equivalent assets over the ownership of good businesses\"",
+     "Buffett, [FY2024 letter](https://www.berkshirehathaway.com/letters/2024ltr.pdf), Feb 2025",
+     "Partly kept. Cash and Treasury bills of $357B still exceed $335.5B of listed stocks, but Abel deployed about $42B in nine months. Mixed"
+    ],
+    [
+     "Repurchases only \"at value-accretive prices\"",
+     "Buffett, [FY2022 letter](https://www.berkshirehathaway.com/letters/2022ltr.pdf), Feb 2023",
+     "$9.2B in 2023, $2.9B in 2024, nothing in 2025 (average stock price $494), $14.4B in 2026 at about $500. Kept so far"
+    ],
+    [
+     "\"It won't be long before Greg Abel replaces me as CEO\"",
+     "Buffett, FY2024 letter, Feb 2025",
+     "Abel became CEO on Jan 1, 2026; Howard Buffett became chairman on Sep 18, 2026. Kept"
+    ]
+   ],
+   "note": "Source: Berkshire shareholder letters; prices from [Yahoo Finance](https://finance.yahoo.com/quote/BRK-B/history/). Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Earnings**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Operating earnings",
+     "27.5",
+     "30.9",
+     "37.4",
+     "47.4",
+     "44.5",
+     "37.0"
+    ],
+    {
+     "cells": [
+      "Year-over-year",
+      "—",
+      "+12%",
+      "+21%",
+      "+27%",
+      {
+       "v": "−6%",
+       "cls": "neg"
+      },
+      "+8%"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Net earnings",
+     "89.9",
+     "−22.8",
+     "96.2",
+     "89.0",
+     "67.0",
+     "57.9"
+    ],
+    [
+     "Operating EPS (Class B equivalent, $)",
+     "12.39",
+     "14.09",
+     "17.27",
+     "21.99",
+     "20.62",
+     "17.22"
+    ],
+    {
+     "cells": [
+      "**Return and reinvestment**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Shareholders' equity",
+     "506.2",
+     "473.4",
+     "561.3",
+     "649.4",
+     "717.4",
+     "761.4"
+    ],
+    [
+     "Operating earnings ÷ year-end equity",
+     "5.4%",
+     "6.5%",
+     "6.7%",
+     "7.3%",
+     "6.2%",
+     "6.5%"
+    ],
+    [
+     "3-year ROIIC (Δ operating earnings ÷ Δ equity)",
+     "—",
+     "—",
+     "—",
+     "14.0%",
+     {
+      "v": "5.6%",
+      "cls": "neg"
+     },
+     "—"
+    ],
+    [
+     "Reinvestment rate (capex + acquisitions − D&A) ÷ operating earnings",
+     "11%",
+     "49%",
+     "42%",
+     "14%",
+     "19%",
+     "59%"
+    ],
+    {
+     "cells": [
+      "**Insurance**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Float",
+     "147",
+     "164",
+     "169",
+     "171",
+     "176",
+     "178.5"
+    ],
+    [
+     "Underwriting profit, after tax",
+     "0.7",
+     "−0.1",
+     "5.4",
+     "9.0",
+     "7.3",
+     "4.8"
+    ],
+    [
+     "Insurance investment income, after tax",
+     "4.8",
+     "6.5",
+     "9.6",
+     "13.7",
+     "12.5",
+     "8.5"
+    ],
+    {
+     "cells": [
+      "**Quality and survivability**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "SBC, % of revenue",
+     "none",
+     "none",
+     "none",
+     "none",
+     "none",
+     "none"
+    ],
+    [
+     "FCF conversion (FCF ÷ operating earnings)",
+     "95%",
+     "71%",
+     "80%",
+     "24%",
+     "56%",
+     "48%"
+    ],
+    [
+     "Operating earnings ÷ interest expense",
+     "6.6×",
+     "7.1×",
+     "7.5×",
+     "9.1×",
+     "8.8×",
+     "—"
+    ],
+    [
+     "Net cash after all borrowings",
+     "—",
+     "—",
+     "—",
+     "—",
+     "244",
+     "226"
+    ],
+    {
+     "cells": [
+      "**Dilution**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Class A equivalent shares, year-end (millions)",
+     "1.477",
+     "1.460",
+     "1.441",
+     "1.438",
+     "1.438",
+     "1.419"
+    ],
+    [
+     "Net share change",
+     "—",
+     "−1.2%",
+     "−1.3%",
+     "−0.2%",
+     "0.0%",
+     "−1.3%"
+    ]
+   ],
+   "note": "Operating earnings, float and underwriting from the year-end releases and the Q3 2026 release; revenue, cash flow, equity, interest expense and D&A from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json). Berkshire is a holding company with no disclosed invested capital by segment, so ROIC is not computed. The proxies are operating earnings ÷ equity, and 3-year ROIIC as the change in operating earnings over the change in year-end equity, most of which is Treasury bills and marked-up stocks earning little operating income [Derived]. FY2021 to FY2022 operating earnings use the original releases; FY2022 was later restated to $30.9B. Net cash is cash and Treasury bills (net of unsettled purchases) less all borrowings including BNSF and BHE ($129.1B at YE2025, $130.8B at Sep 30, 2026). Nearest maturity wall: Berkshire parent debt is about $20.4B, with $3.7B repaid in 2026, against $357B of liquidity and a self-imposed $30B floor. Cycle position: insurance pricing is past its peak (softening property, reinsurance and auto), rail volumes are recovering. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management's stated intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "BNSF, BHE and manufacturing earnings +13% in nine months",
+     "5+ years",
+     "BNSF earnings +19% in Q3 on volume",
+     "\"relentlessly pursue operational excellence\"",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "GEICO policies growing, premiums flat",
+     "2–3 years",
+     "Premiums written +0.8% in nine months, average premium down",
+     "Restore retention",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "Negative at GEICO; softening in primary and reinsurance",
+     "—",
+     "Primary premiums written −7.9% in Q3",
+     "Write less business when prices fall",
+     "Narrowing"
+    ],
+    [
+     "Attach and new products",
+     "Taylor Morrison with Clayton; Bell Laboratories",
+     "3–5 years",
+     "\"Unify our site-built homebuilding operations\"",
+     "Combined homebuilding platform",
+     "Option"
+    ],
+    [
+     "New geographies",
+     "Japanese trading houses (equity stakes)",
+     "Decades",
+     "Held \"for decades\" (Abel, Sep 3)",
+     "Increase \"at an appropriate time\"",
+     "Proven"
+    ],
+    [
+     "M&A",
+     "$16.2B in nine months",
+     "Cash of $357B",
+     "OxyChem, Taylor Morrison",
+     "\"Intentional and deliberate\"",
+     "Scaling"
+    ],
+    [
+     "Margin",
+     "BNSF margin 34.5% in 2025; $230M per point",
+     "3+ years",
+     "Operating margin up from 32.0%",
+     "\"We will be disappointed if we do not deliver a substantial improvement\"",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "−4.0% since YE2021, −1.3% in 2026",
+     "Price-dependent",
+     "$14.4B bought in nine months",
+     "Buy below intrinsic value",
+     "Scaling"
+    ]
+   ],
+   "note": "Source: [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf), [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf), [Abel on CNBC, Sep 2-3 2026](https://www.cnbc.com/2026/09/02/berkshire-ceo-abel-says-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "Cornered resource: permanent capital and float, with scale and process",
+     "$178.5B of float at a negative cost; a $30B liquidity floor; \"big investment opportunities can be confidentially shared with us\" (2025 letter)"
+    ],
+    [
+     "Trend",
+     "Stable",
+     "P&C combined ratio 87.1% in 2025 against a 93.0% ten-year average, but GEICO's margin fell 7 points in a year"
+    ],
+    [
+     "Who captures the margin",
+     "Berkshire keeps the float spread; in auto, customers are capturing it back",
+     "GEICO average premium per policy is falling while claims severity rises"
+    ],
+    [
+     "Customer block",
+     "GEICO retention lost after the 2023–2025 rate increases",
+     "\"Restoring retention while maintaining underwriting discipline will take time\" (Abel)"
+    ]
+   ],
+   "note": "Source: [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf), [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "Progressive and Allstate",
+     "Faster-growing, more profitable auto insurers; CFRA called GEICO's results weak against both",
+     "Price and telematics competition for the customers GEICO lost"
+    ],
+    [
+     "Markel",
+     "Mini-Berkshire; 5.8% total return since May 2, 2025 against Berkshire's 7.6%",
+     "None; a valuation comparison only"
+    ],
+    [
+     "Union Pacific and Norfolk Southern",
+     "Proposed merger",
+     "BNSF's competitive position; Berkshire says it is not interested in buying a rival"
+    ],
+    [
+     "Reinsurers and alternative capital",
+     "Added capital has pushed property reinsurance prices down",
+     "Lower premiums and margins in BHRG"
+    ]
+   ],
+   "note": "Source: [Business Insurance on Q3](https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/), [2025 letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf). Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Notes and what to watch"
+   ],
+   "rows": [
+    [
+     "GEICO and the insurance cycle",
+     "High",
+     "High",
+     "Partly",
+     "GEICO underwriting profit −45% in Q2 and Q3, loss ratio +5 points, reserve releases of $628M. Watch the Q4 combined ratio (test 1)."
+    ],
+    [
+     "PacifiCorp wildfire liability",
+     "High",
+     "Low–medium",
+     "Partly",
+     "$2.85B accrued and $566M unpaid at Sep 30; \"reasonably possible\" further material losses; Oregon Court of Appeals reversed the Phase I verdict in April, Supreme Court argued Nov 3; 1,889 mass-complaint plaintiffs allege up to $30M each (test 3)."
+    ],
+    [
+     "Short rates fall",
+     "Medium",
+     "Medium",
+     "Mostly",
+     "Insurance investment income −14% in Q3; the three-month bill is 4.2%, so each 100 basis points is roughly $3B of after-tax income on $350B."
+    ],
+    [
+     "Overpaying for a large acquisition or for its own stock",
+     "Medium",
+     "Low–medium",
+     "Not priced",
+     "Buying back above about $575, or a $30B-plus deal above 18 times earnings. Watch the 10-K repurchase table (test 2)."
+    ],
+    [
+     "Concentration in five stocks (65%) including Alphabet",
+     "Medium",
+     "Medium",
+     "Partly",
+     "About $37B in Alphabet, built partly in a company offering; an AI reversal would hit book value, not operating earnings."
+    ],
+    [
+     "Cash drag",
+     "Medium",
+     "Medium",
+     "Partly",
+     "$357B earns about 3.3% after tax; each year it is not deployed costs look-through growth."
+    ]
+   ],
+   "note": "Item 1A year-over-year diff not performed because the FY2025 10-K could not be fetched; risks drawn from the Q3 2026 10-Q and the 2025 letter (gap logged in raw/BRK.B/SOURCES.md). Source: [Q3 2026 10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "2027, after the Nov 3 argument",
+     "Oregon Supreme Court decision in the James case",
+     "Test 3; reinstating the verdict would reopen the PacifiCorp exposure"
+    ],
+    [
+     "Mid-Feb 2027",
+     "Q4 2026 13F",
+     "Portfolio moves; Alphabet and Lennar positions"
+    ],
+    [
+     "Late Feb 2027",
+     "FY2026 results, 10-K, Abel's second letter",
+     "Q4 GEICO combined ratio (test 1), Q4 buyback price (test 2), cash, 2027 outlook"
+    ],
+    [
+     "Early May 2027",
+     "Annual meeting and Q1 2027 10-Q",
+     "Second leg of tests 1 and 2"
+    ],
+    [
+     "Any time",
+     "An acquisition above $20B",
+     "The one event that changes the per-share arithmetic; valued as an option"
+    ]
+   ],
+   "note": "Dates after February 2027 follow Berkshire's usual calendar and are not confirmed [Estimate]. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "Four analysts (S&P Global via StockAnalysis), consensus Hold, average target $564.67, range $510–$628, 2.8% below the price. Argus downgraded to Hold on Nov 20; UBS has a Buy and a $628 target (Oct 22). [Analyst consensus]"
+    ],
+    [
+     "Short interest",
+     "12.37M shares, 0.58% of shares outstanding, up 0.2% from the prior month; no as-of date given."
+    ],
+    [
+     "Insiders",
+     "Abel bought Class A with his after-tax pay (about $15.3M) in March. No sales found; Form 4 XML not read."
+    ],
+    [
+     "13F positioning",
+     "Q2: bought $23.5B and sold $3.7B, a net buyer, with Alphabet the largest add. Q3: bought $2.37B and sold $2.79B, net seller of $426M, doubling Lennar and trimming Bank of America."
+    ],
+    [
+     "Stock against the market",
+     "Record closes in October and a new high of $596.92 on Nov 13; ahead of the S&P by more than 18 points since the end of September."
+    ]
+   ],
+   "note": "Source: [StockAnalysis forecast](https://stockanalysis.com/stocks/brk.b/forecast/), [StockAnalysis statistics](https://stockanalysis.com/stocks/brk.b/statistics/), [Morningstar Q2 13F](https://www.morningstar.com/stocks/berkshire-hathaway-13f-purchases-outweighed-sales-alphabet-most-traded-q2), [Business Insurance](https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/), Q3 13F coverage via Kiplinger and CoinCodex (secondary). Built with Claude."
+  }
+ },
+ "charts": {
+  "since_buffett": {
+   "type": "line",
+   "file": "series/since_buffett.json",
+   "baseline": 100,
+   "yTicks": [
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140
+   ],
+   "tableEvery": 8,
+   "aria": "Total return index from May 2, 2025 = 100 for Berkshire Class B, the S&P 500 and Markel",
+   "note": "Total return including dividends, weekly, May 2, 2025 (the close before Buffett's succession announcement) = 100, through November 27, 2026. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "profit_mix": {
+   "type": "bar100",
+   "keys": [
+    "Insurance",
+    "BNSF and BHE",
+    "Manufacturing, service, retail",
+    "Other"
+   ],
+   "unit": "$M",
+   "valueLabel": "Operating earnings",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2023",
+     "values": [
+      14995,
+      7418,
+      13362,
+      1575
+     ]
+    },
+    {
+     "label": "FY2024",
+     "values": [
+      22690,
+      8761,
+      13072,
+      2914
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      19771,
+      9455,
+      13647,
+      1613
+     ]
+    },
+    {
+     "label": "9M 2026",
+     "values": [
+      13272,
+      8281,
+      11711,
+      3770
+     ]
+    }
+   ],
+   "aria": "Share of after-tax operating earnings by group of lines, FY2023 to 9M 2026",
+   "note": "Share of after-tax operating earnings, with insurance underwriting and investment income combined and BNSF and BHE combined. Source: Berkshire year-end and Q3 2026 releases. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case, after-tax dollars. Segment revenue is reported revenue; the investment income row uses its own earnings as revenue and the equity portfolio row uses fair value, so totals mix the two; read the profit lines. Margins are after tax and tax is set to zero; \"Operating profit\" is after-tax earnings. Net income adds $4.7B a year of \"Other\" (parent interest, equity-method earnings, corporate costs), held flat; it is shown in the base year but not as a row. Highlighted cells are inputs; margins move linearly to the FY2031 input. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return is the price change to the FY2031 value; Berkshire pays no dividend. Probabilities apply to Bull, Base and Bear; the cash-deployment option is valued separately as probability × value. The Priced-in and Hurdle rows are solved along the Base→Bull path at a 21× exit. Source: author's model. Built with Claude."
+ },
+ "return_math": {
+  "epv": "About $287 a share (look-through earnings of $25.79 ÷ 9%), 49% of the price; book value is $357.7. The Bear value of [[Bear.value]] sits above EPV because it keeps about 17 times a flat earnings stream.",
+  "base_rate": "The Bull needs revenue growth of about 6.4% a year nominal, roughly 4% real. Among companies with more than $50 billion of sales, 27% achieved 5% real growth over five years ([Base Rate Book](https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf)), so the growth is plausible. 3P tiers: Bull Plausible, Base Probable, Bear Probable. The constraint on the Bull is the 24× multiple, not sales.",
+  "year_ten": "Berkshire is still growing at year ten: float grows about 2% a year and the controlled businesses mid-single digits. In the Bull the 24× multiple adds about 1.5 points a year to the return; in the Base the 21× exit costs 1.5 points against today's 22.5×, and each turn of multiple is about $33 a share.",
+  "rr_note": "; the Bear is a re-rating to 17× on flat earnings and does not need a crash in the businesses.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 earnings release (Nov 7, 2026)",
+   "url": "https://www.berkshirehathaway.com/news/nov0726.pdf"
+  },
+  {
+   "label": "Q3 2026 10-Q",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf"
+  },
+  {
+   "label": "Q2 2026 10-Q",
+   "url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf"
+  },
+  {
+   "label": "Q1 2026 10-Q",
+   "url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf"
+  },
+  {
+   "label": "Q2 2026 release (wire copy)",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-8-8-berkshire-hathaway-inc-news-release"
+  },
+  {
+   "label": "FY2025 release",
+   "url": "https://www.berkshirehathaway.com/news/feb2826.pdf"
+  },
+  {
+   "label": "FY2024 release",
+   "url": "https://www.berkshirehathaway.com/news/feb2225.pdf"
+  },
+  {
+   "label": "FY2023 release",
+   "url": "https://www.berkshirehathaway.com/news/feb2424.pdf"
+  },
+  {
+   "label": "FY2022 release",
+   "url": "https://www.berkshirehathaway.com/news/feb2523.pdf"
+  },
+  {
+   "label": "FY2021 release",
+   "url": "https://www.berkshirehathaway.com/news/feb2622.pdf"
+  },
+  {
+   "label": "Abel 2025 shareholder letter",
+   "url": "https://www.berkshirehathaway.com/letters/2025ltr.pdf"
+  },
+  {
+   "label": "Buffett FY2024 letter",
+   "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf"
+  },
+  {
+   "label": "Buffett FY2023 letter",
+   "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+  },
+  {
+   "label": "Buffett FY2022 letter",
+   "url": "https://www.berkshirehathaway.com/letters/2022ltr.pdf"
+  },
+  {
+   "label": "CNBC: Abel on Squawk Box, Mar 5",
+   "url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-squawk"
+  },
+  {
+   "label": "CNBC: Abel on Alphabet, Sep 2",
+   "url": "https://www.cnbc.com/2026/09/02/berkshire-ceo-abel-says-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html"
+  },
+  {
+   "label": "Fortune: Taylor Morrison",
+   "url": "https://fortune.com/2026/05/31/berkshire-hathaway-acquisition-taylor-morrison-homebuilder-greg-abel/"
+  },
+  {
+   "label": "Business Insurance: Q3 coverage",
+   "url": "https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/"
+  },
+  {
+   "label": "Morningstar: Q2 13F",
+   "url": "https://www.morningstar.com/stocks/berkshire-hathaway-13f-purchases-outweighed-sales-alphabet-most-traded-q2"
+  },
+  {
+   "label": "Morningstar: Buffett succession announcement",
+   "url": "https://www.morningstar.com/stocks/warren-buffett-plans-step-down-ceo-berkshire-hathaway-end-2025"
+  },
+  {
+   "label": "NPR: Howard Buffett named chairman",
+   "url": "https://www.npr.org/2026/09/18/nx-s1-5973852/warren-buffett-steps-down"
+  },
+  {
+   "label": "StockAnalysis: forecast",
+   "url": "https://stockanalysis.com/stocks/brk.b/forecast/"
+  },
+  {
+   "label": "StockAnalysis: statistics",
+   "url": "https://stockanalysis.com/stocks/brk.b/statistics/"
+  },
+  {
+   "label": "SEC XBRL company facts (BRK)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json"
+  },
+  {
+   "label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRK-B/"
+  },
+  {
+   "label": "FRED 10-year and 3-month Treasury yields",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  }
+ ],
+ "vars": {}
+}

@@ -1,0 +1,192 @@
+{
+ "spot": 580.79,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "risk_free": 0.0492,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Look-through operating EPS",
+ "segment_names": {
+  "UW": "Insurance underwriting",
+  "INV": "Insurance investment income",
+  "BNSF": "BNSF Railway",
+  "BHE": "Berkshire Hathaway Energy",
+  "MSR": "Manufacturing, service and retailing",
+  "EQ": "Equity portfolio, retained look-through earnings"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 2.12,
+  "corp_pct": 0.0,
+  "other": 4.7,
+  "tax": 0.0,
+  "segments": {
+   "UW": {
+    "rev": 89.5,
+    "margin": 0.067
+   },
+   "INV": {
+    "rev": 11.1,
+    "margin": 1.0
+   },
+   "BNSF": {
+    "rev": 26.2,
+    "margin": 0.235
+   },
+   "BHE": {
+    "rev": 24.5,
+    "margin": 0.178
+   },
+   "MSR": {
+    "rev": 237.0,
+    "margin": 0.066
+   },
+   "EQ": {
+    "rev": 335.5,
+    "margin": 0.02
+   }
+  },
+  "sbc_pct": 0.0,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 24,
+   "basis": "eps",
+   "buyback": 0.02,
+   "dilution": 0.0,
+   "segments": {
+    "UW": {
+     "g": 0.04,
+     "m": 0.07
+    },
+    "INV": {
+     "g": 0.0,
+     "m": 1.0
+    },
+    "BNSF": {
+     "g": 0.05,
+     "m": 0.27
+    },
+    "BHE": {
+     "g": 0.06,
+     "m": 0.195
+    },
+    "MSR": {
+     "g": 0.075,
+     "m": 0.075
+    },
+    "EQ": {
+     "g": 0.09,
+     "m": 0.021
+    }
+   },
+   "tier": "Plausible",
+   "story": "Abel keeps buying back stock near $500 and puts another $60B or so into whole businesses at 12% or better after tax, so manufacturing, service and retailing grows 7.5% a year and earns 7.5% after tax. GEICO's price cuts win back policies and underwriting holds a 7% after-tax margin. BNSF reaches a 27% after-tax margin and the equity portfolio compounds at 9%. The market keeps a 24x look-through multiple, close to today."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 21,
+   "basis": "eps",
+   "buyback": 0.018,
+   "dilution": 0.0,
+   "segments": {
+    "UW": {
+     "g": 0.03,
+     "m": 0.055
+    },
+    "INV": {
+     "g": -0.01,
+     "m": 1.0
+    },
+    "BNSF": {
+     "g": 0.04,
+     "m": 0.25
+    },
+    "BHE": {
+     "g": 0.05,
+     "m": 0.19
+    },
+    "MSR": {
+     "g": 0.045,
+     "m": 0.07
+    },
+    "EQ": {
+     "g": 0.06,
+     "m": 0.02
+    }
+   },
+   "tier": "Probable",
+   "story": "Buybacks run at about $20B a year, retiring 1.8% of the shares, only while the stock sits below Abel's estimate of value. Underwriting normalises to a 5.5% after-tax margin as the cycle softens, short rates drift down so investment income slips 1% a year, BNSF and BHE grow earnings 5% to 6%, and manufacturing, service and retailing grows 4.5% with margin 7%. The multiple eases to 21x look-through earnings, a little below today."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 17,
+   "basis": "eps",
+   "buyback": 0.01,
+   "dilution": 0.0,
+   "segments": {
+    "UW": {
+     "g": 0.01,
+     "m": 0.035
+    },
+    "INV": {
+     "g": -0.05,
+     "m": 1.0
+    },
+    "BNSF": {
+     "g": 0.02,
+     "m": 0.225
+    },
+    "BHE": {
+     "g": 0.03,
+     "m": 0.16
+    },
+    "MSR": {
+     "g": 0.02,
+     "m": 0.062
+    },
+    "EQ": {
+     "g": 0.0,
+     "m": 0.02
+    }
+   },
+   "tier": "Probable",
+   "story": "A soft auto and property market and a PacifiCorp-style wildfire bill squeeze underwriting to a 3.5% margin, short rates fall to about 2.5% and investment income drops 5% a year, a recession hits the industrial businesses, and the AI-led equity portfolio goes nowhere for five years. Buybacks slow to 1%. The multiple falls to 17x, the 2022 to 2023 level."
+  }
+ },
+ "optionality": [
+  {
+   "name": "Large-scale deployment of the cash pile at 15% or better after tax (roughly $100B)",
+   "prob": 0.15,
+   "value": 80
+  }
+ ],
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 21,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 21,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "spot": 172.86,
+ "dps": 4.35,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Core EPS",
+ "segment_names": {
+  "BEA": "Beauty",
+  "GRO": "Grooming",
+  "HC": "Health Care",
+  "FHC": "Fabric & Home Care",
+  "BFF": "Baby, Feminine & Family Care",
+  "OTH": "Corporate sales"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 2.422,
+  "corp_pct": 0.0,
+  "other": 0.03,
+  "tax": 0.208,
+  "segments": {
+   "BEA": {
+    "rev": 16.023,
+    "margin": 0.2168
+   },
+   "GRO": {
+    "rev": 6.918,
+    "margin": 0.2842
+   },
+   "HC": {
+    "rev": 12.456,
+    "margin": 0.254
+   },
+   "FHC": {
+    "rev": 30.314,
+    "margin": 0.2405
+   },
+   "BFF": {
+    "rev": 20.401,
+    "margin": 0.2522
+   },
+   "OTH": {
+    "rev": 0.919,
+    "margin": 0.0
+   }
+  },
+  "sbc_pct": 0.006,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 0.94
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 24,
+   "basis": "eps",
+   "tax": 0.205,
+   "corp_pct": 0.005,
+   "dilution": 0.004,
+   "buyback": 0.016,
+   "segments": {
+    "BEA": {
+     "g": 0.05,
+     "m": 0.23
+    },
+    "GRO": {
+     "g": 0.045,
+     "m": 0.29
+    },
+    "HC": {
+     "g": 0.045,
+     "m": 0.265
+    },
+    "FHC": {
+     "g": 0.04,
+     "m": 0.255
+    },
+    "BFF": {
+     "g": 0.035,
+     "m": 0.26
+    },
+    "OTH": {
+     "g": 0,
+     "m": 0
+    }
+   },
+   "tier": "Plausible",
+   "story": "The algorithm returns: organic growth of about 4% a year (2% volume, 2% price and mix) lifts category growth, productivity of $3B a year more than pays for oil and the 2026 interest bill, and segment margins reach 26% on average. Share gains in baby and fabric care hold. Core EPS compounds about 6% and the market pays the 24 times it has paid for a growing PG."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 22,
+   "basis": "eps",
+   "tax": 0.205,
+   "corp_pct": 0.006,
+   "dilution": 0.004,
+   "buyback": 0.014,
+   "segments": {
+    "BEA": {
+     "g": 0.04,
+     "m": 0.215
+    },
+    "GRO": {
+     "g": 0.035,
+     "m": 0.28
+    },
+    "HC": {
+     "g": 0.04,
+     "m": 0.255
+    },
+    "FHC": {
+     "g": 0.03,
+     "m": 0.235
+    },
+    "BFF": {
+     "g": 0.025,
+     "m": 0.245
+    },
+    "OTH": {
+     "g": 0,
+     "m": 0
+    }
+   },
+   "tier": "Probable",
+   "story": "Organic growth settles at about 3% (1% volume, 2% price and mix), the 2026 commodity bill is recovered through pricing and productivity only in part, so segment margins end about 50 basis points below FY2026, and net interest and lower non-operating income cost 0.6% of sales a year. Net shares fall 1% a year. FY2031 core EPS times 22, the lower half of PG's own 22 to 26 times range."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 18,
+   "basis": "eps",
+   "tax": 0.21,
+   "corp_pct": 0.007,
+   "dilution": 0.004,
+   "buyback": 0.01,
+   "segments": {
+    "BEA": {
+     "g": 0.02,
+     "m": 0.2
+    },
+    "GRO": {
+     "g": 0.015,
+     "m": 0.265
+    },
+    "HC": {
+     "g": 0.02,
+     "m": 0.24
+    },
+    "FHC": {
+     "g": 0.015,
+     "m": 0.22
+    },
+    "BFF": {
+     "g": 0.01,
+     "m": 0.23
+    },
+    "OTH": {
+     "g": 0,
+     "m": 0
+    }
+   },
+   "tier": "Probable",
+   "story": "Pricing stops working, private label holds its trade-down gains and oil stays above $100, so volume growth fades to zero, organic growth to 1.5% and segment margins fall 2 points. Buybacks shrink to 1% a year to protect the dividend. FY2031 core EPS times 18, the multiple of a bond proxy with no growth."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ }
+}

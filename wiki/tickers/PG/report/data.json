@@ -1,0 +1,1352 @@
+{
+ "meta": {
+  "ticker": "PG",
+  "company": "The Procter & Gamble Company",
+  "title": "Procter & Gamble: Volume Is Back. The Stock Has Already Priced It.",
+  "dek": "Organic sales grew 4% with volume up 2.4% in the September quarter, the best in four years, and the shares are up 17% since early September to [[price]]. The cost bill grew 40% in the same quarter. Is this the start of a volume-led algorithm, and what does 24 times earnings already assume?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 172.86,
+  "price_note": "Nov 27, 2026 1:01 PM ET close, half-day session (Yahoo Finance, cross-checked StockAnalysis $172.86)",
+  "price_url": "https://finance.yahoo.com/quote/PG/",
+  "range52": [
+   137.62,
+   174.56
+  ],
+  "type": "Consumer staples (branded household and personal care): units sold × net revenue per unit × contribution per unit",
+  "stage": "Mature compounder: volume recovery and productivity against an input-cost cycle",
+  "cyclical": "No (earnings are steady; oil and freight costs are the cycle)",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#005fb8",
+   "dark": "#7db8ff"
+  },
+  "html_name": "PG-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../PG.md"
+ },
+ "verdict": {
+  "sentence": "P&G's September quarter was the best in four years, with organic sales +4% on volume +2.4%, and the business compounds at about [[compounding]] a year at a flat multiple, but after a 17% rise since early September the stock sits at 24.7 times a core EPS guide that was held while the cost headwind grew 40%, so the probability-weighted value of [[pw_ev]] returns only [[pw_return]] a year against the 13% hurdle; non-holders wait for [[entry]] and holders trim.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🔴",
+   "verb": "Trim"
+  },
+  "breaks_if": "the Q2 FY2027 print (late January 2027) shows organic sales growth below 2% or core gross margin down more than 200 basis points, which would say the September quarter was a one-quarter pull-forward and the cost bill is landing before price does.",
+  "multiple_label": "FY27E core P/E",
+  "multiple": "24.7× [Derived]",
+  "bait": "Single (A), Weak",
+  "moat": "Wide, stable",
+  "next": "Q2 FY2027 results, late Jan 2027 (date not announced)",
+  "compounding": "[[compounding]] (Base EPS growth plus yield; re-rating [[rerating]]/yr)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "P&G has fixed its volume problem and the market has paid for it. Organic sales rose 4.0% in the September quarter (volume +2.4 points, mix +1.1, price +0.4), every category and every region grew, and 29 of the top 50 category-country pairs held or gained share, up from 25. The shares are $172.86, 17% above $147.40 on September 2 and 1% below the 52-week high. What the market has not priced is the cost bill. Core EPS grew 1% on sales up 4%, core gross margin fell 150 basis points, and management raised the after-tax headwind from commodities, freight, interest and currency from $0.56 to $0.79 a share, 11% of core EPS, on an assumed $100 oil that was $110 to $113 on the day. It held the $6.89 to $7.11 core EPS range and would only say it is confident of being \"in the range\". At the $7.00 midpoint the stock is 24.7 times earnings for a business guiding 1% to 3% organic growth. At spot the stock needs FY2031 core EPS of [[Priced-in.eps]] at 22 times ([[Priced-in.cagr]] a year) to earn even 9%, more than my Bull ([[Bull.eps]]). The Base compounds at [[compounding]] a year at a flat multiple, but the stock starts at 24.7 times and I exit at 22, so re-rating costs [[rerating]] a year and the probability-weighted value of [[pw_ev]] returns [[pw_return]]. The entry that clears 13% is [[entry]], and R/R is about 1:1. The verb is not probability-fragile. Three things settle it: whether volume survives the price increases the oil bill will force, whether productivity covers the cost in the second half, and whether the share gains hold once a competitor's China problem fades.",
+ "tests": [
+  {
+   "claim": "That volume holds once the cost bill forces price increases.",
+   "test": "Q2 FY2027 organic sales growth of at least **2.0%** with positive volume, at the Q2 release (late Jan 2027). Management guided the first half to about 3%, which with Q1 at 4.0% implies Q2 near 2% ([Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]]). A holder trims: price is carrying growth again and the multiple has nothing under it."
+  },
+  {
+   "claim": "That productivity and pricing cover the cost bill.",
+   "test": "Core EPS guidance of $6.89 to $7.11 is held at the Q2 release and core gross margin is down no more than **200 basis points** (Q1: down 150). Management expects the oil headwind to be \"materially higher\" in Q2 and the second half ([Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript)).",
+   "shift": {
+    "case": "Base",
+    "value": 172.2
+   },
+   "if_fail": "Base segment margins fall another point (Base $172; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]]). The guide would be cut and the market would reprice a 24.7 times multiple on lower earnings."
+  },
+  {
+   "claim": "That the share gains are not borrowed.",
+   "test": "By the Q3 FY2027 print (April 2027), at least **80%** of top U.S. customers are holding or gaining share (Q1: over 70%; management's own target for calendar year-end) and global baby care keeps growing outside China ([Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript)).",
+   "shift": {
+    "case": "Base",
+    "value": 171.3
+   },
+   "if_fail": "Base organic growth falls a point in every segment (Base $171; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]]). The share recovery was a one-time reset of price points and a competitor's China problem."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q1 FY2027: volume +2.4%, the cost headwind up 40%, $8B of new debt, Thorne closed, and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "That the cost drag is transient, not structural (Q2 FY2027 gross margin, Jan 2027)",
+     "result": "pending",
+     "evidence": "Core gross margin fell **150 bp** in Q1 and management raised the headwind to **$0.79 a share** (from $0.56) with more in Q2 and H2; first read is the Jan 2027 print. Replaced by the cost-bill test"
+    },
+    {
+     "test": "That volume returns without buying it (Q1 FY2027 organic volume, Oct 22)",
+     "result": "pass",
+     "evidence": "Organic sales **+4.0%**, volume **+2.4%**, price **+0.4%**; U.S. baby care volume +7% after value price points were corrected. Replaced by the volume-holds test"
+    },
+    {
+     "test": "That 21× survives ~1.5% growth",
+     "result": "pass",
+     "evidence": "The multiple rose instead, from 21.1× to **24.7×** the unchanged $7.00 guide midpoint. The risk has flipped from de-rating to a multiple above my exit; replaced by the share-gains test"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "Segment",
+    "FY2026 net sales ($M)",
+    "FY2026 pre-tax earnings ($M)",
+    "FY2026 margin",
+    "Q1 FY27 net sales ($M)",
+    "Q1 organic sales",
+    "Q1 pre-tax earnings ($M)"
+   ],
+   "rows": [
+    [
+     "Beauty",
+     "16,023",
+     "3,473",
+     "21.7%",
+     "4,410 (+6%)",
+     "+5.4%",
+     "1,139 (+1%)"
+    ],
+    [
+     "Grooming",
+     "6,918",
+     "1,966",
+     "28.4%",
+     "1,889 (+4%)",
+     "+4.5%",
+     "619 (+6%)"
+    ],
+    [
+     "Health Care",
+     "12,456",
+     "3,163",
+     "25.4%",
+     "3,318 (+3%)",
+     "+2.7%",
+     "1,029 (+10%)"
+    ],
+    [
+     "Fabric & Home Care",
+     "30,314",
+     "7,290",
+     "24.0%",
+     "8,205 (+4%)",
+     "+4.8%",
+     "2,080 (+4%)"
+    ],
+    [
+     "Baby, Feminine & Family Care",
+     "20,401",
+     "5,145",
+     "25.2%",
+     "5,322 (+3%)",
+     "+3.0%",
+     "1,390 (−4%)"
+    ],
+    {
+     "cells": [
+      "Corporate",
+      "919",
+      "(660)",
+      "",
+      "132",
+      "",
+      "(234)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Total**",
+      "**87,032**",
+      "**20,377**",
+      "**23.4%**",
+      "**23,276 (+4%)**",
+      "**+4.0%**",
+      "**6,023 (flat)**"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Fiscal years end June 30; Q1 FY27 is July to September 2026. Segment margin is pre-tax earnings ÷ net sales `[Derived]`. Sources: [Q4 FY26 release](../../../../raw/PG/press-releases/2026-07-29_Q4-FY26_earnings.txt) and the [Q1 FY27 release](https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/) (segment table read via summary; see raw/PG/SOURCES.md). Built with Claude."
+  },
+  "regions": {
+   "columns": [
+    "Q1 FY2027 organic sales",
+    "Growth",
+    "Read"
+   ],
+   "rows": [
+    [
+     "North America (52% of sales)",
+     "+3% (volume +3 pts)",
+     "U.S. +3%; fabric care +4% in the U.S., +5% in North America; baby care +3% on sales, +7% on volume"
+    ],
+    [
+     "Europe",
+     "+4%",
+     "All key markets grew; U.K. high single digits; about a point of timing shifts to Q2"
+    ],
+    [
+     "Greater China",
+     "+8% (volume +5%)",
+     "Pampers up almost 50% and SK-II up 12–13%; about 3 points of the total came from a competitor's problem, per the CFO"
+    ],
+    [
+     "Latin America",
+     "+4%",
+     "Mexico double digits, Brazil low single digits"
+    ],
+    [
+     "IMETA (India, Middle East, Turkey, Africa)",
+     "+8%",
+     "New combined region"
+    ],
+    [
+     "APAC Enterprise",
+     "+2%",
+     "Held back by portfolio restructuring"
+    ]
+   ],
+   "note": "Source: [Q1 FY27 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript) (CFO prepared remarks and Q&A). Regional weights from the earlier page's FY2026 mix. Built with Claude."
+  },
+  "quarters": {
+   "columns": [
+    "",
+    "Q1 FY2026",
+    "Q1 FY2027",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Net sales ($B)",
+     "22.4",
+     "23.3",
+     "+4%"
+    ],
+    [
+     "Organic sales growth",
+     "+1%",
+     "**+4.0%**",
+     ""
+    ],
+    [
+     "Volume / price / mix (pts)",
+     "",
+     "**+2.4 / +0.4 / +1.1**",
+     ""
+    ],
+    [
+     "Operating income ($B)",
+     "5.8",
+     "5.9",
+     "+1% (margin 25.5%, −70 bp)"
+    ],
+    [
+     "Core EPS",
+     "$1.99",
+     "**$2.00**",
+     "+1% (currency-neutral flat)"
+    ],
+    [
+     "Core gross margin",
+     "",
+     "",
+     "−150 bp"
+    ],
+    [
+     "Productivity (pre-tax)",
+     "",
+     "$0.5–0.55B",
+     "FY2026: $2.8B"
+    ],
+    [
+     "Free cash flow productivity",
+     "",
+     "93%",
+     "FY27 guide 85–90%"
+    ],
+    [
+     "Cash returned ($B)",
+     "",
+     "3.9 ($2.6 dividends, $1.3 buybacks)",
+     ""
+    ]
+   ],
+   "note": "Q1 FY2026 figures are derived from the +4% and +1% growth rates in the [Q1 FY27 release](https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/); core EPS $1.99 is the prior-year quarter as reported in the earlier page's source set `[Derived]`. Call data from [the transcript](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Row",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Unit of value",
+     "A unit of product sold (a load of laundry, a diaper, a razor cartridge, a shampoo bottle) at a net price"
+    ],
+    [
+     "Units (volume), Q1 FY2027",
+     "+2.4% organic; U.S. baby care +7%, China packs +5%"
+    ],
+    [
+     "Net revenue per unit (price)",
+     "+0.4%; mix +1.1% (premium tiers: SK-II, Amore diaper, Tide Evo)"
+    ],
+    [
+     "Contribution per unit",
+     "Core gross margin −150 bp; productivity +250 bp offset by commodity, freight and demand creation"
+    ],
+    [
+     "Segment profit → consolidated",
+     "Segment pre-tax $21.0B in FY2026, corporate −$0.7B, GAAP pre-tax $20.4B"
+    ],
+    [
+     "Per share",
+     "Core EPS $6.89, 2.42B diluted shares, net share count −1% a year"
+    ]
+   ],
+   "note": "Sources: [Q1 FY27 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm), [XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json). Built with Claude."
+  },
+  "unit": {
+   "columns": [
+    "$ per $100 of FY2026 net sales",
+    "FY2026 actual",
+    "FY27 cost bill, no price",
+    "Priced +2 pts, volume flat",
+    "Priced +2 pts, volume −2%"
+   ],
+   "rows": [
+    [
+     "Net sales",
+     "100.00",
+     "100.00",
+     "102.00",
+     "99.96"
+    ],
+    [
+     "Cost of the extra commodity and freight bill",
+     "—",
+     "(2.0)",
+     "(2.0)",
+     "(1.96)"
+    ],
+    [
+     "Other costs (variable $50 and fixed $27.3)",
+     "(77.3)",
+     "(77.3)",
+     "(77.3)",
+     "(76.3)"
+    ],
+    {
+     "cells": [
+      "**Operating income**",
+      "**22.7**",
+      "**20.7**",
+      "**22.7**",
+      "**21.7**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating margin",
+     "22.7%",
+     "20.7%",
+     "22.3%",
+     "21.7%"
+    ]
+   ],
+   "note": "An illustration, not a forecast. FY2026 operating margin is GAAP (operating income $19.7B ÷ net sales $87.0B, [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)). The $2.0 cost step is the guided $1.4B after-tax commodity headwind grossed up at a 21% tax rate, about $1.8B pre-tax, ÷ $87B `[Derived]`; the variable-cost share of 50% and a one-for-one volume reaction to a 2-point price rise are my assumptions `[Estimate]`. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of segment sales",
+    "Share of segment pre-tax profit",
+    "FY26 margin",
+    "Q1 organic",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "1. Fabric & Home Care",
+     "35%",
+     "35%",
+     "24.0%",
+     "+4.8%",
+     "Highest: surfactants, resin and packaging track oil; most promotional; the category where Tide and Gain price with innovation"
+    ],
+    [
+     "2. Baby, Feminine & Family Care",
+     "24%",
+     "24%",
+     "25.2%",
+     "+3.0%",
+     "High: pulp, polymer and freight; Family Care has not yet returned to share growth; baby price points were cut to be value-competitive"
+    ],
+    [
+     "3. Health Care and Grooming",
+     "23%",
+     "24%",
+     "25.4% / 28.4%",
+     "+2.7% / +4.5%",
+     "Medium: oral care volume fell in FY26; razors are premium-priced; cold season has been weak two years"
+    ],
+    [
+     "4. Beauty",
+     "19%",
+     "17%",
+     "21.7%",
+     "+5.4%",
+     "Lowest: premium and prestige pricing power, but SK-II and Olay depend on a weak China consumer"
+    ]
+   ],
+   "note": "Shares are of the five segments before corporate (FY2026 sales $86.1B, pre-tax $21.0B), from [the Q4 FY26 release](../../../../raw/PG/press-releases/2026-07-29_Q4-FY26_earnings.txt) `[Derived]`; the exposure read is my judgment `[Estimate]`. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Decision",
+    "Price",
+    "~Verdict"
+   ],
+   "rows": [
+    [
+     "2026",
+     "Acquired Thorne (premium supplements) from L Catterton, closed Oct 1",
+     "$3.8B cash on about $0.5B of 2025 revenue ([Nutrition Insight](https://www.nutritioninsight.com/news/proctor-gamble-thorne-acquisition-personalized-health.html))",
+     "Too early. About 7.6 times sales for an adjacency (health and wellness) that shares P&G's customers and retailers, funded with new debt at 5%+"
+    ],
+    [
+     "FY2022",
+     "Bolt-on acquisitions, $1.4B of cash paid ([XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json))",
+     "$1.4B",
+     "Unclear. Small against $87B; I did not trace the targets"
+    ],
+    [
+     "2005 / FY2019",
+     "Gillette, bought for about $57B in stock; an $8B goodwill write-down in FY2019",
+     "$57B",
+     "Poor on returns, wide moat intact. [link pending]; from the earlier page's background, not re-sourced"
+    ]
+   ],
+   "note": "The 2005 row is carried from memory of the FY2019 10-K and flagged accordingly; Thorne price and revenue are from trade press, not an SEC document. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$B",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "Q1 FY2027",
+    "Cumulative FY22–26"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "80.2",
+     "82.0",
+     "84.0",
+     "84.3",
+     "87.0",
+     "23.3",
+     "—"
+    ],
+    [
+     "YoY",
+     "+5.3%",
+     "+2.3%",
+     "+2.5%",
+     "+0.3%",
+     "+3.3%",
+     "+4%",
+     "—"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$5.81",
+     "$5.90",
+     "$6.02",
+     "$6.51",
+     "$6.62",
+     "$1.97",
+     "—"
+    ],
+    [
+     "Operating cash flow",
+     "16.7",
+     "16.8",
+     "19.8",
+     "17.8",
+     "19.6",
+     "5.8",
+     "90.8"
+    ],
+    [
+     "SBC",
+     "0.53",
+     "0.55",
+     "0.56",
+     "0.48",
+     "0.52",
+     "n/d",
+     "2.6"
+    ],
+    [
+     "Capex",
+     "3.2",
+     "3.1",
+     "3.3",
+     "3.8",
+     "4.4",
+     "1.4",
+     "17.7"
+    ],
+    [
+     "Free cash flow",
+     "13.6",
+     "13.8",
+     "16.5",
+     "14.0",
+     "15.1",
+     "4.4",
+     "73.1"
+    ],
+    [
+     "FCF margin",
+     "16.9%",
+     "16.8%",
+     "19.7%",
+     "16.7%",
+     "17.4%",
+     "19%",
+     ""
+    ],
+    [
+     "Dividends",
+     "8.8",
+     "9.0",
+     "9.3",
+     "9.9",
+     "10.2",
+     "2.6",
+     "47.2"
+    ],
+    [
+     "Dividends % of FCF",
+     "64%",
+     "65%",
+     "56%",
+     "70%",
+     "68%",
+     "59%",
+     "65%"
+    ],
+    [
+     "Buybacks",
+     "10.0",
+     "7.4",
+     "5.0",
+     "6.5",
+     "5.0",
+     "1.3",
+     "33.9"
+    ],
+    [
+     "Buybacks % of FCF",
+     "74%",
+     "53%",
+     "30%",
+     "46%",
+     "33%",
+     "29%",
+     "46%"
+    ],
+    [
+     "Acquisitions",
+     "1.4",
+     "0.8",
+     "0.0",
+     "0.0",
+     "0.1",
+     "n/d",
+     "2.3"
+    ],
+    [
+     "Net debt ex-leases",
+     "24.3",
+     "26.4",
+     "23.0",
+     "24.9",
+     "24.2",
+     "n/d",
+     ""
+    ],
+    [
+     "Diluted shares (M)",
+     "2,539",
+     "2,484",
+     "2,472",
+     "2,454",
+     "2,422",
+     "n/d",
+     "−4.6% since FY22"
+    ]
+   ],
+   "note": "Fiscal years end June 30. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json) (revenue, EPS, cash flow, debt, cash, shares), [Q1 FY27 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript) (Q1 cash returned, capex and FCF productivity); free cash flow = operating cash flow − capex, net debt = short and long-term debt − cash and restricted cash, both `[Derived]`. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "Salary",
+     "$1.6M from Jan 1, 2026",
+     "Cash",
+     "—"
+    ],
+    [
+     "Annual bonus (STAR)",
+     "Target 200% of salary, prorated to 170%",
+     "Topline growth, bottom-line profit and free cash flow, with a company factor on core EPS growth and organic sales growth; the committee can reduce it",
+     "$1.63M, about 60% of target, for FY2026"
+    ],
+    [
+     "Performance Stock Program (50% of $14M LTI)",
+     "$7M, three years",
+     "Four categories at 20% or 30% each: organic sales growth vs. peers, constant-currency core before-tax profit growth, core EPS growth, FCF productivity; relative TSR multiplier; 0–200% payout",
+     "Not disclosed in the part read"
+    ],
+    [
+     "Options and RSUs (50% of LTI)",
+     "$7M, half each",
+     "Share price",
+     "—"
+    ],
+    [
+     "**Return on invested capital**",
+     "0%",
+     "Not a metric",
+     "—"
+    ]
+   ],
+   "note": "Source: [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm); the CD&A tables were beyond the part I could read, so weights and PSP results are a gap (raw/PG/SOURCES.md). Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~What management committed to",
+    "~Where and when",
+    "~What happened"
+   ],
+   "rows": [
+    [
+     "Sequential acceleration of organic sales, half by half",
+     "FY2026 letter (Aug 2026): top line up 1 point in the first half and 2 in the second; Schulten on Oct 22: 3% in H1 FY27, then \"a slight acceleration\"",
+     "Pending and so far ahead: Q1 at +4.0%. Q4 FY26 had printed 0%, so the path has not been straight"
+    ],
+    [
+     "Cut non-manufacturing headcount by 15% and fund growth through productivity",
+     "Restructuring begun in the first half of FY2026 (CFO, Oct 22)",
+     "On track: pre-tax productivity of $0.5–0.55B in Q1 (FY26: $2.8B) and SG&A leverage now showing"
+    ],
+    [
+     ">80% of top U.S. customers holding or growing share by the end of calendar 2026",
+     "Schulten, Oct 22",
+     "Over 70% in Q1, from under 10% in H1 FY26 and 50% in H2; pending"
+    ]
+   ],
+   "note": "Sources: [FY2026 letter](../../../../raw/PG/shareholder-letters/2026_letter.txt), [Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript). A three-to-five-year-old promise set was not available: Jejurikar has been CEO since January 1, 2026. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "FY2027E (guide)"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Driver tree**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Net sales",
+     "80.2",
+     "82.0",
+     "84.0",
+     "84.3",
+     "87.0",
+     "+2–4% all-in; organic +1–3%"
+    ],
+    [
+     "Organic sales growth",
+     "—",
+     "—",
+     "—",
+     "+2%",
+     "+1%",
+     "+1–3% (H1 ~3%)"
+    ],
+    [
+     "Operating income (GAAP)",
+     "17.8",
+     "18.1",
+     "18.5",
+     "20.5",
+     "19.7",
+     "—"
+    ],
+    [
+     "Operating margin",
+     "22.2%",
+     "22.1%",
+     "22.1%",
+     "24.3%",
+     "22.7%",
+     "—"
+    ],
+    [
+     "Diluted EPS / core EPS",
+     "$5.81 / $5.81",
+     "$5.90 / $5.90",
+     "$6.02 / $6.59",
+     "$6.51 / $6.83",
+     "$6.62 / $6.89",
+     "+1–5% / $6.89–7.11"
+    ],
+    [
+     "Dividend per share",
+     "$3.52",
+     "$3.68",
+     "$3.83",
+     "$4.08",
+     "$4.26",
+     "~$4.35"
+    ],
+    {
+     "cells": [
+      "**Reinvestment economics**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Invested capital (equity + debt + leases − cash) `[Derived]`",
+     "71.9",
+     "74.2",
+     "74.4",
+     "78.2",
+     "79.4",
+     "—"
+    ],
+    [
+     "NOPAT (operating income × (1 − tax rate)) `[Derived]`",
+     "14.6",
+     "14.6",
+     "14.8",
+     "16.3",
+     "15.6",
+     "—"
+    ],
+    [
+     "ROIC on average invested capital",
+     "20.8%",
+     "19.9%",
+     "19.9%",
+     "21.3%",
+     "19.9%",
+     "—"
+    ],
+    [
+     "3-year incremental ROIC",
+     "—",
+     "—",
+     "7.8%",
+     "26.3%",
+     "21.0%",
+     "—"
+    ],
+    [
+     "Reinvestment rate ((capex − D&A) ÷ NOPAT)",
+     "2%",
+     "2%",
+     "3%",
+     "6%",
+     "8%",
+     "—"
+    ],
+    [
+     "Organic growth implied (ROIIC × reinvestment)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "1.7%",
+     "—"
+    ],
+    {
+     "cells": [
+      "**Quality and survivability**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Free cash flow",
+     "13.6",
+     "13.8",
+     "16.5",
+     "14.0",
+     "15.1",
+     "85–90% of net income"
+    ],
+    [
+     "FCF ÷ net income",
+     "92%",
+     "94%",
+     "111%",
+     "88%",
+     "94%",
+     "—"
+    ],
+    [
+     "SBC % of revenue",
+     "0.66%",
+     "0.66%",
+     "0.67%",
+     "0.56%",
+     "0.60%",
+     "—"
+    ],
+    [
+     "SBC ÷ free cash flow",
+     "3.9%",
+     "4.0%",
+     "3.4%",
+     "3.4%",
+     "3.5%",
+     "—"
+    ],
+    [
+     "Net debt ex-leases ÷ EBITDA",
+     "—",
+     "—",
+     "—",
+     "—",
+     "1.06×",
+     "Thorne and new debt add"
+    ],
+    [
+     "Interest coverage (operating income ÷ interest expense)",
+     "40.6×",
+     "24.0×",
+     "20.0×",
+     "22.5×",
+     "22.5×",
+     "Net interest +$0.4B pre-tax"
+    ],
+    [
+     "Nearest maturity wall",
+     "",
+     "",
+     "",
+     "",
+     "$11.3B of debt due within a year (mostly commercial paper)",
+     ""
+    ],
+    {
+     "cells": [
+      "**Dilution**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    [
+     "Diluted shares (B)",
+     "2.539",
+     "2.484",
+     "2.472",
+     "2.454",
+     "2.422",
+     "~2.40"
+    ],
+    [
+     "Net share change",
+     "−2.4%",
+     "−2.2%",
+     "−0.5%",
+     "−0.7%",
+     "−1.3%",
+     "Buybacks ~$5B"
+    ],
+    [
+     "Buybacks against SBC",
+     "19×",
+     "13×",
+     "9×",
+     "14×",
+     "10×",
+     "~9×"
+    ]
+   ],
+   "note": "Fiscal years end June 30. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json) for flows and balance sheet, [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm), [Q4 FY26 release](../../../../raw/PG/press-releases/2026-07-29_Q4-FY26_earnings.txt) and the [Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript) for guidance. Invested capital includes $41.2B of goodwill and uses cash and restricted cash of $9.9B at FY2026; tax rate is income tax ÷ pre-tax income. Cycle position: staples earnings are not cyclical, but the oil-linked cost cycle is at a high. Core EPS for FY2022–23 equals GAAP per the earlier page. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "About +2–3 pts (North America category value growth \"approaching 3%\")",
+     "Indefinite, low",
+     "Categories growing in all 10; staples volume is low-growth",
+     "Grow the categories, not share",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "Flat globally; 29 of top 50 category-country pairs held or grew share",
+     "3+ yrs",
+     "Over 70% of top U.S. customers holding or growing share",
+     "\"Growth going forward is not about taking share\"",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "+0.4 price, +1.1 mix",
+     "1–2 yrs, forced by oil",
+     "Premium tiers (Amore diaper to $100M in year one, SK-II +12%)",
+     "\"Price with innovation\"",
+     "Proven"
+    ],
+    [
+     "Attach / new products",
+     "Thorne from Oct 1 ($0.5B+ revenue)",
+     "5+ yrs",
+     "Closed; guide now includes it",
+     "Health and wellness adjacency",
+     "Option"
+    ],
+    [
+     "New geographies",
+     "IMETA +8%, Latin America +4%, China +8%",
+     "5+ yrs",
+     "China helped ~3 pts by a rival's problem",
+     "Combined IMETA region",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "Thorne $3.8B",
+     "Episodic",
+     "—",
+     "Bolt-ons",
+     "Option"
+    ],
+    [
+     "Margin",
+     "Productivity $2.8B a year pre-tax vs. a $1.8B oil bill",
+     "Ongoing",
+     "Gross margin −150 bp in Q1",
+     "\"Highest output productivity program in the industry\"",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "−1% a year",
+     "Ongoing",
+     "$5B of buybacks a year, SBC offsets 10%",
+     "~$5B in FY27",
+     "Proven"
+    ]
+   ],
+   "note": "Sources: [Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript), [XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Branding** (a premium that a customer pays for trusted performance) with **scale economies** in manufacturing, R&D and retail negotiation",
+     "Ten categories, leading share in most; the research and consumer-data base is the largest in the industry, per the CFO"
+    ],
+    [
+     "Trend",
+     "**Stable**, improving at the margin",
+     "Over 70% of top U.S. customers holding or gaining share, up from under 10%; global share flat in every window; only 5 of 10 categories held global share in FY2026 (earlier page)"
+    ],
+    [
+     "Profit pool",
+     "Captured by P&G in category leadership; shared with retailers and, in an oil spike, with suppliers",
+     "Segment pre-tax margins of 22–28%; the retailer owns the shelf and price points, and the club channel forced price cuts in Family Care"
+    ],
+    [
+     "Customer",
+     "Households, repeat purchase, one in five sales online",
+     "E-commerce 20% of sales (earlier page); retention and CAC are not disclosed"
+    ]
+   ],
+   "note": "Mechanism vocabulary is Helmer's 7 Powers. Sources: [Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript), [FY2026 letter](../../../../raw/PG/shareholder-letters/2026_letter.txt). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "Scale and position",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Private label",
+     "Structurally advantaged in a trade-down cycle; the club channel forced P&G price cuts in Family Care",
+     "The real competitor on price; P&G's answer is superiority and value tiers (Charmin and Bounty Essentials)"
+    ],
+    [
+     "Unilever",
+     "Global peer in personal and home care",
+     "Reshaping its portfolio; competes on focus"
+    ],
+    [
+     "Colgate-Palmolive",
+     "Oral and home care; total return +29% year to date vs. P&G +24% (prices.py)",
+     "Rose 4.3% on P&G's print day; the sector is moving together, not P&G alone"
+    ],
+    [
+     "Kimberly-Clark",
+     "Direct in baby and family care",
+     "Heads-on in P&G's two segments with weakest share"
+    ],
+    [
+     "A China baby-care rival with a recent disruption",
+     "Gave P&G about 3 points of China growth",
+     "Unnamed in the call; the benefit fades as the rival recovers"
+    ]
+   ],
+   "note": "Sources: the earlier page and the call; Colgate's move from Trefis. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Oil and freight cost outruns price and productivity**: headwind $1.9B after tax ($0.79 a share, 11% of core EPS) at $100 Brent; oil was $110–113 on the call [NEW in the Q1 call, from 8% to 11%]",
+     "High",
+     "Med-High",
+     "No: guide held and multiple at 24.7×",
+     "Q2 core gross margin down more than 200 bp or the core EPS range is cut"
+    ],
+    [
+     "⚠️ **Price increases cost the volume that came back**: management says the industry \"is pricing up\" because there is no other way to recover the bill",
+     "High",
+     "Med",
+     "No",
+     "Q2 volume ≤ 0 after the first oil-driven price round"
+    ],
+    [
+     "⚠️ **Share gains are borrowed**: about 3 points of China growth from a competitor's problem; 29 of 50 pairs growing; Family Care not yet back",
+     "Med",
+     "Med",
+     "Partly",
+     "Fewer than 80% of top U.S. customers holding share by April 2027"
+    ],
+    [
+     "**Balance sheet drift**: payout of $81B against $73B of free cash flow over five years; $8B of notes issued Oct–Nov at 4–5.9% for Thorne and refinancing",
+     "Med",
+     "High (done)",
+     "Partly",
+     "Net interest above the $0.45B after-tax headwind guided"
+    ],
+    [
+     "**Multiple compression across staples** from 24.7× at ~1–3% growth",
+     "Med-High",
+     "Med",
+     "No",
+     "The group re-rates below 22×"
+    ],
+    [
+     "~~Q4 volume stall~~",
+     "—",
+     "—",
+     "Resolved",
+     "*Q1 volume +2.4%*"
+    ]
+   ],
+   "note": "Sources: [Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript), [8-K Oct 30](https://www.sec.gov/Archives/edgar/data/80424/000162828026068591/pg-20261030.htm), [8-K Nov 3](https://www.sec.gov/Archives/edgar/data/80424/000162828026069608/pg-20261103.htm). Reflexive loops: oil and price interact with volume (a loop, not ruin: net debt is 1.1× EBITDA). No ruin path. Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Late Jan 2027",
+     "Q2 FY2027 results (date not announced)",
+     "First print with the oil headwind in the cost of goods; volume vs. the ~2% implied; guide intact or cut"
+    ],
+    [
+     "📅 Jan–Feb 2027",
+     "First price increases tied to modular shelf resets",
+     "Price with innovation vs. volume"
+    ],
+    [
+     "📅 Apr 2027",
+     "Q3 FY2027 results; the 71st consecutive dividend increase (expected)",
+     "The 80% share target and the base-period inventory shift"
+    ],
+    [
+     "📅 Calendar 2026 year-end",
+     "Management's target of over 80% of top U.S. customers holding or gaining share",
+     "The test of whether share gains are broad"
+    ],
+    [
+     "📅 Aug 2027",
+     "FY2027 close and FY2028 guide",
+     "Whether the cost bill reverses or the margin resets"
+    ]
+   ],
+   "note": "Dates from the [Q1 call](https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript); none confirmed by an IR calendar (the IR events page could not be fetched). Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$172.86 on Nov 27 (1:01 PM ET, half-day); 52-week range $137.62 to $174.56; 1.0% below the high, 95th percentile of the range; market cap $400.7B; EV $424.2B; forward dividend $4.35 (2.52%) ([Yahoo](https://finance.yahoo.com/quote/PG/), cross-checked on [StockAnalysis](https://stockanalysis.com/stocks/pg/statistics/)). The stock rose 5.6% on Oct 22 while the S&P 500 fell 1.2% ([Trefis](https://www.trefis.com/stock/pg/articles/620996/what-did-procter-gambles-latest-quarter-change-for-its-stock/2026-10-28))"
+    ],
+    [
+     "Analysts",
+     "Consensus target about $176.70 (+2.2%) (StockAnalysis). After the print Morgan Stanley raised to $185 from $166, Wells Fargo to $180 from $164 and RBC to $169 from $166, all positive ratings ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/p-and-g-s-q1-results-draw-price-target-hikes-as-analysts-cite-stronger-underlying-performance/cZxySipRBxo)). Targets sit at the price"
+    ],
+    [
+     "Short interest",
+     "1.18% of float, shares short up 24% month on month to 27.35M (StockAnalysis). Small; not a factor"
+    ],
+    [
+     "Insiders",
+     "Form 4s were filed Aug 20 to Nov 12 (routine equity administration at this time of year); XML could not be read, so no sale or buy is characterized (gap)"
+    ],
+    [
+     "BAIT",
+     "**Analytical** (weak): consensus targets now equal the price, so there is no gap to exploit; **Behavioral** weak (the stock is near a high); **Informational** and **Technical** weak. Single, weak"
+    ]
+   ],
+   "note": "Form 4 XML and Fintel were blocked to scripts; see raw/PG/SOURCES.md. Built with Claude."
+  }
+ },
+ "charts": {
+  "tr_ceo": {
+   "type": "line",
+   "file": "series/tr_ceo.json",
+   "baseline": 100,
+   "yTicks": [
+    80,
+    100,
+    120,
+    140
+   ],
+   "tableEvery": 2,
+   "aria": "Total return of Procter & Gamble, Colgate-Palmolive and the S&P 500 from Dec 31, 2025, the day before Shailesh Jejurikar became CEO, to Nov 27, 2026",
+   "note": "Month-end total return, dividends reinvested, Dec 31, 2025 (the day before Jejurikar became CEO) = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/PG/history/) via prices.py. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "Beauty",
+    "Health Care and Grooming",
+    "Fabric & Home Care",
+    "Baby, Feminine & Family Care"
+   ],
+   "unit": "$M",
+   "valueLabel": "Amount",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "Segment net sales, FY2026",
+     "values": [
+      16023,
+      19374,
+      30314,
+      20401
+     ]
+    },
+    {
+     "label": "Segment pre-tax earnings, FY2026",
+     "values": [
+      3473,
+      5129,
+      7290,
+      5145
+     ]
+    }
+   ],
+   "aria": "Share of FY2026 segment net sales and pre-tax earnings across four segment groups",
+   "note": "Fiscal year ended June 30, 2026, before corporate (net sales $919M, pre-tax −$660M). Fabric & Home Care is 35% of sales and 35% of profit. Source: [Q4 FY26 release](../../../../raw/PG/press-releases/2026-07-29_Q4-FY26_earnings.txt). Built with Claude."
+  }
+ },
+ "sources": [
+  {
+   "label": "Q1 FY2027 results release (Oct 22, 2026)",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/"
+  },
+  {
+   "label": "Q1 FY2027 call transcript (Benzinga)",
+   "url": "https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript"
+  },
+  {
+   "label": "Q1 FY2027 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/pg-20261022.htm"
+  },
+  {
+   "label": "Q1 FY2027 8-K slides (Oct 22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000252/pg-20261022.htm"
+  },
+  {
+   "label": "FY2026 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+  },
+  {
+   "label": "2026 DEF 14A",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm"
+  },
+  {
+   "label": "Annual meeting results 8-K (Oct 16)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000245/pg-20261016.htm"
+  },
+  {
+   "label": "Notes offering 8-K, $4.0B (Oct 30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000162828026068591/pg-20261030.htm"
+  },
+  {
+   "label": "Notes offering 8-K, floating rate (Nov 2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000162828026068909/pg-20261102.htm"
+  },
+  {
+   "label": "Notes offering 8-K, €3.25B (Nov 3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000162828026069608/pg-20261103.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, P&G",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json"
+  },
+  {
+   "label": "Q4 FY2026 release (Jul 29, 2026)",
+   "url": "../../../../raw/PG/press-releases/2026-07-29_Q4-FY26_earnings.txt"
+  },
+  {
+   "label": "FY2026 shareholder letter",
+   "url": "../../../../raw/PG/shareholder-letters/2026_letter.txt"
+  },
+  {
+   "label": "Q4 FY2026 call record",
+   "url": "../../../../raw/PG/appearances/2026-07-29_Q4-FY26-earnings-call_jejurikar-schulten.txt"
+  },
+  {
+   "label": "Thorne acquisition, Nutrition Insight",
+   "url": "https://www.nutritioninsight.com/news/proctor-gamble-thorne-acquisition-personalized-health.html"
+  },
+  {
+   "label": "Barclays conference fireside chat announcement (Sept 10)",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-to-Webcast-Fireside-Chat-From-the-Barclays-Global-Consumer-Staples-Conference-September-10/"
+  },
+  {
+   "label": "Stock reaction, Trefis",
+   "url": "https://www.trefis.com/stock/pg/articles/620996/what-did-procter-gambles-latest-quarter-change-for-its-stock/2026-10-28"
+  },
+  {
+   "label": "Analyst targets, Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/p-and-g-s-q1-results-draw-price-target-hikes-as-analysts-cite-stronger-underlying-performance/cZxySipRBxo"
+  },
+  {
+   "label": "Yahoo Finance, PG",
+   "url": "https://finance.yahoo.com/quote/PG/"
+  },
+  {
+   "label": "StockAnalysis statistics, PG",
+   "url": "https://stockanalysis.com/stocks/pg/statistics/"
+  }
+ ],
+ "vars": {},
+ "scenarios": {
+  "note": "Exit multiples apply to FY2031 core EPS (SBC is expensed in core EPS, so it is close to owner earnings; the owner-earnings column applies the 94% five-year free-cash-flow conversion and SBC of 0.6% of sales). Corporate costs ramp to 0.5–0.7% of sales to carry the guided net interest and non-operating headwind of about $0.57B pre-tax. Priced-in and Hurdle are solved along Base→Bull at 22×. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026 is the actual base: segment sales and pre-tax earnings from the 10-K, with a corporate and interest bucket of +$0.03B calibrated so that core EPS reproduces $6.89 on 2.422B diluted shares at a 20.8% tax rate `[Derived]`. Later years are the author's Base `[Estimate]`; FY2027 core EPS of $6.89 to $7.11 is `[Management guidance]`."
+ },
+ "return_math": {
+  "price_implied": "At 9%, spot needs FY2031 core EPS of [[Priced-in.eps]] at 22× ([[Priced-in.cagr]] a year), above even my Bull; the perpetual cross-check is about $15B of free cash flow on a $424B EV, a 3.6% yield, which at 9% prices about 5% growth forever `[Derived]`.",
+  "epv": "$77 a share: FY2026 core EPS of $6.89 capitalized at 9% with no growth. About 55% of the price pays for growth. The Bear ([[Bear.value]]) sits well above the floor because it still earns about $6.8 a share and gets 18 times.",
+  "base_rate": "The Bull needs about 4.1% nominal revenue growth for five years from $87B, roughly 2% real: in the over-$25B bucket of Mauboussin's reference class the median is about 2%, so revenue is Probable. The Bull's difficulty is margin and the multiple, not the revenue: segment margins of 26% have not been earned in the five years read ([compounding.md](../../../frameworks/compounding.md)). Base: Probable; Bull: Plausible.",
+  "terminal_growth": "Implied perpetual growth at 9%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]. The Bull exceeds the 4.85% Treasury, a flagged risk; I treat 24× as the ceiling.",
+  "year_ten": "At year ten P&G is still growing about 3% a year with a 23% operating margin. Growth does not carry the stock; the 2.5% dividend yield and a 1% net buyback do, and the 22× terminal multiple is a premium, low-growth multiple rather than a growth one.",
+  "rr_note": ". The Bear is a price-driven volume stall with oil above $100, not a balance-sheet failure.",
+  "note": "Computed rows come from model.json."
+ }
+}

@@ -1,0 +1,14 @@
+# P&G Q1 FY2027 earnings call, Oct 22, 2026. Full transcript read in the built-in browser (Benzinga, AI-assisted transcript).
+# Source: https://www.benzinga.com/news/26/10/62527515/procter-gamble-q1-2027-earnings-call-transcript
+# Stored as labelled extracts (key passages), not the full 61K-character page. Speakers: CFO Andre Schulten (prepared remarks); Q&A with Barclays, Deutsche, Morgan Stanley, Evercore, Goldman, Citi, Wells Fargo, RBC, BofA, UBS, JPMorgan, BNP.
+- "We expect these headwinds to increase in the next few quarters. Taken together, we remain on track to deliver within our guidance ranges for the fiscal year."
+- Organic +4.0%: volume +2.4 pts, price +0.4, mix over a point. Each of 10 categories and 6 regions grew. North America +3% (volume +3 pts); Europe +4%; Greater China +8% (volume +5%; Pampers up close to 50%, SK-II +12%); Latin America +4%; IMETA +8%; APAC Enterprise +2%.
+- "over 70% of our top U.S. customers holding or growing share, up from less than 10% in the first half of fiscal '26 and 50% in the second half"; target north of 80% by calendar year-end. 29 of top 50 category-country combinations held or grew share (25 in H2 FY26). Global aggregate share flat.
+- Core gross margin -150 bp; core operating margin -80 bp (currency-neutral -90); productivity +250 bp offset by commodity, freight, demand creation. IRS tariff refund (second part) ~$90M in Q1. Productivity ~$500-550M pre-tax in Q1 vs $2.8B last year.
+- Guide: cost headwind ~$1.4B after tax at Brent $100; "materially higher cost headwinds in Q2 and the second half"; $0.79/sh (11%) vs $0.56 (8%) in July. Q1 flow-through only 5% vs 8% for the year. Oil "north of 110" the morning of the call (113 in a later answer).
+- H1 organic ~3%, "slight acceleration" in H2. "Don't get too excited. I come back to where I started: 3% in the front half, hopefully a bit of acceleration in the back half."
+- On confidence: "the confidence I have is that we'll be in the range. Where in the range? Hey, it's one quarter."
+- On price: three elements: record productivity, pricing with innovation, time; "a very fragile balance"; "the industry generally is pricing up because there is no way to recover this level of commodity pressure without pricing"; "Innovation is generally timed with modular resets"; will not announce pricing.
+- China: baby care benefited ~3 points from a competitive issue; ex that China still +5%; Olay China "in the middle of reinvention. It's not growing."
+- Baby care global +5%, share +80 bp; U.S. baby +3% sales, +7% volume; Amore on track for >$100M in year one. Family Care "not yet back to share growth"; Health Care hurt by slow cold-cough seasons. "about 60% down the path of fixing each category-country combination."
+- Restructuring: 15% non-manufacturing headcount reduction started H1 FY26, now flowing through SG&A.

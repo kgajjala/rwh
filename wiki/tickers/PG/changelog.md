@@ -4,6 +4,32 @@
 
 ---
 
+## [2026-11-29] — Q1 FY2027 Print + Cost Guide + $8B of New Debt · migrated v4.0 → v7.0
+
+**Trigger**: [Q1 FY2027 results](https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/) (Oct 22) and [call](../../../raw/PG/transcripts/2026-10-22_Q1-FY27_call_extract.txt); also the Thorne close (Oct 1), the Oct 13 annual meeting, and note offerings on Oct 30, Nov 2 and Nov 3.
+**Sources**: [raw/PG/SOURCES.md](../../../raw/PG/SOURCES.md) (gaps logged); price re-verified at [Yahoo](https://finance.yahoo.com/quote/PG/).
+
+### Scorecard
+- Cost drag transient (Q2 FY27 gross margin) — 🟡 Pending — Q1 core gross margin −150 bp, headwind raised to $0.79/sh from $0.56
+- Volume returns without buying it (Q1 FY27 volume) — ✅ Pass — organic +4.0%, volume +2.4%, price +0.4%
+- 21× survives ~1.5% growth — ✅ Pass — multiple rose to 24.7× the $7.00 guide midpoint
+
+### Changed
+- Page rebuilt as a v7 deep dive; Base is 3% organic growth and FY2031 core EPS $8.18 at 22×.
+- Stock $147.40 → $172.86 (+17%), 1.0% below the 52-week high; PW EV $164 → $171.
+- Guide held ($6.89–7.11 core EPS) while the after-tax cost headwind rose 40%; $8B of new notes issued for Thorne ($3.8B) and refinancing.
+- Entry ≤$132 → ≤$104, because it is now derived from the 13% hurdle.
+- BAIT Single (A, moderate) → Single (A, weak); Outsider grade unchanged (Steward).
+
+### Status
+- **Thesis**: Unchanged — the volume test passed, the cost test is open, and the stock paid ahead of both.
+- **PW EV**: $164 → $171 · **PW return/yr**: 2.3% (hurdle 13%) · **R/R**: 2.6 → 1.0 · **BAIT**: Single (A), Weak
+- **Verbs**: non-holder Watch · holder Trim (was Hold; spot is $1.7 above PW EV)
+
+**Next trigger**: Q2 FY2027 results, late January 2027 (date not announced).
+
+---
+
 ## [2026-09-02] — Q4 FY2026 + FY2027 Guidance + New Shareholder Letter · migrated v3.0 → v4.0
 
 **Trigger**: [Q4 FY2026 results](../../../raw/PG/press-releases/2026-07-29_Q4-FY26_earnings.txt) (Jul 29), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm) (Aug 4), [FY2026 shareholder letter](../../../raw/PG/shareholder-letters/2026_letter.txt) (Aug 28).

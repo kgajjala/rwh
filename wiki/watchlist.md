@@ -104,7 +104,7 @@
 | 33d | SNOW | **Moderate** | **Single** (A) | PW EV $241 vs. $325.43 = **−26%**, no dividend; **−5.8%/yr vs the 13% hurdle**; R/R 0.3:1. The AI bear case was beaten — growth 29%→37% — but owner earnings have never been positive | 🟡 **Watch (entry ≤$131)** / 🔴 **Trim** | 📅 Q3 FY2027 — Dec 2, 2026 |
 | 33e | NXPI | **Moderate** | None | PW EV $292 vs. $234.92 = **+24%** + 1.7% div; **6.2%/yr vs the 13% hurdle**; R/R 2.1:1. A narrow-moat auto and industrial chip franchise; the 2026 recovery is about half cycle, and 20× owner earnings in 2031 leaves the return short even at a flat multiple (10.2%) | 🟡 **Watch (entry ≤$171) / Hold** | 📅 Q3 results Oct 27 (after the close) |
 | 33f | SKYD | **Low-Moderate** | **Single** (B) | PW EV $8.14 vs. $6.83 = **+19%** + 2.9% div; **6.5%/yr vs the 13% hurdle**; R/R 2.0:1 but Bear ≈$0.51. Synergies roughly pay the new ≈$6B interest bill; cable shrinks underneath | 🟡 **Watch (entry ≤$5.04) / Hold** | 📅 Q4 + FY2027 guide **~early Mar 2027** |
-| 35 | PG | **Low** *(was Moderate)* | **Single** (A-Mod) | PW EV $164 vs. $147.40 = **+12%** + 2.98% div; **R/R 2.6:1** — ⚠️ upside below downside (−15% to bear); spot *above* the ≤$132 entry | 🟡 **Watch / Hold** | 📅 Q1 FY2027 — Oct 22, 2026 |
+| 35 | PG | **Low** *(was Moderate)* | Single (A, weak) | PW EV $171 vs. $172.86 = **−1%**; **2.3%/yr vs the 13% hurdle**; R/R 1.0:1. Re-rated to 24.7× | 🔴 **Watch (entry ≤$104) / Trim** | Q2 FY2027 — late Jan 2027 |
 
 **Ranking rationale notes (2026-05-01 weekly update)**:
 - **Mega-cap AI capex digestion** the cross-portfolio theme. MSFT Q3 FY26 print confirmed Azure +40% (Q3 thesis-break trigger DE-RISKED ✅) but FY26 capex guide ~$190B (vs. ~$80–90B Street est.) drove −5–6% sell-off; PW EV $520→$499; R/R 1.8:1→1.7:1. AMZN Q1 confirmed thesis (AWS +28%, EPS +70% beat) but ATH $265 compressed R/R 3.5:1→1.4:1; verbs Initiate-small → **Watch**. Both stayed High/Moderate-High but moved within tier on R/R compression.
@@ -251,7 +251,7 @@
 | RKT | **$15.06** (11/27/26) | $2.89 (25%) | $11.04 (50%) | $22.27 (25%) | **~$11.81** | **−22% (5yr); −4.7%/yr vs 13% hurdle; R/R 0.6:1** |
 | SHOP | **$153.03** (11/4/26) | $77 (25%) | $208 (50%) | $324 (25%) | **~$208** | **+36% (5yr); 6.4%/yr vs 13% hurdle; R/R 2.2:1** |
 | DASH | $178.26 | $64 (25%) | $237 (50%) | $425 (25%) | ~$241 | +35% (5yr, 6.2%/yr); R/R 2.2:1 |
-| PG | **$147.40** (9/2/26) | $126 (30%) | $172 (50%) | $203 (20%) | **~$164** | **+12% (5yr / ≈+2.2%/yr) + 2.98% div; R/R 2.6:1** |
+| PG | **$172.86** (11/27/26) | $123 (30%) | $180 (50%) | $222 (20%) | **~$171** | **−1% (5yr); 2.3%/yr vs 13% hurdle; R/R 1.0:1** |
 | PEP | **$127.30** (10/13/26) | $114 (38%) | $194 (40%) | $247 (22%) | **~$175** | **+38% (5yr); 11.3%/yr vs 13% hurdle; R/R 9.0:1** |
 | DIS | **$127.24** (11/27/26) | $78 (30%) | $190 (45%) | $263 (25%) | **~$175** | **+37% (5yr); 8.1%/yr vs 13% hurdle; R/R 2.7:1** |
 | MSFT | **$492.85** (11/27/26) | $331 (25%) | $719 (50%) | $886 (25%) | **~$664** | **+35% (5yr); 6.9%/yr vs 13% hurdle; R/R 2.4:1** |

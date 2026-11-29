@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<defs><clipPath id="plot"><rect x="48" y="40" width="598" height="312"/></clipPath></defs>
+<rect x="48" y="12" width="14" height="3" rx="1.5" fill="#2a78d6"/>
+<text x="68" y="17" fill="#6f6e69">Procter &amp; Gamble</text>
+<rect x="191.2" y="12" width="14" height="3" rx="1.5" fill="#eb6834"/>
+<text x="211.2" y="17" fill="#6f6e69">Colgate-Palmolive</text>
+<rect x="341.6" y="12" width="14" height="3" rx="1.5" fill="#1baf7a"/>
+<text x="361.6" y="17" fill="#6f6e69">S&amp;P 500</text>
+<line x1="48" x2="640" y1="346.0" y2="346.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="350.0" text-anchor="end" fill="#6f6e69">80</text>
+<line x1="48" x2="640" y1="246.0" y2="246.0" stroke="#8a8a8a" stroke-opacity="0.6" stroke-width="1"/>
+<text x="40" y="250.0" text-anchor="end" fill="#6f6e69">100</text>
+<line x1="48" x2="640" y1="146.0" y2="146.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="150.0" text-anchor="end" fill="#6f6e69">120</text>
+<line x1="48" x2="640" y1="46.0" y2="46.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="50.0" text-anchor="end" fill="#6f6e69">140</text>
+<text x="48.0" y="370" text-anchor="start" fill="#6f6e69">2025-12</text>
+<polyline clip-path="url(#plot)" points="48.0,246.0 101.8,212.5 155.6,158.5 209.5,238.5 263.3,225.5 317.1,238.0 370.9,227.0 424.7,230.5 478.5,228.5 532.4,228.0 586.2,166.0 640.0,125.5" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="125.5" r="4" fill="#2a78d6"/>
+<polyline clip-path="url(#plot)" points="48.0,246.0 101.8,171.0 155.6,115.0 209.5,203.5 263.3,199.0 317.1,168.5 370.9,158.5 424.7,158.0 478.5,167.5 532.4,196.5 586.2,128.5 640.0,99.5" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="99.5" r="4" fill="#eb6834"/>
+<polyline clip-path="url(#plot)" points="48.0,246.0 101.8,238.5 155.6,243.0 209.5,268.0 263.3,217.5 317.1,190.0 370.9,195.5 424.7,195.5 478.5,180.5 532.4,182.5 586.2,187.5 640.0,208.0" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="208.0" r="4" fill="#1baf7a"/>
+<text x="649.0" y="103.5" fill="#6f6e69">Colgate-Palmolive 129</text>
+<text x="649.0" y="129.5" fill="#6f6e69">Procter &amp; Gamble 124</text>
+<text x="649.0" y="212.0" fill="#6f6e69">S&amp;P 500 108</text>
+</svg>

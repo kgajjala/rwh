@@ -1,0 +1,50 @@
+SOURCE: Airbnb Q3 2026 shareholder letter, 8-K Exhibit 99.1, filed 2026-11-05
+URL: https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm
+METHOD: read in the built-in browser (document.body.innerText) 2026-11-29; figures transcribed, not the full letter.
+
+KEY BUSINESS METRICS (Q3 2026 vs Q3 2025; 9M)
+Nights and Seats Booked 155.0M vs 133.6M (+16%); 9M 459.5M vs 411.1M
+GBV $27.7B vs $22.9B (+21%, +21% ex-FX); 9M $84.1B vs $70.9B
+ADR $179, +4% (+5% ex-FX). App nights +29%, 66% of nights (62% a year ago). First-time bookers +13% (highest since early 2022).
+Take rate (revenue/GBV) 17.6%, down slightly YoY: Reserve Now, Pay Later (RNPL) books GBV before revenue is recognised; higher contra-revenue incentives.
+Regions, Nights and Seats Booked: North America low double digits (fastest in four years), EMEA mid-teens, Latin America >20%, Asia Pacific >20%. Active listings +high single digits.
+Hotels: thousands of boutique/independent hotels in 60+ destinations, single-digit % of nights; ~35% of guests whose first booking is a hotel return to book a home within 365 days.
+Guest travel insurance revenue +~70% YoY. Single service fee 15.5% now on nearly all remaining hosts (completed October).
+Customer support cost per booking -17%+; ~40% of support issues resolved without a human (a third in Q2). 50+ products/features shipped, +~70%.
+New-business incentives and credits are contra-revenue.
+
+INCOME STATEMENT ($M) Q3 2025 / Q3 2026 / 9M 2025 / 9M 2026
+Revenue 4,095 / 4,869 / 9,463 / 11,155
+Cost of revenue 549 / 651 / 1,599 / 1,865
+Operations and support 365 / 393 / 1,000 / 1,080
+Product development 587 / 664 / 1,765 / 1,974
+Sales and marketing 639 / 762 / 1,893 / 2,388
+General and administrative 330 / 378 / 931 / 983
+Income from operations 1,625 / 2,021 / 2,275 / 2,865
+Interest income 180 / 182 / 543 / 520 ; Interest expense (6)/(45)/(17)/(103) ; Other income (expense) (7)/15/(57)/69
+Pretax 1,792 / 2,173 / 2,744 / 3,351 ; Tax 418 / 283 / 574 / 485 ; Net income 1,374 / 1,890 / 2,170 / 2,866
+Diluted EPS 2.21 / 3.16 / 3.47 / 4.77 ; diluted shares 621 / 597 / 626 / 600
+SBC 399 / 462 / 1,181 / 1,359
+Q3 2026 tax: $135M lower provision because Q3 2025 included a $213M valuation allowance on CAMT credits. FY2026 effective tax rate guided to the mid-teens (Q2 letter said high teens).
+
+CASH FLOW 9M 2025 / 9M 2026 ($M)
+Net cash from operations 4,120 / 4,486 ; Repurchases of common stock (2,694) / (2,851); Taxes paid on equity awards (431) / (534);
+Proceeds from long-term debt 2,478 (March 2026 senior notes); Principal repaid (2,000) (0% converts due 2026).
+Q3 OCF 1,508, capex (purchases of property and equipment) 82 (new New York office building, July), FCF 1,426. TTM FCF $4,904M, 35% margin.
+Quarterly FCF ($M): Q4'24 458, Q1'25 1,781, Q2'25 962, Q3'25 1,349, Q4'25 521, Q1'26 1,704, Q2'26 1,253, Q3'26 1,426.
+Adjusted EBITDA ($M): Q3'25 2,051 (50%), Q4'25 786 (28%), Q1'26 519 (19%), Q2'26 1,261 (35%), Q3'26 2,509 (52%).
+Revenue ($M): Q4'25 2,778; Q1'26 2,678; Q2'26 3,608; Q3'26 4,869; TTM 13,933.
+Net income ($M): Q4'25 341; Q1'26 160; Q2'26 816; Q3'26 1,890.
+
+BALANCE SHEET Sep 30, 2026 ($M): cash 7,272; short-term investments 5,318; funds receivable/held for customers 7,420; long-term debt 2,371; equity 9,312; unearned fees 1,536. Cash and other liquid assets (incl. restricted) $12.6B.
+Repurchased $0.7B in Q3; $2.7B left on the existing authorisation; NEW $12B authorisation announced Nov 5 on top. Fully diluted shares 665M (Sep 2024) -> 646M (Sep 2025) -> 628M (Sep 2026). Since Q3 2022 fully diluted count down ~10%; >$17B spent on repurchases plus employee tax withholding.
+New five-year $1.0B unsecured revolver entered Oct 30, 2026, replacing the 2022 facility.
+
+OUTLOOK (verbatim in substance)
+Q4 2026: revenue $3.22-3.28B (+16% to +18%, ~2 pts FX tailwind); implied take rate up slightly; GBV growth mid-teens with at least low double-digit nights growth; Adjusted EBITDA up YoY, margin down slightly vs Q4 2025 (28%) partly on timing of marketing.
+FY2026: revenue growth "high teens" (was at least mid-teens); Adjusted EBITDA margin about 36% (was at least 35.5%). Full-year Adjusted EBITDA margin expected modestly above FCF margin because of RNPL working-capital timing.
+"Although we're closely monitoring ongoing developments in EMEA" (letter); call: "we are not assuming a material persistent impact related to the unrest in Europe, specifically France or the conflict in the Middle East."
+
+Airbnb.org: from Oct 28, $0.10 of revenue per stay donated; $500M over five years.
+AI agent: own travel agent to start rolling out to guests in the first half of 2027.
+Amex Travel partnership launched Oct 22 (1M+ listings on Amex Travel).

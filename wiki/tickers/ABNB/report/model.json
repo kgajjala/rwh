@@ -1,0 +1,58 @@
+{
+ "spot": 179.16,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Diluted GAAP EPS (after stock-based compensation)",
+ "segment_names": {"NA": "North America", "EMEA": "EMEA", "LATAM": "Latin America", "APAC": "Asia Pacific"},
+ "base": {
+  "year": 2026,
+  "shares": 0.598,
+  "corp_pct": 0.0,
+  "other": 0.60,
+  "tax": 0.16,
+  "segments": {
+   "NA": {"rev": 5.969, "margin": 0.227},
+   "EMEA": {"rev": 5.583, "margin": 0.227},
+   "LATAM": {"rev": 1.469, "margin": 0.227},
+   "APAC": {"rev": 1.384, "margin": 0.227}
+  },
+  "sbc_pct": 0.127,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 25, "corp_pct": 0.0, "tax": 0.18,
+   "dilution": 0.014, "buyback": 0.045, "basis": "eps", "sbc_pct": 0.10,
+   "segments": {"NA": {"g": 0.11, "m": 0.31}, "EMEA": {"g": 0.135, "m": 0.31}, "LATAM": {"g": 0.19, "m": 0.31}, "APAC": {"g": 0.19, "m": 0.31}},
+   "tier": "Plausible",
+   "story": "The 2026 acceleration proves structural rather than a payment-timing lift: product, pricing and hotels keep nights growing at 10% or more, revenue compounds at about 13.5% to roughly $27B, the marketplace converts incremental revenue at 40%+ into a 31% GAAP operating margin after stock pay, and the market pays 25x for a still-growing marketplace."
+  },
+  "Base": {
+   "role": "base", "prob": 0.50, "pe": 22, "corp_pct": 0.0, "tax": 0.19,
+   "dilution": 0.015, "buyback": 0.040, "basis": "eps", "sbc_pct": 0.11,
+   "segments": {"NA": {"g": 0.085, "m": 0.27}, "EMEA": {"g": 0.11, "m": 0.27}, "LATAM": {"g": 0.15, "m": 0.27}, "APAC": {"g": 0.15, "m": 0.27}},
+   "tier": "Probable",
+   "story": "Growth settles from 17% toward 8% to 9% as Reserve Now, Pay Later and the foreign-exchange tailwind annualize; revenue compounds at about 10.8% to roughly $24B, incremental margins near 35% lift GAAP operating margin to 27%, tax normalizes to 19%, buybacks net of stock issuance retire 2.5% of shares a year, and a mature but still double-digit marketplace is worth 22x earnings."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.25, "pe": 14, "corp_pct": 0.0, "tax": 0.21,
+   "dilution": 0.017, "buyback": 0.028, "basis": "eps", "sbc_pct": 0.12,
+   "segments": {"NA": {"g": 0.03, "m": 0.21}, "EMEA": {"g": 0.05, "m": 0.21}, "LATAM": {"g": 0.09, "m": 0.21}, "APAC": {"g": 0.09, "m": 0.21}},
+   "tier": "Probable",
+   "story": "The 2026 lift reverses: the Reserve Now, Pay Later pull-forward and weaker comps turn growth to about 5% a year, European limits on city-center rentals and a travel slowdown hold the margin at 21% while marketing must rise to defend traffic from AI agents, and the multiple compresses to 14x, near where Booking trades today."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (9%/yr)", "target_return": 0.09, "pe": 22, "path": ["Base", "Bull"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 22, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.0494,
+ "optionality": [
+  {"name": "Hotels at scale beyond the Base (about $3B revenue at a 15% margin, 22x)", "prob": 0.25, "value": 15}
+ ]
+}

@@ -27,7 +27,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 
 | Ticker | Status | Last Updated | Punchline |
 |--------|--------|--------------|-----------|
-| [ABNB](wiki/tickers/ABNB/ABNB.md) | Paused | 2026-05-10 | Q1 2026 rev $2.68B (+18%) beat guide ~2pts; GBV $29.2B (+19%); FCF $1.7B; FY26 guide raised to low-to-mid teens / ≥35% EBITDA margin. Letter quantified cross-sell (25% Experiences → stays; 55% hotel → home) — multi-vertical evidenced. v2.14 migration + verb upgrade: **Initiate / Hold**. PW EV $189 (5-yr); R/R ~5.5:1; May 20 Summer Release next read. |
+| [ABNB](wiki/tickers/ABNB/ABNB.md) | Active | 2026-11-29 | **Watch.** Revenue growth hit a three-year high of 19% and the stock is up 54% from its low; at 33× GAAP earnings, PW EV $237 returns 5.8%/yr. Entry ≤$129. |
 | [ACLS](wiki/tickers/ACLS/ACLS.md) | Paused | 2026-05-10 | Q1 rev $199M beat (one-time settlement absorbed); EPS $0.72 beat; Q2 guide ≈$205M / ≈43% GM / $0.90 EPS *above consensus*; FY26 $839M reaffirmed. SiC H2 inflection commentary + memory growth; Veeco merger awaits China SAMR. v2.4→v2.14 migration; B. Riley PT $150→$180. PW EV $180 (5-yr); R/R ~2:1 spot / ~3:1 at entry. **Watch / Hold**; entry $95–115. |
 | [ACN](wiki/tickers/ACN/ACN.md) | Active | 2026-11-29 | **Watch** (entry ≤$168). Stock doubled from the June low; the Oct 14 framework is now priced. PW EV $272 returns 5.2%/yr vs the 13% hurdle; organic growth ~3%. |
 | [ADBE](wiki/tickers/ADBE/ADBE.md) | Active | 2026-10-21 | Pricing paused and creative tools given away; the buyback carries a 9.2%/yr return, below the 13% hurdle. **Watch**; entry ≤$216. |
@@ -83,7 +83,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [WING](wiki/tickers/WING/WING.md) | Paused | 2026-11-29 | Watch/Hold: three guide cuts and AUV −10% leave a 36×-earnings stock needing the Bull; PW EV $150 returns −0.1%/yr vs the 13% hurdle; entry ≤$84. |
 | [ZG](wiki/tickers/ZG/ZG.md) | Paused | 2026-11-29 | Zillow's audience share is at a record and Rentals is growing, but Preferred and 7% rates cut growth; PW return 10.0%/yr vs 13% hurdle. **Watch** ≤$27; holders Hold. |
 
-*55 tickers (44 Active / 11 Paused).*
+*55 tickers (45 Active / 10 Paused).*
 
 ## Frameworks Used
 

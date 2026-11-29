@@ -86,6 +86,7 @@ Anchored on the buyback-timing test, read from each page's §4 capital-allocatio
 
 | Ticker | Read |
 |---|---|
+| **ABNB** | **Steward (not Outsider)** — steady FCF-funded buybacks but programmatic; ~1/3 of cash returned just offsets stock pay; founders sold ~$821M Jun–Nov 2026, no buys. |
 | **LOW** | Ellison: 63-yr Dividend King + programmatic (not countercyclical) buybacks — peak repurchases FY2021–22 near COVID highs; FBM acquisition at 13.4× EBITDA at new-construction cycle peak. Impressive per-share execution but anti-Singleton timing pattern; Dividend King archetype confirms Steward. |
 | **PEP** | 54 consecutive dividend increases; ≈7:1 dividends-to-buybacks; Dividend King by definition. |
 | **PG** | 70 consecutive dividend increases; $16B+ annually; programmatic buybacks. Reference archetype for excellent-steward-not-Outsider. |

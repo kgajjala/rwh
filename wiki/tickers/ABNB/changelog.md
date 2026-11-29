@@ -4,6 +4,36 @@
 
 ---
 
+## [2026-11-29] — Resumed (Catch-Up)
+
+**Trigger**: Resume of a pause that began 2026-05-18 (last active baseline 2026-05-10, a v3 page at $141.49). Window May 10 – Nov 29 spans two earnings prints (Q2 Aug 6, Q3 Nov 5), the May 20 Summer Release, a $12B buyback authorization, a related-party AI-lab disclosure and about $821M of founder and officer stock sales. Done as a v7 full deep dive (Workflow A shape) with the window as the first update note: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm), [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm).
+**Sources**: `raw/ABNB/` (letters, call extracts, 10-Q and proxy extracts, Form 4 sweep, appearances sweep, market-data extract, XBRL) logged in `raw/ABNB/SOURCES.md`; [Yahoo Finance](https://finance.yahoo.com/quote/ABNB/) $179.16 (Nov 27 close).
+
+### Scorecard
+The prior page named thesis-break triggers, not three tests; the three that could resolve in the window:
+- Q2 2026 GBV growth at or above 8% — ✅ Pass — +16% (+15% ex-FX); Q3 +21%
+- FY2026 revenue growth stays above single digits at every update — ✅ Pass — guide went low-to-mid-teens → at least mid-teens → high teens
+- Summer Release advances hotels and services — ✅ Pass — hotels in 20 destinations on May 20, 60+ by Q3; still a single-digit share of nights
+
+### Changed
+- Page migrated v3 → v7: new Base/Bull/Bear model by region on GAAP EPS after stock pay; three new tests (Q4 nights ≥10%, marketing intensity, Europe) replace the old trigger list
+- Price $141.49 → $179.16 (+26.6%); 52-wk $115.53–$197.87; 33× FY26E GAAP EPS ($5.44) vs Booking 16× trailing
+- FY2026 guide: revenue growth low-to-mid-teens → high teens; Adj. EBITDA margin ≥35% → ~36%; Q4 guide revenue $3.22–3.28B
+- Q3 nights +16% but ≈13% ex-Reserve Now, Pay Later (peak per CFO); cancellations ≈19% (16% a year ago); S&M +26% in 9M vs revenue +18%
+- Capital: new $12B authorization (+$2.7B left); $2.5B notes issued and $2.0B converts repaid (March); $1.0B revolver (Oct 30); net cash ≈$10.2B
+- Governance: $7.1M IP sale to a Chesky-controlled AI lab (CTO holds equity; special committee approved); founders and officers sold ≈$821M Jun–Nov, no purchases; Chesky 10b5-1 plan for up to 3.15M shares to May 2027
+- Outsider grade: Steward (not Outsider) — programmatic FCF-funded buybacks, mildly price-sensitive, offset ≈a third of cash returned against stock pay, founders selling. BAIT Double (A+T), unchanged
+
+### Status
+- **Thesis**: Unchanged on the business (strengthened on growth), weakened on price: the stock now pays for the acceleration
+- **PW EV**: $189 (old page, FCF basis) → $237 · **PW return/yr**: 6.0% → 5.8% (hurdle 13%) · **R/R**: 5.5:1 → 2.0:1 · **BAIT**: Double (A/T), unchanged
+- **Scenarios (5-yr, FY2031)**: Bear $87 (25%, −51%) · Base $241 (50%, +34%) · Bull $365 (25%, +104%) · PW EV $237 (+32%); Entry $129
+- **Verbs**: non-holder Watch (entry ≤$129; was Initiate) · holder Hold (was Add on dips / Hold above $140)
+
+**Next trigger**: Q4 2026 report and FY2027 guide, February 11, 2027 (nights ≥10%, marketing ≤22% of revenue, EMEA ≥10%).
+
+---
+
 ## [2026-05-18] — Paused (Workflow C.1)
 
 **Trigger**: User-directed pause — no longer tracking this ticker.

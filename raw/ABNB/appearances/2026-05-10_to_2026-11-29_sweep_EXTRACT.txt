@@ -1,0 +1,6 @@
+APPEARANCES SWEEP (R9), window May 10 - Nov 29, 2026
+(a) IR events page: not reachable by script; upcoming: Q4 2026 earnings Feb 11, 2027 (Yahoo). No investor day found.
+(b) Earnings-day CEO/CFO media: none located for Aug 6 or Nov 5 (searches for CNBC/Bloomberg hits returned only Feb 13 and Jan 2026 CNBC interviews).
+(c) Podcasts/non-financial: Chesky on "How I Built This" with Guy Raz, ~Nov 2, 2026, summarised by Fortune on Nov 4 (https://fortune.com/2026/11/04/airbnb-brian-chesky-founder-mode-executive-team/): "Almost the entire exec team left"; "left or they didn't want to work for me"; "naturally a terrible CEO" while "a great founder"; reviewed ~70 drafts of one press release. Audio not heard; Fortune summary via WebFetch.
+(d) Conferences / other: Skift Jun 17, 2026 "Why Chesky Is Building His AI Lab Outside Airbnb" (paywalled; said the lab is separate from Airbnb, funded by Chesky and outside investors; Chesky had told investors Airbnb would do no model training or GPU buildout). Bloomberg Law reported the plan earlier. No conference fireside transcript found (searches did not surface one).
+Event: May 20 Summer Release (company event, product announcements).

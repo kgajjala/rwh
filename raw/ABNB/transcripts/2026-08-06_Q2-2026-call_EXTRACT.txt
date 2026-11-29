@@ -1,0 +1,14 @@
+SOURCE: Airbnb Q2 2026 earnings call, Aug 6, 2026
+URL: https://www.fool.com/earnings/call-transcripts/2026/08/13/airbnb-abnb-q2-2026-earnings-call-transcript/
+METHOD: full page read in the built-in browser 2026-11-29 (61K chars); prepared remarks and keyword passages copied verbatim; the Q&A was searched by keyword, not read in full. Secondary transcript; no second cross-check.
+
+CHESKY: "Over the first half of 2026, we've delivered some of the strongest results in years. In Q2, that momentum accelerated."
+"there was no single product, there's no single partnership or initiative that explains our results. It's a combination of stronger execution, a world-class team, and an innovation model that is accelerated by AI... There is no silver bullet."
+"Nearly 45% of issues that start with our AI assistant are now resolved without a human agent" ; support cost per booking -16%.
+"Roughly 35% of first-time hotel guests return to Airbnb to book a home... hotel nights are growing approximately three times faster than our homes business."
+Event strategy: World Cup official partner; "More than 150,000 homes across host cities were listed on Airbnb for the first time".
+MERTZ: "Despite the ongoing conflict in the Middle East... the impact to our business from the conflict was less than we had anticipated."
+"Approximately half of our active listings are now subject to the single service fee."
+"For the full year, we expect our implied take rate to be relatively flat compared to 2025, accounting for the timing of bookings versus check-in with Reserve Now, Pay Later, as well as higher customer incentives related to new businesses during 2026."
+"absent the impact of Reserve Now, Pay Later bookings, which defer guest payments from the time of booking closer to the date of stay, we expect that unearned fees would have grown year-over-year in Q2."
+"In Q3, we are not assuming any significant impact related to the conflict in the Middle East."

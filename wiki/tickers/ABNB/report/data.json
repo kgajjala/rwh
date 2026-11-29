@@ -1,0 +1,1795 @@
+{
+ "meta": {
+  "ticker": "ABNB",
+  "company": "Airbnb, Inc.",
+  "title": "Airbnb, Growing Again at 33 Times Earnings",
+  "dek": "Revenue is growing 19%, the fastest in more than three years, and the stock is up 54% from its February low. At 33 times GAAP earnings it costs twice what Booking does. How much of the acceleration will last, and what does that premium assume?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 179.16,
+  "price_note": "Nov 27, 2026 close (half session)",
+  "price_url": "https://finance.yahoo.com/quote/ABNB/",
+  "range52": [
+   115.53,
+   197.87
+  ],
+  "type": "Two-sided travel marketplace (stays, experiences, services, hotels); take-rate model",
+  "stage": "scaling",
+  "cyclical": "Yes",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#c8203f",
+   "dark": "#ff7d92"
+  },
+  "html_name": "ABNB-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../ABNB.md"
+ },
+ "verdict": {
+  "sentence": "A very good marketplace growing at its fastest in three years, but at 33 times GAAP earnings the price already pays for the growth; the probability-weighted case returns [[pw_return]] a year against the 13% hurdle because I expect the multiple to fall.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "Q4 2026 nights and seats booked grow less than 10% (February 11, 2027) as the Reserve Now, Pay Later lift fades, which would show the acceleration was mostly payment timing.",
+  "multiple_label": "FY26E GAAP P/E",
+  "multiple": "≈33×",
+  "bait": "Double (A+T)",
+  "moat": "Wide, stable",
+  "next": "Feb 11, 2027 (Q4 2026)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "At $179 the market pays 33 times this year's GAAP earnings of about [[Base.eps0]], twice Booking's trailing multiple. The business earns credit: revenue is growing 19%, underlying nights about 13%, and my Base case compounds EPS at [[Base.cagr]] a year. But Reserve Now, Pay Later added three points to Q3 nights and management says that was the peak, a weaker dollar added three points to revenue, and marketing is growing faster than sales. Stock pay takes 35% of free cash flow, so the yield to an owner is 2.9%, not the 4.8% on the screen. To earn an ordinary 9% a year at a 22 times exit, 2031 EPS needs to be [[Priced-in.eps]], well above my Base of [[Base.eps]]; the Bear probability at which the price earns even 9% is [[implied_bear]], against the 25% I assign. The one number that decides the debate is Q4 nights growth against a guide of at least low double digits (February 11): below 10% says the lift was timing. The founders sold about $821 million of stock since June and the CEO has an outside AI lab that now licenses IP to Airbnb, which keeps the Outsider grade at Steward. The weighted case returns [[pw_return]] a year, and 13% needs about [[entry]].",
+ "tests": [
+  {
+   "claim": "That the acceleration survives the fading of Reserve Now, Pay Later.",
+   "test": "in the Q4 2026 report (February 11, 2027), Nights and Seats Booked grow at least 10% year over year (guide: at least low double digits) and revenue lands within or above the $3.22–3.28B range.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]**, entry [[test1.entry]]."
+  },
+  {
+   "claim": "That growth is not being bought with marketing.",
+   "test": "FY2026 sales and marketing at or below 22% of revenue (9M: 21.4%) and Q4 Adjusted EBITDA margin at or above 27% (guide: slightly below 28%), with the FY2027 guide implying a margin at or above 36%.",
+   "shift": {
+    "case": "Base",
+    "eps": 9.8
+   },
+   "if_fail": "Base 2031 EPS cut to about $9.80, a 24% operating margin instead of 27% (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]**, entry [[test2.entry]]."
+  },
+  {
+   "claim": "That Europe holds as the new rules take effect.",
+   "test": "EMEA Nights and Seats Booked grow at least 10% in Q4 2026 (Q3: mid-teens) with no new city-level cap that removes more than 1% of European listings announced before the Q4 report.",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**, entry [[test3.entry]]."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Resumed: Q2 and Q3 beats, $12B buyback, stock +27% since the May read",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Q2 2026 GBV growth at or above 8% (old trigger: below 8% breaks the thesis)",
+     "result": "pass",
+     "evidence": "Q2 GBV +16% (+15% ex-FX); Q3 +21%"
+    },
+    {
+     "test": "FY2026 revenue growth stays above single digits at every update (old trigger)",
+     "result": "pass",
+     "evidence": "guide raised from low-to-mid-teens to at least mid-teens (Aug 6) to high teens (Nov 5)"
+    },
+    {
+     "test": "The Summer Release advances hotels and services (old trigger)",
+     "result": "pass",
+     "evidence": "hotels in 20 destinations on May 20 and in 60+ by Q3; car rental and grocery services launched; still a single-digit share of nights"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2025",
+    "9M 2026",
+    "9M growth"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Revenue by region**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "North America",
+      "4,638",
+      "5,006",
+      "5,196",
+      "4,050",
+      "4,674",
+      "+15.4%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "EMEA",
+      "3,615",
+      "4,135",
+      "4,729",
+      "3,799",
+      "4,470",
+      "+17.7%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Latin America",
+      "824",
+      "969",
+      "1,160",
+      "809",
+      "1,048",
+      {
+       "v": "+29.5%",
+       "cls": "pos"
+      }
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Asia Pacific",
+      "840",
+      "992",
+      "1,156",
+      "805",
+      "963",
+      "+19.6%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Total revenue",
+      "9,917",
+      "11,102",
+      "12,241",
+      "9,463",
+      "11,155",
+      "+17.9%"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "**Profit and volume**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Operating income (GAAP)",
+      "1,518",
+      "2,553",
+      "2,544",
+      "2,275",
+      "2,865",
+      "+25.9%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "15.3%",
+      "23.0%",
+      "20.8%",
+      "24.0%",
+      {
+       "v": "25.7%",
+       "cls": "pos"
+      },
+      "+1.7 pts"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net income",
+      "4,792*",
+      "2,648",
+      "2,511",
+      "2,170",
+      "2,866",
+      "+32.1%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Gross booking value ($B)",
+      "73.3",
+      "81.8",
+      "91.3",
+      "70.9",
+      "84.1",
+      "+18.6%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Nights and Seats Booked (M)",
+      "—",
+      "492",
+      "533",
+      "411.1",
+      "459.5",
+      "+11.8%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm) (regions, 2023–25), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm) and [Q3 shareholder letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm) (nine months), [SEC XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json). FY2023 net income includes a $2.7B release of a tax valuation allowance. Airbnb reports one segment; region is by listing location. 2023 GBV is from the prior page [link pending]. Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Year over year",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "$2.78B, +12%",
+     "$2.68B, +18%",
+     "$3.61B, +17%",
+     {
+      "v": "**$4.87B, +19%**",
+      "cls": "pos"
+     },
+     "$3.22–3.28B, +16% to +18%"
+    ],
+    [
+     "Revenue ex-FX",
+     "—",
+     "+15%",
+     "+13%",
+     "+16%",
+     "≈ +14% to +16% (about 2 pts FX)"
+    ],
+    [
+     "Gross booking value",
+     "$20.4B, +16%",
+     "$29.2B, +19% (+13% ex-FX)",
+     "$27.2B, +16% (+15%)",
+     {
+      "v": "**$27.7B, +21%**",
+      "cls": "pos"
+     },
+     "Mid-teens"
+    ],
+    [
+     "Nights and Seats Booked",
+     "121.9M, +10%",
+     "156.2M, +9%",
+     "148.3M, +10%",
+     {
+      "v": "**155.0M, +16%** (≈ +13% ex-RNPL)",
+      "cls": "pos"
+     },
+     "At least low double digits"
+    ],
+    [
+     "Average daily rate",
+     "$168, +6%",
+     "$187, +9% (+4% ex-FX)",
+     "$184, +5%",
+     "$179, +4%",
+     "Modest increase"
+    ],
+    [
+     "Implied take rate (revenue ÷ GBV)",
+     "13.6%",
+     "9.2%",
+     "13.2%, in line",
+     {
+      "v": "17.6%, down slightly",
+      "cls": "neg"
+     },
+     "Up slightly"
+    ],
+    [
+     "Operating margin (GAAP)",
+     "9.7%",
+     "3.2%",
+     "21.0%",
+     "41.5%",
+     "—"
+    ],
+    [
+     "Adjusted EBITDA margin",
+     "28%",
+     "19%",
+     "35%",
+     {
+      "v": "52%",
+      "cls": "pos"
+     },
+     "Down slightly vs 28%"
+    ],
+    [
+     "Net income",
+     "$341M",
+     "$160M",
+     "$816M",
+     "$1,890M",
+     "—"
+    ],
+    [
+     "Diluted EPS",
+     "≈$0.56",
+     "$0.26",
+     "≈$1.37",
+     "$3.16",
+     "—"
+    ],
+    [
+     "Free cash flow",
+     "$521M",
+     "$1,704M",
+     "$1,253M",
+     "$1,426M",
+     "—"
+    ],
+    [
+     "Buybacks",
+     "$1.1B",
+     "$1.1B",
+     "$1.1B",
+     "$0.7B",
+     "$12B new authorization"
+    ]
+   ],
+   "note": "Source: [Q3 shareholder letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm) (quarterly series and reconciliations), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526337928/d70413dex991.htm), Q1 figures from the prior page (Q1 2026 letter, [link pending]) and [10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm). Q1 operating income is nine-month operating income less Q2 and Q3 [Derived]. EPS for Q4 2025 and Q2 2026 is net income ÷ diluted shares [Derived]. The 13% ex-RNPL nights figure is the CFO's on the [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt). Built with Claude."
+  },
+  "bridge": {
+   "columns": [
+    "Guide history",
+    "Feb 12",
+    "May 7",
+    "Aug 6",
+    "Nov 5"
+   ],
+   "rows": [
+    [
+     "Full-year revenue growth",
+     "Low double digits (per the CFO on Nov 5)",
+     "Low to mid-teens",
+     "At least mid-teens",
+     {
+      "v": "**High teens**",
+      "cls": "pos"
+     }
+    ],
+    [
+     "Full-year Adjusted EBITDA margin",
+     "n/d",
+     "At least 35%",
+     "At least 35.5%",
+     {
+      "v": "**About 36%**",
+      "cls": "pos"
+     }
+    ],
+    [
+     "Next-quarter revenue guide",
+     "n/d",
+     "Q2: $3.54–3.60B",
+     "Q3: $4.69–4.77B",
+     "Q4: $3.22–3.28B"
+    ],
+    [
+     "What that quarter delivered",
+     "—",
+     "$3.608B (+$8M over the top)",
+     {
+      "v": "$4.869B (+$99M over the top)",
+      "cls": "pos"
+     },
+     "Pending (Feb 11, 2027)"
+    ]
+   ],
+   "note": "Source: [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526337928/d70413dex991.htm), [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm); May 7 guide from the prior page's summary of the Q1 letter [link pending]. The February guide was not read; the 'beginning of the year' figure is from the CFO's Nov 5 remarks. Built with Claude."
+  },
+  "unit_econ": {
+   "columns": [
+    "Per $100 of GBV",
+    "9M 2025",
+    "9M 2026",
+    "Marketing +$1",
+    "Take rate −0.5 pt",
+    "Ops and support −20%"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "13.35",
+     "13.26",
+     "13.26",
+     {
+      "v": "12.76",
+      "cls": "neg"
+     },
+     "13.26"
+    ],
+    [
+     "Cost of revenue",
+     "2.26",
+     "2.22",
+     "2.22",
+     "2.22",
+     "2.22"
+    ],
+    [
+     "Operations and support",
+     "1.41",
+     "1.28",
+     "1.28",
+     "1.28",
+     {
+      "v": "1.03",
+      "cls": "pos"
+     }
+    ],
+    [
+     "Product development",
+     "2.49",
+     "2.35",
+     "2.35",
+     "2.35",
+     "2.35"
+    ],
+    [
+     "Sales and marketing",
+     "2.67",
+     "2.84",
+     {
+      "v": "3.84",
+      "cls": "neg"
+     },
+     "2.84",
+     "2.84"
+    ],
+    [
+     "General and administrative",
+     "1.31",
+     "1.17",
+     "1.17",
+     "1.17",
+     "1.17"
+    ],
+    {
+     "cells": [
+      "Operating income",
+      "3.21",
+      "3.41",
+      {
+       "v": "2.41",
+       "cls": "neg"
+      },
+      {
+       "v": "2.91",
+       "cls": "neg"
+      },
+      {
+       "v": "3.66",
+       "cls": "pos"
+      }
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating margin",
+     "24.0%",
+     "25.7%",
+     {
+      "v": "18.1%",
+      "cls": "neg"
+     },
+     {
+      "v": "22.8%",
+      "cls": "neg"
+     },
+     {
+      "v": "27.6%",
+      "cls": "pos"
+     }
+    ],
+    [
+     "Stock-based compensation inside the costs",
+     "1.67",
+     "1.62",
+     "1.62",
+     "1.62",
+     "1.62"
+    ],
+    [
+     "Operating income before stock pay",
+     "4.88",
+     "5.03",
+     "4.03",
+     "4.53",
+     "5.29"
+    ]
+   ],
+   "note": "Source: nine-month income statements in the [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm) divided by nine-month GBV ($70.9B and $84.1B). The three right-hand columns apply one change to the 9M 2026 column and are an illustration, not a forecast [Derived]. The last row of the reported statements is the 25.7% (2026) and 24.0% (2025) operating margin in the first two columns; costs include stock pay. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "9M 2026 revenue",
+    "Share",
+    "9M growth",
+    "~Exposure to the debate",
+    "~Main threat"
+   ],
+   "rows": [
+    [
+     "**1 · North America**",
+     "$4,674M",
+     "42%",
+     "+15.4% (Q3 +20%)",
+     "High: nights at a four-year high, helped by the payment-terms lift; ADR +6%",
+     "Fading RNPL lift, inbound travel, city caps"
+    ],
+    [
+     "**2 · EMEA**",
+     "$4,470M",
+     "40%",
+     "+17.7% (Q3 +17%)",
+     "High: summer-heavy, currency tailwind, rules arriving",
+     "EU short-term rental regulation, France unrest, Booking's Q4 guide"
+    ],
+    [
+     "**3 · Latin America**",
+     "$1,048M",
+     "9%",
+     {
+      "v": "+29.5%",
+      "cls": "pos"
+     },
+     "Moderate: Brazil over 30%, but ADR growth is mostly currency",
+     "Currency, macro"
+    ],
+    [
+     "**4 · Asia Pacific**",
+     "$963M",
+     "9%",
+     "+19.6%",
+     "Low to moderate: India over 60%, Japan low-20s",
+     "Execution; ADR flat"
+    ]
+   ],
+   "note": "Revenue is a proxy because profit by region is not disclosed. Source: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm), [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm); exposure reads are the author's. Built with Claude."
+  },
+  "profit_bridge": {
+   "columns": [
+    "$ Billion",
+    "FY2024",
+    "FY2025",
+    "9M 2026"
+   ],
+   "rows": [
+    [
+     "Adjusted EBITDA",
+     "4.04",
+     "4.30",
+     "4.29"
+    ],
+    [
+     "Less stock-based compensation",
+     {
+      "v": "(1.41)",
+      "cls": "neg"
+     },
+     {
+      "v": "(1.59)",
+      "cls": "neg"
+     },
+     {
+      "v": "(1.36)",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Less depreciation, lodging taxes and other",
+     "(0.08)",
+     "(0.16)",
+     "(0.07)"
+    ],
+    {
+     "cells": [
+      "Operating income (GAAP)",
+      "2.55",
+      "2.54",
+      "2.87"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Interest income net of interest expense and other",
+     "0.78",
+     "0.59",
+     "0.49"
+    ],
+    [
+     "Income taxes",
+     "(0.68)",
+     "(0.63)",
+     "(0.49)"
+    ],
+    {
+     "cells": [
+      "Net income",
+      "2.65",
+      "2.51",
+      "2.87"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "**Memo**",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Effective tax rate",
+      "20.5%",
+      "20.0%",
+      {
+       "v": "14.5%",
+       "cls": "pos"
+      }
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Interest income (gross)",
+      "0.82",
+      "0.71",
+      "0.52"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Free cash flow",
+      "4.48",
+      "4.61",
+      "4.38"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Free cash flow less stock pay (owner earnings)",
+      "3.08",
+      "3.02",
+      "3.02"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Stock pay ÷ free cash flow",
+      "31%",
+      "35%",
+      "31%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Buybacks plus taxes paid on vesting shares",
+      "4.06",
+      "4.35",
+      "3.39"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "… as % of free cash flow",
+      "91%",
+      "94%",
+      "77%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm) reconciliation, [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm), [SEC XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json). Adjusted EBITDA excludes stock pay, lodging and withholding-tax items and depreciation; 'other' is the balancing item [Derived]. FY2024 buyback and withholding from XBRL ($3.43B and $0.63B). Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "Deal",
+    "Price",
+    "What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2019",
+     "HotelTonight",
+     "≈$0.4B [Estimate, from memory]",
+     "Folded into the app; Airbnb's 2026 hotels push is the first sign of strategic use. No separate returns disclosed",
+     "Unclear"
+    ],
+    [
+     "2017–2023",
+     "Small tuck-ins (Luxury Retreats and others)",
+     "Not disclosed",
+     "Goodwill is $754M in total (XBRL), so nothing has changed the economics",
+     "Unclear"
+    ],
+    [
+     "Nov 2026",
+     "IP sale to a Chesky-controlled AI lab",
+     "$7.1M received",
+     "Airbnb gets an option to invest in later rounds and a license; approved by a special committee. The amount is trivial; the structure is a related-party link",
+     "Too early"
+    ]
+   ],
+   "note": "Source: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm) (AI lab), [SEC XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json) (goodwill). Earlier deals are not re-read from the 10-Ks in this update [link pending]. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "YoY",
+    "Diluted EPS",
+    "OCF",
+    "SBC",
+    "Capex",
+    "FCF",
+    "Buybacks",
+    "% FCF",
+    "Tax paid on vesting",
+    "Debt",
+    "Dil. shares (M)"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "5.99",
+     "+77.4%",
+     "−$0.57",
+     "2.31",
+     "0.90",
+     "0.03",
+     "2.29",
+     "0.00",
+     "0%",
+     "0.18",
+     "1.98",
+     "616"
+    ],
+    [
+     "FY2022",
+     "8.40",
+     "+40.2%",
+     "$2.78",
+     "3.43",
+     "0.93",
+     "0.03",
+     "3.41",
+     "1.50",
+     "44%",
+     "0.61",
+     "1.99",
+     "680"
+    ],
+    [
+     "FY2023",
+     "9.92",
+     "+18.1%",
+     "$7.24*",
+     "3.88",
+     "1.12",
+     "0.03",
+     "3.85",
+     "2.25",
+     "58%",
+     "1.22",
+     "1.99",
+     "662"
+    ],
+    [
+     "FY2024",
+     "11.10",
+     "+11.9%",
+     "$4.11",
+     "4.52",
+     "1.41",
+     "0.03",
+     "4.48",
+     "3.43",
+     "77%",
+     "0.63",
+     "2.00",
+     "645"
+    ],
+    [
+     "FY2025",
+     "12.24",
+     "+10.3%",
+     "$4.03",
+     "4.65",
+     "1.59",
+     "0.03",
+     "4.61",
+     "3.79",
+     "82%",
+     "0.56",
+     "2.00",
+     "623"
+    ],
+    [
+     "9M 2026",
+     "11.16",
+     "+17.9%",
+     "$4.77",
+     "4.49",
+     "1.36",
+     "0.10",
+     "4.38",
+     "2.85",
+     "65%",
+     "0.53",
+     "2.37",
+     "600"
+    ],
+    {
+     "cells": [
+      "FY2022–25 cumulative",
+      "—",
+      "—",
+      "—",
+      "16.48",
+      "5.05",
+      "0.12",
+      "16.36",
+      "10.97",
+      "67%",
+      "3.02",
+      "—",
+      "−5.9% (FY23–25)"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: [SEC XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json), [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm). FCF = OCF − capex [Derived]; EPS before 2026 is net income ÷ weighted diluted shares [Derived]. *FY2023 includes a $2.7B tax valuation-allowance release. Capex before 2024 is about $25–35M a year (XBRL stops at 2022; later years from FCF reconciliations). Buybacks plus tax paid on vesting were 86% of FY2022–25 free cash flow. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size / weight",
+    "What it pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "**CEO salary and bonus**",
+     "$1 salary; no bonus",
+     "Nothing",
+     "—"
+    ],
+    [
+     "**CEO multi-year award**",
+     "12M RSUs in 10 tranches of 1.2M (Nov 2021–Nov 2030)",
+     "60-day average share price above $125, $165, $205, $245, $285, $325, $365, $405, $445, $485",
+     "Two tranches vested; the third needs $205, 14% above $179"
+    ],
+    [
+     "**Other executives: bonus**",
+     "Target 60–100% of salary; capped at 120%",
+     "Four priorities: business performance (growth and margin), perfecting the core, global markets, foundation",
+     "Paid **100%** of target for 2025, a year net income fell 5%"
+    ],
+    [
+     "**Other executives: equity**",
+     "70% time-based RSUs, 30% options",
+     "Share price over time",
+     "Annual grants; options 30%"
+    ],
+    {
+     "cells": [
+      "**Return on invested capital**",
+      "0%",
+      "Not a metric in any plan",
+      "—"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: [2026 proxy statement](https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm) (CD&A; extract in raw/ABNB/proxy). The founders' Nominating and Voting agreements and Class B shares give them control rights; their nomination right ends if a founder's holding falls below 10% of his September 2020 shares. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "5.99",
+     "8.40",
+     "9.92",
+     "11.10",
+     "**12.24**",
+     "**≈14.4**"
+    ],
+    [
+     "Revenue growth",
+     "+77.4%",
+     "+40.2%",
+     "+18.1%",
+     "+11.9%",
+     "+10.3%",
+     {
+      "v": "+17.7%",
+      "cls": "pos"
+     }
+    ],
+    [
+     "Gross booking value",
+     "—",
+     "63.2",
+     "73.3",
+     "81.8",
+     "91.3",
+     "≈107.6 [Estimate]"
+    ],
+    [
+     "Nights and Seats Booked (M)",
+     "—",
+     "—",
+     "—",
+     "492",
+     "533",
+     "≈595 [Estimate]"
+    ],
+    [
+     "Implied take rate",
+     "—",
+     "13.3%",
+     "13.5%",
+     "13.6%",
+     "13.4%",
+     "≈13.4%"
+    ],
+    [
+     "Operating income (GAAP)",
+     "0.43",
+     "1.80",
+     "1.52",
+     "2.55",
+     "2.54",
+     "≈3.28"
+    ],
+    [
+     "Operating margin (GAAP)",
+     "7.2%",
+     "21.5%",
+     "15.3%",
+     "23.0%",
+     "20.8%",
+     "≈22.7%"
+    ],
+    [
+     "Adjusted EBITDA margin",
+     "—",
+     "≈34.5%",
+     "≈37.6%",
+     "36%",
+     "35%",
+     "≈36% (guide)"
+    ],
+    [
+     "Net income",
+     "−0.35",
+     "1.89",
+     "4.79*",
+     "2.65",
+     "2.51",
+     "≈3.26"
+    ],
+    [
+     "Diluted EPS",
+     "−$0.57",
+     "$2.78",
+     "$7.24*",
+     "$4.11",
+     "$4.03",
+     "≈$5.44"
+    ],
+    [
+     "Operating cash flow",
+     "2.31",
+     "3.43",
+     "3.88",
+     "4.52",
+     "4.65",
+     "≈5.0"
+    ],
+    [
+     "Capex",
+     "0.03",
+     "0.03",
+     "0.03",
+     "0.03",
+     "0.03",
+     "≈0.13 (New York office)"
+    ],
+    [
+     "Maintenance capex (est.)",
+     "0.03",
+     "0.03",
+     "0.03",
+     "0.03",
+     "0.03",
+     "≈0.03"
+    ],
+    [
+     "Free cash flow",
+     "2.29",
+     "3.41",
+     "3.85",
+     "4.48",
+     "4.61",
+     "≈4.9"
+    ],
+    [
+     "Stock-based compensation",
+     "0.90",
+     "0.93",
+     "1.12",
+     "1.41",
+     "1.59",
+     "≈1.83"
+    ],
+    [
+     "**Owner earnings (FCF − SBC)**",
+     "1.39",
+     "2.48",
+     "2.73",
+     "3.08",
+     "**3.02**",
+     "≈3.07"
+    ],
+    [
+     "Owner earnings per diluted share",
+     "$2.26",
+     "$3.65",
+     "$4.12",
+     "$4.78",
+     "$4.85",
+     "≈$5.13"
+    ],
+    [
+     "Owner earnings ÷ net income",
+     "n/m",
+     "131%",
+     "57%*",
+     "116%",
+     "120%",
+     "≈94%"
+    ],
+    [
+     "Buybacks",
+     "0.00",
+     "1.50",
+     "2.25",
+     "3.43",
+     "3.79",
+     "9M 2.85"
+    ],
+    [
+     "Tax paid on vesting shares",
+     "0.18",
+     "0.61",
+     "1.22",
+     "0.63",
+     "0.56",
+     "9M 0.53"
+    ],
+    [
+     "Diluted shares (M)",
+     "616",
+     "680",
+     "662",
+     "645",
+     "623",
+     "≈598"
+    ],
+    [
+     "Net share change",
+     "—",
+     "—",
+     "−2.6%",
+     "−2.6%",
+     "−3.4%",
+     "≈−4.0%"
+    ],
+    [
+     "SBC % of revenue",
+     "15.0%",
+     "11.1%",
+     "11.3%",
+     "12.7%",
+     "13.0%",
+     "≈12.7%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "65%",
+     "38%",
+     "41%",
+     "46%",
+     {
+      "v": "53%",
+      "cls": "neg"
+     },
+     {
+      "v": "≈60%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "SBC ÷ free cash flow",
+     "39%",
+     "27%",
+     "29%",
+     "31%",
+     "35%",
+     "≈37%"
+    ],
+    [
+     "Sales and marketing, % of revenue",
+     "19.8%",
+     "18.1%",
+     "17.8%",
+     "19.3%",
+     "21.1%",
+     {
+      "v": "9M 21.4%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Cash and short-term investments",
+     "8.32",
+     "9.62",
+     "10.07",
+     "10.61",
+     "11.01",
+     "12.59 (Sep 30)"
+    ],
+    [
+     "Debt (carrying)",
+     "1.98",
+     "1.99",
+     "1.99",
+     "2.00",
+     "2.00",
+     "2.37"
+    ],
+    [
+     "Net cash",
+     "6.34",
+     "7.63",
+     "8.08",
+     "8.61",
+     "9.01",
+     "10.22"
+    ],
+    [
+     "Interest coverage (operating income ÷ interest expense)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "≈59×",
+     "≈22×"
+    ],
+    [
+     "Nearest maturity",
+     "—",
+     "—",
+     "—",
+     "—",
+     "$2.0B 0% converts, Mar 2026 (repaid)",
+     "$850M 4.40% notes, Mar 2029"
+    ],
+    [
+     "Operating capital (PP&E + goodwill)",
+     "0.81",
+     "0.77",
+     "0.91",
+     "0.90",
+     "0.86",
+     "—"
+    ],
+    [
+     "NOPAT (operating income × 79%)",
+     "0.34",
+     "1.42",
+     "1.20",
+     "2.02",
+     "2.01",
+     "—"
+    ],
+    [
+     "ROIC on operating capital",
+     "42%",
+     "184%",
+     "131%",
+     "225%",
+     "233%",
+     "n/m"
+    ],
+    [
+     "3-year ROIIC",
+     "—",
+     "—",
+     "—",
+     "—",
+     "n/m (capital flat)",
+     "—"
+    ],
+    [
+     "Reinvestment rate (capex ÷ NOPAT)",
+     "7%",
+     "2%",
+     "3%",
+     "2%",
+     "2%",
+     "≈5%"
+    ]
+   ],
+   "note": "Source: [SEC XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json) (revenue, operating income, net income, OCF, SBC, buybacks, tax paid on vesting, shares, balance sheet), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm) (GBV, nights, Adjusted EBITDA, FCF), [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm), prior page for FY2022–23 GBV and Adjusted EBITDA [link pending]. FY2026E = nine months reported plus the middle of the Q4 guide; GBV and nights use the Q4 guide of mid-teens and low double digits [Estimate]. EPS = net income ÷ weighted diluted shares [Derived]; FY2021–22 shares include classes that distort the per-share trend. *FY2023 includes a $2.7B tax release. Tax at 21% for NOPAT [Estimate]. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Contribution now",
+    "Runway",
+    "~Evidence",
+    "Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Mid single digits (travel); alternative accommodations growing faster",
+     "Indefinite",
+     "Booking's alternative accommodations room nights +7%, 37% of its mix",
+     "—",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "**Positive**: Airbnb nights +16% vs Booking alternative +7%",
+     "3–5 yrs",
+     "First-time bookers +13%; all five core markets accelerated",
+     "Product conversion, app (66% of nights)",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "ADR +4% to +5%; larger homes growing fastest",
+     "2–3 yrs",
+     "Bedroom nights +12% in Q2; dynamic pricing may lower prices",
+     "Pricing is 'one of the biggest levers'",
+     "Scaling"
+    ],
+    [
+     "Attach / new products",
+     "Insurance revenue +~70%, a single-digit share of bookings; services, experiences, RNPL",
+     "3–5 yrs",
+     "Hotels single-digit % of nights; 35% of first-time hotel guests later book a home",
+     "Loyalty under study; sponsored listings inside the AI agent",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "Expansion markets growing about twice the core",
+     "5+ yrs",
+     "Brazil +30%, India +60%, Japan low-20s (origin net nights)",
+     "Local product and marketing",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "None",
+     "—",
+     "Goodwill $754M",
+     "No stated plan",
+     "n/a"
+    ],
+    [
+     "Margin",
+     "+1 pt in 2026",
+     "2–3 yrs",
+     "Support cost per booking −17%; sales and marketing +26% in 9M",
+     "Reinvest upside into growth",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "−2.5% to −4% a year",
+     "While cash flow lasts",
+     "Diluted 645M to 623M in 2025; $12B authorization",
+     "Buy back to offset stock pay and shrink",
+     "Proven"
+    ]
+   ],
+   "note": "Source: [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt), [Q3 letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm), [Q2 call](../../../raw/ABNB/transcripts/2026-08-06_Q2-2026-call_EXTRACT.txt), [market data extract](../../../raw/ABNB/press-releases/2026-05-20_Summer-Release_and-market-data_EXTRACT.txt) (Booking). Stage and runway are the author's reads. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Network economies** (unique supply plus two-sided liquidity) and **branding** (direct traffic, app)",
+     "Chesky claims over 60% of inventory is exclusive [unverified]; 66% of nights on the app; over 90% of stays involve host messaging"
+    ],
+    [
+     "Trend",
+     "**Stable to widening**",
+     "Nights +16% vs Booking's alternative accommodations +7%; first-time bookers +13%; Booking now adds supply and hired its accommodations head away"
+    ],
+    [
+     "Profit pool",
+     "Airbnb keeps 13.3% of GBV; hosts and payment processors take the rest",
+     "Merchant fees $1.5B in 9M (13.5% of revenue); single 15.5% host fee now almost universal; insurance and services add take rate"
+    ],
+    [
+     "Customer",
+     "Groups of about three; Gen Z the fastest-growing segment; the job is a whole-home trip with a host",
+     "Retention, cohorts and CAC are not disclosed; marketing per night booked $3.49 in 9M 2026 vs $3.06"
+    ]
+   ],
+   "note": "7 Powers vocabulary. Source: [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm) (merchant fees, marketing), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm). Trend call is the author's; marketing per night = 9M marketing ÷ nights and seats [Derived]. Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Booking Holdings**",
+     "Largest online travel agency; alternative accommodations 37% of room nights, +7%; Q4 room-night guide +1% to 3%",
+     "High: closest rival in homes and the owner of the performance-marketing playbook; trades at 13× forward earnings"
+    ],
+    [
+     "**Expedia (Vrbo)**",
+     "Not reviewed in this update",
+     "Medium [not read]"
+    ],
+    [
+     "**AI agents (named on the call: Muse, Instinct)**",
+     "Nearly 0.5M Airbnb bookings a day; 'very nonmaterial' number via agents; traffic flat since an early-October peak",
+     "Medium: low today, high impact if general agents become the front door"
+    ],
+    [
+     "**Hotel chains and loyalty programs**",
+     "Airbnb now lists boutique hotels; has no loyalty program of its own",
+     "Medium: loyalty is a stated gap"
+    ]
+   ],
+   "note": "Source: [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt), [market data extract](../../../raw/ABNB/press-releases/2026-05-20_Summer-Release_and-market-data_EXTRACT.txt); threat reads are the author's. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "A loyalty program: 'in design', then 'could be a massive accelerant'",
+     "Chesky, [Skift, Feb 18, 2026](https://skift.com/2026/02/18/airbnb-tests-loyalty-benefits-chesky-says-program-could-be-a-massive-accelerant/); prior letters since 2024 [link pending]",
+     "🟡 Not launched; 'absolutely looking at a loyalty program... I don't have anything to announce' (Nov 5)"
+    ],
+    [
+     "Experiences and services relaunched in May 2025 as a meaningful revenue layer by 2027–28",
+     "2025 letters via the prior page [link pending]",
+     "🟡 'Still a small part of our business'; services expanding, experiences bookings accelerating"
+    ],
+    [
+     "FY2026 outlook: low double-digit revenue growth, margin at least 35%",
+     "Beginning of 2026 per Mertz on the [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt)",
+     "🟢 High-teens revenue growth and about 36% margin guided nine months later"
+    ]
+   ],
+   "note": "Source: as linked. A three-to-five-year look-back at the letters was not done in this update (FY2021–24 letters not read); these rows are the oldest verifiable commitments. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Growth normalizes**: RNPL lift peaked in Q3, currency adds 2–3 pts, Booking guides Q4 lower",
+     "High",
+     "Med-High",
+     "No: stock pays 33× for current growth",
+     "Q4 nights growth below 10% (test 1)"
+    ],
+    [
+     "⚠️ **Marketing intensity**: S&M +26% in 9M vs revenue +18%; Q3 margin helped by shifting marketing to Q4",
+     "Med-High",
+     "Medium",
+     "No",
+     "Q4 margin below 27% or FY S&M above 22% of revenue (test 2)"
+    ],
+    [
+     "⚠️ **EU and city regulation**: EU rules applicable May 20, Affordable Housing Act proposal (Sep 2026), Barcelona licences end Nov 2028, France unrest",
+     "High",
+     "Medium",
+     "Partly",
+     "EMEA nights growth below 10%, or a new cap removing over 1% of EU listings (test 3)"
+    ],
+    [
+     "**AI agents as the front door**: Airbnb's own agent due H1 2027; agent bookings negligible today",
+     "High",
+     "Low-Med",
+     "No",
+     "Agent-sourced bookings reported as a material share; direct-traffic mix falling [NEW]"
+    ],
+    [
+     "**Stock pay and insider selling**: SBC 35% of FCF; founders sold $821M since June; Chesky plan to sell 3.15M more",
+     "Medium",
+     "Observed",
+     "No",
+     "Net share count stops falling despite $12B authorization"
+    ],
+    [
+     "**Related-party AI lab**: CEO controls a lab that licenses IP to Airbnb; CTO holds equity",
+     "Medium",
+     "Low-Med",
+     "No",
+     "Payments or commitments to the lab above $50M, or Chesky time commitment disclosed as material [NEW]"
+    ],
+    [
+     "**IRS dispute**: $1.3B proposed adjustment, over $1.0B above reserve, Tax Court",
+     "Medium",
+     "Low-Med",
+     "No (≈1% of market cap)",
+     "Adverse Tax Court ruling"
+    ],
+    [
+     "**Interest income and tax**: $705M of 2025 pretax profit is interest; 2026 tax rate 14.5%",
+     "Medium",
+     "Med-High",
+     "Partly",
+     "Rates fall 150 bps or tax rate exceeds 20% on a sustained basis"
+    ],
+    [
+     "**Valuation premium**: 33× GAAP earnings vs Booking's 16× trailing",
+     "High",
+     "Med-High",
+     "—",
+     "Multiple converges toward 22× or lower while EPS grows at the Base rate (return near 6% a year)"
+    ]
+   ],
+   "note": "Source: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm) (IRS, Spain, AI lab, 10b5-1 plans), [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt), [insider extract](../../../raw/ABNB/filings/2026-Q2-Q4_Form4-sweep_EXTRACT.txt), [market data extract](../../../raw/ABNB/press-releases/2026-05-20_Summer-Release_and-market-data_EXTRACT.txt). Probabilities are the author's. [NEW] marks risks added since the May read. Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ May 20",
+     "Summer Release: hotels in 20 destinations, services, no loyalty program",
+     "Hotels now in 60+ destinations"
+    ],
+    [
+     "✅ Aug 6",
+     "Q2 beat and raise; stock +17.4%",
+     "First broad acceleration"
+    ],
+    [
+     "✅ Nov 5",
+     "Q3 beat and raise; $12B buyback; stock +11.7%",
+     "Fastest growth in three years"
+    ],
+    [
+     "📅 Mid-Dec",
+     "FINRA short-interest settlement",
+     "Short interest 3.3% of float, rising slightly"
+    ],
+    [
+     "📅 **Feb 11, 2027**",
+     "Q4 2026 results and the first FY2027 guide",
+     "All three tests"
+    ],
+    [
+     "📅 H1 2027",
+     "Airbnb's own AI travel agent rolls out",
+     "Tests the agent defense"
+    ],
+    [
+     "📅 May 28, 2027",
+     "Chesky's 10b5-1 sale plan (up to 3.15M shares) expires",
+     "Overhang of about $564M at today's price"
+    ],
+    [
+     "📅 Late 2027",
+     "RNPL laps; Barcelona licence end Nov 2028",
+     "Growth rate resets"
+    ]
+   ],
+   "note": "Source: [Q3 call](../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm), Yahoo Finance for the Q4 report date (Feb 11, 2027; company confirmation pending). Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "43 firms: 26 buy, 17 hold, none sell; mean target $205.88, median $210, range $147–$245 (Mizuho $245 after Q3, Goldman $185 Neutral) `[Analyst consensus]`. Two clusters: eight firms on Aug 7 (Wedbush upgrade; PhillipCapital downgrade on valuation) and KeyBanc's Oct 1 upgrade"
+    ],
+    [
+     "Short interest",
+     "13.51M shares, 3.30% of float, +4.2% from 12.97M; 2.97 days to cover"
+    ],
+    [
+     "Insiders (Jun 1 – Nov 20, Form 4)",
+     "Sales of about $821M and no purchases: Gebbia $511M (incl. 2.09M shares at $150.92 on Jul 27), Blecharczyk $235M, Chesky $68M; Chesky plan for up to 3.15M more shares through May 2027"
+    ],
+    [
+     "Ownership",
+     "Institutions 65.8%, insiders 28.6% (StockAnalysis); 13G/A filings on Aug 14 and Nov 16 not read"
+    ],
+    [
+     "BAIT",
+     "Double (A+T): the analytical edge is the gap between adjusted and GAAP profit and the one-time nature of the payment-terms lift; behavioral edge gone after a 54% rally; informational edge weak"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/abnb/statistics/), [insider extract](../../../raw/ABNB/filings/2026-Q2-Q4_Form4-sweep_EXTRACT.txt), [market data extract](../../../raw/ABNB/press-releases/2026-05-20_Summer-Release_and-market-data_EXTRACT.txt), search summaries for analyst targets [link pending]. Built with Claude."
+  }
+ },
+ "charts": {
+  "stock_record": {
+   "type": "line",
+   "file": "series/stock_record.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    50,
+    100,
+    150,
+    200
+   ],
+   "tableEvery": 6,
+   "aria": "Total return index from December 2021 = 100 for Airbnb, Booking Holdings and the S&P 500",
+   "note": "Total return including dividends, monthly, December 2021 = 100, through the Nov 27, 2026 close. Booking Holdings shown on its post-split basis. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "revenue_mix": {
+   "type": "bar100",
+   "keys": [
+    "North America",
+    "EMEA",
+    "Latin America",
+    "Asia Pacific"
+   ],
+   "unit": "$M",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2023",
+     "values": [
+      4638,
+      3615,
+      824,
+      840
+     ]
+    },
+    {
+     "label": "FY2024",
+     "values": [
+      5006,
+      4135,
+      969,
+      992
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      5196,
+      4729,
+      1160,
+      1156
+     ]
+    },
+    {
+     "label": "9M 2025",
+     "values": [
+      4050,
+      3799,
+      809,
+      805
+     ]
+    },
+    {
+     "label": "9M 2026",
+     "values": [
+      4674,
+      4470,
+      1048,
+      963
+     ]
+    }
+   ],
+   "aria": "Share of revenue by region, FY2023 to nine months 2026",
+   "note": "Share of revenue by listing location. Profit by region is not disclosed. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm). Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; margins move linearly from the FY2026E estimate to the FY2031 input, and the single reported segment is allocated one margin across regions. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value plus today's [[yield]] dividend yield (none). Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved by the model along the Base→Bull path at a 22× exit. The PW EV includes $3.75 of optionality (hotels at scale, 25% × $15 [Estimate]). Built with Claude."
+ },
+ "return_math": {
+  "epv": "≈$66 a share on FY2026E operating profit of about $3.3B taxed at 19% (NOPAT $2.7B ÷ 9%, plus $10.2B of net cash, ÷ 598M shares); owner earnings after stock pay of $3.0B capitalized at 9% give a similar $60–70 including cash. The price pays for growth.",
+  "base_rate": "The Bull needs about 13.5% nominal (≈10.5% real) revenue growth for five years; for $12–25B companies about 15% reach 10% real over five years and the median is 2.9% real (Mauboussin's base-rate table), so the Bull is plausible but not likely. The Base at 10.8% nominal (≈8% real) sits between the 5% (36%) and 10% (15%) rungs. 3P tiers: Bull Plausible, Base Probable, Bear Probable.",
+  "year_ten": "In the Base case revenue still grows about 10% in 2031 and EPS 15% with margin expansion and buybacks inside it; with margins flat after 2031, EPS growth would run near 12% (10% revenue plus 2.5% net buybacks), so year ten is a high-single-digit to low-double-digit grower. The 22× terminal multiple (implied perpetual growth about 4%, below the 4.9% 10-year yield) does part of the work, and Booking's 13× is the main risk to it.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "FY2025 10-K (filed Feb 12, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm"
+  },
+  {
+   "label": "Q3 2026 10-Q (filed Nov 5, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 shareholder letter (8-K Ex. 99.1, Nov 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm"
+  },
+  {
+   "label": "Q2 2026 shareholder letter (8-K Ex. 99.1, Aug 6)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526337928/d70413dex991.htm"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A, Apr 24)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call (Motley Fool transcript, extract)",
+   "url": "../../../raw/ABNB/transcripts/2026-11-05_Q3-2026-call_EXTRACT.txt"
+  },
+  {
+   "label": "Q2 2026 earnings call (Motley Fool transcript, extract)",
+   "url": "../../../raw/ABNB/transcripts/2026-08-06_Q2-2026-call_EXTRACT.txt"
+  },
+  {
+   "label": "Insider sweep, Form 4s (OpenInsider table, extract)",
+   "url": "../../../raw/ABNB/filings/2026-Q2-Q4_Form4-sweep_EXTRACT.txt"
+  },
+  {
+   "label": "Analyst, short-interest, Booking and EU rules extract",
+   "url": "../../../raw/ABNB/press-releases/2026-05-20_Summer-Release_and-market-data_EXTRACT.txt"
+  },
+  {
+   "label": "Appearances sweep, May 10 – Nov 29, 2026",
+   "url": "../../../raw/ABNB/appearances/2026-05-10_to_2026-11-29_sweep_EXTRACT.txt"
+  },
+  {
+   "label": "Fortune on Chesky's How I Built This appearance (Nov 4, 2026)",
+   "url": "https://fortune.com/2026/11/04/airbnb-brian-chesky-founder-mode-executive-team/"
+  },
+  {
+   "label": "Skift on Chesky's AI lab (Jun 17, 2026)",
+   "url": "https://skift.com/2026/06/17/why-chesky-is-building-his-ai-lab-outside-airbnb/"
+  },
+  {
+   "label": "Airbnb 2026 Summer Release",
+   "url": "https://news.airbnb.com/airbnb-2026-summer-release/"
+  },
+  {
+   "label": "SEC XBRL company facts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json"
+  },
+  {
+   "label": "Yahoo Finance quote",
+   "url": "https://finance.yahoo.com/quote/ABNB/"
+  },
+  {
+   "label": "StockAnalysis statistics",
+   "url": "https://stockanalysis.com/stocks/abnb/statistics/"
+  },
+  {
+   "label": "StockAnalysis forecast and ratings",
+   "url": "https://stockanalysis.com/stocks/abnb/forecast/"
+  },
+  {
+   "label": "StockAnalysis, Booking Holdings statistics",
+   "url": "https://stockanalysis.com/stocks/bkng/statistics/"
+  }
+ ],
+ "vars": {}
+}

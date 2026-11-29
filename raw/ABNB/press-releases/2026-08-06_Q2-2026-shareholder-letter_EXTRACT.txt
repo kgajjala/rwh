@@ -1,0 +1,12 @@
+SOURCE: Airbnb Q2 2026 shareholder letter, 8-K Exhibit 99.1, filed 2026-08-06
+URL: https://www.sec.gov/Archives/edgar/data/1559720/000119312526337928/d70413dex991.htm
+METHOD: read in the built-in browser 2026-11-29; figures transcribed. The EPS columns in the text extraction are scrambled; EPS here is computed from net income and diluted shares [Derived].
+
+Q2 2026: revenue $3,608M (+17%, +13% ex-FX) vs $3,096M; GBV $27.2B (+16%, +15% ex-FX) vs $23.5B; Nights and Seats Booked 148.3M (+10%) vs 134.4M; ADR $184 (+5%, +4% ex-FX).
+Net income $816M (23% margin; includes a $77M tax benefit from newly published guidance on prior-year taxes); Adjusted EBITDA $1,261M (35% margin, +21%); FCF $1,253M; TTM FCF $4.8B (37%).
+Income from operations 758 vs 612; S&M 875 vs 691; product development 672 vs 610; SBC 487 vs 424. Six-month: revenue 6,286 vs 5,368; operating income 844 vs 650.
+Implied take rate 13.2%, in line with Q2 2025. Insurance revenue +60%+ YoY.
+Nights growth: North America high single digits (best in almost three years), EMEA high single digits (steady recovery from Middle East headwind), Latin America ~20%, Asia Pacific high teens. App nights +23%, 64% of total. First-time bookers +11% (highest in four years). Bedroom Nights Booked +12%.
+Repurchased $1.1B in Q2; $3.4B authorisation left at June 30. Debt: $2.5B senior notes issued March 16; $2.0B 0% converts repaid.
+Outlook then: Q3 revenue $4.69-4.77B (+15% to +17%, ~3 pts FX tailwind), GBV mid-teens, EBITDA margin down slightly; FY2026 revenue at least mid-teens (from low-to-mid-teens), Adjusted EBITDA margin at least 35.5% (from at least 35%); FY take rate relatively flat. Effective tax rate guided to high teens.
+Actual Q3 beat the top of the revenue guide ($4.869B vs $4.77B) and delivered a 52% EBITDA margin vs "down slightly" from 50%.

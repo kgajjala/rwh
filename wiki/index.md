@@ -5,18 +5,18 @@ substantial wiki change. Each entry: link, one-line summary, last updated, statu
 
 **Schema**: v7.0 (current) — one Markdown `[TICKER].md` per ticker: decision front matter plus a long-form deep dive, built from
 `report/` sources by the kg-investment-analysis skill (CLAUDE.md §4), position-agnostic; v3–v6 pages migrate on their next material event.
-Active / Paused status governs weekly-update coverage (R14). 11 tickers Paused (ABNB, ACLS, CELH, FDX, FICO, FIG, LNTH, MP, SNOW, WING, ZG —
+Active / Paused status governs weekly-update coverage (R14). 10 tickers Paused (ACLS, CELH, FDX, FICO, FIG, LNTH, MP, SNOW, WING, ZG —
 user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ---
 
 ## Tickers
 
-*Alphabetical. 57 tickers covered (46 Active / 11 Paused).*
+*Alphabetical. 57 tickers covered (47 Active / 10 Paused).*
 
 | Ticker | Status | Company | Moat | Conviction | Last Updated | Summary |
 |--------|--------|---------|------|-----------|--------------|---------|
-| [ABNB](tickers/ABNB/ABNB.md) | Paused | Airbnb | Wide | Moderate | 2026-05-10 | **v2.4→v2.14** + Q1 2026 — rev +18% beat, GBV +19%, FCF $1.7B, FY26 raised; cross-sell quantified; verb upgrade Watch→**Initiate**; PW EV $189 (5-yr); R/R 5.5:1 |
+| [ABNB](tickers/ABNB/ABNB.md) | Active | Airbnb | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$129) / Hold** — Best growth in three years, but 33× GAAP EPS pays for it and the multiple should fall. **PW EV $237: +32% up / −51% down.** |
 | [ACLS](tickers/ACLS/ACLS.md) | Paused | Axcelis Technologies | Narrow | Low-Moderate | 2026-05-10 | **v2.4→v2.14** + Q1 beat ($199M / $0.72 EPS) + Q2 guide above; FY26 reaffirmed; B. Riley PT $150→$180; PW EV $180 (5-yr); R/R ~2:1; **Watch / Hold**; entry $95–115 |
 | [ACN](tickers/ACN/ACN.md) | Active | Accenture plc | Wide, narrowing on price | Moderate | 2026-11-29 | 🟡 **Watch (≤$168) / Hold** — The price now pays for the Investor Day framework, and organic growth is ~3%. **PW EV $272: +13% up / −44% down.** Next: Dec 17 Q1. |
 | [ADBE](tickers/ADBE/ADBE.md) | Active | Adobe | Wide, narrowing | Moderate | 2026-10-21 | 🟡 **Watch (entry ≤$216) / Hold**. A free funnel and paused pricing defend the creative seat; organic ARR is slowing toward 8% and the buyback does half the compounding. **PW EV $398: +56% up / −30% down.** |
@@ -78,7 +78,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 
 | Ticker | Price (4/24–4/26/26) | vs. 52-wk High | BAIT | Recommendation (non-holder / holder) |
 |--------|-----------------|----------------|------|--------------------------------------|
-| ABNB | *(Paused 2026-05-18)* | — | — | — |
+| ABNB | **$179.16** (11/27/26) | −9.5% (77th %ile) | Double (A+T) | 🟡 **Watch (entry ≤$129) / Hold**; PW EV $237; 5.8%/yr vs 13% hurdle |
 | ACLS | *(Paused 2026-05-18)* | — | — | — |
 | ACN | **$241.84** (11/27/26) | −16.9% (72nd %ile) | **Double (B+A)** | 🟡 **Watch (entry ≤$168) / Hold**; PW EV $272; 5.2%/yr vs 13% hurdle |
 | ADBE | **$255.69** (10/21/26) | **−29.7%** (~38th %ile) | **Double (B+A)** | 🟡 **Watch / Hold**; entry ≤$216; PW EV $398; 9.2%/yr vs 13% hurdle |

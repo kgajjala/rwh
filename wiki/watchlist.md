@@ -96,6 +96,7 @@
 | 33b | RIVN | **Low-Moderate** | **Single** (B) | PW EV $10.26 vs. $12.16 = **−16%**, no dividend; **−3.4%/yr vs the 13% hurdle**; R/R 1.0:1. Record Q3 and a raised guide, but $1.1B burned in the quarter and shares grow ~6%/yr; the price needs the Bull | 🟡 **Watch** / 🔴 **Trim**; entry ≤$5.57 | 📅 Autonomy & AI Day Dec 9; Q4 Feb 2027 |
 | 33c | TSLA | **Moderate** | None | PW EV $295 vs. $386.47 = **−24%**, no dividend; **−5.3%/yr vs the 13% hurdle**; R/R 0.5:1. Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B); robotaxi economics still undisclosed | 🟡 **Watch (entry ≤$160)** / 🔴 **Trim** | 📅 NHTSA reply Oct 30; ACEA Sep–Dec; Q4 late Jan |
 | 33e | NXPI | **Moderate** | None | PW EV $294 vs. $253.19 = **+16%**; **4.6%/yr vs the 13% hurdle**; R/R 1.6:1. $5B buyback authorized | 🟡 **Watch (entry ≤$171) / Hold** | UBS conf Dec 1; Q4 early Feb 2027; investor day Mar 3, 2027 |
+| 33f | ABNB | **Moderate** | **Double** (A+T) | PW EV $237 vs. $179.16 = **+32%**; **5.8%/yr vs the 13% hurdle**; R/R 2.0:1. 33× GAAP EPS | 🟡 **Watch (entry ≤$129) / Hold** | Q4 2026 + FY2027 guide — Feb 11, 2027 |
 | 33f | SKYD | **Low-Moderate** | **Single** (B) | PW EV $8.14 vs. $6.83 = **+19%** + 2.9% div; **6.5%/yr vs the 13% hurdle**; R/R 2.0:1 but Bear ≈$0.51. Synergies roughly pay the new ≈$6B interest bill; cable shrinks underneath | 🟡 **Watch (entry ≤$5.04) / Hold** | 📅 Q4 + FY2027 guide **~early Mar 2027** |
 | 35 | PG | **Low** *(was Moderate)* | Single (A, weak) | PW EV $171 vs. $172.86 = **−1%**; **2.3%/yr vs the 13% hurdle**; R/R 1.0:1. Re-rated to 24.7× | 🔴 **Watch (entry ≤$104) / Trim** | Q2 FY2027 — late Jan 2027 |
 
@@ -228,6 +229,7 @@
 | SKYD | **$6.83** (11/18/26) | $0.51 (30%) | $8.20 (50%) | $19.44 (20%) | **~$8.14** | **+19% + 2.9% div (5yr) = 6.5%/yr vs 13% hurdle; R/R 2.0:1** |
 | NVDA | **$162.98** (11/17/26, AH) | $105 (25%) | $268 (50%) | $537 (25%) | **~$300** (incl. +$5 options) | **+84% + 0.6% div (5yr) = 13.6%/yr vs 13% hurdle; R/R 6.4:1** |
 | NXPI | **$253.19** (11/27/26) | $136 (25%) | $298 (50%) | $444 (25%) | **~$294** | **+16% (5yr); 4.6%/yr vs 13% hurdle; R/R 1.6:1** |
+| ABNB | **$179.16** (11/27/26) | $87 (25%) | $241 (50%) | $365 (25%) | **~$237** | **+32% (5yr); 5.8%/yr vs 13% hurdle; R/R 2.0:1** |
 | EBAY | **$113.33** (11/27/26) | $51 (20%) | $135 (50%) | $194 (30%) | **~$136** | **+20% (5yr); 4.8%/yr vs 13% hurdle; R/R 1.3:1** |
 | CHWY | **$18.27** (9/25/26) | $14 (30%) | $37 (50%) | $60 (20%) | **~$34.70** | **+90% (5yr); 13.7%/yr vs 13% hurdle; R/R 9.8:1** |
 | DKS | **$164.41** (11/27/26) | $111 (25%) | $235 (55%) | $356 (20%) | **~$228** | **+39% + 3.0% div (5yr) = 9.8%/yr vs 13% hurdle; R/R 3.6:1** |
@@ -307,7 +309,6 @@ Conviction Ranking and weekly updates until resumed via
 
 | Ticker | Paused Since | Reason | Frozen Verbs (pre-pause) | Notes |
 |--------|--------------|--------|--------------------------|-------|
-| ABNB | 2026-05-18 | User-directed pause; no longer tracking | Initiate / Hold | Pre-pause state: PW EV $189 (5-yr), R/R 5.5:1; entry $115–130. Q1 2026 beat-and-raise + cross-sell quantified; May 20 Summer Release optionality unmonitored until resume. |
 | ACLS | 2026-05-18 | User-directed pause; no longer tracking | Watch / Hold | Pre-pause state: PW EV $180 (5-yr), R/R ~2:1 spot / ~3:1 entry $95–115. Q1 beat + Q2 guide above; Veeco merger awaiting China SAMR — unmonitored until resume. |
 | LNTH | 2026-05-10 | User-directed pause; no longer tracking | Watch / Hold | Pre-pause state: PW EV $96 (5-yr), R/R 1.5:1 spot / 3.6:1 at entry $65–78. Strategic pivot to pure radiodiagnostics under way; LNTH-2501 PDUFA June 29 / MK-6240 Aug 13 binaries unmonitored until resume. |
 | MP | 2026-05-18 | User-directed pause; no longer tracking | Initiate dips $55–68 / Hold | Pre-pause state: PW EV $86 (5-yr), R/R 2.5:1. Q1 huge beat (NdPr 917 MT record +63% YoY) + 10X groundbreaking; mine-to-magnet ramp through 2028 unmonitored until resume. |

@@ -1,0 +1,61 @@
+=====q1fact.pdf
+Fact Sheet
+November 19, 2026
+￼
+2
+Financial Summary
+Segment financial information for FY25 and FY26 has been recast to show segment reporting changes. Effective August 1, 2026, Mailchimp is a separate reportable segment and share-based compensation expense is no
+longer excluded from non-GAAP financial measures.
+￼
+3
+Segment financial information for FY25 and FY26 has been recast to show segment reporting changes. Effective August 1, 2026, Mailchimp is a separate reportable segment, rather than within Online Services of Global
+Business Solutions.
+Segment Margin Summary
+4
+Footnotes
+Numbers may not agree with the sum of the components, nor with SEC filing(s), due to immaterial rounding adjustments.
+[A] These are non-GAAP financial measures. See Section “About Non-GAAP Financial Measures” and the tables B1, B2, and E of our Press Release dated November 19, 2026 for reconciliations of these non-
+GAAP financial measures to the most directly comparable GAAP measures and the reasons management uses each measure.
+[B] The effective tax rate used to calculate non-GAAP EPS was 24% for Q1 FY25, Q2 FY25, Q3 FY25, Q4 FY25, Q1 FY26, Q2 FY26, Q3 FY26, Q4 FY26, and Q1 FY27.
+[C] All of the numbers provided in the table entitled "Guidance”, are forward-looking statements. Please see the accompanying section entitled "Cautions About Forward-Looking Statements" for important
+information to assess when evaluating these statements. Actual future results may differ materially due to a number of risks and uncertainties. All guidance for both the full fiscal year and the second quarter does
+not include any impact from the pending sale of Mailchimp, which is expected to close in early calendar year 2027, subject to regulatory approvals and other customary closing conditions. Intuit will update guidance
+at the time of close.
+[D] Effective August 1, 2026, Mailchimp is a separate reportable segment, rather than within Online Services of Global Business Solutions. Segment margin has been revised for FY25 and FY26 to conform with
+this segment reporting change. Mailchimp segment expenses include costs for product development, customer success, selling and marketing, and direct costs associated with Mailchimp service offerings. When
+Mailchimp was a part of the Global Business Solutions segment, product development and customer success costs were included in unallocated corporate expenses as these were managed at the platform level.
+For FY26, we reclassified expenses totaling $313 million from Global Business Solutions and $355 million from corporate expenses to Mailchimp to conform to the current presentation. For FY25, we reclassified
+expenses totaling $364 million from Global Business Solutions and $375 million from corporate expenses to Mailchimp.
+Global Business Solutions Includes:
+QuickBooks Online Accounting: QuickBooks Online Accounting, Intuit Enterprise Suite, QuickBooks Online Advanced, QuickBooks Live, QuickBooks Solopreneur, QuickBooks Self-Employed, Intuit Accountant
+Suite
+Online Services: QuickBooks Payments, QuickBooks Capital, QuickBooks Bill Pay, QuickBooks Checking, QuickBooks Online Payroll, QuickBooks Time
+QuickBooks Desktop Accounting: QuickBooks Desktop packaged software products (Desktop Pro, Desktop for Mac, Desktop Premier, and QuickBooks Point of Sale), QuickBooks Desktop software subscriptions
+(QuickBooks Desktop Plus, QuickBooks Enterprise, and ProAdvisor Program)
+Desktop Services and Supplies: QuickBooks Desktop Payroll (QuickBooks Basic Payroll, QuickBooks Assisted Payroll, and QuickBooks Enhanced Payroll), QuickBooks Desktop Payments, and Financial Supplies
+TurboTax Includes: Do-it-yourself and assisted TurboTax products and services sold in the U.S. and Canada, OFX, and Credit Karma Money
+ProTax Includes: Lacerte, ProSeries, and ProConnect Tax Online in the U.S., and ProFile and ProTax Online in Canada
+5
+This fact sheet contains forward-looking statements, including forecasts of Intuit’s expected growth andfuture financial results of Intuit and its reporting segments.
+Because these forward-looking statements involve risks and uncertainties, there are important factors that could cause our actual results to differ materially from the expectations expressed in the forward-looking
+statements. These risks and uncertainties may be amplified by the effects of global developments and conditions or events, including macroeconomic uncertainty and geopolitical conditions, which have caused
+significant global economic instability and uncertainty. Given these risks and uncertainties, persons reading this communication are cautioned not to place any undue reliance on such forward-looking statements.
+These factors include, without limitation, the following: our ability to compete successfully; potential governmental encroachment in our tax business; our ability to develop, deploy, and use AI in our platform and
+offerings; our ability to adapt to technological change and to successfully extend our platform; our ability to predict consumer behavior; our ability to anticipate and solve new and existing customer problems; our
+reliance on intellectual property; our ability to protect our intellectual property rights; any harm to our reputation; risks associated with our environmental, social, and governance efforts; risks associated with
+acquisition and divestiture activity; including the risk that the proposed sale of Mailchimp to Bending Spoons is not completed on the anticipated timeline or at all, whether due to a failure to obtain regulatory
+approvals or satisfy other closing conditions, changes in the value of the Bending Spoons common stock we expect to receive, and our ability to realize the anticipated benefits of the sale and to use the
+proceeds as currently intended; the issuance of equity or incurrence of debt to fund acquisitions or for general business purposes; cybersecurity incidents (including those affecting the third parties we rely on);
+customer or regulator concerns about privacy and cybersecurity incidents; fraudulent activities by third parties, including through the use of AI; our failure to process transactions effectively; interruption or failure
+of our information technology; our ability to maintain critical third-party business relationships; our ability to attract and retain talent and the success of our hybrid work model; our ability to effectively develop and
+deploy AI in our offerings; any deficiency in the quality or accuracy of our offerings (including the advice given by experts on our platform); any delays in product launches; difficulties in processing or filing
+customer tax submissions; risks associated with international operations; risks associated with climate change; changes to, and evolving interpretations of public policy, laws, or regulations affecting our
+businesses; allegations of legal claims and legal proceedings in which we are involved; fluctuations in the results of our tax business due to seasonality and other factors beyond our control; changes in tax rates
+and tax reform legislation; global economic conditions (including, without limitation, inflation); exposure to credit, counterparty, and other risks in providing capital to businesses; amortization of acquired intangible
+assets and impairment charges; our ability to repay or otherwise comply with the terms of our outstanding debt; our ability to repurchase shares or distribute dividends; volatility of our stock price; our ability to
+successfully market our offerings; our ability to realize the anticipated benefits of our restructuring plan (Plan); risks related to the preliminary nature of the estimate of the charges to be incurred in connection
+with the Plan, which is subject to change; and risks related to any delays in the timing for implementing the Plan or potential disruptions to our business or operations as we execute on the Plan.
+More details about these and other risks that may impact our business are included in our Form 10-K for fiscal 2026 and in our other SEC filings. You can locate these reports through our website
+at http://investors.intuit.com. Second-quarter and full-year fiscal 2027 guidance speaks only as of the date it was publicly issued by Intuit. Other forward-looking statements represent the judgment of the
+management of Intuit as of the date of this presentation. Except as required by law, we do not undertake any duty to update any forward-looking statement or other information in this presentation.
+Cautions About Forward-Looking Statements

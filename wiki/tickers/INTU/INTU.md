@@ -1,497 +1,478 @@
 # INTU — Intuit Inc.
 
-> **Schema**: v3.0
-> **Last Updated**: 2026-08-26
-> **Status**: Active
-> **Live Price Verified**: **$341.75** at Aug 26, 2026, 10:42 a.m. ET ([Google Finance](https://www.google.com/finance/quote/INTU:NASDAQ); cross-checked [Yahoo Finance](https://finance.yahoo.com/quote/INTU/), [stockanalysis.com](https://stockanalysis.com/stocks/intu/); 52-wk range $252.84–$705.08). *Struck mid-session in a volatile post-earnings tape — Aug 25 close $357.46, overnight low ≈$320.60, Aug 26 session range $322.57–$351.39. Multiples and scenarios below are anchored to this mark.*
-> **Ticker Type**: Capital-light vertical SaaS platform
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $271.94 verified Nov 27, 2026 close ([Yahoo](https://finance.yahoo.com/quote/INTU/)) · 52-wk $252.84–$681.20 · 4th %ile · −60.1% from high
+> **Type** Financial-software platform: SMB accounting and money, consumer tax and credit marketplace · **Stage** mature compounder, in a reset · **Cyclical** No · **Competence** Edge
+
+## Verdict
+
+**A cash-rich franchise priced as if AI takes the front door of both its businesses: at $272, about 11.8 times guided earnings, the probability-weighted case pays 19.3% a year against the 13% hurdle.**
+
+🟢 **Non-holder: Initiate (entry ≤$340)** · 🟢 **Holder: Add**
+
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY27E P/E | Yield | BAIT | Moat | Next |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **$515** | **19.3% (≥13%)** | 15.6% | 10.4:1 | ≤$340 | $515–$835 | ≥$835 | ≈11.8× | 2.0% | Double (B+I) | Wide, narrowing | 📅 Feb 2027 (Q2 FY27 report) |
+
+**Breaks if**: the Credit Karma decline spreads to the business platform: growth below 12% in fiscal Q2 or Q3 (February and May 2027) would put the Base case out of reach.
+
+## The Call
+
+At $272 the market asks for about 2.6% a year of earnings growth at a 14 times multiple, which is $25.43 of fiscal 2031 earnings against the $22.97 guided for this year. In scenario terms the price implies 67% odds on the Bear, against the 30% I assign, and the hurdle is still cleared with Bear odds of 54%. The market has one thing right: Credit Karma is a lower-growth business than it looked in August, the TurboTax funnel needed a price cut, and revenue guidance has been cut twice. What it has wrong is the size of the verdict. A $172 million Credit Karma guide cut, 0.7% of revenue, took about $10 billion off the market value on November 20, while the business platform grew 15% with Online Ecosystem revenue up 20%, operating income guidance held and cash flow of 1.9 times net income. Compounding at a flat multiple is 15.6% a year, so the return does not depend on re-rating. The one number that proves it: business platform growth of at least 12% in the fiscal Q2 and Q3 reports. The verb is not fragile, but the answer to the AI question is outside my competence, which is why the Bear carries 30%.
+
+## What I'd Have To Be Wrong About
+
+1. **That Credit Karma has reset to a slow grower and not a shrinking one.** Test: Credit Karma revenue growth of at least 3% in each of the fiscal Q2 report (February 2027) and the Q3 report (May 2027), the low end of the November guide of 3% to 7%. **If Fail →** move 10 points from Base to Bear (PW EV $483, 17.5%/yr) → **Initiate**, entry $319.
+2. **That cheaper entry-level tax buys back filers.** Test: TurboTax revenue growth of at least +2% for fiscal 2027 with higher unit counts after the filing season, in the Q3 FY2027 report (late May 2027). **If Fail →** move 10 points from Bull to Bear (PW EV $453, 15.7%/yr) → **Initiate**, entry $299.
+3. **That the business platform is insulated from the front-door shift.** Test: Global Business Solutions revenue growth of at least 12% in each of the fiscal Q2 report (February 2027) and the Q3 report (May 2027), with Online Ecosystem at 15% or better. **If Fail →** Base terminal EPS cut to $35.95 (business platform at 8% a year; PW EV $501, 18.5%/yr) → **Initiate**, entry $330.
+
+## Latest update: 2026-11-29 · Investor Day, Q1 FY2027 and the Mailchimp sale: the migration update
+
+- FY27 revenue growth stays at or above the 9% floor (August page) — 🔴 Fail — guide cut to 8% to 9% on November 19, entirely from Credit Karma
+- Credit Karma does not fall to single-digit growth for two consecutive quarters — 🔴 Fail — Q1 +9%, Q2 Consumer guided down, full year 3% to 7%
+- QuickBooks paying-customer growth at or below 3% for two more quarters with Online Accounting under 15% — 🟡 Pending — customers not disclosed in Q1; Online Accounting revenue +19%
+- TurboTax units do not decline again in the FY27 season — 🟡 Pending — season runs January to April 2027; extension-season tests encouraging
+- Buyback pace holds near the FY26 run rate — ✅ Pass — $1.5B in Q1 (+73%), $6.4B authorized, Mailchimp cash earmarked
+
+Intuit's last page was written on August 26, when the stock was $341.75, the August print had just cut the long-term growth algorithm and the question was whether cheaper tax and QuickBooks entry points would restart customer growth. Three months later the stock is $271.94, the revenue guide has been cut again, Mailchimp is being sold, and the page below has been rebuilt as a full deep dive. This note covers what happened in between.
+
+**Investor Day (September 17).** Management reaffirmed the fiscal 2027 and Q1 guidance it gave on August 25 and the long-term ranges: 10% to 15% for the business platform and 4% to 8% for Consumer, per a [Quartr summary](https://quartr.com/events/intuit-inc-intu-investor-day-2026_3sXlNN79) and the [guidance release](https://finviz.com/news/393199/intuit-hosts-investor-day-reaffirms-first-quarter-and-fiscal-2027-guidance). I could not retrieve the slides or a transcript, so the detail is thin; the segment-margin recast promised for the event arrived instead on November 19 in an [8-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm). The stock closed at $313.13 that day and $303.19 the next, from $345.88 on August 26. Fiscal 2026 10-K filed September 9.
+
+**Q1 FY2027 (November 19).** Revenue $4,354 million (+12%) against guidance of $4,294 to $4,313 million; non-GAAP operating income $1,046 million (+46%) against $902 to $915 million; non-GAAP earnings per share $2.91 against $2.44 to $2.48; operating cash flow $1,062 million against $637 million. The beat on profit came from costs. Global Business Solutions +15% (Online Ecosystem +20%, QuickBooks Online Accounting +19%, Desktop +2%), Consumer +7% (Credit Karma +9%, TurboTax +1%, ProTax +13%), Mailchimp −1%. Intuit repurchased $1.5 billion (+73%) and raised the dividend 15% to $1.38 a quarter.
+
+| $ million | Q1 FY2026 | Q1 FY2027 | Change |
+|---|---|---|---|
+| Revenue | 3,885 | 4,354 | +12% |
+| Global Business Solutions | about 2,670 | about 3,080 | +15% |
+| Consumer | about 895 | 958 | +7% |
+| Credit Karma | about 650 | 708 | +9% |
+| Non-GAAP operating income (SBC included) | about 716 | 1,046 | +46% |
+| Non-GAAP EPS (SBC included) | about $1.87 | $2.91 | +56% |
+| Operating cash flow | 637 | 1,062 | +67% |
+
+*Prior-year segment figures are derived from the reported growth rates and rounded. Source: [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm).*
+
+**What changed in guidance.** Full-year revenue growth went from 9% to 10% to 8% to 9% ($23,081 to $23,365 million), entirely from Credit Karma (11% to 13% down to 3% to 7%, a cut of $172 million at the midpoint). Operating income and earnings per share were reiterated. Q2 revenue is guided +6% to 7% with Consumer down mid-single digits, partly because roughly $30 million of TurboTax revenue moves from Q2 to Q3 when refund-transfer processing comes in-house. Management attributes Credit Karma's miss to higher interest rates late in the quarter and a "faster-than-anticipated" shift of consumers to AI-powered experiences.
+
+**Mailchimp.** An agreement with Bending Spoons ([8-K](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm)) sells it for $3.68 billion, of which $368 million is reinvested in Bending Spoons' parent for 8,818,595 shares, so about $3.31 billion is cash. It needs antitrust clearance and is expected to close in early calendar 2027; either side can terminate after August 19, 2027. Intuit plans to spend the cash on buybacks within fiscal 2027. It paid $12 billion in 2021.
+
+**Reaction.** The stock fell 12.8% on November 20 to $270.44. Barclays ($385), Jefferies ($445), UBS ($315), Morgan Stanley ($310), BofA ($310), Wells Fargo ($320) and RBC ($330) cut targets without, as far as I found, changing ratings; Piper Sandler sits at $270 ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/intu-stock-draws-multiple-price-125831984.html), [Investing.com](https://www.investing.com/news/analyst-ratings/rbc-cuts-intuit-stock-price-target-on-ai-headwinds-credit-karma-93CH-5041926)). The 2026 proxy was filed November 25; the annual meeting is January 20, 2027.
+
+**Appearances.** The sweep found the Investor Day (webcast, no transcript retrieved), Intuit Connect in October (described in the Q1 script) and the Q1 call. I found no CEO or CFO television interview, podcast or conference transcript in the window, and the IR events page could not be fetched.
+
+**Scorecard against the standing triggers from the August page.** Two of them fired. Revenue growth is below the 9% floor (fail). Credit Karma has been at single-digit growth in Q1 (+9%) with Q2 guided down and the full year at 3% to 7%, which satisfies the "two consecutive quarters" test (fail). QuickBooks paying-customer growth was not disclosed in Q1, and Online Accounting revenue grew 19%, far above the 15% line (pending). TurboTax units wait for the January to April season (pending). The buyback pace is higher, not lower (pass), and the CEO has not changed (pass).
+
+**What it does to the debate.** The August triggers said a Credit Karma slowdown would force a re-rating toward Reduce. I applied the consequence in the model and not in a sentence: the Bear value fell from $265 to $218 (Consumer shrinking 5% a year at a lower margin, 9 times earnings) and the Base cut Consumer growth to 2.5%. The verb did not move because the price did: a 20% fall since August took the stock from $342 to $272 against a probability-weighted value of $515, and the return is 19.3% a year against the 13% hurdle.
+
+**Verdict.** On the rebuilt model: PW EV $515, 19.3% a year, entry $340, R/R 10.4:1. Non-holder verb Initiate and holder verb Add. Bias check: the verb is the same as in August (Initiate; Hold-Add on weakness) and the change is from evidence and price together. The incentive question, whether the sell-side targets I read are paid to hold their views, applies to the cuts, so I ignored them. Consistency: I would write Initiate with no prior page, because the Bear is already most of what the price assumes. Social proof: analysts cut targets and held ratings, and I am doing the opposite of the tape. Deprival: the page lost 20% since August, which makes me want to defend it, so I tightened the Bear instead. Availability: one segment's guide cut is carrying most of the price move, which is the argument of the page.
 
 ---
 
-## Summary
+## Deep Dive: Intuit, Selling the Front Door Short
 
-🟡 **Thesis**: Q4 FY26 (Aug 25) was a clean beat — revenue **$4.354B (+14%)**, non-GAAP EPS **$4.03 (+47%)** — that closed a **+14% revenue / +20% EPS** fiscal year. But the FY27 guide reset the franchise: **revenue +9–10%** (below the 11–12% pre-guide), **TurboTax +2–3% because Intuit is deliberately cutting entry-level DIY prices**, and the long-term **GBS growth algorithm cut from 15–20% to 10–15%**. Both funnels have stalled — QuickBooks online paying customers **+3% to 8.9M**, TurboTax units **−2%** — and Intuit simultaneously moved **share-based comp into non-GAAP**, dropping the quoted EPS base by **$5.81/share**. But the price cut is only one half of a **barbell**: alongside it Intuit is launching a **consumption-based pricing model for its AI and human-expert services** and taking **"pricing actions at the higher end of our portfolio"** — cheap at the bottom of the funnel, monetized per-outcome at the top. Management frames the whole thing as deliberate ("*we are creating the pressure*"); the sell-side read it as disruption, and JPMorgan and BofA both cut to Neutral the next morning. 💰 Offsetting: **$5.5B of FY26 buybacks (+96%, $2.1B in Q4 alone)** and a **15% dividend raise** — the capital-allocation lens holds at **Outsider**.
-🟢 **Non-holder: Initiate (scaled)** · 🟡 **Holder: Hold-Add on weakness** — *still cheap, but the compounder framing narrowed and the price ran 25% into the print.*
+*Intuit sold Mailchimp for a quarter of what it paid, cut its Credit Karma outlook and lost 13% in a day. At $272 and 11.8 times guided earnings, what does the stock assume about AI and the front door of a financial-software franchise?*
 
-| 52-wk range | Now (+%ile) | Bear | Entry | Base / PW EV | Trim | Bull | R/R |
-|---|---|---|---|---|---|---|---|
-| $253 – $705 | $342 (≈20%ile) | $265 | $280–400 | **$529** | $529–845 | $845 | **≈6.5:1** |
+**Contents**: [Business Overview](#business-overview) · [Who Owns the Front Door?](#who-owns-the-front-door) · [The Second Debate: Can the Business Platform Keep 13%?](#the-second-debate-can-the-business-platform-keep-13) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-| BAIT | Moat | FY27E P/E (non-GAAP) | FCF yield | Div yield | Next catalyst |
+On September 13, 2021 Intuit agreed to buy Mailchimp for $12 billion in cash and stock, the largest deal in its history. On November 19, 2026 it agreed to sell it to Bending Spoons for $3.68 billion, $3.31 billion of it in cash. The same afternoon Intuit reported a quarter that beat its own guidance on revenue, operating income and earnings per share, and then cut its full-year revenue outlook because of one product, Credit Karma. The stock fell 12.8% the next day, from $310.02 to $270.44, and closed at $271.94 on November 27. That is 60% below the $681.20 high of December 12, 2025.
+
+Over that stretch the business did not shrink. Revenue rose from $18.8 billion in fiscal 2025 to $21.4 billion in fiscal 2026 (+14%) and is guided to $23.2 billion this year (+8% to 9%). Guided earnings per share, with stock compensation now counted as a cost, are about $23, so the stock trades at roughly 11.8 times this year's earnings. A shareholder who bought in July 2025 and reinvested dividends has lost 64%, against a gain of 19.5% for the S&P 500 and a loss of 11% for H&R Block, the one listed tax-preparation peer.
+
+![Total return index from July 1, 2025 = 100 for Intuit, H&R Block and the S&P 500](report/charts/stock_record.svg)
+
+*Total return including dividends, weekly, July 1, 2025 = 100, through November 27, 2026. Source: Yahoo Finance adjusted closes. Built with Claude.*
+
+| Date | Intuit | H&R Block | S&P 500 |
+|---|---|---|---|
+| 2025-07-01 | 100 | 100 | 100 |
+| 2025-09-26 | 90 | 90 | 107 |
+| 2025-12-19 | 86 | 80 | 111 |
+| 2026-03-13 | 57 | 56 | 108 |
+| 2026-06-12 | 36 | 68 | 121 |
+| 2026-09-18 | 39 | 84 | 125 |
+| 2026-11-27 | 36 | 89 | 120 |
+
+The market is not arguing about this year's earnings, which management has held while cutting revenue. It is arguing about what AI assistants do to the front door of a consumer and small-business software franchise. This piece asks three questions. First, who owns the front door, and does the damage that showed up at Credit Karma travel to TurboTax and QuickBooks? Second, is the business platform, which is 56% of revenue, insulated by switching costs and money movement? Third, does a management team that paid $20 billion for two acquisitions near the top and now buys back stock near the bottom deserve the benefit of the doubt? Then I value the company, ask what $272 assumes, and say what I would do.
+
+### Business Overview
+
+Intuit sells financial software to consumers, small and mid-market businesses, and the accountants who serve them. It has reported three segments since August 1, 2026. **Global Business Solutions** (QuickBooks, payroll, payments, bill pay, capital and Intuit Enterprise Suite) is 56% of guided fiscal 2027 revenue. **Consumer** is 38%: TurboTax, Credit Karma and ProTax, the software accountants use to file their clients' returns. **Mailchimp**, the email-marketing business, is 5% and is being sold. The company says it serves about 93 million customers ([FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm)).
+
+| $ Million | FY2024 | FY2025 | FY2026 | FY2027 guide (Nov) |
+|---|---|---|---|---|
+| **Total revenue** | 16,285 | 18,831 | 21,448 | 23,081–23,365 |
+| Global Business Solutions (as originally reported, incl. Mailchimp) segment operating income | 7,173 | 8,476 | 9,887 | — |
+| Consumer (incl. ProTax) segment operating income | 5,012 | 5,760 | 6,308 | — |
+| Unallocated corporate costs and other (plug) | −8,555 | −9,313 | −10,311 | — |
+| **GAAP operating income** | 3,630 | 4,923 | 5,884 | 7,408–7,490 |
+| Revenue by line, FY2027 guide |  |  |  |  |
+|  Global Business Solutions (ex-Mailchimp) |  |  |  | 13,068–13,158 (+13% to 14%) |
+|  TurboTax |  |  |  | 5,377–5,453 (+2% to 3%) |
+|  Credit Karma |  |  |  | 2,721–2,826 (+3% to 7%) |
+|  ProTax |  |  |  | 659–662 (+2%) |
+|  Mailchimp (being sold) |  |  |  | 1,256–1,266 (−1% to 0%) |
+
+*Source: segment operating income from [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm) (segments before the August 2026 recast); FY2027 guide from the [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm). Unallocated costs are the difference between segment totals and GAAP operating income, which the 10-K gives as $8.6B, $9.3B and $10.3B. Built with Claude.*
+
+The profit pool is more concentrated than the revenue. Global Business Solutions earned 61% of segment operating income last year on 60% of revenue, and Consumer 39% on 40%, before $10.3 billion of costs the company does not allocate (most research and development, administration, stock compensation and amortization). Segment margins are 74% to 77%, which is why management can cut a revenue line by $172 million and leave operating income untouched.
+
+![Share of segment operating income, Global Business Solutions and Consumer](report/charts/profit_mix.svg)
+
+*Segment operating income before unallocated corporate costs, as originally reported (Mailchimp inside Global Business Solutions). Source: [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm). Built with Claude.*
+
+| Period | Global Business Solutions | Consumer | Total ($M) |
+|---|---|---|---|
+| FY2024 | 7,173 (59%) | 5,012 (41%) | 12,185 |
+| FY2025 | 8,476 (60%) | 5,760 (40%) | 14,236 |
+| FY2026 | 9,887 (61%) | 6,308 (39%) | 16,195 |
+
+Three accounting points matter before the debate. First, since August 1, 2026 non-GAAP results include stock-based compensation, which was $2.1 billion last year. Fiscal 2027 non-GAAP earnings per share of $22.88 to $23.12 are therefore not comparable with the $24.27 reported for fiscal 2026; recast to the same basis, fiscal 2026 was about $18.6 [Derived], so the guide is +23%. I use the new basis everywhere. Second, the guide excludes the Mailchimp sale, which management will add at closing in early 2027. Third, a good part of the fiscal 2027 profit growth comes from the restructuring announced in May 2026 ($293 million of charges in fiscal 2026, about $315 million in total per the [10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm)), which is a one-time step and not a growth rate.
+
+### Who Owns the Front Door?
+
+Let me start with where things stand. The table shows how guidance for each line has moved in three months.
+
+| Revenue growth | FY2026 | Q1 FY27 | FY27 guide, Aug 25 | FY27 guide, Nov 19 |
+|---|---|---|---|---|
+| Total company | +14% | +12% | +9% to 10% | **+8% to 9%** |
+| Global Business Solutions | +16% (incl. Mailchimp) | +15% | +13% to 14% | +13% to 14% |
+|  Online Ecosystem | +19% | +20% | — | — |
+|  QuickBooks Online Accounting | +23% | +19% | — | — |
+| Consumer | +7% | +7% | +4% to 6% | **+2% to 4%** |
+|  TurboTax | units −2%, to 39.0M | +1% | +2% to 3% | +2% to 3% |
+|  Credit Karma | +20% | +9% | +11% to 13% | **+3% to 7%** |
+| Mailchimp | ≈ flat | −1% | −1% to 0% | −1% to 0% |
+| Non-GAAP operating income (SBC included) | — | +46% | +17% to 18% | +17% to 18% (held) |
+
+*Source: [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm); [Q4 FY2026 release](https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance); [Investor Day guidance release](https://finviz.com/news/393199/intuit-hosts-investor-day-reaffirms-first-quarter-and-fiscal-2027-guidance). FY2026 segment growth as reported before the recast. Built with Claude.*
+
+The cut is confined to one line and it is small in dollars. The midpoint of the Credit Karma guide fell from $2.946 billion to $2.774 billion, a reduction of $172 million, or 0.7% of company revenue. The company's market value fell by about $10 billion on the day. A $172 million revenue cut cannot be worth $10 billion of earnings power. What the market paid for on November 20 was a change in what it believes about the franchise, and the question is whether it is right.
+
+#### Management's narrative
+
+Management's case is that AI assistants are a new place where customers start, in the way search engines, phones and app stores were, and that Intuit's data and its experts make it the place where the work gets done. Sasan Goodarzi, chairman and CEO, put it this way on the Q1 call:
+
+> "These AI tools and agents are becoming new front doors for discovery, much like search engines, mobile devices, and app marketplaces before them. They help customers ask questions, discover solutions, and get started. When the need becomes financial decisions and actions, Intuit brings the trusted data, deep domain expertise, and financial system of intelligence to turn that intent into intelligence and action, accurately, securely, and at scale."
+> — Sasan Goodarzi, CEO, Q1 FY2027 prepared remarks, November 19, 2026 ([script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf))
+
+He offered evidence. TurboTax "ranked first most often when consumers ask which tax solution to use, about four times higher than the next tax brand." More than 30% of QuickBooks customers who connected their account to an AI tool engage weekly, QuickBooks sees over 2 million calls a week, and invoices sent through the AI connector run at an annualized payment volume above $1 billion. QuickBooks is available through Claude, ChatGPT, Perplexity, Microsoft Copilot and Meta. For Credit Karma he conceded the opposite:
+
+> "Credit Karma performance was below our expectations, reflecting the impact of higher interest rates on our growth and a faster-than-anticipated impact from a shift in consumer behavior. We see consumers increasingly starting in AI-powered experiences to search for answers and discover financial products."
+> — Sasan Goodarzi, CEO, Q1 FY2027 prepared remarks, November 19, 2026
+
+The CFO, Sandeep Aujla, said the Q2 guide "assumes the demand environment remains at current levels", which says the company does not know where the floor is.
+
+#### Poking holes in it
+
+The first hole is that Credit Karma is the proof of concept for the bear case, and it came in one quarter. In August Credit Karma was guided to grow 11% to 13%. In November it was guided to 3% to 7%, after growing 9% in Q1 and with Q2 Consumer revenue guided down by mid-single digits. A product that people reach by comparison shopping for cards and loans is exactly what an assistant that answers "which card should I get" replaces. Higher rates took part of the quarter, as the company says, and I cannot separate the two. I assume part of it is permanent.
+
+The second hole is that the customer funnels were weak before the assistants arrived. In fiscal 2026 QuickBooks online paying customers grew 3% to 8.9 million and TurboTax units fell 2% to 39.0 million ([Q4 FY2026 call](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801)). Revenue in the business platform is growing 15% to 20% because price and mix are working: QuickBooks Online Accounting revenue rose 19% in Q1 "driven by higher effective prices, mix-shift, and customer growth", in that order. Price is a finite lever. Management's own explanation for TurboTax is that price became the first reason customers left, which is why entry-level DIY prices are being cut and why Q2 TurboTax revenue is guided down.
+
+The third hole is that ranking first in an assistant's answer is not the same as owning the customer. If the user starts in ChatGPT and finishes in a QuickBooks connector, Intuit keeps the transaction and risks losing the brand and the ability to sell the next product. A $1 billion annualized payment run rate through the connector is early and encouraging, and it is not yet a counter to what happened at Credit Karma.
+
+The fourth hole is the quality of the profit guide. Operating income guidance was reiterated because "lower-than-expected share-based compensation expense" offsets the revenue cut. Q1 non-GAAP operating income was $1,046 million against guidance of $902 million to $915 million, and the beat came from costs: research and development down 7%, general and administrative down 9% and stock compensation of $495 million against $521 million guided, per a third-party summary of the [filing](https://www.panabee.com/news/intuit-earnings-q1-2027). Revenue beat the top of its range by $41 million. A margin story built on costs is real, and it ends when the cuts annualize.
+
+Where I come out: Credit Karma is a lower-growth business than I thought three months ago, and the market is right to say so. TurboTax is at risk of the same outcome and is being repriced to defend share. The business platform shows no sign of it yet. My disagreement with the price is about how far the Credit Karma result travels.
+
+The table below turns the TurboTax part of the debate into arithmetic. TurboTax revenue was about $5.28 billion in fiscal 2026 across 39.0 million units, an average revenue per unit of about $135 [Derived from the fiscal 2027 guide midpoint at +2.5%]. A price cut helps only if units rise by more than the price falls. The profit column assumes 80% of revenue flows through to profit [Estimate].
+
+| TurboTax illustration (fiscal 2027) | Revenue per unit | Units (M) | Revenue ($B) | vs. FY2026 | Change in profit ($M) |
 |---|---|---|---|---|---|
-| Double (B+I) | Wide, narrowing | ≈14.9× *(≈11.9× ex-SBC)* | ≈9.2% | ≈1.62% | 📅 Investor Day Sep 17 |
+| Today (fiscal 2026) | $135 | 39.0 | 5.28 | — | — |
+| Price cut 5%, units +5% | $128 | 41.0 | 5.27 | −0.3% | −11 |
+| **Price cut 5%, units +8% (what the guide needs)** | $128 | 42.1 | 5.42 | +2.6% | +110 |
+| Price cut 5%, units flat | $128 | 39.0 | 5.02 | −5.0% | −211 |
+| Price cut 10%, units +8% | $122 | 42.1 | 5.14 | −2.8% | −118 |
+| Price cut 10%, units +11.1% (break-even) | $122 | 43.3 | 5.28 | 0.0% | 0 |
+
+*Estimates: fiscal 2026 TurboTax revenue of about $5.28B is the November guide midpoint (+2.5%) taken back a year [Derived]; 39.0M units from the [Q4 FY2026 call](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801); 80% flow-through of revenue to profit is an author's estimate. Built with Claude.*
 
-**🟢 Why**
-- FY26 *delivered*: revenue $21.448B (+14%), non-GAAP EPS $24.27 (+20%), operating cash flow **$8.838B** — and the FY27 EPS guide, adjusted back to the old ex-SBC definition, is **≈$28.7–$28.9, or +18–19%** *[Derived]*, comfortably above the "at least mid-teens" commitment the CFO made in May.
-- 💰 Capital allocation is the cleanest signal on the page: **$5.5B repurchased in FY26 (+96%)**, $2.1B in Q4 alone (+179%) at $250–$350, a 15% dividend raise to $1.38/qtr, and $7.9B still authorized — an **Outsider**-grade countercyclical program consuming ~6% of the market cap a year.
-- **A new monetization vector consensus is not modelling**: the August AI lineup introduces **consumption-based pricing** on the AI + human-expert layer (a shift from per-seat toward per-outcome), plus **QuickBooks Workforce**, an **AI agent builder** for industry-specific KPIs, and an Intuit business credit card. Goodarzi: *"millions of customers... getting paid four days faster and reducing manual work by 30%."*
-- The mid-market wedge is compounding through the reset: **IES annualized revenue >$145M in Q4, 4× YoY**, mid-market customers +28%, new-to-franchise mid-market +30%, and **75%+ of IES customers use Intuit's AI agents monthly** — the one place agentic AI is demonstrably monetizing.
+Management guides TurboTax up 2% to 3% for the year with lower entry prices and a mix that shifts to assisted filers who pay more. If average revenue per unit falls 5%, that needs units up roughly 8%. I do not know whether that is achievable. The extension-season tests are encouraging (70% of Credit Karma Tax customers were new to Intuit, and roughly twice as many chose "Sign and File" as an expert's final review alone), but the extension season is a small sample and the real test is the filing season that starts in late January.
 
-**⚠️ Why not**
-- **Both customer funnels stalled at once**: QuickBooks online paying customers +3% (≈2 pts slower than the prior year) and TurboTax units −2%. This is the first print where the *business* franchise, not just tax, shows acquisition weakness — the reason JPMorgan cut to Neutral, saying disruption risk "expanded to the QuickBooks-focused" segment.
-- **Management cut its own long-term algorithm**: GBS 15–20% → **10–15%**, Consumer 4–8%, with no committed date to return to double-digit total growth. A terminal-value cut, not a one-year guide-down.
-- **The cheapness was partly definitional.** With SBC now inside non-GAAP where it belongs, the honest FY27 multiple is **≈14.9×**, not the ≈11–12× the page has been quoting — real, but no longer "priced like a no-growth utility."
+#### Rings of profit
 
-📅 **Next read**: **Investor Day, Sep 17, 2026** — long-term targets plus a promised full recast of FY2024–FY2026 segment margins; then Q1 FY27 (~late Nov) for the first proof point on whether cheaper TurboTax and QuickBooks Free actually buy customers back.
+| Ring | Revenue FY27E (share) | Segment margin | Main threat | Exposure |
+|---|---|---|---|---|
+| **1 · Online business platform** (QuickBooks Online, money, payroll, mid-market) | ≈$10.3B (44%) | ≈77% (GBS, FY2026) | Customer growth at 3%; price and mix run out; Capital credit cycle | Low to moderate |
+| **2 · Desktop** | ≈$2.8B (12%) | ≈77% | Migration to online (a lift to ring 1); low-single-digit decline | Low, run-off |
+| **3 · ProTax** | $0.66B (3%) | ≈73% (Consumer) | Accountant software; stable | Low |
+| **4 · TurboTax** | $5.4B (23%) | ≈73% | Price-led churn, free filers, AI tax assistants | High; this is the debate |
+| **5 · Credit Karma** | $2.8B (12%) | ≈73% | AI product discovery, higher rates, lender appetite | Highest |
+| **6 · Mailchimp** | $1.3B (5%) | n/d | Sold to Bending Spoons | Exit pending |
+
+*Estimates: Online Ecosystem was 79% of GBS revenue in Q1 FY2027 ($2.43B of $3.08B) and I apply that share to the fiscal 2027 guide midpoint [Derived]. Segment margins are fiscal 2026 segment operating income over revenue from the 10-K [Derived]; the August 2026 recast is in the [8-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) and was not read line by line. Built with Claude.*
 
----
+About 59% of revenue sits in rings with limited exposure to the front-door risk. TurboTax and Credit Karma are 35% of revenue and, at a 73% segment margin, roughly 36% of segment profit. That slice is what the Bear case builds on.
+
+### The Second Debate: Can the Business Platform Keep 13%?
+
+The business platform is the part of Intuit that investors thought they owned, and it is doing its job. Online Ecosystem revenue grew 20% in Q1. Within it the mid-market lines (QuickBooks Online Advanced and Intuit Enterprise Suite) grew 41%, with Enterprise Suite at $177 million of annualized revenue and new contract growth of 145%. Business money payment volume grew 33%. The platform has more than 20,000 customers with annual revenue above $20 million and 430,000 accountants on the Accountant Suite. Management guides the segment to 13% to 14% this year and to a long-term range of 10% to 15%, which it reaffirmed at the September 17 Investor Day ([Quartr summary](https://quartr.com/events/intuit-inc-intu-investor-day-2026_3sXlNN79)).
+
+The debate is the quality of that growth. A segment can grow 20% on price for two years and then not grow. QuickBooks Online Accounting is about 58% of Online Ecosystem revenue and rose 19% on price, mix and customers, with customer growth at 3% in fiscal 2026. The desktop product, about a quarter of the segment a year ago, is guided to decline at a low single-digit rate, and Q1 growth slowed to 2% as customers migrate online, which gives the online lines a one-time lift. And money is a lending business at the margin: QuickBooks Capital's revenue rose $177 million last year against $115 million of extra cost of revenue ([10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm)). Capital grows with the small-business credit cycle.
+
+On the other side, the moat here is the one Intuit has always had: bank feeds, payroll, tax filings and an accountant network that recommends the product. An assistant does not replace a ledger, and Intuit's own connectors are part of how assistants do small-business accounting. Klaviyo grew 25% in the quarter in which Mailchimp declined 1% ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/intuit-sinks-13-revenue-guidance-214524763.html)), which shows what a better competitor does to a marketing tool and says little about accounting. My Base case assumes growth fades to 10.5% a year, the low end of management's range, and I treat a quarter below 12% as the first sign that the Credit Karma problem has crossed over.
+
+### Management, Capital Allocation and Incentives
+
+Sasan Goodarzi has been CEO since January 2019. Revenue has grown from $6.8 billion in fiscal 2019 to $21.4 billion, and GAAP earnings per share from $5.89 to $16.46, a compound rate of 15.8% a year, helped by two large acquisitions. Over the same seven years diluted shares went from 264 million to 277 million. Intuit spent $15.3 billion on buybacks in fiscal 2020 to 2026 and ended with 5% more shares, because it paid for Credit Karma and Mailchimp partly in stock and pays employees heavily in stock. That is the best summary of the past: a CEO who built the franchise and spent most of a decade not shrinking the share count.
+
+| Year | Deal | Price | What happened | Verdict |
+|---|---|---|---|---|
+| FY2020 | Credit Karma | $8.1B (cash and stock) | Revenue $2.6B in FY2026 (+20%), now guided to +3% to 7% on AI product discovery and rates; the TurboTax cross-sell (customers using both pay about 2x) is the strategic value | Mixed |
+| FY2022 | Mailchimp | $12B ($5.7B cash in FY2022 cash flow, rest stock) | Revenue about flat at $1.3B; lost ground to Klaviyo (+25% last quarter) and HubSpot; agreed sale for $3.68B ($3.31B cash) on Nov 19, 2026 | Poor |
+| FY2027 | Sequence (AI revenue management) | not disclosed | Announced with Q1 FY2027; aimed at construction and complex mid-market billing | Too early |
 
-## Business Overview
-
-Intuit (NASDAQ: INTU) is a vertical SaaS platform serving consumers, small and mid-market businesses, and accountants across four product lines: **QuickBooks** (de-facto SMB accounting standard, ≈34% share; 8.9M online paying customers), **TurboTax** (≈70% of U.S. DIY e-filed returns; 39.0M U.S. units in FY26), **Credit Karma** (100M+ member financial-product marketplace, acquired 2020 for $8.1B), and **Mailchimp** (acquired 2021 for $12B). FY2026 revenue was **$21.448B (+14%)** with a 27.4% GAAP operating margin and $8.838B of operating cash flow. (*[Q4 FY26 press release, Aug 25, 2026](https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance)*)
+*Source: [Q1 FY2027 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf), [Mailchimp 8-K](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm). The Credit Karma price is the company's figure in the 10-K and prior filings. Built with Claude.*
 
-The company positions itself as an **"AI-driven expert platform"** — pairing AI with human expertise (TurboTax Live, IES accountants) rather than competing with horizontal LLMs on raw capability. FY2026 forced a strategic concession to that framing: after admitting in May that TurboTax "lost on price" among sub-$50K DIY filers, Intuit entered FY2027 **deliberately lowering entry-level DIY prices and accepting lower initial ARPC to rebuild volume**, and launched **QuickBooks Free and Lite** to widen the SMB funnel. It also began **distributing TurboTax through "leading LLM experiences"** — converting the frontier-lab threat that drove the June de-rating into a distribution channel. Two accounting changes accompany the reset: SBC enters non-GAAP from FY2027, and **Mailchimp becomes a separate reportable segment** (guided **−1% to 0%**), formally isolating the $12B acquisition as a run-off cash asset. (*[Q4 FY26 call, Aug 25, 2026](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801)*)
+The Mailchimp result is the main black mark. Intuit paid $12 billion and is receiving $3.68 billion, of which $368 million is shares in Bending Spoons' parent rather than cash ([8-K](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm)). Goodarzi once said the two deals let Intuit "leap forward five to ten years" ([Yahoo Finance interview](https://www.aol.com/news/credit-karma-mailchimp-allowed-intuit-165619563.html)). Mailchimp produced cash and no growth, and it lost ground to Klaviyo and HubSpot. Selling it is the right decision, and I give the company credit for taking a loss of about $8.3 billion on the purchase price without a long process. The proceeds are earmarked for buybacks in fiscal 2027 after closing, which at today's price would retire about 4.6% of the shares.
 
----
+| $ Billion | Revenue | YoY | GAAP EPS | OCF | SBC | Capex | FCF | FCF margin | Dividends | % FCF | Buybacks | % FCF | Acquisitions | Debt | Dil. shares (B) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| FY2022 | 12.73 | +32% | $7.28 | 3.89 | 1.31 | 0.16 | 3.73 | 29% | 0.77 | 21% | 1.86 | 50% | 5.68 | 7.08 | 0.284 |
+| FY2023 | 14.37 | +13% | $8.42 | 5.05 | 1.71 | 0.21 | 4.84 | 34% | 0.89 | 18% | 1.97 | 41% | 0.03 | 5.95 | 0.283 |
+| FY2024 | 16.29 | +13% | $10.43 | 4.88 | 1.94 | 0.19 | 4.69 | 29% | 1.03 | 22% | 1.99 | 42% | 0.08 | 6.26 | 0.284 |
+| FY2025 | 18.83 | +16% | $13.67 | 6.21 | 1.97 | 0.08 | 6.12 | 33% | 1.19 | 19% | 2.77 | 45% | 0.18 | 6.16 | 0.283 |
+| FY2026 | 21.45 | +14% | $16.46 | 8.84 | 2.06 | 0.18 | 8.66 | 40% | 1.35 | 16% | 5.41 | 62% | 0.00 | 6.92 | 0.277 |
+| **5-year total** |  |  |  |  | 8.98 |  | 28.05 |  | 5.23 | 19% | 14.00 | 50% | 5.98 |  | −2.5% |
+| Q1 FY2027 | 4.35 | +12% | $2.59 | 1.06 | 0.50 | n/d | n/d | n/d | 0.38 |  | 1.50 |  |  | 6.9 | n/d |
 
-## Pivotal Investment Question
-
-> Is the FY2027 reset — 9–10% revenue, TurboTax priced down to +2–3%, a long-term GBS algorithm cut to 10–15% — the deliberate bottom of a J-curve that buys back customer growth, or the first hard evidence that AI-native and low-cost competitors are structurally capping a wide-moat franchise's terminal growth?
+*Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json); [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm). FCF is operating cash flow less capex [Derived]. Debt is long-term debt including the current portion. Built with Claude.*
 
-Everything turns on the two customer numbers: **QuickBooks online paying customers +3%** and **TurboTax units −2%**. If Goodarzi is right that "*we are creating the pressure, we are not being pressured*," cheaper entry points plus LLM distribution rebuild both funnels and the franchise re-accelerates to low-double-digits by FY2029 — the base case. If BofA is right that TurboTax "is losing market share to lower-cost AI alternatives," the price cuts are a defensive toll that permanently resets both growth and margin, and 15× FY27E is not cheap enough.
+Over the five years Intuit generated $28.0 billion of free cash flow, paid $5.2 billion of dividends, bought back $14.0 billion of stock and paid $6.0 billion for acquisitions. Stock compensation over the same years was $9.0 billion, so buybacks exceeded it by only 1.6 times and diluted shares fell just 2.5%. The $1 retention test is not meaningful: dividends and buybacks exceeded net income over the period, so the denominator is negative, and the market value is lower than at the start.
 
----
+The buyback record has one point in its favor. Fiscal 2026 repurchases of $5.4 billion nearly doubled, the fourth quarter's $2.1 billion was done at an average of $304 a share ([10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm)), and the first quarter of fiscal 2027 added $1.5 billion (+73%) with $6.4 billion still authorized ([Q1 release](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons)). Buying the most when the stock is lowest is the test I weight most. Against it, the earlier purchases were at far higher prices, and stock was the acquisition currency near the high. I grade capital allocation **Outsider-leaning**, down from Outsider: the countercyclical behavior is genuine and recent, and the five-year share-count record is not good enough for the top grade.
 
-## Key Stats Snapshot
+| Component | Size / weight | What it pays for | Status |
+|---|---|---|---|
+| **Annual cash incentive** | 50% revenue, 50% non-GAAP operating income | Size and profit; committee may adjust ±30% for 'True North' goals | FY2026 formula 112.6%, paid 90% of target ($2.52M to the CEO) |
+| **Performance shares** | 41.8% of CEO pay ($15.4M); half of executive equity | Relative total shareholder return; target pays at the 60th percentile | FY2023 grant: the 36-month tranche paid 0%, overall 66% |
+| Restricted stock and options | 24.0% and 23.5% of CEO pay | Retention and share price | CEO ownership requirement 10x salary |
+| **Return on invested capital** | 0% | Not found among the metrics in the sections I read | — |
+| **Total CEO pay, FY2026** | $36.8M | Salary $1.4M | Stock compensation now counts in the non-GAAP bonus metric from Aug 1, 2026 |
 
-| Metric | Value | Notes |
-|--------|-------|-------|
-| Live Price | **$341.75** | Aug 26, 2026, 10:42 a.m. ET ([Google Finance](https://www.google.com/finance/quote/INTU:NASDAQ)); session range $322.57–$351.39 |
-| 52-Week High | $705.08 | |
-| 52-Week Low | $252.84 | Set late June 2026 |
-| % From 52-Wk High | –51.5% | |
-| % Above 52-Wk Low | +35.2% | Rallied ≈25% from the low into the Q4 print |
-| Market Cap | ≈$93.5B | 273.5M shares ([stockanalysis.com](https://stockanalysis.com/stocks/intu/statistics/)) |
-| FY2026 Revenue | **$21.448B** | +14% YoY |
-| FY2026 GAAP EPS | **$16.46** | +20% |
-| FY2026 Non-GAAP EPS | **$24.27** | +20%; last year on the ex-SBC definition |
-| FY2026 Operating Cash Flow | **$8.838B** | FCF ≈$8.6B (capex minimal) |
-| FY2027 Revenue Guide | **$23.279–$23.512B** | **+9–10%** |
-| FY2027 Non-GAAP EPS Guide | **$22.88–$23.12** | **New basis — includes $5.81/sh of SBC** |
-| FY2027 Non-GAAP EPS (ex-SBC equiv.) | ≈$28.69–$28.93 | ≈+18–19% vs. FY26 *[Derived]* |
-| FY2027 GAAP EPS Guide | $20.12–$20.36 | +22–24% |
-| Non-GAAP P/E (FY2027E) | **≈14.9×** | ≈11.9× on the old ex-SBC basis |
-| GAAP P/E (TTM) | ≈20.8× | |
-| Cash & Investments / Total Debt | $7.2B / $7.7B | ≈$0.5–1.1B net debt |
-| Dividend | **$1.38/qtr ($5.52/yr)** | **+15%**; payable Oct 16, 2026; ≈1.62% yield |
-| Buyback | $5.5B in FY26 (+96%) | $7.9B remaining authorization |
-| Next Earnings | Q1 FY27 — ~late Nov 2026 | Investor Day Sep 17 comes first |
-| Analyst Consensus | Buy (35 analysts), resetting | Median ≈$408 / avg ≈$428 ([stockanalysis.com](https://stockanalysis.com/stocks/intu/forecast/)) |
-| Short Interest | 12.14M sh; 4.54% of float; 2.78 DTC | Off a 15.82M prior-month peak ([stockanalysis.com](https://stockanalysis.com/stocks/intu/statistics/)) |
+*Source: [DEF 14A filed November 25, 2026](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm), first 200,000 characters only; the performance-share metric weights beyond relative TSR and the ownership table were not read. Built with Claude.*
 
----
-
-## Section 1 — Annual Financial Metrics
+The plan pays for size: revenue and non-GAAP operating income are the bonus, and relative total shareholder return drives the performance shares. Half of executive equity value is in performance shares that pay at target only at the 60th percentile of peers, and the three-year relative-return tranche of the fiscal 2023 grant paid 0%. The committee also cut the formula bonus from 112.6% to 90% of target because the company missed other goals ([DEF 14A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm)). That is a board using its discretion. Counting stock compensation inside non-GAAP operating income from August 1 makes the bonus metric stricter. I found no return-on-capital metric in the parts of the proxy I could read, and $20 billion of acquired capital shows why it would be a good one.
 
-### Revenue, Operating Income, EPS, and Free Cash Flow (Fiscal Years Ending July 31)
+Is Goodarzi the right manager? On product and distribution, yes. The AI partnerships, the mid-market push and the willingness to cut TurboTax prices to defend volume are the actions of a manager reading the situation, and he took responsibility for the tax and small-business funnels on the August call. I grade the guidance record **Mixed**: Q1 earnings per share beat the top of the range by 17%, and revenue guidance fell from the 11% to 12% management had framed in May, to 9% to 10% in August, to 8% to 9% in November. The promises ledger is in the Appendix.
 
-| Metric | FY2022 | FY2023 | FY2024 | FY2025 | **FY2026A** | FY2027 Guide |
-|--------|--------|--------|--------|--------|--------|--------------|
-| Revenue | $12.73B | $14.37B | $16.29B | $18.83B | **$21.448B** | $23.279–23.512B |
-| YoY Growth | +32.1% | +12.9% | +13.3% | +15.6% | **+14%** | **+9–10%** |
-| GAAP Operating Income | $2.57B | $3.14B | $3.63B | $4.92B | **$5.884B** | $7.408–7.490B |
-| GAAP Operating Margin | 20.2% | 21.9% | 22.3% | 26.1% | **27.4%** | ≈31.9% |
-| GAAP Diluted EPS | $7.28 | $8.42 | $10.43 | $13.67 | **$16.46** | $20.12–$20.36 |
-| Non-GAAP Diluted EPS | ≈$13.34* | ≈$14.40* | ≈$16.94* | ≈$20.07* | **$24.27** | $22.88–$23.12 **(incl. SBC)** |
-| Operating Cash Flow | $3.89B | $5.05B | $4.88B | $6.30B | **$8.838B** | — |
-| FCF | $3.73B | $4.84B | $4.69B | $6.12B | **≈$8.6B** | — |
-| Share Repurchases | $2.47B | $2.60B | $2.99B | $3.75B | **$5.5B (+96%)** | $7.9B authorized |
-| Dividend / share (annualized) | $2.72 | $3.12 | $3.60 | $4.16 | $4.80 | **$5.52 (+15%)** |
+### Valuation and Model Assumptions
 
-*\*Non-GAAP EPS for FY2022–FY2025 are [Estimate] derived from historical GAAP-to-non-GAAP spreads; FY2026 is reported; FY2027 is [Management guidance] on the new SBC-inclusive definition.*
+Intuit is a mature compounder in a reset, so I value it on earnings per share at a normal multiple. The model has three segments: the business platform ($13.1 billion in fiscal 2027), Consumer ($8.8 billion) and Mailchimp ($1.3 billion), with unallocated costs as a percentage of revenue. It calibrates fiscal 2027 to the midpoint of the November guide: non-GAAP operating income of $8.1 billion, earnings per share of about $22.97 with stock compensation counted, and 264 million diluted shares. The terminal year is fiscal 2031 and each case applies an exit multiple to that year's earnings. I leave the Mailchimp sale out of the model. The $3.31 billion of cash retires about 4.6% of the shares at today's price, and the business contributes perhaps 10% of earnings [Estimate]. Those roughly offset, and management will give the stranded-cost figure at closing, so the sale is a reason to hold the share-count assumption and not a source of upside.
 
-**The definitional break matters.** Beginning FY2027 Intuit stops excluding share-based compensation from non-GAAP, calling it "*a recurring component of our compensation program.*" FY27 guidance embeds **$5.81/share of SBC**, so the guide is not comparable to FY26's $24.27. Added back, FY27 is **≈$28.69–$28.93, or +18–19%** *[Derived]* — above the "at least mid-teens" commitment, and roughly 6% below the ≈$30.79 the sell-side had modeled on the old basis. Management targets SBC falling to **9% of revenue by FY2028 and 8% by FY2030**.
-
-### Quarterly Trajectory (Recent)
-
-| Quarter | Revenue | YoY | GAAP Op Income | GAAP EPS | Non-GAAP EPS | Commentary |
-|---------|---------|-----|-----------------|----------|--------------|------------|
-| Q4 FY25 | $3.83B | +20% | $339M | $1.35 | ≈$2.75 | Seasonally weak |
-| Q1 FY26 | $3.87B | +18% | $530M | $1.59 | — | Beat; raised SMB outlook |
-| Q2 FY26 | $4.65B | +17% | $855M | $2.48 | — | GBSG +18%; Credit Karma +23% |
-| Q3 FY26 | $8.56B | +10% | ≈$4.0B | $11.09 | $12.80 | Beat-and-raise; –20% reaction; 17% workforce cut |
-| **Q4 FY26** | **$4.354B** | **+14%** | **$475M** | **$1.34** | **$4.03 (+47%)** | Beat ($4.27B / $3.58 cons.); $293M restructuring; FY27 guide reset |
-
-([Q4 FY26 press release](https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance); raw: [Q4 FY26 extract](../../../raw/INTU/press-releases/2026-08-25_Q4-FY26_earnings.txt))
-
-**Q4 FY26 read**: The quarter itself was the best of the year — a $80M revenue beat and a 14% EPS surprise on 47% non-GAAP EPS growth, with the 17% workforce reduction ($293M charged in Q4) visibly converting into margin. The stock fell anyway, ≈−3.4% into the close and ≈−9% after hours, because everything forward-looking got worse at once: revenue growth guided down to 9–10%, TurboTax priced down to +2–3%, Mailchimp isolated at −1–0%, the long-term GBS algorithm cut, and the EPS yardstick redefined. The 10-K (FY26 Item 1A) had not been filed as of this update — FY25's landed Sept 3, 2025 — so the year-over-year risk-factor diff is a Sep follow-up. *[link pending — FY2026 10-K]*
-
----
-
-## Section 2 — Revenue Mix & Geographic Split
-
-### Segment Revenue
-
-| Segment | FY2025 (est.) | **FY2026A** | FY26 Growth | **FY2027 Guide** | FY27 Growth |
-|---------|--------------|--------------|-------------|------------------|-------------|
-| **Global Business Solutions** (QuickBooks + payroll + payments; incl. Mailchimp in FY26) | ≈$11.1B | **$12.9B** | **+16%** | $13.068–13.158B *(ex-Mailchimp)* | **+13–14%** |
-| — *of which Online Ecosystem* | ≈$8.3B | **$9.9B** | **+19%** | — | — |
-| **Consumer (TurboTax)** | ≈$5.0B | **$5.3B** | **+7%** | $5.377–5.453B | **+2–3%** |
-| **Credit Karma** | ≈$2.2B | **$2.6B** | **+20%** | $2.919–2.973B | **+11–13%** |
-| **ProTax** | ≈$0.62B | **$647M** | **+4%** | $659–662M | **+2%** |
-| **Mailchimp** *(separate segment from FY27)* | ≈$1.3B | ≈$1.26B | ≈flat | $1.256–1.266B | **–1% to 0%** |
-
-**Key revenue levers**:
-- **QuickBooks Online Accounting revenue grew +23%** for FY26 — pricing and mix are still working. What broke is *volume*: **total online paying customers were 8.9M, +3% YoY**, roughly two points slower than the prior year. QuickBooks **Free and Lite** launched to fix it, with **>20,000 customers using or converted to paid in the first month**.
-- **Mid-market is the engine**: revenue +39% in Q4, customers +28% (≈3/4 from upgrades or desktop migrations, so net-new is the smaller half), **new-to-franchise mid-market +30%**, and **IES annualized revenue >$145M, 4× YoY**.
-- **Desktop Ecosystem — ≈25% of GBS — is guided to a low-single-digit decline**, and Aujla named it as the reason the long-term GBS CAGR came down to 10–15%.
-- **TurboTax is being repriced down on purpose**: units −2% (39.0M) in FY26, and FY27 is guided to +2–3% as Intuit accepts lower initial DIY ARPC to reclaim volume, plus new distribution "*through leading LLM experiences*."
-- **The high end is being repriced *up*, not down**: the August AI lineup introduces a **consumption-based model for AI and human-expert services** — Goodarzi: *"enabling customers to scale usage and unlock greater benefits"* — alongside **"pricing actions at the higher end of our portfolio, reflecting the increased value we are delivering."** Early testing showed strongest adoption in the **Advanced and Plus** tiers. New TAM adds: **QuickBooks Workforce**, an **AI agent builder** for industry-specific KPIs, and an Intuit business credit card. This is the offset to TurboTax's +2–3% that the FY27 revenue guide only partly credits.
-- **Credit Karma** +20% in FY26 (+16% in Q4), guided +11–13%. The cross-sell proof point: customers using **both** TurboTax and Credit Karma generate **≈2× the average revenue per customer**, and Credit Karma members filing through TurboTax grew **>50%** in FY26 — the strategic logic behind cheaper tax entry.
-
-### Geographic Split
-
-| Region | Revenue Share (est.) | Key Products |
-|--------|---------------------|-------------|
-| United States | ≈93% | All lines; TurboTax and Credit Karma are U.S.-only |
-| International | ≈7% | QuickBooks Online (UK, CA, AU); Mailchimp global |
-
-International remains optionality, not a driver; the mid-market push is U.S.-led.
-
----
-
-## Section 3 — Competitive Moat & Landscape
-
-**Moat rating: Wide, narrowing** — the switching costs and accountant network are intact, but FY2026 was the first year that *pricing power at the bottom of both funnels* visibly failed.
-
-| Moat Source | Strength | Evidence |
-|-------------|----------|----------|
-| Switching costs (QBO payroll + tax + payments) | Strong | Accounting data, payroll records, bank feeds and filing history create high migration friction; Online Accounting revenue still +23% in FY26 |
-| Accountant network effect | Strong | ≈600K accountants trained on QuickBooks; ≈3/4 of mid-market adds come from upgrades/desktop migrations inside the installed base |
-| TurboTax brand | **Moderate-Strong** *(downgraded)* | Still ≈70% of U.S. DIY e-file, but management says **"price is now the number one reason customers leave TurboTax"** |
-| Credit Karma data flywheel | Moderate-Strong | 100M+ members; dual TurboTax + Credit Karma customers monetize at ≈2× |
-| Proprietary data isolation (AI moat) | Moderate | Contractual walling of Intuit data from partner models; **75%+ of IES customers use Intuit AI agents monthly** — the strongest evidence agentic AI is a moat asset rather than a threat |
-
-**Moat vulnerabilities**:
-- **Price is now the stated #1 churn reason in TurboTax** — and Intuit's answer is to cut price, which caps Consumer revenue at +2–3% and concedes the low end permanently unless volume follows.
-- **The QuickBooks funnel has stalled** (§2). This is new, and it is the vulnerability that matters most: it moves the AI/low-cost threat from tax, where it was expected, into the SMB core, where it was not. JPMorgan's downgrade cited exactly this.
-- Horizontal LLMs continue to compress willingness to pay for the non-expert tier — though Intuit is now **distributing TurboTax inside LLM experiences**, partially converting the threat into a channel.
-- **Mailchimp** has lost ground to Klaviyo and HubSpot; now isolated as a separate segment at −1% to 0%.
-- ~~IRS Direct File expansion threatens the free-tier TurboTax funnel~~ ✅ **DE-RISKED [2026-05]** — permanently terminated for the 2026 season; no relaunch date ([Federal News Network](https://federalnewsnetwork.com/it-modernization/2025/11/irs-direct-file-will-not-be-available-in-2026-agency-tells-states/)).
-
-### Competitive Landscape
-
-**Tax Software — Consumer**
-
-| Competitor | Est. Market Share | Moat / Threat |
-|-----------|----------------------|---------------|
-| **TurboTax** (INTU) | ≈70% DIY e-file; 39.0M U.S. units | Brand + assisted-tier upsell; now repricing the entry tier down to defend volume |
-| **Cash App Taxes / TaxAct** | ≈5–8% | Cash App Taxes (Block) is genuinely free with strong mobile UX; **the proximate cause of TurboTax's unit decline** and of the FY27 price reset |
-| **H&R Block** | ≈15–20% DIY + in-person | $3.8B revenue ([stockanalysis.com](https://stockanalysis.com/stocks/hrb/)); strongest assisted brand; credible #2, not existential |
-| **FreeTaxUSA** | ≈2–3% | Low-cost, minimal moat, growing on price |
-| **AI-native / LLM filing** | Not yet measurable | BofA's downgrade asserts TurboTax is losing share "to lower-cost AI alternatives." No disclosed share data — the single most important unquantified competitive input on this page |
-| ~~**IRS Direct File**~~ | ✅ terminated | Government free-filing overhang removed |
-
-**How INTU's tax moat differs**: The advantage was never the free tier — it is the upsell into TurboTax Live (≈53% of TurboTax revenue) where human experts are paired with AI, plus the Credit Karma cross-sell that monetizes a cheap filer at ≈2× over time. FY2027 makes that explicit: give up entry-tier price to buy the relationship, then monetize through assisted tiers and Credit Karma. It is a coherent strategy — and an admission that the *standalone* DIY product no longer commands a price premium.
-
-**SMB Accounting Software**
-
-| Competitor | Market Share | Moat / Threat |
-|-----------|-------------|---------------|
-| **QuickBooks** (INTU) | ≈34% ([6sense](https://6sense.com/tech/accounting/quickbooks-market-share)) | #1 by a wide margin, but online paying-customer growth has stalled (§2) |
-| **NetSuite** (ORCL) | ≈10% | ERP-grade, Oracle enterprise sales motion; IES (§2) now competes directly for $10M–$500M companies |
-| **Xero** | ≈6% | Strong UK/AU/NZ, API-first; the main international threat |
-| **FreshBooks / Wave / Sage** | ≈2–5% each | Freelancer, free, and UK-enterprise niches; none threatens the QBO core |
-
-**How INTU's QBO moat differs**: the ≈600K-accountant channel is what NetSuite and Xero cannot replicate, and it is why three-quarters of mid-market adds come from inside the installed base. The honest tail risk is that this same fact explains the +3% customer number — Intuit may be running out of *new* small businesses to convert while it harvests the ones it already has, which is precisely what QuickBooks Free and Lite are meant to disprove.
-
----
-
-## Section 4 — Management & Leadership
-
-**Sasan Goodarzi (CEO since January 2019)**: Q4 was his most candid call — "*I am personally dissatisfied and hold myself accountable for the lack of performance, which is DIY tax, and on the low end in the business group.*" He framed the reset as offense, not retreat ("*we are creating the pressure, we are not being pressured*"; "*AI will be a disruptor, and we intend to be the disruptor*"), and declined to commit a date for returning to double-digit growth when William Blair pressed. Credibility is now genuinely two-sided: he has beaten guidance consistently and halted his own 10b5-1 sales into the drawdown, but he also guided FY27 revenue *below* the 11–12% he had framed three months earlier and cut his own long-term GBS algorithm.
-
-**Sandeep Aujla (CFO since 2024)**: Owns two consequential FY27 choices — folding SBC into non-GAAP (self-imposed transparency that makes the stock look ~25% more expensive on the headline multiple) and attributing the GBS algorithm cut to the ≈25%-of-segment Desktop decline rather than to competition.
-
-**Capital allocation track record**:
-
-🟢 **[Outsider grade](../../frameworks/outsiders.md) — Outsider (held)**: FY26 repurchases of **$5.5B (+96%)**, including **$2.1B in Q4 alone (+179%)** with the stock between roughly $250 and $350, funded partly by June's $1.75B notes — buying the most stock at the lowest price of the cycle is the Thorndike test, and Intuit passed it.
-
-- Share repurchases: $3.75B (FY25) → **$5.5B (FY26)**, with **$7.9B still authorized** — ~6% of the market cap retired per year at current prices
-- 💰 Dividend: **raised 15% to $1.38/quarter ($5.52 annualized)**, payable Oct 16, 2026 — a 14th consecutive annual increase
-- M&A: none since FY2022. Mailchimp was *evaluated for sale* in FY26 and retained; from FY27 it is a separately reported, explicitly profit-managed run-off asset
-- Restructuring: the ≈17% workforce reduction announced with Q3 charged **$293M in Q4 FY26**, with only ≈$22M estimated for FY27 — the cost reset is essentially complete and is what funds the FY27 margin expansion
-- Balance sheet: $7.2B cash and investments vs. $7.7B total debt — modest net debt against ≈$8.6B of annual FCF
-
-### Recent Management Commentary — Primary Source Synthesis
-
-**Shareholder letter pattern**: **Pattern C** — Intuit publishes no standalone annual CEO letter; the DEF 14A chairman message is a brief governance intro. Quarterly earnings calls are the primary management communication surface. *[Gap logged: no 5-year letter arc available for INTU.]*
-
-**Themes from primary sources (FY2023–FY2026)**:
-
-- **The price concession (Q4 FY26)**: *"Price is now the number one reason customers leave TurboTax"* and *"we lost quality DIY customers to lower cost providers this year."* Intuit is *"deliberately accepting lower initial DIY tax ARPC to acquire and retain more quality customers."* This is a direct reversal of the pricing-power framing that carried the moat argument through FY2023–FY2025.
-- **AI as channel, not just capability (new, Q4 FY26)**: Intuit is *"expanding the distribution so customers can discover and access TurboTax where they already are, including through leading LLM experiences."* Paired with *"over 75% of Intuit Enterprise Suite customers use our AI agents every month,"* this is the most concrete evidence yet that Intuit's AI posture is commercial rather than defensive.
-- **"Customers buy confidence not code" (Q3 FY26)**: *"They spend at least 7x more on accounting and tax experts than on software alone."* Still the core moat argument; FY26's TurboTax Live mix (≈53% of TurboTax revenue) supports it, while the −2% unit line qualifies it.
-- **The algorithm reset (Q4 FY26)**: GBS **10–15%** and Consumer **4–8%** three-year CAGRs, with the aspiration to be *"a durable double-digit revenue growth company over the long term."* Aujla: FY27 margin expansion comes from workforce savings *"partially offset by deliberate choices... to increase investments in areas such as sales and marketing."*
-- **Non-GAAP transparency (Q4 FY26)**: *"Share-based compensation expenses will no longer be excluded from our non-GAAP financial measures... a recurring component of our compensation program."*
-- **The monetization half of the reset (Q4 FY26)**: *"We will also introduce a consumption-based model for our AI and human intelligence services, enabling customers to scale usage and unlock greater benefits"* — paired with *"pricing actions at the higher end of our portfolio, reflecting the increased value we are delivering to customers."* Read alongside the DIY price cut, management is running a barbell, not a retreat.
-- **Self-diagnosis of the slowdown (CNBC, Aug 25)**: on *Mad Money* the same evening as the print, Goodarzi framed the customer-growth miss as an internally caused attention problem — the company's focus had shifted to building the agentic platform and its three Big Bets (Assisted Tax, Money, Mid-market), and *"we need to grow faster and take more market share in DIY taxes."* Whether the slowdown is self-inflicted (fixable) or competitive (structural) is the crux of the whole thesis, and management's answer is unambiguous — which is a claim to hold them to, not evidence.
-
-(*[Q4 FY26 call transcript, Aug 25, 2026](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801)*; raw: [Q4 FY26 quote notes](../../../raw/INTU/transcripts/2026-08-25_Q4-FY26_transcript-notes.txt); *[Q3 FY26 transcript](https://www.theglobeandmail.com/investing/markets/stocks/INTU/pressreleases/2049766/intuit-intu-q3-2026-earnings-transcript/)*)
-
----
-
-## Section 5 — Strategic Growth Initiatives
-
-1. **Funnel reconstruction (the FY2027 bet)**: QuickBooks **Free and Lite** plus lower TurboTax entry pricing, aimed squarely at the +3% / −2% customer problem. Early proof point: **>20,000 QuickBooks Free users or paid converts in the first month**. The monetization path is payments, payroll, and later upgrades — which is why FY27 revenue growth is guided down while customer growth is meant to go up. This is the single initiative the next four quarters will be judged on.
-
-2. **Mid-market wedge (IES + QBO Advanced)**: **IES annualized revenue >$145M, 4× YoY**; mid-market revenue +39% in Q4; customers +28%; new-to-franchise mid-market +30%. Against NetSuite this is still small, but it is the fastest-compounding line in the company and the main lever that turns a 10–15% GBS algorithm into the top of that range.
-
-3. **Agentic AI — and, from August, a way to charge for it**: **75%+ of IES customers use Intuit's AI agents monthly**, and Goodarzi cites *"millions of customers using our AI-native experiences, getting paid four days faster and reducing manual work by 30%."* The August platform expansion — *"a unified system of intelligence that serves as a strategic control tower for both businesses and accountants"* — attaches a **consumption-based pricing model** to that layer, moving Intuit from per-seat toward per-outcome economics for the first time, with explicit **pricing actions at the high end** and an **AI agent builder** letting customers define industry-specific KPIs. This is the single most under-modelled item in the FY27 guide: it is a *pricing architecture* change, not a feature release, and its revenue contribution is not visible in the +9–10% headline.
-
-4. **LLM distribution partnerships**: Distributing TurboTax through "leading LLM experiences" plus new payroll-provider partnerships. Strategically the most interesting development of the quarter — it reframes frontier labs from substitute to channel, though it also concedes that discovery is migrating away from Intuit's own surfaces.
-
-5. **Credit Karma × TurboTax cross-sell**: Dual-product customers monetize at **≈2×**, and Credit Karma members filing with TurboTax grew **>50%** in FY26. This is the economic justification for cheap tax entry, and the reason Credit Karma's guided +11–13% understates the strategic value.
-
-6. **Mailchimp as managed cash flow**: A separate segment from FY27, guided **−1% to 0%**, "*focused on maximizing its value and delivering strong profitability.*" Growth thesis retired; the open question is impairment.
-
----
-
-## Section 6 — Key Risks
-
-| Risk | Impact | Prob | Priced In? | Notes |
-|------|--------|------|-----------|-------|
-| **QuickBooks funnel stall becomes structural** | High | 40% | **Partially — new** | Online paying customers +3% (≈2 pts decel). The FY27 thesis is that Free/Lite plus lower entry pricing reverses it. Thesis-break trigger: paying-customer growth ≤3% for two more quarters *with* Online Accounting revenue decelerating below 15%. |
-| AI-native / low-cost competitors take DIY tax share | High | **45%** *(was 35%)* | Largely yes | BofA's downgrade asserts TurboTax is losing share "to lower-cost AI alternatives"; units −2% and price is the stated #1 churn reason. Partially offset by LLM distribution deals. No disclosed share data — the key unquantified input. |
-| **Price-for-volume reset fails to buy volume** | Medium-High | 40% | Not priced in | TurboTax guided +2–3% *with* lower prices. If units stay flat-to-down anyway, Intuit has given up ARPC for nothing and Consumer resets permanently below the 4–8% long-term band. |
-| ~~FY27 revenue deceleration below low-double-digits~~ | ✅ **MATERIALIZED [2026-08]** | — | — | Guided **9–10%**, and the long-term GBS algorithm was cut 15–20% → **10–15%**. No longer a risk; now the base case to underwrite. |
-| Mailchimp goodwill impairment | Medium | **40%** *(was 30%)* | Not priced in | Now a standalone segment guided −1% to 0%. Separate reporting makes an impairment test harder to avoid and more visible when it comes. |
-| Securities class action (TurboTax pricing) | Low-Medium | 35% | Partially | Escalated from investigation to a **filed complaint** — *Baldwin v. Intuit Inc.*, No. 26-cv-7086 (N.D. Cal.), class period Aug 22, 2025 – May 20, 2026; **lead-plaintiff deadline Sep 8, 2026**. Financial exposure likely modest vs. cap; cost is distraction and headline overhang. ([PRNewswire](https://www.prnewswire.com/news-releases/intu-shareholder-alert-september-8-2026-lead-plaintiff-deadline-in-intuit-inc-securities-class-action---contact-suewallst-302851153.html)) |
-| Credit Karma cyclical downturn | Medium | 30% | Not priced in | +20% FY26 → guided +11–13%. Credit-cycle dependent; a re-tightening pushes it toward flat. |
-| Mid-market IES execution miss vs. NetSuite | Medium | **20%** *(was 25%)* | Not priced in | Lowered: $145M ARR at 4× YoY and +30% new-to-franchise is real traction. Still the bull case's main organic engine. |
-| CEO Goodarzi departure | Low-Medium | 10% | Not priced in | Architect of the AI pivot; publicly took accountability for FY26's shortfalls. No succession signals. |
-
-**Risk Factor Evolution Summary**: A year that began with a government overhang (IRS Direct File) and an abstract AI fear ends with neither as the top risk. Direct File is ✅ gone, and the AI threat has resolved into something more specific and more measurable — **price competition at the bottom of both funnels**, with QuickBooks paying-customer growth at +3% now ranking above tax as the risk that matters. The FY27 deceleration that this page carried as a 30%-probability risk has simply happened. What is genuinely new is that management's response is a *price cut*, which converts a competitive risk into an execution risk: the reset either buys customers back or it doesn't, and FY2028 will show which. The FY2026 10-K Item 1A diff is a September follow-up — FY25's was filed Sept 3, 2025. (*[SEC EDGAR — CIK 0000896878](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896878&type=10-K)*)
-
----
-
-## Section 7 — Industry-Specific Macro Analysis
-
-**U.S. Tax Preparation TAM**: ≈$15B annually across ≈160M individual returns, of which ≈80M are DIY e-filed. Intuit serves ≈39M U.S. TurboTax units and captures a disproportionate share of industry *revenue* through assisted tiers. The structural shift from professional preparers to DIY still favors Intuit; the government counter-trend reversed when Direct File was terminated. What replaced it is commercial: a genuinely free, competent low end (Cash App Taxes, FreeTaxUSA) plus LLM-assisted filing, which is why the marginal DIY filer no longer pays a TurboTax premium.
-
-**SMB Software and Payroll TAM**: A $50B+ U.S. opportunity in accounting, payroll and payments. Goodarzi pegs Intuit at **≈7% TAM penetration**, which is the bull's answer to +3% customer growth — the constraint is funnel design, not saturation. IES targets $10M–$500M companies where Intuit is sub-10% penetrated and NetSuite is entrenched.
-
-**AI Macro**: The horizontal-LLM narrative compressed Intuit's multiple from ≈35× to ≈15× FY27E on the new SBC-inclusive basis (≈12× ex-SBC) — still a ≈55–65% de-rating. FY2026 gave both sides evidence. For the bears: TurboTax units fell, price became the #1 churn reason, and JPMorgan now sees disruption risk reaching QuickBooks. For the bulls: 75%+ of IES customers use Intuit's agents monthly, Online Accounting revenue grew 23%, and Intuit is now *distributing through* LLMs rather than only competing with them. The unresolved question is whether AI-native filing takes measurable share in the 2027 season — the first hard test arrives with Q3 FY27 next May.
-
-**Credit Cycle**: Credit Karma tracks personal-lending and card-origination volumes. FY26's +20% reflects a re-opened cycle; the +11–13% guide assumes normalization. A recession would compress Credit Karma sharply (est. −30–40% in a severe case) while GBS and Consumer stay resilient — tax filing is mandatory.
-
-**Regulatory**: The FTC deceptive-advertising case was dismissed on appeal in early 2026, and IRS Direct File is terminated with no relaunch date. The residual legal exposure is the securities class action (§6), not sector regulation.
-
----
-
-## Section 8 — Valuation & Comparable Analysis
-
-### Current Multiples (Aug 26, 2026; $341.75; ≈$93.5B market cap; EV ≈$94.0B)
-
-| Metric | Value | Notes |
-|--------|-------|-------|
-| **Non-GAAP P/E (FY2027E, SBC-inclusive)** | **≈14.9×** | $23.00 guide midpoint — the number the market will quote from here |
-| Non-GAAP P/E (FY2027E, ex-SBC equivalent) | ≈11.9× | ≈$28.81 *[Derived]* — comparable to the ≈11.6× this page quoted in June |
-| Non-GAAP P/E (FY2026 trailing) | ≈14.1× | $24.27 |
-| GAAP P/E (FY2027E) | ≈16.9× | $20.24 midpoint |
-| EV / Revenue (FY2027E) | ≈4.0× | $23.40B midpoint |
-| P/FCF (FY2026) | ≈10.9× | ≈$8.6B FCF |
-| FCF Yield | **≈9.2%** | ≈6.6% if SBC is treated as a cash cost |
-| Gross Margin | ≈80% | Capital-light; FY26 capex minimal |
-| GAAP Operating Margin | 27.4% FY26 → ≈31.9% FY27E | Workforce reset flowing through |
-| Dividend Yield | ≈1.62% | $5.52 annualized |
-
-### Comparable Peer Set
-
-| Company | Model | EV/Revenue (FY27E) | Non-GAAP P/E (FY27E) | Note |
-|---------|-------|-------------------|---------------------|------|
-| **INTU** | Vertical SaaS (tax/SMB) | ≈4.0× | **≈14.9×** *(≈11.9× ex-SBC)* | 9–10% growth, 32% GAAP op margin, 9% FCF yield |
-| **ADBE** | Creative/document SaaS | ≈7× | ≈18× | Same AI-narrative compression; slower growth |
-| **MSFT** | Horizontal SaaS + Cloud | ≈10× | ≈28× | AI beneficiary premium |
-| **CRM** | Front-office SaaS | ≈6× | ≈20× | Stagnating growth |
-| **ORCL** | Enterprise SaaS + DB | ≈8× | ≈24× | AI-infrastructure narrative |
-| **HRB** | Tax prep (traditional) | ≈1.0× | ≈6.5× | Declining share; no SaaS flywheel |
-
-**Assessment**: At **≈14.9× FY27E** Intuit is still the cheapest large-cap vertical SaaS franchise in the peer set and trades at a discount to slower-growing ADBE — but the "priced like a no-growth utility" framing this page carried at $277 no longer survives contact with two facts: SBC is now inside the earnings number, and revenue growth is 9–10% rather than 13–14%. What remains is a fair-to-cheap price for a durable 30%+-margin franchise generating ≈$8.6B of FCF and retiring ~6% of its shares annually. The multiple already discounts the reset: at 9–10% growth and mid-teens EPS growth, ≈15× is roughly a 1.0 PEG with a 9% FCF yield attached, and it credits nothing to the August consumption-pricing shift (§5). A re-rate to 18× FY27E implies ≈$414; 20× implies ≈$460. The bear objection is that a franchise cutting price to hold volume does not deserve multiple expansion at all until customer growth inflects.
-
-**Fair value range**: **$420–$500** on a 12-month horizon (NTM SBC-inclusive non-GAAP EPS ≈$23–$25 × 18–20×) — trimmed from $440–$520 to reflect the lower growth algorithm, partially offset by a higher realized FY26 earnings base.
-
----
-
-## Section 9 — Catalyst & Sentiment Tracker
-
-### Live Price & Positioning
-
-- **Price**: $341.75 (Aug 26, 2026, 10:42 a.m. ET — mid-session; range $322.57–$351.39)
-- **52-week range**: $252.84–$705.08 · **% from high**: −51.5% · **% above low**: +35.2%
-- **Market cap**: ≈$93.5B; **Beta**: ≈1.2
-- **Trajectory since the last update**: $276.73 (Jun 12) → $252.84 low (late June) → ≈$294 (Jul 13) → $333.13 (Jul 29) → $369.92 (Aug 24) → **$357.46** Aug 25 close (−3.37%) → ≈−9% after hours on the print → gapped down at the Aug 26 open ($322.57 low) and has traded a ≈9% intraday band since. Net: the stock **rallied ≈25% into the print** on a beaten-down-valuation bid (Advent and Rokos added positions), which is why a beat plus a soft guide still produced a sharp reaction.
-
-### Analyst Consensus
-
-- **Aggregate rating**: 🟡 Buy, actively resetting — 35 analysts; **median ≈$408**, average ≈$428, range $250–$921 ([stockanalysis.com forecast](https://stockanalysis.com/stocks/intu/forecast/)). Targets are still being cut as of this update.
-- ⚠️ **[2026-08-26] JPMorgan — DOWNGRADE Overweight → Neutral**, PT **$605 → $331** (Samik Chatterjee): *"Disruption risks have expanded to the QuickBooks-focused Global Business Solutions segment"*; cut the three-year revenue outlook to high-single-digits.
-- ⚠️ **[2026-08-26] Bank of America — DOWNGRADE Buy → Neutral**, PT **$400 → $360** (Tal Liani): FY27 guidance is *"contrary to investors' expectations"*; TurboTax "losing market share to lower-cost AI alternatives"; flagged the 3% customer growth. (*[Investing.com](https://www.investing.com/news/stock-market-news/wall-street-downgrades-intuit-after-earnings-as-reset-signals-broader-challenges-4876818)*)
-- **[2026-08-26] Target cuts, ratings held**: KeyBanc $450 → $400 (Buy); Oppenheimer $406 → $380 (Buy).
-- ⚠️ **[2026-08-04] Truist — DOWNGRADE Buy → Hold**, PT $410 → $350 (Arvind Ramnani): *"a softening growth outlook and a lack of near-term catalysts"*; anticipated the J-curve. (*[Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/intuit-cut-hold-truist-softening-132526441.html)*)
-- ⚠️ **[2026-07-14] Piper Sandler — INITIATES Underweight, PT $250** — Street low, on DIY competitive pressure. (*[Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/intuit-shares-slip-piper-sandler-110934932.html)*)
-- **Pre-print cut cluster (Aug 13–19), ratings held**: Citi $591 → $457 (Buy); Mizuho $500 → $430 (Outperform); Deutsche Bank $530 → $425 (Buy); Jefferies $550 → $500 (Buy). (*[Benzinga](https://www.benzinga.com/analyst-stock-ratings/price-target/26/08/61377093/intuit-gears-up-for-q4-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts)*)
-- **Sell-side state**: five firms now at Sell/Underweight/Neutral/Hold — Goldman (Sell, $276), Piper Sandler (Underweight, $250), Truist (Hold), JPMorgan (Neutral), BofA (Neutral). The bull-case consensus has thinned materially since May.
-
-### Short Interest
-
-- **12.14M shares; 4.54% of float; 2.78 days to cover** — **down from a 15.82M prior-month peak** ([stockanalysis.com](https://stockanalysis.com/stocks/intu/statistics/); [Fintel](https://fintel.io/ss/us/intu))
-- **Assessment**: shorts built aggressively from 10.4M (June) to ≈15.8M into July, then covered ≈23% into the summer rally. Absolute level remains modest — no squeeze setup, and the post-print gap-fill was long buying, not covering.
-
-### Insider Activity (Last 90 Days)
-
-- 🟢 **[2026-05-22] Vasant M. Prabhu (Director) — BUY 1,750 sh @ $309.52 = $541,665** — the only open-market purchase in the window ([SECForm4](https://www.secform4.com/insider-trading/896878.htm))
-- **[2026-06] Richard L. Dalzell (Director) — sold 1,572 sh across three 10b5-1 tranches @ $262–$288 ≈ $444K** — small, pre-scheduled
-- **CEO Goodarzi**: 10b5-1 sales remain halted; balance of activity is routine option awards and exercises
-- 💰 **Company**: **$2.1B repurchased in Q4 (+179%)**, **$5.5B in FY26 (+96%)**, $7.9B remaining; dividend raised 15% (§4)
-
-### Management Appearances (Last 90 Days)
-
-- 🎙️ **[2026-08-25] CNBC *Mad Money* — Goodarzi, post-print exclusive with Jim Cramer**: *"We need to grow faster and take more market share in DIY taxes"*; attributed the customer-growth slowdown to the company's own focus shift toward the agentic platform and three Big Bets rather than to competitive loss. (*[CNBC video](https://www.cnbc.com/video/2026/08/25/we-need-to-grow-faster-and-take-more-market-share-in-diy-taxes-says-intuit-ceo-sasan-goodarzi.html)*)
-- **[2026-06-09] Mizuho Technology Conference** and **Nasdaq Investor Conference** — the only broker-conference appearances in the window; both pre-date the Q4 print and the FY27 reset. (*[Intuit IR calendar](https://investors.intuit.com/news-events/ir-calendar)*)
-- **No Goldman Sachs Communacopia appearance is confirmed for 2026** (Intuit's 2025 CFO fireside there does not carry forward); the IR calendar lists **Investor Day, Sep 17** as the only scheduled forward event.
-
-### Recent Corporate News (Last 90 Days)
-
-- 📉 **[2026-08-25] [Earnings — Q4 FY26]** — Revenue $4.354B (+14%) and non-GAAP EPS $4.03 (+47%) both beat; **FY27 guided to +9–10% revenue with TurboTax +2–3%**; SBC folded into non-GAAP; Mailchimp separated. Stock −3.4% into the close, ≈−9% after hours. (*[Intuit IR](https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance)*)
-- ⚠️ **[2026-08-26] [Analyst]** — **JPMorgan and BofA both cut to Neutral** on the same morning (§9 above).
-- ⚖️ **[2026-08] [Litigation]** — Securities-fraud investigation escalated to a **filed class action**: *Baldwin v. Intuit Inc.*, No. 26-cv-7086 (N.D. Cal.); lead-plaintiff deadline **Sep 8, 2026**. (*[PRNewswire](https://www.prnewswire.com/news-releases/intu-shareholder-alert-september-8-2026-lead-plaintiff-deadline-in-intuit-inc-securities-class-action---contact-suewallst-302851153.html)*)
-- 📈 **[2026-07] [Positioning]** — Stock rebounded from the $252.84 low to ≈$333 by Jul 29 on valuation-driven institutional buying (Advent, Rokos). (*[GuruFocus](https://www.gurufocus.com/news/8951715/intuit-intu-rebounds-in-july-after-significant-firsthalf-decline)*)
-- ⚠️ **[2026-07-14] [Analyst]** — Piper Sandler initiates **Underweight, $250** (Street low).
-
-### Upcoming Catalysts
-
-| Date | Event | Why It Matters |
-|------|-------|----------------|
-| 📅 **Sep 8, 2026** | Class-action lead-plaintiff deadline | Sets counsel and the pretrial schedule; a headline marker, not a valuation event |
-| 📅 **Sep 17, 2026** | **Annual Investor Day** (Mountain View) | The decisive near-term catalyst: long-term targets after the algorithm cut, plus a promised **full recast of FY2024–FY2026 segment margins** — the first look at true Mailchimp and Desktop economics ([Intuit IR](https://investors.intuit.com/news-events/press-releases/detail/1318/intuit-to-announce-fourth-quarter-and-full-year-fiscal-2026-results-on-aug-25-investor-day-set-for-sep-17)) |
-| 📅 **~Sep 2026** | **FY2026 10-K** | Item 1A year-over-year diff; first written framing of AI-competition and customer-growth risk |
-| 📅 **~Late Nov 2026** | Q1 FY27 earnings | First proof point on QuickBooks Free/Lite conversion and paying-customer growth |
-| 📅 **~May 2027** | Q3 FY27 (2027 tax season) | The real verdict on whether cheaper TurboTax reclaims units |
-| Ongoing | QuickBooks paying-customer growth | The thesis-break metric: ≤3% for two more quarters with Online Accounting below 15% |
-
----
-
-## Section 10 — BAIT Framework
-
-### B — Behavioral: **Moderate-Strong** *(was Strong)*
-
-Still a −51% drawdown from the 52-week high in a franchise that just grew EPS 20%, and the post-print tape was mechanical — a gap to $322.73 followed by a same-morning recovery to ≈$347 is forced selling meeting value buying, not price discovery. But the setup is materially less extreme than at $277: the stock had already rallied ≈25% off the low into the print, so the "everyone has given up" condition no longer holds.
-
-### A — Analytical: **Moderate** *(was Strong)*
-
-The prior analytical edge was that the de-rating ran ahead of the fundamentals. Q4 supplied the fundamentals and they were worse — 9–10% growth, a cut long-term algorithm, and stalled customer growth in *both* franchises. What survives is narrower but real: **the headline EPS "decline" is definitional** — on the like-for-like basis reconciled in §1, the EPS algorithm did not break, only the yardstick changed, and the tape is unlikely to price that distinction cleanly for several weeks. Second, the market is pricing only the *cut* half of a barbell — the same guide carries **consumption-based pricing and explicit high-end price increases** (§5), a per-outcome architecture change that no FY27 model can yet size. Third, at ≈15× FY27E with a 9% FCF yield and ~6% annual share retirement, the price already embeds a permanently decelerated business. The counter is honest and heavy: a company cutting price to defend volume has a lower terminal multiple than one raising it.
-
-### I — Informational: **Moderate-Strong**
-
-Disclosures sitting below the headline: the **$5.81 SBC bridge** and the FY2028/FY2030 SBC-to-revenue targets (9% / 8%); **IES at >$145M annualized, 4× YoY** with **75%+ agent monthly usage**; **>20,000 QuickBooks Free users in month one**; the **≈2× ARPC** on dual TurboTax + Credit Karma customers with **>50% growth** in Credit Karma members filing through TurboTax; Aujla's attribution of the GBS algorithm cut to **Desktop (≈25% of GBS)** rather than to competitive loss; and the **August consumption-pricing / high-end repricing** disclosure, which sat in the prepared remarks and was almost entirely absent from the post-print coverage that set the tape. The Sep 17 segment-margin recast will convert several of these from inference to fact.
-
-### T — Technical: **Moderate**
-
-A confirmed higher-low structure since late June ($252.84 → $294 → $333 → $370) broke on the print, but the gap to $322.73 was bought back within the first 20 minutes. Short interest is falling (15.82M → 12.14M) and the buyback is a mechanical ≈$1.4B/quarter bid. The stock is above its June low and below its 200-day; Sep 17 is the next event that can set direction.
-
-### BAIT Verdict
-
-🟡 **Double overlap (B Moderate-Strong + I Moderate-Strong; A Moderate, T Moderate)**. Conviction: **Moderate** — downgraded from Triple overlap / Moderate-High. The downgrade is deliberate: the analytical lens carried this thesis, and Q4 removed most of its foundation by confirming that the growth deceleration is real, management-endorsed, and extends into QuickBooks. What remains is a well-run, cash-generative franchise at a fair-to-cheap multiple with a genuine but narrower informational edge around the SBC restatement — a good risk/reward, no longer a dislocation.
-
----
-
-## Section 11 — Bull / Bear / Base Cases
-
-*Five-year terminal prices (FY2031 / mid-2031), rebased to $341.75 spot. All EPS figures are on the **new SBC-inclusive non-GAAP basis** so they are comparable to how the market will quote Intuit from FY2027 forward. FY2027E base: $23.00. Probabilities sum to 100%. Migrated this cycle from a 3-year to the Rule #24 5-year terminal.*
-
-### Bull Case — $845 by mid-2031 (+147% from $341.75; ≈19.8% CAGR) — **Probability: 25%** *(was 30%)*
-
-- The reset works as a J-curve: QuickBooks Free/Lite and lower TurboTax entry pricing restore high-single-digit customer growth by FY2028; revenue re-accelerates to ≈14% CAGR off FY2027 → **≈$39.5B by FY2031**
-- IES compounds past $1B ARR; mid-market carries GBS to the top of its 10–15% band; LLM distribution meaningfully expands TurboTax reach
-- Operating margin ≈39% as SBC falls to 8% of revenue and the FY26 cost reset holds → EPS ≈**$49.8**; share count ≈233M after continued ~6%/yr repurchase
-- Multiple re-rates to ≈17× as the AI-disruption discount unwinds
-
-### Base Case — $530 by mid-2031 (+55% from $341.75; ≈9.2% CAGR) — **Probability: 45%** *(unchanged)*
-
-- FY2027 lands as guided (9–10%), then partial re-acceleration to a **≈9.5% CAGR** off FY2027 → **≈$33.7B by FY2031** — inside the blended 10–15% GBS / 4–8% Consumer algorithm, not above it
-- Cheaper entry pricing stabilizes but does not reverse the funnel; Mailchimp runs off; Desktop declines low-single-digits
-- Operating margin ≈36.5%; EPS ≈**$38.0**; share count ≈242M
-- Multiple contracts modestly to ≈14× — a durable ~10% grower with 36% margins, re-rated neither up nor down from here
-
-### Bear Case — $265 by mid-2031 (–22% from $341.75; ≈–4.9% CAGR) — **Probability: 30%** *(was 25%)*
-
-- The price cut buys no volume: AI-native and free competitors keep taking DIY, QuickBooks paying-customer growth stays at ≈3%, and revenue settles at a **≈5% CAGR** → ≈$28.4B by FY2031
-- Margin compresses to ≈33% as acquisition spend rises without payback; Mailchimp impairs; IES stalls against NetSuite
-- EPS ≈**$29.5** even with buybacks; multiple compresses to ≈9× — a disrupted franchise, not a compounder
-- Probability raised (25% → 30%): this path now has evidence behind it — units −2%, customers +3%, and management's own algorithm cut
-
----
-
-## Section 12 — Probability-Weighted Expected Value
-
-| Scenario | Terminal Price (mid-2031) | Probability | PW Contribution |
-|----------|--------------------------|-------------|-----------------|
-| Bull | $845 | 25% | $211.25 |
-| Base | $530 | 45% | $238.50 |
-| Bear | $265 | 30% | $79.50 |
-| **PW EV (5-year)** | | **100%** | **≈$529** |
-
-| Metric | Value |
-|--------|-------|
-| Current Price | $341.75 |
-| PW EV (5-year) | ≈$529 |
-| Expected Return (5-yr) | **+55%** |
-| Annualized | ≈+9.1%/yr |
-
-**R/R (Bull / Bear): ≈6.5:1** — Bull implies +147% vs. Bear −22% from spot. (*Anchored to the §11 scenario set per Rule #24.*)
-
-**Interpretation**: PW EV is roughly flat versus the June review (≈$521 → ≈$529) — a higher realized FY2026 earnings base offsetting a lower long-term growth algorithm — but the *asymmetry compressed sharply*, from +88% to +55% expected return and from ≈8:1 to ≈6.5:1, because the stock rallied ≈25% into the print while the thesis weakened. That is the honest arithmetic of this update: the business got modestly worse and the price got materially higher. A ≈6.5:1 skew with a 9% FCF yield and a ~6%/yr buyback is still a good setup; it is not the generational one this page described at $277.
-
----
-
-## Section 13 — Recommendation & Bottom Line
-
-**Thesis in one sentence**: Intuit at ≈15× FY2027E non-GAAP EPS is a wide-but-narrowing-moat franchise that just beat on Q4, cut its own long-term growth algorithm, and chose to trade entry-tier price for volume while repricing the AI layer upward on a consumption model — leaving a ≈6.5:1, +55% five-year skew that rests on whether cheaper entry points and LLM distribution can restart customer growth that has stalled at +3% in QuickBooks and −2% in TurboTax units.
-
-**Direct answer — mispricing or risk?** **Both, and the balance shifted.** Three months ago this page argued the de-rating was ~70% sentiment. Q4 FY26 moved that materially: 9–10% revenue growth, a GBS algorithm cut from 15–20% to 10–15%, and stalled customer acquisition in *both* franchises are fundamentals, not narrative — and the sell-side capitulation (JPMorgan and BofA to Neutral in one morning, on top of Goldman, Piper Sandler and Truist) reflects that. What remains genuinely mispriced is narrower and more specific: the headline FY27 EPS "decline" is a **definitional artifact** — on a like-for-like ex-SBC basis the guide is **+18–19%** *[Derived]*, above the mid-teens commitment — and the market is discounting a decelerated business without crediting a 9% FCF yield, ~6% annual share retirement, a mid-market line compounding at 4×, and an August shift to consumption-based AI pricing that no FY27 model yet sizes. **No thesis-break trigger has fired**, but the FY27-deceleration risk this page carried at 30% has simply materialized, which is why the holder verb steps down.
-
-**For a non-holder**: 🟢 **Initiate (scaled)** — at ≈$342 the stock sits inside the entry zone, ≈35% below a $529 PW EV, at ≈14.9× FY27E with a 9% FCF yield. Scale in rather than commit: Investor Day (Sep 17) can reset the long-term framing in either direction, and the tape is volatile. Median analyst target ≈$408 is a secondary anchor.
-
-**For a current holder**: 🟡 **Hold-Add on weakness** *(downgraded from Add)* — the franchise is intact and the buyback is compounding per-share value aggressively, but the asymmetry compressed from ≈8:1 to ≈6.5:1 and the compounder framing narrowed. Add below ≈$320 (the post-print gap level) rather than at spot; wait for Investor Day before increasing size materially.
-
-🎯 **Attractive entry zone**: **$280–$400** (rationale: ≤ PW EV − 24% margin of safety; ≈12–17× FY27E SBC-inclusive non-GAAP EPS; the lower bound sits near the Bear terminal)
-
-🎯 **Trim zone**: **$529–$845** (rationale: between PW EV and the Bull terminal)
-
-🔴 **Exit / avoid zone**: **≥$845** (rationale: at or above the Bull terminal — requires the funnel reset to work, IES to reach $1B ARR, and a full multiple re-rate all to be priced)
-
-**Thesis-break triggers** ⚠️ (would force re-rating toward Reduce / Exit):
-
-- ⚠️ **QuickBooks online paying-customer growth ≤3% for two more quarters** while Online Accounting revenue decelerates below 15% — confirms the funnel stall is structural, not a design problem
-- ⚠️ **TurboTax units decline again in the FY2027 season despite lower pricing** — would mean the price cut bought nothing and Consumer resets below the 4–8% band permanently
-- ⚠️ FY2027 revenue tracking below the 9% guide floor, or a further cut to the GBS 10–15% algorithm at Investor Day
-- ⚠️ Any disclosed AI-native or LLM-driven share loss in TurboTax or Credit Karma
-- ⚠️ Mailchimp goodwill impairment >$3B — now more visible with separate segment reporting
-- ⚠️ Credit Karma falling to single-digit growth for two consecutive quarters
-- ⚠️ Buyback pace falling materially below the FY26 $5.5B run-rate without a stated reinvestment use — would remove the main per-share support
-- ⚠️ CEO Goodarzi departure
-
-📅 **Next review trigger**: **Investor Day, Sep 17, 2026** — long-term targets after the algorithm cut, and the promised **full FY2024–FY2026 segment-margin recast** (first true read on Mailchimp and Desktop economics). Interim pull-forward on the FY2026 10-K Item 1A diff (~Sep), or any disclosed competitive share data.
-
----
+| $ Billion | FY2026A | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
+|---|---|---|---|---|---|---|
+| **Global Business Solutions revenue** | 11.6 | 13.1 | 14.5 | 16.0 | 17.7 | 19.6 |
+|  YoY growth | — | 13.1% | **10.5%** | **10.5%** | **10.5%** | **10.5%** |
+|  Operating margin | 76.8% | 76.5% | 76.5% | 76.5% | 76.5% | **76.5%** |
+|  Operating profit | 8.90 | 10.03 | 11.08 | 12.25 | 13.53 | 14.96 |
+| **Consumer revenue** | 8.6 | 8.8 | 9.1 | 9.3 | 9.5 | 9.8 |
+|  YoY growth | — | 3.0% | **2.5%** | **2.5%** | **2.5%** | **2.5%** |
+|  Operating margin | 73.5% | 72.5% | 72.4% | 72.2% | 72.1% | **72.0%** |
+|  Operating profit | 6.31 | 6.42 | 6.56 | 6.72 | 6.87 | 7.03 |
+| **Mailchimp revenue** | 1.3 | 1.3 | 1.3 | 1.3 | 1.3 | 1.3 |
+|  YoY growth | — | -0.7% | **0.0%** | **0.0%** | **0.0%** | **0.0%** |
+|  Operating margin | 59.1% | 60.0% | 60.0% | 60.0% | 60.0% | **60.0%** |
+|  Operating profit | 0.75 | 0.76 | 0.76 | 0.76 | 0.76 | 0.76 |
+| Corporate and other | (9.06) | (9.09) | (9.62) | (10.18) | (10.80) | (11.47) |
+| **Total revenue** | 21.4 | 23.2 | 24.8 | 26.6 | 28.5 | 30.6 |
+| **Operating profit** | 6.90 | 8.11 | 8.79 | 9.54 | 10.37 | 11.28 |
+|  Operating margin | 32.2% | 34.9% | 35.4% | 35.9% | 36.4% | 36.9% |
+| Net income | 5.16 | 6.07 | 6.59 | 7.16 | 7.79 | 8.48 |
+| Diluted shares (B) | 0.277 | 0.264 | 0.253 | 0.242 | 0.232 | 0.222 |
+|  Net share change | — | — | -4.3% | -4.3% | -4.3% | -4.3% |
+|  SBC (% of revenue) | — | 8.7% | 8.4% | 8.1% | 7.8% | 7.5% |
+| **Non-GAAP EPS (SBC included)** | $18.63 | $22.97 | $26.04 | $29.56 | $33.60 | $38.24 |
+|  YoY growth | — | 23.3% | 13.4% | 13.5% | 13.7% | 13.8% |
+
+*Base case. Highlighted cells are inputs; margins move linearly to the terminal input. Segment margins are before unallocated costs, which are a percentage of revenue. Non-GAAP basis with stock compensation counted. Source: author's model, calibrated to the November 19, 2026 guide midpoints. Built with Claude. Bold cells are model inputs.*
+
+In the Base case the business platform grows 10.5% a year, the low end of the 10% to 15% range, and Consumer 2.5% as cheaper tax and a slower Credit Karma offset each other. Unallocated costs fall from 39.2% to 37.5% of revenue as restructuring savings hold and stock compensation falls toward 7.5% of revenue, so the operating margin rises from 34.9% to 36.9%. Net buybacks retire 4.3% of shares a year. Earnings grow 13.6% a year to $38.24. At 14 times, less than half the five-year average of about 30 times on the old basis that Yahoo Finance cites, the stock is worth $535 in 2031.
+
+| Case | Prob. | 3P | Global Business Solutions growth / margin | Consumer growth / margin | Mailchimp growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bull** | 25% | Plausible | +13.0% / 77.0% | +5.0% / 73.0% | +0.0% / 60.0% | -3.8% | $43.95 | 17.6% | 19.0× Non-GAAP EPS (SBC included) | $835 | 34.4% | 3.5% | The business platform compounds at 13%, the upper half of management's 10 to 15% range, with mid-market and money offsetting a desktop decline; Consumer grows 5% as the tax price cuts win back filers and Credit Karma stabilises; unallocated costs fall to 35.5% of revenue as stock compensation heads to 7%, so the operating margin is about 40%; gross buybacks retire 5% a year; 19x earnings. |
+| **Base** | 45% | Probable | +10.5% / 76.5% | +2.5% / 72.0% | +0.0% / 60.0% | -4.3% | $38.24 | 13.6% | 14.0× Non-GAAP EPS (SBC included) | $535 | 20.5% | 1.7% | The business platform grows 10.5%, at the low end of the 10 to 15% algorithm; Consumer grows 2.5% because cheaper tax and a Credit Karma that AI discovery has made a lower-growth business offset each other; unallocated costs ease to 37.5% of revenue as the 2026 restructuring holds and SBC falls to 7.5% of revenue, so the operating margin is about 37%; gross buybacks retire 5.5% a year against 1.2% issuance; 14x earnings. |
+| **Bear** | 30% | Probable | +4.0% / 72.0% | -5.0% / 62.0% | +0.0% / 60.0% | -5.8% | $24.19 | 1.3% | 9.0× Non-GAAP EPS (SBC included) | $218 | -3.4% | -1.9% | AI front doors take the top of the funnel in both franchises: Credit Karma shrinks and TurboTax cannot stop the price cuts from lowering revenue per filer, so Consumer falls 5% a year at a 62% margin; the business platform slows to 4% as small-business customer growth stays near 3% and price and mix run out; no operating leverage, so the operating margin falls toward 28%; the low price means gross buybacks retire 7% a year; 9x earnings. |
+| **Priced-in (9%/yr)** | — | diagnostic | +4.7% / 72.5% | -4.2% / 63.0% | +0.0% / 60.0% | -5.6% | $25.43 | 2.6% | 14.0× Non-GAAP EPS (SBC included) | $356 | 9.0% | 1.7% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +6.7% / 73.8% | -1.9% / 66.1% | +0.0% / 60.0% | -5.2% | $29.46 | 6.4% | 14.0× Non-GAAP EPS (SBC included) | $412 | 13.0% | 1.7% | Solved along Bear → Base for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $515 | 19.3% |  |  |
+
+*Annual return = price change to the terminal value plus today's 2.0% dividend yield. Priced-in and Hurdle rows are solved by the model along the Bear to Base path at 14 times. Built with Claude.*
+
+| Return math |  |
+|---|---|
+| PW return/yr vs. hurdle | **19.3% (≥13%)**, of which 2.0% is the dividend yield. Entry ≤$340. 10-year Treasury 4.85%; the hurdle sits 8.2 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 13.6% + 2.0% dividend = **15.6%**. Re-rating adds 4.9 points to the Base return (24% of it). |
+| Optionality | None valued. |
+| Price-implied expectations | At 9%, spot needs $25.43 of per-share earnings in the terminal year (2.6% a year) at 14×. |
+| EPV floor | $255 per share on fiscal 2027 non-GAAP earnings with stock compensation counted ($6.07B ÷ 9% ÷ 0.264B shares). Growth is only about 6% of the price. On the five-year average owner earnings of $3.8B it is $160, which understates a business whose cash earnings rose 2.7x in four years. The Bear ($218) sits below EPV because it assumes damaged earnings power: Consumer shrinking and margins falling. |
+| Base rate / 3P | The Bull is about 9.5% nominal revenue growth to FY2031, near 7% real. For companies with $12B to $25B of sales, 15% have reached 10% real growth over five years and 36% reached 5%, so the Bull is plausible and above the median (2.9%). The Base (about 7% nominal, 4.5% real) is above the median and is carried by the business platform. Tiers: Bull plausible, Base probable, Bear probable. |
+| Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 3.5%; Base 1.7%; Bear -1.9%. All below the risk-free rate. |
+| Break-even and price-implied Bear odds | Break-even 54% against 30% assigned; price-implied 67% at 9%. |
+| Year ten | The business platform still has runway at year ten: management sizes the market above $300B with Intuit about 7% penetrated, and the exit multiple is 14 times, under half its five-year average. The terminal multiple is not doing the work. |
+| R/R | **10.4:1** (Bull +207% / Bear −20%) |
+
+*Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude.*
+
+To earn an ordinary 9% a year at a 14 times exit, Intuit needs fiscal 2031 earnings per share of $25.43, growth of 2.6% a year from this year's $22.97. That is a little above my Bear ($24.19) and far below my Base ($38.24), so the price already assumes close to the Bear's earnings power. In scenario terms the price implies 67% odds on the Bear against the 30% I assign. To earn 13% it needs $29.46, 6.4% a year, which is less than half the growth in my Base.
+
+Weighting the cases 25% Bull, 45% Base and 30% Bear gives a value of $515 and an annual return of 19.3%, including a 2.0% dividend yield. The compounding rate at a flat multiple is 15.6%, so moving from 11.8 to 14 times earnings adds about +4.9 pts to the Base return and is not what carries the thesis. The price at which the same case clears 13% is $340, 25% above today's. The reward-to-risk ratio of 10.4:1 is large because the Bear sits only 20% below spot, and I would not lean on it. I would lean on the break-even Bear odds: the case still clears the hurdle with Bear odds of 54%.
+
+I flag a confidence limit. How fast consumers move their starting point to an AI assistant is outside what I can judge, which is why I keep the Bear at 30% and let it carry a 9 times multiple and shrinking Consumer revenue. The Bear value of $218 sits below the no-growth value of the business (about $255 a share: fiscal 2027 non-GAAP earnings of $6.07 billion at 9% on 264 million shares), because the Bear assumes the earnings power itself is damaged.
+
+### Final Words
+
+Intuit is two businesses. The business platform is growing 15% with a moat that AI has so far strengthened, since its connectors are part of how assistants do accounting. The consumer franchise is showing the first evidence that AI changes where customers begin, and the company has cut its tax price to defend it. The stock prices the whole company as if the second business were the first one's future. At $272 the market asks for 2.6% earnings growth a year at a 14 times multiple, which is close to my Bear's earnings with a multiple five turns higher than the Bear's. That is a low bar for a company that guided operating income up 17% to 18% this year, produces free cash flow of 1.9 times net income and has $6.4 billion of buyback authorization plus $3.3 billion of Mailchimp proceeds to spend.
+
+What the market has right: Credit Karma is a worse business than it looked in August, the tax funnel needed a price cut, and the revenue guide has been cut twice. What it has wrong: treating a $172 million revenue cut as a verdict on the whole company. I would initiate at the current price and add on weakness, and I would be wrong if the front-door problem moves into the business platform.
+
+Three things would change my mind, each dated:
+
+1. Credit Karma revenue growth below 3% in the fiscal Q2 report (February 2027) or the Q3 report (May 2027).
+2. TurboTax revenue growth below 2% for fiscal 2027, or no growth in units, in the Q3 report after the filing season (May 2027).
+3. Business platform growth below 12% in either of those two reports.
+
+Here are the three tests, each with its consequence fixed in advance:
+
+*The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
+
+### Appendix: The Numbers
+
+The tables below carry the framework's required numbers. The argument for each is made in the chapters above.
+
+#### Five-year record
+
+| $B, except per share | FY2022 | FY2023 | FY2024 | FY2025 | FY2026 | FY2027E (guide) |
+|---|---|---|---|---|---|---|
+| Net revenue | 12.73 | 14.37 | 16.29 | 18.83 | 21.45 | 23.22 |
+| Reported growth (FY22 includes Credit Karma and Mailchimp) | +32.1% | +12.9% | +13.3% | +15.6% | +13.9% | +8.3% |
+| Operating income (GAAP) | 2.57 | 3.14 | 3.63 | 4.92 | 5.88 | 7.45 |
+| Operating margin (GAAP) | 20.2% | 21.9% | 22.3% | 26.1% | 27.4% | 32.1% |
+| GAAP diluted EPS | $7.28 | $8.42 | $10.43 | $13.67 | $16.46 | $20.24 |
+| Core EPS (non-GAAP, SBC included) [Derived] | n/d | n/d | n/d | ≈$14.9 | ≈$18.6 | $23.00 |
+| Operating cash flow | 3.89 | 5.05 | 4.88 | 6.21 | 8.84 | n/d |
+| Capex (all treated as maintenance) | 0.16 | 0.21 | 0.19 | 0.08 | 0.18 | n/d |
+| **Owner earnings (CFO − SBC − capex)** | 2.42 | 3.12 | 2.75 | 4.16 | 6.61 | n/d |
+| Owner earnings per share | $8.54 | $11.04 | $9.69 | $14.68 | $23.85 | n/d |
+| Dividends | 0.77 | 0.89 | 1.03 | 1.19 | 1.35 | ≈1.5 |
+| Buybacks | 1.86 | 1.97 | 1.99 | 2.77 | 5.41 | ≥6.0 (incl. Mailchimp cash after close) |
+| Diluted shares (B) | 0.284 | 0.283 | 0.284 | 0.283 | 0.277 | ≈0.264 |
+| Net share change | +4.0% | −0.4% | +0.4% | −0.4% | −2.1% | −4.5% |
+| SBC % of revenue | 10.3% | 11.9% | 11.9% | 10.5% | 9.6% | ≈8.6% |
+| SBC ÷ (CFO − capex) | 35% | 35% | 41% | 32% | 24% | n/d |
+| Buybacks ÷ SBC | 1.4x | 1.1x | 1.0x | 1.4x | 2.6x | n/d |
+| Net debt incl. leases (cash only; investments excluded) | 6.13 | 5.03 | 4.46 | 3.95 | 3.67 | n/d |
+| Invested capital | 21.97 | 21.94 | 22.41 | 23.00 | 21.90 | n/d |
+| **ROIC** (NOPAT ÷ year-end capital) | 9.5% | 11.4% | 13.5% | 17.1% | 20.4% | n/d |
+| **3-yr ROIIC** | n/d | n/d | n/d | n/m (capital flat) | n/m (capital flat) | n/d |
+| Reinvestment rate ((capex + acquisitions) ÷ NOPAT, before D&A) | 279% | 10% | 9% | 7% | 4% | n/d |
+| FCF conversion (FCF ÷ GAAP net income) | 1.8x | 2.0x | 1.6x | 1.6x | 1.9x | n/d |
+| Net debt ÷ GAAP operating income | 2.4x | 1.6x | 1.2x | 0.8x | 0.6x | n/d |
+| SBC-adjusted accruals ÷ average assets | −1.9% | −3.3% | +0.1% | −1.1% | −6.3% | n/d |
+
+*Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json); FY2027 from the [Q1 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm) guide midpoints. Capital rows [Derived]: invested capital is equity plus long-term debt plus operating leases less cash and equivalents (the XBRL series for investments is incomplete, so FY2026's $7.2B of cash and investments overstates capital by about $3B); NOPAT is operating income at the reported tax rate. Core EPS for FY2025 and FY2026 is reported non-GAAP EPS less after-tax SBC [Derived]. ROIC is below 20% in four of five years because $20B of goodwill and intangibles from two acquisitions sit in capital, so the high-ROIIC compounder flag does not apply; ROIIC is not meaningful because capital did not grow. Built with Claude.*
+
+Cycle position: not cyclical. GAAP operating margin of 27.4% in fiscal 2026 is the highest in the ten-year record and the fiscal 2027 guide is 32%; the expansion comes from restructuring and lower stock compensation, not from a cycle.
+
+#### Growth levers
+
+| Lever | Contribution now | Runway | Evidence | Management intent | Stage |
+|---|---|---|---|---|---|
+| Market growth | Business platform online lines +20% | 10+ years | Management sizes the addressable market at over $300B and itself at about 7% penetrated | Grow with customers from entrepreneurs to mid-market | Proven |
+| Share gain | Mid-market +41%; assisted tax | 5+ years | IES annualized revenue $177M, new contracts +145%, 20,000+ customers above $20M revenue | Win the mid-market and assisted tax; regain DIY share with lower prices | Scaling |
+| Price and mix | QuickBooks Accounting +19% on price and mix | 2 to 3 years | Q1 release; offset in tax by entry-level price cuts | Higher prices in the AI and expert tiers, lower at the entry | Proven in business, negative in tax |
+| Attach / new products | Money TPV +33%; payroll; Intuit Intelligence | 5+ years | $1B annualized AI-connector payment volume; 2.5M monthly Intelligence users (Investor Day) | Scale Money and workforce services | Scaling |
+| New geographies | About 8% of revenue | n/d | International revenue 8% in each of FY2024 to FY2026 | None stated | Option |
+| M&A | Negative: Mailchimp sold at 31% of cost | — | Sale agreed Nov 19, 2026; Sequence bought | Focus on the business platform | Exit |
+| Margin | +3 to 4 pts a year | 2 years | FY27 non-GAAP margin guided near 35%; restructuring of about $315M | Expand margins and capital returns | Proven, one-time |
+| Share count | 4% to 6% net retirement | While the price is low | $1.5B Q1 buyback; $6.4B authorized; $3.31B Mailchimp cash earmarked | Buybacks a significant part of capital allocation | Proven |
+
+*Source: [Q1 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf); [Investor Day summary](https://quartr.com/events/intuit-inc-intu-investor-day-2026_3sXlNN79) (third party); [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm). Built with Claude.*
+
+The Base case is carried by the business platform (price and mix, attach and the mid-market share gain). The Bull needs Consumer to resume mid-single-digit growth.
+
+#### Moat
+
+| Read | Call | Evidence |
+|---|---|---|
+| Mechanism | **Switching costs** (QuickBooks ledger, payroll, bank feeds, filing history) plus **Network** (430,000 accountants on the Accountant Suite) and **Branding** (TurboTax) | Online Accounting +19% on price shows pricing power in the business; TurboTax lost its premium at the entry tier |
+| Trend | **Narrowing at the front door, stable in the ledger.** Pricing power has failed at the bottom of both funnels and AI discovery is already taking Credit Karma traffic | TurboTax units −2%, paying QuickBooks customers +3%, price cited as the top reason customers leave TurboTax; Credit Karma guide cut to 3% to 7% |
+| Profit pool | Moving toward AI assistants for discovery; Intuit keeps the transaction through its connectors | TurboTax ranked first about 4x as often as the next brand in AI answers; 30%+ of connected QuickBooks accounts engage weekly [management claim] |
+| Customer | Consumer and SMB owners and their accountants; retention not disclosed | Last price move: QuickBooks up; TurboTax entry down; about 14 million assisted filers switch preparers each year, a third on price (management) |
+
+*Sources: [Q1 FY2027 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf); [Q4 FY2026 call](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801). Rating: Wide, narrowing. Built with Claude.*
+
+#### Competitors
+
+| Competitor | Position | Threat |
+|---|---|---|
+| **H&R Block, Cash App Taxes, FreeTaxUSA** | Assisted and low-cost tax; H&R Block shares −11% since July 2025 | Medium. Price is the stated reason customers leave TurboTax |
+| **NetSuite, Xero** | ERP and international accounting | Low to medium. The accountant channel is hard to copy; IES competes in the mid-market |
+| **Klaviyo** | Grew 25% in the quarter Mailchimp fell 1% | Resolved by the Mailchimp sale |
+| **Upstart, card issuers, comparison sites** | Credit Karma's partners and substitutes; Upstart warned that macro pressures near-term originations | High for Credit Karma |
+| **OpenAI, Anthropic, Microsoft, Google, Meta** | Partners and potential front doors | High; the debate |
+
+*Sources: [Yahoo Finance on Q1](https://finance.yahoo.com/markets/stocks/articles/intuit-sinks-13-revenue-guidance-214524763.html) (Klaviyo and Upstart figures, third-party summary); [H&R Block price history, Yahoo Finance](https://finance.yahoo.com/quote/HRB/). Market-share figures are not disclosed by Intuit. Built with Claude.*
+
+#### Promises ledger
+
+| Promised | Where, when | Outcome |
+|---|---|---|
+| Credit Karma and Mailchimp would let Intuit 'leap forward five to ten years' | [Yahoo Finance interview](https://www.aol.com/news/credit-karma-mailchimp-allowed-intuit-165619563.html), after the 2020 and 2021 deals | 🔴 Mailchimp sold for 31% of cost; Credit Karma guide cut |
+| Group business growth of 15% to 20% a year over the long term | Management framework through FY2026; cut to 10% to 15% on [Aug 25, 2026](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801) | 🔴 Cut; reaffirmed at Investor Day on Sep 17 |
+| Earnings growth of 'at least mid-teens' | CFO, May 2026 (as recorded in the August page) | 🟢 FY2027 guide is +23% on the new basis, held through November |
+
+*Sources as linked. The first row's date is not stated in the search result I found; it is a retrospective claim on the deals. Built with Claude.*
+
+#### Risks
+
+| Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
+|---|---|---|---|---|
+| ⚠️ **AI front doors take the TurboTax and QuickBooks funnels as they have begun to at Credit Karma** | High | 40% | 🟡 **Partly**: the price assumes roughly my Bear | Business platform growth under 12% in two straight reports, or TurboTax units down despite lower prices |
+| **Price-for-volume in tax fails** | Medium to high | 35% | 🟡 Partly | TurboTax revenue below +2% for fiscal 2027 |
+| **Credit Karma keeps shrinking**: rates, lender appetite, AI discovery | Medium | 50% | 🟢 Mostly (3% to 7% already guided) | Growth below 3% in Q2 or Q3 |
+| **Capital (QuickBooks lending) credit losses** | Medium | 25% | Not priced | Allowance and charge-offs rising faster than loan volume [third-party summary of the 10-Q] |
+| **Mailchimp sale slips or is blocked**; stranded costs | Low | 15% | Not priced | Antitrust objection; August 19, 2027 outside date |
+| Government free filing returns (Direct File suspended, 'proponents continue to advocate') | Medium | 10% | Not priced | A revived free-file program with funding |
+| ~~Fiscal 2027 revenue deceleration below the 9% floor~~ ✅ **materialized, Nov 19, 2026** | — | — | — | Now the base case; guide is 8% to 9% |
+
+*Source: [FY2026 10-K Item 1A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm), read in part (the year-over-year diff was not completed); [Q1 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf). Probabilities are the author's. Built with Claude.*
+
+Reflexive loops and ruin paths: no ruin path. Debt of $6.9 billion compares with $9.05 billion of trailing free cash flow, and the nearest maturity ($1.25 billion within a year) is covered by $5.3 billion of cash and investments. The talent loop is mild: stock compensation is 8.6% of revenue, and a lower share price raises the share count needed to pay people, which the buyback has to absorb.
+
+#### Catalysts
+
+| Date | Catalyst | Why it matters |
+|---|---|---|
+| ✅ Sep 17, 2026 | Investor Day: guidance and ranges reaffirmed | Long-term 10% to 15% and 4% to 8% unchanged |
+| ✅ Nov 19, 2026 | Q1 FY2027 and the Mailchimp sale; Consumer guide cut | Test 1 set; scorecard in the update |
+| 📅 Jan 15, 2027 | Dividend of $1.38 payable | 15% higher |
+| 📅 Jan 20, 2027 | Annual meeting (virtual) | Proxy items; incentive plan |
+| 📅 late Jan 2027 | Tax season opens | First read on TurboTax units and the price cuts |
+| 📅 Feb 2027 [Estimate] | Q2 FY2027 report | Tests 1 and 3: Credit Karma and business platform growth |
+| 📅 early 2027 | Mailchimp closing; guidance updated for the sale | Buyback of about $3.3B |
+| 📅 May 2027 [Estimate] | Q3 FY2027 (tax season results) | Tests 1, 2 and 3 resolve |
+
+*Source: [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm) and [8-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/intu-20261119.htm); [DEF 14A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm). Earnings dates are estimates from the usual calendar. Built with Claude.*
+
+#### Sentiment and positioning
+
+| Signal | Read |
+|---|---|
+| Analysts | Consensus Buy from 35 analysts; mean target $356.83, range $270 to $670 [Analyst consensus]. After Q1: Barclays $385, Jefferies $445, UBS $315, Morgan Stanley $310, BofA $310, Wells Fargo $320, RBC $330, Piper Sandler $270. Targets are context only |
+| Short interest | 8.36M shares, 3.25% of float, down 5.8% from 8.87M the month before ([StockAnalysis](https://stockanalysis.com/stocks/intu/statistics/)) |
+| Insiders | No open-market purchases found. The CEO's trust sold under a 10b5-1 plan on Jan 7, 2026 at much higher prices; July 2026 filing was an RSU conversion. November 2026 Form 4s were not retrieved |
+| Appearances (R9) | Investor Day Sep 17 (no transcript retrieved); Intuit Connect, October; Q1 call Nov 19. No CEO or CFO media interview, podcast or conference transcript found in the window; IR events page not fetchable |
+| Valuation context | 11.8x guided earnings, 12.6% trailing free cash flow yield ($9.05B on $71.6B), 2.0% dividend yield; EV $74.0B, net debt $2.4B |
+| Litigation | A securities class action (Baldwin v. Intuit) was filed after the Q3 report; lead-plaintiff deadline was Sep 8, 2026 (law-firm notice, not verified) |
+
+*Sources as linked; [Yahoo Finance quote](https://finance.yahoo.com/quote/INTU/); [SEC Form 4 listing](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896878&type=4). Built with Claude.*
 
 ### Sources
 
-- [Intuit — Q4 and Full Year FY2026 Results; FY2027 Guidance (Aug 25, 2026)](https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance) · [PDF](https://investors.intuit.com/_assets/_ebf221201360a81ed3f472a03a3a5850/intuit/news/2026-08-25_Intuit_Reports_Fourth_Quarter_and_Full_Year_1320.pdf) · [BusinessWire](https://www.businesswire.com/news/home/20260825805841/en/Intuit-Reports-Fourth-Quarter-and-Full-Year-Fiscal-2026-Results-Sets-Fiscal-2027-Guidance) · raw: [extract](../../../raw/INTU/press-releases/2026-08-25_Q4-FY26_earnings.txt)
-- [Intuit — Q4 FY26 prepared remarks (PDF)](https://investors.intuit.com/_assets/_cbcc21959b1d1fa6fe15e8e5b43cc3a2/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf) · [Q4 FY26 call transcript (Investing.com)](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801) · [Benzinga transcript](https://www.benzinga.com/news/26/08/61424191/transcript-intuit-q4-2026-earnings-conference-call) · [AlphaStreet transcript](https://news.alphastreet.com/intuit-inc-intu-q4-2026-earnings-call-transcript/) · raw: [quote notes](../../../raw/INTU/transcripts/2026-08-25_Q4-FY26_transcript-notes.txt)
-- [Intuit — Q4 FY26 earnings date + Investor Day Sep 17, 2026](https://investors.intuit.com/news-events/press-releases/detail/1318/intuit-to-announce-fourth-quarter-and-full-year-fiscal-2026-results-on-aug-25-investor-day-set-for-sep-17)
-- **Management appearances**: [CNBC *Mad Money* — Goodarzi post-print interview, Aug 25, 2026](https://www.cnbc.com/video/2026/08/25/we-need-to-grow-faster-and-take-more-market-share-in-diy-taxes-says-intuit-ceo-sasan-goodarzi.html) · [CNBC — Cramer/Goodarzi post-Q3 interview, May 20, 2026](https://www.cnbc.com/video/2026/05/20/cramer-talks-exclusively-with-intuit-ceo-sasan-goodarzi-post-earnings.html) · [Intuit IR calendar](https://investors.intuit.com/news-events/ir-calendar) (Mizuho Technology + Nasdaq Investor conferences, Jun 9, 2026; Morgan Stanley TMT, Mar 2, 2026; Investor Day, Sep 17, 2026)
-- [Constellation Research — Intuit plots AI agent expansion in August with consumption model](https://www.constellationr.com/insights/news/intuit-plots-ai-agent-expansion-august-consumption-model) (consumption-based pricing, high-end pricing actions, QuickBooks Workforce, AI agent builder) · [PYMNTS — 75% of IES customers deploy AI agents monthly](https://www.pymnts.com/earnings/2026/intuit-says-75-of-enterprise-customers-deploy-ai-agents-monthly/)
-- [Intuit + Anthropic partnership press release](https://investors.intuit.com/news-events/press-releases/detail/1305/intuit-and-anthropic-partner-to-bring-trusted-financial-intelligence-and-custom-ai-agents-to-consumers-and-businesses) (multi-year; custom agents for mid-market on the Claude Agent SDK)
-- [Intuit Q3 FY26 press release (May 21, 2026)](https://investors.intuit.com/news-events/press-releases/detail/1312/intuit-reports-strong-third-quarter-results-and-raises-full-year-revenue-guidance) · [Q3 FY26 transcript](https://www.theglobeandmail.com/investing/markets/stocks/INTU/pressreleases/2049766/intuit-intu-q3-2026-earnings-transcript/) · raw: [Q3 extract](../../../raw/INTU/press-releases/2026-05-21_Q3-FY26_earnings.txt), [Q3 transcript](../../../raw/INTU/transcripts/2026-05-21_Q3-FY26_transcript.txt)
-- [Google Finance — INTU](https://www.google.com/finance/quote/INTU:NASDAQ) · [Yahoo Finance — INTU](https://finance.yahoo.com/quote/INTU/) · [stockanalysis.com — INTU](https://stockanalysis.com/stocks/intu/) (live price, Aug 26, 2026)
-- [stockanalysis.com — INTU statistics](https://stockanalysis.com/stocks/intu/statistics/) (float, short interest, EV, net debt) · [forecast](https://stockanalysis.com/stocks/intu/forecast/) (consensus targets) · [financials](https://stockanalysis.com/stocks/intu/financials/) · [cash flow](https://stockanalysis.com/stocks/intu/financials/cash-flow-statement/)
-- [Investing.com — Wall Street downgrades Intuit after earnings (JPMorgan, BofA)](https://www.investing.com/news/stock-market-news/wall-street-downgrades-intuit-after-earnings-as-reset-signals-broader-challenges-4876818)
-- [Yahoo Finance — Truist cuts Intuit to Hold (Aug 4, 2026)](https://finance.yahoo.com/markets/stocks/articles/intuit-cut-hold-truist-softening-132526441.html) · [Yahoo Finance — Piper Sandler initiates Underweight, $250 (Jul 14, 2026)](https://finance.yahoo.com/markets/stocks/articles/intuit-shares-slip-piper-sandler-110934932.html)
-- [Benzinga — pre-print analyst forecast changes (Citi, Mizuho, Deutsche Bank, Jefferies)](https://www.benzinga.com/analyst-stock-ratings/price-target/26/08/61377093/intuit-gears-up-for-q4-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts)
-- [GuruFocus — Goldman Sachs downgrade to Sell, PT $276 (Jun 2, 2026)](https://www.gurufocus.com/news/8895705/intu-downgraded-by-goldman-sachs-price-target-lowered-to-276) · [GuruFocus — July rebound](https://www.gurufocus.com/news/8951715/intuit-intu-rebounds-in-july-after-significant-firsthalf-decline)
-- [PRNewswire — Baldwin v. Intuit securities class action; Sep 8, 2026 lead-plaintiff deadline](https://www.prnewswire.com/news-releases/intu-shareholder-alert-september-8-2026-lead-plaintiff-deadline-in-intuit-inc-securities-class-action---contact-suewallst-302851153.html) · [Bleichmar Fonti & Auld — case page](https://www.bfalaw.com/cases/intuit-class-action-lawsuit)
-- [SECForm4 — INTU insider transactions](https://www.secform4.com/insider-trading/896878.htm) · [SEC EDGAR — Intuit filings, CIK 0000896878](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896878&type=10-K) *(FY2026 10-K not yet filed — [link pending])*
-- [Federal News Network — IRS Direct File terminated for 2026](https://federalnewsnetwork.com/it-modernization/2025/11/irs-direct-file-will-not-be-available-in-2026-agency-tells-states/)
-- [6sense — QuickBooks market share](https://6sense.com/tech/accounting/quickbooks-market-share) · [stockanalysis.com — HRB](https://stockanalysis.com/stocks/hrb/)
+[Q1 FY2027 earnings release (8-K Ex. 99.01), Nov 19, 2026](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm) · [Q1 FY2027 call prepared remarks (PDF)](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf) · [Intuit IR: Q1 results and Mailchimp agreement](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons) · [Mailchimp sale 8-K (Bending Spoons)](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) · [8-K recast of the 10-K for the three segments](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) · [FY2026 Form 10-K (filed Sep 9, 2026)](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm) · [DEF 14A (filed Nov 25, 2026)](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm) · [Investor Day guidance release, Sep 17, 2026](https://finviz.com/news/393199/intuit-hosts-investor-day-reaffirms-first-quarter-and-fiscal-2027-guidance) · [Investor Day summary (Quartr, third party)](https://quartr.com/events/intuit-inc-intu-investor-day-2026_3sXlNN79) · [Q4 FY2026 earnings release](https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance) · [Q4 FY2026 call transcript (Investing.com)](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801) · [SEC XBRL company facts, Intuit](https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json) · [Yahoo Finance: Intuit sinks 13% on revenue guidance cut](https://finance.yahoo.com/markets/stocks/articles/intuit-sinks-13-revenue-guidance-214524763.html) · [Yahoo Finance: analyst price-target cuts after Q1](https://finance.yahoo.com/markets/stocks/articles/intu-stock-draws-multiple-price-125831984.html) · [Investing.com: RBC cuts target on AI headwinds and Credit Karma](https://www.investing.com/news/analyst-ratings/rbc-cuts-intuit-stock-price-target-on-ai-headwinds-credit-karma-93CH-5041926) · [Panabee: Q1 FY2027 summary (AI-generated, third party)](https://www.panabee.com/news/intuit-earnings-q1-2027) · [Yahoo Finance: INTU quote](https://finance.yahoo.com/quote/INTU/) · [StockAnalysis: INTU statistics](https://stockanalysis.com/stocks/intu/statistics/) · [Yahoo Finance interview with Goodarzi on Credit Karma and Mailchimp](https://www.aol.com/news/credit-karma-mailchimp-allowed-intuit-165619563.html)
+
+---
+
+*Analysis, not personal investment advice. Every figure traces to a linked primary source or carries a tag ([Estimate], [Analyst consensus], [Management guidance], [Derived]). No position sizing by design. Built from [report/](report/) by kg-investment-analysis v7; edit the sources there, not this file.*

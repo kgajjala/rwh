@@ -1,0 +1,576 @@
+=====q1script.pdf
+1
+Intuit Inc.
+First-quarter Fiscal 2027
+Conference Call Remarks
+November 19, 2026
+Introduction
+Good afternoon and welcome to Intuit’s first-quarter fiscal 2027 conference
+call. I’m here with Intuit's CEO, Sasan Goodarzi, and our CFO, Sandeep
+Aujla.
+Before we start, I’d like to remind everyone that our remarks will include
+forward-looking statements. There are a number of factors that could cause
+Intuit’s results to differ materially from our expectations. You can learn more
+about these risks in the press release we issued earlier this afternoon, our
+Form 10-K for fiscal 2026 and our other SEC filings. All of those documents
+are available on the Investor Relations page of Intuit’s website at intuit.com.
+We assume no obligation to update any forward-looking statement.
+2
+Some of the numbers in these remarks are presented on a non-GAAP
+basis. We’ve reconciled the comparable GAAP and non-GAAP numbers in
+today’s press release.
+Unless otherwise noted, all growth rates refer to the current period versus
+the comparable prior-year period, and the business metrics and associated
+growth rates refer to worldwide business metrics.
+A copy of our prepared remarks and supplemental financial information will
+be available on our website after this call ends.
+With that, I’ll turn the call over to Sasan.
+First-quarter Fiscal 2027 Overview
+Thanks, Kendra, and thanks to all of you for joining us today.
+We delivered Q1 revenue growth of 12 percent, with revenue, operating
+income, and earnings per share above the top end of our guidance.
+Today, I will focus on three things. First, how we are positioning Intuit to win
+as an AI-driven expert platform, regardless of where customers choose to
+work. Second, the innovation we launched across our business platform
+3
+this quarter to help businesses and accountants succeed, deepen our
+network effect, and fuel growth across the platform. And third, what we
+learned from the tests we ran during the October tax extension season and
+the actions we are taking across Credit Karma and TurboTax to drive
+stronger customer growth.
+I have a great deal of conviction in our strategy to win as an AI-driven
+expert platform. We bring together decades of trusted proprietary data
+across millions of businesses and consumers; deep financial and industry
+platform capabilities spanning 74 financial domains, more than 100
+workflows, and 307 industries; and an agentic orchestration layer of
+domain-specific models built for accuracy and compliance, working
+alongside human experts. Together, these capabilities increasingly do the
+work for our customers and help them achieve better outcomes. This is
+what we refer to as our system of intelligence, designed to fuel growth in
+the era of AI.
+As we highlighted at Investor Day in September, our strategy is to meet
+customers wherever they choose to work—whether directly within our
+4
+platform or through partners like OpenAI, Anthropic, Microsoft, and Google.
+When it comes to financial intelligence and action, Intuit is the system of
+intelligence that powers the outcome.
+These AI tools and agents are becoming new front doors for discovery,
+much like search engines, mobile devices, and app marketplaces before
+them. They help customers ask questions, discover solutions, and get
+started. When the need becomes financial decisions and actions, Intuit
+brings the trusted data, deep domain expertise, and financial system of
+intelligence to turn that intent into intelligence and action, accurately,
+securely, and at scale.
+That’s why partners seek out Intuit and why we've built experiences with
+every leading AI platform. We recently signed three more partnerships with
+Meta, Microsoft and SpaceXSI. QuickBooks was an early partner for the
+launch of Meta’s Muse for Small Business and Microsoft Copilot for finance.
+That means businesses can connect their QuickBooks account inside
+these tools to manage invoices, get paid faster, and better understand their
+business. QuickBooks is also available through Claude, ChatGPT, and
+5
+Perplexity, while TurboTax and Credit Karma are available inside Claude
+and ChatGPT — enabled by MCP connectors that extend the Intuit
+platform’s trusted intelligence, data, and actions into those experiences.
+These integrations are still early, but the results are encouraging. Across
+the major AI tools and agents, our QuickBooks and TurboTax experiences
+are among the top-ranked for discovery on key topics. TurboTax is the most
+prominent tax brand and ranked first most often when consumers ask
+which tax solution to use, about four times higher than the next tax brand.
+QuickBooks is also the most prominent finance brand for businesses and is
+listed most often as the first product choice.
+We’ve found that the users already connecting their Intuit accounts through
+an AI tool or agent tend to be the customers that are more engaged with
+our products. With QuickBooks customers, over 30 percent of those who
+connected their account to an AI tool or agent are engaging each week.
+We're seeing over 2 million calls to QuickBooks per week and growing.
+6
+Early indicators suggest that this engagement is translating into deeper
+adoption. QuickBooks customers who connect through AI tools and agents
+are showing higher rates of payroll, payments, and bill pay adoption and
+plan upgrades than similar customers who are not connected. For example,
+sending invoices is one of the most-used features in the QuickBooks
+connector, and since launching in June, we've rapidly scaled to an
+annualized TPV run rate of over 1 billion dollars as of this month. Our
+objective is to create the future with AI-native experiences that fuel the
+success of customers by building and testing new experiences with our
+partners, iterating fast, and scaling across new front doors.
+To bring this back to where I started, the front door may change, but
+wherever customers choose to work, Intuit will be there, powering the
+trusted intelligence and financial action that help them get the work done.
+Let’s shift to the second topic, our business platform. For businesses and
+accountants, we’re helping them grow and run their businesses end-to-end,
+from accounting and human capital management to payments, bill pay, and
+financing. Across our business platform, our growth strategy is clear: bring
+7
+more new customers onto the platform—from early entrepreneurs to
+mid-market businesses—and, as their needs become more complex, we
+can grow with them over time as they adopt more money and workforce
+services. And across the platform, we’re bringing that strategy to life with
+new experiences for businesses and accountants at every stage of growth.
+Last month at Intuit Connect, our flagship event for leading accounting
+firms and mid-market businesses, we showcased our pipeline of innovation
+to fuel the success of businesses and accountants and strengthen the
+network effect across our platform. I’ll highlight three areas: Intuit
+Intelligence, Intuit Accountant Suite, and Intuit Enterprise Suite.
+First, we showcased Intuit Intelligence, which brings businesses and
+accountants together on one unified platform, combining trusted,
+permissioned financial data, deep financial and industry expertise, and the
+right intelligence for each task. The result is a platform that understands
+performance, automates work, and takes action, from running payroll and
+paying bills to sending invoices and extending capital. It increasingly turns
+8
+insights and recommendations into completed work, helping businesses
+operate with greater speed and confidence.
+Second, for accountants, we highlighted new innovations for Intuit
+Accountant Suite, which is our AI-native, agnostic platform to help
+accountants manage their firm, their team and their clients. Intuit
+Accountant Suite now has more than 430,000 accountants on the platform.
+At Connect, we announced Agentic Books Close, which automates
+month-end close using a firm’s own standard operating procedures, while
+accountants supervise and manage exceptions. We also introduced Firm
+Playbooks and Portfolio Intelligence to help firms standardize how they
+work and surface insights across their entire book of business.
+These capabilities build on the automation already available across our
+platform, from categorizing transactions and surfacing anomalies to
+managing unpaid invoices, benchmarking against peers, and turning
+recommendations into completed work.
+9
+We also introduced ProPartner, which will launch in early 2027. We
+highlighted multiple innovations and benefits, one of them client matching
+to fuel accounting firms' growth. Client matching connects businesses to
+accountants on our platform. Based on the needs of the business, our
+platform algorithms make a match, which shows up as a lead in Intuit
+Accountant Suite. This is great for the business as human intelligence is
+key to their success, and fuels growth for firms on our platform,
+strengthening our network effect. As more businesses and accountants
+connect on the platform, we create more value and growth for both sides.
+Together, these innovations take work off firms’ plates, increase efficiency,
+and create more capacity for higher-value advisory services and growth.
+For mid-market businesses, we now have more than 20,000 businesses on
+our platform that have annual revenue above 20 million dollars. At Connect,
+we showed how our industry-specific strategy is helping us deepen our
+penetration in this segment and remains a critical lever to upgrade existing
+customers and acquire new ones.
+10
+We announced new editions of Intuit Enterprise Suite for manufacturing
+and nonprofit organizations, along with additional innovation for
+construction, all of which will be generally available soon. Each is tailored
+to the specific needs of its industry: contractors get capabilities including
+job costing, project budgets, proposals, and progress-based invoicing;
+manufacturers get workflows for multi-location inventory and production;
+and nonprofits get fund and grant accounting built directly into the platform.
+We’re already seeing strong engagement from our construction customers.
+More than 70 percent use Project Financials every month, and 96 percent
+of those who engaged in September returned in October, demonstrating
+strong and sustained usage.
+What energized me most at Intuit Connect was the enthusiasm we heard
+directly from accountants and business leaders. They see the opportunity
+ahead, they are embracing the innovation we’re bringing to market, and
+they are building the future alongside us.
+11
+Now, let’s turn to results. The Global Business Solutions Group revenue
+grew 15 percent this quarter, driven by 20 percent growth in the Online
+Ecosystem. Let me highlight what we’re seeing across mid-market,
+early-stage businesses, and Money.
+In mid-market, Online Ecosystem revenue for QBO Advanced and Intuit
+Enterprise Suite accelerated to 41 percent with IES reaching 177 million
+dollars in annualized revenue. Mid-market customers grew 30 percent in
+Q1, driven by QBO Advanced, which benefitted from the success of our
+August promotional pricing. We also saw strong momentum in new
+customer acquisition, with new IES contract growth of 145 percent in the
+quarter. And accountants continue to be an important part of our
+mid-market growth. They drove 20 percent of new Intuit Enterprise Suite
+contracts in Q1, and as we scale, the network effect between businesses
+and accountants only strengthens.
+We’re also expanding our platform with the acquisition of Sequence, an
+AI-native revenue management platform that automates the entire
+quote-to-revenue process. Sequence will deepen our capabilities in
+12
+industries like construction and help us serve more mid-market businesses
+with complex revenue models.
+Now shifting to early-stage businesses. QuickBooks Free and QuickBooks
+Lite give us low-friction entry points to reach millions of businesses earlier
+in their journey. Among customers who signed up in July and August and
+subsequently upgraded after seeing value in the platform, approximately 80
+percent did so within their first 30 days, with more than two-thirds
+upgrading within the first two weeks.
+Our money offerings deepen the relationship with customers and allow us
+to monetize in multiple ways, based on the benefits customers care about
+most. In their first month, customers who connect a bank account or send
+an invoice are 9 times and 4 times more likely, respectively, to upgrade to a
+paid account compared to customers who don’t. As we expand the range of
+businesses we serve, from early-stage to mid-market, putting Money at the
+center of the platform allows us to grow with customers as their needs
+become more complex. Increasing adoption of our Money offerings drove
+13
+33 percent growth in Business Money total payment volume, which
+includes payments, bill pay, and Buy Now Pay Later.
+Turning to our consumer platform. Our financial system of intelligence helps
+consumers make smarter financial decisions year-round, whether
+connecting them to the right credit cards, personal loans, auto loans, home
+loans and insurance, helping them manage their money, or filing their
+taxes. Our growth opportunity is to use Credit Karma and TurboTax as
+powerful entry points to bring more consumers onto the platform, grow our
+share of total IRS e-filers, and deepen those relationships across their
+financial lives, driving higher engagement and platform ARPC over time.
+Let me begin with Credit Karma. Revenue grew 9 percent with higher
+monetization from personal loans and insurance. However, performance
+was below our expectations, reflecting the impact of higher interest rates on
+our growth and a faster-than-anticipated impact from a shift in consumer
+behavior. We see consumers increasingly starting in AI-powered
+experiences to search for answers and discover financial products. We are
+taking what we have learned from TurboTax and QuickBooks, which are top
+14
+choices, and applying those best practices to accelerate our efforts to also
+make Credit Karma a top choice in AI-powered experiences.
+As we shared at Investor Day, our strategy is to evolve how consumers
+think about and use Credit Karma, from a place they go to monitor their
+credit to a platform they rely on more frequently to manage their financial
+lives. This quarter, we launched a brand campaign that positions Credit
+Karma as an AI-powered daily financial platform to help members save,
+spend, and grow their money throughout their financial journey.
+Turning to tax. As we have previously highlighted, we're evolving our tax
+growth model to regain share of total IRS e-filers, and scale Assisted Tax
+by growing new-to-the-franchise filers.
+Let me start with Credit Karma Tax, which we announced this quarter. It is
+built natively inside Credit Karma so members get a one-click start and
+their data comes over automatically. This coming season, we are offering
+free federal filing and flat-rate $15 state filing to all members with real-time
+15
+AI help, a 100 percent accuracy guarantee, and federal refunds up to five
+days early with a Credit Karma Checking account.
+This aligns with our strategy to use tax as a powerful new-to-the-franchise
+entry point. During the extension season pilot, 70 percent of Credit Karma
+Tax customers were new to Intuit, giving us an opportunity to bring more
+consumers onto the platform and deepen the relationship over time.
+For our Assisted offerings, which target approximately 88 percent of our
+Tax total addressable market, we tested Sign and File: an AI-native virtual
+experience for customers who want to prepare most of their return
+themselves, with the added confidence and accountability of an expert. The
+customer prepares their return with AI, then a TurboTax expert reviews,
+signs, and files it. In early testing with customers using our Expert Assist
+product, roughly twice as many opted into Sign and File versus expert final
+review alone. That matters because every year about 14 million assisted
+filers switch to a new preparer, with roughly one-third driven by price. This
+is why we’re offering Sign and File at a disruptive price point.
+16
+The extension season gave us encouraging signals, and we are focused on
+applying those learnings as we continue to strengthen the consumer
+platform and position it for durable long-term growth.
+Before I wrap up, I want to address a decision we announced earlier today.
+We have signed an agreement to sell Mailchimp to Bending Spoons.
+Mailchimp has helped millions of businesses grow and acquire customers
+through marketing automation, and I am incredibly grateful to the Mailchimp
+team for what they have built and the impact they have had on customers
+and on Intuit.
+Our commitment to our customers has not changed. We remain focused on
+solving their biggest problems and helping them run and grow their
+business on our end-to-end platform. We have built AI-native experiences
+to help businesses win new customers, manage their pipeline, and help
+them grow through our lead to cash capabilities. Selling Mailchimp
+sharpens our focus behind that strategy, while positioning Mailchimp and its
+team for continued success in their next chapter with Bending Spoons.
+17
+To close, fiscal year 2027 is about executing our plan with greater speed
+and discipline, and strengthening our competitive position. We are
+deliberately focused on growing new customers to capture market share
+and increasing adoption of platform services to drive higher ARPC, while
+we continue to scale our Big Bets. We know where we need to deliver, and
+our focus is on executing with consistency while continuing to bring
+powerful innovation to market.
+With that, let me turn it over to Sandeep.
+Financial Results and Segment Details
+Thanks, Sasan.
+Our results for the first quarter of fiscal 2027 include:
+●
+Revenue of 4.4 billion dollars, up 12 percent.
+●
+GAAP operating income of 0.9 billion dollars, up 63 percent.
+●
+Non-GAAP operating income of 1 billion dollars, up 46 percent.
+●
+GAAP diluted earnings per share of $2.59, up 63 percent.
+18
+●
+And non-GAAP diluted earnings per share of $2.91, up 56 percent.
+Business Segment Results
+Now, let me turn to the business segment results:
+Global Business Solutions
+Starting with the Global Business Solutions segment. GBS revenue grew
+15 percent during the quarter driven by Online Ecosystem which grew 20
+percent. We saw continued momentum in Mid-Market again this quarter,
+with Online Ecosystem revenue for QBO Advanced and Intuit Enterprise
+Suite growing 41 percent. Online Ecosystem revenue for small businesses
+and the rest of the base grew 15 percent this quarter.
+Our overall growth in Online Ecosystem revenue was driven by strength
+across both Online Accounting and Online Services.
+●
+QuickBooks Online Accounting revenue grew 19 percent driven by
+higher effective prices, mix-shift, and customer growth.
+19
+●
+Online Services revenue grew 21 percent, driven by Money and
+Payroll.
+○
+Within Money, revenue growth in the quarter was driven by
+payments, including bill pay, as well as capital. Payments
+revenue growth reflects an increase in total payment volume
+per customer, and customer growth. Business Money total
+payment volume, which includes payments, bill pay and Buy
+Now Pay Later, grew 33 percent in the quarter, reflecting
+continued adoption of our money offerings. In Capital, revenue
+growth continues to be driven by the volume of working capital
+loans to small businesses.
+○
+Within Payroll, revenue growth in the quarter reflects mix-shift,
+higher effective prices, and customer growth as we continue to
+see strong adoption of our HCM offerings.
+20
+Turning to desktop. Desktop ecosystem revenue grew 2 percent, with the
+Q1 deceleration driven by continued customer migration to our online
+offerings.
+Mailchimp
+Next, Mailchimp. Revenue was down slightly versus a year ago, in-line with
+our expectations.
+Consumer
+Now turning to our consumer segment where revenue grew 7 percent.
+Credit Karma revenue grew 9 percent, driven by personal loans and
+insurance, partially offset by credit cards. Credit Karma performance was
+below our internal expectations for both revenue and engagement. As
+Sasan noted, we saw impact from external factors including
+higher-than-expected interest rates that impacted our growth later in the
+quarter, and more broadly we saw a faster-than-anticipated impact from a
+shift in consumer behavior toward AI-powered experiences. The
+unfavorable revenue impact was partially offset by a favorable rate
+21
+adjustment from a partner that will benefit growth in personal loans this
+year.
+TurboTax revenue grew 1 percent, roughly in line with expectations as the
+continued growth and expansion of Assisted tax was mostly offset by the
+impact from year-over-year differences in disaster-related filing extensions
+in impacted counties. ProTax revenue grew 13 percent.
+As Sasan mentioned, the results from our go-to-market and product
+experience tests we ran during the tax extension season in Q1 will inform
+our strategy for this upcoming tax season. Our goals are clear: use
+TurboTax and Credit Karma as powerful entry points to bring more
+consumers into the platform, grow our share of total IRS e-filers, and
+engage more broadly in consumers’ financial lives, driving higher platform
+ARPC over time.
+Financial Principles and Capital Allocation
+Shifting to our balance sheet and capital allocation. Our financial principles
+guide our decisions and they remain our long-term commitment.
+22
+●
+We finished the quarter with approximately 5.3 billion dollars in cash
+and investments and 6.9 billion dollars in total debt on our balance
+sheet.
+●
+We repurchased 1.5 billion dollars of stock during the first quarter, an
+increase of 73 percent compared to the same period last year. Share
+repurchases remain a significant component of our capital allocation
+strategy in fiscal 2027 and beyond. And, in addition to our planned
+repurchase strategy, we expect to use cash proceeds from the sale of
+Mailchimp to repurchase additional shares within fiscal 2027 following
+the close of the transaction.
+●
+The Board approved a quarterly dividend of $1.38 per share, payable
+on January 15, 2027. This represents a 15 percent increase versus
+last year.
+Q2 and Fiscal 2027 Guidance
+Moving on to guidance. All guidance for both next quarter and the full fiscal
+year does not include any impact from the pending sale of Mailchimp,
+23
+which we expect to close in early calendar year 2027. We will update
+guidance at the time of close.
+First, Q2 guidance. We continue to make progress executing against our
+strategy to scale our Big Bets and accelerate new customer growth. At the
+same time, there are factors that will influence Q2 revenue growth outlook
+that I’d like to unpack.
+●
+We expect total company revenue growth of 6 to 7 percent.
+○
+Starting with Global Business Solutions. We expect revenue
+growth to be in the low to mid-teens, with continued momentum
+in our Online Ecosystem, which we expect to grow in the mid-
+to high-teens. In Desktop, we expect revenue to be roughly flat
+year over year, decelerating from last quarter which is
+consistent with our full year expectations for a low-single digit
+decline.
+○
+Shifting to the Consumer segment. We expect revenue to
+decline in the mid-single digits, reflecting the deliberate actions
+24
+we are taking to grow share in tax and the recent trends we are
+seeing in Credit Karma. Starting with TurboTax, as Sasan
+shared, our priority is to grow our share of total IRS e-filers by
+improving our price-to-value proposition, particularly for the
+price sensitive consumer while continuing to scale in the
+assisted tax category that represents approximately 88 percent
+of our tax addressable market. As previously shared, we expect
+these actions to lower tax ARPC in fiscal 2027, with a greater
+impact in Q2 given the higher mix of price-sensitive customers
+choosing free offerings earlier in the tax season. We expect
+these decisions will strengthen new customer acquisition and
+create opportunities for deeper engagement and monetization
+across the consumer platform over time. Additionally, we have
+strategically decided to move our refund transfer processing
+in-house to improve the customer experience and increase unit
+economics. This shifts revenue recognition from IRS
+acceptance of the return to IRS issuance of the refund and we
+25
+expect this change will shift approximately 30 million dollars
+from Q2 to Q3. As a result of these factors, we expect TurboTax
+Q2 revenue to be down year over year.
+○
+Turning to Credit Karma. As I mentioned earlier, in Q1 we saw
+higher interest rates weigh on growth as well as impact from a
+shift in consumer behavior. Our Q2 guidance assumes the
+demand environment remains at current levels. We are focused
+on improving engagement and execution across the platform,
+while incorporating the recent demand environment into our
+outlook.
+○
+And in Mailchimp, the revenue decline year over year should be
+similar to last quarter.
+●
+We expect GAAP earnings per share of $2.55 to $2.60, and
+●
+Non-GAAP earnings per share of $3.17 to $3.22.
+Next, turning to our guidance for the full fiscal year 2027. Based on the
+Credit Karma performance and trends we have discussed, we are updating
+26
+our full-year revenue outlook. The update is limited to Credit Karma, with
+corresponding adjustments to Consumer segment and total company
+revenue guidance. Therefore, full year guidance now includes:
+●
+Total company revenue of 23.081 billion dollars to 23.365 billion
+dollars, or growth of 8 to 9 percent.
+○
+We continue to expect Global Business Solutions segment
+revenue growth of 13 to 14 percent.
+○
+We now expect Consumer segment revenue growth of 2 to 4
+percent. Within the Consumer segment, we expect TurboTax
+growth of 2 to 3 percent, Credit Karma growth of 3 to 7 percent,
+and ProTax growth of approximately 2 percent.
+○
+And we expect Mailchimp revenue growth to be flat to down 1
+percent year over year.
+●
+For Operating income, we are reiterating our full year guidance as
+cost savings, primarily from lower-than-expected share based
+compensation expense, will offset the impact from lower Credit
+27
+Karma revenue. Therefore, we continue to expect GAAP operating
+income growth of 26 to 27 percent and non-GAAP operating income
+growth of 17 to 18 percent.
+●
+We are also reiterating our earnings per share guidance with GAAP
+diluted earnings per share expected to be $20.12 to $20.36, or
+growth of 22 to 24 percent; and
+●
+Non-GAAP diluted earnings per share expected to be $22.88 to
+$23.12, or growth of 23 to 24 percent.
+And lastly, we continue to expect a GAAP tax rate of approximately 27
+percent in fiscal 2027.
+You can find our Q2 and full fiscal 2027 guidance details in our press
+release and on our fact sheet.
+With that, I’ll turn it back over to Sasan.
+Closing Comments
+Thank you, Sandeep. We have spent years building Intuit to lead in this AI
+era. And the opportunity in front of us is significant: an addressable market
+28
+of more than 300 billion dollars where we are only about 7 percent
+penetrated, customers with increasingly complex needs, and technology
+that allows us to solve those needs in fundamentally new ways.
+Our focus now is on turning that opportunity into durable growth. We are
+clear on where we are investing, and now it comes down to execution.
+Now, let’s open it up to your questions.
+Cautions About Forward-looking Statements
+These materials contain forward-looking statements, including expectations
+regarding: the size, components and share across the markets that we
+serve; average revenue per user; forecasts and timing of growth and future
+financial results of Intuit and its reporting segments; Intuit’s prospects for
+the business in fiscal 2027 and beyond; timing and growth of revenue from
+current or future products, features and services; innovation across our
+ecosystem; demand for our products; adoption, expansion, and
+consumption of our products and services; the size, complexity, and mix of
+customers using our products and services; customer growth, engagement,
+29
+and retention; Intuit's corporate tax rate; the impact of AI on our business;
+changes to our products, including the continuing use of data and
+incorporation of AI, and their impact on our business; the amount and
+timing of any future dividends or share repurchases; our capital structure;
+our share-based compensation expense; availability and pricing of our
+offerings; timing, completion and terms of the proposed sale of Mailchimp
+to Bending Spoons, our intended use of the proceeds of the proposed sale,
+and the anticipated benefits of the proposed sale; and the impact of
+acquisitions and strategic decisions on our business; as well as all of the
+statements under the heading “Q2 and Fiscal 2027 Guidance.
+”
+Because these forward-looking statements involve risks and uncertainties,
+there are important factors that could cause our actual results to differ
+materially from the expectations expressed in the forward-looking
+statements. These risks and uncertainties may be amplified by the effects
+of global developments and conditions or events, including macroeconomic
+uncertainty and geopolitical conditions, which have caused significant
+global economic instability and uncertainty. Given these risks and
+30
+uncertainties, persons reading this communication are cautioned not to
+place any undue reliance on such forward-looking statements. These
+factors include, without limitation, the following: our ability to realize the
+anticipated benefits of the restructuring plan (“Plan”); risks related to the
+preliminary nature of the estimate of the charges to be incurred in
+connection with the Plan, which is subject to change; risks related to any
+delays in the timing for implementing the Plan or potential disruptions to our
+business or operations as we execute on the Plan; our ability to compete
+successfully; potential governmental encroachment in our tax business; our
+ability to develop, deploy, and use artificial intelligence in our platform and
+offerings; our ability to adapt to technological change and to successfully
+extend our platform; our ability to predict consumer behavior; our ability to
+anticipate and solve new and existing customer problems; our reliance on
+intellectual property; our ability to protect our intellectual property rights;
+any harm to our reputation; risks associated with our environmental, social,
+and governance efforts; risks associated with acquisition and divestiture
+activity, including the risk that the proposed sale of Mailchimp to Bending
+31
+Spoons is not completed on the anticipated timeline or at all, whether due
+to a failure to obtain regulatory approvals or satisfy other closing conditions,
+changes in the value of the Bending Spoons common stock we expect to
+receive, and our ability to realize the anticipated benefits of the sale and to
+use the proceeds as currently intended; the issuance of equity or
+incurrence of debt to fund acquisitions or for general business purposes;
+cybersecurity incidents (including those affecting the third parties we rely
+on); customer or regulator concerns about privacy and cybersecurity
+incidents; fraudulent activities by third parties, including through the use of
+AI; our failure to process transactions effectively; interruption or failure of
+our information technology; our ability to develop and maintain critical
+third-party business relationships; our ability to attract and retain talent and
+the success of our hybrid work model; our ability to effectively develop and
+deploy AI in our offerings; any deficiency in the quality or accuracy of our
+offerings (including the advice given by experts on our platform); any delays
+in product launches; difficulties in processing or filing customer tax
+submissions; risks associated with international operations; risks
+32
+associated with climate change; changes to, and evolving interpretations of
+public policy, laws, or regulations affecting our businesses; allegations of
+legal claims and legal proceedings in which we are involved; fluctuations in
+the results of our tax business due to seasonality and other factors beyond
+our control; changes in tax rates and tax reform legislation; global
+economic conditions (including, without limitation, inflation); exposure to
+credit, counterparty, and other risks in providing capital to businesses;
+amortization of acquired intangible assets and impairment charges; our
+ability to repay or otherwise comply with the terms of our outstanding debt;
+our ability to repurchase shares or distribute dividends; volatility of our
+stock price; and our ability to successfully market our offerings.
+More details about these and other risks that may impact our business are
+included in our Form 10-K for fiscal 2026 and in our other SEC filings. You
+can locate these reports through our website at https://investors.intuit.com.
+Second-quarter and full-year fiscal 2027 guidance speaks only as of the
+date it was publicly issued by Intuit. Other forward-looking statements
+represent the judgment of the management of Intuit as of the date of this
+33
+presentation. Except as required by law, we do not undertake any duty to
+update any forward-looking statement or other information in this
+presentation.

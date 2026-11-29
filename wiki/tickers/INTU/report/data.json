@@ -1,0 +1,1363 @@
+{
+ "meta": {
+  "ticker": "INTU",
+  "company": "Intuit Inc.",
+  "title": "Intuit, Selling the Front Door Short",
+  "dek": "Intuit sold Mailchimp for a quarter of what it paid, cut its Credit Karma outlook and lost 13% in a day. At $272 and 11.8 times guided earnings, what does the stock assume about AI and the front door of a financial-software franchise?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 271.94,
+  "price_note": "Nov 27, 2026 close",
+  "price_url": "https://finance.yahoo.com/quote/INTU/",
+  "range52": [
+   252.84,
+   681.2
+  ],
+  "type": "Financial-software platform: SMB accounting and money, consumer tax and credit marketplace",
+  "stage": "mature compounder, in a reset",
+  "cyclical": "No",
+  "competence": "Edge",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#1a4f9e",
+   "dark": "#86b6ef"
+  },
+  "html_name": "INTU-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../INTU.md"
+ },
+ "verdict": {
+  "sentence": "A cash-rich franchise priced as if AI takes the front door of both its businesses: at $272, about 11.8 times guided earnings, the probability-weighted case pays [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟢",
+   "verb": "Initiate (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟢",
+   "verb": "Add"
+  },
+  "breaks_if": "the Credit Karma decline spreads to the business platform: growth below 12% in fiscal Q2 or Q3 (February and May 2027) would put the Base case out of reach.",
+  "multiple_label": "FY27E P/E",
+  "multiple": "≈11.8×",
+  "bait": "Double (B+I)",
+  "moat": "Wide, narrowing",
+  "next": "Feb 2027 (Q2 FY27 report)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "At $272 the market asks for about [[Priced-in.cagr]] a year of earnings growth at a 14 times multiple, which is [[Priced-in.eps]] of fiscal 2031 earnings against the $22.97 guided for this year. In scenario terms the price implies [[implied_bear]] odds on the Bear, against the 30% I assign, and the hurdle is still cleared with Bear odds of [[breakeven_bear]]. The market has one thing right: Credit Karma is a lower-growth business than it looked in August, the TurboTax funnel needed a price cut, and revenue guidance has been cut twice. What it has wrong is the size of the verdict. A $172 million Credit Karma guide cut, 0.7% of revenue, took about $10 billion off the market value on November 20, while the business platform grew 15% with Online Ecosystem revenue up 20%, operating income guidance held and cash flow of 1.9 times net income. Compounding at a flat multiple is [[compounding]] a year, so the return does not depend on re-rating. The one number that proves it: business platform growth of at least 12% in the fiscal Q2 and Q3 reports. The verb is not fragile, but the answer to the AI question is outside my competence, which is why the Bear carries 30%.",
+ "tests": [
+  {
+   "claim": "That Credit Karma has reset to a slow grower and not a shrinking one.",
+   "test": "Credit Karma revenue growth of at least 3% in each of the fiscal Q2 report (February 2027) and the Q3 report (May 2027), the low end of the November guide of 3% to 7%.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]**, entry [[test1.entry]]."
+  },
+  {
+   "claim": "That cheaper entry-level tax buys back filers.",
+   "test": "TurboTax revenue growth of at least +2% for fiscal 2027 with higher unit counts after the filing season, in the Q3 FY2027 report (late May 2027).",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]**, entry [[test2.entry]]."
+  },
+  {
+   "claim": "That the business platform is insulated from the front-door shift.",
+   "test": "Global Business Solutions revenue growth of at least 12% in each of the fiscal Q2 report (February 2027) and the Q3 report (May 2027), with Online Ecosystem at 15% or better.",
+   "shift": {
+    "case": "Base",
+    "eps": 35.95
+   },
+   "if_fail": "Base terminal EPS cut to $35.95 (business platform at 8% a year; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**, entry [[test3.entry]]."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Investor Day, Q1 FY2027 and the Mailchimp sale: the migration update",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "FY27 revenue growth stays at or above the 9% floor (August page)",
+     "result": "fail",
+     "evidence": "guide cut to 8% to 9% on November 19, entirely from Credit Karma"
+    },
+    {
+     "test": "Credit Karma does not fall to single-digit growth for two consecutive quarters",
+     "result": "fail",
+     "evidence": "Q1 +9%, Q2 Consumer guided down, full year 3% to 7%"
+    },
+    {
+     "test": "QuickBooks paying-customer growth at or below 3% for two more quarters with Online Accounting under 15%",
+     "result": "pending",
+     "evidence": "customers not disclosed in Q1; Online Accounting revenue +19%"
+    },
+    {
+     "test": "TurboTax units do not decline again in the FY27 season",
+     "result": "pending",
+     "evidence": "season runs January to April 2027; extension-season tests encouraging"
+    },
+    {
+     "test": "Buyback pace holds near the FY26 run rate",
+     "result": "pass",
+     "evidence": "$1.5B in Q1 (+73%), $6.4B authorized, Mailchimp cash earmarked"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "FY2027 guide (Nov)"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Total revenue**",
+      "16,285",
+      "18,831",
+      "21,448",
+      "23,081–23,365"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Global Business Solutions (as originally reported, incl. Mailchimp) segment operating income",
+      "7,173",
+      "8,476",
+      "9,887",
+      "—"
+     ]
+    },
+    {
+     "cells": [
+      "Consumer (incl. ProTax) segment operating income",
+      "5,012",
+      "5,760",
+      "6,308",
+      "—"
+     ]
+    },
+    {
+     "cells": [
+      "Unallocated corporate costs and other (plug)",
+      "−8,555",
+      "−9,313",
+      "−10,311",
+      "—"
+     ]
+    },
+    {
+     "cells": [
+      "**GAAP operating income**",
+      "3,630",
+      "4,923",
+      "5,884",
+      "7,408–7,490"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Revenue by line, FY2027 guide",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Global Business Solutions (ex-Mailchimp)",
+      "",
+      "",
+      "",
+      "13,068–13,158 (+13% to 14%)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "TurboTax",
+      "",
+      "",
+      "",
+      "5,377–5,453 (+2% to 3%)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Credit Karma",
+      "",
+      "",
+      "",
+      "2,721–2,826 (+3% to 7%)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ProTax",
+      "",
+      "",
+      "",
+      "659–662 (+2%)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Mailchimp (being sold)",
+      "",
+      "",
+      "",
+      "1,256–1,266 (−1% to 0%)"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Source: segment operating income from [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm) (segments before the August 2026 recast); FY2027 guide from the [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm). Unallocated costs are the difference between segment totals and GAAP operating income, which the 10-K gives as $8.6B, $9.3B and $10.3B. Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Revenue growth",
+    "FY2026",
+    "Q1 FY27",
+    "FY27 guide, Aug 25",
+    "FY27 guide, Nov 19"
+   ],
+   "rows": [
+    [
+     "Total company",
+     "+14%",
+     "+12%",
+     "+9% to 10%",
+     "**+8% to 9%**"
+    ],
+    [
+     "Global Business Solutions",
+     "+16% (incl. Mailchimp)",
+     "+15%",
+     "+13% to 14%",
+     "+13% to 14%"
+    ],
+    {
+     "cells": [
+      "Online Ecosystem",
+      "+19%",
+      "+20%",
+      "—",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "QuickBooks Online Accounting",
+      "+23%",
+      "+19%",
+      "—",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Consumer",
+     "+7%",
+     "+7%",
+     "+4% to 6%",
+     "**+2% to 4%**"
+    ],
+    {
+     "cells": [
+      "TurboTax",
+      "units −2%, to 39.0M",
+      "+1%",
+      "+2% to 3%",
+      "+2% to 3%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Credit Karma",
+      "+20%",
+      "+9%",
+      "+11% to 13%",
+      {
+       "v": "**+3% to 7%**",
+       "cls": "neg"
+      }
+     ],
+     "cls": "sub"
+    },
+    [
+     "Mailchimp",
+     "≈ flat",
+     "−1%",
+     "−1% to 0%",
+     "−1% to 0%"
+    ],
+    [
+     "Non-GAAP operating income (SBC included)",
+     "—",
+     "+46%",
+     "+17% to 18%",
+     "+17% to 18% (held)"
+    ]
+   ],
+   "note": "Source: [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm); [Q4 FY2026 release](https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance); [Investor Day guidance release](https://finviz.com/news/393199/intuit-hosts-investor-day-reaffirms-first-quarter-and-fiscal-2027-guidance). FY2026 segment growth as reported before the recast. Built with Claude."
+  },
+  "unit_economics": {
+   "columns": [
+    "TurboTax illustration (fiscal 2027)",
+    "Revenue per unit",
+    "Units (M)",
+    "Revenue ($B)",
+    "vs. FY2026",
+    "Change in profit ($M)"
+   ],
+   "rows": [
+    [
+     "Today (fiscal 2026)",
+     "$135",
+     "39.0",
+     "5.28",
+     "—",
+     "—"
+    ],
+    [
+     "Price cut 5%, units +5%",
+     "$128",
+     "41.0",
+     "5.27",
+     "−0.3%",
+     "−11"
+    ],
+    {
+     "cells": [
+      "**Price cut 5%, units +8% (what the guide needs)**",
+      "$128",
+      "42.1",
+      "5.42",
+      "+2.6%",
+      "+110"
+     ],
+     "cls": "grp"
+    },
+    [
+     "Price cut 5%, units flat",
+     "$128",
+     "39.0",
+     "5.02",
+     "−5.0%",
+     {
+      "v": "−211",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Price cut 10%, units +8%",
+     "$122",
+     "42.1",
+     "5.14",
+     "−2.8%",
+     {
+      "v": "−118",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Price cut 10%, units +11.1% (break-even)",
+     "$122",
+     "43.3",
+     "5.28",
+     "0.0%",
+     "0"
+    ]
+   ],
+   "note": "Estimates: fiscal 2026 TurboTax revenue of about $5.28B is the November guide midpoint (+2.5%) taken back a year [Derived]; 39.0M units from the [Q4 FY2026 call](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801); 80% flow-through of revenue to profit is an author's estimate. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~Revenue FY27E (share)",
+    "Segment margin",
+    "~Main threat",
+    "Exposure"
+   ],
+   "rows": [
+    [
+     "**1 · Online business platform** (QuickBooks Online, money, payroll, mid-market)",
+     "≈$10.3B (44%)",
+     "≈77% (GBS, FY2026)",
+     "Customer growth at 3%; price and mix run out; Capital credit cycle",
+     "Low to moderate"
+    ],
+    [
+     "**2 · Desktop**",
+     "≈$2.8B (12%)",
+     "≈77%",
+     "Migration to online (a lift to ring 1); low-single-digit decline",
+     "Low, run-off"
+    ],
+    [
+     "**3 · ProTax**",
+     "$0.66B (3%)",
+     "≈73% (Consumer)",
+     "Accountant software; stable",
+     "Low"
+    ],
+    [
+     "**4 · TurboTax**",
+     "$5.4B (23%)",
+     "≈73%",
+     "Price-led churn, free filers, AI tax assistants",
+     "High; this is the debate"
+    ],
+    [
+     "**5 · Credit Karma**",
+     "$2.8B (12%)",
+     "≈73%",
+     "AI product discovery, higher rates, lender appetite",
+     "Highest"
+    ],
+    [
+     "**6 · Mailchimp**",
+     "$1.3B (5%)",
+     "n/d",
+     "Sold to Bending Spoons",
+     "Exit pending"
+    ]
+   ],
+   "note": "Estimates: Online Ecosystem was 79% of GBS revenue in Q1 FY2027 ($2.43B of $3.08B) and I apply that share to the fiscal 2027 guide midpoint [Derived]. Segment margins are fiscal 2026 segment operating income over revenue from the 10-K [Derived]; the August 2026 recast is in the [8-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) and was not read line by line. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "Deal",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "FY2020",
+     "Credit Karma",
+     "$8.1B (cash and stock)",
+     "Revenue $2.6B in FY2026 (+20%), now guided to +3% to 7% on AI product discovery and rates; the TurboTax cross-sell (customers using both pay about 2x) is the strategic value",
+     "Mixed"
+    ],
+    [
+     "FY2022",
+     "Mailchimp",
+     "$12B ($5.7B cash in FY2022 cash flow, rest stock)",
+     "Revenue about flat at $1.3B; lost ground to Klaviyo (+25% last quarter) and HubSpot; agreed sale for $3.68B ($3.31B cash) on Nov 19, 2026",
+     "Poor"
+    ],
+    [
+     "FY2027",
+     "Sequence (AI revenue management)",
+     "not disclosed",
+     "Announced with Q1 FY2027; aimed at construction and complex mid-market billing",
+     "Too early"
+    ]
+   ],
+   "note": "Source: [Q1 FY2027 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf), [Mailchimp 8-K](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm). The Credit Karma price is the company's figure in the 10-K and prior filings. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "YoY",
+    "GAAP EPS",
+    "OCF",
+    "SBC",
+    "Capex",
+    "FCF",
+    "FCF margin",
+    "Dividends",
+    "% FCF",
+    "Buybacks",
+    "% FCF",
+    "Acquisitions",
+    "Debt",
+    "Dil. shares (B)"
+   ],
+   "rows": [
+    [
+     "FY2022",
+     "12.73",
+     "+32%",
+     "$7.28",
+     "3.89",
+     "1.31",
+     "0.16",
+     "3.73",
+     "29%",
+     "0.77",
+     "21%",
+     "1.86",
+     "50%",
+     "5.68",
+     "7.08",
+     "0.284"
+    ],
+    [
+     "FY2023",
+     "14.37",
+     "+13%",
+     "$8.42",
+     "5.05",
+     "1.71",
+     "0.21",
+     "4.84",
+     "34%",
+     "0.89",
+     "18%",
+     "1.97",
+     "41%",
+     "0.03",
+     "5.95",
+     "0.283"
+    ],
+    [
+     "FY2024",
+     "16.29",
+     "+13%",
+     "$10.43",
+     "4.88",
+     "1.94",
+     "0.19",
+     "4.69",
+     "29%",
+     "1.03",
+     "22%",
+     "1.99",
+     "42%",
+     "0.08",
+     "6.26",
+     "0.284"
+    ],
+    [
+     "FY2025",
+     "18.83",
+     "+16%",
+     "$13.67",
+     "6.21",
+     "1.97",
+     "0.08",
+     "6.12",
+     "33%",
+     "1.19",
+     "19%",
+     "2.77",
+     "45%",
+     "0.18",
+     "6.16",
+     "0.283"
+    ],
+    [
+     "FY2026",
+     "21.45",
+     "+14%",
+     "$16.46",
+     "8.84",
+     "2.06",
+     "0.18",
+     "8.66",
+     "40%",
+     "1.35",
+     "16%",
+     "5.41",
+     "62%",
+     "0.00",
+     "6.92",
+     "0.277"
+    ],
+    {
+     "cells": [
+      "**5-year total**",
+      "",
+      "",
+      "",
+      "",
+      "8.98",
+      "",
+      "28.05",
+      "",
+      "5.23",
+      "19%",
+      "14.00",
+      "50%",
+      "5.98",
+      "",
+      "−2.5%"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Q1 FY2027",
+     "4.35",
+     "+12%",
+     "$2.59",
+     "1.06",
+     "0.50",
+     "n/d",
+     "n/d",
+     "n/d",
+     "0.38",
+     "",
+     "1.50",
+     "",
+     "",
+     "6.9",
+     "n/d"
+    ]
+   ],
+   "note": "Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json); [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm). FCF is operating cash flow less capex [Derived]. Debt is long-term debt including the current portion. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size / weight",
+    "What it pays for",
+    "~Status"
+   ],
+   "rows": [
+    [
+     "**Annual cash incentive**",
+     "50% revenue, 50% non-GAAP operating income",
+     "Size and profit; committee may adjust ±30% for 'True North' goals",
+     "FY2026 formula 112.6%, paid 90% of target ($2.52M to the CEO)"
+    ],
+    [
+     "**Performance shares**",
+     "41.8% of CEO pay ($15.4M); half of executive equity",
+     "Relative total shareholder return; target pays at the 60th percentile",
+     "FY2023 grant: the 36-month tranche paid 0%, overall 66%"
+    ],
+    [
+     "Restricted stock and options",
+     "24.0% and 23.5% of CEO pay",
+     "Retention and share price",
+     "CEO ownership requirement 10x salary"
+    ],
+    [
+     "**Return on invested capital**",
+     "0%",
+     "Not found among the metrics in the sections I read",
+     "—"
+    ],
+    [
+     "**Total CEO pay, FY2026**",
+     "$36.8M",
+     "Salary $1.4M",
+     "Stock compensation now counts in the non-GAAP bonus metric from Aug 1, 2026"
+    ]
+   ],
+   "note": "Source: [DEF 14A filed November 25, 2026](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm), first 200,000 characters only; the performance-share metric weights beyond relative TSR and the ownership table were not read. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "FY2027E (guide)"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "12.73",
+     "14.37",
+     "16.29",
+     "18.83",
+     "21.45",
+     "23.22"
+    ],
+    [
+     "Reported growth (FY22 includes Credit Karma and Mailchimp)",
+     "+32.1%",
+     "+12.9%",
+     "+13.3%",
+     "+15.6%",
+     "+13.9%",
+     "+8.3%"
+    ],
+    [
+     "Operating income (GAAP)",
+     "2.57",
+     "3.14",
+     "3.63",
+     "4.92",
+     "5.88",
+     "7.45"
+    ],
+    [
+     "Operating margin (GAAP)",
+     "20.2%",
+     "21.9%",
+     "22.3%",
+     "26.1%",
+     "27.4%",
+     "32.1%"
+    ],
+    [
+     "GAAP diluted EPS",
+     "$7.28",
+     "$8.42",
+     "$10.43",
+     "$13.67",
+     "$16.46",
+     "$20.24"
+    ],
+    [
+     "Core EPS (non-GAAP, SBC included) [Derived]",
+     "n/d",
+     "n/d",
+     "n/d",
+     "≈$14.9",
+     "≈$18.6",
+     "$23.00"
+    ],
+    [
+     "Operating cash flow",
+     "3.89",
+     "5.05",
+     "4.88",
+     "6.21",
+     "8.84",
+     "n/d"
+    ],
+    [
+     "Capex (all treated as maintenance)",
+     "0.16",
+     "0.21",
+     "0.19",
+     "0.08",
+     "0.18",
+     "n/d"
+    ],
+    [
+     "**Owner earnings (CFO − SBC − capex)**",
+     "2.42",
+     "3.12",
+     "2.75",
+     "4.16",
+     "6.61",
+     "n/d"
+    ],
+    [
+     "Owner earnings per share",
+     "$8.54",
+     "$11.04",
+     "$9.69",
+     "$14.68",
+     "$23.85",
+     "n/d"
+    ],
+    [
+     "Dividends",
+     "0.77",
+     "0.89",
+     "1.03",
+     "1.19",
+     "1.35",
+     "≈1.5"
+    ],
+    [
+     "Buybacks",
+     "1.86",
+     "1.97",
+     "1.99",
+     "2.77",
+     "5.41",
+     "≥6.0 (incl. Mailchimp cash after close)"
+    ],
+    [
+     "Diluted shares (B)",
+     "0.284",
+     "0.283",
+     "0.284",
+     "0.283",
+     "0.277",
+     "≈0.264"
+    ],
+    [
+     "Net share change",
+     "+4.0%",
+     "−0.4%",
+     "+0.4%",
+     "−0.4%",
+     "−2.1%",
+     "−4.5%"
+    ],
+    [
+     "SBC % of revenue",
+     "10.3%",
+     "11.9%",
+     "11.9%",
+     "10.5%",
+     "9.6%",
+     "≈8.6%"
+    ],
+    [
+     "SBC ÷ (CFO − capex)",
+     "35%",
+     "35%",
+     "41%",
+     "32%",
+     "24%",
+     "n/d"
+    ],
+    [
+     "Buybacks ÷ SBC",
+     "1.4x",
+     "1.1x",
+     "1.0x",
+     "1.4x",
+     "2.6x",
+     "n/d"
+    ],
+    [
+     "Net debt incl. leases (cash only; investments excluded)",
+     "6.13",
+     "5.03",
+     "4.46",
+     "3.95",
+     "3.67",
+     "n/d"
+    ],
+    [
+     "Invested capital",
+     "21.97",
+     "21.94",
+     "22.41",
+     "23.00",
+     "21.90",
+     "n/d"
+    ],
+    [
+     "**ROIC** (NOPAT ÷ year-end capital)",
+     "9.5%",
+     "11.4%",
+     "13.5%",
+     "17.1%",
+     "20.4%",
+     "n/d"
+    ],
+    [
+     "**3-yr ROIIC**",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/m (capital flat)",
+     "n/m (capital flat)",
+     "n/d"
+    ],
+    [
+     "Reinvestment rate ((capex + acquisitions) ÷ NOPAT, before D&A)",
+     "279%",
+     "10%",
+     "9%",
+     "7%",
+     "4%",
+     "n/d"
+    ],
+    [
+     "FCF conversion (FCF ÷ GAAP net income)",
+     "1.8x",
+     "2.0x",
+     "1.6x",
+     "1.6x",
+     "1.9x",
+     "n/d"
+    ],
+    [
+     "Net debt ÷ GAAP operating income",
+     "2.4x",
+     "1.6x",
+     "1.2x",
+     "0.8x",
+     "0.6x",
+     "n/d"
+    ],
+    [
+     "SBC-adjusted accruals ÷ average assets",
+     "−1.9%",
+     "−3.3%",
+     "+0.1%",
+     "−1.1%",
+     "−6.3%",
+     "n/d"
+    ]
+   ],
+   "note": "Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json); FY2027 from the [Q1 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm) guide midpoints. Capital rows [Derived]: invested capital is equity plus long-term debt plus operating leases less cash and equivalents (the XBRL series for investments is incomplete, so FY2026's $7.2B of cash and investments overstates capital by about $3B); NOPAT is operating income at the reported tax rate. Core EPS for FY2025 and FY2026 is reported non-GAAP EPS less after-tax SBC [Derived]. ROIC is below 20% in four of five years because $20B of goodwill and intangibles from two acquisitions sit in capital, so the high-ROIIC compounder flag does not apply; ROIIC is not meaningful because capital did not grow. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Business platform online lines +20%",
+     "10+ years",
+     "Management sizes the addressable market at over $300B and itself at about 7% penetrated",
+     "Grow with customers from entrepreneurs to mid-market",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "Mid-market +41%; assisted tax",
+     "5+ years",
+     "IES annualized revenue $177M, new contracts +145%, 20,000+ customers above $20M revenue",
+     "Win the mid-market and assisted tax; regain DIY share with lower prices",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "QuickBooks Accounting +19% on price and mix",
+     "2 to 3 years",
+     "Q1 release; offset in tax by entry-level price cuts",
+     "Higher prices in the AI and expert tiers, lower at the entry",
+     "Proven in business, negative in tax"
+    ],
+    [
+     "Attach / new products",
+     "Money TPV +33%; payroll; Intuit Intelligence",
+     "5+ years",
+     "$1B annualized AI-connector payment volume; 2.5M monthly Intelligence users (Investor Day)",
+     "Scale Money and workforce services",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "About 8% of revenue",
+     "n/d",
+     "International revenue 8% in each of FY2024 to FY2026",
+     "None stated",
+     "Option"
+    ],
+    [
+     "M&A",
+     "Negative: Mailchimp sold at 31% of cost",
+     "—",
+     "Sale agreed Nov 19, 2026; Sequence bought",
+     "Focus on the business platform",
+     "Exit"
+    ],
+    [
+     "Margin",
+     "+3 to 4 pts a year",
+     "2 years",
+     "FY27 non-GAAP margin guided near 35%; restructuring of about $315M",
+     "Expand margins and capital returns",
+     "Proven, one-time"
+    ],
+    [
+     "Share count",
+     "4% to 6% net retirement",
+     "While the price is low",
+     "$1.5B Q1 buyback; $6.4B authorized; $3.31B Mailchimp cash earmarked",
+     "Buybacks a significant part of capital allocation",
+     "Proven"
+    ]
+   ],
+   "note": "Source: [Q1 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf); [Investor Day summary](https://quartr.com/events/intuit-inc-intu-investor-day-2026_3sXlNN79) (third party); [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Switching costs** (QuickBooks ledger, payroll, bank feeds, filing history) plus **Network** (430,000 accountants on the Accountant Suite) and **Branding** (TurboTax)",
+     "Online Accounting +19% on price shows pricing power in the business; TurboTax lost its premium at the entry tier"
+    ],
+    [
+     "Trend",
+     "**Narrowing at the front door, stable in the ledger.** Pricing power has failed at the bottom of both funnels and AI discovery is already taking Credit Karma traffic",
+     "TurboTax units −2%, paying QuickBooks customers +3%, price cited as the top reason customers leave TurboTax; Credit Karma guide cut to 3% to 7%"
+    ],
+    [
+     "Profit pool",
+     "Moving toward AI assistants for discovery; Intuit keeps the transaction through its connectors",
+     "TurboTax ranked first about 4x as often as the next brand in AI answers; 30%+ of connected QuickBooks accounts engage weekly [management claim]"
+    ],
+    [
+     "Customer",
+     "Consumer and SMB owners and their accountants; retention not disclosed",
+     "Last price move: QuickBooks up; TurboTax entry down; about 14 million assisted filers switch preparers each year, a third on price (management)"
+    ]
+   ],
+   "note": "Sources: [Q1 FY2027 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf); [Q4 FY2026 call](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801). Rating: Wide, narrowing. Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**H&R Block, Cash App Taxes, FreeTaxUSA**",
+     "Assisted and low-cost tax; H&R Block shares −11% since July 2025",
+     "Medium. Price is the stated reason customers leave TurboTax"
+    ],
+    [
+     "**NetSuite, Xero**",
+     "ERP and international accounting",
+     "Low to medium. The accountant channel is hard to copy; IES competes in the mid-market"
+    ],
+    [
+     "**Klaviyo**",
+     "Grew 25% in the quarter Mailchimp fell 1%",
+     "Resolved by the Mailchimp sale"
+    ],
+    [
+     "**Upstart, card issuers, comparison sites**",
+     "Credit Karma's partners and substitutes; Upstart warned that macro pressures near-term originations",
+     "High for Credit Karma"
+    ],
+    [
+     "**OpenAI, Anthropic, Microsoft, Google, Meta**",
+     "Partners and potential front doors",
+     "High; the debate"
+    ]
+   ],
+   "note": "Sources: [Yahoo Finance on Q1](https://finance.yahoo.com/markets/stocks/articles/intuit-sinks-13-revenue-guidance-214524763.html) (Klaviyo and Upstart figures, third-party summary); [H&R Block price history, Yahoo Finance](https://finance.yahoo.com/quote/HRB/). Market-share figures are not disclosed by Intuit. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "Credit Karma and Mailchimp would let Intuit 'leap forward five to ten years'",
+     "[Yahoo Finance interview](https://www.aol.com/news/credit-karma-mailchimp-allowed-intuit-165619563.html), after the 2020 and 2021 deals",
+     "🔴 Mailchimp sold for 31% of cost; Credit Karma guide cut"
+    ],
+    [
+     "Group business growth of 15% to 20% a year over the long term",
+     "Management framework through FY2026; cut to 10% to 15% on [Aug 25, 2026](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801)",
+     "🔴 Cut; reaffirmed at Investor Day on Sep 17"
+    ],
+    [
+     "Earnings growth of 'at least mid-teens'",
+     "CFO, May 2026 (as recorded in the August page)",
+     "🟢 FY2027 guide is +23% on the new basis, held through November"
+    ]
+   ],
+   "note": "Sources as linked. The first row's date is not stated in the search result I found; it is a retrospective claim on the deals. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **AI front doors take the TurboTax and QuickBooks funnels as they have begun to at Credit Karma**",
+     "High",
+     "40%",
+     "🟡 **Partly**: the price assumes roughly my Bear",
+     "Business platform growth under 12% in two straight reports, or TurboTax units down despite lower prices"
+    ],
+    [
+     "**Price-for-volume in tax fails**",
+     "Medium to high",
+     "35%",
+     "🟡 Partly",
+     "TurboTax revenue below +2% for fiscal 2027"
+    ],
+    [
+     "**Credit Karma keeps shrinking**: rates, lender appetite, AI discovery",
+     "Medium",
+     "50%",
+     "🟢 Mostly (3% to 7% already guided)",
+     "Growth below 3% in Q2 or Q3"
+    ],
+    [
+     "**Capital (QuickBooks lending) credit losses**",
+     "Medium",
+     "25%",
+     "Not priced",
+     "Allowance and charge-offs rising faster than loan volume [third-party summary of the 10-Q]"
+    ],
+    [
+     "**Mailchimp sale slips or is blocked**; stranded costs",
+     "Low",
+     "15%",
+     "Not priced",
+     "Antitrust objection; August 19, 2027 outside date"
+    ],
+    [
+     "Government free filing returns (Direct File suspended, 'proponents continue to advocate')",
+     "Medium",
+     "10%",
+     "Not priced",
+     "A revived free-file program with funding"
+    ],
+    [
+     "~~Fiscal 2027 revenue deceleration below the 9% floor~~ ✅ **materialized, Nov 19, 2026**",
+     "—",
+     "—",
+     "—",
+     "Now the base case; guide is 8% to 9%"
+    ]
+   ],
+   "note": "Source: [FY2026 10-K Item 1A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm), read in part (the year-over-year diff was not completed); [Q1 call script](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf). Probabilities are the author's. Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Sep 17, 2026",
+     "Investor Day: guidance and ranges reaffirmed",
+     "Long-term 10% to 15% and 4% to 8% unchanged"
+    ],
+    [
+     "✅ Nov 19, 2026",
+     "Q1 FY2027 and the Mailchimp sale; Consumer guide cut",
+     "Test 1 set; scorecard in the update"
+    ],
+    [
+     "📅 Jan 15, 2027",
+     "Dividend of $1.38 payable",
+     "15% higher"
+    ],
+    [
+     "📅 Jan 20, 2027",
+     "Annual meeting (virtual)",
+     "Proxy items; incentive plan"
+    ],
+    [
+     "📅 late Jan 2027",
+     "Tax season opens",
+     "First read on TurboTax units and the price cuts"
+    ],
+    [
+     "📅 Feb 2027 [Estimate]",
+     "Q2 FY2027 report",
+     "Tests 1 and 3: Credit Karma and business platform growth"
+    ],
+    [
+     "📅 early 2027",
+     "Mailchimp closing; guidance updated for the sale",
+     "Buyback of about $3.3B"
+    ],
+    [
+     "📅 May 2027 [Estimate]",
+     "Q3 FY2027 (tax season results)",
+     "Tests 1, 2 and 3 resolve"
+    ]
+   ],
+   "note": "Source: [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm) and [8-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/intu-20261119.htm); [DEF 14A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm). Earnings dates are estimates from the usual calendar. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "Consensus Buy from 35 analysts; mean target $356.83, range $270 to $670 [Analyst consensus]. After Q1: Barclays $385, Jefferies $445, UBS $315, Morgan Stanley $310, BofA $310, Wells Fargo $320, RBC $330, Piper Sandler $270. Targets are context only"
+    ],
+    [
+     "Short interest",
+     "8.36M shares, 3.25% of float, down 5.8% from 8.87M the month before ([StockAnalysis](https://stockanalysis.com/stocks/intu/statistics/))"
+    ],
+    [
+     "Insiders",
+     "No open-market purchases found. The CEO's trust sold under a 10b5-1 plan on Jan 7, 2026 at much higher prices; July 2026 filing was an RSU conversion. November 2026 Form 4s were not retrieved"
+    ],
+    [
+     "Appearances (R9)",
+     "Investor Day Sep 17 (no transcript retrieved); Intuit Connect, October; Q1 call Nov 19. No CEO or CFO media interview, podcast or conference transcript found in the window; IR events page not fetchable"
+    ],
+    [
+     "Valuation context",
+     "11.8x guided earnings, 12.6% trailing free cash flow yield ($9.05B on $71.6B), 2.0% dividend yield; EV $74.0B, net debt $2.4B"
+    ],
+    [
+     "Litigation",
+     "A securities class action (Baldwin v. Intuit) was filed after the Q3 report; lead-plaintiff deadline was Sep 8, 2026 (law-firm notice, not verified)"
+    ]
+   ],
+   "note": "Sources as linked; [Yahoo Finance quote](https://finance.yahoo.com/quote/INTU/); [SEC Form 4 listing](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896878&type=4). Built with Claude."
+  }
+ },
+ "charts": {
+  "stock_record": {
+   "type": "line",
+   "file": "series/stock_record.json",
+   "baseline": 100,
+   "aria": "Total return index from July 1, 2025 = 100 for Intuit, H&R Block and the S&P 500",
+   "tableEvery": 8,
+   "note": "Total return including dividends, weekly, July 1, 2025 = 100, through November 27, 2026. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "profit_mix": {
+   "type": "bar100",
+   "keys": [
+    "Global Business Solutions",
+    "Consumer"
+   ],
+   "rows": [
+    {
+     "label": "FY2024",
+     "values": [
+      7173,
+      5012
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      8476,
+      5760
+     ]
+    },
+    {
+     "label": "FY2026",
+     "values": [
+      9887,
+      6308
+     ]
+    }
+   ],
+   "unit": "$M",
+   "valueLabel": "Segment operating income",
+   "prefix": "$",
+   "suffix": "M",
+   "aria": "Share of segment operating income, Global Business Solutions and Consumer",
+   "note": "Segment operating income before unallocated corporate costs, as originally reported (Mailchimp inside Global Business Solutions). Source: [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm). Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; margins move linearly to the terminal input. Segment margins are before unallocated costs, which are a percentage of revenue. Non-GAAP basis with stock compensation counted. Source: author's model, calibrated to the November 19, 2026 guide midpoints. Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the terminal value plus today's [[yield]] dividend yield. Priced-in and Hurdle rows are solved by the model along the Bear to Base path at 14 times. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q1 FY2027 earnings release (8-K Ex. 99.01), Nov 19, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm"
+  },
+  {
+   "label": "Q1 FY2027 call prepared remarks (PDF)",
+   "url": "https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf"
+  },
+  {
+   "label": "Intuit IR: Q1 results and Mailchimp agreement",
+   "url": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+  },
+  {
+   "label": "Mailchimp sale 8-K (Bending Spoons)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm"
+  },
+  {
+   "label": "8-K recast of the 10-K for the three segments",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm"
+  },
+  {
+   "label": "FY2026 Form 10-K (filed Sep 9, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm"
+  },
+  {
+   "label": "DEF 14A (filed Nov 25, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm"
+  },
+  {
+   "label": "Investor Day guidance release, Sep 17, 2026",
+   "url": "https://finviz.com/news/393199/intuit-hosts-investor-day-reaffirms-first-quarter-and-fiscal-2027-guidance"
+  },
+  {
+   "label": "Investor Day summary (Quartr, third party)",
+   "url": "https://quartr.com/events/intuit-inc-intu-investor-day-2026_3sXlNN79"
+  },
+  {
+   "label": "Q4 FY2026 earnings release",
+   "url": "https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance"
+  },
+  {
+   "label": "Q4 FY2026 call transcript (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-intuit-beats-q4-2026-estimates-but-shares-fall-on-softer-outlook-93CH-4846801"
+  },
+  {
+   "label": "SEC XBRL company facts, Intuit",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json"
+  },
+  {
+   "label": "Yahoo Finance: Intuit sinks 13% on revenue guidance cut",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-sinks-13-revenue-guidance-214524763.html"
+  },
+  {
+   "label": "Yahoo Finance: analyst price-target cuts after Q1",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intu-stock-draws-multiple-price-125831984.html"
+  },
+  {
+   "label": "Investing.com: RBC cuts target on AI headwinds and Credit Karma",
+   "url": "https://www.investing.com/news/analyst-ratings/rbc-cuts-intuit-stock-price-target-on-ai-headwinds-credit-karma-93CH-5041926"
+  },
+  {
+   "label": "Panabee: Q1 FY2027 summary (AI-generated, third party)",
+   "url": "https://www.panabee.com/news/intuit-earnings-q1-2027"
+  },
+  {
+   "label": "Yahoo Finance: INTU quote",
+   "url": "https://finance.yahoo.com/quote/INTU/"
+  },
+  {
+   "label": "StockAnalysis: INTU statistics",
+   "url": "https://stockanalysis.com/stocks/intu/statistics/"
+  },
+  {
+   "label": "Yahoo Finance interview with Goodarzi on Credit Karma and Mailchimp",
+   "url": "https://www.aol.com/news/credit-karma-mailchimp-allowed-intuit-165619563.html"
+  }
+ ],
+ "vars": {},
+ "return_math": {
+  "epv": "$255 per share on fiscal 2027 non-GAAP earnings with stock compensation counted ($6.07B ÷ 9% ÷ 0.264B shares). Growth is only about 6% of the price. On the five-year average owner earnings of $3.8B it is $160, which understates a business whose cash earnings rose 2.7x in four years. The Bear ([[Bear.value]]) sits below EPV because it assumes damaged earnings power: Consumer shrinking and margins falling.",
+  "base_rate": "The Bull is about 9.5% nominal revenue growth to FY2031, near 7% real. For companies with $12B to $25B of sales, 15% have reached 10% real growth over five years and 36% reached 5%, so the Bull is plausible and above the median (2.9%). The Base (about 7% nominal, 4.5% real) is above the median and is carried by the business platform. Tiers: Bull plausible, Base probable, Bear probable.",
+  "year_ten": "The business platform still has runway at year ten: management sizes the market above $300B with Intuit about 7% penetrated, and the exit multiple is 14 times, under half its five-year average. The terminal multiple is not doing the work.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ }
+}

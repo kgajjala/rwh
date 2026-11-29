@@ -1,0 +1,7 @@
+Labelled extract, not a transcript (R1). Intuit Investor Day, Sept 17, 2026, Mountain View. Slides and transcript were not retrievable (investors.intuit.com events page 403 to scripts; Quartr page is a third-party summary).
+Sources: Intuit guidance release (finviz mirror) https://finviz.com/news/393199/intuit-hosts-investor-day-reaffirms-first-quarter-and-fiscal-2027-guidance ; Quartr summary https://quartr.com/events/intuit-inc-intu-investor-day-2026_3sXlNN79
+- Speakers: Goodarzi, Aujla, Balazs (CTO), Still, Hahn, Notarainni.
+- Reaffirmed FY27 guidance (revenue $23,279-23,512M, +9-10%; non-GAAP OI $8,063-8,145M; non-GAAP EPS $22.88-23.12) and Q1 guidance (revenue $4,294-4,313M; non-GAAP EPS $2.44-2.48).
+- SBC about $2.0B in FY27 ($5.81/share); non-GAAP tax rate 24%.
+- Long-term ranges reaffirmed per Quartr: business platform 10-15%, Consumer 4-8%. FY26: business platform $11.6B (+18%), Consumer $8.6B (+11%), Mailchimp $1.3B; Big Bets about 30% of revenue; Intuit Intelligence 2.5M monthly active users.
+- Quartr states FY27 GAAP operating margin 32% and non-GAAP 35%.

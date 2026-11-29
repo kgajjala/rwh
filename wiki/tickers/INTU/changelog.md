@@ -4,6 +4,35 @@
 
 ---
 
+## [2026-11-29] — Migration to v7: Investor Day (Sep 17), Q1 FY2027 and the Mailchimp sale (Nov 19)
+
+**Trigger**: Material events since the 2026-08-26 baseline: the Sep 17 Investor Day, the FY2026 10-K (Sep 9), Q1 FY2027 with a Credit Karma-driven revenue guide cut (stock -12.8% on Nov 20), an agreement to sell Mailchimp to Bending Spoons, and the DEF 14A (Nov 25). Page migrated from v3 to a v7 deep dive.
+**Sources**: [Q1 FY2027 release](https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm) · [prepared remarks](https://investors.intuit.com/_assets/_7a9f62942b3b9f5151594b96c12aa9df/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf) · [Mailchimp 8-K](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) · [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm) · [DEF 14A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm). Raw: raw/INTU/press-releases/2026-11-19_Q1-FY27_earnings.txt, raw/INTU/transcripts/2026-11-19_Q1-FY27_prepared-remarks.txt, raw/INTU/investor-day/, raw/INTU/xbrl/, raw/INTU/SOURCES.md (gaps).
+
+### Scorecard
+- FY27 revenue growth at or above the 9% floor (Aug page) — 🔴 Fail — guide cut to 8% to 9%, all of it Credit Karma
+- Credit Karma not at single-digit growth for two consecutive quarters — 🔴 Fail — Q1 +9%, Q2 Consumer guided down, FY guide 3% to 7%
+- QuickBooks paying customers ≤3% for two more quarters with Online Accounting <15% — 🟡 Pending — customers not disclosed; Online Accounting +19%
+- TurboTax units not down again in the FY27 season — 🟡 Pending — season Jan to Apr 2027
+- Buyback pace holds — ✅ Pass — $1.5B in Q1 (+73%), $6.4B authorized
+
+### Changed
+- Spot $341.75 → $271.94 (-20%); 52-wk range $252.84-$681.20, 60% below the high
+- Model rebuilt on the SBC-inclusive non-GAAP basis (FY27 guide midpoint $22.97): Bull $835 (25%) / Base $535 (45%) / Bear $218 (30%); Bear cut from $265 as Consumer shrinks in the Bear
+- Mailchimp sale ($3.68B, $3.31B cash, close early 2027) left out of the model as roughly neutral; guidance to be updated at close
+- Outsider grade Outsider → Outsider-leaning (countercyclical buyback is real and recent; five-year share-count record is weak)
+- Competence set to Edge (AI consumer-behavior shift); Bear probability held at 30%
+- Three new kill criteria written (Credit Karma, TurboTax, business-platform growth)
+
+### Status
+- **Thesis**: Unchanged overall; the Consumer leg Weakened, the price fell further
+- **PW EV**: $529 → $515 · **PW return/yr**: n/a (v3 +9.1%) → 19.3% (hurdle 13%) · **R/R**: 6.5:1 → 10.4:1 · **BAIT**: Double (B+I), unchanged
+- **Verbs**: non-holder Initiate (entry ≤$340) · holder Add
+
+**Next trigger**: Q2 FY2027 report (Feb 2027): Credit Karma at least +3%, business platform at least +12%; tax season from late January.
+
+---
+
 ## [2026-08-26] — Addendum: C-suite appearance sweep (owner-prompted) — consumption-based AI pricing recovered; price re-marked
 
 **Trigger**: Owner asked whether C-suite public appearances (events, podcasts, media) had been considered in the same-day Q4 FY26 update. They had not — the earlier pass sourced the press release, prepared remarks, secondary call transcripts, sell-side reaction and market data, but never swept management media/conference appearances. This entry records what that sweep found and what it changed. Schema fix landed in the same commit (CLAUDE.md Rule #18 broadened to cover management public appearances).

@@ -1,0 +1,164 @@
+{
+ "spot": 271.94,
+ "dps": 5.52,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Non-GAAP EPS (SBC included)",
+ "segment_names": {
+  "GBS": "Global Business Solutions",
+  "CONS": "Consumer",
+  "MC": "Mailchimp"
+ },
+ "actual": {
+  "year": 2026,
+  "segments": {
+   "GBS": {
+    "rev": 11.59,
+    "op": 8.9
+   },
+   "CONS": {
+    "rev": 8.59,
+    "op": 6.31
+   },
+   "MC": {
+    "rev": 1.27,
+    "op": 0.75
+   }
+  },
+  "corp": -9.06,
+  "ni": 5.16,
+  "shares": 0.277,
+  "eps": 18.63
+ },
+ "base": {
+  "year": 2027,
+  "shares": 0.2644,
+  "corp_pct": 0.3916,
+  "other": -0.12,
+  "tax": 0.24,
+  "segments": {
+   "GBS": {
+    "rev": 13.113,
+    "margin": 0.765
+   },
+   "CONS": {
+    "rev": 8.849,
+    "margin": 0.725
+   },
+   "MC": {
+    "rev": 1.261,
+    "margin": 0.6
+   }
+  },
+  "sbc_pct": 0.087,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 19,
+   "basis": "eps",
+   "corp_pct": 0.355,
+   "tax": 0.24,
+   "sbc_pct": 0.07,
+   "dilution": 0.012,
+   "buyback": 0.05,
+   "segments": {
+    "GBS": {
+     "g": 0.13,
+     "m": 0.77
+    },
+    "CONS": {
+     "g": 0.05,
+     "m": 0.73
+    },
+    "MC": {
+     "g": 0.0,
+     "m": 0.6
+    }
+   },
+   "tier": "Plausible",
+   "story": "The business platform compounds at 13%, the upper half of management's 10 to 15% range, with mid-market and money offsetting a desktop decline; Consumer grows 5% as the tax price cuts win back filers and Credit Karma stabilises; unallocated costs fall to 35.5% of revenue as stock compensation heads to 7%, so the operating margin is about 40%; gross buybacks retire 5% a year; 19x earnings."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.45,
+   "pe": 14,
+   "basis": "eps",
+   "corp_pct": 0.375,
+   "tax": 0.24,
+   "sbc_pct": 0.075,
+   "dilution": 0.012,
+   "buyback": 0.055,
+   "segments": {
+    "GBS": {
+     "g": 0.105,
+     "m": 0.765
+    },
+    "CONS": {
+     "g": 0.025,
+     "m": 0.72
+    },
+    "MC": {
+     "g": 0.0,
+     "m": 0.6
+    }
+   },
+   "tier": "Probable",
+   "story": "The business platform grows 10.5%, at the low end of the 10 to 15% algorithm; Consumer grows 2.5% because cheaper tax and a Credit Karma that AI discovery has made a lower-growth business offset each other; unallocated costs ease to 37.5% of revenue as the 2026 restructuring holds and SBC falls to 7.5% of revenue, so the operating margin is about 37%; gross buybacks retire 5.5% a year against 1.2% issuance; 14x earnings."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 9,
+   "basis": "eps",
+   "corp_pct": 0.4,
+   "tax": 0.24,
+   "sbc_pct": 0.087,
+   "dilution": 0.012,
+   "buyback": 0.07,
+   "segments": {
+    "GBS": {
+     "g": 0.04,
+     "m": 0.72
+    },
+    "CONS": {
+     "g": -0.05,
+     "m": 0.62
+    },
+    "MC": {
+     "g": 0.0,
+     "m": 0.6
+    }
+   },
+   "tier": "Probable",
+   "story": "AI front doors take the top of the funnel in both franchises: Credit Karma shrinks and TurboTax cannot stop the price cuts from lowering revenue per filer, so Consumer falls 5% a year at a 62% margin; the business platform slows to 4% as small-business customer growth stays near 3% and price and mix run out; no operating leverage, so the operating margin falls toward 28%; the low price means gross buybacks retire 7% a year; 9x earnings."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 14,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 14,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  }
+ },
+ "risk_free": 0.0485
+}

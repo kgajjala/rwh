@@ -1,0 +1,9 @@
+EXTRACT (WebFetch summary of first 100K of 108K chars of the Investing.com transcript; quotes as returned by the summarizer, verify before external use).
+https://www.investing.com/news/transcripts/earnings-call-transcript-lululemon-q2-2026-profit-beat-fails-to-calm-investors-93CH-4888627
+
+Frank (CFO, interim co-CEO): "We faced negative commentary in the media and social channels, which impacted traffic." "the overall response to our product launches remains inconsistent." Leggings sales fell about 20% in Q2; core bottoms weaker than planned; early wins in away-from-body bottoms and Define/Scuba tops, volume up about 20%.
+China: "primarily brand noise impacting brand sentiment", softer 618 Tmall event; China comps -8% constant currency. Maestrini (interim co-CEO): "The focus there is to restore the consideration of the brand at levels that were prior to these events."
+Tariff: refund net of tax $0.86 EPS; about $105M of further refunds not in guidance; guidance assumes a 20% tariff rate for the rest of the year.
+Q3 guide: revenue $2.29-2.32B, EPS $0.93-0.98, operating margin about 6.5% vs 17% a year earlier. "We are increasing our marketing investment in the back half of the year."
+Buybacks: "Share repurchases remain our preferred method of returning cash to shareholders"; 2026 repurchases expected in line with 2025 (the written outlook reflects no future repurchases).
+Q&A: Boruchow (Wells Fargo) on cost flexibility; Frank: "we are taking a deeper look to right-size the cost base to the current business." Boss (JPMorgan) on August; Frank: "August, as reflected in our guidance, has gotten off to a bit of a slow start." Binetti (Evercore): Q3 markdown increase is seasonal clearance, not promotions.

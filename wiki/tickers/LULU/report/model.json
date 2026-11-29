@@ -1,0 +1,55 @@
+{
+ "spot": 108.01,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Diluted EPS (clean of tariff refunds)",
+ "segment_names": {"AM": "Americas", "CN": "China Mainland", "RW": "Rest of World"},
+ "base": {
+  "year": 2026,
+  "shares": 0.1124,
+  "corp_pct": 0.146,
+  "other": 0.045,
+  "tax": 0.30,
+  "segments": {
+   "AM": {"rev": 7.05, "margin": 0.268},
+   "CN": {"rev": 1.83, "margin": 0.385},
+   "RW": {"rev": 1.545, "margin": 0.185}
+  },
+  "sbc_pct": 0.008,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 0.9
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.20, "pe": 14, "corp_pct": 0.135, "tax": 0.295,
+   "dilution": 0.004, "buyback": 0.030, "basis": "eps",
+   "segments": {"AM": {"g": 0.04, "m": 0.31}, "CN": {"g": 0.09, "m": 0.38}, "RW": {"g": 0.09, "m": 0.21}},
+   "tier": "Possible",
+   "story": "O'Neill's product reset works: Americas returns to 4% growth and a 31% segment margin (still below FY2024's 38%), China and Rest of World compound at 9%, corporate costs fall to 13.5% of revenue; EPS about $17 at 14x."
+  },
+  "Base": {
+   "role": "base", "prob": 0.45, "pe": 12, "corp_pct": 0.145, "tax": 0.30,
+   "dilution": 0.004, "buyback": 0.026, "basis": "eps",
+   "segments": {"AM": {"g": 0.0, "m": 0.27}, "CN": {"g": 0.06, "m": 0.37}, "RW": {"g": 0.06, "m": 0.195}},
+   "tier": "Probable",
+   "story": "Americas revenue troughs near $7B and stays flat for five years at a 27% segment margin (no better than today's clean number); China and Rest of World grow 6% a year; buybacks retire about 2.6% a year net of issuance; a de-rated 12x for a premium brand that has stopped growing at home."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.35, "pe": 9.5, "corp_pct": 0.138, "tax": 0.30,
+   "dilution": 0.004, "buyback": 0.015, "basis": "eps",
+   "segments": {"AM": {"g": -0.03, "m": 0.22}, "CN": {"g": 0.02, "m": 0.32}, "RW": {"g": 0.02, "m": 0.16}},
+   "tier": "Probable",
+   "story": "The brand cycle has peaked. Americas shrinks 3% a year to a 22% segment margin, China stalls at 2% growth, buybacks slow to 1.5% a year as cash runs short; operating margin about 9%, EPS about $6.30 at 9.5x, a mid-cap specialty retailer with no premium."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (9%/yr)", "target_return": 0.09, "pe": 12, "path": ["Base", "Bull"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 12, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.043,
+ "optionality": []
+}

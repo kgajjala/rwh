@@ -1,0 +1,29 @@
+LABELLED EXTRACTS (WebFetch summaries, not verbatim), assembled 2026-11-29.
+
+== 8-K dated 2026-09-08, filed 2026-09-14 ==
+https://www.sec.gov/Archives/edgar/data/1397187/000139718726000129/lulu-20260908.htm
+Items 5.02, 5.03, 9.01. Heidi O'Neill appointed Class II director and began as CEO on Sep 8, 2026; board 11 -> 12. Frank and Maestrini ceased as interim co-CEOs. No extra pay for board service. Bylaws amended (universal proxy alignment, quorum/adjournment, chair authority, emergency bylaws).
+
+== 8-K dated 2026-09-30, filed 2026-10-07 ==
+https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm
+Items 5.02, 7.01, 9.01. Nikki Neuburger (Chief Brand & Product Activation Officer) and Ted Dagnese (Chief Supply Chain Officer) leave Nov 6, 2026 (termination without cause). New roles effective Oct 26, 2026: Maggie Gauger, President & Chief Product Officer (ex-Athleta CEO, 20+ yrs Nike): $1.0M base, 150% bonus target, $1.9M sign-on, $2.8M RSUs (2 yrs), up to $500K reimbursement of prior-employer repayments. Joseph Godsey, COO (ex-Walmart Canada CGO, ex-Sam's Club CSCO, 15 yrs adidas): $700K base, 100% target, $650K sign-on, $2.0M RSUs. CFO Meghan Frank takes interim oversight of global brand and global technology until a Chief Brand Officer and CTO are hired, with a retention equity award.
+
+== 8-K dated 2026-10-19, filed 2026-10-22 ==
+https://www.sec.gov/Archives/edgar/data/1397187/000139718726000135/lulu-20261019.htm
+Item 5.02. Tara Poseley appointed Class II director Oct 19, 2026 under the May 26, 2026 cooperation agreement with Chip Wilson. Board 12 -> 13; People, Culture and Compensation Committee. Background: CEO Paula's Choice 2016-23; Chief Product Officer at lululemon 2013-15; Kmart Apparel president 2010-13; ~15 yrs Gap Inc.
+
+== Form 4s ==
+Frank, Oct 9 2026: 42,328 RSUs, code A, vest 20%/yr Oct 2027-2031 (holds 74,292 sh). O'Neill, Sep 9 2026: 28,079 RSUs, 40,223 + 105,295 options at $99.72 exp 9/9/2036, code A. Form 3 Gauger Oct 26 event date: no securities.
+
+== FY2025 10-K filed 2026-03-17 (two 100K-char pages) ==
+https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm
+Segments FY2025 / FY2024 ($000): Americas rev 7,847,044 / 7,928,156, op inc 2,560,658 / 3,015,557 (32.6% / 38.0%); China Mainland rev 1,754,799 / 1,361,337, op inc 701,123 / 509,859 (40.0% / 37.5%); Rest of World rev 1,500,757 / 1,298,633, op inc 345,901 / 314,946 (23.0% / 24.3%). Corporate ~ $1.4B (+$62.4M).
+Comps FY2025: total +2%, Americas -3%, China +20%, RoW +9%. Stores 811 at Feb 1 2026 (Americas 476, China 172, RoW 163) vs 767. Sales/sq ft $1,426 vs $1,574. Women's 63%, men's 24%, accessories 13%.
+Gross margin 56.6% vs 59.2% (-260 bps); tariffs, markdowns, credit-card affiliate 240 bps. Americas product margin 67.1% (-340 bps). SG&A $4,066.6M, 36.6% of revenue (+110 bps); exec transition $15.2M; proxy contest $5.1M. Unmitigated tariff + de minimis hit to FY25 gross profit ~ $275M; IEEPA tariffs remitted $216M; SCOTUS invalidated IEEPA tariffs Feb 20 2026.
+Repurchases FY2025: 5.0M sh, $1.2B (~$240 avg derived); FY2024 5.1M sh, $1.6B. Authorization $4.0B total, $1.40B remaining Feb 1 2026. Revolver $600M, matures Oct 15 2030, undrawn; no long-term debt. Inventory $1.7B (+18%). FY2026 capex plan $725-745M. Lease minimum rent $2.10B undiscounted.
+Risk factors: CEO departure Jan 31 2026; third-party AI shopping tools; CRA withdrew from APA negotiations Oct 2025; Pillar Two.
+
+== 10-Q for quarter ended Aug 2 2026, filed 2026-09-03 ==
+https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm
+Q2 2026 segments ($000) rev / op inc: Americas 1,616,772 / 594,413 (Q2 25: 1,758,217 / 619,394); China 407,095 / 151,270 (392,898 / 152,490); RoW 391,764 / 74,973 (374,104 / 81,243); Corporate (367,003) vs (329,313). H1 2026: Americas 3,237,982 / 1,002,893 (3,432,775 / 1,208,725); China 885,490 / 354,339 (760,999 / 306,125); RoW 763,762 / 144,396 (702,105 / 154,099); Corporate (771,029) vs (706,510).
+$134.5M IEEPA refund booked in Americas product costs. Repurchases Q2 2.747M sh $333.3M; H1 4.918M sh $695.1M; remaining authorization $712.5M at Aug 2; Aug 3-28 ~1.0M sh $118.8M. SBC H1 $50.3M (H1 25: $21.2M). H1 capex $277.1M. Leases $2.141B (Feb 1: $1.798B).

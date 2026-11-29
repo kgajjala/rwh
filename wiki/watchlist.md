@@ -92,7 +92,7 @@
 | 22b | CMG | **Moderate** | **Single (B)** | PW EV $42 vs. **$31.89** = **+31%**, no dividend; **5.6%/yr vs the 13% hurdle**. Traffic held (+0.8%) but restaurant margin 23.3% and Q4 guided under 22%; the 16% rebound outran the value | 🟡 **Watch / Hold**; entry **≤$23** | 📅 Q4 + FY27 guide — early Feb 2027 |
 | 23 | FIG | Moderate (Claude Design overhang) | Double (B+I) | PW EV $27.54 vs. $17.73 = **+55%**; **9.2%/yr vs the 13% hurdle**; R/R 4.9:1. Stock comp 43% of revenue | 🟡 **Watch (entry ≤$14.95) / Hold** | Q4 2026 + FY2027 guide — Feb 2027 |
 | 24 | WING | **Lower-Moderate** (post-Q1 thesis-break + 5-firm cluster confirmed) | Triple (B-Strong, A-Mod, **T-Weak**) | PW EV $150 vs. $156.75 = **−5%**; **−0.1%/yr vs the 13% hurdle**; R/R 1.3:1. Three guide cuts, AUV −10% | 🟡 **Watch (entry ≤$84) / Hold** | Q4 FY2026 — late Feb 2027 |
-| 27 | LULU | **Low-Moderate** *(was Moderate)* | **Triple** (B+A+T) | PW EV $128 vs. $100.25 = **+27%** (≈+5.0%/yr, no dividend); **R/R 3.2:1** — Americas comps −12%, International rolled over +13% → −3%; true FY guide cut −21% ex-refund; ⚠️ JPMorgan target $95 sits below spot | 🟡 **Watch / Hold**; entry ≤$96 | 📅 **Heidi O'Neill becomes CEO — Sep 8, 2026** |
+| 27 | LULU | **Low-Moderate** *(was Moderate)* | Double (B+T) | PW EV $128 vs. $108.01 = **+19%**; **3.5%/yr vs the 13% hurdle**; R/R 2.7:1. Americas profit still falling | 🟡 **Watch (entry ≤$70) / Hold** | Q3 FY2026 — Dec 8, 2026 |
 | 28b | HD | Moderate | None | PW EV $441 vs. $362.15 = **+22%**; **6.6%/yr vs the 13% hurdle**; R/R 3.4:1. Margin guide down, new CEO | 🟡 **Watch (entry ≤$269) / Hold** | Q4 FY2026 + FY2027 guide — late Feb 2027 |
 | 28c | FDX | Moderate (post-spin de-conglomeration; execution-gated) | Single (A), Moderate | PW EV $394 vs. $311.60 = **+26%**; **6.3%/yr vs the 13% hurdle**; R/R 2.4:1. Network 2.0 priced in | 🟡 **Watch (entry ≤$229) / Hold** | Q4 CY2026 + 2027 outlook — late Jan/Feb 2027 |
 | 30 | SBUX | **Moderate** | **Single** (A) | PW EV $114 vs. $103.67 = **+10%** + 2.43% yield; **4.4%/yr vs the 13% hurdle**. Margin walk proven, FY27 EPS guided $3.15–3.25, buyback resumes; at 32× the price still needs near-Bull EPS | 🟡 **Watch (entry ≤$69) / Hold** | 📅 Q1 FY27 — Jan 27, 2027 (tentative) |
@@ -276,7 +276,7 @@
 | DELL | **$316.96** (11/27/26) | $130 (30%) | $479 (45%) | $717 (25%) | **~$433** | **+37% (5yr); 7.3%/yr vs 13% hurdle; R/R 2.1:1** |
 | UBER | **$75.76** (9/4/26) | $55 (30%) | $190 (50%) | $330 (20%) | **~$178** | **+134% (5yr / 18.6%/yr); R/R 12.2:1** |
 | RH | **$111.10** (11/27/26) | $18 (30%) | $207 (50%) | $433 (20%) | **~$196** | **+76% (5yr); 12.0%/yr vs 13% hurdle; R/R 3.5:1** |
-| LULU | **$100.25** (9/4/26) | $60 (35%) | $135 (45%) | $230 (20%) | **~$128** | **+27% (5yr / ≈+5.0%/yr), no dividend; R/R 3.2:1** |
+| LULU | **$108.01** (11/27/26) | $59 (35%) | $132 (45%) | $242 (20%) | **~$128** | **+19% (5yr); 3.5%/yr vs 13% hurdle; R/R 2.7:1** |
 | KGS | **$44.69** (11/13/26) | $25 (30%) | $67 (55%) | $131 (15%) | **~$64** | **+43% + 4.6% div (5yr) = 11.9%/yr vs 13% hurdle; R/R 4.4:1** |
 | SBUX | **$103.67** (10/30/26) | $67 (25%) | $122.50 (50%) | $145 (25%) | **~$114** | **+10% + 2.43% div (5yr); 4.4%/yr vs 13% hurdle; R/R 1.1:1** |
 | SPOT | **$620.38** (11/27/26) | $293 (25%) | $664 (50%) | $933 (25%) | **~$638** | **+3% (5yr); 0.6%/yr vs 13% hurdle; R/R 1.0:1** |

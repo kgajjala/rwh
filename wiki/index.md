@@ -44,7 +44,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [LLY](tickers/LLY/LLY.md) | Active | Eli Lilly | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$802) / Hold** — Best-run large-cap drug business, but the stock prices more than my Bull, Foundayo trails Novo's pill, net price falls ~10–15%/yr. **PW EV $1,445: +4% up / −53% down.** |
 | [LOW](tickers/LOW/LOW.md) | Active | Lowe's Companies | Narrow | Moderate | 2026-11-29 | 🟡 **Watch (≤$185) / Hold** — Good retailer at a cyclical low, but margin down three years and the $10.1B FBM/ADG bet reports no earnings. **PW EV $311: +32% up / −21% down.** |
 | [LNTH](tickers/LNTH/LNTH.md) | Paused | Lantheus Holdings | Narrow | Moderate | 2026-05-10 | **v2.9→v2.14** + Q1 rev $377M beat / EPS $1.46 beat; PYLARIFY –6.5% net price; FY26 reaffirmed; **strategic pivot to pure radiodiagnostics — exploring alternatives for radiotherapeutic pipeline**; LNTH-2501 PDUFA Jun 29 / MK-6240 Aug 13; PW EV $96 (5-yr); R/R 1.5:1 spot / 3.6:1 entry; **Watch / Hold**; entry $65–78 |
-| [LULU](tickers/LULU/LULU.md) | Active | Lululemon Athletica | Narrow, eroding | Low-Moderate | 2026-09-04 | 🟡 **Watch / Hold** — Americas comps −12% and International rolled over to −3%, so no region is growing; new CEO arrives Sep 8. **PW EV $128: +27% up / −40% down.** |
+| [LULU](tickers/LULU/LULU.md) | Active | Lululemon Athletica | Narrow, eroding | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$70) / Hold** — Real brand at ~12× clean EPS, but Americas profit still falling and the leadership team is new. **PW EV $128: +19% up / −45% down.** Q3 on Dec 8. |
 | [MP](tickers/MP/MP.md) | Paused | MP Materials | Wide-Strategic | Moderate-High | 2026-05-10 | **v2.9→v2.14** + Q1 huge beat (rev $90.6M +49%, NdPr 917 MT Q1 record, +63% YoY; Magnetics +306%); **10X campus groundbreaking confirmed with full DoW support**; HREE separation commissioning Q2; cash $1.74B; Wedbush PT $90→$100; PW EV $86 (5-yr); R/R 2.5:1; **Initiate dips $55–68 / Hold** |
 | [MSFT](tickers/MSFT/MSFT.md) | Active | Microsoft | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$373) / Hold** — Best franchise, but capex is 35% of revenue, incremental returns are falling and $329B of leases have not started. **PW EV $664: +35% up / −33% down.** |
 | [NFLX](tickers/NFLX/NFLX.md) | Active | Netflix | Wide | Moderate | 2026-11-29 | 🟢 **Initiate / Add** — Growth slowed to +12% and ads missed, but the price still works. **PW EV $113: +86% up / −16% down.** Entry ≤$61; fragile (13.2% vs 13%). |
@@ -104,7 +104,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | LLY | **$1,392.38** (11/27/26) | −5.6% (87th %ile) | Single (A), Moderate | 🟡 **Watch (entry ≤$802) / Hold**; PW EV $1,445; 1.2%/yr vs 13% hurdle |
 | LNTH | *(Paused 2026-05-10)* | — | — | — |
 | LOW | **$236.46** (11/27/26) | −19.3% | Single (A) | 🟡 **Watch (entry ≤$185) / Hold**; PW EV $311; 7.7%/yr vs 13% hurdle |
-| LULU | **$100.25** (9/4/26) | **–55.6%** (~2nd %ile) | **Triple (B+A+T)** | 🟡 **Watch / Hold**; entry ≤$96; PW EV $128; R/R 3.2:1 |
+| LULU | **$108.01** (11/27/26) | −52.2% (13th %ile) | Double (B+T) | 🟡 **Watch (entry ≤$70) / Hold**; PW EV $128; 3.5%/yr vs 13% hurdle |
 | MP | *(Paused 2026-05-18)* | — | — | — |
 | MSFT | **$492.85** (11/27/26) | −11.9% | **Quadruple (B+A+T-Strong, I-Mod)** | 🟡 **Watch (entry ≤$373) / Hold**; PW EV $664; 6.9%/yr vs 13% hurdle |
 | NFLX | **$60.93** (11/27/26) | −44.5% (8th %ile) | Double (B+A) | 🟢 **Initiate (entry ≤$61) / Add**; PW EV $113; 13.2%/yr vs 13% hurdle (fragile) |

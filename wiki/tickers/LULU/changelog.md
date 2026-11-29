@@ -4,6 +4,35 @@
 
 ---
 
+## [2026-11-29] — Migration v4.0 → v7.0 (full deep dive) · O'Neill's first 12 weeks · no print in window
+
+**Trigger**: material-event migration (Workflow A, CLAUDE.md §7). Window Sep 4 → Nov 29: O'Neill became CEO Sep 8; new COO and Chief Product Officer announced Oct 7; two C-suite exits Nov 6; director Poseley seated Oct 19; stock $100.25 → $108.01. Q3 FY2026 report is Dec 8, not yet out.
+**Sources**: [8-K Sep 8](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000129/lulu-20260908.htm), [8-K Sep 30](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm), [8-K Oct 19](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000135/lulu-20261019.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm), [2026 proxy](../../../raw/LULU/proxy/2026-05_DEF14A-proxy-statement_extracted.txt), [XBRL](../../../raw/LULU/xbrl/companyfacts.json), [source log](../../../raw/LULU/SOURCES.md).
+
+### Scorecard
+- Brand impaired rather than mismanaged (Q3 International comps) — 🟡 Pending — resolves Dec 8; Q2 was −3% (−6% cc)
+- O'Neill inherits a floor, not a falling knife (first guide) — 🟡 Pending — no guidance since Sep 3
+- 12× clean earnings is a floor, not a waypoint — 🟡 Pending — consensus target $104.40 below spot
+
+### Changed
+- Page rebuilt as v7 deep dive with `report/` sources; segments restated as Americas / China Mainland / Rest of World (the 10-K basis); Base $135 → $132, Bull $230 → $242 (14×), Bear $60 → $59, probabilities 20/45/35 unchanged.
+- Entry ≤$96 (25% margin-of-safety line) → **≤$70**, now derived from the 13% hurdle (R8).
+- New finding: incentive plans pay on "modified" operating income; GAAP would have paid no FY2025 bonus and 72.5% (not 134.4%) on the 2023–25 units; no ROIC metric.
+- BAIT Triple (B+A+T) → **Double (B+T)**: the refund distortion is now in every analyst note.
+- 💰 Anti-Outsider held: H1 buybacks $695M at ≈$141 plus $119M in August, vs H1 FCF $312M; cash $1.81B → $1.39B.
+- Short interest 12.9% of float (4.06 days), down from 13.93M shares. No open-market insider buys since Bergh's Jun 16 purchase.
+- Data gaps logged in raw/LULU/SOURCES.md (no second transcript, FY2021–24 10-Ks not read, 2022 investor-day targets from memory).
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $128 → $128 · **PW return/yr**: 5.0% → 3.5% (hurdle 13%) · **R/R**: 3.2 → 2.7 · **BAIT**: Triple → Double
+- **Verbs**: non-holder Watch (entry ≤$70) · holder Hold
+
+**Next trigger**: 2026-12-08, Q3 FY2026: China and Rest of World comps, Americas comps, 6.5% operating-margin guide, O'Neill's first guide.
+
+---
+
+
 ## [2026-09-04] — Q2 FY2026 + guidance cut · proxy settled · CEO arrives · migrated v3.0 → v4.0
 
 **Trigger**: [Q2 FY2026 results](../../../raw/LULU/press-releases/2026-09-03_Q2-FY26_earnings.txt) (Sep 3); stock −17.7% to a fresh 52-wk low.

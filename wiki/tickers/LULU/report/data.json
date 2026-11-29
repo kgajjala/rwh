@@ -1,0 +1,1379 @@
+{
+ "meta": {
+  "ticker": "LULU",
+  "company": "lululemon athletica inc.",
+  "title": "lululemon, Priced for No Growth",
+  "dek": "The brand lost a third of its Americas profit in two years, the refund flattered the latest quarter and most of the senior team is new. At about 12 times clean earnings, what does $108 assume about the part that has not stabilized, the Americas?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 108.01,
+  "price_note": "Nov 27, 2026 close",
+  "price_url": "https://finance.yahoo.com/quote/LULU/",
+  "range52": [
+   90.38,
+   225.98
+  ],
+  "type": "Vertical premium athletic apparel brand: company-operated stores plus e-commerce",
+  "stage": "Turnaround",
+  "cyclical": "No",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#b3202e",
+   "dark": "#f08a93"
+  },
+  "html_name": "LULU-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../LULU.md"
+ },
+ "verdict": {
+  "sentence": "A real brand at a distressed multiple, but Americas profit is still falling and the new team has not yet rebased the numbers; the probability-weighted case pays [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "China and Rest of World comparable sales stay negative in constant currency in Q3 (December 8), so the brand, not only the Americas product, is losing customers.",
+  "multiple_label": "FY26E clean P/E",
+  "multiple": "≈12.3×",
+  "bait": "Double (B+T)",
+  "moat": "Narrow, narrowing",
+  "next": "Dec 8 (Q3 FY2026)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "At $108 the market pays about 12 times clean fiscal 2026 EPS of $8.75, which is roughly what the business is worth with no growth at all. That sounds cheap, but those earnings are still falling: the third quarter is guided to revenue down 10% to 11% and a 6.5% operating margin against 17%, and the second quarter was flattered by a $0.86 tariff refund. To earn an ordinary 9% a year the price needs fiscal 2031 EPS of about [[Priced-in.eps]], well above my Base of [[Base.eps]], so even zero Bear odds do not clear it. The one number that decides the debate is the Americas segment margin: 38.0% in fiscal 2024, about 26.8% clean today, and each point is worth about $0.44 of EPS. A new CEO, a new COO and a new product chief arrived since September, and new teams tend to rebase first. The weighted case returns [[pw_return]] a year, and 13% needs about [[entry]].",
+ "tests": [
+  {
+   "claim": "That the damage is product, not a brand that has lost its customers.",
+   "test": "in Q3 FY2026 (Dec 8), China and Rest of World comps at or better than −3% in constant currency and Americas comps narrower than −12%.",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry [[test1.entry]]."
+  },
+  {
+   "claim": "That O'Neill's first guide sets a floor.",
+   "test": "at Q3 (Dec 8) or Q4, full-year clean EPS implied at or above about $8.25 and a stated shape for FY2027.",
+   "shift": {
+    "case": "Base",
+    "eps": 9.5
+   },
+   "if_fail": "Base FY2031 EPS cut to about $9.50 (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]."
+  },
+  {
+   "claim": "That 12× clean earnings is a floor, not a waypoint.",
+   "test": "Q3 operating margin at or above the ≈6.5% guide with no new refund, and repurchases at or below free cash flow in the Q3 10-Q.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**; the Outsider grade stays Anti-Outsider."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Migration to v7: O'Neill's first 12 weeks and a rebuilt team, stock +7.7% into the Q3 print",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "The brand is impaired rather than mismanaged (International comps at Q3)",
+     "result": "pending",
+     "evidence": "Q3 report is Dec 8; Q2 International comps were −3% (−6% cc)"
+    },
+    {
+     "test": "O'Neill inherits a floor, not a falling knife (first guide)",
+     "result": "pending",
+     "evidence": "no guidance since Sep 3; guide still ≈$8.75 clean"
+    },
+    {
+     "test": "12× clean earnings is a floor, not a waypoint",
+     "result": "pending",
+     "evidence": "JPMorgan $95 and BMO $70 targets sit near or below spot; Q3 is the first data point"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2024",
+    "FY2025",
+    "H1 FY2025",
+    "H1 FY2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Americas**",
+      "7,928",
+      "7,847",
+      "3,433",
+      "3,238"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Segment operating income",
+      "3,016",
+      "2,561",
+      "1,209",
+      "1,003"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Segment margin",
+      "38.0%",
+      "32.6%",
+      "35.2%",
+      {
+       "v": "31.0% (26.8% ex-refund)",
+       "cls": "neg"
+      }
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**China Mainland**",
+      "1,361",
+      "1,755",
+      "761",
+      "885"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Segment operating income",
+      "510",
+      "701",
+      "306",
+      "354"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Segment margin",
+      "37.5%",
+      "40.0%",
+      "40.2%",
+      "40.0%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Rest of World**",
+      "1,299",
+      "1,501",
+      "702",
+      "764"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Segment operating income",
+      "315",
+      "346",
+      "154",
+      "144"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Segment margin",
+      "24.3%",
+      "23.0%",
+      "21.9%",
+      "18.9%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Corporate and total**",
+      "10,588",
+      "11,103",
+      "4,896",
+      "4,887"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Corporate costs (unallocated)",
+      "(1,335)",
+      "(1,397)",
+      "(707)",
+      "(771)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "2,506",
+      "2,211",
+      "962",
+      "731"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "23.7%",
+      "19.9%",
+      "19.7%",
+      "15.0%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm), [Q2 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm). Corporate costs are derived as consolidated operating income less segment operating income [Derived]. The H1 FY2026 Americas margin ex-refund removes the $134.5M IEEPA tariff refund booked in Americas product costs [Derived]. Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Year over year",
+    "Q1 FY2026",
+    "Q2 FY2026",
+    "Q3 FY2026 guide"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "+4%",
+     {
+      "v": "−4%",
+      "cls": "neg"
+     },
+     {
+      "v": "**−10% to −11%**",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Comparable sales (constant currency)",
+     "+1% (−2%)",
+     {
+      "v": "−9% (−10%)",
+      "cls": "neg"
+     },
+     "—"
+    ],
+    [
+     "Americas comps",
+     "−5%",
+     {
+      "v": "**−12%**",
+      "cls": "neg"
+     },
+     "—"
+    ],
+    [
+     "International comps (constant currency)",
+     "+13% (+8%)",
+     {
+      "v": "**−3% (−6%)**",
+      "cls": "neg"
+     },
+     "—"
+    ],
+    [
+     "Gross margin",
+     "54.2% (−410 bps)",
+     "60.5% reported; ≈54.9% ex-refund (−360 bps)",
+     "—"
+    ],
+    [
+     "Operating margin",
+     "11.2% (−730 bps)",
+     "18.8% reported; ≈13.2% ex-refund",
+     "≈6.5% (vs 17%)"
+    ],
+    [
+     "Diluted EPS",
+     "$1.69 (vs $2.60)",
+     "$2.92; ≈$2.06 ex-refund (vs $3.10)",
+     "$0.93–0.98"
+    ],
+    [
+     "Buybacks",
+     "2.2M sh, $358M (≈$163)",
+     "2.7M sh, $333M (≈$122)",
+     "not in outlook"
+    ],
+    [
+     "Company-operated stores",
+     "816",
+     "825",
+     "—"
+    ]
+   ],
+   "note": "Source: [Q2 FY2026 release](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260903.htm), [Q1 FY2026 release](../../../raw/LULU/press-releases/2026-06-04_Q1-FY26_earnings.txt), Q2 call extract. Ex-refund figures remove $134.5M (560 bps) and $0.86 EPS [Derived]. Built with Claude."
+  },
+  "bridge": {
+   "columns": [
+    "FY2026 guidance",
+    "Jun 4 (Q1)",
+    "Sep 3 (Q2)",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "$11.00–11.15B (−1% to 0%)",
+     "**$10.35–10.50B (−5% to −7%)**",
+     "−$650M"
+    ],
+    [
+     "Diluted EPS, headline",
+     "$10.95–11.15",
+     "$9.48–9.73",
+     "−13.1%"
+    ],
+    [
+     "Tariff refunds inside the guide",
+     "excluded",
+     "includes $0.86",
+     "—"
+    ],
+    {
+     "cells": [
+      "Diluted EPS, like for like",
+      "$11.05 (mid)",
+      {
+       "v": "**≈$8.75** (mid)",
+       "cls": "neg"
+      },
+      {
+       "v": "**−20.9%**",
+       "cls": "neg"
+      }
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: [Q1](../../../raw/LULU/press-releases/2026-06-04_Q1-FY26_earnings.txt) and [Q2](../../../raw/LULU/press-releases/2026-09-03_Q2-FY26_earnings.txt) releases; like-for-like deducts the $0.86 refund from the September midpoint [Derived]. Built with Claude."
+  },
+  "americas_math": {
+   "columns": [
+    "Illustrative Americas",
+    "Revenue ($B)",
+    "Segment margin",
+    "Segment profit ($B)",
+    "Change vs FY2026E clean",
+    "EPS effect"
+   ],
+   "rows": [
+    [
+     "FY2024 actual",
+     "7.93",
+     "38.0%",
+     "3.02",
+     "+1.13",
+     "+$7.0"
+    ],
+    [
+     "FY2025 actual",
+     "7.85",
+     "32.6%",
+     "2.56",
+     "+0.67",
+     "+$4.2"
+    ],
+    {
+     "cells": [
+      "FY2026E clean (starting point)",
+      "7.05",
+      "26.8%",
+      "1.89",
+      "—",
+      "—"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Margin recovers to 30% on the same sales",
+     "7.05",
+     "30.0%",
+     "2.12",
+     "+0.23",
+     "+$1.4"
+    ],
+    [
+     "Sales back to FY2025, margin 30%",
+     "7.85",
+     "30.0%",
+     "2.36",
+     "+0.47",
+     "+$2.9"
+    ],
+    [
+     "Everything back to FY2025",
+     "7.85",
+     "32.6%",
+     "2.56",
+     "+0.67",
+     "+$4.2"
+    ],
+    [
+     "Bear: sales −3% a year for five years, margin 22%",
+     "6.05",
+     "22.0%",
+     "1.33",
+     "−0.56",
+     {
+      "v": "−$3.5",
+      "cls": "neg"
+     }
+    ]
+   ],
+   "note": "Source: segment data in the table above; FY2026E clean Americas revenue is the author's allocation of the $10.35–10.50B guide [Estimate]. EPS effect = change in segment profit × (1 − 30% tax) ÷ 112.4M shares [Derived]. Not a forecast. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of segment profit",
+    "Segment margin",
+    "Main threat",
+    "~Exposure"
+   ],
+   "rows": [
+    [
+     "**1 · Americas**",
+     "63%",
+     "26.8% ex-refund",
+     "Vuori and Alo share gains, brand noise, tariffs, markdowns",
+     "High: this is the debate"
+    ],
+    [
+     "**2 · China Mainland**",
+     "26%",
+     "40.0%",
+     "Brand sentiment, local competitors, soft 618 festival",
+     "Moderate to high: comps −8% cc in Q2"
+    ],
+    [
+     "**3 · Rest of World**",
+     "11%",
+     "18.9%",
+     "Smaller scale, lower margin; wholesale-light",
+     "Low to moderate"
+    ]
+   ],
+   "note": "Shares of H1 FY2026 segment operating income with the Americas refund removed ($1,367M total, before $771M of corporate costs) [Derived]. Source: [Q2 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm); exposure assessments are the author's. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "Deal",
+    "Price",
+    "What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2020",
+     "Mirror (connected fitness)",
+     "≈$0.5B cash",
+     "Goodwill fell from $387M to $24M in fiscal 2022 (XBRL); the hardware line was wound down",
+     "Poor"
+    ],
+    [
+     "FY2024",
+     "Acquisition of the Mexico business",
+     "$154M cash",
+     "Folded into Americas; no separate disclosure of returns",
+     "Unclear"
+    ]
+   ],
+   "note": "Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json) (acquisition payments and goodwill); deal descriptions are from the author's recollection of the 10-Ks and are [link pending]. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "YoY",
+    "Diluted EPS",
+    "OCF",
+    "SBC",
+    "Capex",
+    "FCF",
+    "Buybacks",
+    "% FCF",
+    "Acquisitions",
+    "Debt",
+    "Dil. shares (M)"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "6.26",
+     "+42.1%",
+     "$7.49",
+     "1.39",
+     "0.07",
+     "0.39",
+     "0.99",
+     "0.81",
+     "82%",
+     "0.00",
+     "0",
+     "130.3"
+    ],
+    [
+     "FY2022",
+     "8.11",
+     "+29.6%",
+     "$6.68",
+     "0.97",
+     "0.08",
+     "0.64",
+     "0.33",
+     "0.44",
+     "135%",
+     "0.00",
+     "0",
+     "128.0"
+    ],
+    [
+     "FY2023",
+     "9.62",
+     "+18.6%",
+     "$12.20",
+     "2.30",
+     "0.09",
+     "0.65",
+     "1.64",
+     "0.56",
+     "34%",
+     "0.00",
+     "0",
+     "127.1"
+    ],
+    [
+     "FY2024",
+     "10.59",
+     "+10.1%",
+     "$14.64",
+     "2.27",
+     "0.09",
+     "0.69",
+     "1.58",
+     "1.64",
+     "103%",
+     "0.15",
+     "0",
+     "123.9"
+    ],
+    [
+     "FY2025",
+     "11.10",
+     "+4.9%",
+     "$13.26",
+     "1.60",
+     "0.06",
+     "0.68",
+     "0.92",
+     "1.18",
+     "128%",
+     "0.00",
+     "0",
+     "119.1"
+    ],
+    [
+     "H1 FY2026",
+     "4.89",
+     "−0.2%",
+     "$4.59",
+     "0.59",
+     "0.05",
+     "0.28",
+     "0.31",
+     "0.70",
+     {
+      "v": "224%",
+      "cls": "neg"
+     },
+     "0.00",
+     "0",
+     "114.2"
+    ],
+    {
+     "cells": [
+      "FY2021–25 cumulative",
+      "—",
+      "—",
+      "—",
+      "8.53",
+      "0.38",
+      "3.05",
+      "5.47",
+      "4.63",
+      "85%",
+      "0.15",
+      "—",
+      "−8.6%"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json), [Q2 FY2026 release](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260903.htm). FCF = OCF − capex [Derived]. H1 buybacks use the cash-flow figure including excise tax. Leases are not debt here. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size / weight",
+    "What it pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Executive bonus plan**",
+     "50% / 50%",
+     "Modified operating income and net revenue; payout 0–200% of target",
+     "FY2025 paid **35.7%** on modified operating income of $2,498.0M; GAAP ($2,210.6M) would have paid nothing"
+    ],
+    [
+     "**Performance units (2023–25 cycle)**",
+     "3-year cycle",
+     "3-year CAGR of operating income: 5% threshold, 10% target, 15% maximum",
+     "Modified CAGR 11.8% paid **134.4%**; GAAP would have paid 72.5%"
+    ],
+    [
+     "**Performance units (FY2026–28 cycle)**",
+     "0–250%",
+     "Operating income growth from a GAAP baseline of $2,210.6M, with a TSR modifier",
+     "Payout capped at 100% of target if absolute TSR is negative"
+    ],
+    [
+     "**CEO O'Neill: bonus and equity**",
+     "$1.4M salary, 200% target; ≈$10M a year equity",
+     "Annual equity is 60% performance units and 40% options; plus $2.8M RSUs, $4.2M options, $2M cash retention",
+     "Options struck at $99.72 on Sep 9"
+    ],
+    {
+     "cells": [
+      "**Return on invested capital**",
+      "0%",
+      "Not a metric in any plan",
+      "—"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: [2026 proxy statement](https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/proxy-statements/pdf-docs/proxy-statement-may-2026.pdf) (CD&A; raw copy in raw/LULU/proxy), [O'Neill 8-K](../../../raw/LULU/filings/2026-04-22_8-K_ONeill-employment-terms.txt), [Form 4](https://www.sec.gov/Archives/edgar/data/1397187/000158532226000010/xslF345X06/form4.xml). Modified figures exclude tariff costs, executive transition costs and proxy-contest costs and add back $287.4M. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "6.26",
+     "8.11",
+     "9.62",
+     "10.59",
+     "**11.10**",
+     "**10.35–10.50**"
+    ],
+    [
+     "Revenue growth",
+     "+42.1%",
+     "+29.6%",
+     "+18.6%",
+     "+10.1%",
+     "+4.9%",
+     {
+      "v": "−5% to −7%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Gross margin",
+     "57.7%",
+     "55.4%",
+     "58.3%",
+     "59.2%",
+     "56.6%",
+     "≈55–56% ex-refund (guide: −80 bps)"
+    ],
+    [
+     "Operating income (GAAP)",
+     "1.33",
+     "1.33",
+     "2.13",
+     "2.51",
+     "2.21",
+     "≈1.36 clean [Derived]"
+    ],
+    [
+     "Operating margin (GAAP)",
+     "21.3%",
+     "16.4%",
+     "22.2%",
+     "23.7%",
+     "19.9%",
+     "≈13.0% clean"
+    ],
+    [
+     "Diluted EPS",
+     "$7.49",
+     "$6.68",
+     "$12.20",
+     "$14.64",
+     "$13.26",
+     "$9.48–9.73 (clean ≈$8.75)"
+    ],
+    [
+     "Operating cash flow",
+     "1.39",
+     "0.97",
+     "2.30",
+     "2.27",
+     "1.60",
+     "H1 0.59"
+    ],
+    [
+     "Capex",
+     "0.39",
+     "0.64",
+     "0.65",
+     "0.69",
+     "0.68",
+     "plan 0.73–0.75"
+    ],
+    [
+     "Maintenance capex (est.)",
+     "0.09",
+     "0.34",
+     "0.41",
+     "0.53",
+     "0.60",
+     "—"
+    ],
+    [
+     "**Owner earnings**",
+     "1.23",
+     "0.55",
+     "1.80",
+     "1.65",
+     "**0.94**",
+     "—"
+    ],
+    [
+     "Owner earnings per share",
+     "$9.43",
+     "$4.32",
+     "$14.14",
+     "$13.33",
+     "$7.93",
+     "—"
+    ],
+    [
+     "Owner-earnings conversion (÷ net income)",
+     "126%",
+     "65%",
+     "116%",
+     "91%",
+     "60%",
+     "—"
+    ],
+    [
+     "Buybacks",
+     "0.81",
+     "0.44",
+     "0.56",
+     "1.64",
+     "1.18",
+     "H1 0.70"
+    ],
+    [
+     "Diluted shares (M)",
+     "130.3",
+     "128.0",
+     "127.1",
+     "123.9",
+     "119.1",
+     "≈112"
+    ],
+    [
+     "Net share change",
+     "—",
+     "−1.7%",
+     "−0.7%",
+     "−2.5%",
+     "−3.9%",
+     "≈−5.5%"
+    ],
+    [
+     "SBC % of revenue",
+     "1.1%",
+     "1.0%",
+     "1.0%",
+     "0.8%",
+     "0.6%",
+     "H1 1.0%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "5.6%",
+     "14.1%",
+     "5.2%",
+     "5.4%",
+     "6.6%",
+     "—"
+    ],
+    [
+     "Cash less lease liabilities",
+     "+0.38",
+     "+0.08",
+     "+0.84",
+     "+0.41",
+     "+0.01",
+     {
+      "v": "−0.75 (Aug 2)",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Invested capital",
+     "2.36",
+     "3.06",
+     "3.39",
+     "3.92",
+     "4.95",
+     "5.54 (Aug 2)"
+    ],
+    [
+     "**ROIC** (NOPAT ÷ year-end capital)",
+     "41%",
+     "28%",
+     "45%",
+     "45%",
+     "32%",
+     {
+      "v": "≈17% clean",
+      "cls": "neg"
+     }
+    ],
+    [
+     "**3-yr ROIIC**",
+     "—",
+     "—",
+     "—",
+     "51%",
+     "37%",
+     {
+      "v": "−26%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Reinvestment rate ((capex − D&A) ÷ NOPAT)",
+     "17.5%",
+     "40.7%",
+     "17.9%",
+     "13.8%",
+     "11.8%",
+     "—"
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "102%",
+     "38%",
+     "106%",
+     "87%",
+     "58%",
+     "—"
+    ],
+    [
+     "Net debt ÷ EBITDA",
+     "net cash",
+     "net cash",
+     "net cash",
+     "net cash",
+     "net cash",
+     "net cash"
+    ],
+    [
+     "Interest coverage",
+     "n/m (no debt)",
+     "n/m",
+     "n/m",
+     "n/m",
+     "n/m",
+     "n/m"
+    ],
+    [
+     "SBC-adjusted accruals ÷ assets",
+     "−7.0%",
+     "−0.6%",
+     "−9.2%",
+     "−4.8%",
+     "+0.5%",
+     "—"
+    ]
+   ],
+   "note": "Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm), [Q2 release](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260903.htm). Capital rows [Derived]: invested capital = equity + operating-lease liabilities − cash (no debt); maintenance capex = capex − 16.3% × Δrevenue [Estimate]; owner earnings = OCF − SBC − maintenance capex; the FY2026E ROIC divides clean NOPAT (≈$0.95B at a 30% tax rate) by the August 2 capital, and the 3-year ROIIC compares FY2026E with FY2023. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Contribution now",
+    "Runway",
+    "~Evidence",
+    "Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Slowing",
+     "Indefinite",
+     "Premium athleisure post-boom; private entrants compete on newness",
+     "—",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "**Negative** in Americas (comps −12%)",
+     "—",
+     "Leggings −20% in Q2; Vuori and Alo gaining",
+     "Product newness, marketing",
+     "Reversed"
+    ],
+    [
+     "Price and mix",
+     "Negative",
+     "—",
+     "Markdowns and tariffs: −260 bps FY2025 gross margin; Q3 markdowns higher",
+     "Seasonal clearance only",
+     "Reversed"
+    ],
+    [
+     "Attach / new products",
+     "Men's 24% of revenue",
+     "3–5 yrs",
+     "Away-from-body bottoms, Define, Scuba: volume +20%",
+     "Chase early wins",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "China +29% in FY2025, now −2% cc",
+     "5+ yrs",
+     "172 China stores; Q2 China comps −8% cc",
+     "Restore brand consideration",
+     "Scaling, stalled"
+    ],
+    [
+     "M&A",
+     "None",
+     "—",
+     "Mirror written off; Mexico $154M",
+     "—",
+     "n/a"
+    ],
+    [
+     "Margin",
+     "Negative",
+     "—",
+     "Corporate costs +$62M; H2 marketing up",
+     "Right-size cost base",
+     "Reversed"
+    ],
+    [
+     "Share count",
+     "+3–4% a year",
+     "While cash lasts",
+     "4.9M shares retired in H1; cash −$0.4B",
+     "Repurchases in line with 2025",
+     "Proven, funding-limited"
+    ]
+   ],
+   "note": "Source: [Q2 call extract](../../../raw/LULU/transcripts/2026-09-03_Q2-FY26_call_extract.txt), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm). Stage and runway are the author's reads. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Branding** (the brand lets it charge a premium), weak **cornered resource**",
+     "67.1% Americas product margin and 56.6% gross margin; fabric IP has no patent life that matters and the ambassador model can be copied"
+    ],
+    [
+     "Trend",
+     "**Narrowing**",
+     "Americas product margin −340 bps in FY2025, leggings −20%, comps −12%; China brand sentiment falling"
+    ],
+    [
+     "Profit pool",
+     "Shifting toward tariffs, markdowns and marketing",
+     "$275M unmitigated tariff cost in FY2025; H2 marketing rising; Americas decremental margin ≈84%"
+    ],
+    [
+     "Customer",
+     "Women 63%, men 24%; the job is performance-led everyday wear",
+     "Retention, cohort and CAC data are not disclosed; the evidence is traffic and comps"
+    ]
+   ],
+   "note": "7 Powers vocabulary. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm); trend call is the author's. Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Vuori**",
+     "Private premium US athleisure",
+     "High: taking the premium customer, no legacy store base"
+    ],
+    [
+     "**Alo Yoga**",
+     "Private premium women's studio-to-street",
+     "High: head-on in the founding category"
+    ],
+    [
+     "**Nike**",
+     "Global scale; O'Neill's former employer",
+     "Medium: also in a multi-year slump, so a category effect"
+    ],
+    [
+     "**On Holding**",
+     "Premium running-led growth",
+     "Medium: shows premium pricing still works when the product is right"
+    ]
+   ],
+   "note": "Source: company filings and press; threat reads are the author's. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "\"Power of Three ×2\": double men's and digital, quadruple international from 2021, about $12.5B revenue by 2026 [Estimate, from memory]",
+     "Investor day, April 2022 [link pending]",
+     "🔴 FY2026E revenue ≈$10.4B; international ≈$3.4B"
+    ],
+    [
+     "FY2026 guide: revenue −1% to 0%, EPS $10.95–11.15 ex-refund",
+     "[Q1 release](../../../raw/LULU/press-releases/2026-06-04_Q1-FY26_earnings.txt), Jun 4, 2026",
+     "🔴 Cut to −5% to −7% and ≈$8.75 clean three months later"
+    ],
+    [
+     "Raise marketing in H2 to restore traffic",
+     "[Q2 call extract](../../../raw/LULU/transcripts/2026-09-03_Q2-FY26_call_extract.txt), Sep 3, 2026",
+     "🟡 Pending: Q3 comps on Dec 8"
+    ]
+   ],
+   "note": "Source: company releases and the author's recollection of the 2022 investor day. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Americas share loss**: comps −12%, leggings −20%",
+     "High",
+     "High (observed)",
+     "Partly",
+     "Q3 Americas comps worse than −12% (test 1)"
+    ],
+    [
+     "⚠️ **Refund-masked margin**: ex-refund Q2 gross margin −360 bps, operating −750 bps",
+     "High",
+     "High (observed)",
+     "Partly: widely reported",
+     "Q3 operating margin below the 6.5% guide (test 3)"
+    ],
+    [
+     "⚠️ **New-team rebase**: COO, product chief and CEO all new; brand and technology chiefs vacant",
+     "High",
+     "Med-High",
+     "Partly",
+     "First guide implies clean FY2026 EPS below ≈$8.25 (test 2)"
+    ],
+    [
+     "**Buybacks into a decline**: $695M in H1 at ≈$141 against $312M of FCF; cash −$0.4B",
+     "Med",
+     "Observed",
+     "No",
+     "Repurchases above FCF again in Q3 [NEW since June]"
+    ],
+    [
+     "**China brand sentiment**: comps +20% to −8% cc in a year",
+     "Med-High",
+     "Med",
+     "Partly",
+     "Q3 China comps negative again in constant currency (test 1)"
+    ],
+    [
+     "**Tariffs**: guide assumes 20% for the rest of FY2026",
+     "Med",
+     "Med",
+     "Yes",
+     "Rate stays above 20% or further refunds do not arrive"
+    ],
+    [
+     "~~Wilson proxy fight~~",
+     "—",
+     "—",
+     "✅",
+     "Settled May 26; 8.7% holder bound by a standstill to the 2028 nomination window; Poseley seated Oct 19"
+    ]
+   ],
+   "note": "Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm), [Q2 call extract](../../../raw/LULU/transcripts/2026-09-03_Q2-FY26_call_extract.txt), 8-Ks (extract in raw/LULU/filings). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Sep 8",
+     "O'Neill becomes CEO and director ([8-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000129/lulu-20260908.htm))",
+     "Ends the seven-month interim period"
+    ],
+    [
+     "✅ Oct 7",
+     "New COO and Chief Product Officer announced; CFO takes interim brand and technology ([8-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm))",
+     "The product reset gets an owner"
+    ],
+    [
+     "✅ Oct 19",
+     "Tara Poseley seated under the Wilson agreement ([8-K](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000135/lulu-20261019.htm))",
+     "Board 13; governance settled"
+    ],
+    [
+     "📅 Nov 6",
+     "Brand-and-product and supply-chain chiefs leave",
+     "Execution risk during holiday"
+    ],
+    [
+     "📅 **Dec 8**",
+     "Q3 FY2026 and O'Neill's first guide (date per Yahoo; company confirmation pending)",
+     "All three tests"
+    ],
+    [
+     "📅 Mid-December",
+     "FINRA short-interest settlement",
+     "Short interest 12.9% of float"
+    ],
+    [
+     "📅 Mar 2027",
+     "Q4 FY2026 and FY2027 guide",
+     "The real rebase"
+    ]
+   ],
+   "note": "Source: company 8-Ks and the Yahoo Finance quote page. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "Consensus Hold (37), mean target $104.40, below spot; BMO initiated Underperform at $70 (Sep 9), JPMorgan Neutral $95, Truist Sell $82 `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "13.12M shares, 12.90% of float, down 5.8% from 13.93M; 4.06 days to cover"
+    ],
+    [
+     "Insiders (Sep 4 – Nov 29, Forms 3 and 4)",
+     "No open-market purchases; grants to O'Neill (Sep 9) and CFO Frank (Oct 9). Director Bergh's $117.05 buy on Jun 16 remains the only purchase this year"
+    ],
+    [
+     "BAIT",
+     "Double (B+T): behavioral and technical edges remain; the analytical edge is gone now that the refund distortion is in every note"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/lulu/statistics/), [EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001397187&type=4), web-search snippets for targets [link pending]. Built with Claude."
+  }
+ },
+ "charts": {
+  "stock_record": {
+   "type": "line",
+   "file": "series/stock_record.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    40,
+    80,
+    120,
+    160,
+    200
+   ],
+   "tableEvery": 6,
+   "aria": "Total return index from December 2021 = 100 for lululemon, Nike and the S&P 500",
+   "note": "Total return including dividends, monthly, December 2021 = 100, through the Nov 27, 2026 close. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "profit_mix": {
+   "type": "bar100",
+   "keys": [
+    "Americas",
+    "China Mainland",
+    "Rest of World"
+   ],
+   "unit": "$M",
+   "valueLabel": "Segment operating income",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2024",
+     "values": [
+      3016,
+      510,
+      315
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      2561,
+      701,
+      346
+     ]
+    },
+    {
+     "label": "H1 FY2025",
+     "values": [
+      1209,
+      306,
+      154
+     ]
+    },
+    {
+     "label": "H1 FY2026 ex-refund",
+     "values": [
+      868,
+      354,
+      144
+     ]
+    }
+   ],
+   "aria": "Share of segment operating income by segment, FY2024 to H1 FY2026",
+   "note": "Share of segment operating income before corporate costs; H1 FY2026 Americas excludes the $134.5M tariff refund. Source: company filings. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; margins move linearly from the FY2026 clean estimate to the FY2031 input. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value plus today's [[yield]] dividend yield (none). Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved by the model along the Base→Bull path at a 12× exit. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "FY2025 10-K (filed Mar 17, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm"
+  },
+  {
+   "label": "Q2 FY2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm"
+  },
+  {
+   "label": "Q2 FY2026 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260903.htm"
+  },
+  {
+   "label": "Q1 FY2026 earnings release (stored)",
+   "url": "../../../raw/LULU/press-releases/2026-06-04_Q1-FY26_earnings.txt"
+  },
+  {
+   "label": "Q2 FY2026 call (transcript extract)",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lululemon-q2-2026-profit-beat-fails-to-calm-investors-93CH-4888627"
+  },
+  {
+   "label": "O'Neill CEO and board 8-K (Sep 8)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000129/lulu-20260908.htm"
+  },
+  {
+   "label": "Executive changes 8-K (Sep 30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm"
+  },
+  {
+   "label": "Poseley director 8-K (Oct 19)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000135/lulu-20261019.htm"
+  },
+  {
+   "label": "O'Neill employment terms 8-K (Apr 21)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000070/lulu-20260421.htm"
+  },
+  {
+   "label": "2026 proxy statement",
+   "url": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/proxy-statements/pdf-docs/proxy-statement-may-2026.pdf"
+  },
+  {
+   "label": "Cooperation Agreement 8-K (May 26)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000121390026061531/ea0292191-8k_lululemon.htm"
+  },
+  {
+   "label": "O'Neill Form 4 (Sep 9 awards)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000158532226000010/xslF345X06/form4.xml"
+  },
+  {
+   "label": "SEC XBRL company facts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json"
+  },
+  {
+   "label": "Yahoo Finance quote",
+   "url": "https://finance.yahoo.com/quote/LULU/"
+  },
+  {
+   "label": "StockAnalysis statistics",
+   "url": "https://stockanalysis.com/stocks/lulu/statistics/"
+  }
+ ],
+ "vars": {},
+ "return_math": {
+  "epv": "≈$106 a share on FY2026E clean NOPAT ($0.95B ÷ 9%, plus $1.39B cash, ÷ 110.7M shares) and ≈$122 on five-year average owner earnings ($1.23B ÷ 9%); the price pays for no growth if clean FY2026 earnings are a floor. The Bear ($59) sits below it because it assumes earnings keep falling.",
+  "base_rate": "The Bull needs about 5.7% nominal (≈3.5% real) revenue growth for five years; the median for $7–12B companies is 3.5% real and 40.6% reach 5% (Mauboussin's base-rate table), so the Bull is near the median; the constraint is margin (31% vs 38% in FY2024), not sales. 3P tiers: Bull Possible, Base Probable, Bear Probable.",
+  "year_ten": "In the Base case Americas is flat and China and Rest of World still grow 6% in year five, so year ten is a low-single-digit grower; the terminal multiple does little work (12×).",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ }
+}

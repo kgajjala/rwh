@@ -1,5 +1,14 @@
 # NVDA — Changelog
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-11-17 → 2026-11-29
+**Snapshot**: price $150.49 (Nov 27 close, −7.7% vs the $162.98 after-hours reference; +0.8% on the day) ([Yahoo](https://finance.yahoo.com/quote/NVDA/)) · Yahoo 52-wk range $124.50–$243.37, −38.2% from high · short interest not retrieved (gap) · consensus median target $222.50 across 24 targets, 5 cuts and 2 raises after the print ([4WeekMBA](https://fourweekmba.com/ai-nvidias-q3-drew-5-target-cuts-2-raises-median-is-222-50/))
+**Dismissed**: Nov 18 −2.9% close ($150.96) on CEO-succession worries, with the board saying it will not reinstate Huang and the search still open (already in the Nov 17 note); Hopper China halt and the Commerce remote-access rule effective Nov 19 (both priced into the Nov 17 update); post-print target cuts, no downgrade cluster found; reported Huang Senate Banking appearance, unconfirmed. No new 8-K, appearance, or Form 4 found (EDGAR blocked to scripts).
+**Model at the new spot** (stored model_out.json, only spot changed): PW EV $299.64 → +99% up · PW return/yr 15.4% (was 13.6%, hurdle 13%) · R/R 8.5:1 (was 6.4) · Bear $104.78 (25%) −30.4% · Base $267.71 (50%) +77.9% · Bull $537.48 (25%) +257%. Entry stays ≤$167.12; spot is below it, so the Initiate zone holds and is wider, not crossed. Still probability-fragile.
+
+**Recommendation**: Unchanged (non-holder Initiate · holder Add). **Next trigger**: 📅 Q4 FY2027 release, about late February 2027 (tests 1–3); CEO appointment.
+
 ## [2026-11-17] — Q3 FY2027 earnings (Mode B update)
 
 **Trigger**: [Q3 FY2027 release](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027), [CFO commentary](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf) and call (Nov 17, after the close).

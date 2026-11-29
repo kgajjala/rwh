@@ -28,3 +28,5 @@ First ingest: 2026-11-17 (Workflow A, v7). Fetch method per the repo's SEC notes
 - **Huang separation terms**: not disclosed in the Nov 12 8-K.
 - **Mellanox and Arm deal prices**: from memory of the announcements, marked `[link pending]` in the report.
 - **Q3 FY2027 call (Nov 17, 2026)**: one transcript (Investing.com) plus CNBC's write-up; the IR-hosted FactSet transcript was not yet posted. Re-check against it when it appears (R9).
+
+- **2026-11-29 quiet-week sweep**: price from Yahoo (WebFetch); no Form 4s, short interest, or EDGAR 8-K list retrieved (www.sec.gov blocked, search found nothing dated Nov 19-29). Gap.

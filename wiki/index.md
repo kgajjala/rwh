@@ -30,7 +30,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [CMG](tickers/CMG/CMG.md) | Active | Chipotle Mexican Grill | Narrow, narrowing | Moderate | 2026-10-31 | 🟡 **Watch (entry ≤$23) / Hold** — Q3 traffic held but the restaurant margin missed and Q4 is guided under 22%; the 16% rebound leaves the price above value. **PW EV $42: +31% up / −42% down.** |
 | [CPNG](tickers/CPNG/CPNG.md) | Active | Coupang | Wide | Low-Moderate | 2026-11-04 | 🟡 **Watch (entry ≤$10.42) / Hold** — customers are back and Q3 hit guidance, but free cash flow is negative and the KFTC may split WOW from Eats. **PW EV $19.20: +26% up / −51% down.** |
 | [DASH](tickers/DASH/DASH.md) | Active | DoorDash | Narrow | Low-Moderate | 2026-11-12 | 🟡 **Watch / Hold.** Q3 orders +28%; the $17B Instacart bid buys volume for DashMart warehouses whose cost is undisclosed. Stock −24% since August. PW EV $241: +35% up / −64% down |
-| [DELL](tickers/DELL/DELL.md) | Active | Dell Technologies | Narrow | Low-Moderate | 2026-08-02 | Q1 FY27 blowout — rev $43.8B (+88%), AI server $16.1B (+757%), backlog $51.3B, FY27 guide raised to $167B/$17.90 EPS/$60B AI server; stock $405 (+89%); PW EV $229→$366 (5-yr); R/R ≈0.8:1; BAIT Double (A+I); **Watch / Hold** |
+| [DELL](tickers/DELL/DELL.md) | Active | Dell Technologies | Narrow | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$244) / Hold** — AI backlog $132B is real, but ~70% of profit sits in traditional servers priced up by memory, a margin at risk. **PW EV $433: +37% up / −59% down.** |
 | [DIS](tickers/DIS/DIS.md) | Active | The Walt Disney Company | Wide (bifurcated) | Moderate-High | 2026-11-29 | 🟡 **Watch (≤$102) / Hold** — Earnings beat every guide and the stock caught up; payouts exceed free cash flow and the streaming profit line is being retired. **PW EV $175: +37% up / −39% down.** |
 | [DKS](tickers/DKS/DKS.md) | Active | DICK'S Sporting Goods | Narrow, stable | Moderate | 2026-11-28 | 🟡 **Watch (entry ≤$142) / Hold** — the DICK'S guide rose and the notes bought back 7.5% of the stock, but a 23% rally left the price at my Base. **PW EV $228: +39% up / −32% down.** |
 | [EBAY](tickers/EBAY/EBAY.md) | Active | eBay | Narrow, widening | Moderate-High | 2026-09-07 | 🟢 **Initiate / Add** — Q2 beat and guide raised while Focus Categories crossed 40% of GMV; the stock round-tripped a rejected $125 GameStop bid. PW EV $138: +34% up / −42% down |
@@ -91,7 +91,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | CMG | **$31.89** (10/30/26) | −23.0% (32nd %ile) | **Single (B)** | 🟡 **Watch / Hold**; entry ≤$23; PW EV $42; 5.6%/yr vs 13% hurdle |
 | CPNG | **$15.23** (11/3/26) | −53% (~10th %ile) | Single (B) | 🟡 **Watch / Hold**; entry ≤$10.42; PW EV $19.20; 4.7%/yr vs 13% hurdle |
 | DASH | **$178.26** (11/11/26) | –25.4% | Double (B+A; Low-Mod) | **Watch / Hold** — PW EV $241 (6.2%/yr vs 13% hurdle); entry ≤$131; ≈21× TTM Adj EBITDA; R/R 2.2:1 |
-| DELL | $405.37 | –14% | Double (A+I) | Watch / Hold |
+| DELL | **$316.96** (11/27/26) | −46.8% | Single (A), Moderate | 🟡 **Watch (entry ≤$244) / Hold**; PW EV $433; 7.3%/yr vs 13% hurdle |
 | DIS | **$127.24** (11/27/26) | −0.2% (at 52-wk high) | Single (I), Moderate | 🟡 **Watch (entry ≤$102) / Hold**; PW EV $175; 8.1%/yr vs 13% hurdle |
 | DKS | **$164.41** (11/27/26) | **−32.7%** (~36th %ile) | **Double (A+T)** | 🟡 **Watch / Hold**; entry ≤$142; PW EV $228; 9.8%/yr vs 13% hurdle |
 | EBAY | $103.41 (9/4/26) | –13.3% | Single (A-Strong) | **Initiate / Add**; entry ≤$117 |

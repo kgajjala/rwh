@@ -1,0 +1,71 @@
+{
+ "spot": 316.96,
+ "dps": 2.52,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "last_year": 2032,
+ "fy_prefix": "FY",
+ "eps_label": "Non-GAAP EPS",
+ "segment_names": {
+  "AI": "AI-optimized servers",
+  "CORE": "Traditional servers, networking and storage",
+  "CSG": "Client Solutions (PCs)"
+ },
+ "actual": {
+  "year": 2026,
+  "segments": {
+   "AI": {"rev": 24.7, "op": 1.24},
+   "CORE": {"rev": 36.1, "op": 5.9},
+   "CSG": {"rev": 51.0, "op": 2.8}
+  },
+  "corp": 0.0,
+  "ni": 7.05,
+  "shares": 0.684,
+  "eps": 10.30
+ },
+ "base": {
+  "year": 2027,
+  "shares": 0.645,
+  "corp_pct": 0.0,
+  "other": -1.4,
+  "tax": 0.19,
+  "segments": {
+   "AI": {"rev": 78.0, "margin": 0.05},
+   "CORE": {"rev": 68.0, "margin": 0.256},
+   "CSG": {"rev": 55.5, "margin": 0.067}
+  },
+  "sbc_pct": 0.0037,
+  "eps_excludes_sbc": true,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 14, "basis": "owner",
+   "corp_pct": 0.0, "tax": 0.2, "sbc_pct": 0.004, "dilution": 0.008, "buyback": 0.05,
+   "segments": {"AI": {"g": 0.12, "m": 0.065}, "CORE": {"g": 0.08, "m": 0.23}, "CSG": {"g": 0.02, "m": 0.065}},
+   "tier": "Plausible",
+   "story": "Agentic and inference demand keep the build-out going: the $132B backlog converts and AI server revenue grows 12% a year to about $137B by FY2032, with Vera Rubin racks carrying 6.5% margins; traditional servers and storage grow 8% a year to about $100B as enterprises consolidate old fleets, margins settle at 23% after part of the memory windfall fades; PCs grow 2%; buybacks of about 5% a year; 14x owner earnings."
+  },
+  "Base": {
+   "role": "base", "prob": 0.45, "pe": 13, "basis": "owner",
+   "corp_pct": 0.0, "tax": 0.2, "sbc_pct": 0.004, "dilution": 0.008, "buyback": 0.05,
+   "segments": {"AI": {"g": 0.05, "m": 0.055}, "CORE": {"g": 0.05, "m": 0.2}, "CSG": {"g": 0.01, "m": 0.06}},
+   "tier": "Probable",
+   "story": "The backlog converts through FY2029 and AI server revenue peaks near $110B, then settles about 28% above FY2027 at $99B in FY2032 (5% a year); traditional servers and storage grow 5% a year to $87B with margins easing from 25.6% to 20% as memory pricing normalizes; PCs grow 1% at a 6% margin; Dell keeps returning 80% of free cash flow, about 5% of shares a year gross; 13x owner earnings."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.3, "pe": 8, "basis": "owner",
+   "corp_pct": 0.0, "tax": 0.2, "sbc_pct": 0.004, "dilution": 0.008, "buyback": 0.045,
+   "segments": {"AI": {"g": -0.15, "m": 0.04}, "CORE": {"g": -0.02, "m": 0.14}, "CSG": {"g": -0.015, "m": 0.055}},
+   "tier": "Probable",
+   "story": "Customers digest the build-out in FY2029 as neocloud financing tightens and some of the backlog slips or is cancelled; AI server revenue falls 15% a year to about $35B, traditional servers fall 2% a year and margins return to 14% when memory prices turn and inventory is repriced; PCs shrink; buybacks continue at 4.5% a year; 8x owner earnings, the trough multiple of a hardware cycle."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (10%/yr)", "target_return": 0.1, "pe": 13, "path": ["Bear", "Base"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 13, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.045,
+ "optionality": []
+}

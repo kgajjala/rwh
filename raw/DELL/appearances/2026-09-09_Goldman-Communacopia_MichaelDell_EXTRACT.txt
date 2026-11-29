@@ -1,0 +1,10 @@
+EXTRACT (StockAnalysis/Quartr transcript read in browser; Goldman Sachs Communacopia + Technology Conference, Sep 9, 2026; Michael Dell, CEO and Founder, with Goldman's Kat Murphy). Source:
+https://stockanalysis.com/stocks/dell/transcripts/739640-goldman-sachs-communacopia-technology-conference-2026/
+[Dell on durability, asked how much is pull-forward or price] "We actually see demand being deferred in many cases. Right now, there are 400 million PCs that are over four years old. Because the cost of memory's gone up so much, you have people sweating assets, so they're just deferring future demand that we know is going to come. ... in servers, we have 1.3 million servers that are 13th-generation or older."
+[Dell] "You just have a structural shortage, probably worse in 2027 than in 2026 from everything that we see. Yes, costs are going up. Yes, we price all that through. But customers sort of go through five stages of grief."
+[Dell on neoclouds] "we look through them to understand where the real demand is coming from. On the other side, it's Anthropic and it's OpenAI, it's Microsoft, it's Google, it's Meta, so we want to see those contracts, and if they don't have one of those contracts, not interested."
+[Dell] "it's not just the engineering and innovation, it's all the other aspects including our short-term financing that we bridge to all the sort of longer-term sources of capital that want to finance these projects."
+[Dell] "In five years, are we going to be talking about traditional servers and AI servers? No, it is just all going to be servers."
+[Dell on margin] "with an 8% OpEx, we can sell things at a given price and earn a very nice operating margin." "It does not mean we have a license to just do whatever we want or price it ridiculously high."
+[Dell] "I think the operating leverage might be the part that is not completely understood by everyone because they're just not used to it."
+Other appearances in the window not read (gap): Citi Global TMT Sep 10, 2026; Six Five Summit Aug 25, 2026; AGM Jun 25, 2026.

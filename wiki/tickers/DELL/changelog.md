@@ -4,6 +4,36 @@
 
 ---
 
+## [2026-11-29] — Q2 and Q3 FY27 earnings, migration to v7 (full deep dive)
+
+**Trigger**: Q2 FY27 (Sep 1) and Q3 FY27 (Nov 24) prints: Q3 revenue $54.9B (+103%), non-GAAP EPS $9.45, AI backlog $132.3B, FY27 guide raised to $202B and $29.68. Stock fell from a $595.51 high (September) to $316.96. Page migrated from v3 to v7; the update note is `report/updates/2026-11-29.md`.
+**Sources**: [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm), [Q2 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000039/exhibit991earnings8kq2fy27.htm), [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/), [Michael Dell at Goldman Sachs, Sep 9](https://stockanalysis.com/stocks/dell/transcripts/739640-goldman-sachs-communacopia-technology-conference-2026/), [8-K Oct 21](https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/d163575d8k.htm); raw extracts and gaps in `raw/DELL/` and `raw/DELL/SOURCES.md`.
+
+### Scorecard
+- Q2 FY27 revenue below $42B or decelerating — ✅ Pass — Q2 $47.0B vs $44-45B guide; Q3 $54.9B
+- FY27 AI server guide cut below $55B — ✅ Pass — raised $60B to $74B to $78B
+- ISG operating margin below 8% on any print — ✅ Pass — 15.0% and 17.0%
+- Neocloud default, NVIDIA direct expansion, hyperscaler capex cut above 20% — 🟡 Pending — no evidence either way
+
+### Changed
+- Price $405.37 to $316.96 (-21.8%); 52-week range $110.22-$595.51, 46.8% below the high
+- FY27 guide $167B/$17.90 to $202B/$29.68; AI server $60B to $78B; backlog $51.3B to $132.3B
+- Key debate reframed: by my estimate AI servers are about 16% of operating profit and traditional servers and storage about 70% at an implied 25.6% margin on revenue that rose with memory prices; Base takes that margin to 20%
+- Scenarios rebuilt on three lines to FY2032: Bull $717 (25%), Base $479 (45%), Bear $130 (30%)
+- BAIT Double (A+I Moderate) to A only (Moderate): backlog vetting and product margins cannot be verified
+- Capital allocation: Q3 buyback 9M shares at $488 average, $25B added to authorization; Outsider grade unchanged at Steward
+- Management: CFO David Kennedy (interim from Sep 2025), general counsel Rothberg retiring Feb 1, 2027
+- Gaps: DEF 14A incentive metrics, FY26 10-K Item 1A and debt note, Form 4s, Q2 call and Citi conference not read
+
+### Status
+- **Thesis**: Unchanged (business stronger, price lower, the debate moved to margin durability)
+- **PW EV**: $366 to $433 · **PW return/yr**: n/a to 7.3% (hurdle 13%) · **R/R**: 0.8 to 2.1 · **BAIT**: Double to Single
+- **Verbs**: non-holder Watch (entry at or below $244) · holder Hold
+
+**Next trigger**: Q4 FY27 results and FY28 outlook, late February 2027 (tests: AI revenue at least $23.5B, backlog at least $132B, ISG margin at least 14%).
+
+---
+
 ## [2026-08-02] — Q1 FY27 Earnings (May 28, 2026) — Blowout Beat + Guide Raise
 
 **Trigger**: Q1 FY2027 earnings print (May 28, 2026) — record revenue $43.8B (+88% YoY), AI server revenue $16.1B (+757%), backlog $51.3B, FY27 guide raised to $167B / $17.90 EPS / $60B AI server revenue. Stock +32.76% on the print; +89% from baseline $214.65 to $405.37.

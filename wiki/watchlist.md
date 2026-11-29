@@ -98,7 +98,7 @@
 | 30 | SBUX | **Moderate** | **Single** (A) | PW EV $114 vs. $103.67 = **+10%** + 2.43% yield; **4.4%/yr vs the 13% hurdle**. Margin walk proven, FY27 EPS guided $3.15–3.25, buyback resumes; at 32× the price still needs near-Bull EPS | 🟡 **Watch (entry ≤$69) / Hold** | 📅 Q1 FY27 — Jan 27, 2027 (tentative) |
 | 31 | KGS | Moderate | **Double (B+A)** | PW EV $64 vs. **$44.69** = **+43%** + 4.6% div ≈ **11.9%/yr**, below the 13% hurdle; probability-fragile. Record Q3, 3.1× leverage; new-build power and Texas policy unproven | 🟡 **Watch / Hold**; entry **≤$43** | 📅 Q4 — **late Feb 2027** (FY2027 capex plan) |
 | 32 | DASH | Low-Moderate (core strong; deal unproven) | Double (B+A) | PW EV **$241** (5-yr) vs. $178.26 = **+35%** (6.2%/yr); R/R **2.2:1**; Q3 orders +28%, Adj EBITDA $1.06B; $17B Instacart not in the cases | **Watch / Hold**; entry ≤$131 | Q4 2026 — **~mid-Feb 2027** |
-| 33 | DELL | Low-Moderate | Double (A+I Mod) | PW EV **$366** (5-yr) vs. $405 = **–10%**; R/R **≈0.8:1** — Q1 FY27 blowout (+88% rev, +757% AI server) validated thesis; stock +89% to $405 has priced most of the upside; consensus $185→$503 | **Watch / Hold**; entry $340–365 | 📅 Q2 FY27 — **Sept 3, 2026** |
+| 33 | DELL | Low-Moderate | Single (A), Moderate | PW EV $433 vs. $316.96 = **+37%**; **7.3%/yr vs the 13% hurdle**; R/R 2.1:1. 70% of profit in traditional servers | 🟡 **Watch (entry ≤$244) / Hold** | Q4 FY27 + FY28 outlook — late Feb 2027 |
 | 33b | RIVN | **Low-Moderate** | **Single** (B) | PW EV $10.26 vs. $12.16 = **−16%**, no dividend; **−3.4%/yr vs the 13% hurdle**; R/R 1.0:1. Record Q3 and a raised guide, but $1.1B burned in the quarter and shares grow ~6%/yr; the price needs the Bull | 🟡 **Watch** / 🔴 **Trim**; entry ≤$5.57 | 📅 Autonomy & AI Day Dec 9; Q4 Feb 2027 |
 | 33c | TSLA | **Moderate** | None | PW EV $295 vs. $386.47 = **−24%**, no dividend; **−5.3%/yr vs the 13% hurdle**; R/R 0.5:1. Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B); robotaxi economics still undisclosed | 🟡 **Watch (entry ≤$160)** / 🔴 **Trim** | 📅 NHTSA reply Oct 30; ACEA Sep–Dec; Q4 late Jan |
 | 33d | SNOW | **Moderate** | **Single** (A) | PW EV $241 vs. $325.43 = **−26%**, no dividend; **−5.8%/yr vs the 13% hurdle**; R/R 0.3:1. The AI bear case was beaten — growth 29%→37% — but owner earnings have never been positive | 🟡 **Watch (entry ≤$131)** / 🔴 **Trim** | 📅 Q3 FY2027 — Dec 2, 2026 |
@@ -273,7 +273,7 @@
 | FDX | **$311.60** (11/27/26) | $182 (30%) | $390 (50%) | $620 (20%) | **~$394** | **+26% (5yr); 6.3%/yr vs 13% hurdle; R/R 2.4:1** |
 | CPNG | **$15.23** (11/3/26) | $7.50 (35%) | $19.30 (45%) | $34.50 (20%) | **~$19.20** | **+26% (5yr / 4.7%/yr); R/R 2.5:1** |
 | TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |
-| DELL | **$405.37** (8/1/26) | $195 (25%) | $368 (55%) | $576 (20%) | **~$366** | **–10% (5yr); R/R ≈0.8:1** — stock above PW EV |
+| DELL | **$316.96** (11/27/26) | $130 (30%) | $479 (45%) | $717 (25%) | **~$433** | **+37% (5yr); 7.3%/yr vs 13% hurdle; R/R 2.1:1** |
 | UBER | **$75.76** (9/4/26) | $55 (30%) | $190 (50%) | $330 (20%) | **~$178** | **+134% (5yr / 18.6%/yr); R/R 12.2:1** |
 | RH | **$111.10** (11/27/26) | $18 (30%) | $207 (50%) | $433 (20%) | **~$196** | **+76% (5yr); 12.0%/yr vs 13% hurdle; R/R 3.5:1** |
 | LULU | **$100.25** (9/4/26) | $60 (35%) | $135 (45%) | $230 (20%) | **~$128** | **+27% (5yr / ≈+5.0%/yr), no dividend; R/R 3.2:1** |

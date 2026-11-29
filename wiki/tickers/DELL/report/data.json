@@ -1,0 +1,1378 @@
+{
+ "meta": {
+  "ticker": "DELL",
+  "company": "Dell Technologies Inc.",
+  "title": "Dell, Paid for the Shortage",
+  "dek": "Dell's revenue has doubled on AI servers, but by my estimate most of the profit sits in traditional servers and storage whose revenue rose with memory prices. At $316.96 the market already discounts a decline, and the probability-weighted case still falls short of a 13% hurdle.",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 316.96,
+  "price_note": "NYSE last trade 1:00 PM EST, Nov 27, 2026 (shortened session); cross-checked on StockAnalysis, which shows the same $316.96 (after-hours $314.35)",
+  "price_url": "https://finance.yahoo.com/quote/DELL/",
+  "range52": [
+   110.22,
+   595.51
+  ],
+  "type": "Enterprise hardware: AI and traditional servers, storage, networking, PCs",
+  "stage": "Peak-cycle growth (AI build-out, memory shortage)",
+  "cyclical": "Yes",
+  "competence": "Edge",
+  "compounder": false,
+  "terminal_label": "FY2032",
+  "accent": {
+   "light": "#0b5fd9",
+   "dark": "#7fb0ff"
+  },
+  "html_name": "DELL-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../DELL.md"
+ },
+ "verdict": {
+  "sentence": "Dell's AI backlog of $132.3 billion is real and its stock has fallen 47% from the high, but by my estimate about 70% of this year's profit comes from traditional servers and storage whose revenue rose with memory prices, so at $316.96 the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "ISG operating margin falls below 14% in the fourth quarter of fiscal 2027 (reported late February 2027) while AI server revenue is at or above $23.5 billion, which would mean the traditional-server margin was a shortage windfall and not a structural gain.",
+  "multiple_label": "FY27E P/E",
+  "multiple": "≈10.7× guide",
+  "bait": "A only (Moderate)",
+  "moat": "Narrow, stable",
+  "next": "Late Feb 2027 (Q4 FY27)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth to FY2032"
+ },
+ "call": "The market has priced a peak: at $316.96 Dell trades at 10.7 times its $29.68 fiscal 2027 EPS guide, with the stock 47% below its September high. What it has right is that AI demand is not the problem for the next year: the backlog is $132.3 billion against $78 billion of fiscal 2027 AI server revenue, and Dell says no customer has rescheduled. What I think it has not resolved is where the profit comes from. Clarke says AI servers earn mid-single-digit margins, so they are about 16% of operating profit by my estimate and traditional servers and storage about 70%, at a margin near 25.6% on revenue that rose 150% to 235% with unit shipments down. The number that decides it is the infrastructure operating margin: 17.0% in Q3, guided lower in Q4, and my Base takes the traditional margin to 20%. That gives a Base return of [[Base.return]] a year and a probability-weighted [[pw_ev]], or [[pw_return]] a year against the 13% hurdle. The Bear case, [[Bear.value]] at 8 times trough earnings, has 30% odds, and the risk-reward is [[rr]]. Verb: Watch for a non-holder with entry at or below [[entry]], Hold for a holder. On capital allocation, Dell bought $4.4 billion of stock in the quarter at an average of $488 and the board added $25 billion; the Outsider grade stays Steward (not Outsider).",
+ "tests": [
+  {
+   "claim": "That the AI backlog converts on schedule and is not repriced.",
+   "test": "AI-optimized server revenue of at least $23.5B in Q4 FY27 and an AI backlog of at least $132B at the same date, at the late-February 2027 print; the Q1 FY28 print (late May 2027) should then show AI revenue above $25B.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.15
+   },
+   "if_fail": "move 15 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]]."
+  },
+  {
+   "claim": "That the traditional-server margin is structural, not a shortage windfall.",
+   "test": "ISG operating margin of at least 14% in Q4 FY27 and at least 13% in Q1 FY28 (late May 2027), while Dell still reports memory prices rising; below that, the 25.6% margin I back out for traditional servers and storage was price.",
+   "shift": {
+    "case": "Base",
+    "eps": 30
+   },
+   "if_fail": "Base FY2032 EPS cut to about $30 (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]."
+  },
+  {
+   "claim": "That the customers can pay for what they ordered.",
+   "test": "Through the Q2 FY28 print (late August 2027): growth in Dell Financial Services receivables below $1B a quarter, no disclosed AI order cancellation above $5B, and no top-five neocloud default.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, entry [[test3.entry]]."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Two beats, a $588 high and a $297 close: profit up threefold, stock down by half",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Q2 FY27 revenue at or above $42B with no deceleration signal",
+     "result": "pass",
+     "evidence": "Q2 revenue $47.0B against a $44–45B guide; Q3 $54.9B, up 103%"
+    },
+    {
+     "test": "FY27 AI server guide not cut below $55B",
+     "result": "pass",
+     "evidence": "Raised from $60B to $74B at Q2 and to $78B at Q3; backlog $132.3B"
+    },
+    {
+     "test": "ISG operating margin not below 8% on any print",
+     "result": "pass",
+     "evidence": "15.0% in Q2 and 17.0% in Q3; Q4 guided lower but above the top of the prior range"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Billion",
+    "FY2026 `[Derived]`",
+    "Q4 FY26",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27",
+    "9M FY27",
+    "FY27 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Revenue**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "AI-optimized servers",
+      "≈24.7",
+      "9.0",
+      "16.1",
+      "16.4",
+      "22.0",
+      "54.6",
+      "78.0"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Traditional servers and networking",
+      "≈36.1 with storage",
+      "5.9",
+      "8.5",
+      "10.5",
+      "15.0",
+      "34.1",
+      "≈48"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Storage",
+      "incl. above",
+      "≈4.7",
+      "4.3",
+      "4.9",
+      "4.9",
+      "14.1",
+      "≈20"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ISG total",
+      "≈60.8",
+      "19.6",
+      "29.0",
+      "31.8",
+      "42.0",
+      "102.8",
+      "≈146"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "CSG (PCs)",
+      "≈51.0",
+      "13.5",
+      "14.6",
+      "15.0",
+      "12.9",
+      "42.5",
+      "≈55.5"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Total revenue (incl. other)",
+      "113.5",
+      "33.4",
+      "43.8",
+      "47.0",
+      "54.9",
+      "145.8",
+      "202.0"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "**Operating income and margin**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "ISG operating income",
+      "≈7.1",
+      "2.9",
+      "3.1",
+      "4.8",
+      "7.1",
+      "15.0",
+      "≈21.4 `[Estimate]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ISG margin",
+      "≈11.7%",
+      "14.8%",
+      "10.5%",
+      "15.0%",
+      "17.0%",
+      "14.6%",
+      "≈14.6%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "CSG operating income",
+      "≈2.8",
+      "0.6",
+      "1.2",
+      "1.1",
+      "0.7",
+      "3.0",
+      "≈3.7 `[Estimate]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "CSG margin",
+      "≈5.5%",
+      "4.7%",
+      "8.0%",
+      "7.6%",
+      "5.5%",
+      "7.1%",
+      "≈6.7%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Per share**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Non-GAAP EPS",
+      "$10.30",
+      "$3.89",
+      "$4.86",
+      "$7.04",
+      "$9.45",
+      "$21.32",
+      "$29.68"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP EPS",
+      "$8.68",
+      "n/d",
+      "$4.80",
+      "$6.34",
+      "$8.82",
+      "$20.38",
+      "$28.24"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm), [Q2 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000039/exhibit991earnings8kq2fy27.htm), the Q1 FY27 release and call as recorded in the prior page, and trade-press Q4 FY26 figures (Constellation Research, StorageNewsletter). FY2026 segment figures are 9M FY26 comparatives in the Q3 release plus Q4 FY26, so ISG, CSG and other (≈$1.7B) sum to $113.5B `[Derived]`. Q1 FY27 CSG and storage are the nine-month total less Q2 and Q3 `[Derived]`; Q1 GAAP EPS is the six-month figure less Q2 `[Derived]`. FY27 guide lines for ISG, CSG, traditional and storage are my extension of the Q4 guide (ISG about +120%, storage low teens, traditional +137%) `[Estimate]`."
+  },
+  "drivers": {
+   "columns": [
+    "AI server backlog, $B",
+    "Q1 FY27",
+    "Q2 FY27",
+    "Q3 FY27",
+    "Q4 FY27 guide"
+   ],
+   "rows": [
+    [
+     "Opening backlog",
+     "43.0",
+     "51.3",
+     "95.0",
+     "132.3"
+    ],
+    [
+     "+ New orders",
+     "≈24.4 `[Derived]`",
+     "60.9",
+     "60.2",
+     "n/g"
+    ],
+    [
+     "− Revenue shipped",
+     "16.1",
+     "16.4",
+     "22.0",
+     "≈23.5"
+    ],
+    [
+     "= Closing backlog",
+     "51.3",
+     "95.0",
+     "132.3",
+     "n/g"
+    ],
+    [
+     "Backlog ÷ next-four-quarter pace",
+     "≈0.8×",
+     "≈1.4×",
+     "≈1.7×",
+     ""
+    ],
+    [
+     "Dell AI Factory customers",
+     "≈5,000",
+     "n/d",
+     ">7,500",
+     ""
+    ]
+   ],
+   "note": "Sources: [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/) (orders $60.2B, backlog $132.3B, $180B of orders over four quarters, nearly $66B shipped), [Q2 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000039/exhibit991earnings8kq2fy27.htm), Q1 FY27 backlog $51.3B from the prior page. Q1 orders are backlog change plus revenue `[Derived]`; rows may not foot by about $1B because Dell rounds backlog. Backlog is Dell's own measure, vetted by its credit team and not audited. Unit of value: a deployed rack or cluster, sold at full system price with GPU content passed through."
+  },
+  "unit_economics": {
+   "columns": [
+    "Scenario on FY27 base",
+    "AI revenue ($B)",
+    "AI margin",
+    "Traditional + storage revenue ($B)",
+    "Traditional margin",
+    "Operating income ($B)",
+    "EPS",
+    "vs guide"
+   ],
+   "rows": [
+    [
+     "**As guided**",
+     "78.0",
+     "5.0%",
+     "68.0",
+     "25.6%",
+     "25.0",
+     "$29.67",
+     "—"
+    ],
+    [
+     "Traditional margin falls to 20% (half the windfall fades)",
+     "78.0",
+     "5.0%",
+     "68.0",
+     "20.0%",
+     "21.2",
+     "$24.89",
+     "−16%"
+    ],
+    [
+     "AI revenue 30% lower",
+     "54.6",
+     "5.0%",
+     "68.0",
+     "25.6%",
+     "23.9",
+     "$28.20",
+     "−5%"
+    ],
+    [
+     "Both of the above",
+     "54.6",
+     "5.0%",
+     "68.0",
+     "20.0%",
+     "20.1",
+     "$23.42",
+     "−21%"
+    ],
+    [
+     "Traditional margin back to 14% (about where ISG earned before AI)",
+     "78.0",
+     "5.0%",
+     "68.0",
+     "14.0%",
+     "17.1",
+     "$19.76",
+     "−33%"
+    ],
+    [
+     "Bust: AI revenue −50% at 4%, traditional at 14%",
+     "39.0",
+     "4.0%",
+     "68.0",
+     "14.0%",
+     "14.8",
+     "$16.83",
+     "−43%"
+    ]
+   ],
+   "note": "Illustration `[Estimate]`. CSG held at $55.5B and 6.7%; interest and other −$1.4B; tax 19%; 645M shares. AI margin of 5% follows Clarke's \"mid-single digits\" on the Q3 call; the traditional margin is the residual that makes ISG earn about $21.4B and the total reproduce the $29.68 guide, so it moves to about 23% if AI earns 8%. Dell does not report these margins. Source: author's arithmetic from the [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm) and [call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/)."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "What is in it",
+    "FY27E revenue ($B)",
+    "~FY27E operating profit ($B) and share",
+    "Margin",
+    "The threat",
+    "Exposure"
+   ],
+   "rows": [
+    [
+     "**1. PCs (CSG)**",
+     "Commercial and consumer PCs, monitors",
+     "≈55.5",
+     "3.7, 15%",
+     "6.7%",
+     "Memory costs, deferred refresh, soft units next year",
+     "Low to medium: profit is small and steady"
+    ],
+    [
+     "**2. AI servers**",
+     "GPU racks, Vera Rubin and Blackwell",
+     "78.0",
+     "3.9, 16% `[Estimate]`",
+     "≈5%",
+     "Backlog digestion, neocloud credit, repricing",
+     "High on revenue, low on profit"
+    ],
+    [
+     "**3. Traditional servers, networking, storage**",
+     "CPU servers, agentic and inference compute, Dell IP storage",
+     "68.0",
+     "17.4, 70% `[Derived]`",
+     "≈25.6%",
+     "Memory prices stop rising, units fall, margin normalizes",
+     "High: this is where the stock is decided"
+    ]
+   ],
+   "note": "Ordered by size of exposure to the debate. Profit shares are my estimates from the segment arithmetic above; Dell reports only ISG and CSG operating income. Source: [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm) and [call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/)."
+  },
+  "deals": {
+   "columns": [
+    "Deal",
+    "~When and what",
+    "Verdict",
+    "Why"
+   ],
+   "rows": [
+    [
+     "**Take-private**",
+     "2013, with Silver Lake and Michael Dell, about $25B",
+     "Good",
+     "Restructured away from public scrutiny; relisted in 2018 at a large gain [link pending]"
+    ],
+    [
+     "**EMC (and VMware)**",
+     "2016, about $67B, debt-funded",
+     "Mixed",
+     "Brought VMware and storage; debt took years to pay down [link pending]"
+    ],
+    [
+     "**VMware spin-off**",
+     "Nov 2021, with a special dividend that paid down debt",
+     "Good",
+     "Realized the asset and cut leverage [link pending]"
+    ],
+    [
+     "**Boomi and RSA sales**",
+     "2020 to 2021, about $4B and $2B",
+     "Good",
+     "Sold non-core units at full prices [link pending]"
+    ],
+    [
+     "**Secureworks sale**",
+     "2025, to Sophos",
+     "Unclear",
+     "Small [link pending]"
+    ],
+    [
+     "**Buyback in Q3 FY27**",
+     "$4.4B at an average of $488 a share",
+     "Poor on timing",
+     "Stock is $317 now; formula-driven"
+    ]
+   ],
+   "note": "Deal terms are from the public record and the prior page's research; none was re-verified in this refresh, hence the pending links. The Q3 buyback is from the [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/)."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "Operating cash flow",
+    "SBC",
+    "Capex (PP&E)",
+    "Buybacks",
+    "Dividends",
+    "Acquisitions",
+    "Diluted shares (B)",
+    "GAAP net income"
+   ],
+   "rows": [
+    [
+     "FY2022",
+     "101.2",
+     "10.31",
+     "1.62",
+     "2.80",
+     "1.50",
+     "0.00",
+     "0.02",
+     "0.791",
+     "5.71 (incl. VMware)"
+    ],
+    [
+     "FY2023",
+     "102.3",
+     "3.57",
+     "0.93",
+     "3.00",
+     "2.88",
+     "0.96",
+     "0.07",
+     "0.753",
+     "2.42"
+    ],
+    [
+     "FY2024",
+     "88.4",
+     "8.68",
+     "0.88",
+     "2.76",
+     "2.08",
+     "1.07",
+     "0.13",
+     "0.736",
+     "3.37"
+    ],
+    [
+     "FY2025",
+     "95.6",
+     "4.52",
+     "0.79",
+     "2.65",
+     "2.59",
+     "1.28",
+     "0.00",
+     "0.720",
+     "4.58"
+    ],
+    [
+     "FY2026",
+     "113.5",
+     "11.19",
+     "0.72",
+     "2.63",
+     "6.01",
+     "1.46",
+     "0.08",
+     "0.684",
+     "5.94"
+    ],
+    [
+     "9M FY2027",
+     "145.8",
+     "10.77",
+     "≈0.56",
+     "3.19 (incl. software)",
+     "9.80",
+     "1.27",
+     "n/d",
+     "0.650",
+     "13.24"
+    ],
+    {
+     "cells": [
+      "**Cumulative FY2022–FY2026**",
+      "—",
+      "38.25",
+      "4.94",
+      "13.84",
+      "15.06",
+      "4.77",
+      "0.30",
+      "−13.5% shares",
+      "22.01"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json) (frames labelled by calendar year of fiscal-year end, so FY2026 is the year ended Jan 30, 2026) and the [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm). FY2022 net income includes VMware discontinued operations. 9M SBC is $0.86 a share times 650M shares `[Derived]`. Free cash flow by my measure is operating cash flow less PP&E capex and excludes capitalized software."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "What it pays for",
+    "Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Control**",
+     "Michael Dell's beneficial ownership of Class A and Class C exceeds 50% of voting power",
+     "Alignment through ownership, not pay",
+     "Dell is a controlled company under NYSE rules; Silver Lake holds nomination rights"
+    ],
+    [
+     "**Annual and long-term incentive metrics**",
+     "Not read: the compensation section of the proxy was not retrievable",
+     "n/d",
+     "Gap logged in the source log"
+    ],
+    [
+     "**Return on invested capital**",
+     "Not confirmed as a metric",
+     "n/d",
+     "My derived ROIC is about 34% for FY2026; see the Appendix"
+    ],
+    [
+     "**Capital return commitment**",
+     "At least 80% of adjusted free cash flow; dividend growth of at least 10% a year through FY2028",
+     "Shareholder return by formula",
+     "Record $11.2B returned in nine months of FY27"
+    ]
+   ],
+   "note": "Source: [DEF 14A, filed May 15, 2026](https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm) (cover, governance and proposal sections only) and the [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/). I could not read the compensation discussion, so the metrics and weights are not stated here rather than guessed."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "What happened"
+   ],
+   "rows": [
+    [
+     "AI servers as the organizing strategy of the company",
+     "FY25 shareholder letter, Michael Dell, May 2025 [link pending]",
+     "AI servers went from $1.5B (FY24) to ≈$24.7B (FY26) to a $78B FY27 guide"
+    ],
+    [
+     "FY27 revenue of about $140B and $50B of AI server revenue",
+     "Q4 FY26 call, Feb 26, 2026",
+     "Guide now $202B and $78B; EPS guide $29.68"
+    ],
+    [
+     "Return at least 80% of adjusted free cash flow; raise the dividend at least 10% a year to FY2028",
+     "FY25 letter and investor day",
+     "Done so far: $11.2B returned in nine months; $0.63 a quarter dividend"
+    ],
+    [
+     "Operating leverage from modernization",
+     "Investor day, about Oct 2025; Kennedy on the Q3 call: levers \"remain the same\"",
+     "Opex 7.0% of revenue against 11.8% a year ago"
+    ]
+   ],
+   "note": "Guidance grade: Consistent beater. The deciding number is Q3 non-GAAP EPS of $9.45 against the $6.50 guide given in September, and a fiscal 2027 EPS guide that has gone from $12.50 to $17.90 to $25.50 to $29.68 in three prints. Sources: [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/), [Q2 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000039/exhibit991earnings8kq2fy27.htm), prior page for the earlier guides."
+  },
+  "five_year": {
+   "columns": [
+    "",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "9M FY2027"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Earnings ($B)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue",
+      "101.2",
+      "102.3",
+      "88.4",
+      "95.6",
+      "113.5",
+      "145.8"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP operating income",
+      "4.66",
+      "5.77",
+      "5.41",
+      "6.24",
+      "8.15",
+      "16.48"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP operating margin",
+      "4.6%",
+      "5.6%",
+      "6.1%",
+      "6.5%",
+      "7.2%",
+      "11.3%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP diluted EPS",
+      "n/m (VMware)",
+      "$3.24",
+      "$4.60",
+      "$6.38",
+      "$8.68",
+      "$20.38"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Non-GAAP diluted EPS",
+      "n/d",
+      "$7.61",
+      "$6.41",
+      "$7.84",
+      "$10.30",
+      "$21.32"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Free cash flow (OCF less PP&E capex) `[Derived]`",
+      "7.51",
+      "0.56",
+      "5.92",
+      "1.87",
+      "8.55",
+      "7.58 (company definition)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Capital and returns ($B)**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Invested capital `[Derived]`",
+      "16.8",
+      "18.8",
+      "17.2",
+      "20.2",
+      "18.2",
+      "24.4"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ROIC on average capital `[Derived]`",
+      "22% (ending)",
+      "26%",
+      "24%",
+      "27%",
+      "34%",
+      "≈83% annualized"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "3-year ROIIC",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m: capital fell as NOPAT rose",
+      "n/m"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Reinvestment rate",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m: capex below D&A",
+      "n/m"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Capex, % of revenue",
+      "2.8%",
+      "2.9%",
+      "3.1%",
+      "2.8%",
+      "2.3%",
+      "2.2%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Quality and dilution**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "SBC ($B) / % of revenue",
+      "1.62 / 1.6%",
+      "0.93 / 0.9%",
+      "0.88 / 1.0%",
+      "0.79 / 0.8%",
+      "0.72 / 0.6%",
+      "≈0.56 / 0.4%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Owner earnings: FCF less SBC `[Derived]`",
+      "5.89",
+      "−0.37",
+      "5.04",
+      "1.09",
+      "7.83",
+      "≈7.0"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "FCF ÷ GAAP net income",
+      "n/m",
+      "23%",
+      "176%",
+      "41%",
+      "144%",
+      "57%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Buybacks vs. SBC ($B)",
+      "1.50 vs 1.62",
+      "2.88 vs 0.93",
+      "2.08 vs 0.88",
+      "2.59 vs 0.79",
+      "6.01 vs 0.72",
+      "9.80 vs 0.56"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Diluted shares (B) / change",
+      "0.791",
+      "0.753 / −4.8%",
+      "0.736 / −2.3%",
+      "0.720 / −2.2%",
+      "0.684 / −5.0%",
+      "0.650 / −5.0% vs FY26"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net debt ÷ EBITDA, total debt incl. DFS `[Derived]`",
+      "1.9×",
+      "2.3×",
+      "2.1×",
+      "2.2×",
+      "1.8×",
+      "≈1.0×; core leverage 0.7× (company)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Interest coverage; nearest maturity",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d (10-K debt note not read)"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Sources: [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json), the [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm), non-GAAP EPS from earlier Dell releases as recorded in the prior page. Invested capital is equity plus debt plus operating leases less cash, with total debt including debt that funds Dell Financial Services receivables `[Derived]`; NOPAT is GAAP operating income taxed at 20%. FY2022 net income includes VMware discontinued operations. EBITDA is operating income plus XBRL D&A; 9M ratios annualize the nine-month figures."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "Evidence",
+    "Management's intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Very high: AI infrastructure and server refresh; PCs soft",
+     "2–3 years",
+     "$180B of AI orders over four quarters; 1.3M servers 13th-generation or older",
+     "\"Demand continues to exceed supply\"",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "Positive in servers and storage (Dell says share gains this quarter)",
+     "Unclear",
+     "Dell IP storage demand up seven straight quarters",
+     "Expect share gains",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "Large: traditional server revenue +235% with units down",
+     "Ends when memory prices stop rising",
+     "Clarke: \"server units were down\"; 25.6% implied margin",
+     "Price through",
+     "Proven but at risk"
+    ],
+    [
+     "Attach and new products",
+     "Storage, networking racks, services; liquid-cooled networking racks",
+     "3+ years",
+     "Q3: first OEM to ship a liquid-cooled networking rack",
+     "More attach",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "Sovereign AI; \"two to three sovereign projects\" in nearly every top country",
+     "3+ years",
+     "Backlog spans nearly 100 sites, as many outside the U.S.",
+     "Expand",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "None",
+     "—",
+     "—",
+     "None signaled",
+     "—"
+    ],
+    [
+     "Margin",
+     "ISG margin 8.8% to 17.0% in five quarters",
+     "Normalizes in Q4 guide",
+     "Opex 7.0% of revenue",
+     "\"Structural\" (Kennedy)",
+     "Proven, partly at risk"
+    ],
+    [
+     "Share count",
+     "−5% in nine months",
+     "Continues",
+     "$25B added to authorization",
+     "80% of adjusted FCF",
+     "Proven"
+    ]
+   ],
+   "note": "Sources: [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/), [Goldman conference](https://stockanalysis.com/stocks/dell/transcripts/739640-goldman-sachs-communacopia-technology-conference-2026/). Stage: proven, scaling or option."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Scale economies** in procurement and supply (priority allocation of GPUs, memory, optics) plus **switching costs** from enterprise services, storage and financing",
+     "Clarke: Dell can \"deploy a rack within six hours of delivery\" and \"deliver time to first token four to six weeks faster than competitors\"; DFS financing bridges customer capital"
+    ],
+    [
+     "Trend",
+     "**Stable**, with the supply advantage temporarily larger in a shortage",
+     "Memory shortage rewards firms with allocation; the advantage is more cyclical than structural"
+    ],
+    [
+     "Value-chain capture",
+     "NVIDIA captures most of AI-server economics, memory makers capture the shortage, Dell takes ~5% on AI racks and an estimated 25% on traditional gear",
+     "Mid-single-digit AI margin (Clarke); residual calculation in the key debate"
+    ],
+    [
+     "Customer",
+     "Enterprises (traditional servers, storage, PCs), neoclouds and sovereigns (AI racks); 7,500+ AI Factory customers",
+     "Backlog vetted for access to capital, end-customer contract quality, land and power"
+    ]
+   ],
+   "note": "Power names from the [7 Powers](../../frameworks/powers.md) vocabulary. Sources: [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/), [Goldman conference](https://stockanalysis.com/stocks/dell/transcripts/739640-goldman-sachs-communacopia-technology-conference-2026/)."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "Read"
+   ],
+   "rows": [
+    [
+     "**HPE, Supermicro, Lenovo (servers)**",
+     "Dell held about 20% of AI server share in 2024 against HPE 15%, Lenovo 11%, Supermicro 9% (Bloomberg/ABI, per the prior page)",
+     "Dell's lead is largest in enterprise reach and financing"
+    ],
+    [
+     "**ODMs: Quanta, Foxconn, Wiwynn**",
+     "Sell direct to hyperscalers",
+     "The long-run threat at the top end; Dell mostly sells to neoclouds, sovereigns and enterprises"
+    ],
+    [
+     "**NVIDIA**",
+     "Supplier of the GPUs and the system design",
+     "Could expand direct sales; no evidence in the quarter"
+    ],
+    [
+     "**HP Inc. and Lenovo (PCs)**",
+     "HPQ total return +38% over the year",
+     "PC economics are shared; Dell reports a 5.5% CSG margin"
+    ]
+   ],
+   "note": "Share data is 2024 and from the prior page's research (Bloomberg/ABI Research); no new share data was fetched in this refresh. Stock return from Yahoo Finance via the price series in this report."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Priced in?",
+    "Trigger"
+   ],
+   "rows": [
+    [
+     "⚠️ **The traditional-server margin is price and reverses when memory prices stop rising**: units are down, revenue +235%, margin implied at 25.6% `[Derived]`; Barclays' Oct 14 thesis",
+     "High",
+     "Partly: the stock is at 10.7× guide and Q4 ISG margin is guided down",
+     "ISG margin below 14% in Q4 FY27 or 13% in Q1 FY28 (test 2)"
+    ],
+    [
+     "⚠️ **AI backlog digestion or neocloud financing stress**: $132.3B backlog, customers depend on outside capital; Dell financing is short-term but growing",
+     "High",
+     "Partly",
+     "Cancellation above $5B or a top-five default (test 3)"
+    ],
+    [
+     "⚠️ **Inventory and repricing risk sits with Dell**: inventories $29.4B vs $10.4B; the BofA question on who bears the risk went unanswered",
+     "Medium",
+     "No",
+     "Inventory days, or a write-down note in the 10-Q"
+    ],
+    [
+     "⚠️ **Single-supplier dependence on NVIDIA and memory vendors** and a supply-constrained quarter: Dell cannot ship what it cannot source",
+     "Medium",
+     "Partly",
+     "Allocation or pricing change from a supplier"
+    ],
+    [
+     "⚠️ **Controlled company, redomestication to Texas**: Michael Dell has more than 50% of the vote; the proxy proposed moving incorporation to Texas",
+     "Low to medium",
+     "No",
+     "Annual meeting outcomes, any related-party action"
+    ],
+    [
+     "⚠️ **Buybacks near the high**: $4.4B at $488 in Q3, $25B added; cash that does not compound if the cycle turns",
+     "Medium",
+     "No",
+     "Q4 repurchases at a price above $450 would worsen the Outsider grade"
+    ]
+   ],
+   "note": "Item 1A filtered to risks that are worse here than for peers, unpriced, or tied to a trigger (R11). The FY2026 10-K Item 1A was not read in this refresh; new risk language is therefore not flagged. Sources: [Q3 call](https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/), [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm), [proxy](https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm)."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Nov 24",
+     "[Q3 FY27 results](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm)",
+     "Raised the year to $202B and $29.68; stock flat the next day"
+    ],
+    [
+     "📅 Dec 2026",
+     "Q3 FY27 Form 10-Q (est.)",
+     "Debt maturities, inventory detail, risk factors"
+    ],
+    [
+     "📅 Feb 1, 2027",
+     "General counsel changes: Christopher Garcia succeeds Richard Rothberg",
+     "Governance item"
+    ],
+    [
+     "📅 **Late Feb 2027 (est.)**",
+     "Q4 FY27 results and the first FY28 outlook",
+     "Tests 1 and 2: AI revenue ≥$23.5B, backlog ≥$132B, ISG margin ≥14%"
+    ],
+    [
+     "📅 Mar 2027",
+     "NVIDIA GTC",
+     "Vera Rubin timing and pricing"
+    ],
+    [
+     "📅 May 2027",
+     "Dell Technologies World; Q1 FY28 results (est. late May)",
+     "Test 2 second read"
+    ]
+   ],
+   "note": "Dates marked est. are inferred from last year's calendar; Dell had not published them. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "29 polled, consensus Buy (14 Strong Buy, 6 Buy, 9 Hold), mean target $493.96, 56% above the price `[Analyst consensus]`; UBS cut to $365 on Hold (Nov 27), TD Cowen to $325 on Hold, RBC to $550 on Buy, Susquehanna reiterated $700"
+    ],
+    [
+     "Consensus estimates",
+     "FY27 revenue $202.9B and non-GAAP EPS $29.87 `[Analyst consensus]`, in line with the guide"
+    ],
+    [
+     "Short interest",
+     "10.23M shares, 3.5% of float, down from 12.38M a month earlier"
+    ],
+    [
+     "Insiders",
+     "Insider ownership 47.08% (StockAnalysis); no 90-day Form 4 read (gap in the source log)"
+    ],
+    [
+     "Valuation",
+     "10.7× the FY27 EPS guide at $316.96; market cap $201.5B, enterprise value $225.7B including DFS debt; dividend $2.52, 0.8% yield"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Sources: [StockAnalysis forecast](https://stockanalysis.com/stocks/dell/forecast/), [statistics](https://stockanalysis.com/stocks/dell/statistics/)."
+  }
+ },
+ "charts": {
+  "year": {
+   "type": "line",
+   "file": "series/since_q1.json",
+   "baseline": 100,
+   "yTicks": [
+    50,
+    100,
+    150,
+    200,
+    300,
+    400,
+    500
+   ],
+   "tableEvery": 8,
+   "aria": "Total return index from November 28, 2025 = 100 for Dell, HP Inc. and the S&P 500",
+   "note": "Total return including dividends, weekly, November 28, 2025 = 100. Dell peaked at about 445 on September 17 and ended at 240; the Q3 FY27 print was November 24. Source: Yahoo Finance adjusted closes via prices.py. Built with Claude."
+  },
+  "rev_mix": {
+   "type": "bar100",
+   "keys": [
+    "AI-optimized servers",
+    "Traditional servers and networking",
+    "Storage",
+    "CSG (PCs)"
+   ],
+   "unit": "$B",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "B",
+   "rows": [
+    {
+     "label": "Q4 FY26",
+     "values": [
+      9.0,
+      5.9,
+      4.7,
+      13.5
+     ]
+    },
+    {
+     "label": "Q1 FY27",
+     "values": [
+      16.1,
+      8.5,
+      4.3,
+      14.6
+     ]
+    },
+    {
+     "label": "Q2 FY27",
+     "values": [
+      16.4,
+      10.5,
+      4.9,
+      15.0
+     ]
+    },
+    {
+     "label": "Q3 FY27",
+     "values": [
+      22.0,
+      15.0,
+      4.9,
+      12.9
+     ]
+    }
+   ],
+   "aria": "Share of revenue by line, Q4 FY26 to Q3 FY27",
+   "note": "Share of revenue, not profit: Dell reports profit only for ISG and CSG. Q4 FY26 from trade-press accounts of the Q4 release; Q1 traditional servers from Clarke's remark on the Q3 call and storage and CSG derived from the nine-month total. Excludes other revenue. Source: [Q3 release](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm). Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; margins move linearly from the FY2027 estimate to the FY2032 input. FY2026A segment profits are my estimates from the nine-month and fourth-quarter figures. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2032 value plus the 0.8% dividend yield. Probabilities apply to Bull, Base and Bear; the Bear carries 30% because every earlier server cycle ended in one. Built with Claude."
+ },
+ "return_math": {
+  "compounding": "Base owner EPS grows [[Base.cagr]] a year, from about $29 to [[Base.owner_eps]], helped by about 4.2% a year of net share shrinkage, and the multiple moves from about 10.7× to 13×, so the Base return is [[Base.return]]. The multiple supplies a bit over a third of it.",
+  "epv": "About $200 a share: a through-cycle operating margin of 8.5% (the fiscal 2024 to 2026 level) on $202B of revenue is $17.2B; less $1.4B of interest and other and 19% tax is about $12.8B, which at a 10% rate is $128B, or about $200 a share on 635M shares. That floor keeps the revenue and gives up the margin. The Bear ([[Bear.value]]) sits below it because revenue falls too.",
+  "base_rate": "Revenue of about $202B puts Dell in the >$50B bucket, where 27.2% of companies grew real sales at least 5% a year over five years and 10.3% at least 10% ([`compounding.md`](../../frameworks/compounding.md)). The Base's 3.9% nominal revenue growth (about 1.5% real) sits below the first rung. The Bull's 8.2% nominal (about 5.5% real) sits just above the 5% rung, which about one company in four at this size reaches, and needs the build-out to run on.",
+  "year_ten": "In the Base the business is not growing at year ten: AI revenue has plateaued near $100B and traditional servers grow 5%, so the 13× multiple is a cyclical multiple on mid-cycle margins, not a growth multiple. In the Bull it is still growing at 8% to 12% and the 14× multiple does more of the work.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 FY27 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+  },
+  {
+   "label": "Q2 FY27 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000039/exhibit991earnings8kq2fy27.htm"
+  },
+  {
+   "label": "Q3 FY27 earnings call transcript (Nov 24, 2026)",
+   "url": "https://stockanalysis.com/stocks/dell/transcripts/742337-q3-2027/"
+  },
+  {
+   "label": "Michael Dell at Goldman Sachs Communacopia (Sep 9, 2026)",
+   "url": "https://stockanalysis.com/stocks/dell/transcripts/739640-goldman-sachs-communacopia-technology-conference-2026/"
+  },
+  {
+   "label": "DEF 14A (May 15, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm"
+  },
+  {
+   "label": "Form 8-K Item 5.02, Oct 21, 2026 (general counsel)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/d163575d8k.htm"
+  },
+  {
+   "label": "Form 8-K, Sept 5, 2025 (CFO transition)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000104/dell-20250905.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, Dell Technologies",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json"
+  },
+  {
+   "label": "StockAnalysis: Dell forecast and analyst actions",
+   "url": "https://stockanalysis.com/stocks/dell/forecast/"
+  },
+  {
+   "label": "StockAnalysis: Dell statistics",
+   "url": "https://stockanalysis.com/stocks/dell/statistics/"
+  },
+  {
+   "label": "Yahoo Finance: DELL quote",
+   "url": "https://finance.yahoo.com/quote/DELL/"
+  },
+  {
+   "label": "Dell FY2026 annual report to stockholders (ARS)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000119312526226755/d341553dars.pdf"
+  },
+  {
+   "label": "Dell Q3 FY27 press release (investor relations)",
+   "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"
+  },
+  {
+   "label": "Barclays downgrade coverage, Oct 14, 2026 (Coinpaper)",
+   "url": "https://coinpaper.com/37372/dell-stock-plunges-11-as-barclays-warns-its-75-billion-ai-server-boom-may-be-weaker-than-it-appears"
+  },
+  {
+   "label": "Dell surges 23% ahead of earnings, Nov 23, 2026 (Benzinga)",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63545302/dell-stock-rallies-20-ahead-of-earnings-whats-happening"
+  },
+  {
+   "label": "Dell Q4 FY26 results coverage (Constellation Research)",
+   "url": "https://www.constellationr.com/insights/news/dell-delivers-blowout-q4-outlook-ai-infrastructure-boom"
+  },
+  {
+   "label": "Dell CFO transition (Business Wire, Sept 8, 2025)",
+   "url": "https://www.businesswire.com/news/home/20250908467929/en/Dell-Technologies-Announces-CFO-Transition"
+  }
+ ],
+ "vars": {}
+}

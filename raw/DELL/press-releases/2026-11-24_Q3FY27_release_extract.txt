@@ -1,0 +1,18 @@
+EXTRACT (WebFetch summary of SEC EX-99.1; www.sec.gov 403s to scripts). Source:
+https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm
+Quarter ended Oct 30, 2026. $M except per share.
+Net revenue 54,937 (+103%); 9M 145,750 (+82%). Gross margin 11,559 (21.0%); non-GAAP GM 11,659 (21.2%).
+Opex 4,117 (7.5%); non-GAAP opex 3,833 (7.0%, +20%). Operating income 7,442 (13.5%); non-GAAP OI 7,826 (14.2%, +213%); 9M non-GAAP OI 17,990 (12.3%).
+Net income 5,673; non-GAAP NI 6,074 (+245%); 9M non-GAAP NI 13,855. Diluted EPS GAAP $8.82; non-GAAP $9.45 (+265%); 9M GAAP $20.38, non-GAAP $21.32.
+Diluted shares 643M (-5%); 9M 650M. Tax rate 20.0% (9M 18.1%).
+Bridge Q3: GAAP 8.82 + amortization 0.16 + SBC 0.29 + other corporate 0.14 - equity investment FV 0.09 + tax 0.13 = 9.45.
+ISG revenue 41,974 (+198%): AI-optimized servers 22,031 (+291%); traditional servers and networking 15,013 (+235%); storage 4,930 (+24%). ISG OI 7,118 (+308%), margin 17.0% (12.4% prior year). 9M ISG rev 102,765 (+149%), OI 14,954 (14.6%).
+9M AI servers 54,564 (+247%); trad 34,087 (+150%); storage 14,114 (+19%).
+CSG revenue 12,886 (+3%): commercial 11,300 (+6%), consumer 1,586 (-15%). CSG OI 704 (5.5%, 6.0% prior). 9M CSG rev 42,529 (+13%), OI 3,016 (7.1%).
+Cash from ops 4,459 (9M 10,765, +65%). Capex+cap software (985); 9M (3,187). FCF 3,474; 9M 7,578. Adjusted FCF 4,288; 9M 15,602.
+Share repurchases Q3 4,379 (9M 9,803). Dividends Q3 398 (9M 1,267). Board approved +$25.0B repurchase authorization (Class C).
+Balance sheet Oct 30, 2026 (Jan 30, 2026): cash 13,553 (11,528); receivables 28,948 (17,585); inventories 29,444 (10,437); total assets 145,212 (101,286); accounts payable 57,799 (33,630); ST debt 6,492 (7,990); LT debt 31,205 (23,513); equity (456) ((2,470)); treasury stock (24,491).
+AI orders Q3 $60.2B; AI backlog $132.3B (record); >7,500 AI Factory customers.
+Guidance: Q4 revenue $56.3B (+69%), GAAP EPS $7.90, non-GAAP EPS $8.40 (+116%). FY27 revenue $202.0B (prior $192.0B), AI-optimized servers $78.0B (prior $74.0B), GAAP EPS $28.24 (24.37), non-GAAP EPS $29.68 (25.50). FY27 bridge: GAAP 28.24 + amort 0.61 + SBC 1.15 + other corp 0.99 - equity inv FV 1.18 - tax 0.13 = 29.68.
+Quotes: Clarke "We are now a different company."; Kennedy "We've generated record year-to-date cash flow from operations of $10.8 billion."
+Not disclosed: AI unit shipments, RPO, Q4/FY27 operating income, tax rate, share count (call: ~634M diluted Q4; I&O ~$450M).

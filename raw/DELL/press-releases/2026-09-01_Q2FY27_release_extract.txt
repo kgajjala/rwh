@@ -1,0 +1,10 @@
+EXTRACT (WebFetch summary of SEC EX-99.1). Source:
+https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000039/exhibit991earnings8kq2fy27.htm
+Quarter ended Jul 31, 2026. Revenue 46,971 (+58%); OI 5,385 (11.5%); non-GAAP OI 5,929 (12.6%); NI 4,133; EPS GAAP 6.34, non-GAAP 7.04 (+203%). GM 20.9% GAAP / 21.1% non-GAAP.
+CFO 2,225 (-13%); capex+software 1,239; FCF 986 (-47%); adjusted FCF 8,149. 6M revenue 90,813 (+71%); 6M EPS GAAP 11.58, non-GAAP 11.90; 6M buybacks 5,424.
+ISG revenue 31,782 (+89%): AI 16,401 (+100%); trad+networking 10,531 (+122%); storage 4,850 (+26%); ISG OI 4,781 (15.0% vs 8.8%).
+CSG revenue 15,034 (+20%): commercial 13,192 (+22%), consumer 1,842 (+7%); CSG OI 1,142 (7.6%).
+AI orders record $60.9B; AI revenue $16.4B; backlog $95B.
+Guidance: Q3 revenue $49.0B, non-GAAP EPS $6.50 (actual 9.45). FY27 revenue 167.0 -> 192.0; AI servers 60.0 -> 74.0; non-GAAP EPS 17.90 -> 25.50.
+Capital return Q2 record $4.3B; dividend $0.63/qtr payable Oct 30 to holders Oct 20.
+Stock: about $424 on Aug 31 and $491 on Sep 2 (+16%) per Yahoo dividend-adjusted series via prices.py.

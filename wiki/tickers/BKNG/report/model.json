@@ -1,0 +1,104 @@
+{
+ "spot": 150.39,
+ "dps": 1.68,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "risk_free": 0.045,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "BKNG": "Booking Holdings (one reportable segment)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.758,
+  "corp_pct": 0.0,
+  "other": -0.31,
+  "tax": 0.215,
+  "segments": {
+   "BKNG": {
+    "rev": 29.1,
+    "margin": 0.347
+   }
+  },
+  "sbc_pct": 0.02,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 17,
+   "basis": "eps",
+   "tax": 0.215,
+   "dilution": 0.005,
+   "buyback": 0.055,
+   "segments": {
+    "BKNG": {
+     "g": 0.09,
+     "m": 0.37
+    }
+   },
+   "tier": "Plausible",
+   "story": "Management's own ambition is met: constant-currency gross bookings and revenue grow about 9% a year (room nights mid-to-high single digits, ADR and flights on top), the $650M transformation savings and AI efficiencies take adjusted operating margin from 34.7% to 37%, and AI agents become a distribution channel Booking rents at tolerable cost. Revenue \u2248$44.8B, EPS compounds about 16% a year with net buybacks of 5%. FY2031 adjusted EPS \u00d7 17, below the five-year average of about 21\u00d7."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 15,
+   "basis": "eps",
+   "tax": 0.215,
+   "dilution": 0.005,
+   "buyback": 0.05,
+   "segments": {
+    "BKNG": {
+     "g": 0.065,
+     "m": 0.347
+    }
+   },
+   "tier": "Probable",
+   "story": "Revenue grows 6.5% a year (room nights about 4%, ADR and flights the rest, slower than the 8% ambition because the Middle East and the late-2026 slowdown linger into 2027), margin stays at 34.7% because savings are spent on flights, attractions, AI and paid marketing that replaces falling SEO traffic. Buybacks retire about 4.5% of the shares a year net. FY2031 adjusted EPS \u00d7 15, about where the stock trades on 2026 earnings, so there is no re-rating."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 10,
+   "basis": "eps",
+   "tax": 0.22,
+   "dilution": 0.005,
+   "buyback": 0.035,
+   "segments": {
+    "BKNG": {
+     "g": 0.02,
+     "m": 0.285
+    }
+   },
+   "tier": "Probable",
+   "story": "AI agents and Google become the front door and Booking pays for it: paid-channel and affiliate commissions rise as direct traffic and SEO erode, growth falls to 2% and the adjusted operating margin to 28.5%, the FTC and EU matters add cash costs, and the multiple falls to 10\u00d7, about a quarter below the five-year low of 13\u00d7. Buybacks slow to 3% net. FY2031 adjusted EPS \u00d7 10."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 15,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 15,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": []
+}

@@ -1,0 +1,1423 @@
+{
+ "meta": {
+  "ticker": "BKNG",
+  "company": "Booking Holdings Inc.",
+  "title": "Booking: Who Owns the Front Door?",
+  "dek": "The stock has fallen 22.8% in a year while room nights grew 6%, the share count fell 7.5% and the company spent $9.9 billion buying its own stock at an average of $177. At [[price]], is the market pricing an AI toll that has not arrived, or one that has just started to be collected?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 150.39,
+  "price_note": "Nov 27, 2026 close, half-day session (Yahoo, cross-checked StockAnalysis $150.39)",
+  "price_url": "https://finance.yahoo.com/quote/BKNG/",
+  "range52": [
+   143.55,
+   220.81
+  ],
+  "type": "Capital-light global online travel agency (two-sided marketplace with a merchant payments layer)",
+  "stage": "Mature compounder (late growth)",
+  "cyclical": "Partly (discretionary travel; room nights fell about 50% in 2020)",
+  "competence": "Edge (the AI-distribution outcome is partly outside what I can judge)",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#003b95",
+   "dark": "#7fb2ff"
+  },
+  "html_name": "BKNG-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../BKNG.md"
+ },
+ "verdict": {
+  "sentence": "Booking's operations are intact (room nights +6.7% and adjusted EPS +17% in the third quarter) but the fourth-quarter guide is soft, SEO is falling and the toll AI agents will charge is unknown, so the probability-weighted value of [[pw_ev]] returns [[pw_return]] a year against the 13% hurdle: non-holders wait for [[entry]], holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "the February 2027 outlook guides 2027 adjusted EPS growth below about 10%, or B2C direct mix slips from the mid-50s into the low-50s while marketing keeps outgrowing gross bookings. Either says AI and Google are collecting a toll, and the Bear stops being a tail.",
+  "multiple_label": "FY26E P/E",
+  "multiple": "14.4× [Analyst consensus EPS $10.42]",
+  "bait": "Double (B+A), Moderate",
+  "moat": "Wide, stable",
+  "next": "Q4 2026 results and the 2027 outlook, February 2027 (date not yet announced)",
+  "compounding": "[[compounding]] (Base EPS plus dividend; re-rating [[rerating]]/yr)"
+ },
+ "call": "The market spent 2026 selling Booking as if AI agents were about to own the front door. The stock is down 22.8% over twelve months against +7.7% for the S&P 500, and closed at a low of $144.91 on November 20. The operations do not show it yet: room nights grew 6.7% in the third quarter, merchant mix reached 75%, adjusted EPS grew 17%, and management says AI referrals are \"significantly below 1%\" of room nights. What the numbers do show is a quieter version of the same risk. Marketing grew 10.6% against gross bookings of 9.6%, SEO traffic is declining, direct mix has been flat in the mid-50s for a year, and the fourth-quarter guide is room nights +1% to 3% with flat EBITDA. At [[price]] the price needs FY2031 EPS of [[Priced-in.eps]] to earn 9% a year, [[Priced-in.cagr]] growth: more than my Bear and less than my Base. The probability-weighted value is [[pw_ev]], which returns [[pw_return]] a year against 13%, so the entry is [[entry]]. The Base alone compounds at [[compounding]] a year at a flat multiple, right at the hurdle, so the gap is the Bear. The Bear odds would have to fall to [[breakeven_bear]] from 30% to reach 13%, and the price implies [[implied_bear]]. The February 2027 outlook is the next hard evidence on which of those is closer.",
+ "tests": [
+  {
+   "claim": "That AI and Google are channels Booking rents, not a toll it pays.",
+   "test": "Booking's TTM B2C direct mix of room nights stays at **mid-50s or better** in the Q4 2026 release and the FY2026 10-K (February 2027), and FY2026 marketing expense does not exceed **4.6% of gross bookings** (9M 2026: 4.4%; Q3: 4.8%) ([Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]]); a holder would then judge whether to Trim at the next rally."
+  },
+  {
+   "claim": "That the late-2026 slowdown is a Middle East and airfare problem, not a demand problem.",
+   "test": "The 2027 outlook given with Q4 results (**February 2027**) guides adjusted EPS growth of at least **10%** and Q4 2026 room nights land at or above the **+1%** low end of the guide ([Q3 call](https://www.tradingkey.com/news/transcripts/262270389-)).",
+   "shift": {
+    "case": "Base",
+    "eps": 15.6
+   },
+   "if_fail": "the Base falls to about 5% revenue growth at a 33% margin (Base EPS $15.6, value $234; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]])."
+  },
+  {
+   "claim": "That the buyback is a policy funded by cash flow, not a leveraged bet on the price.",
+   "test": "Q4 2026 repurchases are at least **$2.0B** (Q3: $2.1B) **and** net debt stays under **1.0× EBITDA** (Q3: about 0.4×) in the FY2026 10-K ([Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm), [November notes 8-K](https://www.sec.gov/Archives/edgar/data/1075531/000110465926127223/tm2629703d1_8k.htm)).",
+   "shift": {
+    "case": "Base",
+    "value": 245
+   },
+   "if_fail": "the Base buyback slows to about 3.5% a year (Base $245; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]])."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q2 and Q3 2026, the FTC charge, $9.9B of buybacks and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Middle East disruption does not persist past Q3 2026 (the prior page's first thesis-break trigger)",
+     "result": "fail",
+     "evidence": "Q3 room nights **+6.7%** beat the 3-5% guide, but the Q4 guide of **+1-3%** assumes the direct and indirect effects persist through year end. The consequence the page pre-committed was a move toward Exit; I did not apply it because management says the direct effects have normalized and the drag is airfares and long-haul, and the verb falls to Watch on valuation anyway"
+    },
+    {
+     "test": "Room nights below 5% for two consecutive quarters outside the Hormuz window",
+     "result": "pending",
+     "evidence": "Q2 **+5%**, Q3 **+6.7%**; Q4 guide **+1-3%** would be the first sub-5% quarter. Replaced by the February 2027 tests"
+    },
+    {
+     "test": "Buyback cadence does not revert below $6B a year",
+     "result": "pass",
+     "evidence": "**$9.9B** in nine months (Q1 $3.6B, Q2 $3.7B, Q3 $2.1B); $12.4B of authorization left. Replaced by the Q4 and leverage test"
+    }
+   ]
+  }
+ ],
+ "vars": {},
+ "charts": {
+  "tr_year": {
+   "type": "line",
+   "file": "series/tr_year.json",
+   "baseline": 100,
+   "yTicks": [
+    70,
+    80,
+    90,
+    100,
+    110,
+    120
+   ],
+   "tableEvery": 7,
+   "aria": "Total return of Booking, Expedia and the S&P 500 from November 28, 2025 to November 27, 2026",
+   "note": "Weekly (Friday) total return, dividends reinvested, Nov 28, 2025 = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/BKNG/history/) via prices.py. Built with Claude."
+  },
+  "tr_5y": {
+   "type": "line",
+   "file": "series/tr_5y.json",
+   "baseline": 100,
+   "yTicks": [
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200
+   ],
+   "tableEvery": 12,
+   "aria": "Total return of Booking, Expedia and the S&P 500 over five years to November 27, 2026",
+   "note": "Month-end total return, dividends reinvested, Nov 30, 2021 = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/BKNG/history/) via prices.py. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "Merchant",
+    "Agency"
+   ],
+   "unit": "$M",
+   "valueLabel": "Gross bookings",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "9M 2025",
+     "values": [
+      99211,
+      43863
+     ]
+    },
+    {
+     "label": "9M 2026",
+     "values": [
+      116443,
+      42733
+     ]
+    }
+   ],
+   "aria": "Share of nine-month gross bookings made on a merchant basis and an agency basis, 2025 and 2026",
+   "note": "Gross bookings for the nine months to September 30. Merchant is where Booking collects the payment; agency is where the hotel pays a commission after the stay. Source: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm). Built with Claude."
+  }
+ },
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2025",
+    "9M 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Volume**",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Room nights (M)",
+      "n/d",
+      "n/d",
+      "1,235",
+      "951",
+      "1,007"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Room night growth",
+      "n/d",
+      "n/d",
+      "+8%",
+      "n/d",
+      "+6.0%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Gross bookings",
+      "≈151,000",
+      "≈166,000",
+      "≈186,100",
+      "143,074",
+      "159,177"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Merchant share of gross bookings",
+      "≈55%",
+      "≈59%",
+      "≈70%",
+      "≈69%",
+      "**73%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Revenue**",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Merchant",
+      "n/d",
+      "n/d",
+      "n/d",
+      "13,506",
+      "15,823"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Agency",
+      "n/d",
+      "n/d",
+      "n/d",
+      "6,177",
+      "5,894"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Advertising and other",
+      "n/d",
+      "n/d",
+      "n/d",
+      "885",
+      "960"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "FTC matter (reduction of revenue)",
+      "—",
+      "—",
+      "—",
+      "—",
+      "**(900)**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Total revenue**",
+      "21,365",
+      "23,739",
+      "26,917",
+      "20,568",
+      "21,777"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Revenue excluding the FTC charge",
+      "21,365",
+      "23,739",
+      "26,917",
+      "20,568",
+      "22,677"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Operating income (GAAP)",
+      "5,835",
+      "7,555",
+      "8,825",
+      "6,795",
+      "7,189"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Operating income excluding FTC ($1.0B) and the 2025 KAYAK impairment ($457M)",
+      "5,835",
+      "7,555",
+      "9,282",
+      "7,252",
+      "8,189"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Margin on revenue ex-FTC",
+      "27.3%",
+      "31.8%",
+      "34.5%",
+      "35.3%",
+      "**36.1%**"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Booking reports one segment. Revenue types and the FTC line are from the [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm); FY series from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json); FY2023-25 room nights and gross bookings are rounded from earlier filings and calls (FY2025: [10-K](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm)); merchant shares of FY2023-25 are rounded `[Derived]`. The $1.0B FTC adjustment is the $900M revenue reduction plus the $100M G&A accrual."
+  },
+  "drivers": {
+   "columns": [
+    "Unit economics (per room night, Q3)",
+    "Q3 2025",
+    "Q3 2026",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Room nights (M)",
+     "323",
+     "345",
+     "+6.7%"
+    ],
+    [
+     "Gross bookings per room night (all verticals)",
+     "$153.8",
+     "$157.9",
+     "+2.7%"
+    ],
+    [
+     "Revenue per room night (ex-FTC)",
+     "$27.89",
+     "$28.39",
+     "+1.8%"
+    ],
+    [
+     "Marketing per room night",
+     "$7.24",
+     "**$7.50**",
+     "+3.6%"
+    ],
+    [
+     "Sales and other (payments, customer service) per room night",
+     "$3.16",
+     "$3.18",
+     "+0.6%"
+    ],
+    [
+     "Fixed costs per room night (personnel, G&A ex-FTC, IT, D&A)",
+     "$4.96",
+     "$4.83",
+     "−2.6%"
+    ],
+    [
+     "Operating income per room night (ex-FTC, ex-impairment)",
+     "$12.20",
+     "**$12.81**",
+     "+5.0%"
+    ],
+    [
+     "Unit of value",
+     "A room night; flights, attractions and cars are attached to it",
+     "",
+     ""
+    ],
+    [
+     "Growth split, Q3 2026",
+     "More units: room nights +6.7%",
+     "More per unit: ADR +3% cc, flights +19%, FX −1%",
+     ""
+    ]
+   ],
+   "note": "Per-unit figures `[Derived]` from the [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm): total gross bookings, ex-FTC revenue ($9,793M and $9,008M) and each expense line divided by room nights; Q3 2025 operating income adds back the $457M KAYAK impairment, Q3 2026 adds back the $1.0B FTC items. Revenue per room night includes flights and other verticals, so it overstates an accommodation-only figure."
+  },
+  "unit": {
+   "columns": [
+    "Per $100 of gross bookings",
+    "Reported 9M 2026",
+    "Direct share −5 pts",
+    "Direct share −10 pts",
+    "−10 pts, agent fee 12%"
+   ],
+   "rows": [
+    [
+     "Revenue (ex-FTC)",
+     "$14.25",
+     "$14.25",
+     "$14.25",
+     "$14.25"
+    ],
+    [
+     "Marketing",
+     "$4.41",
+     "$4.81",
+     "$5.21",
+     "$5.61"
+    ],
+    [
+     "Sales and other",
+     "$1.79",
+     "$1.79",
+     "$1.79",
+     "$1.79"
+    ],
+    [
+     "Personnel, G&A, IT, D&A, transformation",
+     "$2.90",
+     "$2.90",
+     "$2.90",
+     "$2.90"
+    ],
+    [
+     "**Operating income**",
+     "**$5.14**",
+     "**$4.74**",
+     "**$4.34**",
+     "**$3.94**"
+    ],
+    [
+     "Operating margin on revenue",
+     "36.1%",
+     "33.3%",
+     "30.5%",
+     "27.7%"
+    ],
+    [
+     "Change in operating income",
+     "—",
+     "−8%",
+     "−16%",
+     "−23%"
+    ]
+   ],
+   "note": "`[Estimate]` illustration. The first column is the nine-month reported figure ex-FTC from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm). The other columns assume that each point of room nights that stops arriving directly is replaced by paid traffic that costs 8% of gross bookings (author's estimate of a blended paid-channel and affiliate cost; Booking does not disclose it), or 12% in the last column. Booking's reported direct mix is mid-50s% of room nights; the reported blended marketing cost is 4.4% of gross bookings."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~Share of room nights",
+    "~Marketing cost",
+    "~What threatens it",
+    "~Exposure"
+   ],
+   "rows": [
+    [
+     "1. Direct and app: repeat Genius Level 2-3 travelers",
+     "Mid-50s% direct (TTM); high-50s% app; Genius L2-3 high-50s%",
+     "Near zero variable cost per repeat booking `[Estimate]`",
+     "A better AI agent that travelers prefer to the app; Genius economics (suppliers fund it)",
+     "Low today, and the ring the Bear attacks"
+    ],
+    [
+     "2. B2B and affiliate partners",
+     "Not disclosed; B2B marketing deleveraged in Q3",
+     "Revenue share to partners, rising",
+     "Partners with their own AI front ends",
+     "Medium; already paid"
+    ],
+    [
+     "3. Paid search and metasearch (Google, KAYAK-type)",
+     "Remainder of the paid mix `[Estimate]`: roughly a third",
+     "The 4.4% of gross bookings is mostly here",
+     "Google Gemini and AI Overviews; cost per click",
+     "High; the toll exists already"
+    ],
+    [
+     "4. SEO / organic search",
+     "\"A small component\" and declining",
+     "Free",
+     "AI answers replacing links",
+     "Small, but the one that is already shrinking"
+    ],
+    [
+     "5. New channels: OpenAI, Meta Muse, Google agentic booking",
+     "\"Significantly below 1%\"",
+     "Unknown; Booking is in OpenAI's CPC test",
+     "Expedia signed with Muse in September; Booking has only Agoda on Muse in Asia",
+     "Unknown: the swing factor"
+    ]
+   ],
+   "note": "Shares are the company's disclosures (direct, app and Genius mixes from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm) and [Q2 call](https://s25.q4cdn.com/383369491/files/doc_financials/2026/q2/BKNG-Q2-2026-Earnings-Call-Transcript.pdf)); everything marked `[Estimate]` is the author's. The company does not disclose profit by ring."
+  },
+  "notes": {
+   "columns": [
+    "Funding and return",
+    "9M 2026",
+    "Q3 2026",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Operating cash flow",
+     "$8,071M",
+     "n/d",
+     "10-Q cash flow"
+    ],
+    [
+     "Capex",
+     "$(251)M",
+     "n/d",
+     "10-Q cash flow"
+    ],
+    [
+     "**Free cash flow**",
+     "**$7,820M**",
+     "$1.1B",
+     "10-Q; Steenbergen, Q3 call"
+    ],
+    [
+     "Buybacks (cash)",
+     "$(9,900)M",
+     "$(2,120)M",
+     "10-Q"
+    ],
+    [
+     "Dividends",
+     "$(978)M",
+     "$(317)M",
+     "10-Q"
+    ],
+    [
+     "Debt issued / repaid",
+     "$2,975M / $(1,000)M",
+     "n/d",
+     "10-Q"
+    ],
+    [
+     "Shares repurchased and average price",
+     "56M at ≈$177",
+     "11.5M at ≈$185",
+     "10-Q equity statement and Item 2 table"
+    ],
+    [
+     "Net debt (ex-leases) `[Derived]`",
+     "$3.9B (from $1.5B at year-end)",
+     "",
+     "10-Q balance sheet: debt $20.1B less cash and investments $16.2B"
+    ],
+    [
+     "Euro notes issued Nov 13, 2026",
+     "€3.55B at 3.95%-5.00%, 2029-2038",
+     "",
+     "[8-K](https://www.sec.gov/Archives/edgar/data/1075531/000110465926127223/tm2629703d1_8k.htm)"
+    ]
+   ],
+   "note": "Nine-month free cash flow includes about $1.0B of FTC liability that is accrued and unpaid, and a deferred-merchant-bookings float that reverses seasonally. Q3 average price is $2,120M divided by 11.48M program shares `[Derived]`. Sources: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm), [Q3 call](https://www.tradingkey.com/news/transcripts/262270389-)."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Deal",
+    "~Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2005",
+     "Booking.com (acquired by Priceline)",
+     "$133M",
+     "Became the core of the company, now the large majority of revenue",
+     "**Good**"
+    ],
+    [
+     "2007",
+     "Agoda",
+     "small `[link pending]`",
+     "The Asia engine; 2026 Asia room nights high-single-digit growth",
+     "**Good**"
+    ],
+    [
+     "2013",
+     "KAYAK (metasearch)",
+     "≈$1.8B `[link pending]`",
+     "Goodwill and intangibles impaired by $457M in Q3 2025 as the metasearch model weakened",
+     "**Poor**"
+    ],
+    [
+     "2014",
+     "OpenTable",
+     "≈$2.6B `[link pending]`",
+     "Growing again: native OpenAI integration among its fastest channels; Libro acquired 2026",
+     "**Mixed**"
+    ],
+    [
+     "2022-26",
+     "eTraveli (flights)",
+     "€1.63B",
+     "EU blocked it; the General Court upheld the block in September 2026. Booking built flights organically (tickets +19% in Q3)",
+     "**Unclear**; the capital was kept"
+    ],
+    [
+     "2026",
+     "Lola, Aveo (new AI-native products)",
+     "Undisclosed, internal",
+     "Launched in September and October as testing grounds outside the existing brands",
+     "**Too early**"
+    ]
+   ],
+   "note": "Deal prices for 2005-14 are from memory of company releases at the time and have not been re-pulled for this update `[link pending]`. The KAYAK impairment is in the [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm) (Note 8 and operating expenses); eTraveli per [TIKR, Sept 24, 2026](https://www.tikr.com/blog/booking-holdings-bkng-shares-drop-expedia-meta-muse-ai-partnership)."
+  },
+  "capital": {
+   "columns": [
+    "$M",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M FY2026",
+    "Cumulative"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "10,958",
+     "17,090",
+     "21,365",
+     "23,739",
+     "26,917",
+     "21,777",
+     "121,846"
+    ],
+    [
+     "YoY",
+     "+61%",
+     "+56%",
+     "+25%",
+     "+11%",
+     "+13%",
+     "+5.9%",
+     ""
+    ],
+    [
+     "Diluted EPS (GAAP, split-adjusted)",
+     "$1.13",
+     "$3.05",
+     "$4.70",
+     "$6.91",
+     "$6.62",
+     "$7.45",
+     ""
+    ],
+    [
+     "Operating cash flow",
+     "2,820",
+     "6,554",
+     "7,344",
+     "8,323",
+     "9,409",
+     "8,071",
+     "42,521"
+    ],
+    [
+     "SBC",
+     "370",
+     "404",
+     "530",
+     "599",
+     "613",
+     "427",
+     "2,943"
+    ],
+    [
+     "Capex",
+     "304",
+     "368",
+     "345",
+     "429",
+     "322",
+     "251",
+     "2,019"
+    ],
+    {
+     "cells": [
+      "**Free cash flow**",
+      "2,516",
+      "6,186",
+      "6,999",
+      "7,894",
+      "9,087",
+      "**7,820**",
+      "**40,502**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "FCF margin",
+     "23.0%",
+     "36.2%",
+     "32.8%",
+     "33.3%",
+     "33.8%",
+     "35.9%",
+     "33.2%"
+    ],
+    [
+     "Dividends",
+     "0",
+     "0",
+     "0",
+     "1,174",
+     "1,248",
+     "978",
+     "3,400"
+    ],
+    [
+     "% of FCF",
+     "0%",
+     "0%",
+     "0%",
+     "15%",
+     "14%",
+     "13%",
+     "8%"
+    ],
+    [
+     "Buybacks",
+     "163",
+     "6,621",
+     "10,377",
+     "6,509",
+     "6,440",
+     "**9,900**",
+     "40,010"
+    ],
+    [
+     "% of FCF",
+     "6%",
+     "107%",
+     "148%",
+     "82%",
+     "71%",
+     "127%",
+     "99%"
+    ],
+    [
+     "Acquisitions and convertible premium (cash)",
+     "1,185",
+     "0",
+     "0",
+     "0",
+     "≈1,100 (convert premium)",
+     "0",
+     ""
+    ],
+    [
+     "Total debt (year-end)",
+     "10,926",
+     "12,485",
+     "14,184",
+     "16,598",
+     "18,736",
+     "20,061",
+     ""
+    ],
+    [
+     "Diluted shares (M, split-adjusted) `[Derived]`",
+     "1,034",
+     "1,001",
+     "913",
+     "852",
+     "816",
+     "753 (Q3)",
+     ""
+    ]
+   ],
+   "note": "FCF = operating cash flow − capex `[Derived]`; dividends began in 2024. Diluted shares are net income ÷ diluted EPS, ×25 for the April 2026 split `[Derived]`. 9M FY2026 FCF includes about $1.0B of accrued, unpaid FTC liability. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm)."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Annual bonus (short-term incentive)",
+     "Capped at 2× target",
+     "Revenue and Compensation EBITDA (SBC expensed, all capex expensed, acquisitions and FX excluded), plus individual goals",
+     "Paid on the 2025 plan; 2025 was a record year for gross bookings, revenue and room nights"
+    ],
+    [
+     "Performance share units",
+     "60% of long-term pay (50% for the CHRO)",
+     "Three-year Revenue and Compensation EBITDA targets, ±25% relative-TSR modifier, max 2×",
+     "TSR governor caps vesting at target if absolute TSR is negative over the three years"
+    ],
+    [
+     "Restricted stock units",
+     "40% of long-term pay",
+     "Staying, and the share price; vest over three years",
+     "—"
+    ],
+    [
+     "Return on invested capital",
+     "**0%**",
+     "Nothing directly; counting all capex as an expense in Compensation EBITDA is a partial capital charge",
+     "—"
+    ]
+   ],
+   "note": "Source: [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm) CD&A. Dollar amounts and the weights between revenue and EBITDA were not re-read for this update `[link pending]`."
+  },
+  "promises": {
+   "columns": [
+    "Promised",
+    "Where, when",
+    "Outcome"
+   ],
+   "rows": [
+    [
+     "A 9% / 9% / 15% long-term algorithm for room nights, revenue and EPS; now restated as constant-currency gross bookings and revenue growth of at least 8% and adjusted EPS growth of 15%",
+     "Prior page (from the FY2025 call); restated by Steenbergen on the Q3 2026 call, Nov 3, 2026",
+     "Mixed: 2025 room nights +8%, revenue +13%, adjusted EPS +22%. FY2026 EPS guide of low-to-mid-teens is near the 15%, but room nights are guided to +2-4% against 9%"
+    ],
+    [
+     "$700M of incremental 2026 investment for about $400M of revenue and $300M of EBITDA",
+     "Q4 2025 call, Feb 18, 2026 ([Motley Fool](https://www.fool.com/earnings/call-transcripts/2026/02/18/booking-holdings-bkng-earnings-transcript/))",
+     "Unproven: FY2026 EBITDA is guided up high single digits, but Q4 EBITDA is flat and the quantified link to the $400M was not updated in Q2 or Q3"
+    ],
+    [
+     "Transformation Program run-rate savings: $550M at year-end 2025",
+     "FY2025 results and 10-K",
+     "Exceeded: raised to about $650M in Q2 2026, mostly realized in 2027 ([Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm))"
+    ]
+   ],
+   "note": "The 9/9/15 and $700M rows come from the prior page's synthesis of the Feb 2026 call, not from a letter I re-read `[link pending]`. Letters for FY2020-24 are logged as a gap in raw/BKNG/SOURCES.md."
+  },
+  "five_year": {
+   "columns": [
+    "$M",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "10,958",
+     "17,090",
+     "21,365",
+     "23,739",
+     "**26,917**",
+     "**≈29,100** (ex-FTC) `[Management guidance]`"
+    ],
+    [
+     "Operating income (GAAP)",
+     "2,496",
+     "5,102",
+     "5,835",
+     "7,555",
+     "8,825",
+     "≈9,100 incl. $1.0B FTC items"
+    ],
+    [
+     "Operating margin",
+     "22.8%",
+     "29.9%",
+     "27.3%",
+     "31.8%",
+     "32.8%",
+     "≈34.7% adjusted `[Derived]`"
+    ],
+    [
+     "Net income (GAAP)",
+     "1,165",
+     "3,058",
+     "4,289",
+     "5,882",
+     "5,404",
+     "≈7,700 adjusted `[Derived]`"
+    ],
+    [
+     "Adjusted EPS (split-adjusted)",
+     "n/d",
+     "n/d",
+     "n/d",
+     "$7.48",
+     "**$9.12**",
+     "**≈$10.4** (guide: +low-to-mid-teens; consensus $10.42)"
+    ],
+    [
+     "Diluted shares (M) `[Derived]`",
+     "1,034",
+     "1,001",
+     "913",
+     "852",
+     "816",
+     "≈758"
+    ],
+    [
+     "Net share change",
+     "—",
+     "−3%",
+     "−9%",
+     "−7%",
+     "−4%",
+     "**−7%**"
+    ],
+    [
+     "SBC % of revenue",
+     "3.4%",
+     "2.4%",
+     "2.5%",
+     "2.5%",
+     "2.3%",
+     "≈2.0%"
+    ],
+    [
+     "SBC ÷ net income",
+     "32%",
+     "13%",
+     "12%",
+     "10%",
+     "11%",
+     "≈7%"
+    ],
+    [
+     "Buybacks vs SBC",
+     "0.4×",
+     "16.4×",
+     "19.6×",
+     "10.9×",
+     "10.5×",
+     "23× (9M)"
+    ],
+    [
+     "Free cash flow",
+     "2,516",
+     "6,186",
+     "6,999",
+     "7,894",
+     "**9,087**",
+     "TTM 9,240 (incl. ≈$1.0B unpaid FTC accrual)"
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "216%",
+     "202%",
+     "163%",
+     "134%",
+     "168%",
+     "—"
+    ],
+    [
+     "Fixed capital `[Derived]` (PP&E + goodwill + operating lease liability)",
+     "4,203",
+     "4,153",
+     "4,361",
+     "4,236",
+     "4,148",
+     "—"
+    ],
+    [
+     "**ROIC on fixed capital** (after tax)",
+     "47%",
+     "96%",
+     "105%",
+     "144%",
+     "**168%**",
+     "—"
+    ],
+    [
+     "3-yr incremental ROIC",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**n/m**",
+     "—"
+    ],
+    [
+     "Reinvestment rate (capex − D&A) ÷ NOPAT",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**negative**",
+     "—"
+    ],
+    [
+     "Net debt ÷ EBITDA (ex-leases)",
+     "net cash",
+     "≈0",
+     "0.2×",
+     "0.1×",
+     "0.2×",
+     "≈0.4×"
+    ],
+    [
+     "Interest coverage (EBIT ÷ interest expense)",
+     "7.5×",
+     "13.0×",
+     "6.5×",
+     "n/d",
+     "n/d",
+     "9.5× (9M ex-items)"
+    ]
+   ],
+   "note": "Revenue, operating income, net income, cash flow and balance-sheet items from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json); FY2025 adjusted EPS from the [2026 proxy](https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm); FY2024 adjusted EPS is $9.12 ÷ 1.22 `[Derived]`; FY2026 from the [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm) and call. **How invested capital was built:** Booking's equity is negative and its working capital is a net source (deferred merchant bookings of $6.5B), so equity + debt + leases − cash is negative and meaningless. Fixed capital is PP&E + goodwill + operating-lease liability, excluding acquired intangibles ($0.9B at 2025); NOPAT is operating income × (1 − the year's effective tax rate). **Incremental ROIC is not meaningful**: NOPAT rose 76% from FY2022 to FY2025 while fixed capital fell; the real reinvestment is expensed (marketing, technology, personnel). Interest coverage uses reported interest expense, which for FY2023 includes convertible-note accounting charges; FY2024-25 interest was not re-pulled."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "≈+2-3 pts",
+     "Indefinite",
+     "Fogel: travel has grown 1-2% faster than world GDP for a long time; about a third of travel still booked offline (JPMorgan conference, May 20)",
+     "Ride it",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "≈+2-3 pts",
+     "5+ yrs",
+     "U.S. room nights outgrew the market for 3 years; Asia high-single-digit",
+     "\"Significant room to grow\" (Fogel, Q3)",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "ADR +3% cc in Q3",
+     "Cyclical",
+     "Alt-accom 37% of room nights; shorter trips late in Q3",
+     "—",
+     "Proven"
+    ],
+    [
+     "Attach / new products",
+     "Flights +19%, attractions +24%, Connected Trip transactions ≈+20%",
+     "5+ yrs",
+     "Low-double-digit share of Booking.com transactions; lower margin than accommodation",
+     "Expand flights, attractions, dining",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "Asia (Agoda, Booking.com)",
+     "10+ yrs",
+     "Asia domestic room nights low double digits in Q2",
+     "Invest in local payments and distribution",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "≈0",
+     "—",
+     "eTraveli blocked; OpenTable's Libro small",
+     "\"Strategic alternatives such as acquisitions\" (10-Q)",
+     "Option"
+    ],
+    [
+     "Margin",
+     "+0.4 pts in Q2; savings $650M run-rate by 2027",
+     "2-3 yrs",
+     "Customer service cost per booking falling at a double-digit rate (Q2 call); reinvested in flights, AI, paid marketing",
+     "Balance investment with profitability",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "**−7.5% in a year** (Q3 average)",
+     "$12.4B authorized",
+     "56M shares for $9.9B in 9M 2026",
+     "\"Actively returning capital\" (Steenbergen)",
+     "Proven"
+    ]
+   ],
+   "note": "Sources: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm), [Q2 call](https://s25.q4cdn.com/383369491/files/doc_financials/2026/q2/BKNG-Q2-2026-Earnings-Call-Transcript.pdf), [Q3 call](https://www.tradingkey.com/news/transcripts/262270389-), [JPMorgan conference summary](https://www.tikr.com/blog/booking-holdings-has-fallen-33-from-its-high-glenn-fogels-jpmorgan-remarks-reveal-why-the-bears-may-be-wrong) (secondary, not a transcript)."
+  },
+  "moat": {
+   "columns": [
+    "Item",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Moat mechanism (7 Powers)",
+     "**Network economies** (4.7M properties, 4.2M of them alternative accommodation, against hundreds of millions of travelers) plus **scale economies** (a single marketing and technology budget over 1.0B+ room nights) plus **switching costs** (Genius, payments). Branding in Europe"
+    ],
+    [
+     "Trend",
+     "**Stable.** Direct mix flat in the mid-50s for a year, SEO falling, marketing growing 10.6% against 9.6% for gross bookings; against that, B2C marketing as a share of bookings fell, the app is high-50s and Genius members are growing"
+    ],
+    [
+     "Who captures the margin",
+     "Booking takes about 14% of gross bookings; hotels keep the rest. Google and, increasingly, AI platforms and affiliates take the lead-generation fee out of Booking's 4.4% marketing line. The 10 largest hotel chains are only a low-double-digit share of Booking.com room nights, so no single supplier can bargain. The shift to watch is from Google to AI agents, not from Booking to hotels"
+    ],
+    [
+     "Customer block",
+     "Leisure travelers; Genius Level 2-3 members are over 30% of active customers and a high-50s share of room nights; cancellation rate lower than a year ago; marketing about $7.50 per room night. No CAC or lifetime-value disclosure; no price increase to test, since Booking sets commission with suppliers"
+    ]
+   ],
+   "note": "Sources: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm), [Q3 call](https://www.tradingkey.com/news/transcripts/262270389-), [Q2 call](https://s25.q4cdn.com/383369491/files/doc_financials/2026/q2/BKNG-Q2-2026-Earnings-Call-Transcript.pdf). Mechanism vocabulary from the [7 Powers](../../frameworks/powers.md) note."
+  },
+  "competitors": {
+   "columns": [
+    "Peer",
+    "~Position",
+    "~Threat to Booking",
+    "Total return, 1 yr"
+   ],
+   "rows": [
+    [
+     "**Booking Holdings**",
+     "Largest by room nights; 75% merchant",
+     "—",
+     "**−22.8%**"
+    ],
+    [
+     "Expedia (EXPE)",
+     "U.S.-weighted OTA; signed with Meta's Muse in September 2026",
+     "First OTA inside a major horizontal agent; Booking has only Agoda on Muse in Asia",
+     "−2.8%"
+    ],
+    [
+     "Airbnb (ABNB)",
+     "Alternative accommodation specialist",
+     "Alt-accom is 37% of Booking.com room nights",
+     "n/d"
+    ],
+    [
+     "Trip.com (TCOM)",
+     "China and intra-Asia",
+     "Agoda's and Booking's Asia growth",
+     "n/d"
+    ],
+    [
+     "Google (Search, Hotels, Gemini agentic booking)",
+     "The front door today; paid search is the largest single cost",
+     "Fogel: Booking is \"one of the first\" with Google's agentic booking test; EU DMA changes have not moved Booking's numbers",
+     "—"
+    ],
+    [
+     "OpenAI, Meta (Muse), Anthropic, Amazon",
+     "Horizontal agents",
+     "Referrals \"significantly below 1%\" of Booking.com room nights; Booking is in OpenAI's CPC test and partners with all of them",
+     "—"
+    ],
+    [
+     "S&P 500",
+     "Benchmark",
+     "—",
+     "+7.7%"
+    ]
+   ],
+   "note": "One-year returns are weekly total returns from Nov 28, 2025 to Nov 27, 2026 (prices.py); peer positions from the [Q3 call](https://www.tradingkey.com/news/transcripts/262270389-), [Q2 call](https://s25.q4cdn.com/383369491/files/doc_financials/2026/q2/BKNG-Q2-2026-Earnings-Call-Transcript.pdf) and [TIKR on the Expedia-Muse deal](https://www.tikr.com/blog/booking-holdings-bkng-shares-drop-expedia-meta-muse-ai-partnership). Peer returns for ABNB and TCOM were not pulled."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **AI agents and Google as a toll**: SEO declining, direct mix flat, B2B marketing deleveraging, Muse deal with Expedia",
+     "High",
+     "Med",
+     "Partly (stock −27% YTD, 14× earnings)",
+     "Direct mix falls to the low 50s with marketing outgrowing bookings (test 1)"
+    ],
+    [
+     "⚠️ **Late-2026 demand slowdown** `[NEW]`: Q4 room nights +1-3%, EBITDA flat, shorter trips, unrest in some European cities, Middle East effects assumed through year end",
+     "Med",
+     "High",
+     "Partly",
+     "The 2027 outlook guides EPS growth below 10% (test 2)"
+    ],
+    [
+     "⚠️ **FTC matter** `[NEW]`: $900M revenue reduction and $100M accrual; staff will recommend a complaint; \"litigation remains possible\"; similar claims possible elsewhere",
+     "Med",
+     "High",
+     "Mostly for the accrual; not for a conduct remedy",
+     "A settlement above the accrual or a remedy that changes how Priceline displays fees"
+    ],
+    [
+     "**Debt-funded buyback**: $9.9B at an average of $177 against a $150 stock; net debt $3.9B from $1.5B; €3.55B issued at up to 5.0%",
+     "Med",
+     "Med",
+     "Partly",
+     "Q4 buyback below $2.0B or net debt above 1.0× EBITDA (test 3)"
+    ],
+    [
+     "**EU regulation**: DMA gatekeeper, DSA investigation, Spain CNMC ($469M accrued, under appeal), Swiss commission-cut order under appeal",
+     "Med",
+     "Med",
+     "Partly",
+     "A business-practice ruling that bars rate parity or ranking tools in a major market"
+    ],
+    [
+     "**Middle East and long-haul travel**: indirect airfare and capacity effects",
+     "Med",
+     "High",
+     "Largely",
+     "Q1 2027 room nights below 3% outside the unrest window"
+    ],
+    [
+     "**FX**: about 90% of revenue outside the U.S.; euro at 1.12 versus 1.15",
+     "Low-Med",
+     "Med",
+     "Yes",
+     "—"
+    ],
+    [
+     "**Insider selling**: General Counsel $7.9M at $157.71 on Nov 16 and $10.4M at $207.59 on Aug 17; CFO $4.2M at $211 on Aug 12; no purchases",
+     "Low",
+     "Certain",
+     "n/a",
+     "A CEO sale, or a sale at the lows by a second officer"
+    ]
+   ],
+   "note": "Risk factors from the [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm) Item 1A as supplemented by the [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm) (Note 13 and Item 1A), filtered for decision materiality; insider sales from [OpenInsider](http://openinsider.com/screener?s=BKNG&fd=180) (Form 4)."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Dec 11 / Dec 31, 2026",
+     "Dividend record and payment ($0.42 a share)",
+     "—"
+    ],
+    [
+     "📅 Q4 2026 (Dec)",
+     "Quarterly buyback, Euro notes use of proceeds",
+     "Test 3"
+    ],
+    [
+     "📅 **February 2027** (date not yet announced; last year Feb 18)",
+     "Q4 2026 results and the 2027 outlook",
+     "All three tests: direct mix, 2027 EPS growth, buyback and leverage"
+    ],
+    [
+     "📅 H1 2027",
+     "FTC settlement or complaint",
+     "Size of the payment and any conduct remedy"
+    ],
+    [
+     "📅 2027",
+     "Spain CNMC appeal; EU DSA investigation",
+     "Practices and fines"
+    ],
+    [
+     "📅 Ongoing",
+     "Agent distribution: Google agentic booking, OpenAI, Muse",
+     "Whether referrals move from \"significantly below 1%\""
+    ]
+   ],
+   "note": "Sources: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm), [Q3 call](https://www.tradingkey.com/news/transcripts/262270389-)."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$150.39 on Nov 27; 52-week range $143.55-$220.81 (closing low $144.91 on Nov 20, closing high $219.68 on Jan 9); about 9th percentile of the range; market cap $111.9B on 743.7M shares; EV about $117B ([StockAnalysis](https://stockanalysis.com/stocks/bkng/statistics/))"
+    ],
+    [
+     "Analysts",
+     "36, consensus Buy, mean target $215.06, median $213, range $150-$267 ([StockAnalysis](https://stockanalysis.com/stocks/bkng/forecast/)). Recent: BTIG $250 (Nov 25), BofA $219 (Nov 23), Bernstein Hold $188 to $172 (Nov 20), B. Riley $265 (Nov 13), Jefferies Hold $180 (Nov 9); Wells Fargo cut to $190 (Oct 7); Goldman and Cantor Hold at $180 and $170 `[Analyst consensus]`. FY2026 EPS consensus $10.42, FY2027 $12.23"
+    ],
+    [
+     "Short interest",
+     "15.67M shares, **2.1% of float**, 2.1 days to cover, down from 17.19M a month earlier ([StockAnalysis](https://stockanalysis.com/stocks/bkng/statistics/)); not a signal"
+    ],
+    [
+     "Insiders",
+     "No open-market buys in 180 days. Sales: General Counsel P. Millones $7.9M (Nov 16, 13% of his holdings) and $10.4M (Aug 17); CFO E. Steenbergen $4.2M (Aug 12, 25% of holdings); CHRO P. Pisano monthly 1,500-share plan sales; directors Mylod and Wittman small sales. CEO Fogel: none ([OpenInsider](http://openinsider.com/screener?s=BKNG&fd=180))"
+    ],
+    [
+     "BAIT",
+     "**Behavioral** (moderate): the AI fear is real but a year old and the Nov 4 gain faded. **Analytical** (moderate): Street models carry 17% FY2027 EPS growth against a guide that is quieter. **Informational** (weak). **Technical** (weak: 2% short interest). Double, moderate"
+    ]
+   ],
+   "note": "Prices from [Yahoo Finance](https://finance.yahoo.com/quote/BKNG/) and [StockAnalysis](https://stockanalysis.com/stocks/bkng/statistics/); analyst data from StockAnalysis and [TIKR](https://www.tikr.com/blog/booking-holdings-is-down-27-this-year-four-of-five-recent-analyst-calls-still-say-buy)."
+  }
+ },
+ "scenarios": {
+  "note": "Exit multiples apply to FY2031 adjusted EPS (SBC is expensed in it, so EPS ≈ owner earnings). Base year FY2026 is the revenue ex-FTC of about $29.1B (nine months $22.7B plus the Q4 guide of 0-2%), an adjusted operating margin of 34.7% (FY2025 adjusted EBITDA $9.9B plus about 8% less D&A), net interest and other of about $(310)M (interest expense about $1.2B, interest and dividend income about $0.9B), tax of 21.5% and 758M average diluted shares, which gives EPS of about $10.1 against the guide-implied $10.2-10.5 `[Derived]`. Priced-in is solved along Bear→Base and Hurdle along Base→Bull at 15×. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026E revenue and margin are the nine-month actuals plus the Q4 guide `[Management guidance]`; later years are the author's Base `[Estimate]`."
+ },
+ "return_math": {
+  "price_implied": "At 9%, spot needs FY2031 EPS of [[Priced-in.eps]] at 15× ([[Priced-in.cagr]] a year): more than my Bear and less than my Base. Perpetual cross-check: about $9.2B of trailing free cash flow on a $117B EV is an 8% yield, which at 9% prices about 1% growth forever; excluding the $1.0B unpaid FTC accrual it is 7.3% and about 1.7% growth `[Derived]`.",
+  "epv": "$113 a share: FY2026 adjusted net income of about $7.7B capitalized at 9% with no growth, on 758M shares `[Derived]`. About 25% of the price pays for growth. The Bear ([[Bear.value]]) sits just below the floor because it assumes margin falls to 28.5%, which damages earnings power itself.",
+  "base_rate": "The Bull needs about 9% nominal revenue growth (about 6.5% real) from a base above $25B, which about a third of companies that size have achieved at 5% real and about 14% at 10% real ([compounding.md](../../../frameworks/compounding.md)): Plausible. The Base's 6.5% nominal (about 4% real) is above the 2.0% median for the bucket, which the 2025 record (+13% revenue) supports but a middle-of-the-class case would not.",
+  "terminal_growth": "Implied perpetual growth at 9%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]; all below the 4.5% Treasury, and the Bear's negative figure fits its story.",
+  "year_ten": "At year ten Booking still has runway: the U.S. and Asia, flights and attractions, and about a third of travel not yet booked online. The 15× terminal multiple is not doing the work; the Base holds the multiple flat.",
+  "rr_note": ". The Bear is a 29% fall to a 10× multiple, not a balance-sheet failure; the ratio is flattered by a 17× Bull exit.",
+  "note": "Computed rows come from model.json."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 Form 10-Q (Nov 3, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 earnings 8-K (Nov 3, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000044/bkng-20261103.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call, third-party full transcript (Nov 3, 2026)",
+   "url": "https://www.tradingkey.com/news/transcripts/262270389-"
+  },
+  {
+   "label": "Q2 2026 earnings call, FactSet corrected transcript (Aug 4, 2026)",
+   "url": "https://s25.q4cdn.com/383369491/files/doc_financials/2026/q2/BKNG-Q2-2026-Earnings-Call-Transcript.pdf"
+  },
+  {
+   "label": "Q2 2026 Form 10-Q (Aug 4, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000037/bkng-20260630.htm"
+  },
+  {
+   "label": "8-K: euro senior notes, EUR 3.55B (Nov 13, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465926127223/tm2629703d1_8k.htm"
+  },
+  {
+   "label": "FY2025 Form 10-K (Feb 18, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A, Apr 21, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, Booking Holdings",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json"
+  },
+  {
+   "label": "Q4 2025 earnings call transcript (Motley Fool, Feb 18, 2026)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/02/18/booking-holdings-bkng-earnings-transcript/"
+  },
+  {
+   "label": "Yahoo Finance: BKNG",
+   "url": "https://finance.yahoo.com/quote/BKNG/"
+  },
+  {
+   "label": "StockAnalysis: BKNG statistics",
+   "url": "https://stockanalysis.com/stocks/bkng/statistics/"
+  },
+  {
+   "label": "StockAnalysis: BKNG forecast",
+   "url": "https://stockanalysis.com/stocks/bkng/forecast/"
+  },
+  {
+   "label": "OpenInsider: BKNG Form 4 screener, 180 days",
+   "url": "http://openinsider.com/screener?s=BKNG&fd=180"
+  },
+  {
+   "label": "TIKR: Expedia and Meta's Muse, BKNG falls 5% (Sept 24, 2026)",
+   "url": "https://www.tikr.com/blog/booking-holdings-bkng-shares-drop-expedia-meta-muse-ai-partnership"
+  },
+  {
+   "label": "TIKR: Fogel at the JPMorgan conference (May 20, 2026; secondary summary)",
+   "url": "https://www.tikr.com/blog/booking-holdings-has-fallen-33-from-its-high-glenn-fogels-jpmorgan-remarks-reveal-why-the-bears-may-be-wrong"
+  },
+  {
+   "label": "TIKR: analyst calls after Q3 (Nov 4, 2026)",
+   "url": "https://www.tikr.com/blog/booking-holdings-is-down-27-this-year-four-of-five-recent-analyst-calls-still-say-buy"
+  }
+ ]
+}

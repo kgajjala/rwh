@@ -1,0 +1,1380 @@
+{
+ "meta": {
+  "ticker": "RH",
+  "company": "RH",
+  "title": "RH: The Product Can Work. The Balance Sheet Has a Date.",
+  "dek": "RH's second quarter beat because of a $55 million tariff refund, its stock has fallen 41% since August to [[price]], and $2.4 billion of term loans fall due on October 20, 2028. Can RH Estates grow the company into its debt in time?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 111.1,
+  "price_note": "Nov 27, 2026 1:00 PM ET close, half-day session (Yahoo; StockAnalysis $111.10)",
+  "price_url": "https://finance.yahoo.com/quote/RH/",
+  "range52": [
+   98.94,
+   239.4
+  ],
+  "type": "Vertical brand retail: luxury home furnishings (galleries, hospitality, trade, e-commerce)",
+  "stage": "Turnaround (margins below RH's own history; a named plan: Estates, post-peak capex, international drag fading)",
+  "cyclical": "Yes (housing turnover; discretionary big-ticket)",
+  "competence": "Edge",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#7a4b2a",
+   "dark": "#d9a66f"
+  },
+  "html_name": "RH-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../RH.md"
+ },
+ "verdict": {
+  "sentence": "The second quarter looked like a beat, but half of its operating profit was a one-time tariff refund; the stock has fallen 41% since August to a price that returns [[pw_return]] a year on my probability-weighted value of [[pw_ev]], about a point short of the 13% hurdle, so non-holders wait for [[entry]] and holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "the third-quarter release (expected about December 10) shows revenue growth below +5.0% or cuts the fourth-quarter outlook below +16.1%. The case needs the fourth quarter to carry RH Estates; if it does not, the October 2028 refinancing is faced with a flat business.",
+  "multiple_label": "FY26E P/E",
+  "multiple": "20.3× [Derived]",
+  "bait": "Double (B+T), Moderate",
+  "moat": "Narrow, stable",
+  "next": "Q3 FY2026 release, about Dec 10, 2026 (date unconfirmed)",
+  "compounding": "[[compounding]] (Base EPS recovery from a trough; re-rating [[rerating]]/yr)"
+ },
+ "call": "In August the market paid $188 for RH on the strength of the first-quarter print. Since then the stock has fallen 41% to [[price]] without a single company filing that explains it. The second-quarter print on September 10 looked like a beat, and the stock rose as much as 8% before the open and closed flat. The beat was a $55 million tariff refund that added 600 basis points of gross margin. Without it, operating income was about $52 million against $129 million a year earlier. I think the market is right to be wary and wrong about how much. At [[price]] the price needs FY2031 adjusted EPS of [[Priced-in.eps]] to earn 11% a year, which is almost all of my Base of [[Base.eps]], so the stock is not pricing a disaster. It is pricing the recovery. That recovery is real in its mechanics: the international drag falls from about 340 to 150 basis points in 2027, gallery opening costs fall from $48 million to $18 million, capex falls from about $250 million to about $190 million, and RH Estates, priced 45% above the existing assortment, goes on the main floor of the galleries in November. But the loans due October 20, 2028 are $2.4 billion against about $0.5 billion of EBITDA, the net debt is 4.2 times EBITDA before the $0.86 billion of finance leases, and interest takes about 80% of operating income in the Bear. My probability-weighted value is [[pw_ev]], which returns [[pw_return]] a year, and the entry price that clears 13% is [[entry]]. The compounding rate at a flat multiple is [[compounding]], but it is a recovery from a trough, not a steady rate, and the multiple falls from about 20 times this year's EPS to 13, which is the [[rerating]] re-rating line. The call is probability-fragile: the Bear odds would have to fall from 30% to [[breakeven_bear]] to reach the hurdle, so a modest change in how I weigh a flat housing market flips the verb. The third-quarter release in about two weeks and the fourth-quarter print in March settle most of it.",
+ "tests": [
+  {
+   "claim": "That RH Estates will carry the fourth quarter.",
+   "test": "the Q3 FY2026 release (**about December 10, 2026**) reports revenue growth of at least **+5.0%** (the bottom of the +5.0% to +6.0% guide) and leaves the Q4 outlook of **+16.1% to +21.2%** intact, of which RH Estates is +8.0 points ([Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]])."
+  },
+  {
+   "claim": "That the balance sheet is being paid down, not stretched.",
+   "test": "the FY2026 10-K and Q4 release (**about late March 2027**) show net financial debt of at most **$2.2B** at January 30, 2027 (from $2.26B at August 1) with **no equity issued** ([Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm)).",
+   "shift": {
+    "case": "Base",
+    "value": 187.9
+   },
+   "if_fail": "the Base carries 2% a year net dilution (equity raised to fund the paydown; Base $188; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]])."
+  },
+  {
+   "claim": "That the margin recovery is underway and not just promised.",
+   "test": "the FY2027 outlook in the Q4 release (**about late March 2027**) guides adjusted EBITDA margin at a midpoint of at least **17.0%**, against 15.6% for FY2026 including a ≈$19M refund benefit and a 340 basis point international drag that management says falls to 150 ([Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm)).",
+   "shift": {
+    "case": "Base",
+    "value": 183.5
+   },
+   "if_fail": "the Base margin ends at 11.5% instead of 12.5% (Base $184; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]])."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q2 FY2026: a refund-assisted beat, a back-half-loaded guide, a 41% decline, and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "RH Estates H2 contribution not materially below the ≈$100M guided in June",
+     "result": "pending",
+     "evidence": "Q3 guide gives Estates +2.0 points and Q4 +8.0 points ≈ **$85M** of H2 revenue `[Derived]`; no revenue disclosed yet. Replaced by the Q3 and Q4 outlook test"
+    },
+    {
+     "test": "FY2026 adjusted EBITDA margin not below 12%",
+     "result": "pass",
+     "evidence": "Guide **raised** to 15.0–16.2% from 14.2–16.0%, but it includes ≈$19M of tariff-refund benefit; underlying about 15.0%. Replaced by the FY2027 margin test"
+    },
+    {
+     "test": "Net financial debt not above $2.5B and no equity raised",
+     "result": "pass",
+     "evidence": "**$2.26B** net debt at Aug 1, no issuance, no repurchases. Replaced by the year-end $2.2B test"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "H1 FY2026",
+    "FY2026 guide"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "3,029",
+     "3,181",
+     "3,440",
+     "1,722",
+     "3,629–3,681"
+    ],
+    [
+     "Growth",
+     "−15.6%",
+     "+5.0%",
+     "+8.1%",
+     "+0.5%",
+     "+5.5% to +7.0%"
+    ],
+    {
+     "cells": [
+      "**RH Segment** revenue",
+      "n/d",
+      "2,988",
+      "3,241",
+      "n/d",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Waterworks** revenue",
+      "n/d",
+      "193",
+      "198",
+      "n/d",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Gross margin (reported)",
+     "45.9%",
+     "44.5%",
+     "44.1%",
+     "45.1%",
+     "n/d"
+    ],
+    [
+     "Operating income (GAAP)",
+     "366",
+     "323",
+     "387",
+     "142",
+     "≈350 `[Derived]`"
+    ],
+    [
+     "Operating margin",
+     "12.1%",
+     "10.2%",
+     "11.3%",
+     "8.2%",
+     "≈9.5% `[Derived]`"
+    ],
+    [
+     "Adjusted EBITDA",
+     "551",
+     "539",
+     "597",
+     "235",
+     "≈570"
+    ],
+    {
+     "cells": [
+      "**Adjusted EBITDA margin**",
+      "18.2%",
+      "16.9%",
+      "17.3%",
+      "13.7%",
+      "**15.0%–16.2%**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Diluted EPS (GAAP)",
+     "$5.91",
+     "$3.62",
+     "$6.31",
+     "$2.36",
+     "n/d"
+    ],
+    [
+     "Adjusted EPS",
+     "n/d",
+     "n/d",
+     "≈$6.29",
+     "$0.81",
+     "[[Base.eps0]] `[Derived]`"
+    ]
+   ],
+   "note": "RH reports two operating segments, RH and Waterworks, plus an immaterial real estate segment. H1 includes a $31.7M legal settlement gain (Q1) and a $55.1M tariff refund (Q2); H1 adjusted EBITDA is Q1 $56.9M plus Q2 $178.5M. The FY2026 operating income and margin are my estimate from the EBITDA guide less ≈$165M of D&A and ≈$55M of other items that sit between EBITDA and operating income `[Estimate]`. Sources: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm), [Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json), [Q4 FY2025 release](https://www.sec.gov/Archives/edgar/data/1528849/000110465926037775/rh-20260331xex99d2.htm)."
+  },
+  "q2": {
+   "columns": [
+    "$ Million",
+    "Q2 FY2026",
+    "Q2 FY2025",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "922.2",
+     "899.2",
+     "+2.6%"
+    ],
+    [
+     "Gross margin (reported)",
+     "48.2%",
+     "45.5%",
+     "+270 bps"
+    ],
+    {
+     "cells": [
+      "Gross margin without the tariff refund",
+      "**42.3%**",
+      "45.5%",
+      "**−320 bps**"
+     ],
+     "cls": "sub"
+    },
+    [
+     "SG&A % of revenue",
+     "36.5%",
+     "31.2%",
+     "+530 bps"
+    ],
+    [
+     "Operating income (GAAP)",
+     "107.6",
+     "128.9",
+     "−16.5%"
+    ],
+    {
+     "cells": [
+      "Operating income without the refund",
+      "**52.5**",
+      "128.9",
+      "**−59%**"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Adjusted EPS",
+     "$2.70",
+     "$2.93",
+     "−8%"
+    ],
+    {
+     "cells": [
+      "Adjusted EPS without the refund",
+      "**≈$0.66**",
+      "$2.93",
+      "**−77%**"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Normalized adjusted EBITDA margin",
+     "13.4%",
+     "n/d",
+     "Guide was 11.5–13.0%"
+    ],
+    [
+     "Interest expense, net",
+     "51.0",
+     "57.4",
+     "−11%"
+    ],
+    [
+     "Free cash flow",
+     "99.6",
+     "80.7",
+     "+23%"
+    ]
+   ],
+   "note": "The refund is $55.1M recognized in cost of goods sold (IEEPA tariffs refunded after the February 2026 Supreme Court ruling); a further $13.9M is recognized in H2. 'Without the refund' lines subtract it from reported figures; adjusted EPS also removes the refund after tax at 27% on 19.7M diluted shares `[Derived]`. Q2 FY2025 gross margin includes $4.0M of impairment and recall charges. Sources: [Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm)."
+  },
+  "drivers": {
+   "columns": [
+    "Unit economics",
+    "Today",
+    "Where management says it is going"
+   ],
+   "rows": [
+    [
+     "Unit of value",
+     "Gallery (75 at Jan 31, 2026: 69 North America, 6 Europe, before Milan and London) plus e-commerce, trade and outlets",
+     "RH Compounds, single-story galleries, ecosystems"
+    ],
+    [
+     "Revenue per gallery",
+     "≈$46M (all revenue ÷ 75 galleries) `[Derived]`; Greenwich ≈$47M on 14,000 sq ft indoor and 4,500 outdoor",
+     "Estates as a new floor of demand in the same buildings"
+    ],
+    [
+     "Build cost per gallery",
+     "$27–35M before 2020; $40–60M for recent multi-level galleries",
+     "About half for a Compound; payback 12 to 18 months"
+    ],
+    [
+     "Average order",
+     "≈$10,000 (Friedman); design jobs up to $1M+",
+     "Estates average price point 45% above existing assortment"
+    ],
+    [
+     "Q3 / Q4 FY2026 growth split",
+     "Backlog +2.5 / +6.5 pts, Estates +2.0 / +8.0 pts, new galleries and other +1.0 / +4.0 pts",
+     "Estates 50% of assortment in five years"
+    ],
+    [
+     "Growth split (units vs per unit)",
+     "More units: +1 to +4 pts. More per unit: +4.5 to +14.5 pts",
+     "Gallery opening costs $48M → $18M in 2027"
+    ],
+    [
+     "International drag on adjusted EBITDA margin",
+     "340 bps in FY2026 (450 H1, 250 H2)",
+     "150 bps in 2027; no more European openings"
+    ]
+   ],
+   "note": "Gallery count at Jan 31, 2026 from the [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm); per-gallery figures `[Derived]` from FY2025 revenue; Greenwich, build costs, order size and payback from the [Q2 call](https://www.benzinga.com/news/26/09/61731550); growth splits and drag from the [Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm). Four-wall margin per gallery is not disclosed."
+  },
+  "unit": {
+   "columns": [
+    "$M per gallery",
+    "Old multi-level gallery",
+    "Recent multi-level",
+    "RH Compound (claimed)",
+    "What a 12–18 month payback needs"
+   ],
+   "rows": [
+    [
+     "Build cost (net of landlord allowance)",
+     "27–35",
+     "40–60",
+     "≈20–30 (half of recent)",
+     "—"
+    ],
+    [
+     "Four-wall cash profit per year needed",
+     "—",
+     "—",
+     "—",
+     "**≈13–25** (cost ÷ 1.0–1.5 years)"
+    ],
+    [
+     "Sales needed at a 30% four-wall margin",
+     "—",
+     "—",
+     "—",
+     "**≈45–85** `[Estimate]`"
+    ],
+    [
+     "Greenwich actual sales (14,000 sq ft + 4,500 outdoor)",
+     "—",
+     "47",
+     "—",
+     "47"
+    ],
+    {
+     "cells": [
+      "**Reading**",
+      "",
+      "",
+      "",
+      "**The low end needs a Greenwich; the high end needs two**"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Costs and the 12–18 month payback are Friedman's on the [Q2 call](https://www.benzinga.com/news/26/09/61731550) and in the [Q2 letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm); the 30% four-wall margin is my assumption because RH does not disclose it `[Estimate]`. Payback = build cost ÷ annual four-wall cash profit. Illustrative arithmetic, not a forecast."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~What it is",
+    "~Share of FY2026E sales",
+    "~Share of operating profit",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "1. Waterworks and hospitality",
+     "Luxury bath and kitchen ($198M FY2025, 52.9% gross margin); restaurants paying ≈65% of gallery rent",
+     "≈6% + hospitality inside gallery sales",
+     "Low double digits % `[Estimate]`",
+     "Low. Housing matters less; restaurants are a cost offset"
+    ],
+    [
+     "2. North America core",
+     "Interiors, Modern, Outdoor, Baby and Teen in ≈70 galleries, outlets, trade",
+     "≈85% `[Estimate]`",
+     "≈125% (before international and Estates start-up costs) `[Estimate]`",
+     "High. Housing turnover, tariffs and promotions decide it"
+    ],
+    [
+     "3. RH Estates",
+     "New traditional and classic aesthetic; sourcebook June–July; floor flip in November",
+     "≈2% of FY2026E sales (≈$85M H2) `[Derived]`",
+     "≈0 now; management says margin-accretive",
+     "Highest upside and the test of the debate"
+    ],
+    [
+     "4. International",
+     "Europe: England, Paris, Milan, London, Germany, Madrid",
+     "≈8% `[Estimate]`",
+     "**≈−35%** (340 bps of margin ≈ $124M) `[Derived]`",
+     "Execution. Drag falls to 150 bps in 2027"
+    ]
+   ],
+   "note": "RH does not split profit below the segment. Shares are my allocation from the $198M Waterworks figure, the international drag in the [Q2 letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm) and the Q3/Q4 Estates points; profit shares exceed 100% in total because ring 4 is a loss. `[Estimate]` throughout."
+  },
+  "debt": {
+   "columns": [
+    "$ Million, Aug 1, 2026",
+    "Amount",
+    "Rate",
+    "Matures",
+    "~Comment"
+   ],
+   "rows": [
+    [
+     "Term loan B",
+     "1,905.0",
+     "6.35%",
+     "**Oct 20, 2028**",
+     "From the October 2021 refinancing; $2.0B originally"
+    ],
+    [
+     "Term loan B-2",
+     "481.3",
+     "7.01%",
+     "**Oct 20, 2028**",
+     "Added 2022, $500M originally"
+    ],
+    [
+     "Asset-based revolver",
+     "0 drawn (≈$274M available)",
+     "5.33%",
+     "Earlier of Jul 31, 2030 and 91 days before the term loans mature (≈Jul 2028)",
+     "Repaid $20M in H1"
+    ],
+    [
+     "Real estate loan (non-recourse)",
+     "15",
+     "—",
+     "n/d",
+     "Excluded from the company's net debt"
+    ],
+    {
+     "cells": [
+      "**Cash**",
+      "(125.5)",
+      "",
+      "",
+      ""
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Net financial debt**",
+      "**2,261**",
+      "",
+      "",
+      "4.2× TTM adjusted EBITDA of $540M, which includes the $55M refund"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Finance lease liabilities",
+     "861",
+     "6.7%",
+     "22.5 years average",
+     "Up from $740M at Jan 31, 2026"
+    ],
+    {
+     "cells": [
+      "**Net debt including finance leases**",
+      "**3,122**",
+      "",
+      "",
+      "5.8× TTM adjusted EBITDA; 6.4× without the refund `[Derived]`"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating lease liabilities (non-current)",
+     "749",
+     "6.8%",
+     "12.0 years average",
+     "Rent is in operating income"
+    ]
+   ],
+   "note": "Sources: [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm) debt and lease notes, [Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm) net debt table. Net debt including finance leases and the without-refund multiple `[Derived]` (TTM adjusted EBITDA $540.4M less $55.1M = $485M)."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Deal",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2016",
+     "Waterworks",
+     "$116M",
+     "$198M of revenue in FY2025 at 52.9% gross margin; goodwill of $51M written off by FY2018",
+     "Mixed"
+    ],
+    [
+     "2021–22",
+     "$2.5B of term loans (B and B-2)",
+     "6.35–7.01% today",
+     "Funded $2.26B of buybacks; same loans now due Oct 2028",
+     "Poor"
+    ],
+    [
+     "2020–26",
+     "Michael Taylor Designs, Formations (and its Melrose real estate), Dennis & Leen, Joseph Jeup, Dmitriy",
+     "n/d",
+     "The assets behind RH Estates; protected by trade dress and pending design patents",
+     "Too early"
+    ],
+    [
+     "2023–26",
+     "International: RH England, Paris, Milan, London, Germany",
+     "$40–60M per flagship (management)",
+     "Drag of 340 bps in FY2026; $19M of Germany impairments in FY2024; London design pipeline ≈$7M in 8 weeks",
+     "Too early"
+    ],
+    [
+     "2026",
+     "Aspen LLC restructuring",
+     "$50M cash back",
+     "Seven LLCs wholly owned; equity-method income $18M gain; RH Guesthouse property retained",
+     "Unclear"
+    ]
+   ],
+   "note": "Sources: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [Q2 call](https://www.benzinga.com/news/26/09/61731550), [XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json) (Waterworks purchase of $116M in FY2016). Prices for the Estates acquisitions are not disclosed `[link pending]`."
+  },
+  "capital": {
+   "columns": [
+    "$M",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "H1 FY2026",
+    "Cumulative"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "3,759",
+     "3,590",
+     "3,029",
+     "3,181",
+     "3,440",
+     "1,722",
+     "18,721"
+    ],
+    [
+     "YoY",
+     "+32%",
+     "−4.5%",
+     "−15.6%",
+     "+5.0%",
+     "+8.1%",
+     "+0.5%",
+     ""
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$22.13",
+     "$19.90",
+     "$5.91",
+     "$3.62",
+     "$6.31",
+     "$2.36",
+     ""
+    ],
+    [
+     "Operating cash flow",
+     "662",
+     "404",
+     "202",
+     "17",
+     "452",
+     "198",
+     "1,935"
+    ],
+    [
+     "SBC",
+     "48",
+     "44",
+     "39",
+     "44",
+     "44",
+     "24",
+     "243"
+    ],
+    [
+     "Capex",
+     "185",
+     "174",
+     "269",
+     "231",
+     "200",
+     "85",
+     "1,144"
+    ],
+    {
+     "cells": [
+      "**Free cash flow**",
+      "477",
+      "230",
+      "(67)",
+      "(214)",
+      "252",
+      "113",
+      "**791**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Dividends",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "Buybacks",
+     "0",
+     "1,004",
+     "1,253",
+     "12",
+     "0",
+     "0",
+     "**2,269**"
+    ],
+    [
+     "% of FCF",
+     "—",
+     "437%",
+     "n/m",
+     "n/m",
+     "—",
+     "—",
+     "**287%**"
+    ],
+    [
+     "Acquisitions",
+     "0",
+     "0",
+     "0",
+     "0",
+     "32 (H1)",
+     "0",
+     "32"
+    ],
+    [
+     "Net financial debt (year-end)",
+     "(190)",
+     "924",
+     "2,290",
+     "2,566",
+     "2,358",
+     "2,261",
+     ""
+    ],
+    [
+     "Diluted shares (M)",
+     "31.1",
+     "26.6",
+     "21.6",
+     "20.0",
+     "19.8",
+     "19.7",
+     ""
+    ]
+   ],
+   "note": "FY2021 ended January 29, 2022. FCF = operating cash flow − capex `[Derived]`; net financial debt = credit facilities less cash (negative = net cash) `[Derived]`, excluding the $15M real estate loan and all leases. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json), [Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm). The cumulative row sums FY2021 to H1 FY2026."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Annual cash pay",
+     "CEO total FY2025 compensation $1.262M, ≈25× the median employee",
+     "Annual earnings before taxes (the proxy's stated driver); no discretionary bonuses paid to named officers",
+     "Small against the option grants"
+    ],
+    [
+     "2017 stock option award",
+     "1.0M shares at $50 exercise price",
+     "Stock price targets of $100, $125 and $150 over a four-year period",
+     "All hurdles passed; selling restrictions have lapsed"
+    ],
+    [
+     "2020 stock option award",
+     "700,000 shares at $385.30",
+     "Stock price targets of $500, $650 and $800, measured from May 2021 to May 2025",
+     "**$111.10 is 71% below the strike**; worthless today"
+    ],
+    [
+     "Return on invested capital",
+     "**0%**",
+     "Nothing",
+     "No ROIC, free cash flow or leverage metric in any plan"
+    ]
+   ],
+   "note": "Source: [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1528849/000110465926054988/rh-20260618xdef14a.htm) CD&A and Summary Compensation Table. The proxy describes pay as tied \"primarily to our annual earnings before taxes and our long-term stock price performance.\" Weightings of the annual plan were not re-read `[link pending]`."
+  },
+  "promises": {
+   "columns": [
+    "Promised",
+    "Where, when",
+    "Outcome"
+   ],
+   "rows": [
+    [
+     "FY2022 revenue growth of 5% to 7% and an adjusted operating margin of 25% to 26%",
+     "Q4 FY2021 letter, Mar 29, 2022 (read as a summary)",
+     "🔴 Revenue fell 4.5% and the GAAP operating margin was 20.1%; FY2023 margin 12.1%"
+    ],
+    [
+     "Buybacks as \"an excellent allocation of capital for the long-term benefit of our shareholders\"",
+     "10-Q language after the $2.0B authorization of June 2, 2022",
+     "🔴 $2.26B spent in FY2022–23 at prices of an estimated $250–400; stock $111.10; the same language is in the Aug 2026 10-Q with $201M left"
+    ],
+    [
+     "A $5–6B North America opportunity and a $20–25B global brand",
+     "FY2025 10-K and Q4 FY2025 release, spring 2026",
+     "🟡 Unproven: revenue $3.45B TTM, three flagships open, drag 340 bps, no profit date for international"
+    ]
+   ],
+   "note": "Sources: [Q4 FY2021 release](https://www.businesswire.com/news/home/20220329005940/en) (outlook as summarized), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm). Buyback prices are my range from the stock's trading range in those fiscal years `[Estimate]`."
+  },
+  "five_year": {
+   "columns": [
+    "$M",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Net revenue",
+     "3,759",
+     "3,590",
+     "3,029",
+     "3,181",
+     "**3,440**",
+     "**3,629–3,681**"
+    ],
+    [
+     "Operating income (GAAP)",
+     "927",
+     "722",
+     "366",
+     "323",
+     "387",
+     "≈350 `[Derived]`"
+    ],
+    [
+     "Operating margin",
+     "24.7%",
+     "20.1%",
+     "12.1%",
+     "10.2%",
+     "11.3%",
+     "≈9.5%"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$22.13",
+     "$19.90",
+     "$5.91",
+     "$3.62",
+     "**$6.31**",
+     "$5.29 `[Analyst consensus]`"
+    ],
+    [
+     "Net income",
+     "689",
+     "529",
+     "128",
+     "72",
+     "125",
+     "≈107"
+    ],
+    [
+     "Diluted shares (M)",
+     "31.1",
+     "26.6",
+     "21.6",
+     "20.0",
+     "19.8",
+     "≈19.7"
+    ],
+    [
+     "Net share change",
+     "+14%",
+     "−15%",
+     "−19%",
+     "−7%",
+     "−1%",
+     "≈0%"
+    ],
+    [
+     "SBC % of revenue",
+     "1.3%",
+     "1.2%",
+     "1.3%",
+     "1.4%",
+     "1.3%",
+     "≈1.3%"
+    ],
+    [
+     "Owner earnings `[Derived]`",
+     "444",
+     "190",
+     "(7)",
+     "(197)",
+     "238",
+     "—"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "11%",
+     "23%",
+     "n/m",
+     "n/m",
+     "18%",
+     "5-yr: 33%"
+    ],
+    [
+     "Buybacks vs SBC",
+     "0×",
+     "23×",
+     "32×",
+     "0.3×",
+     "0×",
+     "0×"
+    ],
+    [
+     "Free cash flow",
+     "477",
+     "230",
+     "(67)",
+     "(214)",
+     "252",
+     "$300–400M incl. asset sales and distributions"
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "69%",
+     "43%",
+     "n/m",
+     "n/m",
+     "202%",
+     "—"
+    ],
+    [
+     "Invested capital `[Derived]`",
+     "2,171",
+     "2,965",
+     "3,236",
+     "3,728",
+     "**3,974**",
+     "—"
+    ],
+    [
+     "**ROIC** (NOPAT ÷ year-end IC)",
+     "31.6%",
+     "18.0%",
+     "8.4%",
+     "6.4%",
+     "**7.2%**",
+     "—"
+    ],
+    [
+     "3-yr incremental ROIC",
+     "—",
+     "—",
+     "—",
+     "−28.7%",
+     "**−24.6%**",
+     "—"
+    ],
+    [
+     "Reinvestment (ΔIC ÷ NOPAT)",
+     "—",
+     "149%",
+     "100%",
+     "206%",
+     "86%",
+     "—"
+    ],
+    [
+     "Net debt ÷ EBITDA (ex-leases)",
+     "net cash",
+     "1.0×",
+     "4.0×",
+     "4.7×",
+     "3.7×",
+     "4.2× at Aug 1"
+    ],
+    [
+     "Interest coverage (EBIT ÷ net interest)",
+     "14.3×",
+     "6.4×",
+     "1.8×",
+     "1.4×",
+     "1.7×",
+     "1.4× (H1)"
+    ],
+    [
+     "Nearest maturity",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**Oct 20, 2028: $2.39B**"
+    ]
+   ],
+   "note": "FY2021 ended Jan 29, 2022; RH's fiscal years are named for the year they start. Invested capital = equity + credit facilities + finance and operating lease liabilities − cash; NOPAT = GAAP operating income × (1 − 26%); ROIC on year-end capital `[Derived]`. Owner earnings = operating cash flow − SBC − $150M maintenance capex (five-year Greenwald estimate: capex of $1,059M less ≈$303M growth capex) − ≈$20M finance-lease principal `[Derived]`; the swings are working capital (inventory builds in FY2023–24, a $201M cut in FY2025); five-year owner earnings of $668M are 43% of five-year net income. FY2026E net income is the Base-year model, not a company figure. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json), [Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm), consensus from [StockAnalysis](https://stockanalysis.com/stocks/rh/forecast/)."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "≈0 (existing-home sales ≈4M for four years)",
+     "Depends on housing; Friedman: \"year five\"",
+     "Premium comps diverge: Arhaus written sales +13.9%, Pottery Barn +1.8% in Q3",
+     "Ride it; \"play offense\"",
+     "Proven (flat)"
+    ],
+    [
+     "Share gain",
+     "Unclear; revenue +2.6% in Q2",
+     "5+ yrs",
+     "Friedman: Estates \"almost entirely\" new customers; no cohort data",
+     "Dominate primary bedroom, living and dining rooms first",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "Estates price point **+45%**",
+     "5 yrs",
+     "Contemporary pricing mis-cue admitted; category \"very promotional\"",
+     "Value over price; no markdowns for Estates",
+     "Scaling"
+    ],
+    [
+     "Attach / new products",
+     "Estates +2.0 / +8.0 pts in Q3 / Q4",
+     "5 yrs (50% of assortment)",
+     "Sourcebook mailed June–July; floor flip in November; no revenue disclosed",
+     "\"Could and should be half our business\"",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "−340 bps drag; London pipeline ≈$7M in 8 weeks",
+     "3+ yrs to contribute",
+     "Three flagships opened in 10 months; \"no more European openings in '27\"",
+     "Dubai may be \"number one\"",
+     "Option"
+    ],
+    [
+     "M&A",
+     "Estates acquisitions; Aspen JV unwound",
+     "—",
+     "Small, design assets",
+     "None planned",
+     "Proven (small)"
+    ],
+    [
+     "Margin",
+     "**The swing factor**: 340 → 150 bps drag, opening costs $48M → $18M",
+     "2–4 yrs",
+     "Ex-refund Q2 operating income −59% YoY; underlying gross margin −320 bps",
+     "\"ROIC return to where it was at our peak\"",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "≈0; no buybacks since FY2023",
+     "—",
+     "$201M authorization left; debt is the priority",
+     "\"Substantial optionality\" (10-Q)",
+     "Proven (2022–23, negative)"
+    ]
+   ],
+   "note": "Sources: [Q2 call](https://www.benzinga.com/news/26/09/61731550), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm), [WSM Q3 8-K](https://www.sec.gov/Archives/edgar/data/0000719955/000071995526000244/exhibit991fy2026q3earnings.htm), Arhaus Q3 2026 release (Nov 5) via [Finviz](https://finviz.com/news/416537/arhaus-reports-third-quarter-2026-financial-results). The Base leans on the Estates, margin and share-count rows; the Bull needs a housing recovery as well."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Branding** (luxury positioning, ≈$10,000 average order) with a **cornered resource** (landmark real estate and now the Estates design houses)",
+     "Customers pay a premium for a curated gallery experience; trade program rebuilt and volumes \"offset the discount\"; Estates assets protected by trade dress and pending design patents"
+    ],
+    [
+     "Trend",
+     "**Stable**, with one adverse number",
+     "Underlying Q2 gross margin 42.3% vs 45.5% (−320 bps) in a \"very promotional\" category; revenue +2.6% against Pottery Barn +1.8% and Arhaus comparable written sales +13.9%. The call turns on whether Estates restores margin in Q4"
+    ],
+    [
+     "Profit pool",
+     "Landlords and lenders take the margin",
+     "Net interest of $51M a quarter plus rent on 12-year operating leases and 22-year finance leases; Friedman expects \"a higher-cost world\" for six to twelve months (oil, freight)"
+    ],
+    [
+     "Customer",
+     "Affluent homeowners, designers and the trade; a membership program",
+     "Average order ≈$10,000; London design job of $1.1M; no retention or CAC disclosed; Estates demand \"almost entirely\" new customers (unverified)"
+    ]
+   ],
+   "note": "Sources: [Q2 call](https://www.benzinga.com/news/26/09/61731550), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [WSM Q3 8-K](https://www.sec.gov/Archives/edgar/data/0000719955/000071995526000244/exhibit991fy2026q3earnings.htm), Arhaus Q3 2026 via [Finviz](https://finviz.com/news/416537/arhaus-reports-third-quarter-2026-financial-results). Gross margin comparison `[Derived]`. RH is not a scale player: it does not share scale gains with customers; it prices for exclusivity."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Williams-Sonoma** (Pottery Barn, West Elm)",
+     "Q3 comparable brand revenue +5.1%, Pottery Barn +1.8%; FY comps guide +4% to +6.5%",
+     "Takes the mid-luxury buyer; also booked a $29M tariff refund in Q3. Cleaner balance sheet"
+    ],
+    [
+     "**Arhaus**",
+     "≈$1.5B; Q3 comparable written sales +13.9%, client deposits +28%; SG&A +14.8%",
+     "Same premium customer, no leverage; shows demand exists but profit does not follow it automatically"
+    ],
+    [
+     "**Wayfair, Ethan Allen, Italian ateliers**",
+     "Online breadth; traditional furniture; ultra-premium",
+     "Wayfair is the downturn alternative; Ethan Allen sells the classic aesthetic Estates targets; 1stDibs and antiques bound Estates pricing"
+    ],
+    [
+     "**Knock-offs**",
+     "Online reproductions",
+     "Friedman: Estates is \"very defendable\" through design patents; the industry has 150 years of mixed success in court (Zelman)"
+    ]
+   ],
+   "note": "Sources: [WSM Q3 8-K](https://www.sec.gov/Archives/edgar/data/0000719955/000071995526000244/exhibit991fy2026q3earnings.htm), [Arhaus Q3 2026](https://finviz.com/news/416537/arhaus-reports-third-quarter-2026-financial-results), [Q2 call](https://www.benzinga.com/news/26/09/61731550) (Zelman exchange). Arhaus scale from its FY2026 revenue guide of $1.465–1.485B. Wayfair and Ethan Allen figures were not refreshed for this update `[link pending]`."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Refinancing wall** `[NEW as a dated risk]`: $2.39B of term loans and the revolver (≈Jul 2028) fall due within 23 months of today; coverage 1.4×",
+     "Very high",
+     "Med",
+     "Partly (stock −85% from peak)",
+     "FY2026 year-end net debt above $2.2B, or equity issued (test 2)"
+    ],
+    [
+     "**Estates is a miss or a delayed hit**: Q4 growth needs +8 points of Estates and +6.5 of backlog on +2.6% Q2",
+     "High",
+     "Med",
+     "Partly",
+     "Q3 release growth under +5% or Q4 guide cut (test 1)"
+    ],
+    [
+     "**Housing turnover stays near 4M a year into 2028**",
+     "High",
+     "Med",
+     "Mostly",
+     "Margin guide for FY2027 under 17% EBITDA (test 3)"
+    ],
+    [
+     "**Earnings quality**: refund 51% of Q2 operating income; $50M of unplanned oil and freight cost offsets it in H2",
+     "Med",
+     "High",
+     "**Not priced in** by consensus EPS headline",
+     "Q3 gross margin ex-refund below 42%"
+    ],
+    [
+     "**Key-person and control**: Friedman owns ≈24% (with options), chairs the board; sold $20.7M at $165 in July; no succession plan disclosed",
+     "High",
+     "Low",
+     "No",
+     "Departure or a role change"
+    ],
+    [
+     "**International executes late**: Germany impairments in FY2024; Paris, Milan and London ramping",
+     "Med",
+     "Med",
+     "Partly",
+     "Drag in 2027 above 250 bps"
+    ],
+    [
+     "**Tariff regime**: IEEPA struck down Feb 2026; replacement tariffs set to expire after 150 days without Congress",
+     "Med",
+     "Med",
+     "Partly",
+     "A new tariff above 15% on RH's top sourcing countries"
+    ],
+    [
+     "**Shareholder litigation** over buyback and tariff disclosure",
+     "Low-Med",
+     "Med",
+     "No",
+     "A settlement disclosed above $50M"
+    ]
+   ],
+   "note": "Risk factors from the [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm) Item 1A filtered for decision materiality; 10-K Items 1A and 7 for FY2021–FY2024 were not re-read for this update. Sources: [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [OpenInsider](http://openinsider.com/screener?s=RH). The litigation is generic in the 10-Q; no amount is disclosed."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 **About Dec 10, 2026** (unconfirmed; Yahoo estimate)",
+     "Q3 FY2026 release and call",
+     "Test 1: growth vs +5% and the Q4 outlook; gross margin without the refund; any word on the 2028 loans"
+    ],
+    [
+     "📅 Nov–Dec 2026",
+     "Estates floor flip in 75–85% of galleries",
+     "Weekly demand evidence; lifts of 50–100% per Friedman"
+    ],
+    [
+     "📅 Late 2026 / early 2027",
+     "RH Compound in Naples, FL opens",
+     "First test of the half-cost format and a 12–18 month payback"
+    ],
+    [
+     "📅 **About late March 2027**",
+     "Q4 FY2026 release and FY2027 outlook",
+     "Tests 2 and 3: net debt ≤ $2.2B and EBITDA margin ≥ 17%"
+    ],
+    [
+     "📅 2027",
+     "Houston multi-story gallery; international drag to 150 bps; capex $175–200M",
+     "The last big build and the first clean year"
+    ],
+    [
+     "📅 **Oct 2027 – Jul 2028**",
+     "Window to refinance, extend or repay the term loans and the revolver",
+     "The decision the stock is waiting for"
+    ]
+   ],
+   "note": "Sources: [Q2 letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm) (capex, Compounds, Houston), [Q2 call](https://www.benzinga.com/news/26/09/61731550) (November flip), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm) (maturities), [Yahoo Finance](https://finance.yahoo.com/quote/RH/) (earnings date estimate; the company had not announced a date as of Nov 27)."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$111.10 on Nov 27; 52-week range $98.94–$239.40 (intraday); −41% since Aug 4 ($188.20); −85% total return since the Sep 9, 2021 high of $725; market cap ≈$2.1B on 18.9M shares, ≈$2.2B on 19.7M diluted `[Derived]`; EV ≈$6.1B including leases ([StockAnalysis](https://stockanalysis.com/stocks/rh/statistics/))"
+    ],
+    [
+     "Analysts",
+     "20, consensus Hold (4 Strong Buy, 3 Buy, 11 Hold, 2 Sell); mean target $163.76, median $155, range $81–$258 ([StockAnalysis](https://stockanalysis.com/stocks/rh/forecast/)). Since Sep 10: JPMorgan $212 → $190 (Buy), Stifel $130 → $120 (Hold), Goldman $164 → $140 (Hold), Citi $166 → $155 (Hold); TD Cowen $190 (Buy). FY2026 EPS $5.29, FY2027 $8.45 `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "4.45M shares, **28.75% of float**, 5.4 days to cover, down from 5.45M a month earlier ([StockAnalysis](https://stockanalysis.com/stocks/rh/statistics/)); the prior page's 42.2% was a Fintel figure on a different base"
+    ],
+    [
+     "Insiders",
+     "Aug 6 – Nov 27: one director sold 1,000 shares at $132.00 (Sep 22). Earlier in 2026: Friedman sold 125,000 at $165.35 (−$20.7M, Jul 6); director Alberini bought 11,388 at $160.90 (+$1.8M, Jun 29) ([OpenInsider](http://openinsider.com/screener?s=RH))"
+    ],
+    [
+     "BAIT",
+     "**Behavioral** (strong): −85% from peak, −41% in 16 weeks, 28.75% of float short. **Technical** (moderate): shorts are covering and the stock trades as a rate proxy. **Analytical** (weak): the 4.2× leverage and the 2028 date are on every screen. **Informational** (weak): the call did not address the loans. Double, moderate"
+    ]
+   ],
+   "note": "Prices from [Yahoo Finance](https://finance.yahoo.com/quote/RH/) and the Yahoo chart API (closes). Share counts: 18,931,251 outstanding at Aug 1 ([10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm)); diluted 19.67M for Q2."
+  }
+ },
+ "charts": {
+  "since_peak": {
+   "type": "line",
+   "file": "series/since_peak.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    250
+   ],
+   "tableEvery": 26,
+   "aria": "Total return of RH, Williams-Sonoma and the S&P 500 from September 9, 2021, RH's all-time closing high, to November 27, 2026",
+   "note": "Weekly (Friday) total return, dividends reinvested, September 9, 2021 (RH's closing high of $725.00) = 100; last point Nov 27, 2026. RH paid no dividends. Source: [Yahoo Finance](https://finance.yahoo.com/quote/RH/history/) via prices.py. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "Excluding the refund",
+    "Tariff refund"
+   ],
+   "unit": "$M",
+   "valueLabel": "Amount",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "Gross profit",
+     "values": [
+      389.8,
+      55.1
+     ]
+    },
+    {
+     "label": "Operating income",
+     "values": [
+      52.5,
+      55.1
+     ]
+    },
+    {
+     "label": "Adj. EBITDA",
+     "values": [
+      123.5,
+      55.1
+     ]
+    }
+   ],
+   "aria": "Share of Q2 FY2026 gross profit, operating income and adjusted EBITDA that came from the $55.1 million IEEPA tariff refund",
+   "note": "Q2 FY2026 (quarter ended Aug 1, 2026): reported gross profit $444.9M, operating income $107.6M, adjusted EBITDA $178.5M, each including the $55.1M refund. Source: [Q2 shareholder letter](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm). Built with Claude."
+  }
+ },
+ "sources": [
+  {
+   "label": "Q2 FY2026 results and shareholder letter, 8-K Ex-99.2 (Sep 10, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm"
+  },
+  {
+   "label": "Q2 FY2026 10-Q (Sep 10, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm"
+  },
+  {
+   "label": "Q2 FY2026 earnings call transcript (Benzinga, automated)",
+   "url": "https://www.benzinga.com/news/26/09/61731550"
+  },
+  {
+   "label": "FY2025 10-K (Apr 1, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm"
+  },
+  {
+   "label": "2026 DEF 14A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926054988/rh-20260618xdef14a.htm"
+  },
+  {
+   "label": "Q4 FY2025 release, 8-K Ex-99.2 (Mar 31, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926037775/rh-20260331xex99d2.htm"
+  },
+  {
+   "label": "Q4 FY2021 results and shareholder letter (Mar 29, 2022)",
+   "url": "https://www.businesswire.com/news/home/20220329005940/en"
+  },
+  {
+   "label": "SEC XBRL company facts (RH)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json"
+  },
+  {
+   "label": "Yahoo Finance quote",
+   "url": "https://finance.yahoo.com/quote/RH/"
+  },
+  {
+   "label": "StockAnalysis statistics (short interest, shares)",
+   "url": "https://stockanalysis.com/stocks/rh/statistics/"
+  },
+  {
+   "label": "StockAnalysis forecast (analysts)",
+   "url": "https://stockanalysis.com/stocks/rh/forecast/"
+  },
+  {
+   "label": "OpenInsider: RH Form 4 filings",
+   "url": "http://openinsider.com/screener?s=RH"
+  },
+  {
+   "label": "Williams-Sonoma Q3 FY2026 release, 8-K Ex-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000719955/000071995526000244/exhibit991fy2026q3earnings.htm"
+  },
+  {
+   "label": "Arhaus Q3 2026 results (Finviz)",
+   "url": "https://finviz.com/news/416537/arhaus-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "label": "FRED 10-year Treasury (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  },
+  {
+   "label": "Base rates (compounding.md)",
+   "url": "../../../frameworks/compounding.md"
+  }
+ ],
+ "vars": {},
+ "scenarios": {
+  "note": "Exit multiples apply to FY2031 adjusted EPS (SBC is expensed in it, so EPS ≈ owner earnings). Operating margins are GAAP-adjusted after SBC. Net interest and other is ≈$(202)M in the base year; the case 'corporate' line carries the change in net interest by FY2031 (Bull −0.8% of sales, a ≈$45M saving; Base −0.3%, ≈$15M; Bear +2.3%, ≈$85M extra) after debt paydown, refinancing spreads and finance-lease growth. Tax 27% in the base year (26% Base, 25% Bull, 28% Bear). The base year uses the FY2026 outlook midpoint on 19.67M diluted shares, so base EPS ≈$5.46 includes ≈$19M of tariff-refund benefit `[Derived]`. Priced-in and Hurdle are solved along Bear→Base at 13×. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026E revenue is the guide midpoint and the margin is my estimate from the adjusted EBITDA guide `[Management guidance]` `[Estimate]`; later years are the author's Base `[Estimate]`."
+ },
+ "return_math": {
+  "price_implied": "At 11%, spot needs FY2031 EPS of [[Priced-in.eps]] at 13× ([[Priced-in.cagr]] a year), 92% of the way from my Bear to my Base: the stock prices the recovery, not a collapse. Perpetual cross-check: ≈$0.3B of steady-state free cash flow (adjusted operating income less interest, after tax, plus D&A less maintenance capex) on a ≈$6.1B EV including leases is a ≈5% yield, which at 11% prices ≈6% growth forever, more than the Treasury yield `[Derived]`.",
+  "epv": "≈$87 a share: FY2026 revenue at the 12.5% normalized margin less $202M of interest, after tax, capitalized at 11% with no growth is ≈$1.7B on 19.7M shares `[Derived]`. About 22% of the price pays for growth. The Bear ([[Bear.value]]) sits far below the floor because it assumes the 2028 loans reprice to ≈9.5% and the margin stays at the FY2026 level.",
+  "base_rate": "The Bull needs ≈9% nominal sales growth (≈6.5% real) from a $3.7B base; 47.8% of companies in the $3–4.5B bucket clear 5% real and 22.6% clear 10% ([compounding.md](../../../frameworks/compounding.md)). Plausible, not probable. The Base's 6% nominal (≈3.5% real) is below the median real growth for the $4.5–7B bucket (4.1%): Probable.",
+  "terminal_growth": "Implied perpetual growth at 11%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]; all below the 4.94% Treasury, and the Bear's is consistent with a no-growth story.",
+  "year_ten": "By FY2031 Estates is half the assortment in the Bull and a quarter in the Base, and the margin recovery is finished. Growth after that is housing, new galleries and the buyback, perhaps 5–7%. The 13× multiple is not doing the work; the recovery is, and it is a one-time step, not a rate to extrapolate.",
+  "rr_note": ". The Bear is a flat business refinancing at 9.5%, which leaves a sliver of equity; the R/R is flattered by how little the Bear is worth.",
+  "note": "Computed rows come from model.json."
+ }
+}

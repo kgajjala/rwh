@@ -76,7 +76,7 @@
 | 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $119 vs. $84.00 = **+41%**, no dividend; **7.2%/yr vs the 13% hurdle**. $14B of AI-cloud contracts at a ~13% IRR, $3.5B of 2026 capex, owner earnings at a five-year low | 🟡 **Watch (entry ≤$64) / Hold** | 📅 Q4 ~Feb 2027 |
 | 11 | ZG | Moderate (post-Q1; FTC overhang) | Triple (B+A-Strong, I-Mod) | PW EV $75 (5-yr); R/R ~4:1 — Q1 beat-and-buyback ($626M record) + Showcase 4.3%; FTC motion-to-dismiss DENIED May 7 escalates risk | **Initiate <$50** / **Hold (selective add $38–45)** | Q2 2026 — early Aug 2026 |
 | 12 | SN | Moderate-High (Q1 beat-and-raise) | Triple (A-Mod-Strong, B+I+T-Mod) | PW EV $150 (5-yr); R/R 2.7:1 — Q1 (May 6) +15.6% rev / intl +31.6% accelerating; FY26 raised; SEA tariff 20%→10% | **Initiate / Hold-Add weakness**; entry $95–110 | Q2 2026 — Aug 2026 |
-| 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $192 vs. $168.36 = +14% (18mo); R/R ~3.7:1 — Iran/Hormuz Q2 guide cut + $3.6B Q1 buyback (130% pace step-up) | **Initiate** / **Add** | Q2 2026 — late July 2026 |
+| 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
 | 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $549 (5-yr); R/R 2.7:1 — Q1 op +18%; cash $397B record; Q1 buyback only $235M; first Abel mtg May 3 no deployment target | **Initiate** / **Hold** (softened from Hold-Add) | Q2 2026 — Aug 2026 |
 | 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $680 (5-yr) vs. $489.93 = **+39%** (~7%/yr); R/R **~5:1** (Bull $850 / Bear $420) — May 21 Investor Day 2030 targets (35–40% GM, >20% op margin, 1B MAU) + landmark UMG AI-covers deal de-risked label/AI; **+17% to ~$490 closed the deep-value entry** | **Watch** / **Hold** | Q2 2026 — late July 2026 |
 | 15 | RKT | Moderate-High (post-Q1; verb upgrade) | Double (B+A; B-Strong, A-Mod-Strong) | PW EV $25.80 (5-yr); R/R 3.6:1 — Q1 most-profitable in 4 yrs (EBITDA $738M / 26%); Mr. Cooper synergies pulled 1 yr forward; Redfin attach 45% w/ line-of-sight 50% | **Add** / **Hold-Add** (verb upgrade Speculative→Add) | Q2 2026 — Aug 2026 |
@@ -86,7 +86,7 @@
 | 19 | TREX | Moderate (post-Q1 channel de-risk) | Double (B+A-Mod) | PW EV $58 (5-yr); R/R 3.7:1 — Q1 (May 7) beat; channel inv 30–40 days vs. 90–120 historical = thesis-break trigger DE-RISKED ✅; capex cut $224M→$100–120M | **Initiate** / **Hold (add <$37)** | Q2 2026 — Aug 2026 |
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
 | 19c | AMCR | Moderate (income-compounder) | Double (B+A) | PW EV $57 vs. $39.93 = **+43%** (5yr) + 6.51% div = ~$70 total-return PW EV; R/R **~6:1** (Bull $85 / Bear $28); short int 7.85% / 9.0 days at 1-yr high | **Initiate <$44 / Hold**; entry $36–44 (6%+ yield) | Q4 FY26 — ~Aug 2026 |
-| 20 | RH | Moderate | Double (B-Strong, T-Mod via 35.6% short) | PW EV $208 vs. $137.51 = +51% (4yr / ~11%/yr); R/R ~3.4:1 | **Watch / selective Initiate**; add aggressively below $115 | Q1 FY2026 — early June 2026 |
+| 20 | RH | Moderate | Double (B-Strong, T-Mod via 35.6% short) | PW EV $196 vs. $111.10 = **+76%**; **12.0%/yr vs the 13% hurdle** (fragile); R/R 3.5:1. $2.4B loans due Oct 2028 | 🟡 **Watch (entry ≤$106) / Hold** | Q3 FY2026 — ~Dec 10, 2026 |
 | 20b | LOW | Moderate (housing-recovery + FBM integration call) | Double (B+A-Mod) | PW EV $322 vs. $214 = **+50% (5yr / ~10.7%/yr)**; R/R **~4.9:1** (Bull $500 +134% / Bear $155 –28%) — #2 US home improvement near 52-wk low; ~17× FY26E P/E (6× discount to HD); housing lock-in + FBM ($8.8B, 13.4× EBITDA) integration risk priced in; Dividend King (63 consec. raises) | **Initiate / Hold-Add**; entry ≤$260 | Q2 FY2026 — ~Aug 2026 |
 | 21 | CELH | Moderate (post-Q1 mixed) | Triple (B-Strong, A+T-Mod) | PW EV $52 (5-yr); R/R 3.7:1 — Q1 (May 7) rev $782.6M (+138%, in-line) / EPS $0.41 beat; Alani Nu +60% pro forma; CELSIUS brand only +6%; GM 48.3% vs. 52.3%; no Q2 quant guide | **Watch / Initiate small** / **Hold** | Q2 2026 — Aug 2026 |
 | 22b | CMG | **Moderate** | **Single (B)** | PW EV $42 vs. **$31.89** = **+31%**, no dividend; **5.6%/yr vs the 13% hurdle**. Traffic held (+0.8%) but restaurant margin 23.3% and Q4 guided under 22%; the 16% rebound outran the value | 🟡 **Watch / Hold**; entry **≤$23** | 📅 Q4 + FY27 guide — early Feb 2027 |
@@ -240,7 +240,7 @@
 | CHWY | **$18.27** (9/25/26) | $14 (30%) | $37 (50%) | $60 (20%) | **~$34.70** | **+90% (5yr); 13.7%/yr vs 13% hurdle; R/R 9.8:1** |
 | DKS | **$164.41** (11/27/26) | $111 (25%) | $235 (55%) | $356 (20%) | **~$228** | **+39% + 3.0% div (5yr) = 9.8%/yr vs 13% hurdle; R/R 3.6:1** |
 | LOW | $214 (5/30/26) | $155 (30%) | $350 (50%) | $500 (20%) | ~$322 | +50% (5yr / ~10.7%/yr); R/R ~4.9:1 |
-| BKNG | $180.25 | $135 (20%) | $190 (50%) | $250 (30%) | ~$195.50 | +8.5% (18mo) |
+| BKNG | **$150.39** (11/27/26) | $106 (30%) | $264 (50%) | $370 (20%) | **~$238** | **+58% (5yr); 10.7%/yr vs 13% hurdle; R/R 4.9:1** |
 | BRK.B | $469.32 | $405 (25%) | $550 (45%) | $650 (30%) | ~$543 | +15.7% (3yr) |
 | LLY | $883.96 | $700 (20%) | $1,015 (50%) | $1,300 (30%) | ~$1,037.50 → ~$1,183 (post-orforglipron) | +17.4% to +34% (18mo) |
 | WING | $165.64 | $130 (35%) | $190 (45%) | $270 (20%) | ~$185 | +12% (18mo) |
@@ -275,7 +275,7 @@
 | TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |
 | DELL | **$405.37** (8/1/26) | $195 (25%) | $368 (55%) | $576 (20%) | **~$366** | **–10% (5yr); R/R ≈0.8:1** — stock above PW EV |
 | UBER | **$75.76** (9/4/26) | $55 (30%) | $190 (50%) | $330 (20%) | **~$178** | **+134% (5yr / 18.6%/yr); R/R 12.2:1** |
-| RH | $137.51 | $60 (25%) | $230 (50%) | $400 (25%) | ~$208 | +51% (4yr); R/R ~3.4:1 |
+| RH | **$111.10** (11/27/26) | $18 (30%) | $207 (50%) | $433 (20%) | **~$196** | **+76% (5yr); 12.0%/yr vs 13% hurdle; R/R 3.5:1** |
 | LULU | **$100.25** (9/4/26) | $60 (35%) | $135 (45%) | $230 (20%) | **~$128** | **+27% (5yr / ≈+5.0%/yr), no dividend; R/R 3.2:1** |
 | KGS | **$44.69** (11/13/26) | $25 (30%) | $67 (55%) | $131 (15%) | **~$64** | **+43% + 4.6% div (5yr) = 11.9%/yr vs 13% hurdle; R/R 4.4:1** |
 | SBUX | **$103.67** (10/30/26) | $67 (25%) | $122.50 (50%) | $145 (25%) | **~$114** | **+10% + 2.43% div (5yr); 4.4%/yr vs 13% hurdle; R/R 1.1:1** |

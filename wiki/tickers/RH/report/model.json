@@ -1,0 +1,107 @@
+{
+ "spot": 111.1,
+ "dps": 0.0,
+ "discount_rate": 0.11,
+ "hurdle": 0.13,
+ "risk_free": 0.0494,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "RH": "RH (RH Segment and Waterworks)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.01967,
+  "corp_pct": 0.0,
+  "other": -0.202,
+  "tax": 0.27,
+  "segments": {
+   "RH": {
+    "rev": 3.655,
+    "margin": 0.0955
+   }
+  },
+  "sbc_pct": 0.012,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 14,
+   "basis": "eps",
+   "tax": 0.25,
+   "dilution": 0.008,
+   "buyback": 0.018,
+   "corp_pct": -0.008,
+   "segments": {
+    "RH": {
+     "g": 0.09,
+     "m": 0.165
+    }
+   },
+   "tier": "Plausible",
+   "story": "Estates becomes the half of the assortment Friedman predicts, housing turnover recovers from 2028, and the three flagships ramp: sales grow about 9% a year to ≈$5.6B at a 16.5% operating margin, about two-thirds of the way back to FY2022's 20%. Capex of $175–200M and asset sales repay ≈$1.2B, so net interest falls by ≈$45M after lease growth, and buybacks resume once leverage is under 3×. FY2031 adjusted EPS × 14."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 13,
+   "basis": "eps",
+   "tax": 0.26,
+   "dilution": 0.008,
+   "buyback": 0.008,
+   "corp_pct": -0.003,
+   "segments": {
+    "RH": {
+     "g": 0.06,
+     "m": 0.125
+    }
+   },
+   "tier": "Probable",
+   "story": "Sales grow ≈9% in FY2027 on Estates and the backlog, then 4–5% a year with a still-weak housing market, to ≈$4.9B; operating margin rises from ≈9.5% to 12.5%, the FY2020–25 median, as the international drag falls from 340 bps to ≈100 bps and gallery opening costs fall from $48M to $18M. About $0.8B of debt is repaid and the October 2028 loans are refinanced about 1.3 points higher, but lease growth offsets most of it, so net interest falls only ≈$15M. Shares are flat. FY2031 adjusted EPS × 13."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 9,
+   "basis": "eps",
+   "tax": 0.28,
+   "dilution": 0.02,
+   "buyback": 0.0,
+   "corp_pct": 0.023,
+   "segments": {
+    "RH": {
+     "g": 0.0,
+     "m": 0.095
+    }
+   },
+   "tier": "Probable",
+   "story": "Housing turnover stays near 4M a year through 2029 and Estates only offsets the promotional drag: sales flat at ≈$3.65B and operating margin 9.5%, the FY2026 level, because international losses persist. The $2.4B of October 2028 loans are refinanced at about 9.5% (≈3 points above today), adding ≈$85M of interest with the lease growth, and equity is issued at low prices (2% a year net dilution). FY2031 adjusted EPS × 9."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (11%/yr)",
+   "target_return": 0.11,
+   "pe": 13,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 13,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  }
+ },
+ "optionality": []
+}

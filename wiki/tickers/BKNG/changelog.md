@@ -4,6 +4,31 @@
 
 ---
 
+## [2026-11-29] — Material update and v7 migration (Q2 and Q3 2026, FTC charge, $9.9B buybacks)
+
+**Trigger**: Q2 2026 results (Aug 4) and Q3 2026 results (Nov 3), a $1.0B FTC charge disclosed in the Q3 10-Q, nine-month repurchases of $9.9B, and a stock down from $168.36 (Apr 30) to $150.39 (Nov 27). Page migrated from v3.0 to a v7 full deep dive; the update note is `report/updates/2026-11-29.md`.
+**Sources**: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm), [Q2 call](https://s25.q4cdn.com/383369491/files/doc_financials/2026/q2/BKNG-Q2-2026-Earnings-Call-Transcript.pdf), [Q3 call](https://www.tradingkey.com/news/transcripts/262270389-), [Nov 13 8-K](https://www.sec.gov/Archives/edgar/data/1075531/000110465926127223/tm2629703d1_8k.htm), [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm); stored in `raw/BKNG/` with gaps in `raw/BKNG/SOURCES.md`.
+
+### Scorecard
+- Middle East disruption does not persist past Q3 2026 — 🔴 Fail — Q3 room nights +6.7% beat the guide, but the Q4 guide (+1% to 3%) assumes the effects last through year end; the pre-committed move toward Exit was not applied (the drag is airfares and long-haul, and the verb falls to Watch on valuation)
+- Room nights below 5% for two consecutive quarters — 🟡 Pending — Q2 +5%, Q3 +6.7%, Q4 guided +1% to 3%
+- Buyback cadence stays above $6B a year — ✅ Pass — $9.9B in nine months
+
+### Changed
+- Horizon and method: 18-month targets replaced by the five-year adjusted-EPS model; Bear probability 20% → 30%, Bull 30% → 20%
+- Base year FY2026: revenue ex-FTC about $29.1B, adjusted operating margin 34.7%, EPS about $10.1; Base 6.5% growth, flat margin, 15× exit
+- New facts: $900M FTC revenue reduction plus $100M accrual; EUR 3.55B notes at 3.95% to 5.00%; net debt $1.5B → $3.9B; direct mix flat in the mid-50s while SEO declines; Expedia–Muse deal (Sept 23); insiders sold, none bought
+- Three new tests (direct mix and marketing; 2027 EPS outlook; Q4 buyback and leverage) replace the old triggers
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $192 (18 months) → $238 (five years) · **PW return/yr**: n/a → 10.7% (hurdle 13%) · **R/R**: 3.7 → 4.9 · **BAIT**: Triple → Double (B+A), Moderate
+- **Verbs**: non-holder Watch (entry ≤$136) · holder Hold. Outsider grade unchanged (Outsider-leaning).
+
+**Next trigger**: Q4 2026 results and the 2027 outlook, February 2027 (date not yet announced).
+
+---
+
 ## [2026-05-01] — Earnings Q1 2026 — beat-and-cut on Iran/Hormuz; $3.6B Q1 buyback acceleration
 
 **Trigger**: Q1 2026 earnings print Apr 28, 2026. Revenue $5.53B (+16%) and EPS $1.14 beat; **Q2 guide cut** (room nights +2–4% vs. Q1 +6%) on assumed Iran/ME travel disruption through end-June; **$3.6B Q1 buyback** (~$14B annualized vs. prior $6B/yr cadence). Stock –6.6% to $168.36 (Apr 30 close).

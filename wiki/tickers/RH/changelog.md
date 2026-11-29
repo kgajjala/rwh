@@ -4,6 +4,32 @@
 
 ---
 
+## [2026-11-29] — Q2 FY2026 earnings + v7 migration
+
+**Trigger**: Q2 FY2026 results and shareholder letter (Sep 10, 2026) and the 115-day window since the last entry (Aug 6 → Nov 29): a refund-assisted quarter, a guide that needs a +16–21% fourth quarter, a 41% decline in the stock ($188.20 → $111.10), and a material event on a v3 page, so the update is done as a v7 full deep dive.
+**Sources**: [Q2 8-K Ex-99.2](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910xex99d2.htm), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm), [Q2 call (Benzinga, automated)](https://www.benzinga.com/news/26/09/61731550), [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1528849/000110465926054988/rh-20260618xdef14a.htm), SEC XBRL company facts, Yahoo / StockAnalysis / OpenInsider; files in `raw/RH/` (labelled extracts) and gaps in `raw/RH/SOURCES.md`.
+
+### Scorecard
+- RH Estates H2 contribution not materially below ≈$100M — 🟡 Pending — guide implies ≈$85M (Q3 +2.0 pts, Q4 +8.0 pts)
+- FY2026 adjusted EBITDA margin not below 12% — ✅ Pass — guide raised to 15.0–16.2% (includes ≈$19M of refund benefit)
+- Net financial debt not above $2.5B and no equity raised — ✅ Pass — $2.26B at Aug 1, no issuance
+
+### Changed
+- Report migrated v3.0 → v7.0 (deep dive, `report/` sources, three new dated tests: Q3 release growth and Q4 outlook; year-end net debt ≤ $2.2B with no equity; FY2027 EBITDA margin guide ≥ 17%).
+- Q2 profit quality: operating income $107.6M reported, $52.5M without the $55.1M tariff refund (−59% YoY); gross margin 42.3% without it vs 45.5%.
+- Model rebuilt on adjusted EPS after interest (was EV/EBITDA): Bull $433 (20%) / Base $207 (50%) / Bear $18 (30%); the $2.39B of term loans due Oct 20, 2028 is now a dated risk and drives the Bear.
+- Short interest 42.2% (Fintel) → 28.75% of float (StockAnalysis, 4.45M shares, down from 5.45M); analysts Hold, mean target $172.94 → $163.76; no insider buys, one director sale of 1,000 shares at $132.
+- Outsider grade unchanged (Anti-Outsider); guidance grade Mixed.
+
+### Status
+- **Thesis**: Unchanged (recovery mechanics intact, profit quality weaker than the headline, balance-sheet date now explicit)
+- **PW EV**: $229 → $196 · **PW return/yr**: 4% → 12.0% (hurdle 13%) · **R/R**: 1.9 → 3.5 · **BAIT**: Double (B+T), unchanged; B Moderate-Strong → Strong
+- **Verbs**: non-holder Watch (entry ≤$106) · holder Hold. Probability-fragile (break-even Bear odds 26% vs 30%).
+
+**Next trigger**: Q3 FY2026 release, about Dec 10, 2026 (date unconfirmed); then the Q4 release and FY2027 outlook, about late March 2027.
+
+---
+
 ## [2026-08-06] — Q1 FY2026 Earnings + International Gallery Openings + Goldman Upgrade
 
 **Trigger**: 102-day lookback window (April 26 → August 6) covering Q1 FY2026 earnings, two major gallery openings, RH Estates launch, Goldman Sachs upgrade, Friedman insider sale, and short interest increase.

@@ -1,0 +1,10 @@
+LABELLED EXTRACT. Source: RH Form 10-Q for the quarter ended Aug 1, 2026, filed 2026-09-10.
+https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm  (read in the built-in browser 2026-11-29)
+- Shares issued and outstanding Aug 1, 2026: 18,931,251 (Jan 31: 18,818,976).
+- Debt (face): Term loan B $1,905.0M at 6.35%; Term loan B-2 $481.25M at 7.01%; ABL $0 drawn; total credit facilities $2,386.25M. Term Loan B and B-2 both mature October 20, 2028. ABL revolver matures at the earlier of July 31, 2030 and 91 days before the final maturity of the term loans (i.e. about July 2028). Incremental ABL availability $274M at Aug 1.
+- ABL fixed-charge-coverage covenant (1.0x) applies only if availability falls below the greater of $40M and 10% of the borrowing base; in compliance.
+- Finance lease liabilities $860.9M at Aug 1 (Jan 31: $740.1M); weighted-average finance lease rate 6.7%, remaining term 22.5 years; operating leases 12.0 years at 6.8%.
+- Share repurchase program: $2,450M authorized; $201M remains at Aug 1, 2026. No repurchases in H1 FY2026 (none in the cash flow statement). FY2023 repurchases $1,253M.
+- IEEPA: Supreme Court invalidated the tariffs in Feb 2026; RH filed for $69M of refunds in April 2026, received $67M plus $2.4M interest in Q2; $55M reduction of COGS, $14M reduction of inventory cost.
+- May 2026 Aspen LLC restructuring: $50M cash distribution ($42M recorded as return of equity-method investment in Q2); the seven remaining member LLCs became wholly owned.
+- Legal proceedings: the 10-Q describes ordinary-course matters including "securities class action litigation" generically; no settlement or judgment amount disclosed.

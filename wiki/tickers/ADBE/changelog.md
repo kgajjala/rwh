@@ -4,6 +4,22 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-10-21 → 2026-11-29
+**Snapshot**: price **$234.79** (Nov 27 close, [Yahoo](https://finance.yahoo.com/quote/ADBE/); -8.2% vs. $255.69) · 52-wk $190.12–$362.71, -35.2% from high · short interest 18.06M shares (+7.8% vs. 16.76M prior; 4.5 days to cover, 4.65% of float, [StockAnalysis](https://stockanalysis.com/stocks/adbe/statistics/); settlement date not shown) · consensus $266.91, Hold, 39 analysts ([StockAnalysis](https://stockanalysis.com/stocks/adbe/forecast/))
+**Tests**: all three 🟡 Pending. None can resolve before the Q4 print and FY27 guide on 📅 Dec 9; Chakravarthy becomes CEO Dec 1.
+**Dismissed**:
+- Adobe MAX (Nov 10-12): Firefly Design, Graph and Builder betas and a wider Creative Agent. No plan prices, credit amounts, free-to-paid conversion rate or paid Firefly count were disclosed, so test 1 is untouched.
+- Disney multi-year alliance (Nov 9, [Adobe release](https://news.adobe.com/news/2026/11/adobe-and-the-walt-disney-company-alliance)): custom Firefly Foundry models plus Premiere and Photoshop for one customer, no economics, no 8-K found. Like the Nvidia extension, it is a logo, not a number.
+- Analyst actions Nov 11-12 (BofA Sell $220, Wells Sell $225, Citi Sell, RBC Buy $315, Piper Hold $250, Mizuho Neutral $260): all reiterations, no rating changes, so no cluster `[Analyst consensus]`.
+- Form 4s: the only large sales found are Narayen's Sep 16-17 trust sales (~$31M), already before the last entry's baseline; no open-market sales found since Oct 21 (secondary sources only; EDGAR blocked to scripts).
+- Appearances: none found beyond MAX keynotes; Q4 call Dec 9 is next. Price fell ~8% on no company-specific news.
+
+**Recommendation**: Unchanged. At $234.79 the Oct 21 PW EV of $398 implies ~11.1%/yr, still below 13%, and spot is ~9% above the $216 entry, so Watch / Hold is not stale. **Next trigger**: 📅 Dec 1 CEO change; 📅 Dec 9 Q4 FY26 + FY27 targets.
+
+---
+
 ## [2026-10-21] — Full deep dive (v5.0 → v7.0, at the owner's request)
 
 **Trigger**: Owner asked for the v7 rebuild on a quiet week; no new event beyond the entry below.

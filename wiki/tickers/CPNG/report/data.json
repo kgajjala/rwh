@@ -3,16 +3,16 @@
   "ticker": "CPNG",
   "company": "Coupang, Inc.",
   "title": "Coupang: The Customers Came Back. Who Decides What They Pay For?",
-  "dek": "Revenue grew 11% in the quarter the fire, the fines and the margin all landed together. The stock is 53% off its high. What does $15 assume about the margin, and how much of it does Korea's regulator get to keep?",
-  "date": "2026-11-04",
-  "date_long": "November 4, 2026",
+  "dek": "Revenue grew 11% in the quarter the fire, the fines and the margin all landed together. The stock is 41% off its high. What does $16 assume about the margin, and how much of it does Korea's regulator get to keep?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
   "status": "Active",
-  "price": 15.23,
-  "price_note": "Nov 3, 2026 regular close (pre-print), Yahoo chart API; the overnight session showed about $14.54",
+  "price": 16.33,
+  "price_note": "Nov 27, 2026 regular close, Yahoo chart API",
   "price_url": "https://finance.yahoo.com/quote/CPNG/",
   "range52": [
    13.35,
-   32.14
+   27.69
   ],
   "type": "Vertically integrated e-commerce: Korean 1P retail, WOW membership, logistics",
   "stage": "Turnaround",
@@ -28,7 +28,7 @@
   "report_path": "../CPNG.md"
  },
  "verdict": {
-  "sentence": "The customers are back and Q3 landed on guidance, but the cash, the Taiwan bill and the regulator all moved the wrong way, and at $15.23 the probability-weighted case pays [[pw_return]] a year against the 13% hurdle: Watch.",
+  "sentence": "The customers are back and Q3 landed on guidance, but the cash, the Taiwan bill and the regulator moved the wrong way and Korea has fined Eats ₩300.8B, so at $16.33 the probability-weighted case pays [[pw_return]] a year against the 13% hurdle: Watch.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -42,14 +42,14 @@
   "multiple": "≈16× (0.65× sales)",
   "bait": "Single (B)",
   "moat": "Wide, stable; profit pool contested",
-  "next": "KFTC Eats/WOW decisions · late Feb (Q4)",
-  "price_implies": "between the Base and the Bull (≈$24.5 by 2031 for 10%/yr)"
+  "next": "KFTC WOW decision · late Feb (Q4)",
+  "price_implies": "between the Base and the Bull (≈$26.3 by 2031 for 10%/yr)"
  },
- "call": "Coupang printed the quarter it guided to: revenue of $9.96B, up 11% in constant currency against a guide of 8–9%, and an adjusted EBITDA margin of 1.2%, down 329 bps against a guide of 300–400. The customers are the good news. Korean WOW membership is at a record, the members who left have come back to their old spending, and Taiwan's WOW base doubled. The stock closed at $15.23 into the print, 53% below its high, and the PW return is [[pw_return]] a year, not the 13% a holder needs. The cash is why. Trailing free cash flow is $(409)M, the $750M revolver draw is repaid, but the company bought back $1.05B in nine months and net cash fell to $3.68B. The Developing Offerings loss guide went up again, and the October KFTC hearings on Eats and WOW put a remedy on the table that could split the membership bundle. Management says Q3 is the low point and Product Commerce margins return to pre-incident levels by mid-2027. I accept the date and price it in at an 8.5% terminal margin, half a point short. What the market has right is the multiple: ≈16× FY2025 EBITDA already prices recovery. What it has too little of is the order from Seoul. The verb is not probability-fragile; the number that settles it is the KFTC decision on WOW.",
+ "call": "Coupang printed the quarter it guided to: revenue of $9.96B, up 11% in constant currency against a guide of 8–9%, and an adjusted EBITDA margin of 1.2%, down 329 bps against a guide of 300–400. The customers are the good news. Korean WOW membership is at a record, the members who left have come back to their old spending, and Taiwan's WOW base doubled. The stock closed at $16.33 on November 27, 41% below its 52-week high, and the PW return is [[pw_return]] a year, not the 13% a holder needs. The cash is why. Trailing free cash flow is $(409)M, the $750M revolver draw is repaid, but the company bought back $1.05B in nine months and net cash fell to $3.68B. The Developing Offerings loss guide went up again, and the KFTC fined Eats ₩300.8B on November 9 with no corrective order reported, but the WOW case is undecided and a criminal-complaint proposal against the company and its chairman was reported on November 18. Management says Q3 is the low point and Product Commerce margins return to pre-incident levels by mid-2027. I accept the date and price it in at an 8.5% terminal margin, half a point short. What the market has right is the multiple: ≈16× FY2025 EBITDA already prices recovery. What it has too little of is the order from Seoul. The verb is not probability-fragile; the number that settles it is the KFTC decision on WOW.",
  "tests": [
   {
    "claim": "That the KFTC fight stays a fine.",
-   "test": "The KFTC decisions on the Eats merchant-terms case and the WOW tying case (hearings were held in October; fines of up to ₩360B were reported possible in Q4 2026, with the rest by H1 2027), plus the large-retail and dominance probes. A purely monetary sanction passes. A corrective order that separates the Eats benefit from WOW or caps cost-sharing with suppliers, or criminal charges against Coupang Corp., fails.",
+   "test": "The KFTC decisions on the Eats merchant-terms case and the WOW tying case (the Eats case ended November 9 in a ₩300.8B fine with no corrective order reported; the WOW decision is pending, and a criminal-complaint proposal was reported on November 18), plus the large-retail and dominance probes. A purely monetary sanction passes. A corrective order that separates the Eats benefit from WOW or caps cost-sharing with suppliers, or criminal charges against Coupang Corp., fails.",
    "if_fail": "15 points Base → Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **Watch / Hold**, entry ≤[[test1.entry]], and the Bear becomes the working case for the margin.",
    "shift": {
     "from": "Base",
@@ -74,6 +74,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "KFTC fines Eats ₩300.8B; criminal complaint proposed",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "KFTC fight stays a fine",
+     "result": "pending",
+     "evidence": "Eats decided Nov 9 as a ₩300.8B fine, no corrective order reported; WOW case undecided; KFTC reportedly proposed criminal complaints against the company and chairman (Nov 18, unconfirmed)"
+    },
+    {
+     "test": "Margin returns with the volume (PC margin ≥8.0% in Q2 2027)",
+     "result": "pending",
+     "evidence": "No new data until the Q4 print in late February"
+    },
+    {
+     "test": "Buyback paid for by the business (net cash ≥$3.0B)",
+     "result": "pending",
+     "evidence": "Sept 30 net cash $3.68B, about $3.46B after the Eats fine if unaccrued [Derived]; no buyback data since the 10-Q"
+    }
+   ]
+  },
   {
    "date": "2026-11-04",
    "title": "Q3: on guidance, off the cash, and a remedy on the table",
@@ -1110,7 +1132,7 @@
    "rows": [
     [
      "Price",
-     "Closed at $15.23 on Nov 3 (+3.6%) into the print; the overnight session showed ≈$14.54 (−4.5%) on a Yahoo page with an error banner. 52-week range $13.35–$32.14"
+     "Closed at $16.33 on Nov 27 (+7.2% since Nov 3; low $14.00 on Nov 17). 52-week range $13.35–$27.69"
     ],
     [
      "Analysts",
@@ -1130,7 +1152,7 @@
     ],
     [
      "BAIT",
-     "Single (B): −53% from the high, a sell side split from $17 to $40. Analytical and informational edges are Moderate at best because the state's terms cannot be estimated from outside"
+     "Single (B): −41% from the high, a sell side split from $17 to $40. Analytical and informational edges are Moderate at best because the state's terms cannot be estimated from outside"
     ]
    ],
    "note": "Context only; none of it moves a verb. Source: [Yahoo Finance](https://finance.yahoo.com/quote/CPNG/), [Curved Trading](https://curvedtrading.com/stocks/cpng/short-interest/), [MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/CPNG/forecast/), [EDGAR filing index](https://data.sec.gov/submissions/CIK0001834584.json). Built with Claude."
@@ -1201,7 +1223,7 @@
   }
  },
  "return_math": {
-  "price_implied": "At 10% a year the stock must reach about $24.5 by 2031 (15.23 × 1.10^5), which sits between the Base and the Bull. Even with no Bear at all, the Base-and-Bull mix is worth less than that before the optionality line.",
+  "price_implied": "At 10% a year the stock must reach about $26.3 by 2031 (16.33 × 1.10^5), which sits between the Base and the Bull. Even with no Bear at all, the Base-and-Bull mix is worth less than that before the optionality line.",
   "epv": "Earnings power today is negative on reported numbers. On FY2025 adjusted EBITDA of ≈$1.5B, less ≈$0.5B of stock pay and ≈$0.5B of depreciation, about $0.5B of pre-tax earnings power capitalized at 12× gives ≈$6B against a $27B market value, so roughly four-fifths of the price pays for recovery and growth `[Estimate]`.",
   "base_rate": "Revenue of ≈$37B puts Coupang in the largest size bucket, where about 32% of companies sustain at least 5% real growth for five years and about 14% reach 10% ([`compounding.md`](../../frameworks/compounding.md)). The Base's ≈9% nominal (about 6–7% real) is a top-quarter outcome and the Bull's ≈11% sits near the 14%. Tiers: Bull plausible, Base probable, Bear probable.",
   "terminal_growth": "On EPS, the 24× and 26× exits imply perpetual growth of about 5.6% and 5.9% at a 10% discount rate, above the 4.9% Treasury, so the multiples lean on growth continuing past 2031. The Base is still growing about 9% in FY2031, which the Taiwan lever has to supply. The Bear's $7.5 is set on EBITDA, not EPS.",

@@ -4,6 +4,29 @@
 
 ---
 
+## [2026-11-29] — KFTC Eats Fine + Criminal-Complaint Proposal
+
+**Trigger**: KFTC fined Coupang Eats ₩300.8B on Nov 9 ([CNA](https://cna.com.tw/news/aopl/202611090208.aspx), [Money Today](https://www.mt.co.kr/en/living/2026/11/10/2026110916581828653)); on Nov 18 industry sources reported a KFTC review report proposing criminal complaints against the company and Chairman Kim ([Money Today](https://www.mt.co.kr/en/living/2026/11/18/2026111814452544829)).
+**Sources**: [raw/CPNG/SOURCES.md](../../../raw/CPNG/SOURCES.md). Secondary summaries only; gaps: KFTC and company primary releases, 8-Ks, Form 4s, short interest, analyst changes, appearances (none found), cause of the Nov 24 +8.6% move.
+
+### Scorecard
+- KFTC fight stays a fine — 🟡 Pending — Eats ended as a ₩300.8B fine with no corrective order reported; WOW undecided; criminal complaint proposed, not filed
+- Product Commerce margin ≥8.0% in Q2 2027 — 🟡 Pending — no new data before the late-February Q4 print
+- Buyback paid for by the business (net cash ≥$3.0B) — 🟡 Pending — about $3.46B after the fine if unaccrued [Derived]
+
+### Changed
+- Spot $15.23 → $16.33 (52-wk $13.35–$27.69, −41% from high); model inputs unchanged
+- Test 1 wording updated for the Eats outcome; Next catalyst now the WOW decision
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $19.20 → $19.20 · **PW return/yr**: 4.7% → 3.3% (hurdle 13%) · **R/R**: 2.5 → 2.1 · **BAIT**: Single (B), unchanged
+- **Verbs**: non-holder Watch (entry ≤$10.42) · holder Hold
+
+**Next trigger**: KFTC WOW tying decision, or Q4 results in late February 2027.
+
+---
+
 ## [2026-11-04] — Q3 2026 Earnings + v5→v7.0 Migration
 
 **Trigger**: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001834584/000183458426000084/cpng-09302026ex991.htm) and [10-Q](https://www.sec.gov/Archives/edgar/data/1834584/000183458426000086/cpng-20260930.htm) (Nov 3, after the close).

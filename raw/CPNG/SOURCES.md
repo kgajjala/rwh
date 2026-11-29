@@ -15,3 +15,7 @@ Gaps (not fabricated):
 - Second full transcript, DEF 14A re-read, FY2025 Item 1A diff, 10-Q Item 1A and MD&A liquidity narrative: not read.
 - IR events page: not opened; no appearance outside the Q3 call was found for Oct 3 - Nov 4 (search only).
 - Raw files for the 10-Ks, Q2 call and Q2 release cited in earlier changelog entries were never stored (see changelog 2026-10-02).
+
+## 2026-11-29 (quiet-to-event refresh, Workflow B)
+- Stored: press-releases/2026-11-09_KFTC-Eats-fine_and_Nov18-criminal-complaint_EXTRACT.txt (CNA, Money Today summaries via WebFetch); Yahoo chart API closes through Nov 27.
+Gaps: KFTC and Coupang primary releases, 8-Ks since Nov 4, Form 4 XML, short interest, analyst target changes, cause of the Nov 24 +8.6% move, IR events page / appearances (none found by search), WOW tying decision status, whether the fine is accrued in Q4.

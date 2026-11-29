@@ -39,7 +39,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [CELH](wiki/tickers/CELH/CELH.md) | Paused | 2026-11-29 | Watch: retail sales grow 15%, but margin leaks to PepsiCo's system; PW EV $48 returns 9.5%/yr at $30.21 vs 13% hurdle; entry ≤$26. |
 | [CHWY](wiki/tickers/CHWY/CHWY.md) | Active | 2026-09-25 | Autoship-driven pet e-commerce at 8× EBITDA; 13.7%/yr just clears the 13% hurdle if margins keep expanding. **Initiate**; entry ≤$18.83. |
 | [CMG](wiki/tickers/CMG/CMG.md) | Active | 2026-10-31 | Q3 traffic held (+0.8%) but restaurant margin missed (23.3%, Q4 guided <22%); after a 16% rebound PW return is 5.6%/yr vs 13%. **Watch / Hold**; entry ≤$23. |
-| [CPNG](wiki/tickers/CPNG/CPNG.md) | Active | 2026-11-04 | 🟡 **Watch (entry ≤$10.42) / Hold** — Q3 hit guidance and customers are back, but cash and the KFTC moved the wrong way; PW EV $19.20 pays 4.7%/yr, under the 13% hurdle. |
+| [CPNG](wiki/tickers/CPNG/CPNG.md) | Active | 2026-11-29 | **Watch/Hold.** Korea fined Eats ₩300.8B and a criminal complaint is proposed; at $16.33 the PW case pays 3.3%/yr vs 13%. Entry ≤$10.42. |
 | [DASH](wiki/tickers/DASH/DASH.md) | Active | 2026-11-12 | Instacart's $17B buys DashMart the volume it needs; Q3 orders +28%, Adj EBITDA $1.06B. PW EV $241 returns 6.2%/yr against the 13% hurdle: **Watch** (entry ≤$131) / Hold. |
 | [DELL](wiki/tickers/DELL/DELL.md) | Active | 2026-11-29 | Watch/Hold: 10.7× the $29.68 FY27 EPS guide after a 47% drawdown, but PW return is 7.3%/yr vs the 13% hurdle; entry ≤$244. |
 | [DIS](wiki/tickers/DIS/DIS.md) | Active | 2026-11-29 | Watch (≤$102) / Hold. Earnings beat every guide but the stock sits at its high; PW EV $175 returns 8.1%/yr vs the 13% hurdle. |

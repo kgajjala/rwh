@@ -1,0 +1,7 @@
+Labelled extracts (WebFetch summaries of secondary news; not verbatim; KFTC and Coupang primary releases not retrieved).
+Sources: https://cna.com.tw/news/aopl/202611090208.aspx ; https://www.mt.co.kr/en/living/2026/11/10/2026110916581828653 ; https://www.mt.co.kr/en/living/2026/11/18/2026111814452544829
+- 2026-11-09: KFTC fines Coupang Eats KRW 300.8-300.9B (about US$220.6M per CNA) for "most favored nation" demands on restaurants (menu prices, minimum order, discounts, delivery fees), alleged period Jul 2023-Jan 2026. Sales basis rose from ~KRW 710B in the June review report (implied fine KRW 25-42B) to KRW 5,014.9B; +20% for prior violations. Baemin separately fined KRW 331.1B. No corrective order described in either article.
+- Coupang: fine "more than 600 times" a 2020 precedent, sales basis expanded beyond the review report, will appeal.
+- 2026-11-18 (industry sources, unconfirmed): KFTC sent Coupang a review report proposing criminal complaints against the company and Chairman Kim Beom-seok over alleged false statements in the large-business-group designation filing (brother Kim Yoo-seok's role). Controlling-person designation of Kim (named May 2026) suspended by Seoul High Court in July until 30 days after first-instance ruling; ruling expected before the May 2027 designation.
+- WOW tying case: no decision found in these articles.
+Price: Yahoo chart API closes: Nov 13 15.19, Nov 16 14.35, Nov 17 14.00, Nov 18 14.28, Nov 19 14.06, Nov 20 14.27, Nov 23 14.74, Nov 24 16.01, Nov 25 16.09, Nov 27 16.33. 52-wk range 13.35-27.69.

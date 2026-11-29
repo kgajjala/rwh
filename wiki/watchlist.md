@@ -79,7 +79,7 @@
 | 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
 | 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $638 vs. $620.38 = **+3%**; **0.6%/yr vs the 13% hurdle**; R/R 1.0:1. 51× normalized EPS | 🟡 **Watch (entry ≤$346) / Hold** | Q4/FY2026 + 20-F — early Feb 2027 |
 | 15 | RKT | Low | None | PW EV $11.81 vs. $15.06 = **−22%**; **−4.7%/yr vs the 13% hurdle**; R/R 0.6:1. Q4 guide −15% QoQ | 🔴 **Watch (entry ≤$6.41) / Trim** | Q4 2026 + Q1 guide — late Feb 2027 |
-| 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $15.23 = **+26%**; **4.7%/yr vs the 13% hurdle**. Customers back and Q3 on guidance; negative TTM FCF and a possible KFTC split of WOW from Eats keep the state in charge of the multiple | 🟡 **Watch (entry ≤$10.42) / Hold** | 📅 KFTC Eats/WOW decisions; Q4 late Feb 2027 |
+| 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $16.33 = **+18%**; **3.3%/yr vs the 13% hurdle**; R/R 2.1:1. KFTC fine, criminal-complaint proposal | 🟡 **Watch (entry ≤$10.42) / Hold** | KFTC WOW decision; Q4 late Feb 2027 |
 | 17 | NFLX | Moderate | Double (B+A) | PW EV $113 vs. $60.93 = **+86%**; **13.2%/yr vs the 13% hurdle** (fragile); R/R 10.2:1 | 🟢 **Initiate (entry ≤$61) / Add** | Q4 2026 + 2027 outlook — Jan 2027 |
 | 19 | TREX | Low | None | PW EV $64 vs. $54.58 = **+17%**; **3.2%/yr vs the 13% hurdle**; R/R 1.6:1. ROIC 26%→16% | 🟡 **Watch (entry ≤$35) / Hold** | Q4 2026 + FY2027 guide — late Feb 2027 |
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
@@ -259,7 +259,7 @@
 | ONON | **$31.79** (11/27/26) | $22 (25%) | $58 (50%) | $92 (25%) | **~$57** | **+80% (5yr); 12.5%/yr vs 13% hurdle; R/R 5.9:1** |
 | SN | **$236.98** (11/27/26) | $67 (25%) | $188 (50%) | $287 (25%) | **~$182** | **−23% (5yr); −5.1%/yr vs 13% hurdle; R/R 0.3:1** |
 | TREX | **$54.58** (11/27/26) | $30.7 (25%) | $65.8 (50%) | $93.4 (25%) | **~$64** | **+17% (5yr); 3.2%/yr vs 13% hurdle; R/R 1.6:1** |
-| CPNG | **$15.23** (11/3/26) | $7.50 (35%) | $19.30 (45%) | $34.50 (20%) | **~$19.20** | **+26% (5yr / 4.7%/yr); R/R 2.5:1** |
+| CPNG | **$16.33** (11/27/26) | $7.50 (35%) | $19.27 (45%) | $34.50 (20%) | **~$19.20** | **+18% (5yr); 3.3%/yr vs 13% hurdle; R/R 2.1:1** |
 | TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |
 | DELL | **$316.96** (11/27/26) | $130 (30%) | $479 (45%) | $717 (25%) | **~$433** | **+37% (5yr); 7.3%/yr vs 13% hurdle; R/R 2.1:1** |
 | UBER | **$75.76** (9/4/26) | $55 (30%) | $190 (50%) | $330 (20%) | **~$178** | **+134% (5yr / 18.6%/yr); R/R 12.2:1** |

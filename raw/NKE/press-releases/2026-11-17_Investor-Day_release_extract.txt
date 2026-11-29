@@ -1,0 +1,4 @@
+LABELLED EXTRACT (WebFetch summary of https://about.nike.com/newsroom/releases/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day; the full transcript is in ../investor-day/)
+FY2027 reaffirmed: revenue down high single digits; operating income down faster; adjusted operating margin ~6%; adjusted EPS $1.15-1.35 ex ~$0.15 Pace; dividends ~$2.4B.
+FY2031 (base FY2027): ~$5B incremental revenue ($4B Performance Sports, $1B Sportswear); operating margin 12-14%; adjusted EPS $3.00-3.50; ~$12B cumulative dividends FY2027-31. Revenue declines moderate in FY2028, market-level growth FY2029, above-market FY2030-31.
+Pace: ~$2.5B annualized run-rate savings by FY2031; ~$1.3B pre-tax charges ($0.3B in FY2026, ~$0.3B in FY2027). EPIC / CONNECTED / FAST pillars; 23 priority countries (>90% of growth).

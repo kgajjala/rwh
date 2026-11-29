@@ -1,0 +1,168 @@
+{
+ "spot": 37.32,
+ "dps": 1.64,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "NA": "North America",
+  "EMEA": "EMEA",
+  "CN": "Greater China",
+  "APLA": "Asia Pacific & Latin America",
+  "CONV": "Converse"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 1.481,
+  "corp_pct": 0.143,
+  "other": 0.05,
+  "tax": 0.197,
+  "segments": {
+   "NA": {
+    "rev": 20.511,
+    "margin": 0.215
+   },
+   "EMEA": {
+    "rev": 12.572,
+    "margin": 0.1923
+   },
+   "CN": {
+    "rev": 5.847,
+    "margin": 0.2186
+   },
+   "APLA": {
+    "rev": 6.243,
+    "margin": 0.2222
+   },
+   "CONV": {
+    "rev": 1.174,
+    "margin": -0.0026
+   }
+  },
+  "sbc_pct": 0.0154,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 0.85
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 21,
+   "corp_pct": 0.1,
+   "tax": 0.23,
+   "share_change": -0.004,
+   "segments": {
+    "NA": {
+     "g": 0.0196,
+     "m": 0.24
+    },
+    "EMEA": {
+     "g": 0.0067,
+     "m": 0.22
+    },
+    "CN": {
+     "g": -0.051,
+     "m": 0.225
+    },
+    "APLA": {
+     "g": 0.0142,
+     "m": 0.23
+    },
+    "CONV": {
+     "g": -0.0316,
+     "m": 0.06
+    }
+   },
+   "tier": "Plausible",
+   "story": "Management's framework lands: about $5B of revenue added from the FY2027 base, operating margin near 13% (Pace delivers its full 400 bps, marketplace repair another 400), China flat, Jordan reset done by FY2029, buybacks resume in FY2030; 21\u00d7 on FY2031 EPS, held below the pre-2024 range so implied growth stays under the 10-year Treasury."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 20,
+   "corp_pct": 0.118,
+   "tax": 0.24,
+   "share_change": 0.002,
+   "segments": {
+    "NA": {
+     "g": 0.0141,
+     "m": 0.225
+    },
+    "EMEA": {
+     "g": 0.0004,
+     "m": 0.21
+    },
+    "CN": {
+     "g": -0.0596,
+     "m": 0.22
+    },
+    "APLA": {
+     "g": 0.0081,
+     "m": 0.225
+    },
+    "CONV": {
+     "g": -0.0625,
+     "m": 0.04
+    }
+   },
+   "tier": "Probable",
+   "story": "Most of the plan lands but late: revenue regains only about $3.5B from the FY2027 trough, input-cost inflation and discounting absorb about a third of the margin bridge, so operating margin reaches about 10% against the 12-14% target; 20\u00d7 on FY2031 EPS, below the 24-28\u00d7 Nike earned before FY2024."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 17,
+   "corp_pct": 0.12,
+   "tax": 0.25,
+   "share_change": 0.005,
+   "segments": {
+    "NA": {
+     "g": -0.0021,
+     "m": 0.205
+    },
+    "EMEA": {
+     "g": -0.0228,
+     "m": 0.175
+    },
+    "CN": {
+     "g": -0.1192,
+     "m": 0.17
+    },
+    "APLA": {
+     "g": -0.018,
+     "m": 0.195
+    },
+    "CONV": {
+     "g": -0.1256,
+     "m": -0.02
+    }
+   },
+   "tier": "Probable",
+   "story": "Sportswear and Jordan keep shrinking past FY2028, China loses another quarter of its revenue and never earns its old margin, tariffs and oil-linked input costs eat the Pace savings, and leverage above 3\u00d7 in FY2028 freezes the dividend; operating margin stays near 7% and the stock earns 17\u00d7."
+  }
+ },
+ "risk_free": 0.0485,
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 20,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 20,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ }
+}

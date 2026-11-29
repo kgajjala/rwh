@@ -1,0 +1,7 @@
+LABELLED EXTRACT (WebFetch summary of https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000076/q4fy26exhibit991er.htm, fetched 2026-11-29; not verbatim)
+FY2026: revenue $46,398M (flat; -2% c-n). NA 20,511 (+5%) EBIT 5,376 (+14%); EMEA 12,572 (+3%, -3% c-n) EBIT 2,417 (-6%); Greater China 5,847 (-11%, -13% c-n) EBIT 1,278 (-20%); APLA 6,243 (0%) EBIT 1,387 (-9%); GBD 49 / (4,603); NIKE Brand 45,222 / 5,855; Converse 1,174 (-31%) / 18 (-93%); Corporate 2 / (2,023); total EBIT 3,850.
+Gross profit 19,911 (42.9%); demand creation 4,754; operating overhead 11,360; SG&A 16,114; pre-tax 3,900; tax 792 (20.3%); net income 3,108; diluted EPS $2.10; diluted shares 1,481.0M.
+Wholesale $27.5B (+6% reported, +4% c-n); NIKE Direct $17.7B (-6%, -8% c-n); digital -12%, stores -4%.
+Cash 7,563; STI 1,464; inventories 7,501; current debt 2,000; long-term debt 5,942.
+Q4: revenue 10,972 (-1%, -4% c-n); gross margin 49.2% reported (IEEPA recovery ~900 bps); EPS $0.72 incl. $0.52 IEEPA benefit; IEEPA recovery $986M ($965M NA, $21M Converse).
+FY2026 10-K (WebFetch, https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm): $18B repurchase program (June 2022), reapproved June 2026; 124.4M shares at avg $97.57 (~$12.1B) through May 31, 2026; ~$5.9B remaining; no repurchases in Q4 FY2026; paused Q1 FY2026. Jordan Brand sales $7,034M vs $7,270M. Footwear 29,525 / apparel 13,449 / equipment 2,199 (NIKE Brand). ~73,000 employees; no 10% customer; top-3 US customers ~29% of US sales. Gross margin +20 bps to 42.9%.

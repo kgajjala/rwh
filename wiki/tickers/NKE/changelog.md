@@ -4,6 +4,41 @@
 
 ---
 
+## [2026-11-29] — Q1 FY2027 + Full Stride Ahead Investor Day: Earnings Reset Guided, PW Return 8.0% vs 13% Hurdle; Page Migrated to v7
+
+**Trigger**: 102-day window (2026-08-19 → 2026-11-29). Q1 FY2027 results and the FY2027 guide (Oct 1), the Pace cost program, the Investor Day and FY2031 framework (Nov 17), a permanent chief accounting officer (Nov 9). Material event on a pre-v7 page, so done as a v7 full deep dive.
+**Sources**: [Q1 FY2027 release](https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results) · [10-Q](https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm) · [official call transcript](../../../raw/NKE/transcripts/2026-10-01_Q1-FY2027_call_OFFICIAL_transcript.txt) · [Investor Day transcript](../../../raw/NKE/investor-day/2026-11-17_Investor-Day_transcript.txt) · [Investor Day release](https://about.nike.com/newsroom/releases/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day) · [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm) · [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm) · [XBRL](../../../raw/NKE/xbrl/nke_companyfacts.json) · gaps in [SOURCES.md](../../../raw/NKE/SOURCES.md)
+
+### Scorecard
+- Adidas Greater China growth above mid-single digits — ✅ Pass — Q3 2026 +13% (14th straight growth quarter)
+- Greater China FY2027 decline no worse than −20% — 🔴 Fail — Q1 −26% c-n; guide assumes worse for the rest of FY2027
+- North America not negative two quarters — ✅ Pass — Q1 +2%
+- Gross margin not below 38% ex one-time items — ✅ Pass — Q1 42.8%
+- Investor Day framework with FY2028 EPS above $2.50 — 🔴 Fail — FY2027 $1.15–1.35, FY2028 "modestly" lower
+- Permanent Controller before the Investor Day — ✅ Pass — Dan McKenzie, Nov 9
+- No dividend cut or halt — 🟡 Pending — $1.64 held, no raise found since Nov 2025
+
+### Changed
+- **Format**: v3 eight-section page replaced by a v7 deep dive (front matter, debates on the Sportswear/Jordan reset and China, management and capital, valuation, appendix); first update note `report/updates/2026-11-29.md`.
+- **Guide**: FY2027 revenue down high single digits, adjusted EPS $1.15–1.35 (June: H1 "flattish"); FY2028 margin and EPS down again, leverage above 3× in FY2028, FY2029 the inflection; FY2031 framework: +$5B revenue, 12–14% operating margin, EPS $3.00–3.50.
+- **Q1**: revenue $11.2B (−5% c-n), gross margin 42.8% (+60 bps), EPS $0.48 vs $0.43 consensus; Greater China −26% c-n, Converse −28%, Sportswear down low double digits (Dunk −~50%), Jordan down mid-teens, Performance up high single digits.
+- **Franchise base**: Air Force 1, Air Jordan 1, Dunk and Chuck Taylor fall from ~$13B (FY2024) to ~$6B by end FY2027.
+- **Capital**: dividend held at $1.64 ("maintaining"), 163% of FY2026 owner earnings and ~130% of FY2027 guide EPS; buybacks paused since Q1 FY2026 (program bought 124.4M shares at $97.57 average, ~$12.1B); $12B of dividends through FY2031 equals the current rate.
+- **Model**: base FY2026 ex the $986M tariff refund ($1.58 EPS); 5-year terminal FY2031 retained. Bull $69 (20%) · Base $47 (50%) · Bear $24 (30%), prior $100 / $66 / $29.
+- **Management**: CAO McKenzie named (Nov 9), Denton relieved as interim Controller; Arnault joined the board (Sep 15); director Gil resigned (Nov 13).
+- **Outsider grade**: Steward (not Outsider), unchanged; evidence sharpened (buybacks at $97.57 average, none since the pause).
+- **BAIT**: Triple → Double (B Moderate, A Moderate; I Weak as the Investor Day made the information public; T Weak). **Moat**: Wide, stressed → Wide, narrowing (four-franchise base falls ~54%).
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $63 → $45 · **PW return/yr**: ≈13% → 8.0% (hurdle 13%) · **R/R**: 4.9 → 2.4 · **BAIT**: Triple → Double
+- **Entry**: ≤$29.5 (was $38–48) · **Spot** $37.32 (Nov 27 close; 52-wk $31.97–$69.14, −46% from high) · break-even Bear odds <0%, price-implied Bear 22% vs 30% assigned
+- **Verbs**: non-holder Watch (was Initiate) · holder Hold (was Hold-Add)
+
+**Next trigger**: Q2 FY2027 (mid-December; date unconfirmed) — gross margin up year over year, guide not cut (test 1); then Greater China's Q4 print (late June 2027, test 2) and the FY2027 10-K (July 2027, test 3).
+
+---
+
 ## [2026-08-19] — FY2026 10-K + China Distributor Overhaul + J.P. Morgan Downgrade: China Re-Diagnosed as Execution, Not Structure
 
 **Trigger**: 49-day lookback (2026-07-01 → 2026-08-19). Four material events: the FY2026 10-K (July 15), the China online-distributor consolidation announcement (July 23), the CAO resignation and Controller concentration (Aug 4/11), and J.P. Morgan's downgrade to Sell (Aug 4). Owner specifically requested close attention to Nike market-share losses/gains in big markets, particularly China versus local competitors.

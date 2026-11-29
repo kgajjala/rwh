@@ -1,601 +1,490 @@
 # NKE — NIKE, Inc.
 
-> **Schema**: v3.0
-> **Last Updated**: 2026-08-19
-> **Status**: Active
-> **Live Price Verified**: **$40.96** at August 19, 2026, 1:55 PM EDT ([Yahoo Finance](https://finance.yahoo.com/quote/NKE/); 52-wk range $38.86 – $80.17, –48.9% from high; fresh 12-year low $38.86 set August 17 after $40 support broke)
-> **Ticker Type**: Global branded athletic footwear & apparel (consumer discretionary)
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $37.32 verified Nov 27, 2026 close ([Yahoo](https://finance.yahoo.com/quote/NKE/)) · 52-wk $31.97–$69.14 · 14th %ile · −46.0% from high
+> **Type** Global branded athletic footwear and apparel (brand and wholesale product) · **Stage** turnaround · **Cyclical** Yes · **Competence** Core
+
+## Verdict
+
+**Nike has reset FY2027 earnings to about $1.25 a share and is asking for patience to FY2031; at $37 the price already pays for my Base case, so the probability-weighted case returns 8.0% a year against the 13% hurdle.**
+
+🟡 **Non-holder: Watch (entry ≤$29)** · 🟡 **Holder: Hold**
+
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY27E adj. P/E | Yield | BAIT | Moat | Next |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **$45** | **8.0% (<13%)** | 12.7% | 2.4:1 | ≤$29 | $45–$69 | ≥$69 | ≈30× | 4.4% | Double (B, A) | Wide, narrowing | 📅 Mid-Dec (Q2 FY27) |
+
+**Breaks if**: the FY2027 adjusted EPS guide of $1.15–1.35 is cut at the Q2 or Q3 print, or the $1.64 dividend is frozen or cut.
+
+## The Call
+
+Management reset the numbers twice in five months. On June 30 it guided H1 FY2027 "flattish"; on October 1 it guided the full year down high single digits with adjusted EPS of $1.15 to $1.35; on November 17 it added that FY2028 EPS dips again before an FY2029 inflection and a FY2031 target of $3.00 to $3.50. At $37.32 the price needs FY2031 EPS of about $2.34 at a 20× exit to earn 9% a year, which is my Base case, and the price-implied Bear odds are 22% against the 30% I assign. I am below management because the 12–14% margin needs 800 bps of repair while input costs rise, China falls further, and four franchises that were $13B of revenue fall to about $6B. Earning the 13% hurdle needs about $2.82 of EPS, between my Base and Bull. The dividend is the quiet risk: $1.64 is above FY2027 EPS and 163% of FY2026 owner earnings. The business is better than the stock chart; the price is not yet low enough. The PW case returns 8.0% and clears 13% at $29.
+
+## What I'd Have To Be Wrong About
+
+1. **That FY2027 is the earnings trough.** Test: in the Q2 (mid-December) and Q3 (March) FY2027 prints, gross margin up year over year despite the ~400 bps Q2 revenue headwind, and the $1.15–1.35 adjusted EPS guide not cut. **If Fail →** Base FY2031 EPS cut to $2.00 (PW EV $41, 6.3%/yr) → stays **Watch**, entry falls to $27.
+2. **That Greater China bottoms in FY2028.** Test: in the Q4 FY2027 print (late June 2027), Greater China currency-neutral revenue decline better than −20% (from −26% in Q1), and Adidas Greater China still growing. **If Fail →** move 10 points from Bull to Bear (PW EV $40, 5.8%/yr) → stays **Watch**, entry $27.
+3. **That the dividend is carried without stress.** Test: in the FY2027 10-K (July 2027), cash and short-term investments of at least $6B, leverage no higher than management's "above three times" peak, and the $1.64 dividend unchanged or higher. **If Fail →** move 10 points from Base to Bear (PW EV $42, 6.9%/yr) → **Watch**; the Outsider grade drops to Anti-Outsider for a payout funded from the balance sheet at the lows.
+
+## Latest update: 2026-11-29 · Q1 FY2027 and the Full Stride Ahead Investor Day: the earnings reset is now the plan
+
+- Adidas Greater China growth stays above mid-single digits — ✅ Pass — Q3 2026 +13%, 14th straight quarter of growth
+- Greater China FY2027 revenue decline no worse than −20% — 🔴 Fail — Q1 −26% c-n; guide assumes worse for the rest of FY2027
+- North America not negative for two quarters — ✅ Pass — Q1 +2%
+- Gross margin not below 38% ex one-time items — ✅ Pass — Q1 42.8%, +60 bps
+- Investor Day framework with FY2028 EPS above $2.50 — 🔴 Fail — FY2027 EPS $1.15–1.35 and FY2028 "modestly" lower; FY2031 $3.00–3.50
+- Permanent Controller named before the Investor Day — ✅ Pass — Dan McKenzie, Nov 9
+- No dividend cut or halt — 🟡 Pending — $1.64 held and called a priority; no raise found since Nov 2025
+
+The window runs from the August 19 page to today and holds two events: the Q1 FY2027 print on October 1 and the Full Stride Ahead Investor Day on November 17. Together they replace the August page's central assumption. That page expected fiscal 2028 EPS of about $3.00 and a first-half fiscal 2027 that was "flattish." Management now guides fiscal 2027 revenue down in the high single digits, adjusted EPS of $1.15 to $1.35, a lower fiscal 2028 and an inflection in fiscal 2029, with $3.00 to $3.50 arriving in fiscal 2031.
+
+**Q1 FY2027 against what was expected.** Revenue was $11.2 billion, down 4% reported and 5% currency-neutral, against consensus of $11.4 billion; EPS of $0.48 beat the $0.43 consensus ([release](https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results)). Gross margin rose 60 basis points to 42.8% on lower warehousing and logistics costs, SG&A fell 3%, and the quarter was in line with management's own plan. By segment, North America grew 2%, EMEA fell 5%, APLA was flat, Converse fell 28% and Greater China fell 26% in constant currency. Operating income was about level at $907 million, helped by lower overhead.
+
+**What changed.** The guide, not the print. Denton, five weeks into the job, gave a full-year range for the first time, and it was well below what the June call implied: revenue down high single digits, operating income down by more, adjusted EPS $1.15 to $1.35. At the Investor Day he added that fiscal 2028 margins contract again and EPS dips modestly, that leverage rises above three times, and that the dividend is held rather than raised. Nike also announced Pace, a cost program with about $2.5 billion of run-rate savings by fiscal 2031 against about $1.3 billion of charges, and a move to three geographies in fiscal 2028.
+
+**Q&A pushback.** Analysts pressed on three things. Brooke Roach of Goldman asked how bad China gets, and Denton said the guide assumes it worsens for the rest of the year. Michael Binetti of Evercore pointed out that the dividend exceeds 100% of earnings at the guide midpoint, and Denton answered that the dividend is "a very significant priority" with support for "maintaining and ultimately growing" it, but gave no payout figure. Matthew Boss of J.P. Morgan asked how much pain comes before the gain, and Denton said the actions would "dampen performance now," into fiscal 2028. Jay Sole of UBS asked about gross margin, and Denton declined to give a fiscal 2027 figure. Management did not give a Q2 revenue guide beyond a 400 basis point headwind.
+
+**Market reaction.** The stock fell 3.6% on October 2 to a $31.97 intraday low, its 52-week low, and closed at $33.87. It recovered to $38.26 before the Investor Day, rose 6% intraday to $40.68 on November 17 and closed at $35.85. It trades at $37.32, 46% below its December 2025 high of $69.14.
+
+**Scorecard.** I scored the seven standing triggers from the August page. Four passed (Adidas China +13% in Q3, North America +2%, gross margin 42.8%, a permanent chief accounting officer named on November 9). Two failed: Greater China's fiscal 2027 decline is already beyond 20% (Q1 −26%), and the fiscal 2028 EPS framework is below $2.50, since fiscal 2027 itself is $1.15 to $1.35. One is pending: the dividend is held at $1.64 but not raised. The failures are the ones that matter, and I applied them as a lower Base EPS and a higher Bear weight (30% from 28%).
+
+**What it does to the debate.** China is confirmed as Nike's own problem and the plan's Base is now flat China, which removes it as a swing factor. The debate moves to Sportswear and Jordan, which sit in North America and EMEA, where 76% of segment profit is, and to whether full-price realization recovers 400 basis points.
+
+**The verb and the bias check.** The August page said Initiate (small, scaled) at $40.96 on a probability-weighted value of $63. The new Base case is $47 and the PW EV is $45, so the PW return falls to 8.0% and the entry to $29. The five questions: (1) is there new evidence? Yes, a cut guide and a guided FY2028 decline. (2) Did the price drive the change? No, the price fell 9%, which would have raised the verb. (3) Would I hold the August Base of $66 under the new guide? No, it assumed FY2028 EPS of $3.00. (4) Am I punishing the stock for management's candor? Partly, and I weighed it: the Bear is 30% and not higher. (5) Does the verb flip on a small probability change? No; break-even Bear odds are below zero, so no Bear probability earns 13% at this price. The non-holder verb moves from Initiate to Watch, the holder verb from Hold-Add to Hold. Thesis: weakened.
+
+**Insiders.** No open-market buys since Hill and Cook's April 14 purchases near $44. Hill had 5,635 shares withheld for tax on October 14 at $35.33.
 
 ---
 
-## Summary
+## Deep Dive: Nike, Priced at the Trough It Just Guided To
 
-- 🟡 **Thesis**: A wide-moat brand at a 12-year low where the FY2026 10-K, a July 23 China distribution overhaul, and Chinese peers' own H1 prints together **re-diagnose the China problem** — Nike's –13% currency-neutral China decline is Nike-specific execution, not a structural anti-foreign-brand shift, because Adidas grew **+16% currency-neutral** in Greater China over the same half while Anta's and Li-Ning's core brands stalled at low-single-digit growth. That reframing is double-edged: it makes the problem addressable, and it removes the macro excuse.
-- 🟡 **Non-holder: Initiate (small, scaled)** · 🟡 **Holder: Hold-Add** — better price, clearer diagnosis, but Nike has chosen to take *more* China pain in FY2027 before it gets better.
+*Nike has told us FY2027 EPS is $1.15 to $1.35 and the FY2031 target is $3.00 to $3.50. At $37 the stock already assumes most of that comeback arrives. What does it have to believe?*
 
-| 52-wk range | Now (+%ile) | Bear | Entry | Base / PW EV | Trim | Bull | R/R |
-|---|---|---|---|---|---|---|---|
-| $38.86 – $80.17 | **$40.96** (~5th) | $29 | $38–48 | $66 / **$63** | $63–100 | $100 | **≈4.9:1** |
+**Contents**: [Business Overview](#business-overview) · [The Reset: Sportswear, Jordan and the Franchise Problem](#the-reset-sportswear-jordan-and-the-franchise-problem) · [China: Market or Management?](#china-market-or-management) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-| BAIT | Moat | FY28E P/E | Div Yield | Short Int. | Next Catalyst |
+On September 19, 2024, Nike announced that Elliott Hill, a 32-year Nike veteran who had retired in 2020, would return as CEO and replace John Donahoe. The market's logic was simple: the company had lost the thread of sport, and the man who had run its consumer and marketplace organization knew where it was. Two years and two months later the thread is still being found. Revenue was $51.4 billion in fiscal 2024 and $46.4 billion in fiscal 2026, operating income fell from $6.3 billion to $3.8 billion, and that last figure includes a one-time $986 million tariff refund. Without it, operating income was $2.8 billion, 55% below fiscal 2024.
+
+The stock has paid for that. Including dividends, a buyer on the day Hill's return was announced has lost about half of their money. The S&P 500 made 31% over the same period. Adidas, the rival Nike most resembles, lost 22% in dollar terms, and On Holding, the growth darling of running, lost 36%.
+
+![Total return index from September 19, 2024 = 100 for Nike, Adidas, On Holding and the S&P 500](report/charts/since_hill.svg)
+
+*Total return including dividends, weekly, September 19, 2024 (the day Elliott Hill's return was announced) = 100. Adidas is the US ADR in dollars. Source: Yahoo Finance adjusted closes. Built with Claude.*
+
+| Date | Nike | Adidas | On Holding | S&P 500 |
+|---|---|---|---|---|
+| 2024-09-19 | 100 | 100 | 100 | 100 |
+| 2025-01-17 | 88 | 100 | 117 | 105 |
+| 2025-05-30 | 76 | 101 | 119 | 104 |
+| 2025-10-10 | 82 | 88 | 84 | 116 |
+| 2026-02-13 | 80 | 74 | 91 | 122 |
+| 2026-07-10 | 57 | 86 | 78 | 135 |
+| 2026-11-13 | 50 | 81 | 68 | 136 |
+| 2026-11-27 | 49 | 78 | 64 | 131 |
+
+On November 17, Nike held its first investor day in nine years and called it Full Stride Ahead. Management reaffirmed a fiscal 2027 in which revenue falls by a high-single-digit percentage and adjusted EPS lands between $1.15 and $1.35, and then laid out fiscal 2031 targets of about $5 billion of added revenue, a 12–14% operating margin and EPS of $3.00 to $3.50. The stock rose 6% at the open to $40.68 and closed 6.3% lower at $35.85. It trades at $37.32.
+
+So the market heard a long plan and a short-term trough, and could not decide which to price. The question I want to answer is what the price already assumes. Nike has two earnings numbers on the table, $1.25 for fiscal 2027 and about $3.25 for fiscal 2031, and the stock sits at about 30 times the first and 11 times the second. The gap between them is the whole debate.
+
+This piece starts with the business and where its profit comes from. It then takes up the key debate, whether Nike's reset in Sportswear and Jordan is a cleanup of a few overgrown franchises or the loss of pricing power, followed by China, which is the other half of the problem. Then come management, capital allocation and the dividend, which at $1.64 a share is larger than the fiscal 2027 EPS guide. I finish with valuation: what has to be true to earn 13% a year from $37, and what the price already assumes.
+
+### Business Overview
+
+Nike designs and sells athletic footwear, apparel and equipment under three brands: Nike, Jordan and Converse. It sells through wholesale partners, which were $27.5 billion of fiscal 2026 revenue, and through its own stores and apps, called Nike Direct, at $17.7 billion. Until fiscal 2026 it reported four geographic segments: North America, EMEA, Greater China, and Asia Pacific and Latin America (APLA). From fiscal 2028 it will report three, Americas, EMEA and Asia Pacific plus Greater China, which will make China harder to isolate. Converse is reported separately. The unit of value is a pair of shoes or a garment sold at full price, so the figures that matter are units, average selling price, gross margin and sell-through.
+
+| $ Million | FY2026 | Q1 FY2026 | Q1 FY2027 | Q1 change |
+|---|---|---|---|---|
+| **North America** | 20,511 | 5,020 | 5,127 | +2.1% |
+|  EBIT | 5,376 | 1,134 | 1,170 | +3.2% |
+|  EBIT margin | 26.2% (21.5% ex-refund) | 22.6% | 22.8% | +0.2 pt |
+| **EMEA** | 12,572 | 3,331 | 3,176 | −4.7% |
+|  EBIT | 2,417 | 735 | 728 | −1.0% |
+|  EBIT margin | 19.2% | 22.1% | 22.9% | +0.8 pt |
+| **Greater China** | 5,847 | 1,512 | 1,180 | −22.0% (−26% c-n) |
+|  EBIT | 1,278 | 377 | 248 | −34.2% |
+|  EBIT margin | 21.9% | 24.9% | 21.0% | −3.9 pts |
+| **Asia Pacific & Latin America** | 6,243 | 1,490 | 1,463 | −1.8% |
+|  EBIT | 1,387 | 350 | 324 | −7.4% |
+|  EBIT margin | 22.2% | 23.5% | 22.1% | −1.4 pts |
+| **Converse** | 1,174 | 366 | 263 | −28.1% |
+|  EBIT | 18 | 39 | 25 | −35.9% |
+| **Total NIKE, Inc. revenue** | 46,398 | 11,720 | 11,213 | −4.3% |
+|  Gross margin | 42.9% | 42.2% | 42.8% | +0.6 pt |
+|  Diluted EPS | $2.10 ($1.58 ex-refund) | $0.49 | $0.48 | −2% |
+
+*Segment EBIT is before Global Brand Divisions (−$1,110M in Q1 FY2027) and Corporate (−$478M). FY2026 North America includes $965M and Converse $21M of one-time IEEPA tariff refund recorded in cost of sales; ex-refund FY2026 EPS is derived as $2.10 − $0.52. Source: [Q1 FY2027 release](https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results), [Q1 FY2027 10-Q](https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm), [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000076/q4fy26exhibit991er.htm). Built with Claude.*
+
+Two things stand out. First, the segments are still profitable. North America earned a 22.8% EBIT margin in Q1 and EMEA 22.9%, so the problem is not that the core brands lost money. Second, the trouble is concentrated: Greater China's EBIT fell 34% on a 22% revenue decline, and Converse is near break-even. Global Brand Divisions and Corporate, which carry demand creation, technology and the supply chain's fixed costs, absorbed another $1.6 billion of Q1 profit, so segment margins above 20% shrink to a consolidated 8%.
+
+![Share of segment EBIT by segment, FY2026 ex tariff refund, Q1 FY2026 and Q1 FY2027](report/charts/profit_mix.svg)
+
+*Share of segment EBIT before Global Brand Divisions and Corporate. FY2026 removes the $965M refund from North America; Converse (−$3M ex-refund in FY2026, $39M and $25M in the quarters) is grouped with APLA. Source: Nike 10-Q and Q4 release. Built with Claude.*
+
+| Period | North America | EMEA | Greater China | APLA and Converse | Total ($M) |
 |---|---|---|---|---|---|
-| Triple (B-Strong, A-Mod, I-Mod) | Wide, stressed | ≈13.7× | **4.09%** | ≈3–4% | 📅 **Q1 FY27 Sep 29** |
+| FY2026 (ex-refund) | 4,411 (46%) | 2,417 (25%) | 1,278 (13%) | 1,387 (15%) | 9,493 |
+| Q1 FY2026 | 1,134 (43%) | 735 (28%) | 377 (14%) | 389 (15%) | 2,635 |
+| Q1 FY2027 | 1,170 (47%) | 728 (29%) | 248 (10%) | 349 (14%) | 2,495 |
 
-- 🟢 **Why**: Adidas +16% c-c in Greater China (H1 2026) proves the Chinese consumer still pays up for a foreign athletic brand — the market is winnable, and Gulden fixed it in ~3 years with Hill's playbook
-- 🟢 **Why**: The July 23 distributor overhaul attacks the actual mechanism of the China collapse (uncontrolled online resale → grey-market pricing → digital –29%), not the symptom
-- 🟢 **Why**: NIKE Brand wholesale +6% to $27.5B for FY2026 — the wholesale repair is now working at full-company scale, not just in NA; Wembanyama locked long-term with a signature line
-- ⚠️ **Why not**: China is 8 straight quarters of decline with EBIT –20% to $1.3B, and severing thousands of distributors effective Jan 1, 2027 **guarantees another leg down** before it helps
-- ⚠️ **Why not**: J.P. Morgan capitulated to Sell (Aug 4, $47→$40); consensus is 24-of-39 Hold with a $47 median — no one is paid to be early here
-- ⚠️ **Why not**: New CFO David Denton (started Aug 17) also becomes interim Controller and principal accounting officer Sept 4 — three finance hats on a 3-week-old external hire, 10 weeks before the guide event
-- 📅 **Next read**: Q1 FY2027 earnings — **September 29, 2026**; then the **FY2027 Investor Day, November 16–17, 2026**
+A few accounting points matter before the debate. Fiscal 2026 includes a $986 million recovery of IEEPA tariffs, booked in cost of sales as a receivable in the fourth quarter, which lifted that quarter's gross margin to 49.2% and added 52 cents to EPS. I use ex-refund figures throughout, so fiscal 2026 EPS is $1.58, not $2.10. Management's adjusted EPS excludes Pace restructuring, about $0.15 in fiscal 2027. And Nike quotes growth on a currency-neutral basis, which matters in EMEA, where fiscal 2026 revenue rose 3% reported and fell 3% currency-neutral.
 
----
+### The Reset: Sportswear, Jordan and the Franchise Problem
 
-## Business Overview
+Here is where things stand across the quarters.
 
-NIKE, Inc. (NYSE: NKE) is the world's largest athletic footwear and apparel brand, founded in 1964 (as Blue Ribbon Sports by Phil Knight and Bill Bowerman) on the insight that performance-focused athletic footwear sold at scale with breakthrough athlete marketing could dominate a nascent category. Today Nike is a $46.3B revenue enterprise operating across four NIKE Brand geographic segments — **North America, EMEA, Greater China, APLA** — plus the **Converse** subsidiary.
+| Currency-neutral, year over year | Q4 FY2026 | Q1 FY2027 | FY2027 guide and plan |
+|---|---|---|---|
+| NIKE, Inc. revenue | −4% | −5% | High-single-digit decline; FY2028 a smaller decline |
+| Greater China | −17% | −26% | Worse for the rest of FY2027; roughly flat FY2027 to FY2031 |
+| North America | +3% | +2% | Jordan retro cuts hit it first |
+| EMEA | n/d | −5% | Q2 faces a ~400 bps comp headwind (with NA sell-in) |
+| NIKE Direct (FY2026: −8%) | n/d | −9% | Digital −13%, owned stores −5% in Q1 |
+| Wholesale (FY2026: +4%) | n/d | −1% | Supply cut in Sportswear and Jordan |
+| Sportswear (just under half of revenue) | n/d | down low double digits | Dunk −~50%, a ~$200M Q1 headwind |
+| Jordan Brand (13% of revenue) | n/d | down mid-teens | Down slightly FY2027 to FY2031 |
+| NIKE Performance | n/d | up high single digits | ~$4B of the $5B growth to FY2031 |
+| **Gross margin** | 40.2% ex-refund | 42.8% | No guide; "continued pressure" |
+| **Adjusted EPS** | $0.20 ex-refund | $0.48 | $1.15–1.35 (ex ~$0.15 Pace) |
 
-The revenue model has two primary channels: **Wholesale** (specialty retailers, sporting goods, department stores, mass) at ≈56% of NIKE Brand revenues in FY2025 ($25.9B), and **Nike Direct** (owned stores + digital) at ≈41% ($18.8B). A three-year Direct-first over-pivot (FY2021–2023) damaged wholesale relationships and left inventory imbalances that are being corrected under CEO **Elliott Hill** (CEO since October 2024, 32-year Nike veteran). Hill's **"Win Now"** strategy re-centers the business on wholesale re-engagement, sport-specific innovation, inventory cleanup, and athlete-first marketing. Q3 FY2026 (ending February 28, 2026) showed the first North America re-acceleration: +3% revenue, +6% footwear, wholesale +5%. China and Nike Direct remain in deep contraction, providing the central thesis tension.
+*Q4 FY2026 gross margin and EPS ex the IEEPA refund are derived from the release. n/d means not disclosed in the sources read. Source: [Q1 FY2027 call transcript](https://investors.nike.com/_assets/_d4c8d3244f0be73c7f2e05002eb51c6b/nike/db/938/9591/webcast_transcript/NIKE+Inc.+Q1FY27+OFFICIAL+Transcript_+FINAL.pdf), [Investor Day transcript](https://investors.nike.com/news-events/ir-calendar/detail/20261117-nike-inc-investor-day-2026/transcript), [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000076/q4fy26exhibit991er.htm). Built with Claude.*
 
-Hill made a **$1,000,108 open-market stock purchase on April 14, 2026** — one of the clearest insider signals available, buying his own turnaround at what was then a 12-year price low; the stock has since fallen further, briefly below $40. CFO **Matt Friend** is departing Nike effective August 17, 2026 after 4 years in the CFO seat (18-year Nike veteran); he is succeeded by **David Denton**, most recently CFO of Pfizer (since 2022) and previously CFO of Lowe's (2018–2022) and a ~20-year CVS Health veteran — an external hire with a track record in large-cap turnaround-adjacent finance roles, announced June 23, 2026, one week ahead of the Q4 print.
+#### Management's narrative
 
----
+Management's case, as Hill put it on the October 1 call, is that the Sport Offense is working and the rest of the company is catching up:
 
-## Pivotal Investment Question
+> "Despite that progress our Nike Performance business is not yet large enough to offset the pressure we're seeing in Nike Sportswear, Jordan Brand and Greater China. We're taking deliberate actions to strengthen those businesses, but realizing the full benefit of those efforts will take time."
+> Elliott Hill, CEO, Q1 FY2027 call, October 1, 2026
 
-> Is Greater China a market Nike lost, or a market Nike is losing? The distinction decides the thesis. If Chinese consumers have structurally re-sorted toward domestic brands, Nike's $5.85B China business keeps compounding downward and FY2028 EPS of $3.00+ is unreachable. If instead this is Nike-specific execution failure, it is fixable — and the FY2026 evidence points that way: Adidas grew Greater China **+16% currency-neutral** in H1 2026 while Nike fell –13%, and the domestic champions supposedly taking the share stalled to low-single-digit growth themselves (§3). Nike's July 23 decision to sever thousands of Chinese online distributors is management betting on the second reading — accepting a deeper FY2027 trough to rebuild pricing control.
+On the call he was blunt about the cause. "Overall, there's a lack of energy in the lifestyle space right now, which is impacting traffic," he said, and on Jordan: "Simply put we've been oversupplying our iconic retro product asking them to do too much." Denton, five weeks into the CFO role, put the company's position in one sentence: "Our results are below both our expectations and our potential." At the Investor Day he gave the scale of the damage, the number I find most useful in the whole event:
 
----
+> "At their peak in '24, these four franchises represented approximately $13 billion in revenue. By the end of fiscal '27, we expect that to be approximately $6 billion, a $7 billion reduction from their peak."
+> Dave Denton, CFO, Investor Day, November 17, 2026 (Air Force 1, Air Jordan 1, Dunk and Chuck Taylor)
 
-## Key Stats Snapshot
+The plan, in Denton's words, does not "rely on returning a handful of footwear franchises to peak volumes." Performance is expected to supply about $4 billion of the next five years' $5 billion of growth, Sportswear, Jordan and Converse together about $1 billion, and the margin returns through four steps that I set out below.
 
-| Metric | Value | Notes |
-|--------|-------|-------|
-| Live Price | **$40.96** | August 19, 2026, 1:55 PM EDT ([Yahoo Finance](https://finance.yahoo.com/quote/NKE/)) |
-| 52-Week High | $80.17 | 2025 |
-| 52-Week Low | **$38.86** | Fresh 12-year low, set August 17, 2026 (prior low $40.00, June 30) |
-| % From 52-Wk High | –48.9% | 12-year low territory |
-| % Above 52-Wk Low | +5.4% | |
-| Market Cap | ≈$60.76B | Intraday, August 19, 2026 |
-| Enterprise Value | ≈$64.3B | ≈$3.5B net debt *[Estimate]* |
-| FY2026 Revenue | ≈$46.4B | FY ended May 31, 2026; flat reported, –2% currency-neutral |
-| FY2026 Greater China Revenue | **$5.85B** | 12.6% of total; –11% reported, **–13% currency-neutral** ([FY2026 10-K, filed July 15, 2026](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K)) |
-| FY2026 Greater China EBIT | **$1.3B** | **–20.0% YoY** — margin deleveraging faster than revenue |
-| FY2026 NIKE Brand Wholesale | **$27.5B** | **+6%** — the wholesale repair working at full-company scale |
-| FY2026 NIKE Direct | $17.7B | –6%; NIKE Brand digital –12% |
-| Q4 FY2026 EPS (GAAP) | $0.72 | Inflated by a 52¢/share one-time IEEPA tariff refund ($986M) |
-| Q4 FY2026 EPS (ex-refund) | **$0.20** | vs. $0.12 consensus — the genuine underlying beat |
-| TTM EPS (GAAP) | $2.10 | Tariff-refund inflated; clean FY2026 run-rate ≈$1.57 |
-| P/E (TTM, GAAP) | **19.5×** | ([Yahoo Finance](https://finance.yahoo.com/quote/NKE/)); ≈26× on clean ex-refund EPS |
-| Dividend (Annual) | $1.64 | 22+ consecutive years of increases |
-| Dividend Yield | **4.09%** | Highest in 20+ years |
-| Short Interest | ≈3.1–4.3% | Sources vary by float vs. shares-out basis; low and not the driver of the decline — see §9 |
-| Analyst Consensus | **Hold** | 11 Strong Buy / 1 Buy / **24 Hold** / 2 Sell / 1 Strong Sell (39 analysts; [stockanalysis.com](https://stockanalysis.com/stocks/nke/forecast/)) |
-| Median / Avg Target | **$47** / $50.66 | Range $23 – $94 |
-| Next Earnings | **September 29, 2026** | Q1 FY2027 |
-| FY2027 Guide | **None issued** | Full guide deferred to the November 16–17, 2026 Investor Day |
+#### Poking holes in it
 
----
+Management is right about three things. Running is up double digits with share gains, the World Cup doubled kit sales against 2022, and Nike is cutting supply before wholesale partners are forced to discount, which is how a healthy marketplace is rebuilt. I have no quarrel with the diagnosis. My quarrels are with the size of the repair and the pace.
 
-## Section 1 — Annual Financial Metrics
+The first hole is the base. Four products that made $13 billion in fiscal 2024 will make about $6 billion by the end of fiscal 2027, and that is after the Dunk fell almost 50% in Q1. That is a 54% fall in about three years, in the products that carried the most profit per pair, and Sportswear is still just under half of revenue. Management says growth no longer depends on them. It must still replace $7 billion of revenue and the margin that came with it, and the plan names only $1 billion of Sportswear, Jordan and Converse growth to do so. I take the Performance growth as real. I do not know how large it has to be before it covers a base that shrinks faster than it grows.
 
-*Nike's fiscal year ends May 31. FY2026 = June 1, 2025 – May 31, 2026.*
+The second hole is the margin bridge. Denton walked from the fiscal 2027 margin of about 6% to 12–14% in four steps, and I put my own estimate next to his:
 
-### Revenue, Gross Margin, Operating Income, Net Income, EPS
+| Operating-margin bridge to FY2031 | Management (pts) | My Base (pts) | Why I haircut it |
+|---|---|---|---|
+| FY2027 starting margin (ex-Pace charges) | ~6.0 | 6.0 | Guided; I take it as given |
+| Pace savings | +4.0 | +3.2 | $2.5B gross, "less than 20%" reinvested; half lands in gross margin, so it depends on volume |
+| Marketplace repair: less discounting, full-price sell-through | +4.0 | +2.4 | Needs product to sell at full price while supply is cut and input costs rise |
+| Operating leverage on regained revenue | +1.0 | +0.5 | I regain about $3.5B of revenue, not $5B |
+| Input costs and tariffs | −3.0 | −2.2 | Management says "as much as" 300 bps; I assume most of it |
+| **FY2031 operating margin** | 12–14% | ≈9.9% | Each point is about $0.23 of EPS at ~$46B of revenue |
 
-| Metric | FY2022 | FY2023 | FY2024 | FY2025 | FY2026 |
-|--------|--------|--------|--------|--------|--------|
-| Revenue | $46.7B | $51.2B | $51.4B | $46.3B | ≈$46.4B |
-| YoY Growth | +5% | +10% | 0% | –10% | ≈flat (–2% currency-neutral) |
-| NIKE Brand Revenue | — | — | — | $44.7B | $45.2B (+1% reported / –1% CN) |
-| Gross Margin | 45.98% | 43.52% | 44.56% | 42.73% | Elevated in Q4 by one-time tariff refund; underlying trend still recovering — [link pending full-year GM] |
-| Operating Margin | 14.29% | 11.55% | 12.29% | 7.99% | [link pending — not yet decomposed this pass] |
-| Net Income | $6.0B | $5.1B | $5.7B | $3.2B | [link pending full-year figure] |
-| EPS (Diluted, GAAP) | $3.75 | $3.23 | $3.73 | $2.16 | ≈$2.09 (sum of quarters; **Q4's $0.72 includes a 52¢ one-time tariff-refund benefit** — ex that item, FY2026 EPS is closer to ≈$1.57) |
-| FCF | $4.4B | $4.9B | $6.6B | $3.3B | [link pending] |
-| Share Buybacks | $4.0B | $5.5B | $4.3B | $3.0B | [link pending] |
-| Dividends Paid | $1.8B | $2.0B | $2.2B | $2.3B | [link pending] |
+*Management's four steps are from the Investor Day CFO section; my column is the author's estimate [Estimate] and ties to the Base case in model.json. EPS per point = $46B × 1% × (1 − 24% tax) ÷ 1.50B shares. Source: [Investor Day transcript](https://investors.nike.com/news-events/ir-calendar/detail/20261117-nike-inc-investor-day-2026/transcript). Built with Claude.*
 
-*Sources: [stockanalysis.com NKE financials](https://stockanalysis.com/stocks/nke/financials/); [Nike FY2025 10-K](https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm); [Nike Q4 & FY2026 results press release](https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results); [Nike Q4 FY2026 8-K](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000076/q4fy26exhibit991er.htm)*
+Management's numbers add to exactly 12%, the bottom of its range, with the "up to 14%" left as upside. Everything depends on two steps, Pace and the marketplace, each worth 400 basis points. Pace is a cost program of the kind Nike can control. The marketplace step is the opposite: it needs product to sell at full price, which needs the franchise reset to work, while input costs rise. I give Pace most of its value and the marketplace a bit more than half. Even that gives only 9.9%, which is about $2.35 of FY2031 EPS rather than the $3.00 to $3.50 target. RBC, which is a Sector Perform, called the target about 20% above consensus. Morgan Stanley said it looks optimistic against normalized earnings power.
 
-**Thesis-relevant trend**: FY2022 peak margins (45.98% gross, 14.29% operating) represent the high-water mark — driven by pandemic-era demand surge + DTC mix-shift premium. FY2023–FY2025 margin compression reflected the DTC over-pivot unwind, China structural decline, and tariff headwinds. **FY2026 closes with a genuinely mixed signal**: full-year revenue essentially flat (vs. –10% in FY2025 — the decline has stopped), NIKE Brand revenue actually grew +1% reported, and Q4's underlying (ex-tariff-refund) EPS of $0.20 beat consensus — real, if modest, operating progress. But the reported Q4 EPS of $0.72 is not a clean read: $986M of it is a one-time IEEPA tariff-refund benefit (52¢/share) that will not repeat, so FY2026's ≈$2.09 reported EPS overstates the run-rate the FY2027 guide will actually build from (≈$1.57 ex-item is the more honest base).
+The third hole is the pace, and here management has been more candid than usual. Fiscal 2028 will be a year of lower revenue and lower margins. Denton said it directly: "We recognize that '28 will be a challenging year financially." He expects operating margin to contract again and EPS to fall modestly from fiscal 2027 levels, with leverage rising above three times. The inflection is fiscal 2029, five years after the fiscal 2024 revenue peak. My August page used fiscal 2028 EPS of about $3.00 as its thesis multiple, and that is now out of reach. I was wrong about the timing, not the diagnosis.
 
-### Primary Source: 10-K Segment Detail (FY2026)
+The fourth hole is credibility. On June 30 management guided the first half of fiscal 2027 "flattish" and the first three quarters down low-to-mid single digits. Three months later the full year was guided down high single digits. Denton introduced a new approach, a full-year view updated as the year goes, and he deserves credit for it. But a guide cut inside one quarter is exactly what the second test on this page is designed to catch.
 
-The [FY2026 10-K was filed July 15, 2026](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K); FY2025 comparatives are from the [FY2025 10-K MD&A](https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm).
+Where I come out: the reset is real, necessary and mostly priced into fiscal 2027. The plan after that rests on a 400 basis point recovery in what a pair of shoes earns, with no pricing help, at the same time that China shrinks and tariffs and oil-linked input costs rise. I give it roughly three-quarters of the credit management does.
 
-**Revenue by Channel ($M):**
+#### Rings of profit
 
-| Channel | FY2023 | FY2024 | FY2025 | FY2026 | FY26 YoY |
-|---------|--------|--------|--------|--------|----------|
-| Wholesale | $27,397 | $27,758 | $25,883 | **$27,500** | **+6%** |
-| Nike Direct | $21,308 | $21,519 | $18,783 | **$17,700** | **–6%** |
-| — Digital | — | $12,100 | $9,600 | ≈$8,450 | –12% |
-| — Stores | — | ≈$9,419 | ≈$9,183 | ≈$9,250 | ≈+1% |
-| Converse | $2,427 | $2,082 | $1,692 | [link pending] | — |
-| NIKE Brand Total | $48,763 | $49,322 | $44,714 | $45,200 | +1% |
-| Total (incl. Corp) | $51,217 | $51,362 | $46,309 | ≈$46,400 | ≈flat |
+China is the loudest headline, but profit is spread more evenly, and the rings show where the exposure sits.
 
-**The channel story inverted in FY2026.** Wholesale grew +6% to $27.5B while NIKE Direct fell –6% to $17.7B — the mirror image of FY2025 (wholesale –7%, Direct –13%). This is the clearest full-company evidence that Hill's wholesale re-engagement is working at scale, not just in the North America quarterly prints. It also means the *entire* remaining revenue problem is concentrated in two places: NIKE Digital (–12% group, –29% in China) and Greater China.
+| Ring | Share of segment EBIT (Q1 FY2027) | EBIT margin | Main exposure | Read |
+|---|---|---|---|---|
+| **1 · North America** | 47% | 22.8% | Jordan retro and Dunk supply cuts, tariffs, Sportswear sell-through | The core of the debate; still growing in total |
+| **2 · EMEA** | 29% | 22.9% | Cyber Week comp, Sportswear softness; Converse and Jordan also weak | Margin held in Q1 on lower logistics cost |
+| **3 · APLA** | 13% | 22.1% | India growth against Japan and Korea softness | Flat revenue, margin −1.4 pts |
+| **4 · Greater China and Converse** | 11% | 21.0% / 9.5% | China marketplace cut, digital −13% group-wide; Converse −28% | Loudest headline, smallest profit ring |
 
-**FY2026 Greater China decomposition** — the single most important segment table on this page:
+*Shares of the five segments' Q1 FY2027 EBIT ($2,495M), before Global Brand Divisions and Corporate. Source: [Q1 FY2027 10-Q](https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm); exposure reads are the author's.  Built with Claude.*
 
-| Greater China metric | FY2026 | Read |
+The surprise is that the debate is not about China, where Nike's profit exposure is the smallest. Greater China and Converse together are 11% of segment EBIT. North America and EMEA are 76%, and that is where Sportswear and Jordan sell. If I am wrong about the margin, it will be wrong because Jordan retros and Dunks do not recover pricing at the Americas and EMEA retailers, not because of Shanghai.
+
+### China: Market or Management?
+
+My August page argued that Nike's China problem was Nike's, not the market's: Adidas was growing 16% a quarter while Nike fell 13%. Three months later the evidence for that reading is stronger and the cost of it is higher. Adidas reported Q3 China revenue of €1.14 billion, up 13%, its fourteenth straight quarter of growth, and raised its 2026 operating-profit guide to about €2.5 billion. Nike's Greater China revenue fell 26% in constant currency in Q1, its ninth straight quarterly decline. A controlled experiment in the same market, with the same consumers, has now run for nine quarters.
+
+Management agrees with the diagnosis, which is the most important change from August. Hill at the Investor Day:
+
+> "As we assess what happened is at a high level, we became very transactional, very focused on a few styles, forgot about celebrating sports, paying that off on a very expanded digital marketplace that had become promotional over time."
+> Elliott Hill, CEO, Investor Day, November 17, 2026
+
+Cathy Sparks, who has run Greater China since March, was more specific: "Local competitors are moving with speed and fluency. Our marketplace and our model have not kept pace and our results show it." Her three gaps were relevance, product and a fragmented, discounted digital marketplace. The plan has real content: 20 priority cities that make up half of revenue, a local product team in Shanghai that shipped a capsule in under 120 days, and a move from about 2,000 disconnected storefronts and about 6,000 partner-owned stores toward a smaller, better fleet. From January 1, digital consolidates into official flagships on Tmall, JD.com and Douyin plus Nike.com and the app. Nike Running is number one in China at an 18% share, and the Shanghai House of Innovation has grown for four straight quarters.
+
+The hole is the shape. Denton told the Q1 call that the guide "assumes that China actually gets worse from a revenue perspective for the balance of this year," and at the Investor Day the framework assumed a "significant decline in '27, continued downward pressure in '28, and a stabilization beginning in '29." Greater China is expected to be roughly flat from fiscal 2027 to 2031, which at fiscal 2026's $5.8 billion means a business that stays well below today's size for the whole plan. That is a prudent assumption and I take it for the Base case. It also means China is not what gets the stock to $55. For that, Sportswear and the margin have to work, and the first debate decides them.
+
+### Management, Capital Allocation and Incentives
+
+Hill is a Nike lifer, so there is no prior-tenure record to chart, only the two years of his second tour. What I can say is what he has delivered and what he has not. He rebuilt wholesale: North America has grown for three straight quarters, wholesale was up 4% currency-neutral in fiscal 2026, Running and Football are taking share. He also underestimated how much of the lifestyle business was exposed. His own Q&A answer on Sportswear was candid: "I probably did underappreciate breaking it down into segments." His credit is real, but so are the two resets since June.
+
+The finance team is new. David Denton, formerly CFO of Pfizer and Lowe's, started on August 17. Dan McKenzie became chief accounting officer on November 9, which relieved Denton of the interim Controller role that worried me in August. A new director, Alexandre Arnault of LVMH's Moët Hennessy, joined the board in September, and director Mónica Gil resigned on November 13 with the company saying there was no disagreement.
+
+There are no acquisitions in the deal list worth grading. The decisions that matter are choices not to sell: Retail Dive reports that selling Converse is not part of the plan, and Converse revenue was $263 million in Q1, down 28%. Denton wants it above $1 billion on a return to growth in fiscal 2028. I would not underwrite that, and my Base assumes Converse stays below $1 billion.
+
+#### The cash
+
+| $ Billion | Revenue | YoY | Diluted EPS | OCF | SBC | Capex | FCF | FCF margin | Dividends | % FCF | Buybacks | % FCF | Total debt | Dil. shares (B) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| FY2021 | 44.5 | +19.1% | $3.56 | 6.7 | 0.6 | 0.7 | 6.0 | 13.4% | 1.6 | 27% | 0.6 | 10% | 9.4 | 1.61 |
+| FY2022 | 46.7 | +4.9% | $3.75 | 5.2 | 0.6 | 0.8 | 4.4 | 9.5% | 1.8 | 41% | 4.0 | 91% | 9.4 | 1.61 |
+| FY2023 | 51.2 | +9.6% | $3.23 | 5.8 | 0.8 | 1.0 | 4.9 | 9.5% | 2.0 | 41% | 5.5 | 113% | 8.9 | 1.57 |
+| FY2024 | 51.4 | +0.3% | $3.73 | 7.4 | 0.8 | 0.8 | 6.6 | 12.9% | 2.2 | 33% | 4.3 | 64% | 8.9 | 1.53 |
+| FY2025 | 46.3 | −9.8% | $2.16 | 3.7 | 0.7 | 0.4 | 3.3 | 7.1% | 2.3 | 70% | 3.0 | 91% | 8.0 | 1.49 |
+| FY2026 | 46.4 | +0.2% | $2.10 | 2.9 | 0.7 | 0.7 | 2.2 | 4.7% | 2.4 | 110% | 0.1 | 7% | 7.9 | 1.48 |
+| Q1 FY2027 | 11.2 | −4.3% | $0.48 | 0.1 | — | 0.2 | −0.1 | n/m | 0.6 | n/m | 0.0 | 0% | 7.9 | 1.48 |
+| **Cum. FY2022–26** | 242.0 |  |  | 25.0 | 3.6 | 3.7 | 21.4 | 8.8% | 10.7 | 50% | 16.9 | 79% | −1.5 | −8% |
+
+*FCF = operating cash flow − capex. FY2026 operating cash flow is depressed because the $986M IEEPA refund is a receivable (receivables rose $1.2B), not cash yet. Fiscal years end May 31. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json), [Q1 FY2027 10-Q](https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm). Built with Claude.*
+
+Over fiscal 2022 to 2026, Nike generated $21.4 billion of free cash flow and returned $27.6 billion: $16.9 billion of buybacks and $10.7 billion of dividends. The gap came from the balance sheet. Cash and short-term investments fell from $13.5 billion in fiscal 2021 to $9.0 billion and debt fell by $1.5 billion. The buybacks were also badly timed. Nike's $18 billion program, approved in June 2022, has bought 124.4 million shares at an average of $97.57, for about $12.1 billion. They are worth about $4.6 billion at today's price. No shares were repurchased in Q1, and none in the quarter ended May 31. Nike paused buying in the first quarter of fiscal 2026 and has not bought a share since, so it spent at the top and was absent through the fall. That is the reverse of what Thorndike's Outsiders did, and I grade it **Steward, not Outsider**: a long dividend record, bought its stock high, and is not buying it now. Management's own words match: repurchases "are not our primary focus today."
+
+The dividend is the live question. Dividends were 163% of fiscal 2026 owner earnings, and at the guide's midpoint they are about 130% of fiscal 2027 EPS. Free cash flow in fiscal 2026 was $2.2 billion against $2.4 billion paid. Denton says the dividend is safe: "under all scenarios, we have support for maintaining and ultimately growing the dividend over time", and at the Investor Day, that "in the near term, our focus is on maintaining the current dividend." Maintaining means no raise. I could not find a November declaration, and the forward rate is still $1.64, so the 24-year streak of annual raises that ran through November 2025 has probably paused. The framework's $12 billion of dividends across five years equals $2.4 billion a year, which is the current rate with no growth. The balance sheet can carry that: cash and short-term investments were $8.4 billion in August against $7.9 billion of debt, and $2.0 billion of debt falls due in fiscal 2027. But leverage, which Denton puts at about 2 times, rises above 3 times in fiscal 2028. A payout above earnings, a rising debt multiple and a buyback program that has stopped is not where I want a dividend-first holder to be, and test three exists for this reason.
+
+#### The incentives
+
+| Component | Weight | What it pays for | Latest outcome |
+|---|---|---|---|
+| **Annual bonus (PSP)** | Financial metrics 80% / MBOs 20% (non-CEO NEOs; CEO weights not stated in the excerpt) | Company financial metrics set by the compensation committee | FY2026: metrics achieved 101%, cut by negative discretion to **74%** for the CEO |
+| **Long-term PSUs, FY2026–28** | Adjusted revenue 50% / adjusted EPS 50% | Three-year revenue and EPS, with a relative-TSR modifier | FY2024–26 PSUs paid **0%** |
+| **Time-based RSUs** | Balance of equity | Retention | Vesting |
+| **Return on invested capital** | **0%** | Not a metric in the annual or long-term plan | — |
+| **CEO pay, FY2025–26 cumulative** | — | Summary Compensation Table $61.5M; realizable pay $30.6M | Say-on-pay 2025: ~94% support |
+
+*Source: [2026 proxy statement](https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm) (first 100K characters read; the tables beyond that were not parsed, so the CEO's annual-bonus weights are n/d).  Built with Claude.*
+
+The plan pays on revenue and EPS and not on return on capital, which is how a company ends up with $12.1 billion of buybacks at $97 and 18% ROIC. Fiscal 2024–26 PSUs paid nothing, and the 2026 bonus was cut by negative discretion from 101% to 74%, both of which I read as a board taking the failure seriously. Revenue and EPS metrics also point management toward the plan's two easiest levers, volume and cost cuts, and away from the hard one, full-price realization. A gross-margin or ROIC measure would fit the strategy better.
+
+So is Hill the right manager? On product and culture I think the evidence is yes: Performance is growing and wholesale partners are back. On capital allocation and guidance, Denton is a better test, and he has had 100 days. His first act was to give a full-year range and a frank FY2028, which is the right instinct.
+
+| Promised | Where, when | Outcome |
 |---|---|---|
-| Revenue | **$5.85B** (12.6% of total) | –11% reported, **–13% currency-neutral** |
-| EBIT | **$1.3B** | **–20.0%** — deleveraging ~1.5× faster than revenue |
-| Wholesale | –14% | Sell-in deliberately managed down to match demand |
-| NIKE Direct | –12% | Stores –4%, **Digital –29%** |
-| Footwear units | –14% | Volume decline, not just mix or price |
-| Consecutive declining quarters | **8** (since Q1 FY2025) | The only core Nike market with sustained negative growth |
+| H1 FY2027 "flattish"; Q1–Q3 revenue down low-to-mid single digits; gross margin expansion from Q2 | [Q4 FY2026 call](https://www.cnbc.com/2026/06/30/nike-nke-q4-2026-earnings.html), Jun 30, 2026 | 🔴 Three months later: Q1 −5%, FY2027 guided down high single digits, EPS $1.15–1.35 |
+| North America re-acceleration as a leading indicator of the wholesale repair | Hill, Q3 FY2026 call, Mar 31, 2026 | ✅ NA +3%, +3%, +2% in three straight quarters; FY2026 wholesale +4% c-n |
+| FY2031: ~$5B added revenue, 12–14% margin, EPS $3.00–3.50; FY2027 EPS $1.15–1.35 with FY2028 "modestly" lower | [Investor Day](https://about.nike.com/newsroom/releases/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day), Nov 17, 2026 | 🟡 Pending. The first test is FY2027 landing inside the guide |
 
-Two things stand out. First, the collapse is **overwhelmingly digital**: –29% online against –4% in physical stores. That is not the signature of a consumer abandoning a brand — it is the signature of a broken online marketplace, which is precisely what the July 23 distributor overhaul (§5) targets. Second, EBIT falling 20% on an 11% revenue decline means China has passed the point where cost structure flexes with volume; every further revenue dollar lost now costs disproportionate profit.
+*Source: Nike releases and calls as linked. Built with Claude.*
 
-**Revenue by Product (FY2025 vs FY2024, $M):**
+### Valuation and Model Assumptions
 
-| Product | FY2024 | FY2025 | YoY |
-|---------|--------|--------|-----|
-| Footwear | $33,427 | $29,510 | –12% |
-| Apparel | $13,775 | $12,965 | –6% |
-| Equipment | $2,075 | $2,191 | +6% |
+Nike is a brand and wholesale company that earns most of its profit in four geographies, so I model the four segments plus Converse, charge a corporate and Global Brand Divisions line against them, and apply an exit multiple to FY2031 EPS. I use a 9% discount rate for a quality brand, a 20× Base multiple, and the 13% hurdle. Fiscal 2026 is the base year, restated ex the tariff refund, which is why the model starts at $1.58 and not $2.10. Here is the Base case:
 
-**10-K MD&A Gross Margin Commentary (FY2025):** Gross margin declined 190 bps to 42.73%, driven by: lower average selling price (–180 bps) from higher discounts and channel mix; higher inventory obsolescence reserves (–90 bps combined with other costs); Converse dilution (–20 bps); FX (–10 bps). Partially offset by: lower product costs (+80 bps) and lower logistics (+20 bps). The MD&A clarifies that the ASP decline was *not* a consumer-demand problem — it was a self-inflicted channel-mix and discounting issue from the DTC over-pivot, which Hill's wholesale restoration should reverse.
+| $ Billion | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
+|---|---|---|---|---|---|---|
+| **North America revenue** | 20.5 | 20.8 | 21.1 | 21.4 | 21.7 | 22.0 |
+|  YoY growth | 1.4% | **1.4%** | **1.4%** | **1.4%** | **1.4%** | **1.4%** |
+|  Operating margin | 21.5% | 21.7% | 21.9% | 22.1% | 22.3% | **22.5%** |
+|  Operating profit | 4.41 | 4.51 | 4.62 | 4.73 | 4.84 | 4.95 |
+| **EMEA revenue** | 12.6 | 12.6 | 12.6 | 12.6 | 12.6 | 12.6 |
+|  YoY growth | 0.0% | **0.0%** | **0.0%** | **0.0%** | **0.0%** | **0.0%** |
+|  Operating margin | 19.2% | 19.6% | 19.9% | 20.3% | 20.6% | **21.0%** |
+|  Operating profit | 2.42 | 2.46 | 2.51 | 2.55 | 2.60 | 2.65 |
+| **Greater China revenue** | 5.8 | 5.5 | 5.2 | 4.9 | 4.6 | 4.3 |
+|  YoY growth | -6.0% | **-6.0%** | **-6.0%** | **-6.0%** | **-6.0%** | **-6.0%** |
+|  Operating margin | 21.9% | 21.9% | 21.9% | 21.9% | 22.0% | **22.0%** |
+|  Operating profit | 1.28 | 1.20 | 1.13 | 1.07 | 1.00 | 0.95 |
+| **Asia Pacific & Latin America revenue** | 6.2 | 6.3 | 6.3 | 6.4 | 6.4 | 6.5 |
+|  YoY growth | 0.8% | **0.8%** | **0.8%** | **0.8%** | **0.8%** | **0.8%** |
+|  Operating margin | 22.2% | 22.3% | 22.3% | 22.4% | 22.4% | **22.5%** |
+|  Operating profit | 1.39 | 1.40 | 1.42 | 1.43 | 1.45 | 1.46 |
+| **Converse revenue** | 1.2 | 1.1 | 1.0 | 1.0 | 0.9 | 0.9 |
+|  YoY growth | -6.2% | **-6.2%** | **-6.2%** | **-6.2%** | **-6.2%** | **-6.2%** |
+|  Operating margin | -0.3% | 0.6% | 1.4% | 2.3% | 3.1% | **4.0%** |
+|  Operating profit | -0.00 | 0.01 | 0.01 | 0.02 | 0.03 | 0.03 |
+| Corporate and other | (6.63) | (6.39) | (6.15) | (5.91) | (5.68) | (5.46) |
+| **Total revenue** | 46.3 | 46.3 | 46.2 | 46.2 | 46.2 | 46.2 |
+| **Operating profit** | 2.86 | 3.20 | 3.55 | 3.89 | 4.23 | 4.58 |
+|  Operating margin | 6.2% | 6.9% | 7.7% | 8.4% | 9.2% | 9.9% |
+| Net income | 2.34 | 2.58 | 2.83 | 3.06 | 3.29 | 3.52 |
+| Diluted shares (B) | 1.481 | 1.484 | 1.487 | 1.490 | 1.493 | 1.496 |
+|  Net share change | — | +0.2% | +0.2% | +0.2% | +0.2% | +0.2% |
+|  SBC (% of revenue) | 1.5% | 1.5% | 1.5% | 1.5% | 1.5% | 1.5% |
+| **Adjusted EPS** | $1.58 | $1.74 | $1.90 | $2.05 | $2.21 | $2.35 |
+|  YoY growth | — | 10.3% | 9.1% | 8.1% | 7.3% | 6.7% |
+| **Owner earnings per share (after SBC)** | $1.34 | $1.48 | $1.62 | $1.75 | $1.87 | $2.00 |
 
-### FY2026 Quarterly Progress (Actuals Q1–Q3)
+*Base case. Highlighted cells are inputs; growth is constant from FY2026 and margins move linearly to the FY2031 input, so FY2027–28 are straight-line points and sit above management's EPS guide ($1.15–1.35 for FY2027, lower again in FY2028); the FY2031 terminal year carries the value. FY2026 is shown ex the $986M tariff refund. Source: author's model (model.json). Built with Claude. Bold cells are model inputs.*
 
-| Quarter | Period End | Revenue | Gross Margin | Op Income | EPS |
-|---------|-----------|---------|-------------|-----------|-----|
-| Q4 FY2025 | May 31, 2025 | $11,097M | 40.27% | $321M | $0.14 |
-| Q1 FY2026 | Aug 31, 2025 | $11,720M | 42.18% | $927M | $0.49 |
-| Q2 FY2026 | Nov 30, 2025 | $12,427M | 40.60% | $1,006M | $0.53 |
-| Q3 FY2026 | Feb 28, 2026 | $11,279M | 40.16% | $553M | $0.35 |
-| Q4 FY2026A | May 31, 2026 | $10,972M (–2% YoY) | Elevated by tariff refund [link pending exact %] | [link pending] | $0.72 GAAP (**$0.20 ex 52¢ one-time tariff-refund benefit**) |
-| Q1 FY2027E | Aug 31, 2026 | Down low-to-mid single digits [guide] | Slightly positive (modest expansion) [guide] | — | "Flattish" H1 FY2027 [guide] |
+In the Base case, revenue returns to about $46 billion by fiscal 2031, which is flat against fiscal 2026 and about $3.5 billion above the fiscal 2027 trough. Greater China stays at about $4.3 billion, as management assumes, North America grows to $22 billion, and Converse stays below $1 billion. Corporate and Global Brand Divisions costs fall from 14.3% to 11.8% of revenue with Pace, and the consolidated margin reaches about 10%. EPS grows 8.3% a year from the ex-refund fiscal 2026 base to $2.35. At 20× that is $47. Compare today's multiples: the stock trades at about 24 times fiscal 2026 ex-refund EPS and about 30 times fiscal 2027 guidance, so the Base assumes a lower multiple than the stock has now, applied to earnings that are 50% higher.
 
-*Sources: [stockanalysis.com NKE quarterly](https://stockanalysis.com/stocks/nke/financials/?p=quarterly); [Nike Q4 & FY2026 results press release](https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results); [CNBC Q4 FY2026 coverage](https://www.cnbc.com/2026/06/30/nike-nke-q4-2026-earnings.html)*
+| Case | Prob. | 3P | North America growth / margin | EMEA growth / margin | Greater China growth / margin | Asia Pacific & Latin America growth / margin | Converse growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bull** | 20% | Plausible | +2.0% / 24.0% | +0.7% / 22.0% | -5.1% / 22.5% | +1.4% / 23.0% | -3.2% / 6.0% | -0.4% | $3.27 | 15.7% | 21.0× Adjusted EPS | $69 | 17.4% | 4.8% | Management's framework lands: about $5B of revenue added from the FY2027 base, operating margin near 13% (Pace delivers its full 400 bps, marketplace repair another 400), China flat, Jordan reset done by FY2029, buybacks resume in FY2030; 21× on FY2031 EPS, held below the pre-2024 range so implied growth stays under the 10-year Treasury. |
+| **Base** | 50% | Probable | +1.4% / 22.5% | +0.0% / 21.0% | -6.0% / 22.0% | +0.8% / 22.5% | -6.2% / 4.0% | +0.2% | $2.35 | 8.3% | 20.0× Adjusted EPS | $47 | 9.1% | 4.6% | Most of the plan lands but late: revenue regains only about $3.5B from the FY2027 trough, input-cost inflation and discounting absorb about a third of the margin bridge, so operating margin reaches about 10% against the 12-14% target; 20× on FY2031 EPS, below the 24-28× Nike earned before FY2024. |
+| **Bear** | 30% | Probable | -0.2% / 20.5% | -2.3% / 17.5% | -11.9% / 17.0% | -1.8% / 19.5% | -12.6% / -2.0% | +0.5% | $1.43 | -2.0% | 17.0× Adjusted EPS | $24 | -3.9% | 3.8% | Sportswear and Jordan keep shrinking past FY2028, China loses another quarter of its revenue and never earns its old margin, tariffs and oil-linked input costs eat the Pace savings, and leverage above 3× in FY2028 freezes the dividend; operating margin stays near 7% and the stock earns 17×. |
+| **Priced-in (9%/yr)** | — | diagnostic | +1.4% / 22.5% | +0.0% / 20.9% | -6.0% / 21.9% | +0.8% / 22.5% | -6.3% / 3.9% | +0.2% | $2.34 | 8.2% | 20.0× Adjusted EPS | $47 | 9.0% | 4.6% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +1.7% / 23.3% | +0.4% / 21.5% | -5.5% / 22.3% | +1.1% / 22.8% | -4.6% / 5.0% | -0.1% | $2.82 | 12.3% | 20.0× Adjusted EPS | $56 | 13.0% | 4.6% | Solved along Base → Bull for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  |  |  | $45 | 8.0% |  |  |
 
-**Q4 FY2026 decomposition (key signals, reported June 30, 2026):**
-- Revenue $10.972B beat consensus $10.859B; down ~2% YoY, in line with the down-2%-to-4% guide
-- North America: **+3% revenue** — second straight quarter of growth, confirming (not just signaling) the re-acceleration first seen in Q3
-- Greater China: **–17% currency-neutral** (–12% reported) — an acceleration from Q3's ≈–10% CN pace; management guided low-to-mid-single-digit **group** revenue decline through the next three quarters (Q1–Q3 FY2027). See §3 for who is and is not absorbing this share
-- **New disclosure**: Nike Sportswear and Jordan streetwear sell-through "remains challenged," pressuring both current discounting and future order books (Hill, earnings call) — a specific soft spot not previously named at this granularity; performance categories (running, basketball) are the relative strength
-- Reported EPS $0.72 vs. $0.14 prior year is **not a clean comp**: a $986M one-time benefit (52¢/share) was recognized after Nike determined recovery of IEEPA tariff claims had become "probable" (Friend, earnings call); ex-item EPS of $0.20 still beat the $0.12 consensus — a genuine, if modest, underlying beat
-- Friend: "The operating environment became more challenging as we progressed through the quarter," with retail sales slowing after a stronger start in March — an intra-quarter deceleration signal
-- **No FY2027 full-year guide issued** — deferred to the November 16–17, 2026 Investor Day; only Q1 FY2027 + qualitative H1 color given (see table)
+*Annual return = price change to the FY2031 value plus today's 4.4% dividend yield. Probabilities apply to Bull, Base and Bear; Priced-in is solved along the Bear→Base path and Hurdle along Base→Bull, both at a 20× exit. FY2031 ends May 2031, five years from the FY2026 base. Source: author's model. Built with Claude.*
 
----
+| Return math |  |
+|---|---|
+| PW return/yr vs. hurdle | **8.0% (<13%)**, of which 4.4% is the dividend yield. Entry ≤$29. 10-year Treasury 4.85%; the hurdle sits 8.2 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 8.3% + 4.4% dividend = **12.7%**. Re-rating subtracts 3.6 points from the Base return: the multiple compresses. |
+| Optionality | None valued. |
+| Price-implied expectations | At 9%, spot needs $2.34 of per-share earnings in the terminal year (8.2% a year) at 20×. |
+| EPV floor | $28 per share (five-year average owner earnings of $3.7B ÷ 9% ÷ 1.48B shares). About a quarter of the price pays for growth. The Bear ($24) sits below EPV because it names damaged earnings power: operating margin stays near 7%, against an 11% five-year average. |
+| Base rate / 3P | The Bull needs about +0.6% a year of nominal revenue growth from FY2026 (+11.7% over four years from the FY2027 trough, about 2.8% a year); above $25B of sales, 31.8% of companies reach 5% real growth over five years, so the sales leg is plausible. The constraint is margin, not sales. |
+| Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 4.8%; Base 4.6%; Bear 3.8%. All below the risk-free rate. |
+| Break-even and price-implied Bear odds | Break-even <0% against 30% assigned; price-implied 22% at 9%. |
+| Year ten | Still growing: running, training, India and Converse carry the business past FY2031, and the Bull's 21× is below the 24–28× Nike earned before FY2024, so the multiple does less of the work than in the old page. |
+| R/R | **2.4:1** (Bull +84% / Bear −35%) |
 
-## Section 2 — Revenue Mix & Geographic Split
+*Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude.*
 
-### Channel Mix
+The Bear case is not a wipe-out but it is a real loss. Revenue falls to about $41 billion as China loses another quarter of its sales, Sportswear and Jordan shrink beyond fiscal 2028 and Converse falls to $600 million, while margins stay near 7%. At 17 times that is $24, a loss of about 35%, and at that point the dividend would have been frozen or cut for years. The Bull is management's framework delivered at 12.8% operating margin and a lower-than-history 21 times, $69.
 
-| Channel | FY2025 Share | FY2024 Share | Trend |
-|---------|-------------|-------------|-------|
-| Wholesale | ≈58% NIKE Brand | ≈56% | Re-accelerating (Hill) |
-| Nike Direct | ≈42% NIKE Brand | ≈44% | Contracting (over-pivot reversal) |
-| — Digital | ≈21% NIKE Brand | ≈25% | –21% YoY; peak-to-trough correction |
-| — Stores | ≈21% NIKE Brand | ≈19% | Stable; comparable –1% |
-| Converse | ≈4% total | ≈4% | Secular decline |
+What does the price assume? To earn an ordinary 9% a year at a 20× exit, Nike needs about $2.34 of fiscal 2031 EPS, 8.2% a year, which is within a cent of my Base. The price-implied Bear odds are 22%, against the 30% I assign, so the stock is priced for what I think is the central case with a little less downside than I assume. What does 13% need? About $2.82 of EPS, 12.3% a year at the same multiple. That sits about halfway between my Base and my Bull, an operating margin near 11.5% and just short of the bottom of Denton's range.
 
-**Product Mix**: Footwear 64% / Apparel 28% / Equipment 5% / Converse 4% (FY2025 approximation).
+Weighting the cases 20% Bull, 50% Base and 30% Bear gives $45, a return of 8.0% a year including the 4.4% dividend, below the 13% hurdle. The price at which the same case clears 13% is $29. Compounding at today's multiple would earn 12.7%, so about 4 points of the Base return is lost to the multiple falling from today's 24× on clean earnings to 20×, and none is borrowed from re-rating.
 
-**By consumer**: Men's 52% / Women's 22% / Kids' 13% / Jordan Brand 16% / Others –3% (FY2025).
+This is a Core-competence call on a business whose key variable, whether brand pricing power survives a supply reset, is observable in Nike's gross margin each quarter. I carry no confidence note.
 
-### Geographic Segment Revenue
+### Final Words
 
-| Region | FY2025 Revenue | FY2026 Revenue | FY26 YoY | FY2026 EBIT |
-|--------|---------------|---------------|-----|---------------------|
-| North America | $19,572M | ≈$20,100M *[Estimate]* | ≈+3% (2 straight positive quarters) | — |
-| EMEA | ≈$12,100M *[Estimate]* | ≈$12,300M *[Estimate]* | ≈+2% | — |
-| Greater China | ≈$6,570M | **$5,850M** | **–11% (–13% CN)** | **$1.3B (–20%)** |
-| APLA | ≈$6,300M *[Estimate]* | ≈$6,400M *[Estimate]* | ≈+2% | — |
-| Converse | $1,692M | [link pending] | — | — |
+Nike is a better business than its stock chart and a worse one than its brand suggests. Performance is growing, running share is back, wholesale partners returned, and the finance team has been replaced. The reset in Sportswear and Jordan is a deliberate cleanup of a self-inflicted problem, not a fashion collapse, and I think management has the diagnosis right in China too.
 
-*Greater China figures are from the [FY2026 10-K](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K); other regional totals are derived estimates pending full segment-note decomposition. FY2025 comparatives from the [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm), where Greater China EBIT was $1,602M (–31%), APLA $1,527M (–19%), EMEA ≈–49%, and North America gross margin 43.5%.*
+But the price is not low enough for what it asks. At $37 the stock already assumes my Base case: EPS of about $2.35 by fiscal 2031, a margin of about 10%, no dividend growth, and a multiple lower than today's. For that it pays 8.0% a year with a 4.4% dividend that is larger than earnings. To earn 13% at this price I would need about $2.82 of fiscal 2031 EPS, an operating margin near 11.5%, which is most of the way to Denton's 12%. Otherwise I buy at about $29. The risks are asymmetric in the wrong direction at today's price: R/R is 2.4:1, which is fine on paper, but the Bear is a 30% probability case whose damage includes a dividend freeze.
 
-**US mix is rising by subtraction**: the US moved from 42% of revenue (FY2024) → 43% (FY2025) → **44% (FY2026)**, not because North America grew fast but because Greater China shrank. Nike is becoming structurally more US-concentrated — which raises, rather than lowers, its exposure to US tariff policy and US consumer cyclicality (§7).
+What would change my mind is time, specifically three things, each with a date. The Q2 and Q3 fiscal 2027 prints need to show gross margin up on last year with the $1.15 low end of the guide intact. China's decline needs to narrow to better than 20% by the Q4 print in late June, with Adidas still growing there. And the fiscal 2027 10-K in July needs to show the dividend intact, cash above $6 billion and leverage at or under Denton's three-times peak. If all three pass, the Base case gets more probable and the price at which I would buy rises. If the guide is cut again, I will lower the Base EPS to $2.00 and the entry with it.
 
-### Forward-Looking Revenue Shifts
+Here are the three tests written as kill criteria, each with its consequence fixed in advance:
 
-The Hill thesis is sequenced as: North America re-acceleration (Q3 FY2026 early ✅, **Q4 FY2026 confirmed with a second straight +3% quarter**) → EMEA stabilization → Greater China floor (structurally hardest; Q4 FY2026 actual was **–17% currency-neutral**, an acceleration from Q3's pace, not a floor). The revenue recovery path requires wholesale normalization in NA + EMEA before China can contribute — NA is now delivering on schedule, but China is moving the wrong direction faster than guided, and Q4 newly flagged Nike Sportswear/Jordan streetwear sell-through as a specific soft spot within an otherwise-improving NA read.
+*The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
 
----
+### Appendix: The Numbers
 
-## Section 3 — Competitive Moat & Landscape
+The tables below carry the framework's required numbers. The argument for each is made in the chapters above.
 
-**Rating: Wide** — but the moat is under *active stress*, not passive accumulation.
+#### Five-year record
 
-| Source | Strength | Evidence |
-|--------|----------|---------|
-| Brand equity | **Strong** | Top-5 global consumer brand; Nike + Jordan marks anchor sport and street culture |
-| Athlete + sport partnerships | **Strong** | Multi-decade NBA, NFL, soccer, Olympic agreements; LeBron, Jordan estate, Caitlin Clark, Mbappé — exclusive or near-exclusive multi-year deals |
-| Scale + supply chain | **Strong** | Largest contract-manufacturing volumes in athletic; negotiating leverage with Vietnam/Indonesia/China factories |
-| Innovation R&D platform | **Moderate** | Vaporfly/Alphafly in running; Air Zoom React in basketball; but 2022–2024 pipeline was deliberately thinned by prior management |
-| Wholesale + retail relationships | **Moderate — recovering** | Damaged by 2020–2023 DTC pivot; Foot Locker, Dick's, JD Sports relationships being repaired; Q3 FY2026 wholesale +5% is the first repair evidence |
-| China brand equity | **Weakening — but idiosyncratically** | Nike –13% c-c in FY2026 while Adidas grew +16% c-c in the same market; the erosion is Nike-specific, not foreign-brand-wide (see below) |
+| $B, except per share | FY2022 | FY2023 | FY2024 | FY2025 | FY2026 |
+|---|---|---|---|---|---|
+| Revenue | 46.7 | 51.2 | 51.4 | 46.3 | **46.4** |
+| Gross margin | 46.0% | 43.5% | 44.6% | 42.7% | **42.9%** (40.8% ex-refund) |
+| Operating income (revenue − COGS − SG&A) | 6.67 | 5.92 | 6.31 | 3.70 | **3.80** (2.81 ex-refund) |
+| Operating margin | 14.3% | 11.5% | 12.3% | 8.0% | **8.2%** (6.1% ex-refund) |
+| Diluted EPS | $3.75 | $3.23 | $3.73 | $2.16 | **$2.10** ($1.58 ex-refund) |
+| Operating cash flow | 5.19 | 5.84 | 7.43 | 3.70 | **2.87** |
+| Capex | 0.76 | 0.97 | 0.81 | 0.43 | 0.68 |
+| Maintenance capex (est.) | 0.54 | 0.52 | 0.80 | 0.43 | 0.67 |
+| SBC | 0.64 | 0.76 | 0.80 | 0.71 | 0.72 |
+| **Owner earnings** | 4.01 | 4.56 | 5.83 | 2.56 | **1.48** (≈2.46 if the refund were cash) |
+| Owner earnings per share | $2.49 | $2.91 | $3.81 | $1.72 | **$1.00** |
+| Owner-earnings conversion (÷ net income) | 66% | 90% | 102% | 79% | 48% |
+| Dividends | 1.84 | 2.01 | 2.17 | 2.30 | 2.41 |
+| Dividends ÷ owner earnings | 46% | 44% | 37% | 90% | **163%** |
+| Buybacks | 4.01 | 5.48 | 4.25 | 2.99 | 0.15 |
+| Net debt incl. leases (cash and short-term investments less debt and leases) | 1.8 | 1.7 | 0.4 | 1.9 | 2.0 |
+| Invested capital | 17.1 | 15.7 | 14.8 | 15.1 | 16.9 |
+| **ROIC** (NOPAT at 18% tax ÷ year-end capital) | 32% | 31% | 35% | 20% | **18%** |
+| **3-yr incremental ROIC** | — | — | — | n/m (NOPAT and capital both fell) | **Negative** (NOPAT −$1.7B on +$1.2B of capital) |
+| SBC % of revenue | 1.4% | 1.5% | 1.6% | 1.5% | 1.5% |
+| FCF conversion (FCF ÷ net income) | 73% | 96% | 116% | 102% | **70%** |
+| SBC-adjusted accruals ÷ assets | +3.7% | 0.0% | −2.4% | +0.6% | **+2.5%** |
+| Diluted shares (B) | 1.61 | 1.57 | 1.53 | 1.49 | 1.48 |
+| Net share change | +0.1% | −2.5% | −2.5% | −2.7% | −0.5% |
+| SBC ÷ owner earnings | 16% | 17% | 14% | 28% | **48%** |
+| Net debt ÷ EBITDA (incl. leases) | — | 0.3× | 0.1× | 0.4× | 0.4× (management: ~2× adjusted, above 3× in FY2028) |
+| Nearest maturity | — | — | — | — | $2.0B current portion due within FY2027 against $9.0B of cash and short-term investments |
 
-**Moat vulnerabilities:**
-- China: eight consecutive declining quarters and EBIT –20%; the near-term trough deepens further because Nike is *choosing* to sever thousands of online distributors effective January 1, 2027 (§5)
-- Performance running segment ceded share to On and Hoka while Nike focused on lifestyle/retro SKUs
-- DTC over-pivot created "Nike everywhere = Nike nowhere" brand dilution (Hill's own framing)
-- **New (Q4 FY2026)**: Nike Sportswear and Jordan streetwear sell-through "remains challenged" per Hill — the Jordan Brand's cultural-IP moat (§3 "how Nike's moat differs") is the thesis's single largest differentiator vs. peers, so continued softness here matters more than an equivalent dollar of weakness elsewhere in the portfolio; not yet quantified by management
+*Fiscal years end May 31. Gross profit, SG&A, cash flow, shares and debt from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json) and the [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm); FY2026 ex-refund figures remove the $986M IEEPA recovery. Short-term investments for FY2022–24 ($2.2B, $3.0B, $1.7B) are the author's [Estimate], not read from XBRL, so invested capital and ROIC for those years carry that uncertainty. Invested capital = equity + debt + operating-lease liabilities − cash and short-term investments; NOPAT = operating income × (1 − 18%); owner earnings = operating cash flow − SBC − maintenance capex (capex − (average PP&E ÷ revenue) × growth in revenue). All derived rows are [Derived]. The FY2026 conversion is understated by the uncollected refund. Built with Claude.*
 
-### Competitive Landscape
+Cycle position: flagged Cyclical on the margin-swing test, since the operating margin has ranged from 8.0% to 15.6% over the six years in the record against a median of 12.3%, a swing above half the median. The swing was self-inflicted (channel mix, discounting, tariffs, a collapsed franchise base) and not macro, but I apply the discipline anyway. Today's 8.2% margin (6.1% ex-refund) is the bottom of the range, and every terminal margin here sits at or below the median: Bear 6.9%, Base 9.9%, Bull 12.8%.
 
-| Competitor | Est. Global Share | Moat / Threat Vector | Notes |
-|-----------|-----------------|---------------------|-------|
-| **Adidas** (ADDYY) | ≈12.2% global footwear (2025, +50bps) | **Upgraded threat.** Gulden turnaround complete: Q2 2026 group revenue +14% (record), Greater China +15% c-c | The single most important competitive datapoint on this page — Adidas is executing the same wholesale-repair playbook Hill is running, three years ahead, and winning the market Nike is losing |
-| **On Holding** (ONON) | ≈2–3% (running); growing fast | Premium performance running; Swiss engineering + Roger Federer endorsement | Fastest-growing premium brand; winning $200+ running shoe buyers; Nike's core performance-running threat |
-| **Deckers (Hoka brand)** | ≈1–2%; growing fast | Ultra-running + walking comfort crossover; healthcare/professional buyer base | Hospital staff + everyday comfort buyer — less competitive in sport-specific Nike categories |
-| **New Balance** | ≈4–5% (private) | Heritage US manufacturing story + celebrity collabs (Joe Fresh Goods, Teddy Santis) | Winning lifestyle + performance credibility simultaneously; strongest challenger in the US |
-| **Puma** | ≈5–6% | Football/soccer + luxury crossover | Less direct to Nike's core athletic base |
-| **Under Armour** (UA) | ≈3–4% US | Performance compression + team sports | Structurally struggling; not a primary Nike threat |
-| **Anta Sports** (China) | **23%** China sportswear (2025, Euromonitor) | National champion — but **stalling**: Anta brand Q2 2026 retail sell-through only low-single-digit; brand CEO Xu Yang resigned July 15, 2026 after 2025 revenue of RMB 34.75B (+3.7%) missed his RMB 60B target by ~40% | Still #1 in China and larger than Nike there, but no longer compounding fast enough to be the one taking Nike's share |
-| **Li Ning** (China) | **9.4%** China sportswear (2025) | H1 2026 revenue +3.3% to RMB 14.82B; gross margin **fell 40bps to 50.0% on heavier promotions and weaker DTC** | Discounting to hold volume — the opposite of a brand with strengthening pricing power |
-| **Xtep** (China) | ≈5–6% China; ~30–40% of the domestic professional-runner niche | Core Xtep brand retail sales **–mid-single-digit** in Q2 2026; owned Saucony +20%+ | Core brand shrinking; the growth is in its *foreign* premium license |
-| **361 Degrees** (China) | ≈3–4% China | H1 2026 revenue RMB 6.16B **+8%**, net profit RMB 930M +8%; core brand mid-to-high-single-digit retail growth | The only Chinese brand meaningfully growing — and a mass-market value player that does not compete for Nike's $150+ consumer |
+#### Growth levers
 
-#### Greater China: who is actually taking the share
+| Lever | Contribution now | Runway | Evidence | Management intent | Stage |
+|---|---|---|---|---|---|
+| Market growth | ~3–4% (RBC); $330B category | Indefinite | US footwear and apparel ~$138B to ~$155B by 2030; China ~$67B to ~$80B | Above-market growth in FY2030–31 | Proven |
+| Share gain | **Running +double digits**; Performance +HSD | 3–5 yrs | Max-cushioning share nearly tripled; Club football +high teens; basketball +double digits in NA | Five priority sports plus Sportswear; 23 countries | Scaling |
+| Price and mix | Negative: more discounting, ASP down | 2+ yrs to repair | Gross margin +0.6 pt on logistics, offset by discounts and channel mix | Full-price realization +~400 bps of margin | Option |
+| Attach / new products | Studio Fleece, Hyperslide, Caitlin 1 launch | 3–5 yrs | Advanced innovation to ~10% of revenue | "Deep bench of winners" in Sportswear | Scaling |
+| New geographies | India ~$9B market, +10%/yr | 5+ yrs | Triple India by FY2031; 2.5M pairs of Vegam Run planned | 23 priority countries | Option |
+| M&A | None | — | Converse retained; selling it is not part of the plan (Retail Dive) | — | None |
+| Margin | 6% FY2027 → 12–14% | FY2029 inflection | Pace $2.5B; $600M gross savings in FY2026 | See bridge in the debate chapter | Scaling |
+| Share count | −0.5% in FY2026; Q1 FY2027 none | Buyback "as cash flow improves" | $5.9B authorization remains | Dividend first; repurchases not the focus | None |
 
-The received narrative — *guochao*-driven national-pride substitution, with Anta and Li-Ning displacing foreign brands — is well documented through 2023 and is genuinely why Nike's share fell from its peak. Bernstein put Anta's sportswear share at 14% in 2019 rising to 19% by 2023, and Li-Ning's at 6% rising to 9%, while Nike's *footwear* share held up far better (25% → 24%) than its apparel share. Euromonitor's 2025 read has Anta at 23%, Nike 20.7%, Li-Ning 9.4%, Adidas 8.7% ([Jing Daily](https://jingdaily.com/posts/home-advantage-anta-beats-nike-and-adidas-in-china), [CKGSB](https://english.ckgsb.edu.cn/knowledge/article/how-anta-overtook-nike-in-chinese-sportswear-brands/)).
+*Source: [Investor Day transcript](https://investors.nike.com/news-events/ir-calendar/detail/20261117-nike-inc-investor-day-2026/transcript), [Q1 FY2027 call transcript](https://investors.nike.com/_assets/_d4c8d3244f0be73c7f2e05002eb51c6b/nike/db/938/9591/webcast_transcript/NIKE+Inc.+Q1FY27+OFFICIAL+Transcript_+FINAL.pdf), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm). Stage definitions in the framework. Built with Claude.*
 
-**But that narrative stopped describing 2026.** Set the current-year growth rates side by side:
+The Base case rests on market growth and a partial margin repair, with Performance's share gains offsetting Sportswear and China. The Bull needs the margin lever to deliver in full. Converse and India are options, and neither carries value in the Base.
 
-| Brand | Most recent China growth | Period |
+#### Moat, customer and profit pool
+
+| Read | Call | Evidence |
 |---|---|---|
-| **Adidas** | **+15% c-c (Q2), +16% c-c (H1)**, DTC +22–27% | H1 2026 |
-| 361 Degrees | +8% revenue; core brand mid-to-high-single-digit | H1 2026 |
-| Li-Ning | +3.3% revenue, **gross margin down on heavier promotions** | H1 2026 |
-| Anta (core brand) | Low-single-digit sell-through; FILA also low-single-digit (from low-teens in Q1) | Q2 2026 |
-| Xtep (core brand) | **–mid-single-digit** | Q2 2026 |
-| **Nike** | **–13% c-c** (FY2026), 8 straight declining quarters | FY2026 |
+| Mechanism | **Branding** + **scale economies** | Premium sport brand and athlete roster (Jordan, Caitlin Clark, Wembanyama) plus ~1.3B units a year, larger than the nearest competitor. EPV ÷ invested capital ≈ ROIC ÷ r ≈ 2.0: still a franchise, though FY2022 ROIC was 32% and FY2026 is 18% |
+| Trend | **Narrowing** | Four franchises fell from ~$13B (FY2024) to ~$6B (end FY2027 plan); discounting up; China share given to locals and Adidas; Performance still gaining share |
+| Profit pool | Shifting toward retailers and local brands | Wholesale back to growth in FY2026 (+4% c-n) while Nike Direct fell; Anta, Li-Ning, Adidas, On and Hoka taking the premium and the value ends |
+| Customer | Athletes and lifestyle buyers; the job is performance, status and belonging | Lifestyle buyers are the problem: "a lack of energy in the lifestyle space"; retention and cohort data n/d; the last broad price rise did not hold |
 
-Three conclusions follow, and they matter more than the static share table.
+*7 Powers vocabulary (Helmer). EPV ≈ $28 per share (see Valuation); EPV ÷ invested capital is [Derived]. Source: company filings and [Investor Day transcript](https://investors.nike.com/news-events/ir-calendar/detail/20261117-nike-inc-investor-day-2026/transcript); assessments are the author's. Built with Claude.*
 
-**1. The local champions have stalled.** Anta's core brand grew low-single-digits and its CEO resigned in July after missing a three-year target by roughly 40%; Li-Ning is buying volume with promotions at the cost of gross margin; Xtep's core brand is shrinking. These are not the trajectories of brands absorbing 13% annual declines from the market leader. Whatever is happening to Nike's China revenue, the national champions are largely not the ones catching it.
+#### Competitors
 
-**2. Adidas breaks the structural explanation outright.** A foreign athletic brand with a nearly identical sourcing footprint, price architecture, and geopolitical exposure grew +16% currency-neutral in Greater China while Nike fell 13%. If Chinese consumers had structurally re-sorted away from Western athletic brands, Adidas would be impaired alongside Nike. It is instead the best-performing major brand in the market. This is close to a controlled experiment, and Nike fails it.
+| Competitor | Position | Threat |
+|---|---|---|
+| **Adidas** | Q3 2026 Greater China revenue €1.14B, +13% (14th straight quarter of growth); group +7% c-n; FY2026 operating-profit guide raised to ~€2.5B | High and rising; the market Nike is losing is still growing for a peer |
+| **On Holding / Hoka (Deckers)** | Premium running; stock total return −36% (On) since Sep 2024 | Medium; Nike Running is now winning back share in max cushioning |
+| **Anta, Li-Ning, 361, Xtep** | China local champions; Anta brand CEO resigned July 2026 after missing a target (earlier read) | Medium; Nike's own Investor Day says local competitors "are moving with speed and fluency" |
+| **New Balance** | Strong lifestyle and performance credibility in the US | High in lifestyle, where Nike is weakest |
+| **Puma, Under Armour, Skechers** | Value and team sport | Low |
 
-**3. The share is fragmenting, not consolidating.** With the big domestic names flat and Adidas rising, Nike's lost volume is dispersing to Adidas, to premium foreign specialists (Hoka, On, Salomon, Asics, Lululemon — each under ~1% but compounding fast off tiny bases), and to value-tier locals like 361. Fragmented share loss is harder to point at, but it is more recoverable than losing to a single ascendant champion.
+*Source: [Adidas Q3 2026 via The Star](https://www.thestar.com.my/news/world/2026/10/30/adidas-posts-14th-straight-quarter-of-sales-growth-in-china); [FashionUnited](https://fashionunited.com/news/business/adidas-raises-full-year-profit-outlook-to-2-5-billion-euros-after-record-q3/2026102975440); the 13% is as reported in euros and the sources do not state whether it is currency-neutral; other rows from the August 19 page and [Investor Day transcript](https://investors.nike.com/news-events/ir-calendar/detail/20261117-nike-inc-investor-day-2026/transcript). Built with Claude.*
 
-**What this means for the thesis — both directions.** It converts China from a structural write-off into an execution problem, and Adidas has already demonstrated the fix takes roughly three years of wholesale re-engagement, local product authority, and marketplace cleanup — the exact playbook Hill is running. The July 23 distributor overhaul (§5) shows management now shares this diagnosis: China's decline is concentrated in **digital (–29%)** versus stores (–4%), which is the signature of uncontrolled online resale destroying price integrity, not of consumers walking away. The cost of that reframing is that Nike no longer has a macro excuse. Eight quarters of decline and a –20% EBIT collapse in a market where a direct peer is growing 16% is an indictment of Nike's own execution — and the remedy management chose guarantees at least one more leg down before it compounds.
+#### Risks and triggers
 
-**How Nike's moat differs**: Nike's structural advantage vs. every competitor is the depth of **sport-specific athlete and cultural IP** — the Jordan Brand alone generates ≈$7.3B revenue (FY2025, down –16%), which is larger than any single competitor's total US athletic revenue. No competitor has the breadth of Nike's elite athlete relationships (NBA, NFL, soccer, Olympics) combined with Jordan-level cultural permanence. On/Hoka are winning performance running but do not have cultural-embedding comparable to Nike at the NBA or Jordan levels. Anta is winning in China but has no credible global cultural presence.
+| Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
+|---|---|---|---|---|
+| ⚠️ **FY2027 guide is not the floor**: EPS $1.15–1.35 assumes China "gets worse" and Jordan and Sportswear supply keeps falling | High | Med | 🟡 Partly: consensus FY2027 EPS $1.29 | Q2 or Q3 cuts the guide below $1.15 (test 1) |
+| ⚠️ **Franchise dependence**: four franchises $13B → ~$6B; Sportswear is just under half of revenue and down low double digits | High | Observed | 🟡 Partly | Sportswear decline exceeds low double digits in Q2 and Q3, or Performance growth slips below high single digits |
+| ⚠️ **Dividend above owner earnings**: 163% in FY2026; ~130% of FY2027 EPS at the guide midpoint; leverage above 3× in FY2028 | High | Med | 🔴 **No**: the stock yields 4.4%, as if safe | Dividend frozen below prior trend or cut; cash and short-term investments below $6B (test 3) |
+| **Greater China reset widens**: −26% in Q1, worse for the rest of FY2027; digital cut from Jan 1, 2027 | High | High (guided) | 🟡 Partly; the framework already assumes flat FY2027–31 | Q4 FY2027 decline not better than −20% (test 2); Adidas China growth under mid-single digits |
+| **Input cost and tariff inflation**: oil-linked costs, "limited ability to offset through price" | Med | High | 🟡 Partly (−300 bps in the bridge) | FY2028 gross margin down again beyond management's own bridge |
+| **Management credibility**: two guide resets in five months (a flattish H1 in June, a high-single-digit full-year decline in October), and a CFO and a Controller replaced in 2026 | Med | Observed | 🔴 No | FY2028 guide in June 2027 below the Investor Day shape |
+| ~~Controller and CFO concentration~~ | — | — | ✅ | *RESOLVED Nov 9: Dan McKenzie named chief accounting officer; Denton relieved as interim Controller.* |
 
-**Honest tail risk**: two, now. Globally, On Holding is still the competitor most likely to permanently take 2–3 points of performance-running share in the $200+ segment where Nike historically extracted premium pricing. In China, the sharper risk is that Adidas's +16% is not a shared recovery but a *transfer* — that Gulden's team is converting the specific consumers Nike is losing, in which case the share does not come back when Nike's marketplace is cleaned up, because it will already have a new home.
+*Filtered for materiality. Assessments are the author's. Source: [Investor Day transcript](https://investors.nike.com/news-events/ir-calendar/detail/20261117-nike-inc-investor-day-2026/transcript), [Q1 FY2027 call transcript](https://investors.nike.com/_assets/_d4c8d3244f0be73c7f2e05002eb51c6b/nike/db/938/9591/webcast_transcript/NIKE+Inc.+Q1FY27+OFFICIAL+Transcript_+FINAL.pdf). Built with Claude.*
 
----
+Reflexive loop: none; funding is not tied to the share price. Ruin path: none; $9.0B of cash and short-term investments against $7.9B of debt and a laddered maturity profile, with investment-grade ratings that S&P and Moody's cut once in 2025.
 
-## Section 4 — Management & Leadership
+#### Catalysts
 
-**Elliott Hill (CEO since October 2024)**
-32-year Nike veteran (1988–2020). Held President – Consumer and Marketplace before retiring in 2020. Recalled by the Board in October 2024 to replace John Donahoe following three years of accelerating revenue and market share decline. Hill's experience spans retail development, European markets, US wholesale, and global commercial/marketing — precisely the skillset needed to repair wholesale relationships and reinvigorate sport-specific storytelling.
+| Date | Catalyst | Why it matters |
+|---|---|---|
+| ✅ Oct 1 | Q1 FY2027: revenue $11.2B, EPS $0.48, FY2027 guide; Pace announced ([8-K](https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/nke-20261001.htm)) | Reset of the near-term numbers |
+| ✅ Nov 9 | Dan McKenzie named chief accounting officer ([8-K](https://www.sec.gov/Archives/edgar/data/320187/000032018726000197/nke-20261104.htm)) | Controller concentration resolved |
+| ✅ Nov 17 | Investor Day: "Full Stride Ahead" and the FY2031 framework | Stock +6% intraday to $40.68, closed −6.3% at $35.85 |
+| 📅 Mid-December | Q2 FY2027 (date not confirmed) | Test 1: gross margin up year over year, guide intact, ~400 bps comp headwind |
+| 📅 Jan 1, 2027 | China digital consolidation takes effect | Test 2 begins; watch distributor disclosures |
+| 📅 Late March | Q3 FY2027 | Second read on the guide and on Jordan retro supply |
+| 📅 Late June | Q4 FY2027 and the FY2028 guide | Tests 1 and 2 resolve; the FY2028 "modest" EPS decline gets numbers |
+| 📅 July | FY2027 10-K | Test 3: cash, leverage and the dividend |
 
-**David Denton (CFO since August 17, 2026) — and now also interim Controller**
-Joined Nike in 2009; CFO since 2020. Has managed the balance sheet through the DTC build-out, restructuring charges, and the turnaround to date. **On June 23, 2026 — one week ahead of the Q4 print — Nike announced Friend's departure effective August 17, 2026** (he stays in an advisory capacity through September 4). Succeeded by **David Denton** (age 60), Pfizer's CFO since May 2022, previously CFO of Lowe's Companies (2018–2022) and a ~20-year CVS Health veteran including a CFO stint there. Denton's Nike package: $1.45M base salary, 120%-of-base bonus target, $11.5M/yr long-term incentive, plus a $7.25M signing cash payment. Retail Dive characterized the hire as "another tangible signal of turnaround progress" — an external, multi-company finance operator in the Hill mold (Hill himself was an external-feeling recall). **The transition then compounded.** On August 4, 2026, VP, Chief Accounting Officer and Corporate Controller **Johanna Nielsen** notified Nike of her resignation effective September 4 to pursue another opportunity — disclosed as not arising from any disagreement over operations, policies or practices. Nike's remedy: Denton, who had been CFO for barely two weeks, **also assumes Interim Corporate Controller and principal accounting officer** from September 4 ([TradingView/Reuters](https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4471N5:0-nike-johanna-nielsen-to-resign-as-chief-accounting-officer-and-corporate-controller-effective-sept-4-2026/); [Investing.com](https://www.investing.com/news/sec-filings/nike-announces-resignation-of-chief-accounting-officer-names-interim-replacement-93CH-4850214)).
+*Source: company announcements and calls. Q2 date inferred from Nike's pattern, not confirmed. Built with Claude.*
 
-**Risk read**: this is now materially more than a planned CFO handoff. A three-week-old external hire holds CFO, Controller, and principal-accounting-officer responsibilities simultaneously, roughly ten weeks before the most consequential guidance event since Hill's appointment. Nothing here suggests accounting irregularity — Nielsen's exit is documented as ordinary — but the concentration removes the internal check a separate Controller normally provides, at exactly the moment Nike must produce credible multi-year numbers. Track whether a permanent Controller is named before the Investor Day.
+#### Sentiment and positioning
 
-**[Outsider grade](../../frameworks/outsiders.md) — Steward (not Outsider)**: 22+ consecutive years of dividend increases; aggressive FY22–FY24 buybacks ($5.5B, $4.3B) at mid-cycle prices (not trough timing); Hill's personal $1M open-market buy at a 12-year price low is a positive signal but doesn't constitute institutional countercyclical buyback discipline. Classic Dividend Aristocrat steward — superb track record, opposite archetype from Thorndike's specific test.
+| Signal | Read |
+|---|---|
+| Analysts | Consensus **Hold**: 8 Strong Buy / 2 Buy / 25 Hold / 3 Sell / 6 Strong Sell (44); average target $36.5, median $34.4, range $19–60 `[Analyst consensus]`. After the Investor Day: Morgan Stanley Underweight $25, BofA Underperform $24, Truist Sell $29, JPMorgan Underweight $38 (raised from $33), RBC Sector Perform $39, Barclays Overweight $42, Jefferies Buy $60 |
+| Short interest | 82.3M shares, 7.0% of float, down from 103.7M a month earlier (−21%) `[Analyst consensus]` |
+| Insiders (90 days, Form 4) | No open-market purchases since Hill's $1.0M and Cook's ~$1M buys on April 14. Oct 14: Hill had 5,635 shares withheld for tax at $35.33 (code F, not a sale). Nov 13: Parker gifted 11,115 shares. Nov 10: McKenzie received 28,748 RSUs. The September 3 and 10 batches (16 Forms 4) were not read |
+| BAIT | Double (B Moderate, A Moderate): the market is sceptical (25 of 44 on Hold, targets near spot), and the analytical edge is that the FY2027 trough is guided; the informational edge is gone, because the Investor Day made everything public |
 
-**Capital allocation track record:**
-- **Dividend**: 22+ consecutive years of increases; current $1.64/yr annualized; consistent even during FY2025 earnings compression — signals board commitment to the Dividend Aristocrat track
-- **Buybacks**: Aggressive FY2022–FY2024 ($5.5B, $4.3B); moderated in FY2025 ($3.0B) as cash was conserved for turnaround reinvestment; $2.3B returned in dividends each of FY2024 and FY2025
-- **Hill's open-market purchase**: $1,000,108 in NKE stock on April 14, 2026 ([Daily Political 2026-04-17](https://www.dailypolitical.com/?s=nike+hill); [SEC Form 4](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=4)) — material conviction signal; Hill is personally putting capital behind his own turnaround at a 12-year price low
+*Context only; none of it moves a verb. Source: [StockAnalysis forecast](https://stockanalysis.com/stocks/nke/forecast/), [StockAnalysis statistics](https://stockanalysis.com/stocks/nke/statistics/), [Stocktwits on post-Investor Day views](https://stocktwits.com/news-articles/markets/equity/nike-stock-draws-mixed-analyst-views-after-investor-day-morgan-stanley-flags-risks-barclays-turns-more-constructive/cNbgRKVR9L1), Form 4s as linked in Sources. Built with Claude.*
 
-### Recent Management Commentary — Primary Source Synthesis
+#### Appearances
 
-Nike is a **Pattern C** company for shareholder letters — no standalone annual CEO letter is published. The DEF 14A proxy contains only a brief governance-focused note from Executive Chairman **Mark Parker** (July 2025): *"Elliott Hill brings the right combination of experience, skills and attributes to guide Nike during this period. His global and industry expertise as well as deep-rooted passion for sport and for Nike make him the ideal fit. With his senior leadership team set, the Board believes that Elliott and the team are well-positioned to support the company's Win Now actions."* ([Nike DEF 14A FY2025, filed 2025-07-17](https://www.sec.gov/Archives/edgar/data/320187/000032018725000048/nke-20250717.htm))
+Over the window (August 19 to November 29) the sweep found the Q1 FY2027 call (October 1) and the Investor Day (November 17, a full day with Hill, Denton, Sparks, Montagne, McCartney and Alagirisamy, and Caitlin Clark on stage), both read from Nike's own transcripts. I found no earnings-day CNBC or Bloomberg interview and no podcast in this window. The next scheduled event is the Q2 print.
 
-The primary management voice is the earnings call. Key commentary from the **Q4 & full-year FY2026 earnings call (June 30, 2026)** — the most consequential print since Hill's appointment:
+### Sources
 
-- **On overall progress**: Hill: *"Overall, the results aren't there yet."* — a notably blunt self-assessment from the CEO, paired with a Knicks-championship-team analogy to argue that corporate turnarounds take time. **Investment relevance**: this is not spin; naming the shortfall directly is consistent with Hill's Q3 framing of NA growth as "a leading indicator" rather than a win, and it sets a lower bar for what would count as a positive surprise at the November Investor Day.
-- **On the new soft spot**: Hill: *"Nike Sportswear and Jordan streetwear, where sell through remains challenged, impacting both current discounting and future order books."* **Investment relevance**: the first time management has isolated Sportswear/Jordan streetwear as underperforming within an otherwise-improving NA read — a genuinely new data point, not previously visible in Q1–Q3 disclosures, and directly relevant to the Jordan Brand's role as Nike's largest single cultural-IP moat source (§3).
-- **On the performance-vs-lifestyle bet**: Hill: *"Our renewed obsession with sport and the success of our athletes is fueling energy for our brands and building momentum in our performance business."* **Investment relevance**: management is explicitly positioning performance (running, basketball) as the offset to Sportswear/Jordan softness — consistent with the multi-year sport-specific-innovation pivot (§5) but not yet proof that the mix shift nets out positive.
-- **On the operating environment**: Friend (CFO): *"The operating environment became more challenging as we progressed through the quarter,"* with retail sales slowing after a stronger start in March, amid "elevated consumer anxiety." **Investment relevance**: an intra-quarter deceleration signal that argues against reading Q4's headline beat as momentum building into FY2027.
-- **On the tariff refund**: Friend: *"In the fourth quarter, we determined that the financial recovery of claims related to incremental tariffs paid under IEEPA had become probable,"* resulting in the one-time $986M / 52¢-per-share benefit. **Investment relevance**: this is an accounting-recognition event (claims becoming "probable" under GAAP), not new cash tariff relief going forward — the FY2027 guide should not be read as assuming continued benefits of this kind.
-- **On China**: Guided low-to-mid-single-digit **group** revenue decline through the next three quarters (Q1–Q3 FY2027) — a longer explicit forward window than prior quarters offered, after Q4's actual –17% currency-neutral China decline came in worse than Q3's pace.
-- **On FY2027 guidance**: No full-year guide. Q1 FY2027: revenue down low-to-mid single digits, gross margin "slightly positive" (modest expansion), SG&A dollars flat, no FX tailwind assumed. H1 FY2027 (Q1+Q2) reiterated as "flattish" on earnings; gross margin expansion is expected to begin in **Q2 FY2027** as tariff impacts subside. Full-year and longer-term targets pushed to the **November 16–17, 2026 Investor Day**.
-
-For context, prior-quarter commentary remains relevant: at the **Q3 FY2026 call (March 31, 2026)**, Hill had framed NA's then-new +3% revenue / +6% footwear print as *"what we expected when we re-engaged wholesale partners and returned to sport-specific storytelling... early, but it confirms the direction"* — Q4's second consecutive +3% NA quarter is the follow-through on that call. Friend had guided China down ≈20% in Q4 (actual: –17% CN, modestly better than guided even as the trend continues to worsen sequentially) and flagged 130 bps of Q3 gross-margin tariff headwind, which the Q4 print's one-time refund now partially offsets on a GAAP basis without resolving the underlying tariff-cost trajectory.
-
-#### Multi-Year Management Philosophy Arc (FY2021–FY2025)
-
-Nike had no detailed annual shareholder letters during this period. The management philosophy shift is tracked through 10-K MD&A language evolution:
-
-- **FY2021–FY2023 (Donahoe era)**: MD&A language emphasized "Consumer Direct Acceleration" — digital-first, DTC-first, wholesale de-emphasis as a premium-protection strategy. Risk factors added language about "managing channel mix shift" and "digital investment requirements"
-- **FY2024 (Donahoe → Hill transition)**: MD&A language added "rebalancing" and "wholesale re-engagement" language; restructuring charges of $524M disclosed; risk factors added CEO transition risk explicitly
-- **FY2025 (Hill era, first full fiscal year)**: MD&A framed the decline as intentional cleanup ("strategic pricing actions," "inventory obsolescence reserves") rather than demand destruction. Demand creation expense +9% — Hill is reinvesting in sport marketing. Wholesale revenues still down 7% but on a trajectory of improvement in NA (Q3 FY2026 wholesale +5% came after the FY2025 10-K was filed)
-
----
-
-## Section 5 — Strategic Growth Initiatives
-
-1. **Wholesale re-engagement ("Win Now" core pillar)**: Restoring Foot Locker, Dick's, JD Sports, regional specialty partner relationships; Q3 FY2026 wholesale +5% is the first sustained evidence
-2. **Sport-specific innovation pipeline**: Running (vs. On/Hoka), basketball, soccer — reclaiming performance-led brand equity after lifestyle/retro over-indexing in 2021–2024; Vaporfly/Alphafly re-investment underway. **Q4 FY2026 tension**: performance is the stated bright spot, but Nike Sportswear/Jordan streetwear sell-through weakness (§3, §4) shows the lifestyle side of the pivot is not yet resolved
-3. **North America re-acceleration**: ✅ **Confirmed, not just signaled** — Q3 FY2026 +3% revenue / +6% footwear was followed by a second consecutive +3% revenue quarter in Q4 FY2026, meeting the "two consecutive positive quarters" confirmation bar this section previously called for
-4. **Inventory and gross margin normalization**: Cleanup from excess inventory is progressing; fewer clearance sales → ASP recovery → gross margin rebound (Hill's path to 44%+ GM recovery)
-5. **Demand creation reinvestment**: FY2025 demand creation up 9% to $4.7B — Hill is spending back toward sport-marketing authenticity (events, athlete storytelling) vs. digital performance advertising
-6. **China marketplace reset (announced July 23, 2026)** — the most consequential new initiative this pass. Nike will **sever ties with thousands of online distributors across China effective January 1, 2027**, consolidating digital sales into Nike-owned channels plus flagship storefronts on Tmall, JD.com and Douyin. VP Cathy Sparks framed it as "a quality-of-experience correction." Topsports International, Nike's largest Chinese distributor, disclosed that online Nike sales are ≈22% of its total revenue — an indication of the volume being deliberately cut ([The Wall Street Times](https://wallstreettimes.com/nike-cuts-china-online-distributors-turnaround-2026/)). Management acknowledges near-term regional revenue will fall further as a result. **Read**: this directly targets the mechanism behind China's –29% digital collapse (§1) — fragmented resale destroying price integrity — rather than the symptom. It is the right diagnosis and the correct structural fix, and it means FY2027 China gets worse before it gets better, on top of the low-to-mid-single-digit group decline already guided through Q3 FY2027. Stabilization, not recovery, remains the realistic FY2028 ask
-8. **Athlete-IP renewal**: Nike extended **Victor Wembanyama** long-term in August 2026 — ahead of an October expiry — with his first signature shoe line and a dedicated logo ([ESPN](https://www.espn.com/nba/story/_/id/49497562/sources-wembanyama-lands-signature-shoe-line-nike-deal)). Retaining the NBA's most valuable young asset (unanimous Defensive Player of the Year, Finals run, $252M max extension) is direct evidence the athlete-partnership moat (§3) is intact and still winning contested renewals
-7. **Tariff mitigation**: Sourcing diversification away from China and Vietnam concentration; pricing actions where possible; supply chain restructuring is multi-year
+[Q1 FY2027 earnings release](https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results) · [Q1 FY2027 8-K (Pace, items 2.02 and 2.05)](https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/nke-20261001.htm) · [Q1 FY2027 10-Q](https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm) · [Q1 FY2027 call, official transcript](https://investors.nike.com/_assets/_d4c8d3244f0be73c7f2e05002eb51c6b/nike/db/938/9591/webcast_transcript/NIKE+Inc.+Q1FY27+OFFICIAL+Transcript_+FINAL.pdf) · [Investor Day 2026 transcript](https://investors.nike.com/news-events/ir-calendar/detail/20261117-nike-inc-investor-day-2026/transcript) · [Full Stride Ahead and 2031 framework release](https://about.nike.com/newsroom/releases/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day) · [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm) · [Q4 FY2026 release (exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000076/q4fy26exhibit991er.htm) · [2026 proxy statement (DEF 14A)](https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm) · [8-K: Dan McKenzie, chief accounting officer (Nov 9)](https://www.sec.gov/Archives/edgar/data/320187/000032018726000197/nke-20261104.htm) · [8-K: Alexandre Arnault joins the board (Sep 15)](https://www.sec.gov/Archives/edgar/data/320187/000032018726000170/nke-20260915.htm) · [8-K: director Mónica Gil resigns (Nov 13)](https://www.sec.gov/Archives/edgar/data/320187/000032018726000211/nke-20261113.htm) · [Form 4: Hill, tax withholding Oct 14](https://www.sec.gov/Archives/edgar/data/320187/000032018726000195/xslF345X06/form4.xml) · [Form 4: Parker, gift Nov 13](https://www.sec.gov/Archives/edgar/data/320187/000032018726000205/xslF345X06/form4.xml) · [Form 4: McKenzie, RSUs Nov 10](https://www.sec.gov/Archives/edgar/data/320187/000032018726000201/xslF345X06/form4.xml) · [Q4 FY2026 coverage (CNBC)](https://www.cnbc.com/2026/06/30/nike-nke-q4-2026-earnings.html) · [Dividend declaration, Aug 6, 2026 (Business Wire)](https://secure.businesswire.com/news/home/20260806136347/en/NIKE-Inc.-Declares-%240.41-Quarterly-Dividend) · [Adidas Q3 2026 China (The Star)](https://www.thestar.com.my/news/world/2026/10/30/adidas-posts-14th-straight-quarter-of-sales-growth-in-china) · [Adidas raises 2026 profit outlook (FashionUnited)](https://fashionunited.com/news/business/adidas-raises-full-year-profit-outlook-to-2-5-billion-euros-after-record-q3/2026102975440) · [Analyst views after the Investor Day (Stocktwits)](https://stocktwits.com/news-articles/markets/equity/nike-stock-draws-mixed-analyst-views-after-investor-day-morgan-stanley-flags-risks-barclays-turns-more-constructive/cNbgRKVR9L1) · [StockAnalysis: NKE forecast](https://stockanalysis.com/stocks/nke/forecast/) · [StockAnalysis: NKE statistics](https://stockanalysis.com/stocks/nke/statistics/) · [SEC XBRL company facts (NKE)](https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json) · [FRED: 10-year Treasury yield (DGS10)](https://fred.stlouisfed.org/series/DGS10) · [Yahoo Finance: NKE](https://finance.yahoo.com/quote/NKE/)
 
 ---
 
-## Section 6 — Key Risks
-
-*Materiality-filtered: includes only risks materially differentiated from peers, not yet priced, tied to thesis-break triggers, or tied to specific large discretionary investments.*
-
-| Risk | Impact | Probability | Notes |
-|------|--------|-------------|-------|
-| Tariff escalation (Vietnam, China, SE Asia footwear) | ⚠️ Critical | 45% | Q4 FY2026 saw a one-time $986M IEEPA refund (accounting recognition, not a change to the forward cost picture); underlying tariff-cost trajectory into FY2027 is unresolved — Q1 FY2027 guide assumes only "slightly positive" GM; probability trimmed modestly on the refund precedent but not resolved |
-| China trough deepens through the FY2027 distributor reset | ⚠️ Critical | 70% (raised from 45%) | Reframed this pass. The risk is no longer "structural displacement by local champions" — those have stalled (§3). It is that Nike's *own* January 1, 2027 severing of thousands of online distributors adds a self-inflicted revenue leg down on top of the guided low-to-mid-single-digit group decline through Q3 FY2027. Probability raised because Nike has now *committed* to this; the uncertainty is magnitude and duration, not whether it happens. **Not priced in** — consensus models a fading China drag, not a deliberately deepened one |
-| China share loss proves a permanent transfer to Adidas | High | 35% | The bear reading of §3: Adidas's +16% c-c is not a market recovery Nike can rejoin but a conversion of the specific consumers Nike is losing. If so, cleaning up the marketplace restores pricing but not volume. **Not priced in** — the Street models China as a macro headwind, not a head-to-head brand-preference loss |
-| **New**: Finance leadership concentrated in one three-week-old external hire | Medium | New this pass | CAO/Controller Johanna Nielsen resigned effective Sept 4; CFO David Denton (started Aug 17) absorbs Controller and principal-accounting-officer duties (§4) ~10 weeks before the Investor Day. No indication of irregularity, but it removes a normal internal check during the highest-stakes reporting stretch of the turnaround |
-| **New**: Nike Sportswear / Jordan streetwear sell-through weakness | High | Not yet quantified | First disclosed Q4 FY2026; pressures both near-term discounting and forward order books; directly relevant to the Jordan Brand's role as Nike's largest single cultural-IP moat differentiator (§3) — the most analytically important new risk this pass |
-| Hill turnaround takes longer than 24 months | High | 50% | Wholesale repair is relationship-based and slow; NA is now confirmed re-accelerating (two straight +3% quarters), but the **full FY2027 guide was deferred to November 2026**, itself evidence management wants more runway before committing to numbers |
-| FY2027+ framework disappoints at the November Investor Day | High | 40% | Carried forward from the deferred June guide. With no company number to anchor to for five months, the Investor Day now has to satisfy a Street whose median target has fallen to $47 and whose largest bear (J.P. Morgan, Sell) models materially below consensus |
-| CFO transition (Friend → Denton) during peak-turnaround stretch | Medium | New this pass | Planned, well-telegraphed, credible external replacement (ex-Pfizer, ex-Lowe's, ex-CVS CFO) — but any leadership change adds execution-continuity risk exactly when the company is asking the market for patience through November |
-| On Holding / Hoka performance-running share gain | Medium | 55% | On is structurally winning the $200+ running segment; less a near-term crisis, more a margin-of-safety erosion over 5 years |
-| Dividend cut | Medium | 10% | Aristocrat-track with $1.6B/yr cash cost; sustainable through FY2027E if FCF holds ≈$3B+; a cut would be devastating to sentiment beyond fundamentals |
-| Recession / consumer discretionary slowdown | Medium | 30% | $150+ sneakers are elastic; Friend's "elevated consumer anxiety" commentary (Q4 call) is the first direct management acknowledgment of a demand-side (not just self-inflicted) headwind |
-
-**FY2026 10-K Item 1A — what changed**: the competitor list in the FY2026 filing now explicitly names **Anta, Li Ning, On, Deckers and lululemon** alongside the legacy adidas/ASICS/New Balance/Puma/Under Armour set — formal acknowledgment of both the Chinese domestic threat and the premium-running insurgents. Manufacturing concentration disclosure shows China now produces only ≈16% of NIKE Brand footwear and ≈12% of apparel, so the China risk is squarely demand-side, not supply-side. US customer concentration remains high (top three ≈29% of US sales), which is the flip side of the wholesale re-engagement working. Tariff language hardened from contingent to realized: protectionist measures "have negatively affected" operations and "resulted in increased costs" ([FY2026 10-K](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K)).
-
-**5-Year Risk Factor Evolution (Synthesis)**: Nike's Item 1A risk landscape shifted materially across FY2021–FY2025. The DTC-channel concentration risk — added implicitly through the "NIKE Direct investment requirements" risk factor — proved predictive: over-investment in digital and owned retail created the channel imbalance that FY2023–FY2025 is unwinding. Tariff/import duty risk gained significant emphasis from FY2022 onward as US-China trade tensions escalated; by FY2025, the risk factor language explicitly cited Vietnam and Southeast Asian sourcing concentration as a tariff exposure. The FY2024 10-K added CEO transition risk explicitly for the first time. The overall arc: risks that were theoretical in FY2021 (channel over-concentration, tariff escalation, China competition) all crystallized simultaneously — which explains the magnitude of the earnings decline but also suggests that the reset is real and the worst may be behind.
-
----
-
-## Section 7 — Industry-Specific Macro Analysis
-
-**Global TAM**: Athletic footwear + apparel combined TAM estimated at ≈$400B and growing low-to-mid single digits annually. Nike at ≈24% global athletic footwear share is the dominant incumbent. The category has bifurcated:
-- **Performance-led** (On, Hoka, New Balance): gaining share in the $150–250+ segment
-- **Lifestyle-fashion** (Nike Jordan, Adidas): cyclical; heavily dependent on cultural moment
-- **Value-tier** (Skechers, mass channel): stable share, insulated from premium volatility
-
-**Tariff environment**: U.S. tariffs on imports from Vietnam (>50% of Nike footwear sourcing), China, and Indonesia have been a 100–150 bps gross margin headwind in FY2025–FY2026. The tariff posture under the current administration remains unpredictable; further escalation is the principal acute exogenous risk. Nike has less ability to absorb tariffs than, say, a commodity business — every 100 bps of tariff headwind represents ≈$460M of gross profit at current revenue levels.
-
-**China**: the market itself is not the problem. China sportswear was ≈$84B in 2025 and is still projected to compound at a high-single-digit rate ([Ken Research](https://www.kenresearch.com/industry-reports/china-sports-wear-market)). What has changed is that growth has stopped accruing to the domestic national champions — Anta's core brand, FILA, Li-Ning and Xtep all decelerated to low-single-digit or negative retail growth in 2026 — while Adidas took +16% currency-neutral. The category-level *guochao* substitution that drove 2019–2023 share shifts has largely run its course; 2026 is a brand-execution market, not a national-preference market. Full analysis and sourcing in §3; the macro read is simply that a stabilization at a lower base is achievable on Nike's own execution, and no longer requires a geopolitical change to be possible.
-
-**Consumer macro**: Athletic footwear/apparel is more discretionary than staples but more durable than fashion apparel. A recession scenario would pressure the $150+ sneaker category. Nike's brand status provides some insulation — Jordan Brand and key performance lines are aspirational goods with inelastic demand even in downturns — but a sustained consumer spending slowdown would hit volume and ASP.
-
----
-
-## Section 8 — Valuation & Comparable Analysis
-
-### Current Multiples (August 19, 2026 — $40.96 / ≈$60.76B market cap)
-
-| Metric | Value | Notes |
-|--------|-------|-------|
-| P/E (TTM, GAAP $2.10) | **19.5×** | Includes Q4's one-time tariff-refund inflation — not a clean read |
-| P/E (TTM, ex-refund ≈$1.57) | ≈26.1× | The honest underlying TTM |
-| P/E (FY2028E ≈$3.00, Hill case) | **≈13.7×** | The thesis multiple — what you pay if the turnaround lands |
-| EV/Revenue (FY2026 ≈$46.4B) | ≈1.39× | Compressed from a historical 2–3× |
-| Dividend Yield | **4.09%** | Highest in 20+ years |
-| Median / Avg Analyst PT | **$47** / $50.66 | Range $23 – $94 ([stockanalysis.com](https://stockanalysis.com/stocks/nke/forecast/)) |
-
-### Peer Comparison
-
-| Company | Fwd P/E | Gross Margin | Cycle Position | 2026 China growth |
-|---------|---------|-------------|----------------|------|
-| NKE | ≈19.5× TTM GAAP / ≈13.7× FY2028E | 42.7% FY2025 | Trough, not yet inflected | **–13% c-c** |
-| ADDYY (Adidas) | ≈25× | ≈50% | Recovery complete, compounding | **+16% c-c** |
-| ONON (On Holding) | ≈22× FY26E | 65.4% | Growth, channel reset (see [ONON](../ONON/ONON.md)) | n/a (<1% share) |
-| DECK (Deckers) | ≈22× | ≈57% | Mid-cycle | n/a |
-| LULU (Lululemon) | ≈19× | ≈58% | Decelerating | Growing off <1% |
-| SKX (Skechers) | ≈14× | ≈51% | Stable | Stable |
-
-**Assessment**: at $40.96 Nike trades at a **discount to Adidas on forward earnings while Adidas out-executes it in the one market that explains most of Nike's revenue gap** — the peer table now reads as a scorecard rather than a valuation argument. Two multiples matter and they tell opposite stories: ≈26× on clean trailing earnings says the stock is not cheap on what the business earns today; ≈13.7× on FY2028E says it is cheap on what the business earns if Hill lands the turnaround. The 4.09% dividend yield, the highest in two decades, is what a holder is paid to wait between those two numbers. What changed this pass is not the arithmetic but the conditionality: the FY2028E path now explicitly requires absorbing a deliberately deepened China trough in FY2027 (§5) before the recovery leg starts.
-
----
-
-## Section 9 — Catalyst & Sentiment Tracker
-
-### Live Price & Positioning
-
-- **Price**: $40.96 (August 19, 2026, 1:55 PM EDT) — [Yahoo Finance](https://finance.yahoo.com/quote/NKE/); day range $40.37–$41.31, prior close $40.06
-- **52-week range**: **$38.86** – $80.17 (new low set August 17, 2026)
-- **% from 52-wk high**: –48.9% | **% above 52-wk low**: +5.4%
-- **Market cap**: ≈$60.76B
-- 📉 **$40 support broke on August 17**, taking the stock to a **12-year low** — the $42 (April) → $40 (June) → $38.86 (August) sequence shows no floor has held all year
-
-### Analyst Consensus (as of August 19, 2026)
-
-- **Aggregate rating**: **Hold** — 11 Strong Buy / 1 Buy / **24 Hold** / 2 Sell / 1 Strong Sell across 39 analysts ([stockanalysis.com](https://stockanalysis.com/stocks/nke/forecast/))
-- **Median target**: **$47** (+14.9%) | **Average**: $50.66 (+23.8%) | **Range**: $23 – $94
-- **Shift since July 1**: the July post-earnings wave was target cuts *with ratings held*; August delivered the first outright capitulation. Hold now represents 62% of the panel
-
-| Date | Firm | Action | Target | Rating |
-|------|------|--------|--------|--------|
-| 2026-08-04 | **J.P. Morgan** (Matthew Boss) | **Downgrade** | $47 → **$40** | Neutral → **Underweight / Sell** — the first true downgrade of the cycle |
-| 2026-07-29 | Bernstein (Aneesha Sherman) | PT cut | $72 → $68 | Maintained Buy — still the Street-high active bull |
-| 2026-07-25 | Wells Fargo (Ike Boruchow) | Maintained | $40 | Hold |
-| 2026-07-23 | Evercore ISI (Michael Binetti) | Maintained | $46 | Hold |
-| 2026-07-23 | BofA (Lorraine Hutchinson) | Maintained | $47 | Hold |
-
-**Pattern**: J.P. Morgan's move matters more than its target. Boss had flagged Nike's FY2027 EPS risk ahead of the June print and was proved directionally right; converting that from Neutral to Sell is the analyst with the best recent track record on this name saying the turnaround timeline has slipped again. Against that, Bernstein's $68 (Buy) survived the 10-K and the distributor announcement. The dispersion — $23 low to $94 high — is the widest on this page's history and is the honest summary of the setup.
-
-### Short Interest
-
-- **Short interest**: ≈3.1–4.3% depending on basis (float vs. shares outstanding); reads range from ≈29.0M to ≈63.9M shares across aggregators ([Fintel](https://fintel.io/ss/us/nke), [Finviz](https://finviz.com/quote.ashx?t=NKE&ty=si)) — [link pending] a single reconciled settlement figure
-- **Context**: shares on loan ran ≈4.67% as of May 1, 2026, an 11-fold rise from 0.41% when Hill took over in October 2024 ([Global Banking & Finance](https://www.globalbankingandfinance.com/analysis-bets-surge-against-nike-heaping-pressure-ceo-hill/))
-- **Signal**: short interest is elevated versus Nike's own history but **low in absolute terms** and has not spiked further into the August lows. The 12-year low is being driven by long-only capitulation and index-adjacent selling, not a crowded short — which means there is no squeeze mechanism to rely on, and equally no forced-cover risk
-
-### Insider Activity (Last 90 Days)
-
-| Date | Insider | Title | Action | Value |
-|------|---------|-------|--------|-------|
-| 2026-04-14 | Elliott Hill | CEO | Buy | $1,000,108 at ≈$44 (23,660 shares) — now ≈7% underwater |
-| 2026-04-14 | Tim Cook | Director | Buy | ≈$1M |
-
-**Signal — and its absence.** No new open-market insider purchases have surfaced in the July 1 – August 19 window ([SEC Form 4](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=4)). That is worth naming plainly: the stock fell through Hill's own April purchase price, broke $40, and made a 12-year low, and no officer or director bought the dip. It is not a negative signal on its own — blackout windows around the July 10-K and the September quarter-end constrain most of this period — but the contrast with [ONON](../ONON/ONON.md), where two co-founders bought $4.0M three days after a 22% drawdown, is instructive.
-
-### Recent Corporate News (Last 90 Days)
-
-- **[2026-08-17] [Price]** — 📉 $40 support broke; fresh **12-year low $38.86**
-- **[2026-08-17] [Management]** — David Denton formally begins as EVP & CFO
-- **[2026-08-11] [Management]** — ⚠️ Nike discloses CAO/Controller Johanna Nielsen resigning effective Sept 4 (notified Aug 4); **Denton to also serve as interim Controller and principal accounting officer** ([TradingView/Reuters](https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4471N5:0-nike-johanna-nielsen-to-resign-as-chief-accounting-officer-and-corporate-controller-effective-sept-4-2026/))
-- **[2026-08-04] [Analyst]** — 🔴 J.P. Morgan downgrades to **Underweight/Sell**, PT $47 → $40
-- **[2026-08-01] [Strategic]** — 🟢 **Victor Wembanyama** signs long-term Nike extension with his first signature shoe line and dedicated logo, ahead of an October expiry ([ESPN](https://www.espn.com/nba/story/_/id/49497562/sources-wembanyama-lands-signature-shoe-line-nike-deal))
-- **[2026-07-23] [Strategic]** — ⚠️🟢 Nike to **sever thousands of China online distributors effective Jan 1, 2027**, consolidating digital into owned channels + Tmall/JD/Douyin flagships ([The Wall Street Times](https://wallstreettimes.com/nike-cuts-china-online-distributors-turnaround-2026/))
-- **[2026-07-15] [Filing]** — **FY2026 10-K filed**: Greater China $5.85B (–13% c-c), EBIT $1.3B (–20%), digital –29%; NIKE Brand wholesale +6% to $27.5B; Item 1A competitor list adds Anta, Li Ning, On, Deckers, lululemon
-- **[2026-06-30] [Earnings]** — Q4 & FY2026: revenue $10.972B (beat), EPS $0.72 GAAP / $0.20 ex a $986M one-time tariff refund; NA +3%; Greater China –17% c-c; **no FY2027 guide** ([Nike IR](https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results))
-- **[2026-06-23] [Management]** — CFO transition announced: Matt Friend out Aug 17, David Denton (ex-Pfizer) in ([SEC 8-K](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000070/pressrelease062326.htm))
-
-### Upcoming Catalysts
-
-| Date | Event | Why It Matters |
-|------|-------|---------------|
-| 📅 **September 29, 2026** | **Q1 FY2027 earnings** | Tests the "flattish H1, GM inflection begins Q2" framework; first read on Sportswear/Jordan sell-through and on whether China's decline is stabilizing *before* the distributor reset lands |
-| 📅 **November 16–17, 2026** | **FY2027 Investor Day** | The full multi-year guide, deferred from June. Must also quantify the China reset's revenue cost |
-| 📅 **January 1, 2027** | **China distributor consolidation takes effect** | The self-inflicted trough begins; watch Topsports and other distributor disclosures for the size of the volume being removed |
-| 📅 Before November | Permanent Controller appointment | Would resolve the §4/§6 finance-concentration flag |
-| 📅 Ongoing | Adidas Greater China prints | The cleanest external benchmark for whether the China market or only Nike is the problem (§3) |
-| 📅 Ongoing | Foot Locker / Dick's commentary | Independent read on wholesale sell-in health |
-
----
-
-## Section 10 — BAIT Framework
-
-### B — Behavioral: **Strong**
-
-A 12-year low, 62% of the analyst panel parked at Hold, a median target of $47 that implies the Street sees only ~15% upside on a name it also refuses to sell, and the best-informed bear (J.P. Morgan) capitulating to Sell in August after being right in June. The dispersion between the $23 and $94 targets says the sell-side has no shared model of what this business earns in three years. That combination — maximum apathy, wide dispersion, no crowded short to squeeze — is the textbook behavioral setup, with the honest caveat that it has been the setup since April and the stock is 8% lower.
-
-### A — Analytical: **Moderate**
-
-The differentiated view this pass is the China reframing (§3): consensus still describes Nike's China decline as structural *guochao* displacement, when the 2026 data shows the domestic champions stalled and Adidas grew +16% currency-neutral in the same market. That is a genuine analytical edge — it is publicly available, it is not in the sell-side narrative, and it changes China from a write-off into a fixable execution problem.
-
-It is deliberately not scored higher, because the same reframing is double-edged: it removes Nike's macro excuse and makes eight quarters of decline an indictment of Nike's own operators. And two facts cut directly against the analytical case: Nike has *committed* to deepening the China trough in FY2027 through the distributor reset, and consensus FY2027 EPS keeps drifting down. **Falsifier**: if Adidas's Greater China growth decelerates sharply over the next two quarters, the "market is winnable" leg collapses and this lens drops to Weak.
-
-### I — Informational: **Moderate**
-
-The FY2026 10-K, the July 23 distributor announcement, and the Chinese peers' own H1 prints only became jointly readable this pass, and together they support a materially different China diagnosis than the one in circulation. The digital –29% versus stores –4% split inside the 10-K is the specific number that does most of the work, and it is buried in a segment note rather than in the headline release. Against that, the Wembanyama renewal and the Controller concentration are both fully public and quickly priced.
-
-### T — Technical: **Weak, deteriorating**
-
-- $40 support broke August 17; fresh 12-year low at $38.86; the $42 → $40 → $38.86 sequence has produced no durable floor in five months
-- Hill's April buy at ≈$44 is ≈7% underwater and no longer functions as a technical anchor
-- No insider buying into the August lows to mark a floor
-- Short interest is low, so there is no squeeze mechanism — any rally has to be bought, not covered
-- Nothing hard until September 29, then a seven-week gap to the Investor Day
-
-### BAIT Verdict
-
-**Triple overlap (B Strong + A Moderate + I Moderate; T Weak)**. **Conviction: Moderate** — held. The analytical picture genuinely improved this pass: the China problem is better understood, better diagnosed by management, and demonstrably not structural. The trade-off is that the fix is now scheduled to make FY2027 worse on purpose, and the finance function is concentrated in one new hire heading into the guide event. Better understood, not yet better.
-
----
-
-## Section 11 — Bull / Bear / Base Cases
-
-*All scenarios are **5-year terminal prices (FY2031, year ending May 2031)**. Probabilities sum to 100%. The horizon is set by the thesis, not by convention: the January 2027 distributor reset pushes the China inflection into FY2028, so any shorter window would terminate before the central question resolves.*
-
-### 🟢 Bull Case — $100 by FY2031 (+144% from $40.96, ≈20% CAGR) — **22%**
-
-- FY2031 revenue ≈$58–60B; net margin ≈11% → EPS ≈$4.60; multiple ≈22× on a restored premium brand
-- **Requires**: North America compounds mid-single-digit (two quarters confirmed, needs twenty more); China troughs in FY2028 after the reset and returns to growth — the Adidas template, executed roughly three years behind; gross margin recovers to 45–46%; tariffs normalize; Sportswear/Jordan sell-through stabilizes
-- The Wembanyama renewal and the +6% FY2026 wholesale print are the two pieces of this case already in evidence
-
-### 🟡 Base Case — $66 by FY2031 (+61% from $40.96, ≈10% CAGR) — **50%**
-
-- FY2031 revenue ≈$52–54B; net margin ≈9.5% → EPS ≈$3.50; multiple ≈19×
-- **Requires**: NA grows low-to-mid-single-digit; China stabilizes at a permanently lower base near $5B after the FY2027 reset trough — pricing integrity restored, volume not fully recovered; gross margin 43–44%; tariffs a persistent 50–100bps drag; the Investor Day produces a credible framework and Denton hands off the Controller role cleanly
-- Plus a 4.09% dividend yield compounding alongside
-
-### 🔴 Bear Case — $29 by FY2031 (–29% from $40.96, ≈–7% CAGR) — **28%**
-
-- FY2031 revenue ≈$44–46B; net margin ≈6.5% → EPS ≈$2.10; multiple compresses to ≈14× on a failed-turnaround rating
-- **Requires**: the §3 tail risk proves right — Adidas's China gains are a permanent transfer of Nike's consumers rather than a shared market recovery, so the distributor reset restores price control over a structurally smaller business; NA momentum fades as the wholesale restock laps; Sportswear/Jordan weakness spreads into performance; tariffs escalate; dividend growth stops
-- Probability raised from 25% because the FY2027 China trough is now a management *commitment* rather than a risk
-
----
-
-## Section 12 — Probability-Weighted Expected Value
-
-| Scenario | FY2031 Price | Probability | PW Contribution |
-|----------|-------------|-------------|-----------------|
-| 🟢 Bull | $100 | 22% | $22.00 |
-| 🟡 Base | $66 | 50% | $33.00 |
-| 🔴 Bear | $29 | 28% | $8.12 |
-| **PW EV (5-year, price only)** | | | **≈$63** |
-
-| Current Price | PW EV | Price Return (5-yr) | Plus Dividend (≈4.09%/yr) | Annualized Total |
-|--------------|-------|--------------------|-----------------------------|-----------------|
-| $40.96 | $63.12 | **+54%** | ≈+20% cumulative | **≈13%/yr** |
-
-**R/R**: Bull +144% vs. Bear –29% = **≈4.9:1** — the single canonical figure for this page, anchored to the §11 scenario set.
-
-**Interpretation**: a holder at $40.96 is underwriting a deliberately worse FY2027 in exchange for a China marketplace that can be priced properly from FY2028 onward, with a 4.09% dividend covering roughly a third of the expected annual return during the wait. The asymmetry is real but slow: nearly all of the Bull case's value accrues in the back three years, after the reset clears.
-
-The $47 consensus median (§9) sits well below the $63 PW EV. That gap is not evidence either side is wrong: sell-side targets are 12-month, this page's are 5-year terminal, and the entire China recovery leg falls outside a 12-month window by construction. The gap should be read as a timing disagreement, not a valuation one.
-
----
-
-## Section 13 — Recommendation & Bottom Line
-
-**Thesis in one sentence**: Nike at a 12-year low is a wide-moat brand whose China collapse has been mis-diagnosed as structural national-preference substitution when the 2026 evidence says otherwise — Adidas grew Greater China +16% currency-neutral while Nike fell 13%, and the domestic champions supposedly taking the share stalled to low-single-digit growth with their flagship CEO resigning — which makes the problem fixable, strips Nike of its macro excuse, and comes attached to management's own decision to deepen the FY2027 trough by severing thousands of Chinese distributors before the recovery can start.
-
-**For a non-holder**: 🟡 **Initiate (small, scaled)** — at $40.96 the price is 3.4% below Hill's April purchase and inside the entry zone, R/R is ≈4.9:1, and the 4.09% yield pays you to wait. But nothing forces the decision before September 29, and the January 1 distributor reset argues for keeping capacity to add lower.
-
-**For a current holder**: 🟡 **Hold-Add** — the diagnosis improved and the price fell; both argue for continuing to accumulate. Add in small increments and reserve capacity for FY2027, when Nike has told you China gets worse on purpose.
-
-🎯 **Attractive entry zone**: **$38 – $48** — 25% margin of safety to the $63 PW EV; 3.4%+ dividend yield; spot sits near the bottom of the range.
-
-🎯 **Trim zone**: **$63 – $100** — at or above PW EV, where the turnaround is priced but the bull case is not yet proved.
-
-🔴 **Exit / avoid zone**: **>$100** — Bull-case territory; requires FY2031 EPS ≈$4.60 at a 22× premium multiple simultaneously.
-
-**Thesis-break triggers** ⚠️ (would force re-rating toward Reduce / Exit):
-- ⚠️ **Adidas Greater China growth decelerates below mid-single-digit currency-neutral** — this is the load-bearing assumption of the §3 reframing. If the market stops being winnable, the China recovery leg of Base and Bull both fail
-- ⚠️ Greater China revenue declines more than 20% in FY2027 — i.e. the distributor reset costs materially more than "a leg down"
-- ⚠️ North America revenue turns negative for two consecutive quarters (was de-risked in June; re-armed as the wholesale restock laps)
-- ⚠️ Gross margin falls below 38% on a sustained, ex-one-time-item basis
-- ⚠️ The November Investor Day produces no multi-year framework, or a FY2028 EPS framework below $2.50
-- ⚠️ No permanent Controller named by the Investor Day, or any restatement / material-weakness disclosure
-- ⚠️ Dividend cut or a halt to the 22-year increase streak
-- ⚠️ Nike Sportswear / Jordan streetwear weakness spreads into performance categories
-- ⚠️ Hill departure
-
-📅 **Next review trigger**: **Q1 FY2027 earnings, September 29, 2026**. Key items: (1) Greater China trajectory and any quantification of the distributor reset's cost, (2) whether NIKE Digital's decline is moderating, (3) Sportswear/Jordan sell-through, (4) gross margin ex-one-time-items against the "slightly positive" guide, (5) a permanent Controller appointment, (6) any pre-Investor-Day framing of FY2027 full-year numbers. Then the **FY2027 Investor Day, November 16–17, 2026**.
-
----
-
-## Sources
-
-- [Nike Investor Relations — News, Events & Reports](https://investors.nike.com/investors/news-events-and-reports/default.aspx)
-- [Nike FY2025 10-K (SEC EDGAR, filed 2025-07-17)](https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm)
-- [Nike FY2025 DEF 14A Proxy Statement (SEC EDGAR, filed 2025-07-17)](https://www.sec.gov/Archives/edgar/data/320187/000032018725000048/nke-20250717.htm)
-- [Nike FY2024 10-K (SEC EDGAR, filed 2024-07-25)](https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/)
-- [Nike FY2023 10-K (SEC EDGAR, filed 2023-07-20)](https://www.sec.gov/Archives/edgar/data/320187/000032018723000039/)
-- [Nike FY2022 10-K (SEC EDGAR, filed 2022-07-21)](https://www.sec.gov/Archives/edgar/data/320187/000032018722000038/)
-- [Nike FY2021 10-K (SEC EDGAR, filed 2021-07-20)](https://www.sec.gov/Archives/edgar/data/320187/000032018721000028/)
-- [stockanalysis.com — NKE financials](https://stockanalysis.com/stocks/nke/financials/)
-- [stockanalysis.com — NKE forecast / analyst targets](https://stockanalysis.com/stocks/nke/forecast/)
-- [Fintel — NKE short interest](https://fintel.io/ss/us/nke)
-- [MarketBeat — NKE price targets](https://www.marketbeat.com/stocks/NYSE/NKE/price-target/)
-- [Daily Political — Nike Hill insider buy](https://www.dailypolitical.com/?s=nike+hill) (2026-04-17)
-- [indmoney.com — Nike 9-year low](https://www.indmoney.com/?s=nike)
-- [SEC EDGAR — Nike Form 4 / insider activity](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=4)
-- [Nike Q4 & FY2026 Results Press Release — Nike IR](https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results)
-- [Nike Q4 FY2026 8-K — SEC EDGAR](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000076/q4fy26exhibit991er.htm)
-- [Nike CFO Transition Announcement — Nike IR](https://about.nike.com/en/newsroom/releases/nike-inc-announces-planned-cfo-transition)
-- [Nike CFO Transition 8-K — SEC EDGAR](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000070/pressrelease062326.htm)
-- [CNBC — Nike Q4 FY2026 earnings coverage](https://www.cnbc.com/2026/06/30/nike-nke-q4-2026-earnings.html)
-- [Investing.com — Nike Q4 2026 earnings call transcript](https://www.investing.com/news/transcripts/earnings-call-transcript-nike-beats-q4-estimates-but-shares-fall-on-outlook-q4-2026-93CH-4769170)
-- [Investing.com — Barclays cuts Nike PT on slower turnaround](https://www.investing.com/news/analyst-ratings/barclays-cuts-nike-stock-price-target-on-slower-turnaround-progress-93CH-4770071)
-- [Investing.com — Piper Sandler cuts Nike PT on sales weakness](https://www.investing.com/news/analyst-ratings/piper-sandler-cuts-nike-stock-price-target-on-sales-weakness-93CH-4769820)
-- [TipRanks — J.P. Morgan cuts NKE FY2027E EPS ahead of Q4](https://www.tipranks.com/news/j-p-morgan-cuts-nike-nke-stock-price-target-ahead-of-q4-earnings)
-- [stockanalysis.com — NKE](https://stockanalysis.com/stocks/nke/)
-- [Yahoo Finance — NKE quote](https://finance.yahoo.com/quote/NKE/) (live price verification, August 19, 2026)
-- [Nike FY2026 10-K — SEC EDGAR filing index](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K) (filed July 15, 2026)
-- [The Wall Street Times — Nike cuts China online distributors](https://wallstreettimes.com/nike-cuts-china-online-distributors-turnaround-2026/) (July 23, 2026)
-- [Reuters via TradingView — Nike CAO Johanna Nielsen resignation](https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4471N5:0-nike-johanna-nielsen-to-resign-as-chief-accounting-officer-and-corporate-controller-effective-sept-4-2026/)
-- [Investing.com — Nike names interim Controller](https://www.investing.com/news/sec-filings/nike-announces-resignation-of-chief-accounting-officer-names-interim-replacement-93CH-4850214)
-- [ESPN — Wembanyama signature shoe line in Nike extension](https://www.espn.com/nba/story/_/id/49497562/sources-wembanyama-lands-signature-shoe-line-nike-deal)
-- [adidas Group — Q2 2026 results (Greater China +15% c-c)](https://www.adidas-group.com/en/media/press-releases/adidas-grows-top-line-14percent-and-achieves-record-sales-in-q2)
-- [Sporting Goods Intelligence — Anta Q2 2026 brand growth slows / CEO exits](https://www.sgieurope.com/financial-results/anta-brand-growth-stalls-as-ceo-exits/122253.article)
-- [Caixin Global — Anta brand CEO resigns as growth slows](https://www.caixinglobal.com/2026-07-15/anta-brand-ceo-resigns-as-growth-slows-102464541.html)
-- [ChinaRetailNews — 361 Degrees H1 2026 results](https://www.chinaretailnews.com/2026/08/19/27436-361-degrees-reports-8-0-profit-growth-in-first-half-of-2026-declares-dividend/)
-- [Jing Daily — Anta beats Nike and Adidas in China (Euromonitor share data)](https://jingdaily.com/posts/home-advantage-anta-beats-nike-and-adidas-in-china)
-- [CKGSB Knowledge — How Anta overtook Nike in Chinese sportswear](https://english.ckgsb.edu.cn/knowledge/article/how-anta-overtook-nike-in-chinese-sportswear-brands/)
-- [Front Office Sports — Why Nike and Adidas are losing share in China (Bernstein data)](https://frontofficesports.com/china-sportswear-market-nike-adidas-lululemon/)
-- [Global Banking & Finance — short bets surge against Nike](https://www.globalbankingandfinance.com/analysis-bets-surge-against-nike-heaping-pressure-ceo-hill/)
+*Analysis, not personal investment advice. Every figure traces to a linked primary source or carries a tag ([Estimate], [Analyst consensus], [Management guidance], [Derived]). No position sizing by design. Built from [report/](report/) by kg-investment-analysis v7; edit the sources there, not this file.*

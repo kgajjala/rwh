@@ -4,6 +4,17 @@
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-10-31 → 2026-11-29
+**Snapshot**: price $108.80 (+4.9% from $103.67; Nov 27 close, [Yahoo](https://finance.yahoo.com/quote/SBUX/) and [StockAnalysis](https://stockanalysis.com/stocks/sbux/statistics/)) · 52-wk $81.97–$111.50, 2.4% below the high · short interest 4.59% of float (shares +19% MoM, 43.9M to 52.2M; prior page 3.69%) · consensus Buy (36 analysts), mean target $111.07
+**At $108.80 (stored Oct 31 model, not re-run)**: PW EV $114 is +5% above spot; PW return/yr falls from 4.4% to about 3.3% `[Derived]` against the 13% hurdle; Bear $67 is −39%; R/R about 0.9:1; entry ≤$69 and the Watch / Hold verbs unchanged.
+**Dismissed**: FY2026 10-K filed Nov 12 ([XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0000829224.json) cross-check only: operating cash flow $4.99B, capex $1.26B, dividends $2.82B, stock compensation $0.37B, long-term debt $13.3B, no repurchases, all equal to the Q4 release; the 10-K text, the Item 1A diff and the uplift-sales disclosure were not read, so test 3 stays Pending). Form 4s Nov 9–23 are annual grants and tax withholding at $104–110; the only open-market sale is Brady Brewer, 2,229 shares at $110.00 (about $0.25M). Form 144 Nov 5, size not read. Japan majority-stake sale reports date from September (Reuters, about $3B), with no new announcement. No Niccol or Smith appearance in the window could be verified (a Yahoo Finance conference mention was undated). Analyst target changes not retrieved. The short-interest rise is above the 10% MoM flag but is context only (R8).
+
+**Recommendation**: Unchanged (non-holder Watch, holder Hold). **Next trigger**: 📅 Q1 FY2027 call, Jan 27, 2027 (tentative); read the 10-K text before then.
+
+---
+
 ## [2026-10-31] — Q4 FY2026 earnings (Oct 29) and the FY2027 guide
 
 **Trigger**: Q4 and full-year FY2026 results, Oct 29 after the close. Price $97.87 (Oct 19) → $105.51 (Oct 29) → **$103.67** (Oct 30, −1.7% on the print).

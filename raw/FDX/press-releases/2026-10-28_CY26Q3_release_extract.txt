@@ -1,0 +1,9 @@
+Extract (labelled, not verbatim) of FedEx 8-K Ex-99.1, Oct 28, 2026. Source: https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm
+Quarter ended Sep 30, 2026 (Q3 of the calendar-year fiscal; year-end changed from May 31 to Dec 31).
+Revenue 22,855 (+12%); GAAP operating income 1,067; adjusted operating income 1,197 (+16%), adjusted margin 5.3% (+20bp); adjusted EPS 3.74 (vs 2.93); GAAP EPS continuing 1.21 (loss on FDXF stake 1,238).
+9M: revenue 66,573 (+12%); GAAP OI 3,313; OCF 7,448; capex 3,045 (cash flow); dividends 979; buybacks 2,000; equity-method purchase 2,501 (InPost).
+Express U.S. Domestic: rev 14,710 (+10%), adj OI 972 (+7%), adj margin 6.6%. Express International: rev 7,465 (+17%), adj OI 297 (+52%), adj margin 3.9%. Corporate etc rev 680, OI -99.
+U.S. ADV 14,370k (+2%); composite yield 15.32 (+7%). Intl ADV 2,828k (-4%); composite package yield 30.46 (+17%).
+Balance Sep 30: cash 7,961 (incl ~2.7B IEEPA refunds held for customers); short-term investment (19.9% FDXF) 3,254; LTD 17,304; equity 34,568; equity-method investment 2,501; goodwill and other 11,329.
+Outlook CY2026: revenue ~+12%; adj EPS 18.00-18.60 (prior 16.90-18.10); capex 3.9B; tax ~22.5%; restructuring 579M; 5.9% average rate increase Jan 4, 2027.
+Repurchases: 2.0B June-Sept (about 6.3M shares), 4.3B authorization remaining. Supply Chain sold to CMA CGM for ~1.4B, closed Oct 1, 2026. Debt tender ~4.9B principal done Jul 14, gain 627M.

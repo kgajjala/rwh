@@ -1,0 +1,152 @@
+{
+ "spot": 311.6,
+ "dps": 4.88,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "CY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "US": "Express U.S. Domestic",
+  "INT": "Express International",
+  "OTH": "Corporate, other (FedEx Office, Dataworks) and eliminations"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.2395,
+  "corp_pct": 0.00375,
+  "other": -0.244,
+  "tax": 0.225,
+  "segments": {
+   "US": {
+    "rev": 59.2,
+    "margin": 0.086
+   },
+   "INT": {
+    "rev": 29.6,
+    "margin": 0.0389
+   },
+   "OTH": {
+    "rev": 2.7,
+    "margin": 0.0
+   }
+  },
+  "sbc_pct": 0.002,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 0.78
+ },
+ "other_growth": 0.03,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 16,
+   "basis": "eps",
+   "tax": 0.225,
+   "corp_pct": 0.004,
+   "dilution": 0.005,
+   "buyback": 0.035,
+   "segments": {
+    "US": {
+     "g": 0.045,
+     "m": 0.105
+    },
+    "INT": {
+     "g": 0.055,
+     "m": 0.085
+    },
+    "OTH": {
+     "g": 0.02,
+     "m": 0.0
+    }
+   },
+   "tier": "Plausible",
+   "story": "The February 2026 targets are met and exceeded on a slightly longer clock: U.S. Domestic reaches a 10.5% margin on about 4.5% revenue growth a year (2% volume, 2% price, a little mix), and International reaches 8.5% as the European rebuild ($650M by 2029) and InPost lockers lift Europe. Buybacks retire 3.5% a year, 3% net. CY2031 adjusted EPS times 16, the multiple of a parcel network that has proved it earns its cost of capital."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 14,
+   "basis": "eps",
+   "tax": 0.225,
+   "corp_pct": 0.004,
+   "dilution": 0.005,
+   "buyback": 0.025,
+   "segments": {
+    "US": {
+     "g": 0.03,
+     "m": 0.093
+    },
+    "INT": {
+     "g": 0.035,
+     "m": 0.06
+    },
+    "OTH": {
+     "g": 0.015,
+     "m": 0.0
+    }
+   },
+   "tier": "Probable",
+   "story": "Fuel surcharges that added about 4 points to 2026 revenue growth fade, so revenue grows about 3% a year (2% volume and 2% yield underneath). U.S. Domestic reaches a 9.3% margin and International 6.0%, roughly two thirds of the way to the 2029 targets, because Network 2.0 savings are real but are partly given back in wages, the pilot contract and the $800M variable pay that 2026 has already used up. Buybacks retire 2.5% a year, 2% net. CY2031 adjusted EPS times 14, the multiple FedEx has carried through a cycle."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 11,
+   "basis": "eps",
+   "tax": 0.23,
+   "corp_pct": 0.004,
+   "dilution": 0.005,
+   "buyback": 0.015,
+   "segments": {
+    "US": {
+     "g": 0.015,
+     "m": 0.07
+    },
+    "INT": {
+     "g": 0.015,
+     "m": 0.035
+    },
+    "OTH": {
+     "g": 0.0,
+     "m": 0.0
+    }
+   },
+   "tier": "Probable",
+   "story": "The cost-out is competed away. Amazon and regionals hold U.S. pricing near inflation, trade policy reverses again and Europe stays a restructuring story, so revenue grows about 1.5% a year, U.S. Domestic margin slips back to 7% (below this year's 8.6%) and International stays near 3.5%. Buybacks retire 1.5% a year, 1% net. CY2031 adjusted EPS times 11, the multiple of a commodity carrier at the bottom of a freight cycle."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.1,
+   "pe": 14,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 14,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": [
+  {
+   "name": "Retained 19.9% FedEx Freight stake (to be sold within 24 months of June 1, 2026)",
+   "prob": 0.9,
+   "value": 13.9
+  },
+  {
+   "name": "37% InPost stake (equity method, carried at cost $2.5B, not in adjusted EPS)",
+   "prob": 0.7,
+   "value": 10.4
+  }
+ ]
+}

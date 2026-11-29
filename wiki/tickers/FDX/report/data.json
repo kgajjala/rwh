@@ -1,0 +1,1588 @@
+{
+ "meta": {
+  "ticker": "FDX",
+  "company": "FedEx Corporation",
+  "title": "FedEx: The Earnings Are Rising. Is the Margin Finally Following?",
+  "dek": "Adjusted EPS is guided up 23% for 2026 and the stock sits 10% below its high at [[price]]. Four years of cost-out left the consolidated margin lower than it started. Is this the year it finally shows, and what does the price already assume?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 311.6,
+  "price_note": "Nov 27, 2026 1:00 PM ET close, half-day session (Yahoo Finance, cross-checked StockAnalysis $311.60)",
+  "price_url": "https://finance.yahoo.com/quote/FDX/",
+  "range52": [
+   214.34,
+   345.37
+  ],
+  "type": "Logistics network (integrated parcel and express): packages × yield per package × cost per package",
+  "stage": "Mature, self-help: margin repair and capital return, not unit growth",
+  "cyclical": "Yes (freight and trade sensitive; terminal margins are through-cycle)",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "CY2031",
+  "accent": {
+   "light": "#4d148c",
+   "dark": "#c9a3f0"
+  },
+  "html_name": "FDX-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../FDX.md"
+ },
+ "verdict": {
+  "sentence": "FedEx's earnings are rising and the 2029 margin targets are arithmetically reachable, so the business compounds at about [[compounding]] a year at a flat multiple, but at 17 times adjusted earnings the multiple has to fall to 14 and the probability-weighted value of [[pw_ev]] returns only [[pw_return]] a year against the 13% hurdle; non-holders wait for [[entry]] and holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "the Q4 CY2026 print (late January to February 2027) shows adjusted EPS below $6.30, the bottom of the guide, or the CY2027 outlook midpoint implies less than 8% growth on $18.30, which would say the 2026 gain was price and fuel and not repeatable margin.",
+  "multiple_label": "CY26E adj. P/E",
+  "multiple": "17.0× [Derived]",
+  "bait": "Single (A), Moderate",
+  "moat": "Narrow, stable",
+  "next": "Q4 CY2026 results and CY2027 outlook, late Jan to Feb 2027 (date not announced)",
+  "compounding": "[[compounding]] (Base EPS growth plus yield; re-rating [[rerating]]/yr)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "FedEx is earning more and the stock has not moved. Adjusted EPS is guided to $18.00–$18.60 for 2026, up about 23%, and management raised the guide again on October 28; the share price is $311.60, 1.6% below where it stood after the June 23 print. The gain came from price: U.S. yield per package rose 7% against volume of 2%, while fuel (+64%) and trucking (+19%) rose faster, and in the third quarter the U.S. margin slipped 20 basis points. The record behind it is poor: consolidated operating margin fell from 6.7% to 5.8% over the four fiscal years of cost-out, and ROIC has been between 6.5% and 9.1%. The 2029 targets ($8B operating income, 8% margin) need yield to outrun cost by about half a point a year for three years, which 2026 delivered in a year when fuel made price easy. At spot the stock needs CY2031 EPS of [[Priced-in.eps]] ([[Priced-in.cagr]] a year) at 14 times to earn 10%, more than my Base ([[Base.eps]]) and below my Bull ([[Bull.eps]]). The Base compounds at [[compounding]] a year at a flat multiple, but I exit at 14 times and the stock starts at 17, so re-rating costs [[rerating]] a year and the probability-weighted value of [[pw_ev]] returns [[pw_return]]. The entry that clears 13% is [[entry]]. The verb is not probability-fragile. The Q4 print settles most: whether price still beats cost without fuel, whether Network 2.0 reaches the U.S. margin, and whether International leaves 4%.",
+ "tests": [
+  {
+   "claim": "That the 2026 earnings gain is repeatable and not a one-year price effect.",
+   "test": "Q4 CY2026 adjusted EPS lands at or above **$6.30**, the bottom of the $6.30–$6.63 guide, and the CY2027 outlook midpoint is at least **$19.80** (+8% on $18.30), at the Q4 release (late Jan to Feb 2027) ([Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]]). A holder holds with the Bear closer: the earnings gain was not margin, and a second failed test would make the Base too high."
+  },
+  {
+   "claim": "That Network 2.0 reaches the U.S. margin.",
+   "test": "CY2026 U.S. Domestic adjusted operating margin of at least **8.3%** (nine months 8.0%, so Q4 must be about 9% or better) and the Q4 release still states the **$2B cumulative** Network 2.0 target for end of 2027, with about $1B delivered by end 2026 ([Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/)).",
+   "shift": {
+    "case": "Base",
+    "value": 355.6
+   },
+   "if_fail": "Base U.S. terminal margin falls to 8.3% from 9.3% (Base $356; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]]). A holder holds: this test lowers the Base and ends nothing alone."
+  },
+  {
+   "claim": "That International leaves the 3–4% margin band.",
+   "test": "Q4 CY2026 International adjusted operating margin of at least **5.0%** (Q2 3.2%, Q3 3.9%) and the full-year Europe $650M-by-2029 improvement target is reiterated at the Q4 release ([recast exhibit](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000126/fedexrecastexhibit991.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/)).",
+   "shift": {
+    "case": "Base",
+    "value": 363.6
+   },
+   "if_fail": "Base International terminal margin falls to 4.5% from 6.0% (Base $364; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]]). A holder holds: the U.S. segment carries 84% of segment profit."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Three calendar-year quarters in: guide raised, a $2.0B buyback, InPost, a new CFO, and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Operating margin progresses toward ~8% across FY2027–FY2028 (standing trigger; the first print under the new year-end is the first data point)",
+     "result": "pending",
+     "evidence": "Q3 adjusted margin **5.2%** vs 5.1% a year earlier (+10 bp); full-year guide raised to $18.00–$18.60; replaced by the Q4 EPS test"
+    },
+    {
+     "test": "Network 2.0 conversion pace and the $2B-by-2027 cost lever (standing test)",
+     "result": "pass",
+     "evidence": "~$1B delivered by end 2026 on track, ~630 optimized stations, >260 closed. Replaced by the U.S. margin test"
+    },
+    {
+     "test": "Permanent CFO named and $1B trade headwind anniversaried (standing test)",
+     "result": "pass",
+     "evidence": "Jamere Jackson named Oct 26, effective Nov 30; International adjusted operating income **+52%** in Q3 on yield +17%. Replaced by the International margin test"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "Q1 CY2026",
+    "Q2 CY2026",
+    "Q3 CY2026",
+    "9M CY2026",
+    "CY2026E"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Revenue**",
+      "20,788",
+      "22,930",
+      "22,855",
+      "66,573",
+      "≈91,500 `[Estimate]`"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Express U.S. Domestic",
+      "13,553",
+      "14,927",
+      "14,710",
+      "43,190",
+      "≈59,200"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Express International",
+      "6,571",
+      "7,335",
+      "7,465",
+      "21,371",
+      "≈29,600"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Corporate, other and eliminations",
+      "664",
+      "668",
+      "680",
+      "2,012",
+      "≈2,700"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Adjusted operating income**",
+      "1,001",
+      "1,622",
+      "1,197",
+      "3,820",
+      "≈5,900 `[Management guidance]`"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Express U.S. Domestic",
+      "939",
+      "1,530",
+      "972",
+      "3,441",
+      "≈5,090"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Express International",
+      "142",
+      "233",
+      "297",
+      "672",
+      "≈1,150"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Corporate, other and eliminations `[Derived]`",
+      "(80)",
+      "(141)",
+      "(72)",
+      "(293)",
+      "≈(340)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted operating margin `[Derived]`",
+      "4.8%",
+      "7.1%",
+      "5.2%",
+      "5.7%",
+      "≈6.4%"
+     ],
+     "cls": "tot"
+    },
+    [
+     "U.S. Domestic adjusted margin `[Derived]`",
+     "6.9%",
+     "10.2%",
+     "6.6%",
+     "8.0%",
+     "≈8.6%"
+    ],
+    [
+     "International adjusted margin `[Derived]`",
+     "2.2%",
+     "3.2%",
+     "3.9%",
+     "3.1%",
+     "≈3.9%"
+    ],
+    [
+     "Adjusted EPS",
+     "$3.25",
+     "$4.98",
+     "$3.74",
+     "$11.97",
+     "$18.00–$18.60"
+    ]
+   ],
+   "note": "Continuing operations, FedEx Freight excluded. Q1 and Q2 from the [recast exhibit](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000126/fedexrecastexhibit991.htm), Q3 and 9M from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm); the CY2026E column takes the guide's midpoint ($18.30, adjusted operating income about $5.9B, revenue growth about 12%) from the [call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/) and splits the fourth quarter across segments `[Estimate]` (Q4 adjusted operating income about $2.08B: U.S. about $1.65B, International about $0.48B, corporate about −$0.05B). Corporate adjusted income is revenue-less-cost residual after segments `[Derived]`."
+  },
+  "quarters": {
+   "columns": [
+    "",
+    "Q3 CY2025",
+    "Q3 CY2026",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Revenue ($M)",
+     "20,432",
+     "22,855",
+     "+12%"
+    ],
+    [
+     "Adjusted operating income ($M)",
+     "1,033",
+     "1,197",
+     "+16%"
+    ],
+    [
+     "Adjusted EPS",
+     "$2.93",
+     "**$3.74**",
+     "+28%"
+    ],
+    [
+     "U.S. Domestic: average daily packages (000)",
+     "14,094",
+     "14,370",
+     "+2%"
+    ],
+    [
+     "U.S. Domestic: composite yield per package",
+     "$14.28",
+     "**$15.32**",
+     "+7%"
+    ],
+    [
+     "U.S. Domestic: adjusted operating margin",
+     "6.8%",
+     "6.6%",
+     "−20 bp"
+    ],
+    [
+     "International: average daily packages (000)",
+     "2,947",
+     "2,828",
+     "−4%"
+    ],
+    [
+     "International: composite package yield",
+     "$25.96",
+     "**$30.46**",
+     "+17%"
+    ],
+    [
+     "International: adjusted operating margin",
+     "3.1%",
+     "3.9%",
+     "+80 bp"
+    ],
+    [
+     "Fuel expense ($M)",
+     "774",
+     "1,270",
+     "+64%"
+    ],
+    [
+     "Purchased transportation ($M)",
+     "5,419",
+     "6,455",
+     "+19%"
+    ],
+    [
+     "Salaries and employee benefits ($M)",
+     "7,078",
+     "7,434",
+     "+5%"
+    ]
+   ],
+   "note": "Sources: [Q3 CY2026 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm) (adjusted figures are the company's non-GAAP measures; the prior-year column is recast to exclude FedEx Freight). Pricing and cost lines are the two that decide the key debate."
+  },
+  "drivers": {
+   "columns": [
+    "Row",
+    "U.S. Domestic",
+    "International"
+   ],
+   "rows": [
+    [
+     "Unit of value",
+     "A package delivered (ground, priority, deferred)",
+     "A package delivered (export, economy, in-country)"
+    ],
+    [
+     "Units, Q3 CY2026 `[Derived]`",
+     "≈920M (14.37M a day × 64 days), +2%",
+     "≈181M (2.83M a day × 64 days), −4%"
+    ],
+    [
+     "Revenue per unit `[Derived]`",
+     "$15.99 (segment revenue ÷ packages; composite package yield $15.32)",
+     "$41.25 (composite package yield $30.46; freight adds the rest)"
+    ],
+    [
+     "Adjusted contribution per unit `[Derived]`",
+     "$1.06, a 6.6% margin",
+     "$1.64, a 3.9% margin"
+    ],
+    [
+     "Growth split, Q3 revenue",
+     "+10% = about 2 points more packages, 7 points more per package, 1 point freight and other",
+     "+17% = about −4 points packages, 17 points more per package, 4 points freight and other"
+    ],
+    [
+     "Return per unit",
+     "n/d. Network 2.0: about 65% of eligible volume now runs through about 630 optimized stations; more than 260 stations closed",
+     "Europe: Italy from 8 hubs to 3; France has closed 17 stations; capacity −20% Italy, −30% U.K., −40% France"
+    ],
+    [
+     "2029 target margin",
+     "10% (2026E ≈8.6%)",
+     "8% (2026E ≈3.9%)"
+    ]
+   ],
+   "note": "Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm) for packages, yields and segment profit; [call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/) for station counts and the European actions; [Investor Day](https://newsroom.fedex.com/newsroom/global-english/fedex-corporation-hosts-2026-investor-day) for the margin targets. Revenue per package divides segment revenue by average daily packages × 64 operating days."
+  },
+  "unit": {
+   "columns": [
+    "$ per U.S. Domestic package",
+    "Q3 CY2026 actual",
+    "Yield +1%, costs flat",
+    "Costs +1%, yield flat",
+    "3 yrs: yield +4.5%/yr, cost +4.0%",
+    "3 yrs: yield +4.5%/yr, cost +3.0%",
+    "3 yrs: yield +3.5%/yr, cost +4.0%"
+   ],
+   "rows": [
+    [
+     "Revenue per package",
+     "15.99",
+     "16.15",
+     "15.99",
+     "18.25",
+     "18.25",
+     "17.73"
+    ],
+    [
+     "Operating cost per package",
+     "(14.93)",
+     "(14.93)",
+     "(15.08)",
+     "(16.79)",
+     "(16.31)",
+     "(16.79)"
+    ],
+    {
+     "cells": [
+      "**Adjusted operating income per package**",
+      "**1.06**",
+      "1.22",
+      "0.91",
+      "1.46",
+      "1.94",
+      "0.94"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Margin",
+     "6.6%",
+     "7.6%",
+     "5.7%",
+     "8.0%",
+     "10.6%",
+     "5.3%"
+    ],
+    [
+     "Change in operating income vs. actual",
+     "—",
+     "+15%",
+     "−14%",
+     "+38%",
+     "+83%",
+     "−11%"
+    ]
+   ],
+   "note": "An illustration, not a forecast. The first column is [Q3 CY2026 actual](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm) (segment adjusted operating income $972M over about 920M packages; the third quarter is seasonally the weakest for the U.S. margin, so the full-year 2026E figure is higher, about 8.6% `[Estimate]`). The sensitivity columns hold volume constant and apply the stated growth to the whole revenue and cost base, which assumes surcharges and wages move with the same drivers `[Estimate]`. The path columns start from the seasonally weak Q3, so they overstate the climb: from the full-year 8.6% base, reaching the 10% U.S. target by 2029 needs yield to outrun cost by about 0.5 points a year; from the Q3 base it would take 1.5."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of 9M CY2026 segment revenue",
+    "Margin (9M adj.)",
+    "The threat",
+    "Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "1. U.S. ground and home delivery",
+     "≈65% of U.S. revenue (Q3: $9.5B of $14.7B)",
+     "Inside U.S. Domestic 8.0%",
+     "Amazon, regional carriers and USPS cap price; trucking and wage cost",
+     "Highest. This is the ring where yield must outrun cost"
+    ],
+    [
+     "2. U.S. priority, deferred and freight",
+     "≈33% of U.S. revenue (Q3: $4.9B)",
+     "Inside U.S. Domestic 8.0%",
+     "Mix drift to deferred; B2B demand and air-network cost",
+     "High, but yields rose +11% priority and +8% deferred in Q3"
+    ],
+    [
+     "3. International export and economy",
+     "≈58% of International revenue (Q3: $4.4B of $7.5B)",
+     "Inside International 3.1%",
+     "Trade policy, de-minimis rules, fuel",
+     "Medium. Priority yield +16%, export packages +8%"
+    ],
+    [
+     "4. Europe and in-country International",
+     "≈15% of International revenue (Q3: $1.2B)",
+     "Loss-making to break-even `[Estimate]`",
+     "Overcapacity; low-density B2C",
+     "Medium. Restructuring, not demand, drives the margin; InPost sits beside it"
+    ],
+    [
+     "5. FedEx Office and Dataworks (corporate)",
+     "Corporate revenue $2.0B",
+     "Operating loss $(339)M GAAP",
+     "Overhead",
+     "Low"
+    ]
+   ],
+   "note": "Revenue shares from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm) revenue-by-service tables (Q3 CY2026). FedEx does not report profit below segment level; the margins shown are segment figures and the Europe line is the author's reading of the 2029 target math `[Estimate]`. The point is that 84% of segment profit sits in the U.S. ring that depends on price outrunning cost."
+  },
+  "intl": {
+   "columns": [
+    "",
+    "Q1 CY2026",
+    "Q2 CY2026",
+    "Q3 CY2026",
+    "Change in Q3 vs prior year"
+   ],
+   "rows": [
+    [
+     "Revenue ($M)",
+     "6,571",
+     "7,335",
+     "7,465",
+     "+17%"
+    ],
+    [
+     "Adjusted operating income ($M)",
+     "142",
+     "233",
+     "297",
+     "+52%"
+    ],
+    [
+     "Adjusted margin",
+     "2.2%",
+     "3.2%",
+     "3.9%",
+     "+80 bp"
+    ],
+    [
+     "Average daily packages (000)",
+     "n/d",
+     "n/d",
+     "2,828",
+     "−4% (export +8%, in-country −11%)"
+    ],
+    [
+     "Priority yield",
+     "n/d",
+     "n/d",
+     "$74.27",
+     "+16%"
+    ],
+    [
+     "Economy yield",
+     "n/d",
+     "n/d",
+     "$41.98",
+     "+2%"
+    ],
+    [
+     "2029 margin target",
+     "",
+     "",
+     "8%",
+     "up about 440 bp from the baseline"
+    ]
+   ],
+   "note": "Sources: [recast exhibit](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000126/fedexrecastexhibit991.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm), [Investor Day release](https://newsroom.fedex.com/newsroom/global-english/fedex-corporation-hosts-2026-investor-day). The 8% target excludes any InPost contribution; FedEx's 37% stake is carried as an equity-method investment of $2,501M and reports below operating income."
+  },
+  "tenure": {
+   "columns": [
+    "Consolidated, as reported (Freight included)",
+    "FY2022 (May 2022)",
+    "FY2026 (May 2026)",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Revenue ($B)",
+     "93.5",
+     "94.7",
+     "+1%"
+    ],
+    [
+     "Operating income ($B)",
+     "6.25",
+     "5.46",
+     "−13%"
+    ],
+    [
+     "Operating margin",
+     "6.7%",
+     "5.8%",
+     "−0.9 pts"
+    ],
+    [
+     "Net income ($B)",
+     "3.83",
+     "4.43",
+     "+16%"
+    ],
+    [
+     "Diluted shares (M)",
+     "266",
+     "239",
+     "−10%"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$14.33",
+     "**$18.55**",
+     "+29%"
+    ],
+    [
+     "Capex ($B)",
+     "6.76",
+     "3.81",
+     "−44%"
+    ],
+    [
+     "ROIC (after tax, average capital) `[Derived]`",
+     "9.1%",
+     "7.1%",
+     "−2.0 pts"
+    ],
+    [
+     "Total return since May 2022 (FDX / UPS / S&P 500)",
+     "",
+     "+89% / −22% / +87%",
+     ""
+    ]
+   ],
+   "note": "Subramaniam became CEO June 1, 2022. FY2022 ends May 31, 2022, the day before. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json) read by fiscal period end for the 10-K years; ROIC and the invested-capital build are in the Appendix `[Derived]`. Total return from Yahoo Finance via prices.py (month-end, May 31, 2022 to Nov 27, 2026). The FedEx series is as quoted: it shows no step down on the June 1, 2026 FDXF distribution date, so it may not capture the FDXF shares holders received (about $60.5 per FDX share at FDXF's $121.07 close on Nov 27, one FDXF per two FDX) `[Derived]`."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Decision",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2016",
+     "Acquired TNT Express (Europe)",
+     "≈$4.8B",
+     "NotPetya cyberattack and integration drag; Europe is still the weakest part of International ([FY2025 10-K](https://s21.q4cdn.com/665674268/files/doc_financials/2025/q4/FedEX-10K-Form.pdf))",
+     "Poor"
+    ],
+    [
+     "2025",
+     "Re-engaged with Amazon for big-and-bulky residential after exiting in 2019",
+     "n/d",
+     "Yield-accretive by management's account in the earlier ingest; no new disclosure this window",
+     "Too early"
+    ],
+    [
+     "2026",
+     "Spun off FedEx Freight as FDXF (June 1); retained 19.9%",
+     "$4.1B cash dividend to the parent; one FDXF per two FDX to holders",
+     "Cash funded a $4.9B debt tender (gain $627M); the retained stake is carried at $3.25B after a $1.24B loss in Q3 and must be sold within 24 months ([Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm); [newsroom](https://newsroom.fedex.com/newsroom/global-english/fedex-completes-spin-off-of-fedex-freight))",
+     "Good so far"
+    ],
+    [
+     "2026",
+     "Sold FedEx Supply Chain to CMA CGM (closed Oct 1)",
+     "≈$1.4B",
+     "Held for sale in Q3; a $263M deferred tax benefit booked. Purchase price of the original asset not checked [link pending]",
+     "Unclear"
+    ],
+    [
+     "2026",
+     "37% of the InPost consortium (Advent, A&R, PPF)",
+     "≈$2.5B carried (equity method); ≈$2.6B quoted",
+     "Parcel lockers (61,000) to move low-density B2C out of FedEx's network; management says accretive within a year ([FreightWaves](https://www.freightwaves.com/news/fedex-execs-say-inpost-deal-will-boost-european-performance))",
+     "Too early"
+    ],
+    [
+     "2026",
+     "Bought back $2.0B of stock, June to September",
+     "≈6.3M shares, about $317 average `[Derived]`",
+     "Within 8% of the $345.37 high; $0.8B in FY2026 when the stock traded as low as $214 ([Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm))",
+     "Poor timing"
+    ]
+   ],
+   "note": "The 2016 and 2025 rows are carried from the earlier FedEx page (linked sources there); prices marked n/d were not disclosed in anything read. The buyback average is $2.0B ÷ 6.3M shares."
+  },
+  "capital": {
+   "columns": [
+    "$B",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "9M CY2026",
+    "Cumulative FY22–26"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "93.5",
+     "90.2",
+     "87.7",
+     "87.9",
+     "94.7",
+     "66.6",
+     "454.0"
+    ],
+    [
+     "YoY",
+     "+11.4%",
+     "−3.6%",
+     "−2.7%",
+     "+0.3%",
+     "+7.7%",
+     "+12%",
+     ""
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$14.33",
+     "$15.48",
+     "$17.21",
+     "$16.81",
+     "$18.55",
+     "n/m",
+     ""
+    ],
+    [
+     "Operating cash flow",
+     "9.83",
+     "8.85",
+     "8.31",
+     "7.04",
+     "8.93",
+     "7.45",
+     "42.95"
+    ],
+    [
+     "SBC",
+     "0.19",
+     "0.18",
+     "0.16",
+     "0.15",
+     "0.18",
+     "n/d",
+     "0.87"
+    ],
+    [
+     "Capex",
+     "6.76",
+     "6.17",
+     "5.18",
+     "4.06",
+     "3.81",
+     "3.05",
+     "25.98"
+    ],
+    {
+     "cells": [
+      "**Free cash flow**",
+      "3.07",
+      "2.67",
+      "3.14",
+      "2.98",
+      "**5.12**",
+      "**4.40**",
+      "**16.98**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "FCF margin",
+     "3.3%",
+     "3.0%",
+     "3.6%",
+     "3.4%",
+     "5.4%",
+     "6.6%",
+     "3.7%"
+    ],
+    [
+     "Dividends",
+     "0.79",
+     "1.18",
+     "1.26",
+     "1.34",
+     "1.37",
+     "0.98",
+     "5.94"
+    ],
+    [
+     "% of FCF",
+     "26%",
+     "44%",
+     "40%",
+     "45%",
+     "27%",
+     "22%",
+     "35%"
+    ],
+    [
+     "Buybacks (cash)",
+     "2.25",
+     "1.50",
+     "2.50",
+     "3.02",
+     "**0.80**",
+     "**2.00**",
+     "10.06"
+    ],
+    [
+     "% of FCF",
+     "73%",
+     "56%",
+     "80%",
+     "101%",
+     "16%",
+     "45%",
+     "59%"
+    ],
+    [
+     "Acquisitions",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d",
+     "2.50 (InPost)",
+     ""
+    ],
+    [
+     "Debt, including current portion",
+     "19.80",
+     "19.78",
+     "19.77",
+     "19.90",
+     "23.46",
+     "19.36 (Sep 30)",
+     ""
+    ],
+    [
+     "Cash",
+     "6.90",
+     "6.86",
+     "6.50",
+     "5.50",
+     "13.31",
+     "7.96 (Sep 30)",
+     ""
+    ],
+    [
+     "Diluted shares (M)",
+     "266",
+     "256",
+     "251",
+     "243",
+     "239",
+     "240",
+     ""
+    ]
+   ],
+   "note": "Fiscal years end May 31 and include FedEx Freight. 9M CY2026 is the nine months to Sept 30, 2026 from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm); its cash flow statement is not recast for discontinued operations, and its GAAP EPS ($29.89) is dominated by non-cash gains, so it is not shown. FY2026 cash ($13.3B) was held ahead of the spin and the debt tender. Other lines from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json) by period end; FCF = operating cash flow − capex `[Derived]`."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Annual incentive (FY2026; a transition-year plan runs June 1 to Dec 31, 2026)",
+     "CEO at-risk pay is 69% of target total direct pay",
+     "Adjusted consolidated operating income 50%; incremental structural cost reduction from DRIVE and Network 2.0 25%; on-time enterprise service (ex-Freight) 25%",
+     "Above target (percentage not reached in the excerpt read)"
+    ],
+    [
+     "Long-term cash incentive (three fiscal years, FY24–FY26)",
+     "Part of long-term pay",
+     "Aggregate adjusted EPS 50%; ROIC growth 25%; relative TSR 25%",
+     "Above target"
+    ],
+    [
+     "**Return on invested capital**",
+     "25% of the long-term cash plan",
+     "ROIC growth (the level of the goal was not reached)",
+     "Above target while consolidated ROIC was 7.1% in FY2026 `[Derived]`"
+    ],
+    [
+     "Stock options and restricted stock",
+     "Majority of long-term equity",
+     "Value only if the share price rises after grant",
+     "Granted to the new CFO: $766,000 RSU, $191,500 options, plus a one-time $5.0M RSU to offset forfeited AutoZone equity"
+    ],
+    [
+     "Industry Leadership Program (SVPs and above)",
+     "Restricted stock and performance units",
+     "Sustained operating-margin expansion",
+     "Weights not reached"
+    ],
+    [
+     "Say-on-pay",
+     "n/a",
+     "n/a",
+     "63% in 2025; **90.6%** on Sept 28, 2026"
+    ]
+   ],
+   "note": "Sources: [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm) (summary section; the CD&A body, payout percentages and CEO total pay beyond character 200,000 were not read, see raw/FDX/SOURCES.md), [annual meeting 8-K](https://www.sec.gov/Archives/edgar/data/1048911/000110465926111970/tm2626524d1_8k.htm), [CFO appointment 8-K](https://www.sec.gov/Archives/edgar/data/1048911/000110465926118604/tm2628225d1_8k.htm)."
+  },
+  "promises": {
+   "columns": [
+    "~What management committed to",
+    "~Where and when",
+    "~What happened"
+   ],
+   "rows": [
+    [
+     "$4.0B of structural cost-out (DRIVE) by fiscal 2025",
+     "2023 plan, tracked in the [FY2025 10-K](https://s21.q4cdn.com/665674268/files/doc_financials/2025/q4/FedEX-10K-Form.pdf)",
+     "Delivered ($1.8B in FY2024, $2.2B in FY2025). Consolidated operating margin did not follow: 6.3% in FY2024, 5.9% in FY2025, 5.8% in FY2026 `[Derived]`"
+    ],
+    [
+     "Separate FedEx Freight by June 2026",
+     "Announced December 2024; [completed](https://newsroom.fedex.com/newsroom/global-english/fedex-completes-spin-off-of-fedex-freight)",
+     "Done June 1, 2026. Stranded costs started at $350M and are expected at $250M by the end of 2026"
+    ],
+    [
+     "$2B cumulative Network 2.0 savings by end of 2027",
+     "Investor Day Feb 2026 and the [Oct 28 call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/)",
+     "About $1B by end of 2026 reported on track; over half of the target banked with a year to go (pending)"
+    ],
+    [
+     "About $8B operating income, ~8% margin, ~$6B adjusted FCF in 2029",
+     "[Investor Day](https://newsroom.fedex.com/newsroom/global-english/fedex-corporation-hosts-2026-investor-day), Feb 12, 2026",
+     "Guide implies $5.9B adjusted operating income and about $4B adjusted FCF in 2026 (pending)"
+    ]
+   ],
+   "note": "Three to five years back is not available for the 2029 targets (set in February 2026); the first two rows are the multi-year record. The December 2024 announcement date is from the earlier FedEx page and was not re-read."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "CY2026E (cont. ops)"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "93.5",
+     "90.2",
+     "87.7",
+     "87.9",
+     "**94.7**",
+     "**≈91.5** `[Estimate]`"
+    ],
+    [
+     "Operating income (GAAP; CY2026E adjusted)",
+     "6.25",
+     "4.91",
+     "5.56",
+     "5.22",
+     "5.46",
+     "≈5.9 `[Management guidance]`"
+    ],
+    [
+     "Operating margin",
+     "6.7%",
+     "5.4%",
+     "6.3%",
+     "5.9%",
+     "5.8%",
+     "≈6.4%"
+    ],
+    [
+     "Diluted EPS (GAAP; CY2026E adjusted)",
+     "$14.33",
+     "$15.48",
+     "$17.21",
+     "$16.81",
+     "$18.55",
+     "**$18.30** `[Management guidance]`"
+    ],
+    [
+     "Operating cash flow",
+     "9.83",
+     "8.85",
+     "8.31",
+     "7.04",
+     "8.93",
+     "n/d (9M 7.45)"
+    ],
+    [
+     "Capex (% of revenue)",
+     "6.76 (7.2%)",
+     "6.17 (6.8%)",
+     "5.18 (5.9%)",
+     "4.06 (4.6%)",
+     "3.81 (4.0%)",
+     "3.9 (≈4.3%)"
+    ],
+    [
+     "Free cash flow",
+     "3.07",
+     "2.67",
+     "3.14",
+     "2.98",
+     "5.12",
+     "≈4.0 adjusted `[Management guidance]`"
+    ],
+    [
+     "**Owner earnings** (FCF − SBC) `[Derived]`",
+     "2.88",
+     "2.49",
+     "2.97",
+     "2.83",
+     "**4.94**",
+     "n/d"
+    ],
+    [
+     "Owner earnings per share `[Derived]`",
+     "$10.8",
+     "$9.7",
+     "$11.8",
+     "$11.6",
+     "$20.7",
+     "n/d"
+    ],
+    [
+     "Maintenance capex (= total capex; capex has been below D&A for two years) `[Derived]`",
+     "6.76",
+     "6.17",
+     "5.18",
+     "4.06",
+     "3.81",
+     "3.9"
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "80%",
+     "67%",
+     "72%",
+     "73%",
+     "115%",
+     "≈91%"
+    ],
+    [
+     "Diluted shares (M)",
+     "266",
+     "256",
+     "251",
+     "243",
+     "239",
+     "≈238 (Q4)"
+    ],
+    [
+     "Net share change",
+     "−0.7%",
+     "−3.8%",
+     "−2.0%",
+     "−3.2%",
+     "−1.6%",
+     "≈−2.5%"
+    ],
+    [
+     "SBC % of revenue",
+     "0.2%",
+     "0.2%",
+     "0.2%",
+     "0.2%",
+     "0.2%",
+     "≈0.2%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "6.6%",
+     "7.3%",
+     "5.5%",
+     "5.4%",
+     "3.6%",
+     "n/d"
+    ],
+    [
+     "Buybacks ÷ SBC",
+     "11.8×",
+     "8.2×",
+     "15.3×",
+     "19.6×",
+     "4.5×",
+     "n/d"
+    ],
+    [
+     "Invested capital `[Derived]`",
+     "54.8",
+     "56.8",
+     "58.4",
+     "59.3",
+     "59.0",
+     "≈55 (Sep 30)"
+    ],
+    [
+     "NOPAT (after reported tax rate) `[Derived]`",
+     "4.88",
+     "3.64",
+     "4.13",
+     "3.92",
+     "4.18",
+     "≈4.6"
+    ],
+    [
+     "**ROIC** (NOPAT ÷ average invested capital)",
+     "9.1%",
+     "6.5%",
+     "7.2%",
+     "6.7%",
+     "**7.1%**",
+     "≈8.3%"
+    ],
+    [
+     "3-yr incremental ROIC",
+     "—",
+     "—",
+     "—",
+     "−21%",
+     "**24%**",
+     "—"
+    ],
+    [
+     "Reinvestment rate ((capex − D&A) ÷ NOPAT)",
+     "57%",
+     "55%",
+     "22%",
+     "−5%",
+     "−13%",
+     "—"
+    ],
+    [
+     "Net debt (ex-leases) ÷ EBITDA",
+     "1.3×",
+     "1.4×",
+     "1.3×",
+     "1.5×",
+     "1.0×",
+     "≈1.2× (2.7× with leases)"
+    ],
+    [
+     "Interest coverage (EBIT ÷ interest expense)",
+     "9.1×",
+     "7.1×",
+     "7.5×",
+     "n/d",
+     "n/d",
+     "≈15× (adj. op. income ÷ net interest)"
+    ],
+    [
+     "Nearest maturity wall",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "$2.05B current portion at Sep 30, 2026; 2030, 2034 and 2036 notes issued Sept 2026"
+    ],
+    [
+     "Earnings quality: GAAP EPS vs adjusted",
+     "",
+     "",
+     "",
+     "",
+     "$18.55 GAAP",
+     "GAAP guide $35.30–35.90 vs adjusted $18.30: $17.30 of gains (FDXF stake, pension mark-to-market, debt retired) net of $579M restructuring"
+    ]
+   ],
+   "note": "Fiscal years end May 31 and include FedEx Freight; CY2026E is continuing operations without Freight, so the last column is not comparable with the first five. Series from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json) read by 10-K period end; CY2026E from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm) and [call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/) (adjusted free cash flow, restructuring and GAAP guide). Invested capital = equity + debt (incl. current) + operating-lease liabilities − cash `[Derived]`; for CY2026E I use Sept 30, 2026 balances, subtracting the $3.25B FDXF stake and the $2.5B InPost investment as non-operating. The Investor Day baseline for ROIC (about 9% including Freight) is the company's own and differs from mine. Owner earnings treat all capex as maintenance because capex has not exceeded depreciation since FY2024; five-year owner earnings of $16.1B compare with dividends plus buybacks of $16.0B, so returns were covered without borrowing, and net debt fell from $12.9B to $10.1B. Cycle position: a recovery from the FY2023 trough, in an early phase of the freight upcycle `[Estimate]`. 3-year ROIIC for FY2026 is flattered by the depressed FY2023 base (restructuring year)."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "≈2 pts of volume",
+     "Indefinite, low",
+     "U.S. parcel volume +3.3% in 2025 ([Pitney Bowes](https://www.investorrelations.pitneybowes.com/news-releases/news-release-details/pitney-bowes-parcel-shipping-index-us-carrier-disruption)); U.S. average daily packages +2% in Q3",
+     "Core growth about 4% a year ex-fuel after 2026: 2% volume, 2% yield",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "Mixed",
+     "3+ yrs",
+     "Amazon is the largest U.S. carrier by volume ([Supply Chain Dive](https://www.supplychaindive.com/news/amazon-postal-service-delivery-rankings-shipmatrix/814866/)); U.S. priority +4%, ground commercial +3%; ground economy −4% by design",
+     "At least 50% of revenue from B2B; healthcare and AI/data center fastest growing",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "**+7 pts of U.S. revenue** (yield)",
+     "1–2 yrs visible",
+     "U.S. composite yield +7% in Q3, +8% in nine months; 5.9% average rate increase from Jan 4, 2027",
+     "'Competitive but rational' pricing (Carere, Q3 call)",
+     "Proven, cyclical"
+    ],
+    [
+     "Attach and new products",
+     "Small",
+     "3+ yrs",
+     "FedEx Dataworks, Authenticated Delivery, Global Trade Navigator",
+     "Digital products to lift B2B revenue per customer",
+     "Option"
+    ],
+    [
+     "New geographies",
+     "International export packages +8%",
+     "3+ yrs",
+     "Latin America, Southeast Asia and India growing fastest ([Fortune](https://fortune.com/2026/08/27/fedex-ceo-raj-subramaniam-supply-chain-reglobalization-tariffs-iran/))",
+     "Reglobalization of supply chains",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "None yet",
+     "n/a",
+     "37% of InPost ($2.5B); Supply Chain sold ($1.4B)",
+     "InPost accretive within a year",
+     "Option"
+    ],
+    [
+     "Margin",
+     "**+$1B Network 2.0 savings by end-2026**",
+     "2 yrs",
+     "Stations closed >260; ~65% of eligible volume re-routed; Europe +$650M by 2029",
+     "$2B cumulative by 2027; 8% operating margin in 2029",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "−1.6% to −3.8% a year",
+     "$4.3B authorized",
+     "$2.0B repurchased June to September",
+     "'Conviction in achieving our 2029 financial targets' (Russ)",
+     "Proven"
+    ]
+   ],
+   "note": "Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/), [Investor Day](https://newsroom.fedex.com/newsroom/global-english/fedex-corporation-hosts-2026-investor-day). 'Carere' is the company's commercial executive in the call summary; wording is the summary's, not a verbatim quote."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Scale economies** (the largest air-cargo fleet and a hub-and-spoke network that is hard to replicate) and **switching costs** (customs, enterprise integration)",
+     "About 700 aircraft, 220+ countries and about 17M packages a day (FY2025 10-K, earlier ingest); Express International yield +17% with packages −4% shows pricing power on premium lanes ([Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm))"
+    ],
+    [
+     "Trend",
+     "**Stable** (was narrowing)",
+     "Pricing is holding (U.S. yield +7% with packages +2%) and management calls competition 'rational'; against that, consolidated ROIC has been 6.5% to 9.1% for five years, Amazon is the largest U.S. carrier and premium air volume shrank in FY2025"
+    ],
+    [
+     "Profit pool",
+     "Captured by FedEx in express and by shippers in deferred and residential",
+     "U.S. Domestic earns 8.0% for nine months, International 3.1%; the 2029 targets are 10% and 8%, so the value chain is still not paying for the network"
+    ],
+    [
+     "Customer",
+     "Enterprise B2B, healthcare, aerospace and, increasingly, data-center logistics; SMB growing faster than large customers",
+     "Top 30 customers are about 35% of U.S. peak volume ([call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/)); retention, CAC and LTV are n/d"
+    ]
+   ],
+   "note": "Sources as shown; the mechanism vocabulary is Helmer's 7 Powers. Scale economies are shared with customers through price, which is why the moat shows up in share and not in ROIC."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "Scale and position",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Amazon Logistics",
+     "Largest U.S. carrier by volume ([Supply Chain Dive](https://www.supplychaindive.com/news/amazon-postal-service-delivery-rankings-shipmatrix/814866/))",
+     "Removes the biggest structural volume pool; FedEx's defense is global time-definite express, which Amazon does not run"
+    ],
+    [
+     "UPS",
+     "The direct duopoly peer; total return −22% since May 2022 against FedEx +89% (prices.py)",
+     "Both run 'profit over volume'; Teamsters-unionized UPS carries a labor cost the mostly non-union FedEx does not"
+    ],
+    [
+     "DHL",
+     "Global express leader, strongest in Europe",
+     "The competitor FedEx must out-execute in International and in the European rebuild"
+    ],
+    [
+     "USPS and regional carriers",
+     "Subsidized lightweight residential; regional share doubled in the earlier ingest",
+     "Nibble at the low-yield edge FedEx is deliberately shedding (ground economy −4%)"
+    ]
+   ],
+   "note": "Market-share figures come from the earlier FedEx page ([Pitney Bowes index](https://www.investorrelations.pitneybowes.com/news-releases/news-release-details/pitney-bowes-parcel-shipping-index-us-carrier-disruption)) and were not refreshed in this window `[link pending]` for 2026 data."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Yield stops outrunning cost**: base expense grew about 4% against yield about 4.6%, and Q3 U.S. margin fell 20 bp",
+     "High",
+     "Med",
+     "Partly",
+     "Q4 adjusted EPS below $6.30 or the CY2027 guide implies growth under 8% (test 1)"
+    ],
+    [
+     "⚠️ **Network 2.0 savings are given back**: wages, a 5-year pilot contract ($200M in 2026) and $800M of variable pay already absorb gains",
+     "High",
+     "Med",
+     "**Not priced in**",
+     "U.S. Domestic CY2026 adjusted margin under 8.3% or the $2B target is pushed out (test 2)"
+    ],
+    [
+     "⚠️ **International stays near 3–4%**: Europe overcapacity, in-country packages −11%",
+     "High",
+     "Med",
+     "Partly",
+     "Q4 International adjusted margin under 5.0% (test 3)"
+    ],
+    [
+     "**Trade policy reverses again**: the Supreme Court struck down IEEPA duties and about $2.7B of refunds sit in cash for customers; China-U.S. lanes remain volatile",
+     "Med",
+     "Med",
+     "Mostly",
+     "Export packages turn negative; or the refund cash is needed elsewhere (it is not FedEx's)"
+    ],
+    [
+     "**Trucking and fuel**: purchased transportation +19% and fuel +64% in Q3; $130M of Q4 'transitory' trucking cost",
+     "Med",
+     "Med",
+     "Yes",
+     "Purchased transportation grows faster than revenue for two more quarters"
+    ],
+    [
+     "**Joint-employer and labor**: the pilots' contract is ratified; the contractor-reclassification tail remains and Network 2.0 raises exposure",
+     "Med-High",
+     "Low-Med",
+     "**Not priced in**",
+     "A ruling that reclassifies service providers network-wide"
+    ],
+    [
+     "**New CFO from retail, third finance chief in six months**: Jackson starts Nov 30 after an interim from June",
+     "Med",
+     "Low",
+     "No",
+     "A guide reset or a change to the 2029 targets in the first two prints"
+    ],
+    [
+     "**Capital allocation**: buybacks near highs, a forced sale of the 19.9% FDXF stake within 24 months, a new equity-method bet",
+     "Low-Med",
+     "Med",
+     "Partly",
+     "Repurchases accelerate above $330 while the Bear case is live"
+    ]
+   ],
+   "note": "Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm), [call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/), [annual meeting and CFO 8-Ks](https://www.sec.gov/Archives/edgar/data/1048911/000110465926111970/tm2626524d1_8k.htm). The Supreme Court ruling and refund pledge are from February 2026 coverage cited in the earlier ingest. Item 1A year-over-year diff was not run (the FY2026 10-K was not read in full, see raw/FDX/SOURCES.md). Reflexive loop: higher price pushes volume to Amazon and regionals, which leaves a fixed network under-used and lifts cost per package, which calls for more price. Ruin path: none; net debt is about 1.2× EBITDA ex-leases and about 2.7× with leases."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Nov 30, 2026",
+     "Jamere Jackson becomes CFO",
+     "First finance chief for the 2029 targets; watch the first guide"
+    ],
+    [
+     "📅 Peak season, Q4 CY2026",
+     "About 2% average daily volume growth forecast; 'transitory' trucking and pilot costs hit",
+     "Whether the $130M and $80M of Q4 headwinds are one-offs"
+    ],
+    [
+     "📅 Jan 4, 2027",
+     "5.9% average rate increase",
+     "The price half of the yield-versus-cost spread"
+    ],
+    [
+     "📅 **Late Jan to Feb 2027**",
+     "Q4 CY2026 results and CY2027 outlook (date not announced)",
+     "All three tests"
+    ],
+    [
+     "📅 Apr 26, 2027",
+     "Annual meeting",
+     "Board slate and say-on-pay after 90.6%"
+    ],
+    [
+     "📅 2027",
+     "Network 2.0 next metros after peak: Los Angeles, Charlotte, Oklahoma City",
+     "Savings pace toward the $2B"
+    ],
+    [
+     "📅 By Jun 1, 2028",
+     "Sale of the retained 19.9% FDXF stake",
+     "About $3.25B of cash for debt or buybacks"
+    ]
+   ],
+   "note": "Sources: [call](https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/), [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm), [annual meeting 8-K](https://www.sec.gov/Archives/edgar/data/1048911/000110465926111970/tm2626524d1_8k.htm)."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$311.60 on Nov 27 (1:00 PM ET close, half-day session); 52-week range $214.34 (Dec 2025) to $345.37 (June 2026); 9.8% below the high, 74th percentile of the range; market cap $73.0B; EV $102.4B ([Yahoo Finance](https://finance.yahoo.com/quote/FDX/), cross-checked on [StockAnalysis](https://stockanalysis.com/stocks/fdx/statistics/)). The stock closed $304.58 on Oct 28 and $307.82 the next day"
+    ],
+    [
+     "Analysts",
+     "29, consensus Buy, average target $354.38 (+13.7%) ([StockAnalysis](https://stockanalysis.com/stocks/fdx/statistics/)); MarketBeat average $359.16, range $162–$479 on Nov 4 ([MarketBeat](https://www.marketbeat.com/stocks/NYSE/FDX/price-target/)). No dated list of post-print rating changes was found"
+    ],
+    [
+     "Short interest",
+     "4.48M shares, **2.07% of float**, down 12% from 5.10M a month earlier (StockAnalysis). Benign"
+    ],
+    [
+     "Insiders",
+     "No October or November sale found (partial search). April 14–17 cluster: an EVP sold about $1.8M ([InsiderTrades](https://www.insidertrades.com/alerts/nyse-fdx-insider-buying-and-selling-2026-04-15/)) and a director $2.1M; director Paul Walsh sold 5,042 shares at $324.56 on June 30 ($1.64M) ([TradingView](https://my.tradingview.com/news/tradingview%3A6f6eed6b86c82%3A0-fedex-corp-director-sells-shares)). No open-market buy in anything read"
+    ],
+    [
+     "BAIT",
+     "**Analytical** (moderate): consensus capitalizes a 2026 gain I split into price, volume and cost; **Behavioral** (weak, no panic and no euphoria); **Informational** and **Technical** weak. Single, moderate"
+    ]
+   ],
+   "note": "Fintel and Form 4 XML were not read (blocked to scripts); see raw/FDX/SOURCES.md."
+  }
+ },
+ "charts": {
+  "tr_ceo": {
+   "type": "line",
+   "file": "series/tr_ceo.json",
+   "baseline": 100,
+   "yTicks": [
+    50,
+    100,
+    150,
+    200
+   ],
+   "tableEvery": 6,
+   "aria": "Total return of FedEx, UPS and the S&P 500 from May 31, 2022, the day before Raj Subramaniam became CEO, to November 27, 2026",
+   "note": "Month-end total return, dividends reinvested, May 31, 2022 (the day before Subramaniam became CEO) = 100; last point Nov 27, 2026. The FedEx line is as quoted and shows no step down on the June 1, 2026 FDXF distribution date, so it may understate what a holder who kept the FDXF shares earned. Source: [Yahoo Finance](https://finance.yahoo.com/quote/FDX/history/) via prices.py. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "Express U.S. Domestic",
+    "Express International"
+   ],
+   "unit": "$M",
+   "valueLabel": "Amount",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "Segment revenue, 9M CY2026",
+     "values": [
+      43190,
+      21371
+     ]
+    },
+    {
+     "label": "Segment adjusted operating income, 9M CY2026",
+     "values": [
+      3441,
+      672
+     ]
+    }
+   ],
+   "aria": "Share of nine-month segment revenue and segment adjusted operating income from U.S. Domestic and International, calendar 2026",
+   "note": "Nine months to Sept 30, 2026, before corporate costs (adjusted operating income $(293)M). U.S. Domestic is 67% of segment revenue and 84% of segment profit. Source: [Q3 release](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm) and [recast exhibit](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000126/fedexrecastexhibit991.htm). Built with Claude."
+  }
+ },
+ "sources": [
+  {
+   "label": "Q3 CY2026 results, 8-K Ex-99.1 (Oct 28, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm"
+  },
+  {
+   "label": "Recast Q1 and Q2 CY2026 continuing operations, 8-K Ex-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000126/fedexrecastexhibit991.htm"
+  },
+  {
+   "label": "Q3 CY2026 earnings call transcript (Motley Fool)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/fedex-fdx-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "FY2026 10-K (fiscal year ended May 31, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/fdx-20260531.htm"
+  },
+  {
+   "label": "2026 DEF 14A (Aug 17, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm"
+  },
+  {
+   "label": "Investor Day release and 2029 targets (Feb 12, 2026)",
+   "url": "https://newsroom.fedex.com/newsroom/global-english/fedex-corporation-hosts-2026-investor-day"
+  },
+  {
+   "label": "Annual meeting results, 8-K (Sept 29, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926111970/tm2626524d1_8k.htm"
+  },
+  {
+   "label": "CFO appointment, 8-K (Oct 26, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926118604/tm2628225d1_8k.htm"
+  },
+  {
+   "label": "Notes offering, 8-K (Sept 14, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926107511/tm2625313d1_8k.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, FedEx",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json"
+  },
+  {
+   "label": "Freight spin-off completion (FedEx newsroom)",
+   "url": "https://newsroom.fedex.com/newsroom/global-english/fedex-completes-spin-off-of-fedex-freight"
+  },
+  {
+   "label": "FY2025 10-K (IR-hosted)",
+   "url": "https://s21.q4cdn.com/665674268/files/doc_financials/2025/q4/FedEX-10K-Form.pdf"
+  },
+  {
+   "label": "InPost deal, FreightWaves",
+   "url": "https://www.freightwaves.com/news/fedex-execs-say-inpost-deal-will-boost-european-performance"
+  },
+  {
+   "label": "Fortune interview with Raj Subramaniam (Aug 27, 2026)",
+   "url": "https://fortune.com/2026/08/27/fedex-ceo-raj-subramaniam-supply-chain-reglobalization-tariffs-iran/"
+  },
+  {
+   "label": "Pilots' contract, Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/news/fedex-pilots-union-tentative-contract-pay-2026/817073/"
+  },
+  {
+   "label": "Pitney Bowes Parcel Shipping Index",
+   "url": "https://www.investorrelations.pitneybowes.com/news-releases/news-release-details/pitney-bowes-parcel-shipping-index-us-carrier-disruption"
+  },
+  {
+   "label": "Amazon as top U.S. carrier, Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/news/amazon-postal-service-delivery-rankings-shipmatrix/814866/"
+  },
+  {
+   "label": "FedEx on Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/FDX/"
+  },
+  {
+   "label": "FedEx statistics, StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/fdx/statistics/"
+  },
+  {
+   "label": "Analyst targets, MarketBeat",
+   "url": "https://www.marketbeat.com/stocks/NYSE/FDX/price-target/"
+  },
+  {
+   "label": "Insider sale, InsiderTrades (Apr 2026)",
+   "url": "https://www.insidertrades.com/alerts/nyse-fdx-insider-buying-and-selling-2026-04-15/"
+  },
+  {
+   "label": "Director sale, TradingView (Jun 30, 2026)",
+   "url": "https://my.tradingview.com/news/tradingview%3A6f6eed6b86c82%3A0-fedex-corp-director-sells-shares"
+  },
+  {
+   "label": "FDXF on Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/FDXF/"
+  }
+ ],
+ "vars": {},
+ "scenarios": {
+  "note": "Exit multiples apply to CY2031 adjusted EPS (SBC is expensed in it, so EPS is close to owner earnings; the owner-earnings column applies the five-year 78% conversion). Corporate costs are 0.4% of revenue. Net non-operating cost starts at $244M (net interest about $380M less pension income about $140M) and grows 3% a year as 2026–2027 refinancings reprice. The retained FDXF stake and the InPost stake are valued as separate lines and are not in adjusted EPS. Priced-in and Hurdle are solved along Base→Bull at 14×. Built with Claude."
+ },
+ "model_build": {
+  "note": "CY2026E is nine months reported plus a Q4 consistent with the guide (adjusted operating income about $5.9B, adjusted EPS $18.30, tax 22.5%, about 239.5M average diluted shares) `[Management guidance]`; the Q4 split across segments and later years are the author's Base `[Estimate]`."
+ },
+ "return_math": {
+  "price_implied": "At 10%, spot needs CY2031 EPS of [[Priced-in.eps]] at 14× ([[Priced-in.cagr]] a year), more than my Base and about halfway to my Bull; the perpetual cross-check is about $4.0B of adjusted free cash flow on a $102B EV, a 3.9% yield, which at 10% prices about 6% growth forever `[Derived]`.",
+  "epv": "$183 a share: CY2026E adjusted net income of ≈$4.4B capitalized at 10% with no growth on 239.5M shares. About 41% of the price pays for growth. The Bear ([[Bear.value]]) sits at the floor because it still earns about $16.6 a share.",
+  "base_rate": "The Bull needs about 4.5% nominal revenue growth for five years from $91B, roughly 2% real: in the over-$25B bucket of Mauboussin's reference class the median is 2.0%, so revenue is Probable. The Bull's difficulty is the margin, not the revenue: a 10.5% U.S. margin has not been earned by this network on a consolidated basis in the five years read ([compounding.md](../../../frameworks/compounding.md)). Base: Probable; Bull: Plausible.",
+  "terminal_growth": "Implied perpetual growth at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]. The Bull exceeds the 4.85% Treasury, a flagged risk, so I cap its multiple at 16×.",
+  "year_ten": "At year ten FedEx is a mature parcel network growing about 4% a year (2% volume, 2% yield) with a 7% to 8% margin. Growth does not carry the stock; shareholder yield (about 4% a year from dividends and buybacks at today's price) and margin repair do, and the 14× terminal multiple is a mature-carrier multiple.",
+  "rr_note": ". The Bear is a competed-away cost-out and a freight downturn, not a balance-sheet failure.",
+  "note": "Computed rows come from model.json."
+ }
+}

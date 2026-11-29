@@ -4,6 +4,32 @@ Append-only. Most recent entry first.
 
 ---
 
+## 2026-11-29 — Migration to v7 (Q3 calendar-2026 print, guide raise, buyback, InPost, CFO)
+
+**Trigger**: First print on the new December fiscal year ([Q3 CY2026 release, Oct 28](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-earningsreleasety2026q3.htm)), with a guide raise, a $2.0B buyback, a $1.4B Supply Chain sale, a $2.5B InPost stake and a new CFO. Material event on a pre-v7 page, so done as a v7 full deep dive (Workflow A) with the window as its first update note.
+**Sources**: raw/FDX/ (release, recast exhibit, call extract, Investor Day targets, 8-K extracts, XBRL); gaps in raw/FDX/SOURCES.md. Price [Yahoo Finance](https://finance.yahoo.com/quote/FDX/) $311.60, Nov 27, 2026 (cross-checked [StockAnalysis](https://stockanalysis.com/stocks/fdx/statistics/)).
+
+### Scorecard
+- Operating margin progress toward ~8% by FY2027–28 — 🟡 Pending — Q3 adjusted margin 5.2% vs 5.1%; U.S. margin slipped 20 bp
+- Network 2.0 pace and the $2B-by-2027 lever — ✅ Pass — ~$1B on track for end 2026; >260 stations closed
+- Permanent CFO and trade headwind anniversaried — ✅ Pass — Jackson named (starts Nov 30); International adjusted operating income +52%
+
+### Changed
+- Page migrated from v3 to v7; the earlier PW EV $372 (Bull $500 / Base $380 / Bear $230) is replaced by a segment model on continuing operations: Bull $620 (20%), Base $390 (50%), Bear $182 (30%), plus $20 of optionality (FDXF stake, InPost stake); PW EV $394
+- Entry moves from the 20%-margin-of-safety ≈$298 to the hurdle-derived $229; return at spot is 6.3% a year against the 13% hurdle, so the non-holder verb moves from Initiate to Watch while the business case improved (guide $16.90–$18.10 to $18.00–$18.60)
+- Stock $316.83 (Jun 24) to $311.60; 52-week range $214.34–$345.37, 9.8% below the high
+- BAIT Double (A-Mod, B-Mod) to Single (A, Moderate); moat Narrow, eroding to Narrow, stable; Outsider grade unchanged (Reinvestor): $2.0B bought near $317 within 8% of the high
+- Three new tests: Q4 EPS and 2027 guide; U.S. Domestic margin ≥8.3% and the $2B Network 2.0 target; Q4 International margin ≥5.0%
+
+### Status
+- **Thesis**: Unchanged (business better, price needs more than the Base)
+- **PW EV**: $372 → $394 · **PW return/yr**: n/a → 6.3% (hurdle 13%) · **R/R**: ~3:1 → 2.4:1 · **BAIT**: Double → Single
+- **Verbs**: non-holder Watch (entry ≤$229) · holder Hold
+
+**Next trigger**: Q4 CY2026 results and CY2027 outlook, late January to February 2027 (date not announced).
+
+---
+
 ## 2026-06-24 — v3 Initial Ingest
 
 **Trigger**: User requested first-run wiki ingest ("Add a new ticker FDX and run analysis"); no prior FDX page existed. Workflow A per CLAUDE.md. Timing is material — FedEx reported Q4/FY2026 on **June 23, 2026** and completed the **FedEx Freight spin-off (FDXF) on June 1, 2026**.

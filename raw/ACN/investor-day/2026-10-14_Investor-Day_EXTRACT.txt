@@ -1,0 +1,25 @@
+Accenture Investor Day, October 14, 2026 (8:30am ET). Labelled extract, NOT verbatim: www.sec.gov and IR pages 403 to scripts; read via WebFetch (summarizing). Extracted by the wiki agent 2026-11-29.
+Sources: 8-K Item 7.01 https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/acn-20261014.htm ; presentation (Ex. 99) https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/fy27-investorxday.htm ; transcript https://stockanalysis.com/stocks/acn/transcripts/698761-investor-day-2026/ (first ~200K of 216K chars read).
+
+FRAMEWORK (presentation, slide 4/5; slide 4 wording used where slides conflict)
+- Revenue growth, local currency: at least mid-single digit in FY27 and FY28; mid-to-high single digit in FY29. Share gains throughout.
+- Operating margin: +10-30 bps in each of FY27, FY28, FY29.
+- FCF / net income: at least 1.1x through FY29 (FY27 1.2-1.3x).
+- Dividend: +5% per share; payout mid-to-high 40s % of prior-year net income. Repurchases greater than issuance.
+- FY27 capital return $9.5B (75% of operating cash flow) incl. $5.5B buybacks (~3% weighted share count reduction).
+- Acquisitions: ~$3B Cyber OT (closed Sep) plus ~$5B further in FY27; gross leverage to about one turn, below 2x ceiling. FY27 inorganic contribution ~2-2.5%. Acquisitions of last 3 years "returning more than 2x cost of capital" (Park, unaudited claim); capital committee reviews each deal semi-annually for 3 years.
+- Prior four years: +$12.6B revenue, +60 bps margin, 7% adjusted EPS CAGR, $13B operating investments, ~$19B acquisitions, $35B returned. Addressable market restated $1.5T -> $3T.
+- Core = 94% of FY26 revenue, "approximately mid-single digits"; network of businesses = 6%, double-digit growth, could reach 12% by FY29 (nine businesses, tenth planned). Mid-market: $240B market, ACN ~8%.
+- KPIs: $100M+ client quarters (141 in Q4 FY26; 501 over four years), Diamond clients (317), 18 key ecosystem partners (~65% of revenue), market share, revenue per person (disclosed annually; "on track to double over three years" - Park), Great Place to Work #4.
+- People: 814,391 at 8/31/26; utilization 93% (low 90s for 23 quarters); headcount keeps growing but slower; ~110,000 AI and data professionals; >18,000 advanced AI projects since Nov 2022.
+- Implied FY27 organic growth (Park): ~2-2.5% at the midpoint of 3-6%, 3.5-4% at the top.
+- Margin levers (Park): pricing/contract profitability, delivery productivity, running ACN's own functions (cost cut >200 bps of revenue over four years), supply-demand management.
+
+QUOTES (as rendered by the summarizer; verify against transcript before reuse)
+- Sweet: "absorbing AI efficiencies in our business"; "the new demand that will be created will far exceed the demand that is being replaced."
+- Sweet to JPMorgan (Huang): "We wouldn't have given this guidance probably a year ago."
+- Sharma to Citi (Keane) on AI deflation: Jevons paradox; clients gave ACN 5 of every 100 units of work in 2001, 20 in 2010, 25 in 2021.
+- Sweet to Wells Fargo (Kupferberg): M&A has contributed about 2% inorganically historically; a good model going forward.
+- Sweet to UBS (McVeigh): consulting/managed-services mix about 50/50, FY27 guide has both growing at about the same rate.
+
+NOT FOUND: any explicit EPS target; any quantified pricing target; AI revenue or bookings figure; final 16K chars of transcript. Slide year labels for $9.5B/$5.5B/"~$5B acquisitions" are ambiguous; Park's spoken version above is used.

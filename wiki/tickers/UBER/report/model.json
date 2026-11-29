@@ -1,0 +1,154 @@
+{
+ "spot": 66.63,
+ "dps": 0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Non-GAAP EPS",
+ "segment_names": {
+  "MOB": "Mobility (gross bookings)",
+  "DEL": "Delivery (gross bookings)",
+  "FRT": "Freight (gross bookings)",
+  "DH": "Delivery Hero, pro forma (gross bookings)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 2.05,
+  "corp_pct": 0.0152,
+  "other": -0.6,
+  "tax": 0.23,
+  "segments": {
+   "MOB": {
+    "rev": 117.3,
+    "margin": 0.0775
+   },
+   "DEL": {
+    "rev": 111.8,
+    "margin": 0.038
+   },
+   "FRT": {
+    "rev": 6.7,
+    "margin": -0.012
+   },
+   "DH": {
+    "rev": 40.0,
+    "margin": 0.01
+   }
+  },
+  "sbc_pct": 0.036,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": -0.08,
+ "risk_free": 0.0485,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 20,
+   "corp_pct": 0.011,
+   "tax": 0.24,
+   "dilution": 0.005,
+   "buyback": 0.025,
+   "segments": {
+    "MOB": {
+     "g": 0.13,
+     "m": 0.095
+    },
+    "DEL": {
+     "g": 0.14,
+     "m": 0.058
+    },
+    "FRT": {
+     "g": 0.15,
+     "m": 0.03
+    },
+    "DH": {
+     "g": 0.09,
+     "m": 0.035
+    }
+   },
+   "tier": "Plausible",
+   "story": "Mobility and Delivery bookings compound 13-14% to ~$520B with DH; autonomy is commercialized through Uber at 2,000+ vehicles in 2027 and a much larger ramp from 2028; operating leverage takes corporate cost to 1.25% of bookings; $2.5B-plus a year of buybacks at 20x."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 17,
+   "corp_pct": 0.0125,
+   "tax": 0.24,
+   "dilution": 0.005,
+   "buyback": 0.02,
+   "segments": {
+    "MOB": {
+     "g": 0.1,
+     "m": 0.086
+    },
+    "DEL": {
+     "g": 0.11,
+     "m": 0.05
+    },
+    "FRT": {
+     "g": 0.12,
+     "m": 0.01
+    },
+    "DH": {
+     "g": 0.07,
+     "m": 0.025
+    }
+   },
+   "tier": "Probable",
+   "story": "Bookings grow ~10-11% a year (from 20% today) to ~$445B with DH; Mobility margin +90 bps, Delivery +120 bps, DH to 2.5% of bookings on synergies; AV shared between Uber and owned-fleet apps; 17x, below today's ~20x."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 12,
+   "corp_pct": 0.015,
+   "tax": 0.25,
+   "dilution": 0.005,
+   "buyback": 0.01,
+   "segments": {
+    "MOB": {
+     "g": 0.06,
+     "m": 0.06
+    },
+    "DEL": {
+     "g": 0.08,
+     "m": 0.035
+    },
+    "FRT": {
+     "g": 0.06,
+     "m": -0.005
+    },
+    "DH": {
+     "g": 0.03,
+     "m": 0.005
+    }
+   },
+   "tier": "Probable",
+   "story": "Waymo and Tesla take the premium urban pool direct and driver-supply and reclassification costs hold Mobility margin near 6%; DH never earns its cost of capital; buybacks stay small; 12x."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 17,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 17,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  }
+ }
+}

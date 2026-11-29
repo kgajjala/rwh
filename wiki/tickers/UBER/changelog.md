@@ -1,5 +1,31 @@
 # UBER Changelog
 
+## [2026-11-29] — Q3 2026 print · Delivery Hero at 87% · migrated v5.0 → v7.0
+
+**Trigger**: [Q3 2026 results](https://seekingalpha.com/pr/20712391) and [10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm) (Nov 4); Delivery Hero additional acceptance period closed Nov 24 at ~87.13% ([Yahoo](https://finance.yahoo.com/markets/stocks/articles/uber-secures-approximately-87-delivery-084500592.html)); ezCater agreement (Oct 5); September open-market insider purchases. Window Sep 7 → Nov 29. Material event on a v5 page, so done as a v7 full deep dive.
+**Sources**: [Q3 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt) · [Q3 call transcript](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt) · [results extract](../../../raw/UBER/press-releases/2026-11-04_Q3-2026-results_EXTRACT.txt) · [XBRL](../../../raw/UBER/xbrl/UBER_annual.json) · [SecForm4](https://www.secform4.com/insider-trading/1543151.htm) · [StockAnalysis](https://stockanalysis.com/stocks/uber/statistics/) · gaps in [SOURCES.md](../../../raw/UBER/SOURCES.md)
+
+### Scorecard
+- Buyback pause is temporary — 🟡 Pending — Q3 repurchases $754M (<$1B line) vs $3.0B in Q1; Q4 print decides
+- Autonomy accrues to the marketplace (15 AV cities by Dec 31) — 🟡 Pending — ~700 driverless vehicles on track; share up in mature AV markets; city count not repeated
+- Trips engine intact (trips ≥17%, Mobility ≥18% cc) — 🔴 Fail — trips +16%, Mobility +17% cc; supply-driven, October improved, 15% floor held
+
+### Changed
+- **Format**: v5.0 page → v7.0 deep dive (report/ folder, charts, three new tests). Legacy sections replaced; no legacy files to delete.
+- **Business**: Q3 bookings $59.8B (+20%), non-GAAP EPS $0.88 (+35%, now after SBC), TTM FCF $10.4B; Mobility segment margin record 8.0%; Mobility supply shortfall cost 1–2 pts; Q4 guide bookings $63.25–65.25B, EPS $0.95–0.99.
+- **Capital**: Delivery Hero ~87.13% (close H2 2027); ezCater $2.3B; €4.5B notes, €4B term loan; LT debt $10.5B → $15.7B; ~$1.5B UK VAT payment in Q4; repurchases $3.0B → $0.51B → $0.75B; CEO ($10.0M) and President/COO ($5.3M) open-market buys in September.
+- **Model rebuilt** on non-GAAP EPS after SBC, FY2026 pro forma for DH: Bull $243 (20%) · Base $144 (50%) · Bear $42 (30%); Base bookings growth ~10% (was 13%), exit 17× (was EBITDA 15×).
+- **Spot** $75.76 → $66.63 (−12%); 52-wk low $63.29 (Nov 20); −28% from high.
+
+### Status
+- **Thesis**: Unchanged (business strengthened on profit, weakened on Mobility supply and capital allocation; probability-fragile)
+- **PW EV**: $178 → $133 · **PW return/yr**: 18.6% → 14.9% (hurdle 13%) · **R/R**: 12.2 → 7.1 · **BAIT**: Triple (B+A+I) held, T Weak · **Outsider**: Outsider-leaning, on probation (held)
+- **Verbs**: non-holder Initiate (≤$72, fragile) · holder Add
+
+**Next trigger**: 📅 Feb 2027 Q4 print (repurchases ≥$1.0B, Mobility ≥17% cc, ~700 AV vehicles); 📅 H2 2027 Delivery Hero close.
+
+---
+
 ## [2026-09-07] — Q2 2026 catch-up · Delivery Hero offer · migrated v3.0 → v5.0
 
 **Trigger**: [Q2 2026 results](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000027/uberq226earningspressrelea.htm) (Aug 5); [Delivery Hero business combination agreement](https://www.sec.gov/Archives/edgar/data/0001543151/000155278126000382/e26302_ex99-1.htm) (Jul 16); [financing 8-K](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000414/e26328_uber-8k.htm) (Aug 6); Delivery Hero boards' recommendation (Sep 2). Window May 22 → Sep 7.

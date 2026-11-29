@@ -1,0 +1,131 @@
+{
+ "spot": 241.84,
+ "dps": 6.84,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "risk_free": 0.0485,
+ "segment_names": {
+  "AM": "Americas",
+  "EM": "EMEA",
+  "AP": "Asia Pacific"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.617,
+  "corp_pct": 0.0,
+  "other": -0.227,
+  "tax": 0.249,
+  "segments": {
+   "AM": {
+    "rev": 36.55,
+    "margin": 0.1756
+   },
+   "EM": {
+    "rev": 26.96,
+    "margin": 0.1303
+   },
+   "AP": {
+    "rev": 10.68,
+    "margin": 0.1663
+   }
+  },
+  "sbc_pct": 0.0283,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.08,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 18,
+   "tax": 0.25,
+   "share_change": -0.027,
+   "segments": {
+    "AM": {
+     "g": 0.056,
+     "m": 0.192
+    },
+    "EM": {
+     "g": 0.058,
+     "m": 0.146
+    },
+    "AP": {
+     "g": 0.064,
+     "m": 0.178
+    }
+   },
+   "tier": "Plausible",
+   "story": "The October 14 framework lands: at least mid-single-digit growth in FY2027-28 and mid-to-high single digits after, about 2 points of it acquired, margin +30 bps a year and a 2.7% annual share reduction; 18\u00d7 on FY2031 EPS."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 15,
+   "tax": 0.255,
+   "share_change": -0.023,
+   "segments": {
+    "AM": {
+     "g": 0.038,
+     "m": 0.184
+    },
+    "EM": {
+     "g": 0.04,
+     "m": 0.138
+    },
+    "AP": {
+     "g": 0.045,
+     "m": 0.168
+    }
+   },
+   "tier": "Probable",
+   "story": "Organic growth of 3-4% plus about 1.5 points of acquisitions, margin +15 bps a year (the middle of the framework's 10-30), a 2.3% annual share reduction and a higher interest bill after the notes; 15\u00d7 on FY2031 EPS, below the 17\u00d7 the stock trades at today."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 9,
+   "tax": 0.26,
+   "share_change": -0.025,
+   "segments": {
+    "AM": {
+     "g": 0.01,
+     "m": 0.162
+    },
+    "EM": {
+     "g": 0.01,
+     "m": 0.122
+    },
+    "AP": {
+     "g": 0.015,
+     "m": 0.15
+    }
+   },
+   "tier": "Probable",
+   "story": "AI deflation takes organic growth to zero or below, acquisitions only prop up reported growth, pricing caps margin near 14.6%, and the stock returns to the 9\u00d7 it paid in June."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 15,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 15,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ }
+}

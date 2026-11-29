@@ -4,6 +4,33 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-29] — Investor Day · FY26 10-K · CEO purchase · migrated v5.0 → v7.0
+
+**Trigger**: [Investor Day, Oct 14](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/acn-20261014.htm) (three-year framework), [FY26 10-K](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm) (Oct 16), CEO open-market purchase (Oct 26), and a price move from $195.05 to $241.84.
+**Sources**: [Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt) · [10-K extract](../../../raw/ACN/filings/2026-10-16_10-K-FY26_EXTRACT.txt) · [insider and market sweep](../../../raw/ACN/filings/2026-11-29_insider-and-market-sweep_EXTRACT.txt) · [XBRL](../../../raw/ACN/xbrl/annual.json) · [gap log](../../../raw/ACN/SOURCES.md) · [update note](report/updates/2026-11-29.md)
+
+### Scorecard
+- AI is net-expansionary (organic growth ≥1% in Q1 and Q2 FY27) — 🟡 Pending — Q1 FY27 reports Dec 17; Park's FY27 organic is ~2–2.5% at the midpoint
+- Q4 pricing pressure is cyclical (FY27 margin guide, revenue per head) — 🟡 Pending — framework reaffirms +10–30 bps a year; March print decides
+- ~$8B of FY27 M&A earns its cost of capital (3-yr ROIC ≥10%) — 🟡 Pending — FY26 13.6% GAAP; October 2027 10-K decides
+
+### Changed
+- **Price $195.05 → $241.84** (Nov 27 close; peak close $265.16 on Nov 5; 52-wk $118.15–$291.09, −16.9% from high).
+- **Investor Day framework**: at least mid-single-digit LC growth FY27–28, mid-to-high single digit FY29, margin +10–30 bps a year, FCF ≥1.1× net income, ~3% share reduction FY27. No EPS or pricing target.
+- 💰 **Insiders**: CEO Sweet bought $3.0M at $245.99 (Oct 26); Asia Pacific Co-CEOs sold $4.1M.
+- **Segments (10-K)**: Americas margin 17.1%, EMEA 12.7%, Asia Pacific 16.2% (−1.9 pts).
+- **Valuation**: Base exit 14× → 15×, margin path to +15 bps a year; Bear $148 → $136, Base $263 → $296, Bull $392 → $419; probabilities unchanged at 30/50/20; PW EV $254 → $272.
+- **Outsider grade** held at Outsider-leaning; page migrated v5.0 → v7.0 (full deep dive).
+
+### Status
+- **Thesis**: Unchanged on the business; price now pays for the framework (price-implied Bear odds ~2%).
+- **PW EV**: $254 → $272 · **PW return/yr**: 8.9% → **5.2%** (hurdle 13%) · **R/R**: 4.2 → 1.7 · **BAIT**: Double (B, A), moderate, unchanged
+- **Verbs**: non-holder Watch (entry ≤$161 → **≤$168**) · holder Hold
+
+**Next trigger**: 📅 Dec 17 Q1 FY27 (first organic read); 📅 December DEF 14A.
+
+---
+
 ## [2026-10-06] — Q3 + Q4 FY2026 · buyback acceleration · $5B notes · migrated v3.0 → v5.0
 
 **Trigger**: [Q4 FY26 release](../../../raw/ACN/press-releases/2026-10-01-Q4-FY2026-results.txt) (Oct 1), and everything since the May 31 baseline, including [Q3 FY26](../../../raw/ACN/press-releases/2026-06-18-Q3-FY2026-results.txt) (Jun 18).

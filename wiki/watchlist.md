@@ -56,7 +56,7 @@
 |------|--------|-----------|--------------|-----------------------------|--------------------------------------|---------------|
 | 4 | MSFT | Moderate | **Quadruple (B+A+T-Strong, I-Mod)** | PW EV $664 vs. $492.85 = **+35%**; **6.9%/yr vs the 13% hurdle**; R/R 2.4:1. Capex 35% of revenue, $329B leases not started | 🟡 **Watch (entry ≤$373) / Hold** | Q2 FY2027 — late Jan 2027 |
 | 4b | NVDA | Moderate (probability-fragile) | Double (B+A) | PW EV **$300** (5-yr) vs. $162.98 = **+84%** + 0.6% div = **13.6%/yr**, just over the 13% hurdle; R/R **6.4:1**; break-even Bear 26% vs 25% assigned | 🟢 **Initiate (≤$167) / Add** | Q4 FY2027 **~late Feb 2027**: FY2028 outlook ≥70% and DSO ≤70 (test 1); hyperscale growth; GM ≥71% |
-| 4b | UBER | **High** (capital-allocation pivot is the open test) | Triple (B+A+I; T Weak) | PW EV $178 vs. $75.76 = **+134% (5yr / 18.6%/yr)**; R/R **12.2:1** (Bull $330 / Bear $55); Q2 bookings +22%, Delivery Hero offer €41.50 all cash, Q2 buyback cut to $510M | 🟢 **Initiate** / 🟢 **Add**; entry ≤$96 | 📅 Q3 — Nov 3, 2026; DH acceptance ends Nov 5 |
+| 4b | UBER | **High** (capital-allocation pivot is the open test) | Triple (B+A+I; T Weak) | PW EV $133 vs. $66.63 = **+100%**; **14.9%/yr vs the 13% hurdle** (fragile); R/R 7.1:1 | 🟢 **Initiate (entry ≤$72) / Add** | Q4 — Feb 2027; Delivery Hero close H2 2027 |
 | 5 | AMZN | Moderate (operating case strong, earnings quality and FCF now the constraint) | Single (I), Moderate | PW EV $389 vs. $254.12 = **+53%**; **8.9%/yr vs the 13% hurdle**; R/R 2.9:1. Trailing FCF −$42B, debt-funded capex | 🟡 **Watch (entry ≤$211) / Hold** | Q4 FY2026 — early Feb 2027; FTC trial Feb 9 |
 | 6 | LLY | Moderate | Single (A) | PW EV $1,445 vs. $1,392.38 = **+4%**; **1.2%/yr vs the 13% hurdle**; R/R 1.0:1. Multiple must fall 37×→22× | 🟡 **Watch (entry ≤$802) / Hold** | Q4 + FY2027 guide — early Feb 2027 |
 | 8c | EBAY | Moderate-High | Single (A, Moderate) | PW EV $136 vs. $113.33 = **+20%**; **4.8%/yr vs the 13% hurdle**; R/R 1.3:1. Take rate falling | 🟡 **Watch (entry ≤$78) / Hold** | GameStop 13D/A by Dec 31; Q4 ~Feb 2027 |
@@ -70,7 +70,7 @@
 | 10c | DKS | **Moderate** | **Double** (A+T) | PW EV $228 vs. $164.41 = **+39%** + 3.04% yield; **9.8%/yr vs the 13% hurdle**. Q3 raised the DICK'S guide and spent $903M of the new notes on stock at $134; the stock rose 23% to about my Base | 🟡 **Watch (entry ≤$142) / Hold** | 📅 Q4 + FY2027 outlook, Mar 9, 2027 |
 | 10f | SHOP | **Moderate** | **Single** (A) | PW EV $208 vs. $153.03 = **+36%**; **6.4%/yr vs the 13% hurdle**. Owner earnings/share compound ~29%/yr, but ≈80× halves on the way; agents use Shop Pay, fee terms undisclosed | 🟡 **Watch (entry ≤$113) / Hold** | 📅 Q4 ~mid-Feb 2027 |
 | 10g | ADBE | **Moderate** | **Double** (B+A) | PW EV $398 vs. $255.69 = **+56%**, no dividend; **9.2%/yr vs the 13% hurdle**. Free funnel and paused pricing defend the creative seat; organic ARR slowing toward 8%; CEO from the smaller business | 🟡 **Watch (entry ≤$216) / Hold** | 📅 MAX Nov 10–12; Q4 + FY27 guide Dec 9 |
-| 10h | ACN | **Moderate** | **Double** (B+A) | PW EV $254 vs. $195.05 = **+30%** + 3.51% yield; **8.9%/yr vs the 13% hurdle**. Bought 3% of itself at ~$131 in the trough; now ~3% organic growth, falling price, $8B of M&A | 🟡 **Watch (entry ≤$161) / Hold** | 📅 FY26 10-K mid-Oct; Q1 FY27 ~Dec 17 |
+| 10h | ACN | **Moderate** | **Double** (B+A) | PW EV $272 vs. $241.84 = **+13%**; **5.2%/yr vs the 13% hurdle**; R/R 1.7:1. Investor Day framework priced | 🟡 **Watch (entry ≤$168) / Hold** | Q1 FY27 — Dec 17, 2026 |
 | 10i | UNH | **Moderate** | **Double** (B+A) | PW EV $471 vs. $349.91 = **+35%** + 2.65% yield; **8.8%/yr vs the 13% hurdle**. CRUSH took $62 for a ≈$7 risk-weighted bill; spot now prices ≈32% Bear odds against my 30% | 🟡 **Watch (entry ≤$288) / Hold** | 📅 2027 outlook — by Dec 31; Fifth Circuit RADV ruling |
 | 10j | SPCX | **Low-Moderate** | **Single** (I) | PW EV $220 vs. $133.59 = **+65%**; **10.5%/yr vs the 13% hurdle**; R/R 3.6:1. Flight 15 ship catch; Apollo $40B lease | 🟡 **Watch (entry ≤$120) / Hold** | Tesla meeting Dec 3; Q4 late Jan 2027 |
 | 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $119 vs. $84.00 = **+41%**, no dividend; **7.2%/yr vs the 13% hurdle**. $14B of AI-cloud contracts at a ~13% IRR, $3.5B of 2026 capex, owner earnings at a five-year low | 🟡 **Watch (entry ≤$64) / Hold** | 📅 Q4 ~Feb 2027 |
@@ -248,7 +248,7 @@
 | AMZN | **$254.12** (11/27/26) | $141 (25%) | $387 (50%) | $587 (25%) | **~$389** | **+53% (5yr); 8.9%/yr vs 13% hurdle; R/R 2.9:1** |
 | ADBE | **$255.69** (10/21/26) | $179 (35%) | $459 (50%) | $704 (15%) | **~$398** | **+56% (5yr); 9.2%/yr vs 13% hurdle; R/R 5.9:1** |
 | AKAM | **$84.00** (11/6/26) | $42 (30%) | $124 (50%) | $219 (20%) | **~$119** | **+41% (5yr); 7.2%/yr vs 13% hurdle; R/R 3.2:1** |
-| ACN | **$195.05** (10/5/26) | $148 (30%) | $263 (50%) | $392 (20%) | **~$254** | **+30% (5yr); 8.9%/yr vs 13% hurdle; R/R 4.2:1** |
+| ACN | **$241.84** (11/27/26) | $136 (30%) | $296 (50%) | $419 (20%) | **~$272** | **+13% (5yr); 5.2%/yr vs 13% hurdle; R/R 1.7:1** |
 | HD | **$362.15** (11/27/26) | $290 (25%) | $448 (55%) | $609 (20%) | **~$441** | **+22% (5yr); 6.6%/yr vs 13% hurdle; R/R 3.4:1** |
 | INTU | **$271.94** (11/27/26) | $218 (30%) | $535 (45%) | $835 (25%) | **~$515** | **+89% (5yr); 19.3%/yr vs 13% hurdle; R/R 10.4:1** |
 | NFLX | **$60.93** (11/27/26) | $51 (25%) | $120 (50%) | $163 (25%) | **~$113** | **+86% (5yr); 13.2%/yr vs 13% hurdle; R/R 10.2:1** |
@@ -262,7 +262,7 @@
 | CPNG | **$16.33** (11/27/26) | $7.50 (35%) | $19.27 (45%) | $34.50 (20%) | **~$19.20** | **+18% (5yr); 3.3%/yr vs 13% hurdle; R/R 2.1:1** |
 | TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |
 | DELL | **$316.96** (11/27/26) | $130 (30%) | $479 (45%) | $717 (25%) | **~$433** | **+37% (5yr); 7.3%/yr vs 13% hurdle; R/R 2.1:1** |
-| UBER | **$75.76** (9/4/26) | $55 (30%) | $190 (50%) | $330 (20%) | **~$178** | **+134% (5yr / 18.6%/yr); R/R 12.2:1** |
+| UBER | **$66.63** (11/27/26) | $42 (30%) | $144 (50%) | $243 (20%) | **~$133** | **+100% (5yr); 14.9%/yr vs 13% hurdle; R/R 7.1:1** |
 | RH | **$111.10** (11/27/26) | $18 (30%) | $207 (50%) | $433 (20%) | **~$196** | **+76% (5yr); 12.0%/yr vs 13% hurdle; R/R 3.5:1** |
 | LULU | **$108.01** (11/27/26) | $59 (35%) | $132 (45%) | $242 (20%) | **~$128** | **+19% (5yr); 3.5%/yr vs 13% hurdle; R/R 2.7:1** |
 | KGS | **$44.69** (11/13/26) | $25 (30%) | $67 (55%) | $131 (15%) | **~$64** | **+43% + 4.6% div (5yr) = 11.9%/yr vs 13% hurdle; R/R 4.4:1** |

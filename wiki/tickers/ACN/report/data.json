@@ -1,0 +1,1258 @@
+{
+ "meta": {
+  "ticker": "ACN",
+  "company": "Accenture plc",
+  "title": "Accenture: Paying for the Framework",
+  "dek": "The stock has doubled from its June low while organic growth is about 3%. On October 14 management promised mid-single-digit growth and rising margins for three years. At $242, how much of that promise is already in the price?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 241.84,
+  "price_note": "Nov 27, 2026 close",
+  "price_url": "https://finance.yahoo.com/quote/ACN/",
+  "range52": [
+   118.15,
+   291.09
+  ],
+  "type": "People-based services: global IT services and consulting (billable professionals)",
+  "stage": "mature compounder",
+  "cyclical": "No",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#6b2fa0",
+   "dark": "#c6a0ee"
+  },
+  "html_name": "ACN-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../ACN.md"
+ },
+ "verdict": {
+  "sentence": "Accenture has told us what the next three years should look like, and at $242 the price already pays for most of it: my probability-weighted case returns [[pw_return]] a year against the 13% hurdle, because about 3% organic growth has to become the framework's 5% plus.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "organic growth (local-currency growth minus the disclosed inorganic contribution) turns negative, or the FY27 operating-margin guide of 15.9–16.1% is cut at the March print.",
+  "multiple_label": "FY27E P/E",
+  "multiple": "≈16.6×",
+  "bait": "Double (B, A), moderate",
+  "moat": "Wide, narrowing on price",
+  "next": "Q1 FY27, Dec 17",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth for five years at a 15× exit"
+ },
+ "call": "In June the market priced Accenture as a business AI would hollow out: the stock hit $118.15, about 8.5 times earnings. Management bought 17.6 million shares at an average of $131.89 in Q4, the Q4 print beat, and on October 14 the Investor Day set a three-year framework of at least mid-single-digit growth, 10–30 basis points of margin a year and about a 3% annual share reduction. The CEO then bought $3.0 million of stock at $245.99 on October 26. The price is now $241.84, 105% above the low and 17× adjusted earnings. Organic growth was about 3% in FY26, and Park put the FY27 organic figure at roughly 2–2.5% at the midpoint, so a large part of the framework's growth is acquired at returns below the core's. My Base case compounds at [[compounding]] at a flat multiple and returns [[pw_return]] a year including the dividend, because I let the multiple fall from 17× to 15×. Spot sits between Entry and PW EV. To earn 9% a year at a 15× exit the price needs FY2031 EPS of [[Priced-in.eps]], close to my Bull of [[Bull.eps]]; the price earns an ordinary 9% a year only if the Bear odds are about [[implied_bear]], against the 30% I assign, and even with no Bear the Base and Bull mix is worth about $331, below the roughly $392 that 13% needs. The business is better than the stock chart of the last year suggested, and the price is no longer cheap for it. The PW case clears 13% at [[entry]].",
+ "tests": [
+  {
+   "claim": "That AI is net-expansionary for Accenture.",
+   "test": "organic growth (local-currency growth minus the inorganic contribution Park discloses) at the Q1 FY27 print (Dec 17, 2026) and the Q2 FY27 print (March 2027). Below 1% in both means AI productivity is outrunning new scope.",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry [[test1.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That Q4's pricing pressure is cyclical, not structural.",
+   "test": "the FY27 operating-margin guide of 15.9–16.1% held or raised at the March print, and revenue per person, which management will now disclose annually, up at FY27 year-end. A cut guide or a decline means pricing has reached the P&L.",
+   "if_fail": "Base FY2031 EPS cut to $17.50, margin stalls near 15.8% (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]].",
+   "shift": {
+    "case": "Base",
+    "eps": 17.5
+   }
+  },
+  {
+   "claim": "That about $8B of FY27 acquisitions earns its cost of capital.",
+   "test": "GAAP three-year incremental ROIC at the FY27 10-K (October 2027) at or above 10%, from 13.6% at FY26, with no impairment on the Cyber OT deals (Dragos, runZero, NetRise). Below 8% makes the acquisition engine value-destructive at the margin.",
+   "if_fail": "move 10 points from Bull to Base and mark the Outsider grade down to Steward (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, entry [[test3.entry]].",
+   "shift": {
+    "from": "Bull",
+    "to": "Base",
+    "points": 0.1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Investor Day, the FY26 10-K and the CEO's $3 million purchase: the price now pays for the framework",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "AI is net-expansionary: organic growth at or above 1% in Q1 and Q2 FY27",
+     "result": "pending",
+     "evidence": "Q1 FY27 reports Dec 17; Park's FY27 organic is ~2–2.5% at the guide midpoint"
+    },
+    {
+     "test": "Q4 pricing pressure is cyclical: FY27 margin guide and revenue per head",
+     "result": "pending",
+     "evidence": "Investor Day reaffirmed +10–30 bps a year; revenue per person to be disclosed annually; March print decides"
+    },
+    {
+     "test": "~$8B of FY27 M&A earns its cost of capital: 3-yr ROIC ≥10%",
+     "result": "pending",
+     "evidence": "FY26 13.6% GAAP; Park claims >2× cost of capital on deals of the last three years; FY27 is $3B Cyber OT plus ~$5B"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million, fiscal years end Aug 31",
+    "FY2025",
+    "FY2026",
+    "Change"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Americas**",
+      "35,100",
+      "36,550",
+      "+4% LC"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "5,324",
+      "6,244",
+      "+17.3%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "15.2%",
+      "17.1%",
+      "+1.9 pts"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**EMEA**",
+      "24,600",
+      "26,960",
+      "+4% LC"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "3,091",
+      "3,436",
+      "+11.2%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "12.6%",
+      "12.7%",
+      "+0.1 pt"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Asia Pacific**",
+      "10,000",
+      "10,680",
+      {
+       "v": "+8% LC",
+       "cls": "pos"
+      }
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "1,810",
+      "1,725",
+      {
+       "v": "−4.7%",
+       "cls": "neg"
+      }
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "18.1%",
+      "16.2%",
+      {
+       "v": "−1.9 pts",
+       "cls": "neg"
+      }
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Total**",
+      "69,673",
+      "74,183",
+      "+5% LC"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "GAAP operating income",
+      "10,226",
+      "11,406",
+      "+11.5%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted operating margin",
+      "15.6%",
+      "15.8%",
+      "+0.2 pt"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Segment operating income is GAAP and includes business-optimization costs ($0.3B in FY26, about $0.6B in FY25, not allocated here), so the Americas gain partly reflects lapping them. FY25 revenue is rounded to $0.1B from the FY26 10-K; margins are `[Derived]`. Source: [FY26 10-K](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm), [Q4 FY26 release](../../../raw/ACN/press-releases/2026-10-01-Q4-FY2026-results.txt), [extract](../../../raw/ACN/filings/2026-10-16_10-K-FY26_EXTRACT.txt). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "",
+    "FY2025",
+    "FY2026",
+    "FY2027 guide and framework"
+   ],
+   "rows": [
+    [
+     "Revenue growth, local currency",
+     "+7%",
+     "+5% (~3% organic)",
+     "3–6% guide; framework: at least mid-single digit in FY27–28, mid-to-high single digit in FY29"
+    ],
+    [
+     "Inorganic contribution",
+     "~1–1.5 pts",
+     "~2 pts",
+     "2–2.5 pts (Park); organic ~2–2.5% at the midpoint, 3.5–4% at the top"
+    ],
+    [
+     "Consulting / Managed Services, LC growth",
+     "n/d",
+     "+3% / +6%",
+     "Both about the same pace; mix ~50/50"
+    ],
+    [
+     "New bookings (book-to-bill)",
+     "$80.6B (1.2)",
+     "$84.5B (1.1)",
+     "Q4: $22.2B, 1.2; Managed Services 1.4, Consulting 1.0"
+    ],
+    [
+     "People, year-end",
+     "~779,000",
+     "~814,000",
+     "Hiring in FY27 \"below what we've been hiring this year\" (Sweet)"
+    ],
+    [
+     "Revenue per person",
+     "$89.4K",
+     "$91.1K (+1.9%)",
+     "Grow revenue faster than headcount; disclosed annually from now"
+    ],
+    [
+     "Utilization",
+     "92%",
+     "93%",
+     "Low 90s for 23 quarters"
+    ],
+    [
+     "Pricing",
+     "n/d",
+     {
+      "v": "\"Lower pricing in many areas\" in Q4",
+      "cls": "neg"
+     },
+     "No pricing target given at the Investor Day"
+    ],
+    [
+     "Margin (adjusted, FY27 on GAAP guide)",
+     "15.6%",
+     "15.8%",
+     "15.9–16.1% GAAP; +10–30 bps a year to FY29"
+    ]
+   ],
+   "note": "Unit is the billable professional. Revenue per person is revenue ÷ year-end headcount `[Derived]`; FY26 company-reported rolling revenue per person rose 5% on average headcount. Inorganic share FY25 is the author's estimate `[Estimate]`. Source: [Q4 FY26 release](../../../raw/ACN/press-releases/2026-10-01-Q4-FY2026-results.txt), [Q4 call](../../../raw/ACN/appearances/2026-10-01_Q4-FY26-earnings-call_sweet-park.txt), [Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt). Built with Claude."
+  },
+  "bridge": {
+   "columns": [
+    "Per professional, FY2026 base",
+    "Revenue",
+    "All-in cost",
+    "Operating income",
+    "Margin"
+   ],
+   "rows": [
+    [
+     "Reported FY2026 (revenue ÷ 814K people)",
+     "$91.1K",
+     "$77.1K",
+     "$14.0K",
+     "15.4%"
+    ],
+    [
+     "A. 10% productivity, fully priced away, no new work",
+     {
+      "v": "$82.0K",
+      "cls": "neg"
+     },
+     "$77.1K",
+     {
+      "v": "$4.9K",
+      "cls": "neg"
+     },
+     {
+      "v": "6.0%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "B. 10% productivity, half priced away, no new work",
+     "$86.5K",
+     "$77.1K",
+     "$9.5K",
+     "10.9%"
+    ],
+    [
+     "C. 10% productivity, fully priced away, redeployed into new scope worth 10%",
+     "$91.1K",
+     "$77.1K",
+     "$14.0K",
+     "15.4%"
+    ],
+    [
+     "D. As C, but the new scope earns 5% below the old work's margin",
+     "$91.1K",
+     "$77.7K",
+     "$13.4K",
+     "14.7%"
+    ]
+   ],
+   "note": "Illustration `[Estimate]`: cost per head is held fixed at revenue minus GAAP operating income, ÷ 814,000 year-end people. In A to C the same people deliver 10% more output; price falls by the share passed to clients, and in C and D the freed hours are sold again. D adds 0.6K of cost per head for lower-margin new work. Reported inputs: [Q4 FY26 release](../../../raw/ACN/press-releases/2026-10-01-Q4-FY2026-results.txt). Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of FY26 revenue",
+    "Growth (LC), FY26 / Q4",
+    "~Exposure to the debate",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "**1 · Managed Services**",
+     "50.3% ($37.3B)",
+     "+6% / +7%",
+     "Multi-year run work that AI automates first; renewals reprice (Park: terms \"remain steady\")",
+     "Book-to-bill 1.2 in FY26, 1.4 in Q4: the best evidence of lock-in, and the layer to watch for price"
+    ],
+    [
+     "**2 · Consulting**",
+     "49.7% ($36.9B)",
+     "+3% / +7%",
+     "Project scope and price; most exposed to client budgets moving to AI (new in the 10-K)",
+     "Q4 +7% LC was the first strong quarter in a year; book-to-bill 1.0"
+    ],
+    [
+     "**Inside both: federal**",
+     "~7%",
+     "Absorbed ~1 pt of drag in FY26",
+     "Budget freeze",
+     "Sweet calls it \"a significant contributor\" in FY27"
+    ],
+    [
+     "**Inside both: network of businesses**",
+     "6% (target ~12% by FY29)",
+     "Double digit",
+     "Platform-led, includes Cyber OT",
+     "New to Accenture; sells software-like product"
+    ]
+   ],
+   "note": "Profit is not disclosed by type of work, so the rings run by revenue; geography is the only profit split (segments table). Federal and network overlap rings 1 and 2. Source: [Q4 FY26 release](../../../raw/ACN/press-releases/2026-10-01-Q4-FY2026-results.txt), [10-K extract](../../../raw/ACN/filings/2026-10-16_10-K-FY26_EXTRACT.txt), [Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt). Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "YoY",
+    "GAAP EPS",
+    "OCF",
+    "SBC",
+    "Capex",
+    "FCF",
+    "FCF margin",
+    "Dividends",
+    "% FCF",
+    "Buybacks",
+    "% FCF",
+    "Acquisitions",
+    "Debt",
+    "Dil. shares (M)"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "50.5",
+     "+14.8%",
+     "$9.16",
+     "8.98",
+     "1.34",
+     "0.58",
+     "8.40",
+     "16.6%",
+     "2.24",
+     "27%",
+     "3.70",
+     "44%",
+     "4.17",
+     "0.07",
+     "646"
+    ],
+    [
+     "FY2022",
+     "61.6",
+     "+21.9%",
+     "$10.71",
+     "9.54",
+     "1.68",
+     "0.72",
+     "8.82",
+     "14.3%",
+     "2.46",
+     "28%",
+     "4.12",
+     "47%",
+     "3.45",
+     "0.06",
+     "643"
+    ],
+    [
+     "FY2023",
+     "64.1",
+     "+4.1%",
+     "$10.77",
+     "9.52",
+     "1.91",
+     "0.53",
+     "9.00",
+     "14.0%",
+     "2.83",
+     "31%",
+     "4.33",
+     "48%",
+     "2.53",
+     "0.15",
+     "639"
+    ],
+    [
+     "FY2024",
+     "64.9",
+     "+1.2%",
+     "$11.44",
+     "9.13",
+     "1.94",
+     "0.52",
+     "8.61",
+     "13.3%",
+     "3.24",
+     "38%",
+     "4.53",
+     "53%",
+     "6.58",
+     "1.03",
+     "636"
+    ],
+    [
+     "FY2025",
+     "69.7",
+     "+7.4%",
+     "$12.15",
+     "11.47",
+     "2.09",
+     "0.60",
+     "10.87",
+     "15.6%",
+     "3.70",
+     "34%",
+     "4.62",
+     "42%",
+     "1.47",
+     "5.15",
+     "632"
+    ],
+    [
+     "FY2026",
+     "74.2",
+     "+6.5%",
+     "$13.56",
+     "12.36",
+     "2.10",
+     "0.74",
+     "11.62",
+     "15.7%",
+     "3.99",
+     "34%",
+     "7.52",
+     "65%",
+     "4.94",
+     "10.11",
+     "617.5"
+    ],
+    [
+     "**Cumulative FY21–26**",
+     "**+47% vs FY21**",
+     "",
+     "**+48%**",
+     "**61.0**",
+     "**11.1**",
+     "**3.69**",
+     "**57.3**",
+     "",
+     "**18.4**",
+     "**32%**",
+     "**28.8**",
+     "**50%**",
+     "**23.1**",
+     "**+10.0**",
+     "**−4.4%**"
+    ]
+   ],
+   "note": "FCF = operating cash flow − property and equipment additions. Debt is long-term notes plus current debt. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json), stored at [xbrl/annual.json](../../../raw/ACN/xbrl/annual.json); FY26 [Q4 release](../../../raw/ACN/press-releases/2026-10-01-Q4-FY2026-results.txt). Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Weight",
+    "What it pays for",
+    "Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Annual bonus**",
+     "Funded against the year's earnings target; scored 60% financial / 40% strategic, no formula",
+     "Earnings and strategic goals set by the committee",
+     "Discretionary; no disclosed formula outcome"
+    ],
+    [
+     "**Key Executive Performance Shares**",
+     "Largest element",
+     "Three-year operating income and relative TSR",
+     "TSR legs of the 2022 and 2023 grants paid **0%**"
+    ],
+    [
+     "**Time-based awards**",
+     "Balance",
+     "Retention",
+     "Vesting"
+    ],
+    [
+     "**Return on invested capital**",
+     "**0%**",
+     "Not a metric",
+     "ROIC fell from 39% to 25% as ~$23B went into acquisitions"
+    ]
+   ],
+   "note": "From the 2025 proxy; the FY26 proxy is due in December and has not been read. Source: [2025 DEF 14A](../../../raw/ACN/filings/ACN-DEF14A-2025.htm). Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "$3B AI investment; double AI and data talent to 80,000 by FY26",
+     "[Newsroom](https://newsroom.accenture.com/news/2023/accenture-to-invest-3-billion-in-ai-to-accelerate-clients-reinvention), Jun 2023",
+     "✅ ~110,000 AI and data professionals"
+    ],
+    [
+     "Adjusted margin expansion every year",
+     "Annual guides, FY22–FY26",
+     "✅ 15.2% → 15.8%, five straight years"
+    ],
+    [
+     "FY23 revenue +8–11% LC",
+     "Q4 FY22 guide, Sep 2022",
+     "🟡 Delivered 8%, the floor; FY24 also landed at its floor"
+    ],
+    [
+     "Mid-single-digit growth, +10–30 bps margin a year, FCF ≥1.1× net income through FY29",
+     "[Investor Day](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt), Oct 14, 2026",
+     "⏳ Pending; first read is Q1 FY27 on Dec 17"
+    ]
+   ],
+   "note": "Source: as linked; the Sep 2022 FY23 guide is from the Q4 FY22 release `[link pending]`, not stored in raw/. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "FY2027E"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "61.6",
+     "64.1",
+     "64.9",
+     "69.7",
+     "**74.2**",
+     "+3–6% LC `[Mgmt guidance]`"
+    ],
+    [
+     "LC growth",
+     "+26%",
+     "+8%",
+     "+2%",
+     "+7%",
+     "**+5%** (~3% organic)",
+     "~0.5–4% organic"
+    ],
+    [
+     "Operating margin (GAAP / adjusted)",
+     "15.2% / 15.2%",
+     "13.7% / 15.4%",
+     "14.8% / 15.5%",
+     "14.7% / 15.6%",
+     "15.4% / **15.8%**",
+     "15.9–16.1% GAAP"
+    ],
+    [
+     "Diluted EPS (GAAP / adjusted)",
+     "$10.71",
+     "$10.77 / $11.67",
+     "$11.44 / $11.95",
+     "$12.15 / $12.93",
+     "$13.56 / **$13.97**",
+     "$14.39–14.81 GAAP"
+    ],
+    [
+     "Diluted shares (M)",
+     "642.8",
+     "638.6",
+     "635.9",
+     "632.4",
+     "**617.5**",
+     "~−3%"
+    ],
+    [
+     "Net share change",
+     "−0.5%",
+     "−0.7%",
+     "−0.4%",
+     "−0.6%",
+     "**−2.4%**",
+     "~−3%"
+    ],
+    [
+     "Free cash flow",
+     "8.8",
+     "9.0",
+     "8.6",
+     "10.9",
+     "**11.6**",
+     "11.0–11.8"
+    ],
+    [
+     "FCF ÷ net income",
+     "128%",
+     "131%",
+     "119%",
+     "142%",
+     "139%",
+     "120–130%; ≥110% to FY29"
+    ],
+    [
+     "SBC",
+     "1.68",
+     "1.91",
+     "1.94",
+     "2.09",
+     "2.10",
+     "—"
+    ],
+    [
+     "SBC % of revenue",
+     "2.7%",
+     "3.0%",
+     "3.0%",
+     "3.0%",
+     "2.8%",
+     "—"
+    ],
+    [
+     "**Owner earnings** (FCF − SBC) `[Derived]`",
+     "7.1",
+     "7.1",
+     "6.7",
+     "8.8",
+     "**9.5**",
+     "—"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "24%",
+     "27%",
+     "29%",
+     "24%",
+     "22%",
+     "—"
+    ],
+    [
+     "Buybacks",
+     "4.1",
+     "4.3",
+     "4.5",
+     "4.6",
+     "**7.5**",
+     "~5.5"
+    ],
+    [
+     "Buybacks ÷ SBC",
+     "2.5×",
+     "2.3×",
+     "2.3×",
+     "2.2×",
+     "3.6×",
+     "—"
+    ],
+    [
+     "Acquisitions",
+     "3.4",
+     "2.5",
+     "6.6",
+     "1.5",
+     "**4.9**",
+     "~8 (incl. ~3 Cyber OT)"
+    ],
+    [
+     "Invested capital `[Derived]`",
+     "18.2",
+     "20.6",
+     "28.3",
+     "28.9",
+     "**33.8**",
+     "—"
+    ],
+    [
+     "**ROIC**",
+     "39.2%",
+     "32.8%",
+     "26.0%",
+     "26.9%",
+     "**25.3%**",
+     "—"
+    ],
+    [
+     "3-yr incremental ROIC",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**13.6%** GAAP (9.3% adj.)",
+     "—"
+    ],
+    [
+     "Reinvestment rate (3-yr ΔIC ÷ NOPAT)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "~56%",
+     "—"
+    ],
+    [
+     "Net debt ÷ EBITDA",
+     "net cash",
+     "net cash",
+     "net cash",
+     "net cash",
+     "net cash ($2.7B); ≈0 after Cyber OT",
+     "≤1× gross"
+    ],
+    [
+     "Interest coverage",
+     "198×",
+     "185×",
+     "163×",
+     "45×",
+     "38×",
+     "—"
+    ]
+   ],
+   "note": "Fiscal years end Aug 31. Invested capital `[Derived]` = equity incl. NCI + debt + operating leases − cash; ROIC = GAAP operating income × (1 − effective tax rate) ÷ year-end invested capital; owner earnings = FCF − SBC. Cycle position: not cyclical in the commodity sense, but FY27 client budgets are the first full year of AI-versus-labor tension. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json) ([stored](../../../raw/ACN/xbrl/annual.json)), [Q4 FY26 release](../../../raw/ACN/press-releases/2026-10-01-Q4-FY2026-results.txt), [FY26 10-K](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm). Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Contribution now",
+    "Runway",
+    "~Evidence",
+    "Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "~+2 pts",
+     "Indefinite",
+     "Addressable market restated to $3T from $1.5T over four years",
+     "Ride it",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "~+1 pt",
+     "3–5 yrs",
+     "Revenue +$12.6B in four years, more than 2× its investable basket; 141 $100M+ bookings quarters in Q4",
+     "\"Share gains throughout\" FY27–29",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "**Negative**",
+     "—",
+     "\"Lower pricing in many areas\" (Sweet, Oct 1); contract profitability named as a margin lever",
+     "Offset with scope",
+     "⚠️ Eroding"
+    ],
+    [
+     "Attach / new work (advanced AI, AI-run managed services)",
+     "Embedded, n/d",
+     "5+ yrs",
+     "~110,000 AI and data professionals; >18,000 advanced-AI projects since Nov 2022; >400 clients started in FY26",
+     "Primary vector",
+     "Scaling"
+    ],
+    [
+     "New geographies / mid-market",
+     "~+0.5 pt",
+     "Long",
+     "Asia Pacific +8% LC; mid-market $240B market, Accenture ~8%, share push \"starting in FY27\"",
+     "Organic",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "**+2–2.5 pts FY27**",
+     "Repeatable",
+     "$19B in four years incl. Cyber OT; 3-yr ROIC 9–14%; FY27 ~$3B Cyber OT + ~$5B",
+     "Programmatic; ~2% a year is \"a good model\" (Sweet)",
+     "Scaling, sub-core returns"
+    ],
+    [
+     "Margin",
+     "+10–30 bps/yr",
+     "3 yrs guided",
+     "Adjusted margin up every year FY22–FY26; four named levers",
+     "Framework to FY29",
+     "Proven"
+    ],
+    [
+     "Share count",
+     "~−2.5–3%/yr",
+     "Funded",
+     "39.9M retired FY26; $6.9B authorized; $5.5B planned FY27",
+     "Repurchases greater than issuance",
+     "Proven"
+    ]
+   ],
+   "note": "Base rests on ~3.5–4% organic plus about 1.5 points of M&A; Bull needs the framework. Cyber OT passes the Zook adjacency test (same industrial clients, an existing security capability) but sells software-like product, new to Accenture. Source: [Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt), [Q4 call](../../../raw/ACN/appearances/2026-10-01_Q4-FY26-earnings-call_sweet-park.txt). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Switching costs** + **scale economies** + process power",
+     "Managed Services book-to-bill 1.4 in Q4 locks in multi-year run work; 317 Diamond clients; 141 $100M+ client quarters across 50+ countries; 18 key ecosystem partners are ~65% of revenue"
+    ],
+    [
+     "Trend",
+     "**Narrowing on price, stable on volume**",
+     "Bookings +3% LC and share gains held; Q4 pricing fell; the 10-K now warns clients \"may not accept\" pricing reflecting AI-enabled work"
+    ],
+    [
+     "Profit pool",
+     "**Shifting toward the model layer**",
+     "AI labs and hyperscalers capture the platform margin; Accenture is a nonexclusive implementer (Anthropic, OpenAI, NVIDIA). Revenue per head rose ~2% in FY26 so the integrator's share is holding"
+    ],
+    [
+     "Customer",
+     "Global 2000 CEOs and CIOs and governments, ~9,000 clients",
+     "Job: deliver a transformation the client cannot staff. Retention: 195 of the top 200 clients retained 10+ years (FY25 10-K). Last price move: lower in Q4 with volume up. CAC and LTV n/d"
+    ]
+   ],
+   "note": "**Wide, narrowing on price.** The moat protects volume more than price. Source: [10-K extract](../../../raw/ACN/filings/2026-10-16_10-K-FY26_EXTRACT.txt), [Q4 call](../../../raw/ACN/appearances/2026-10-01_Q4-FY26-earnings-call_sweet-park.txt). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**TCS, Infosys, Cognizant, Wipro**",
+     "Offshore-led application and managed services; Cognizant total return +16% since Aug 2019",
+     "Win on price in commoditized run work, the layer AI deflates first; weaker in C-suite strategy and large multi-tower programs"
+    ],
+    [
+     "**Deloitte, PwC, EY, KPMG**",
+     "Advisory-anchored",
+     "Closest rival for large transformation mandates; weaker at scaled delivery"
+    ],
+    [
+     "**IBM Consulting, Capgemini**",
+     "Technology- or Europe-anchored",
+     "Direct AI-transformation rivals at smaller scale"
+    ],
+    [
+     "**AI labs' deployment teams, Palantir**",
+     "Forward-deployed engineering",
+     "The new threat: the platform owner selling implementation directly. Accenture partners with all of them"
+    ]
+   ],
+   "note": "Industry: a services pool Accenture puts at $3T, in which it holds low-single-digit share; the question is value capture per transformation dollar, not runway. Source: [Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt); the since-2019 chart. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **AI deflates the labor-hour model faster than it adds scope** (10-K: \"limited client technology budgets may be increasingly allocated to AI investments\")",
+     "High",
+     "Med",
+     "🟡 No: spot pays for the framework (price-implied Bear odds ~2% against 30% assigned)",
+     "Organic growth below zero for two quarters (test 1)"
+    ],
+    [
+     "⚠️ **Pricing pressure**: \"lower pricing in many areas\" in Q4; 10-K says clients may not accept new AI-enabled pricing and that many contracts are outcome-based",
+     "Med",
+     "High (occurring)",
+     "🟡 Partly",
+     "FY27 margin guide cut or revenue per person falls (test 2)"
+    ],
+    [
+     "⚠️ **Growth increasingly bought**: ~$8B of FY27 M&A at a 9–14% incremental ROIC; 10-K says Accenture \"may pay higher valuations\"",
+     "Med",
+     "Med",
+     "**No**",
+     "3-yr incremental ROIC below 8% or a Cyber OT impairment (test 3)"
+    ],
+    [
+     "**Capital return plus M&A exceed FCF**: $9.5B returned and ~$8B M&A against $11.0–11.8B FCF, after $10B of notes",
+     "Med",
+     "Med",
+     "**No**",
+     "Gross leverage above 2× or dividend growth slows again"
+    ],
+    [
+     "**AI labs selling implementation direct**",
+     "Med",
+     "Low-Med",
+     "No",
+     "A lab-led deployment arm wins a top-20 Accenture client"
+    ],
+    [
+     "**Cyber OT product liability** (new line of business: safety and product-liability language in the 10-K)",
+     "Low",
+     "Low",
+     "No",
+     "A material incident or a Dragos platform loss of clients"
+    ],
+    [
+     "~~US federal freeze~~",
+     "Low",
+     "—",
+     "Yes",
+     "*~7% of revenue; absorbed ~1 pt in FY26; Sweet now calls federal \"a significant contributor\" in FY27*"
+    ]
+   ],
+   "note": "Reflexive loop: a fall in the share price makes buybacks cheaper but also makes stock-funded retention more costly; no ruin path at 38× interest coverage and $10B of notes ladder-maturing 2027–2036 with only $0.1B current (nothing within twelve months). New-versus-FY25 tags are not asserted: the year-over-year Item 1A diff could not be run from summaries (see [SOURCES](../../../raw/ACN/SOURCES.md)). Source: [10-K extract](../../../raw/ACN/filings/2026-10-16_10-K-FY26_EXTRACT.txt). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Oct 1",
+     "Q4 FY26: +7% LC, FY27 guide 3–6%, dividend +5% to $1.71",
+     "Stock +15.8% to $212.30"
+    ],
+    [
+     "✅ Oct 14",
+     "Investor Day: framework to FY29 ([8-K](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/acn-20261014.htm))",
+     "Stock +0.7% that day, +4.6% the next to $224.92"
+    ],
+    [
+     "✅ Oct 16",
+     "FY26 10-K filed",
+     "Segment margins, Item 1A language on AI pricing"
+    ],
+    [
+     "✅ Oct 26",
+     "💰 Sweet buys $3.0M at $245.99",
+     "First open-market CEO purchase in the 90-day record"
+    ],
+    [
+     "✅ Nov 13",
+     "Dividend $1.71 paid",
+     ""
+    ],
+    [
+     "📅 Dec 17",
+     "Q1 FY27: revenue $18.95–19.60B guided (2–6% LC, FX −1%)",
+     "First organic read (test 1)"
+    ],
+    [
+     "📅 December",
+     "FY26 DEF 14A",
+     "Incentive metrics, ROIC or not"
+    ],
+    [
+     "📅 March 2027",
+     "Q2 FY27",
+     "Margin-guide check (test 2)"
+    ],
+    [
+     "📅 Oct 2027",
+     "FY27 10-K",
+     "3-yr ROIC and Cyber OT impairment test (test 3)"
+    ]
+   ],
+   "note": "Source: [Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt); [sweep](../../../raw/ACN/filings/2026-11-29_insider-and-market-sweep_EXTRACT.txt); dates for Dec 17 from Benzinga's calendar `[link pending]` (IR page 403). Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "Consensus **Buy**: 10 Strong Buy / 2 Buy / 17 Hold / 0 Sell (29); average target $237, median $237.50, range $163–300 `[Analyst consensus]`. Spot is above the average target. Recent: Wedbush initiated Buy $266 (Nov 24), BofA Buy $288 (Nov 23), Morgan Stanley Hold $195 (Nov 20), UBS Buy $278→$300 and Wells Fargo Hold $210→$252 (Oct 26). Consensus FY27 EPS $14.68"
+    ],
+    [
+     "Short interest",
+     "20.25M shares, 3.4% of shares, flat month over month, 3.4 days to cover"
+    ],
+    [
+     "Insiders (90 days, Form 4)",
+     "**Purchases**: Sweet 12,200 shares at $245.99 ($3.0M, +33% of her holding, Oct 26) and director Price $0.2M. **Sales**: Co-CEO Asia Pacific Egawa 10,000 at $270 ($2.7M, 63% of holdings, Nov 5) and Co-CEO Sekido 5,844 at $244.84 ($1.4M, 83% of holdings, Oct 22), the COO and the chief accounting officer in small amounts. A Schedule 13G was filed Nov 10 (State Street, not read). Form 4 XML was not read directly"
+    ],
+    [
+     "Technicals",
+     "Closed at $241.84, 72nd percentile of the 52-week range and 17% below the Jan 14 high; peak close since Oct 1 was $265.16 on Nov 5, then −18% to $218.58 on Nov 19. I found no company disclosure behind the drop"
+    ],
+    [
+     "BAIT",
+     "**Double (B, A), moderate.** Behavioral: the June fear was extreme and has largely reversed, so the edge there is spent. Analytical: the long-run economics (ROIC, FCF) are well understood. No informational or technical edge"
+    ]
+   ],
+   "note": "Source: [StockAnalysis forecast](https://stockanalysis.com/stocks/acn/forecast/), [statistics](https://stockanalysis.com/stocks/acn/statistics/), [OpenInsider](http://openinsider.com/screener?s=ACN&fd=90&cnt=100&xp=1&xs=1), [sweep](../../../raw/ACN/filings/2026-11-29_insider-and-market-sweep_EXTRACT.txt). Built with Claude."
+  }
+ },
+ "charts": {
+  "since_sweet": {
+   "type": "line",
+   "file": "series/since_sweet.json",
+   "baseline": 100,
+   "yTicks": [
+    100,
+    150,
+    200,
+    250,
+    300
+   ],
+   "tableEvery": 12,
+   "aria": "Total return index from August 30, 2019 = 100 for Accenture, Cognizant and the S&P 500",
+   "note": "Total return including dividends, monthly, August 30, 2019 (the day before Julie Sweet became CEO on September 1) = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "profit_mix": {
+   "type": "bar100",
+   "keys": [
+    "Americas",
+    "EMEA",
+    "Asia Pacific"
+   ],
+   "unit": "$M",
+   "valueLabel": "Segment operating income",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2024",
+     "values": [
+      5080,
+      2804,
+      1713
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      5324,
+      3091,
+      1810
+     ]
+    },
+    {
+     "label": "FY2026",
+     "values": [
+      6244,
+      3436,
+      1725
+     ]
+    }
+   ],
+   "aria": "Share of GAAP segment operating income by geography, FY2024 to FY2026",
+   "note": "GAAP operating income by reportable segment, with no corporate line reported. FY24 and FY25 from the FY25 10-K, FY26 from the FY26 10-K. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; growth is constant from FY2026 and margins move linearly to the FY2031 input, so FY2027 is a straight-line point and sits above the midpoint of management's guide ($14.39–14.81 GAAP). Segment margins are adjusted so FY2026 reproduces adjusted EPS of $13.97. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value plus today's [[yield]] dividend yield. Probabilities apply to Bull, Base and Bear; Priced-in is solved along the Bear→Base path and Hurdle along Base→Bull, both at a 15× exit. FY2031 ends August 2031, five years from the FY2026 base. Source: author's model. Built with Claude."
+ },
+ "vars": {},
+ "return_math": {
+  "epv": "$147 per share (five-year average owner earnings of $7.8B ÷ 9% ÷ 0.59B shares). About 61% of the price pays for earnings power already in hand and 39% for growth. The Bear ($136) sits below EPV because it names damaged earnings power: pricing deflates margin to ~14.6% and organic growth stalls.",
+  "base_rate": "The Bull's revenue growth is about 5.8% a year nominal, about 3.5% real, from $74B of sales. Among companies above $25B of sales, 31.8% did at least 5% real over five years and the median was 2.0% ([`compounding.md`](../../frameworks/compounding.md)), so the Bull's sales leg is plausible and below the 5% column. About a third of that growth is acquired.",
+  "year_ten": "Still growing if AI expands the work: a $3T addressable market and a services model that kept growing through three technology cycles. If AI shrinks the billable base, the growth is purely bought, and the 15× exit (below the 22–28× Accenture earned before FY25) is what stands between a holder and the Bear.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q4 FY26 earnings release (Oct 1, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm"
+  },
+  {
+   "label": "Investor Day 8-K (Oct 14, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/acn-20261014.htm"
+  },
+  {
+   "label": "Investor Day presentation (Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/fy27-investorxday.htm"
+  },
+  {
+   "label": "Investor Day 2026 transcript (StockAnalysis)",
+   "url": "https://stockanalysis.com/stocks/acn/transcripts/698761-investor-day-2026/"
+  },
+  {
+   "label": "FY26 10-K (filed Oct 16, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm"
+  },
+  {
+   "label": "FY2025 10-K (segment operating income)",
+   "url": "../../../raw/ACN/filings/ACN-10K-FY2025.htm"
+  },
+  {
+   "label": "FY2021 10-K (FY2019 base year)",
+   "url": "../../../raw/ACN/filings/ACN-10K-FY2021.htm"
+  },
+  {
+   "label": "Q4 call synthesis (Oct 1, 2026)",
+   "url": "../../../raw/ACN/appearances/2026-10-01_Q4-FY26-earnings-call_sweet-park.txt"
+  },
+  {
+   "label": "Investor Day and 10-K extracts",
+   "url": "../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt"
+  },
+  {
+   "label": "Insider and market sweep, Nov 29, 2026",
+   "url": "../../../raw/ACN/filings/2026-11-29_insider-and-market-sweep_EXTRACT.txt"
+  },
+  {
+   "label": "Gap log",
+   "url": "../../../raw/ACN/SOURCES.md"
+  },
+  {
+   "label": "2025 proxy (DEF 14A)",
+   "url": "../../../raw/ACN/filings/ACN-DEF14A-2025.htm"
+  },
+  {
+   "label": "FY21–FY25 shareholder letters",
+   "url": "../../../raw/ACN/shareholder-letters/2025_letter.pdf"
+  },
+  {
+   "label": "SEC XBRL company facts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json"
+  },
+  {
+   "label": "Q3 FY26 release",
+   "url": "../../../raw/ACN/press-releases/2026-06-18-Q3-FY2026-results.txt"
+  },
+  {
+   "label": "FY26 buyback increase (Jun 23)",
+   "url": "../../../raw/ACN/press-releases/2026-06-23-FY26-buyback-increase.txt"
+  },
+  {
+   "label": "StockAnalysis: forecast",
+   "url": "https://stockanalysis.com/stocks/acn/forecast/"
+  },
+  {
+   "label": "StockAnalysis: statistics",
+   "url": "https://stockanalysis.com/stocks/acn/statistics/"
+  },
+  {
+   "label": "OpenInsider: ACN",
+   "url": "http://openinsider.com/screener?s=ACN&fd=90&cnt=100&xp=1&xs=1"
+  },
+  {
+   "label": "Yahoo Finance: ACN",
+   "url": "https://finance.yahoo.com/quote/ACN/"
+  },
+  {
+   "label": "Anthropic partnership (Sep 18, 2026)",
+   "url": "https://newsroom.accenture.com/news/2026/accenture-and-anthropic-partner-to-build-team-of-embedded-evaluators-at-anthropic"
+  },
+  {
+   "label": "FRED: 10-year Treasury yield (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  }
+ ]
+}

@@ -1,213 +1,535 @@
 # UBER — Uber Technologies, Inc.
 
-> **Schema** v5.0 · **Updated** 2026-09-07 · **Status** Active
-> **Price** $75.76 verified Sep 4, 2026 4:00 PM EDT close ([Yahoo](https://finance.yahoo.com/quote/UBER/); US markets closed Sep 7) · 52-wk $65.41–$101.99 · ~28th %ile · −25.7% from high
-> **Type** Two-sided marketplace — mobility, delivery, freight · **Stage** Scaling
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $66.63 verified Nov 27, 2026 close (early close), cross-checked on StockAnalysis ([Yahoo](https://finance.yahoo.com/quote/UBER/)) · 52-wk $63.29–$92.78 · 11th %ile · −28.2% from high
+> **Type** Two-sided marketplace: mobility, delivery, freight · **Stage** Scaling · **Cyclical** No · **Competence** Edge
 
 ## Verdict
 
-**The most capital-efficient large compounder in the book, growing bookings 22% on flat invested capital, has chosen this year to buy Delivery Hero with debt and fund autonomy while cutting its buyback 83%; at $76 the probability-weighted case still pays 18.6% a year with no re-rating required, so the price clears the hurdle even after the pivot is charged against it.**
+**Bookings still grow 20% and free cash flow is a record $10.4B, but the stock is down 28% on a Mobility supply miss, an unproven AV take rate and a debt-funded Delivery Hero; the probability-weighted case pays 14.9% a year against the 13% hurdle, with a thin and fragile margin.**
 
-🟢 **Non-holder: Initiate** · 🟢 **Holder: Add**
+🟢 **Non-holder: Initiate (≤$72, fragile)** · 🟢 **Holder: Add**
 
-| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY26E P/E | FCF yield | BAIT | Moat | Next |
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY26E non-GAAP P/E | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$178** | **18.6% (≥13%)** | 18% | **12.2:1** | ≤$96 | $178–330 | ≥$330 | ≈20× | 6.3% | **Triple** (B+A+I) | Wide, widening | 📅 Nov 3 |
+| **$133** | **14.9% (≥13%)** | 20.6% | 7.1:1 | ≤$72 | $133–$243 | ≥$243 | ≈20× | 0.0% | Triple (B+A+I) | Wide, widening | 📅 Feb 2027 (Q4) |
 
-**Breaks if**: repurchases do not return to at least ~$1.5B a quarter by the Q4 print (February 2027) while the stock sits below entry. Management called Q2's $510M temporary; if the Delivery Hero and autonomy bills crowd out buying its own shares at a 6% FCF yield, the capital-allocation thesis is gone and the Bear path is open.
+**Breaks if**: Q4 Mobility gross bookings grow below ~15% in constant currency with segment margin under 7.5%, or Q4 repurchases stay under $1B while another acquisition above $2B is announced.
+
+⚠️ **Probability-fragile**: break-even Bear odds 38% against 30% assigned.
 
 ## The Call
 
-The market has priced Uber as an ex-growth utility: a **6.3% free-cash-flow yield** that at a 9% discount rate implies **1–3% growth forever**. The business is doing 22%. Gross bookings hit $58.0B in Q2, above the top of guidance for a fourth straight quarter, on record users (208M, +16%), frequency and drivers; Adjusted EBITDA rose 33% to $2.8B and trailing free cash flow crossed **$10B**.
-
-The number that proves the setup is invested capital: **~$12.1B at the end of 2025, ~$12.0B at the end of 2023**, while after-tax operating profit rose from $0.9B to $4.4B. Growth has cost nothing. That is a network business at scale, and it is why a Base case with no multiple expansion still compounds earnings at high teens.
-
-What the market is right to worry about is the pivot. In one quarter Uber put ~$4B into a Delivery Hero stake, agreed to pay €41.50 a share ($13.7B net) for the rest with a €14B bridge, committed "over $10 billion" to autonomy, sold ~$950M of Aurora stock, and bought back $510M against $3.0B the quarter before. Together they turn a capital-free compounder into an acquirer; the return on the next $25B is the only open question.
+The market has priced Uber as if the 35% EPS growth of the last quarter will fade to about 12.6% a year: at $66.63 a 7.7% trailing free-cash-flow yield and 17 times 2031 EPS earns 9% on EPS of about $6.03. The business has just delivered a fifth quarter of 20% bookings growth, record margins in Mobility (8.0%) and $10.4B of free cash flow, and two senior executives bought $15M of stock in September. What the market is right about is the stack: Mobility growth missed Uber's plan by one to two points on driver supply, nobody knows what an AV trip pays Uber, and repurchases fell from $3.0B to $0.75B while Delivery Hero, ezCater and the AV fleet take the cash. Probability-fragile: break-even Bear odds are 38% against the 30% I assign, and the Q4 print (tests 1 and 2) settles it. The PW case returns 14.9% a year and clears 13% at or below $72.
 
 ## What I'd Have To Be Wrong About
 
-1. **That the buyback pause is temporary.** Test: Q3 (Nov 3) and Q4 (Feb 2027) cash-flow statements. Repurchases below ~$1B in Q3 and not back above ~$1.5B in Q4, with $16B authorized and the stock under $96, means the capital framework changed and management did not say so.
-2. **That autonomy accrues to the marketplace, not the vehicle owner.** Test: 15 AV cities live on Uber by Dec 31, 2026 (7 at Q2) and category share in Los Angeles, San Francisco and Phoenix still up year over year at the Q4 print. A Waymo standalone-app share gain in Austin or Atlanta, or a missed city count, is the disconfirmation.
-3. **That the trips engine is intact under the accounting noise.** Test: Q3 trips growth ≥17% and Mobility gross bookings ≥+18% constant currency. Brazil supply softness cost two points in Q2; if trips growth prints below 15% the audience-and-frequency flywheel is slowing, whatever revenue says.
+1. **That the buyback pause is temporary and the acquirer pivot stops at Delivery Hero.** Test: in the Q4 print (February 2027), repurchases of at least $1.0B (Q3: $0.75B) and no new acquisition above $2B announced before Delivery Hero closes; the CEO said buying back stock would be “opportunistic” and the prepared remarks promise “minimal to no further M&A” through 2027. **If Fail →** move 10 points from Base to Bear (PW EV $123, 13.1%/yr) → **Initiate**, entry $67; the Outsider grade drops to Reinvestor.
+2. **That the Mobility supply shortfall is a spending problem, not a demand or take-rate problem.** Test: Q4 Mobility gross bookings growth of at least 17% in constant currency (the Q3 pace, as guided) with segment margin at or above 8.0%, and ~700 driverless vehicles live on Uber at December 31. **If Fail →** Base FY2031 EPS cut to ≈$7.25, about 15% (Mobility growth near 8%, margin stuck at 8%): PW EV $123, 13.0%/yr → **Initiate**, entry $67.
+3. **That Delivery Hero closes on the announced terms and leverage stays investment grade.** Test: by the Q1 2027 print, merger-control filings are cleared in the major markets with no remedy beyond the 14 markets already sold, no price increase, and management still guiding gross leverage below 2×. **If Fail →** move 10 points from Bull to Bear (PW EV $113, 11.2%/yr) → **Watch**, entry $61.
+
+## Latest update: 2026-11-29 · Q3 print, Delivery Hero at 87%, and a stock at its low: migrated to the deep-dive format
+
+- Buyback pause is temporary — 🟡 Pending — Q3 repurchases $754M, under the $1B line, against $3.0B in Q1; the Q4 print decides
+- Autonomy accrues to the marketplace (15 AV cities by Dec 31; share up in LA, SF, Phoenix) — 🟡 Pending — ~700 driverless vehicles on track for year-end; share up in mature AV markets; the city count was not repeated in Q3
+- Trips engine intact (Q3 trips ≥17%, Mobility ≥18% cc) — 🔴 Fail — Trips +16%, Mobility bookings +17% cc, 1 to 2 points under plan; supply, not demand; the 15% floor held and October improved
+
+Uber reported the third quarter on November 4 and the stock rose 4.9% that day, from $66.60 to $69.87. It then gave all of it back and more: $63.48 on November 20, a 52-week low, and $66.63 on November 27. The September page, written at $75.76, was a v5 page; this note moves it to the deep-dive format, so the argument is in the chapters above and this note holds what changed since September 7. The verb is unchanged at Initiate, but the margin over the 13% hurdle has fallen from about 5.6 points to about 1.9, so I now call it fragile.
+
+| | Q3 2026 | Q3 2025 | Against expectations |
+|---|---|---|---|
+| Gross bookings | **$59.8B** (+20%; Mobility +17% cc, Delivery +23%, Freight +35%) | $49.7B | In line with guide |
+| Revenue | $14.8B (+10%; UK change −8 pts) | ≈$13.4B | Beat ($14.7B consensus) |
+| Non-GAAP operating income | **$2,304M** (3.9% of bookings) | ≈$1,670M | |
+| Non-GAAP EPS | **$0.88** (+35%) | $0.65 | $0.86–0.90 depending on source; top of guide |
+| Free cash flow | $2.5B; TTM **$10.4B** | $2.2B | |
+| Repurchases | **$0.75B** | $1.46B | $3.0B in Q1 |
+| Q4 guide | Bookings $63.25–65.25B (+18–22% cc); EPS $0.95–0.99 | | |
+
+What management said, from the [prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt) and the [call](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt). Mobility grew “1 to 2 percentage points below our expectations” because of fuel prices, tight driver labor and, in Canada, immigration; October improved, and Uber is paying for supply by moving incentive dollars from riders to drivers. Autonomy is, in the CEO's words, now about “commercial execution”: about 700 driverless vehicles by year-end, more than 2,000 by the end of 2027. The CFO said the priorities remain consistent but that “how we allocate capital across them are evolving in the near to intermediate term for AV and M&A,” and that the Delivery Hero offer, ezCater and vehicles on the balance sheet are the near-term uses. On the call he cited about $15 billion left on the buyback authorization. Analysts' questions went to AV fleet financing (Goldman), supply persistence (Bernstein), the rationale for ezCater (Wolfe) and Mobility margins (Evercore); the answer on financing was that Uber will carry vehicles itself “in the early days.” The answer on margins was that the Q4 supply spending would hit take rate, not margin. No analyst asked about the pace of repurchases by name.
+
+Delivery Hero. The additional acceptance period closed November 24 with Uber at about 87.13% ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/uber-secures-approximately-87-delivery-084500592.html)); close is expected in the second half of 2027 pending approvals. Uber also agreed to buy ezCater for about $2.3 billion in cash (October 5), closed Getir's food business, issued €4.5 billion of senior notes and signed a €4 billion term loan against the €14 billion bridge. Long-term debt is $15.7 billion, up from $10.5 billion.
+
+Appearances sweep (September 7 to November 29). The Q3 call and prepared remarks; an earnings-day CNBC interview, where the CEO said AV rides currently earn less than human-driven rides, expects parity “over time,” and said there is “more demand than we have supply” (read via [Stocktwits](https://stocktwits.com/news-articles/markets/equity/uber-ceo-targets-700-fully-driverless-vehicles-by-year-end-over-2000-by-2027/cNGLXAwR93K), not the video). No conference transcript was found in the window.
+
+Insiders (aggregator, not XML): CEO Khosrowshahi bought $10.0 million at $70.96 on September 10 and President and COO Macdonald $5.3 million at $75.83 on September 4, both open market; CLO West sold $2.5 million on November 12; Uber sold 29.4 million Aurora shares for $182 million. Short interest is 46.6 million shares, 2.29% of float, down from 48.8 million. These are context and move no verb.
+
+Scorecard against the September tests: the buyback test is pending (Q3 $754 million is under the $1 billion line and Q4 decides); the autonomy test is pending (the 15-city count was not repeated; share is up in mature AV markets); the trips test failed, with trips +16% and Mobility +17% constant currency against thresholds of 17% and 18%, though the 15% floor held. The September page had written no consequence for a failure, so I applied one here: Base bookings growth was cut from the 13% of the old model to about 10%, and the Bear stays at 30%. The evidence for not going further is that the shortfall is supply, which Uber can buy, and October improved.
+
+Bias check. The verb stays Initiate / Add. What changed since September: PW EV fell from $178 to $133 on a lower Base and a lower multiple, return from 18.6% to 14.9%, and R/R from 12.2 to 7.1:1. The price fell more than the value, which is why the verb held. I tested whether I was anchoring on the earlier verb by asking what I would say if I came to the stock fresh at $66.63 with these cases: Initiate, with a margin so thin that I call it fragile.
 
 ---
 
-## 1. Business & Numbers
+## Deep Dive: Uber: Twenty Percent Growth, Down 28%
 
-Three segments on one marketplace: **Mobility** (rides, 70+ countries), **Delivery** (restaurants, grocery and retail) and **Freight** (digital brokerage). Uber owns no vehicles and employs no drivers; it runs matching, pricing, payments and trust, and keeps a fee on every transaction.
+*Bookings have grown 20% for five straight quarters, free cash flow is a record, and the stock is 28% off its high. What does $67 assume about autonomy, driver supply and a debt-funded Delivery Hero?*
 
-### Driver tree
+**Contents**: [Business Overview](#business-overview) · [Autonomy: Who Keeps the Margin?](#autonomy-who-keeps-the-margin) · [Delivery Hero and the Acquirer Pivot](#delivery-hero-and-the-acquirer-pivot) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-*Unit = trip (or order). Source: [Q2 2026 release](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000027/uberq226earningspressrelea.htm), [Q2 2026 prepared remarks](https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q2/transcript/Uber-Q2-26-Prepared-Remarks.pdf). Per-unit figures `[Derived]`.*
+On December 8, 2025, Uber closed at $92.57, the high of the past year. Since then the stock has lost 28%, to $66.63 on November 27, with a 52-week low of $63.29 touched on November 20. Over the same months the business did what it has done for five straight quarters. Gross bookings grew 20% to $59.8 billion in the third quarter, non-GAAP earnings per share rose 35% to $0.88, and trailing free cash flow reached a record $10.4 billion.
 
-| Row | Q2 2026 | YoY | Read |
+The five-year picture is stranger. In fiscal 2021 Uber had $90 billion of gross bookings and burned $0.7 billion of cash. Trailing bookings are now about $226 billion and the cash burn has become a surplus. A buyer in November 2021 has made 75% with dividends, or about 12% a year. The S&P 500 made 71%. DoorDash lost 6% and Lyft lost 56%.
+
+![Total return index from November 2021 = 100 for Uber, Lyft, DoorDash and the S&P 500](report/charts/five_year_return.svg)
+
+*Total return including dividends, monthly, November 1, 2021 = 100, through November 27, 2026. Source: Yahoo Finance adjusted closes. Built with Claude.*
+
+| Date | Uber | Lyft | DoorDash | S&P 500 |
+|---|---|---|---|---|
+| 2021-11 | 100 | 100 | 100 | 100 |
+| 2022-09 | 70 | 32 | 28 | 80 |
+| 2023-07 | 130 | 31 | 51 | 103 |
+| 2024-05 | 170 | 38 | 62 | 120 |
+| 2025-03 | 192 | 29 | 102 | 129 |
+| 2026-01 | 211 | 42 | 114 | 161 |
+| 2026-11 | 175 | 44 | 94 | 171 |
+
+So Mr. Market has paid for a business that went from losing money to earning cash by the billions and has called it a draw with the index. The reasons are three, and they arrived together this year. Autonomous vehicles could turn the driver, who is the marketplace's supply, into a vehicle owner who does not need Uber. The third quarter showed that human supply is itself short in several international markets, which cost Mobility one to two points of growth. And after buying back $12 billion of stock since 2024, management is spending on a debt-funded Delivery Hero deal, an ezCater purchase and autonomous vehicles, while the buyback runs at a quarter of its first-quarter pace.
+
+This piece starts with the business and the new profit measures, takes autonomy as the main debate and the acquirer pivot as the second, then turns to management and incentives. I end with valuation: what $66.63 already assumes, and what has to be true to earn 13% a year from here.
+
+### Business Overview
+
+Uber runs one marketplace in three segments. Mobility matches riders with drivers in more than 70 countries. Delivery matches eaters and shoppers with restaurants, grocers and couriers. Freight is a digital brokerage between shippers and truckers. Uber owns no cars and employs no drivers. It keeps a fee on each transaction, which is why the table below starts with gross bookings, the amount customers pay, and only then revenue.
+
+| Q3, $ | Q3 2025 | Q3 2026 | YoY |
 |---|---|---|---|
-| Monthly active platform consumers | 208M | +16% | More first-time users in the past 12 months than in any period in five years |
-| Trips per MAPC per month | ≈6.25 | +2% | Frequency at a record; Uber One members drive it |
-| Trips | 3.9B | +18% | Brazil Moto supply softness cost ~2 points |
-| Gross bookings per trip | ≈$14.9 | +5% | Mix (Delivery, US, premium products), not price inflation |
-| Gross bookings | $58.0B | +22% cc | Mobility $29.0B (+20%), Delivery $27.5B (+25%), Freight $1.6B (+25%) |
-| Take rate (revenue ÷ GB) | 24.5% reported; ≈26.4% ex-UK accounting | — | UK model change moves driver pay to contra-revenue; no economic effect |
-| Contribution per unit | Adj. EBITDA 4.9% of GB; Mobility segment OI 7.6%, Delivery 3.8% | +40 bps | Premium products earn ~4× the contribution per trip of UberX |
-| Supply | 10.2M drivers and couriers earned $25B | record | Drivers take ≈43% of gross bookings, the pool autonomy would move |
-| Growth split | Users +16% × frequency +2% × GB/trip +5% | — | Roughly 70% more users, 30% more per user |
+| **Mobility** |  |  |  |
+|  Gross bookings ($B) | ≈25.0 | 29.5 | +18% (+17% cc) |
+|  Revenue ($M) | ≈7,670 | 7,520 | −2% |
+|  Segment operating income ($M) | 1,864 | **2,362** | +27% |
+|  Margin on bookings | 7.5% | **8.0%** | +50 bps |
+| **Delivery** |  |  |  |
+|  Gross bookings ($B) | ≈23.4 | 28.5 | +22% (+23% cc) |
+|  Revenue ($M) | ≈4,460 | 5,488 | +23% |
+|  Segment operating income ($M) | 811 | **1,057** | +30% |
+|  Margin on bookings | 3.5% | 3.7% | +20 bps |
+| **Freight** |  |  |  |
+|  Gross bookings ($B) | ≈1.31 | 1.77 | +35% |
+|  Segment operating income ($M) | (40) | (33) |  |
+| Corporate G&A and Platform R&D ($M) | (960) | (1,082) | +13% |
+| **Total gross bookings ($B)** | 49.7 | **59.8** | +20% |
+| **Total revenue ($B)** | ≈13.4 | 14.8 | +10% (UK change −8 pts) |
+| **Non-GAAP operating income ($M)** | ≈1,670 | **2,304** | +38% |
+|  Margin on bookings | 3.4% | 3.9% | +50 bps |
+| **Non-GAAP EPS** | $0.65 | **$0.88** | +35% |
 
-### Five-year record
+*Prior-year gross bookings and revenue are backed out of the reported growth rates `[Derived]`. Segment operating income and corporate cost sum to non-GAAP operating income (2,362 + 1,057 − 33 − 1,082 = 2,304). cc = constant currency. Source: [Q3 2026 results](https://seekingalpha.com/pr/20712391), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm). Built with Claude.*
 
-*Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json), [FY2025 10-K](../../../raw/UBER/filings/UBER-10K-FY2025.htm). Capital rows `[Derived]`, operating build: total assets − cash − investments − deferred tax assets − non-interest-bearing liabilities (insurance reserves included, because restricted assets fund them); NOPAT at a 21% normalized rate, since reported tax is a benefit from valuation-allowance releases.*
+Mobility earns 70% of segment profit at an 8.0% margin on bookings, a record. Delivery grows faster, 22% against 18%, and earns a thinner 3.7%. Freight is small and still loses money, though less than a year ago. Corporate costs of $1.1 billion a quarter sit on top, and what is left is non-GAAP operating income of $2.3 billion.
 
-| $B | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026E |
+![Share of Mobility and Delivery segment operating income, Q3 2025 and Q3 2026](report/charts/profit_mix.svg)
+
+*Share of segment operating income before corporate costs; Freight (a loss of $40M and $33M) is excluded. Source: [Q3 2026 results](https://seekingalpha.com/pr/20712391). Built with Claude.*
+
+| Period | Mobility | Delivery | Total ($M) |
+|---|---|---|---|
+| Q3 2025 | 1,864 (70%) | 811 (30%) | 2,675 |
+| Q3 2026 | 2,362 (69%) | 1,057 (31%) | 3,419 |
+
+A few accounting points matter before the debate. First, revenue is a poor measure this year. A change in the UK business model moves driver pay from cost of revenue to a deduction from revenue, which cut third-quarter revenue growth by 8 points ($1.1 billion) with no effect on profit. Revenue grew 10% while bookings grew 20%, so I use bookings throughout. Second, Uber has moved to new profit measures. Non-GAAP operating income and non-GAAP EPS now charge stock compensation ($554 million in the quarter) as a cost, and Adjusted EBITDA, which excluded it, will be dropped from the February print. Today's $0.88 is a stricter number than the old one. Adjusted EBITDA less stock compensation less depreciation lands within $25 million of the reported $2,304 million of non-GAAP operating income, by my arithmetic [Derived]. Third, GAAP net income of $512 million carried a $476 million pre-tax loss from revaluing equity stakes, and the non-GAAP figures exclude $484 million of legal, tax and regulatory reserves and $186 million of restructuring. Fourth, cash taxes run in the mid-to-high single digits of pre-tax profit against a 22–24% book rate, and management expects 10–15% over the next few years. That flatters free cash flow today and is why I model earnings, not cash, as the main line.
+
+### Autonomy: Who Keeps the Margin?
+
+Let me start with where things stand.
+
+|  | Today | End of 2026 | End of 2027 | 2028 and after |
+|---|---|---|---|---|
+| Fully driverless vehicles on Uber | Waymo in the US; WeRide, Baidu and Pony.ai abroad (count not disclosed) | **~700** | **>2,000**, about half US | “tens of thousands” (CEO); “10,000-plus territory” (CFO) |
+| US launches | Waymo | Zoox in Las Vegas (November); Motional soon after; Nuro–Lucid driverless testing | Nuro–Lucid Bay Area (Q1), Houston, Avride (mid-year); NVIDIA and Rivian supervised | — |
+| International | Wayve supervised in London | ~200 driverless cars in the UAE | Pony.ai and Momenta added | — |
+| Capital | More than $10B committed, conditional on deliverables; $1B Santander facility for conventional fleets | Vehicles on Uber's balance sheet “in the early days” | Fleet and infrastructure financing structures “over the coming months” | Third-party capital at scale (CFO's “long-run expectation”) |
+| Utilization (trips per vehicle per day) | High 20s on Uber's hybrid networks vs. low teens for Waymo and Tesla in their new 2026 markets | — | — | — |
+
+*Source: [Q3 2026 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt) and [Q3 2026 call transcript](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt), November 4, 2026. Built with Claude.*
+
+The numbers are small against the base. Uber did 4.06 billion trips in the quarter. Two thousand driverless cars doing 25 trips a day is about 18 million trips a year, 0.1% of what Uber does now. Even the 10,000 cars the CFO calls the 2028 territory would be about 0.6%. The argument is entirely about the shape of the curve after 2027.
+
+#### Management's narrative
+
+Management's case is that autonomy expands the market and that value moves to whoever fills the cars. Dara Khosrowshahi put it this way in the Q3 prepared remarks:
+
+> “The industry's first challenge has been developing the software and hardware that enable a vehicle to drive safely without a human. As more providers deliver against that capability, we believe an increasing share of the value will accrue to distribution, infrastructure, and commercial execution: attracting customers, maximizing vehicle productivity, and delivering reliable service at scale.”
+> — Dara Khosrowshahi, CEO, Q3 2026 prepared remarks, November 4, 2026
+
+The evidence offered is utilization. On the call, CFO Balaji Krishnamurthy said Uber's hybrid networks beat first-party fleets by about 30% in trips per vehicle per day, and was precise about where the gap comes from:
+
+> “Both for Waymo and Tesla, their trips per vehicle per day in the new markets that they have launched this year is in the low teens versus high 20s that we are seeing on our network in these hybrid markets. And effectively, you're looking at 100%-plus utilization for us in those markets.”
+> — Balaji Krishnamurthy, CFO, Q3 2026 earnings call, November 4, 2026
+
+Uber also says the ride-hail category grows 7 points faster in mature AV markets than in the rest of the US, and that its share there has gone up. On profit, the CEO told CNBC on the print day that AV rides currently earn less than human-driven rides, but “we think AV profitability will be equal to human-kind of profitability,” which “is certainly going to take time” ([Stocktwits summary of the CNBC interview](https://stocktwits.com/news-articles/markets/equity/uber-ceo-targets-700-fully-driverless-vehicles-by-year-end-over-2000-by-2027/cNGLXAwR93K), November 4).
+
+There is a nearer problem that the autonomy story is partly an answer to. Third-quarter Mobility bookings grew 17% in constant currency, one to two points below Uber's plan. The reason was human supply: fuel prices in Brazil and India, tight driver labor, competition for drivers, and in Canada tighter immigration. The CFO called it “a good problem” because Uber is supply-constrained rather than demand-constrained. October improved, and Uber is paying for supply by moving incentive dollars from riders to drivers, which, as Khosrowshahi said, “does mean sometimes higher prices for riders.”
+
+#### Poking holes in it
+
+The first hole is that the utilization comparison is not the one that decides the outcome. Uber compared its partners with mature first-party fleets, and the CFO conceded that San Francisco flatters those fleets. Against new first-party markets the gap is wide, but Waymo and Tesla are early in those markets, and a fleet that builds its own app and its own demand will close part of it. In July, Simply Wall St reported that Uber confirmed Waymo intends to operate independently in key US markets such as Austin and Atlanta from January 2028 ([Simply Wall St, July 25](https://simplywall.st/stocks/us/transportation/nyse-uber/uber-technologies/news/uber-technologies-uber-is-down-90-after-waymo-seeks-to-end-r); I could not find this in a filing). The partner who proves the model is also the partner who can leave.
+
+The second hole is the take rate, which nobody discloses for an AV trip. The bull case needs the vehicle owner to pay Uber a fee near what a driver pays. Here is an illustrative $100 of Mobility bookings, built from the disclosed 8.0% segment margin and my estimates for the rest:
+
+| Per $100 of Mobility bookings | Human trip today | AV on Uber, 20% fee, same cost | AV on Uber, 20% fee, lower cost | AV on Uber, 15% fee, lower cost | Owner's own app |
+|---|---|---|---|---|---|
+| Rider pays | 100 | 100 | 100 | 100 | 100 |
+| Driver or fleet operator keeps | 71 | 80 | 80 | 85 | 100 |
+| Uber revenue (before the UK reclassification) | 29 | 20 | 20 | 15 | 0 |
+| Uber cost to serve (insurance, support, incentives, tech) | (21) | (17) | (12) | (12) | 0 |
+| **Uber segment profit** | **8** | **3** | **8** | **3** | **0** |
+|  Change from today | — | −63% | 0% | −63% | −100% |
+
+*The 8.0% segment margin is reported (Q3 2026); revenue before the UK reclassification is the reported 25.5% of bookings plus about 3.5 points (CFO) `[Derived]`; every other row is the author's illustration `[Estimate]`, including the AV fee and the cost to serve. Source: [Q3 2026 results](https://seekingalpha.com/pr/20712391), [Q3 2026 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt). Built with Claude.*
+
+Today a trip leaves Uber with about $29 of revenue before the UK reclassification and $8 of segment profit. If the AV fee falls to 20 and Uber's cost to serve does not fall, profit drops to $3. It takes both a 20% fee and a cost to serve of $12, with no driver incentives and less insurance and support, to hold $8. A 15% fee on the same cost cuts profit by more than half. The reported margin is therefore safe until AV trips are a real share of bookings, but the exchange rate between AV volume and Uber profit is the number to watch, and it is not disclosed.
+
+The third hole is capital. Asset-light is part of why Uber earns 36% on the capital in the business, as I show in the appendix. On the call, Khosrowshahi said the opposite for the early years:
+
+> “And so, as a result, in the early days, we're going to take these vehicles on our balance sheet. We have a very strong balance sheet, are capable of doing so.”
+> — Dara Khosrowshahi, CEO, Q3 2026 earnings call, November 4, 2026
+
+The CFO's “long-run expectation” is third-party capital, with the first financing structures to be announced in the coming months and a $1 billion Santander facility for conventional fleets as the template. Uber has committed more than $10 billion across partners, conditional on deliverables. That is fair, since nobody else will fund an unproven asset class. It also means the incremental return row in the appendix, which has been flattering because Uber added almost no capital, will be tested from 2027.
+
+Where I come out: management is right about the direction and probably right that a marketplace with demand already in place fills cars faster than a new app. I cannot tell what an AV trip will pay Uber, and Uber cannot yet either. I carry the downside as a real case, 30% of my weight, in which the premium urban pool goes to owner-operated apps and Mobility profit stops growing.
+
+#### Three rings of profit
+
+Sorting profit by exposure to the autonomy question gives three rings.
+
+| Ring | Share of segment profit | Margin on bookings | Main threat | Exposure |
+|---|---|---|---|---|
+| **1 · Mobility** | 70% | 8.0% | Owner-operated AV apps, human driver supply, reclassification | High; this is the debate |
+| **2 · Delivery** | 31% | 3.7% | DoorDash–Instacart, Delivery Hero integration, courier supply | Moderate; not an AV question |
+| **3 · Freight** | −1% | −1.9% | Freight cycle | Low |
+
+*Shares of Q3 2026 segment operating income before corporate costs. Exposure is the author's assessment. Source: [Q3 2026 results](https://seekingalpha.com/pr/20712391), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm). Built with Claude.*
+
+Ring one is where the debate lives and holds 70% of segment profit. Delivery, ring two, is the more defensible profit, since no AV changes how a restaurant order gets cooked, but it has its own competitive question: DoorDash and Instacart are combining, and Uber's CEO said merchants have reached out to Uber as an alternative. I do not think autonomy touches Delivery before 2030. Freight is too small to matter.
+
+### Delivery Hero and the Acquirer Pivot
+
+For two years Uber was the cleanest capital-allocation story in the book. It started its first buyback in 2024, spent $6.5 billion in 2025 and $3.0 billion in the first quarter of 2026 alone, at prices near the low. Then the second quarter brought a Delivery Hero stake, a $14.8 billion all-cash offer and a repurchase of $510 million. Here is what the three quarters look like.
+
+|  | Q1 2026 | Q2 2026 | Q3 2026 |
+|---|---|---|---|
+| Repurchases ($B) | **3.01** | **0.51** | **0.75** |
+| Free cash flow ($B) | 2.3 | 2.8 | 2.5 |
+| Repurchases ÷ free cash flow | 131% | 18% | 30% |
+| Average price paid | n/d | ~$75 | ~$75 |
+| Acquisitions and stakes ($B) | — | ~4.0 (Delivery Hero stake) | 0.9 (net of cash acquired) |
+| Long-term debt, end of period ($B) | — | — | 15.7 (10.5 at Dec 2025) |
+
+*Q3 average price is $754M ÷ 10.0M shares. Q1 and Q2 repurchases and free cash flow from the prior update. Source: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm), [Q3 2026 results](https://seekingalpha.com/pr/20712391). Built with Claude.*
+
+Delivery Hero's acceptance period ended on November 24 with Uber holding about 87.13% of its shares, according to Uber's release as syndicated by [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/uber-secures-approximately-87-delivery-084500592.html). The deal still needs merger-control approvals and is expected to close in the second half of 2027. In October Uber agreed to buy ezCater, a US catering marketplace with more than $2.5 billion of trailing bookings growing in the high teens, for about $2.3 billion in cash. Getir's food business, Blacklane and SpotHero have closed. Funding so far is a €4.5 billion senior note, the first in euros, a €4 billion term loan that cut the €14 billion bridge, and cash. Long-term debt rose from $10.5 billion at the end of 2025 to $15.7 billion, and a $1.5 billion UK VAT payment lands in the fourth quarter.
+
+#### Management's narrative
+
+The CFO's rule is explicit. Uber acquires only assets that can accelerate its organic strategy while earning more than buying back its own shares would, and every deal is checked against that arithmetic. On the call the CEO said next year turns to “organic, autonomous. And then, of course, buying back stock opportunistically,” and the prepared remarks promise “minimal to no further M&A through at least 2027” apart from autonomy. Trendyol Go is the evidence: bought for about $700 million, its annualized bookings have more than doubled to over $4 billion and margins widened 250 basis points in a year.
+
+#### Poking holes in it
+
+The first hole is the buyback comparison itself. Spending $14.8 billion on Uber's own stock at today's price would retire roughly a tenth of the company, and the stock's trailing free cash flow yield is 7.7%. Delivery Hero earns little today, and management's July framing was accretion with high-single-digit returns by year three. That is about the yield on Uber's own shares now, reached three years later, on a business Uber must also integrate. The strategic case is new geographies and dark-store grocery, and the CEO made it well on the call. The financial case does not beat the buyback on the disclosed numbers.
+
+The second hole is timing. Q3's $754 million of repurchases bought stock at an average of about $75, above today's $66.63. The CEO and the President and COO each bought stock in the open market in September at $71–76 ($10.0 million and $5.3 million, per [SecForm4](https://www.secform4.com/insider-trading/1543151.htm)), which is a stronger signal than any quote on the call, though it does not change what the company did with its own money.
+
+The third hole is the stack. Delivery Hero, ezCater, a $1.5 billion VAT payment, vehicles on the balance sheet and a $10 billion autonomy commitment all land within about 18 months. Management says gross leverage stays below two times and the balance sheet stays investment grade. I take it at its word, and I note that my page's buyback test is therefore a test of cash, not of intent.
+
+### Management, Capital Allocation and Incentives
+
+Dara Khosrowshahi has been CEO since August 2017, after twelve years running Expedia. He took over a company in a governance crisis with deeply negative cash flow, sold the Southeast Asian business to Grab, passed autonomous development to Aurora, and built Delivery to nearly the size of Mobility. The CFO, Balaji Krishnamurthy, has held the seat since February 2026 and is an internal promotion. Insider ownership is about 1% and the stock is single-class.
+
+The deal record is mixed and improves in the later years:
+
+| Deal | Year | Price | What happened | Verdict |
+|---|---|---|---|---|
+| Careem | 2020 | $3.1B | MENA mobility; since reconsolidated and reshaped | Mixed |
+| Postmates | 2020 | $2.65B in stock | Gave Uber Eats US scale as the number two | Good |
+| Uber ATG to Aurora | 2020 | Sold for equity | Ended a cash drain; the stake is now being sold, about $1.1B since June | Good |
+| Drizly | 2021 | ~$1.1B | Alcohol delivery; shut down and written off | Poor |
+| Trendyol Go (Türkiye) | 2025 | ~$700M | Bookings $2B to over $4B annualized, margins +250 bps in a year | Good |
+| Getir food, Blacklane, SpotHero | 2026 | Blacklane ~$550M | Closed in 2026; integration under way | Too early |
+| ezCater | Oct 2026 | ~$2.3B cash | Catering marketplace, >$2.5B trailing bookings, high-teens growth; awaiting approvals | Too early |
+| Delivery Hero | Jul 2026 | €41.50 a share, $14.8B equity value | About 87.13% secured Nov 24; close expected H2 2027; 14 overlap markets to SSW Partners | Too early |
+
+*Verdicts are the author's. Sources: [Q3 2026 call](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt), [Delivery Hero offer release](https://www.sec.gov/Archives/edgar/data/0001543151/000155278126000382/e26302_ex99-1.htm), [SecForm4](https://www.secform4.com/insider-trading/1543151.htm), [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json). The Drizly and Careem entries are from the author's recollection of the 2021 to 2024 record and the earlier page. Built with Claude.*
+
+#### The cash
+
+| $B, except shares | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | 9M 2026 | Cumulative |
+|---|---|---|---|---|---|---|---|
+| Gross bookings | 90.4 | 115.7 | 137.9 | 162.8 | 193.5 | 171.5 | — |
+| Operating cash flow | (0.4) | 0.6 | 3.6 | 7.1 | 10.1 | ≈7.8 | 28.8 |
+| Capex | 0.3 | 0.3 | 0.2 | 0.2 | 0.3 | 0.2 | 1.6 |
+| **Free cash flow** | (0.7) | 0.4 | 3.4 | 6.9 | **9.8** | **≈7.6** | **≈27.3** |
+| Stock compensation | 1.2 | 1.8 | 1.9 | 1.8 | 1.8 | 1.6 | 10.1 |
+| **Buybacks** | 0 | 0 | 0 | 1.3 | **6.5** | **4.3** | **12.1** |
+|  Buybacks ÷ free cash flow | — | — | — | 18% | 67% | 56% | 44% |
+|  Buybacks ÷ stock compensation | 0× | 0× | 0× | 0.7× | 3.6× | 2.7× | 1.2× |
+| Acquisitions (net of cash) | 2.3 | 0.1 | 0 | 0 | 0.8 | ≥0.9 | ≥4.1 |
+| Long-term debt | 9.3 | 9.3 | 9.5 | 9.5 | 10.5 | 15.7 | — |
+| Diluted shares (B) | 1.90 | 1.98 | 2.09 | 2.15 | 2.12 | 2.06 | +8% vs. FY2021 |
+
+*No dividend. 9M 2026 free cash flow is the sum of the three quarters (2.3 + 2.8 + 2.5); operating cash flow adds 9M capex of $0.24B. Acquisitions for 9M 2026 are Q3 only and exclude the ~$4B Delivery Hero stake. FY2024 long-term debt includes $1.15B current. Source: [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm). Built with Claude.*
+
+Over the five and three-quarter years, Uber generated about $27 billion of free cash flow, spent $12.1 billion on buybacks and $10.1 billion on stock compensation. Buybacks only overtook stock compensation in 2025, and the diluted share count is still 8% above FY2021 even after a 3% reduction in the last year. The first buyback came late and large, and has now been cut.
+
+Free cash flow of $10.4 billion carries a cash tax rate far below the book rate, so earnings power after full taxes is lower than the headline. Long-term debt is $15.7 billion and rises further to fund Delivery Hero. The balance sheet can carry it. The question is which use of the next $25 billion earns the most.
+
+#### The incentives
+
+Source: the [2026 proxy](../../../raw/UBER/filings/UBER-DEF14A-2026.htm).
+
+| Component | Size / weight | What it pays for | Status |
+|---|---|---|---|
+| **Annual cash bonus, financial** | 60% | Gross Bookings, Adjusted EBITDA and Adjusted EBITDA less SBC, equally weighted | 2025 paid on these; Uber is moving its reported measures to non-GAAP operating income |
+| **Annual cash bonus, strategic** | 40% | Five strategic priorities including autonomy | Qualitative |
+| **2026 performance RSUs** | 90% financial | Three-year non-GAAP operating income growth (replaced annual EBITDA margin), plus a relative-TSR modifier | Not yet earned |
+| **Return on invested capital** | 0% | Not measured anywhere in the plan | — |
+
+*Source: [2026 proxy statement](../../../raw/UBER/filings/UBER-DEF14A-2026.htm), as summarized in the September update; not re-read for this update. Built with Claude.*
+
+The cash bonus pays on growth and profit dollars. The equity moved this year to three-year non-GAAP operating income growth, a measure that charges nothing for the capital that buys acquisitions. Nothing pays on return on capital or per-share value, in the year Uber becomes an acquirer. That plan also produced a $12 billion buyback, so I do not read it as the cause of the pivot. But the ROIC row at zero is why the incremental return on Delivery Hero and the autonomy fleet is the right thing to track.
+
+Is Khosrowshahi the right manager? On operations, yes: five quarters of 20% bookings growth and records in margin and free cash flow. On capital, he was the best allocator in this book until the second quarter, and he is now asking for time. I keep the Outsider grade at **Outsider-leaning, on probation**. The first-quarter buyback and the September open-market buying are Outsider behavior, the second and third quarters are not, and the grade holds only if repurchases return to at least $1 billion a quarter by the February print.
+
+### Valuation and Model Assumptions
+
+Uber is a high-growth marketplace with positive earnings, so I value it on non-GAAP earnings per share, which now charge stock compensation, at a five-year exit multiple. The model builds gross bookings and segment margin for Mobility, Delivery, Freight and Delivery Hero, deducts corporate costs, interest and tax, and divides by shares. The base year is FY2026 pro forma for Delivery Hero: about $40 billion of bookings after the 14 overlap markets go to SSW Partners, a 1.0% margin, and $0.6 billion of net interest on the acquisition debt, all my estimates. Pro forma EPS is $3.33, a little below the $3.38 Uber will report if Q4 lands at the guide midpoint. Here is the Base case, with the inputs highlighted:
+
+| $ Billion | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
 |---|---|---|---|---|---|---|
-| Gross bookings | 90.4 | 115.7 | 137.9 | 162.8 | **193.5** | ≈232 *[Derived]* |
-| Revenue | 17.5 | 31.9 | 37.3 | 44.0 | **52.0** | ≈57 |
-| Adj. EBITDA | (0.8) | 1.7 | 4.1 | 6.5 | **8.7** | ≈11.3 |
-| Adj. EBITDA % of GB | n/m | 1.5% | 2.9% | 4.0% | 4.5% | ≈4.9% |
+| **Mobility (gross bookings) revenue** | 117.3 | 129.0 | 141.9 | 156.1 | 171.7 | 188.9 |
+|  YoY growth | 10.0% | **10.0%** | **10.0%** | **10.0%** | **10.0%** | **10.0%** |
+|  Operating margin | 7.8% | 7.9% | 8.1% | 8.3% | 8.4% | **8.6%** |
+|  Operating profit | 9.09 | 10.22 | 11.48 | 12.90 | 14.48 | 16.25 |
+| **Delivery (gross bookings) revenue** | 111.8 | 124.1 | 137.7 | 152.9 | 169.7 | 188.4 |
+|  YoY growth | 11.0% | **11.0%** | **11.0%** | **11.0%** | **11.0%** | **11.0%** |
+|  Operating margin | 3.8% | 4.0% | 4.3% | 4.5% | 4.8% | **5.0%** |
+|  Operating profit | 4.25 | 5.01 | 5.90 | 6.91 | 8.08 | 9.42 |
+| **Freight (gross bookings) revenue** | 6.7 | 7.5 | 8.4 | 9.4 | 10.5 | 11.8 |
+|  YoY growth | 12.0% | **12.0%** | **12.0%** | **12.0%** | **12.0%** | **12.0%** |
+|  Operating margin | -1.2% | -0.8% | -0.3% | 0.1% | 0.6% | **1.0%** |
+|  Operating profit | -0.08 | -0.06 | -0.03 | 0.01 | 0.06 | 0.12 |
+| **Delivery Hero, pro forma (gross bookings) revenue** | 40.0 | 42.8 | 45.8 | 49.0 | 52.4 | 56.1 |
+|  YoY growth | 7.0% | **7.0%** | **7.0%** | **7.0%** | **7.0%** | **7.0%** |
+|  Operating margin | 1.0% | 1.3% | 1.6% | 1.9% | 2.2% | **2.5%** |
+|  Operating profit | 0.40 | 0.56 | 0.73 | 0.93 | 1.15 | 1.40 |
+| Corporate and other | (4.19) | (4.45) | (4.71) | (4.99) | (5.27) | (5.57) |
+| **Total revenue** | 275.8 | 303.4 | 333.9 | 367.4 | 404.4 | 445.2 |
+| **Operating profit** | 9.47 | 11.28 | 13.37 | 15.76 | 18.50 | 21.62 |
+|  Operating margin | 3.4% | 3.7% | 4.0% | 4.3% | 4.6% | 4.9% |
+| Net income | 6.83 | 8.24 | 9.85 | 11.68 | 13.77 | 16.13 |
+| Diluted shares (B) | 2.050 | 2.019 | 1.989 | 1.959 | 1.930 | 1.901 |
+|  Net share change | — | -1.5% | -1.5% | -1.5% | -1.5% | -1.5% |
+|  SBC (% of revenue) | 3.6% | 3.6% | 3.6% | 3.6% | 3.6% | 3.6% |
+| **Non-GAAP EPS** | $3.33 | $4.08 | $4.95 | $5.96 | $7.13 | $8.49 |
+|  YoY growth | — | 22.6% | 21.4% | 20.4% | 19.6% | 19.0% |
+
+*Base case. Highlighted cells are inputs; margins move linearly from FY2026 to FY2031. “Revenue” rows are gross bookings, and margins are segment operating margins on bookings after stock compensation; corporate costs are a percentage of bookings. Delivery Hero is included pro forma from FY2026. Source: author's model (model.json). Built with Claude. Bold cells are model inputs.*
+
+In the Base, bookings grow about 10% a year (Mobility 10%, Delivery 11%) from today's 20%, Mobility margin gains about 85 basis points to 8.6%, Delivery margin 120 basis points to 5.0%, corporate costs fall from 1.5% to 1.25% of bookings, and Delivery Hero reaches a 2.5% margin on synergies. Net buybacks retire about 1.5% of shares a year, below the last twelve months. EPS grows 20.6% a year to $8.49. At 17 times, below today's 20 times, the stock is worth $144 in 2031.
+
+| Case | Prob. | 3P | Mobility (gross bookings) growth / margin | Delivery (gross bookings) growth / margin | Freight (gross bookings) growth / margin | Delivery Hero, pro forma (gross bookings) growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bull** | 20% | Plausible | +13.0% / 9.5% | +14.0% / 5.8% | +15.0% / 3.0% | +9.0% / 3.5% | -2.0% | $12.14 | 29.5% | 20.0× Non-GAAP EPS | $243 | 29.5% | 3.8% | Mobility and Delivery bookings compound 13-14% to ~$520B with DH; autonomy is commercialized through Uber at 2,000+ vehicles in 2027 and a much larger ramp from 2028; operating leverage takes corporate cost to 1.25% of bookings; $2.5B-plus a year of buybacks at 20x. |
+| **Base** | 50% | Probable | +10.0% / 8.6% | +11.0% / 5.0% | +12.0% / 1.0% | +7.0% / 2.5% | -1.5% | $8.49 | 20.6% | 17.0× Non-GAAP EPS | $144 | 16.7% | 2.9% | Bookings grow ~10-11% a year (from 20% today) to ~$445B with DH; Mobility margin +90 bps, Delivery +120 bps, DH to 2.5% of bookings on synergies; AV shared between Uber and owned-fleet apps; 17x, below today's ~20x. |
+| **Bear** | 30% | Probable | +6.0% / 6.0% | +8.0% / 3.5% | +6.0% / -0.5% | +3.0% / 0.5% | -0.5% | $3.49 | 1.0% | 12.0× Non-GAAP EPS | $42 | -8.9% | 0.6% | Waymo and Tesla take the premium urban pool direct and driver-supply and reclassification costs hold Mobility margin near 6%; DH never earns its cost of capital; buybacks stay small; 12x. |
+| **Priced-in (9%/yr)** | — | diagnostic | +8.2% / 7.4% | +9.7% / 4.3% | +9.3% / 0.3% | +5.2% / 1.6% | -1.1% | $6.03 | 12.6% | 17.0× Non-GAAP EPS | $103 | 9.0% | 2.9% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +9.1% / 8.0% | +10.3% / 4.7% | +10.7% / 0.7% | +6.1% / 2.1% | -1.3% | $7.22 | 16.7% | 17.0× Non-GAAP EPS | $123 | 13.0% | 2.9% | Solved along Bear → Base for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  |  | $133 | 14.9% |  |  |
+
+*Annual return = price change to the FY2031 value plus today's 0.0% dividend yield. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved along the Bear to Base path at a 17× exit. Source: author's model. Built with Claude.*
+
+| Return math |  |
+|---|---|
+| PW return/yr vs. hurdle | **14.9% (≥13%)**, of which 0.0% is the dividend yield. Entry ≤$72. 10-year Treasury 4.85%; the hurdle sits 8.2 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 20.6% + 0.0% dividend = **20.6%**. Re-rating subtracts 3.9 points from the Base return: the multiple compresses. |
+| Optionality | None valued. |
+| Price-implied expectations | At 9%, spot needs $6.03 of per-share earnings in the terminal year (12.6% a year) at 17×. |
+| EPV floor | $41–45 per share (owner earnings of $7.9B in FY2025 and ≈$8.4B trailing, i.e. free cash flow less stock compensation, ÷ 9%, on 2.05–2.12B shares). Roughly a third of the price pays for growth; the Bear ($42) is at the floor because it keeps profit flat rather than shrinking it. |
+| Base rate / 3P | The Bull's ≈12.9% nominal bookings CAGR (≈10.5% real) is reached by about 10% of companies above $50B of sales over five years; the Base's ≈10% nominal (≈7.5% real) by about 20% (interpolating the ≥5% and ≥10% columns), and part of it is acquired (Delivery Hero). Bookings have grown 20% a year, which is why the Bull gets 20% and the Bear 30% ([`compounding.md`](../../../wiki/frameworks/compounding.md)). |
+| Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 3.8%; Base 2.9%; Bear 0.6%. All below the risk-free rate. |
+| Break-even and price-implied Bear odds | Break-even 38% against 30% assigned — ⚠️ **probability-fragile**; price-implied 54% at 9%. |
+| Year ten | Still growing in the Base: eligible-population penetration in the top 10 markets is ~10%, sparse US markets under 10%, and Delivery Hero markets are early; if owned-fleet apps win the premium urban pool the 17× terminal multiple would be generous. |
+| R/R | **7.1:1** (Bull +265% / Bear −37%) |
+
+*Computed rows come from model.json; EPV, base rate and year ten are the author's. Confidence note (Edge): I cannot judge what an autonomous trip will pay Uber or how fast partners scale; the Bear and Bull carry that uncertainty. Built with Claude.*
+
+The price asks for less than that. To earn an ordinary 9% from $66.63 at a 17 times exit, Uber needs 2031 EPS of about $6.03, 12.6% growth a year, which sits between my Bear and my Base and is well below what it just delivered. To earn 13% a year it needs about $7.22, 16.7% growth, still below my Base. Weighting the cases 20% Bull, 50% Base and 30% Bear gives $133, a return of 14.9% a year with no dividend, and an entry price of $72. The stock is below it, so the verdict is to buy, with a thin margin that I flag as fragile: the Bear would have to be 38% likely to take the return down to 13%, and I have given it 30%.
+
+The return comes from earnings, not the multiple: compounding at a flat multiple is 20.6% a year, and re-rating subtracts from it because I assume a lower exit multiple than today's. Owner earnings, free cash flow less stock compensation, were $7.9 billion in FY2025 and about $8.4 billion over the last twelve months, so a no-growth value at 9% is $41–45 a share, close to the Bear. Roughly a third of today's price pays for growth that has not yet happened, and the Bear's flat profit is the realistic floor if autonomy and supply both go wrong.
+
+### Final Words
+
+Uber is a better business than the stock suggests, and it is less certain than it looked in September. Bookings have grown 20% for five quarters, margins and cash flow are records, the company is gaining category share where autonomous cars already operate, and two of its senior executives bought $15 million of stock in the open market. The market's three worries are fair. Human supply is short, the AV take rate is unknown, and the buyback was cut while Uber spent on deals.
+
+At $66.63 the price needs EPS growth of about 12.6% a year to earn 9%, from a company that has just grown 35%. That leaves room for a lot to go wrong. The weak point is the margin against the 13% hurdle, which is small: the stock is about 8% below the entry price, and the verdict flips if the Bear is a little more likely than I think. Initiate, and treat it as a position that has to be re-tested at each print.
+
+What would change my mind comes in three parts, all dated. By the February print, buybacks have to be back toward a billion dollars a quarter or more with no new large deal. Mobility growth has to hold at 17% or better in constant currency while supply spending stays inside the margin. And Delivery Hero has to close on the announced terms. Each carries a pre-committed consequence:
+
+*The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
+
+### Appendix: The Numbers
+
+The tables below carry the framework's required numbers. The argument for each is made in the chapters above.
+
+#### Driver tree
+
+| Row (unit = trip) | Q3 2026 | YoY | Read |
+|---|---|---|---|
+| Monthly active platform consumers | 215M | +14% | A record; Delivery and Mobility both add new users |
+| Trips per consumer per month | 6.3 | +2% | Record frequency |
+| Trips | 4.06B | +16% | 2 points slower than Q2: supply plus lapping Trendyol Go |
+| Gross bookings per trip | ≈$14.7 | ≈+4% | Mix (US, Delivery, premium, grocery), not like-for-like price |
+| Gross bookings | $59.8B | +20% cc | Mobility +17%, Delivery +23%, Freight +35% |
+| Take rate (revenue ÷ bookings) | 24.7% reported; ≈26.5% before the UK change | — | The UK change moves driver pay into contra-revenue; no effect on profit |
+| Contribution | Non-GAAP operating income 3.9% of bookings; Mobility segment 8.0%, Delivery 3.7% | +50 bps | Record |
+| Supply | 10.8M drivers and couriers earned over $25B | — | About 42% of bookings; the pool autonomy would move |
+| Growth split | Users +14% × frequency +2% × bookings per trip +4% | — | Roughly 70% more users, 10% frequency, 20% more per trip |
+
+*Per-trip figures `[Derived]` from reported totals. Source: [Q3 2026 results](https://seekingalpha.com/pr/20712391), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm), [Q3 2026 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt). Built with Claude.*
+
+#### Five-year record
+
+| $B, except per share | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026E |
+|---|---|---|---|---|---|---|
+| Gross bookings | 90.4 | 115.7 | 137.9 | 162.8 | **193.5** | ≈235.8 |
+| Revenue | 17.5 | 31.9 | 37.3 | 44.0 | **52.0** | ≈57.5 |
+| Adjusted EBITDA (old basis, before SBC) | (0.8) | 1.7 | 4.1 | 6.5 | **8.7** | ≈11.4 |
+| Non-GAAP EPS (new basis, after SBC) | — | — | — | — | — | ≈$3.38 |
 | GAAP operating income | (3.8) | (1.8) | 1.1 | 2.8 | **5.6** | — |
-| Free cash flow | (0.7) | 0.4 | 3.4 | 6.9 | **9.8** | TTM 10.1 |
-| MAPCs (M, Q4) | 118 | 131 | 150 | 171 | 202 | — |
-| Trips (B) | 6.4 | 7.6 | 9.4 | 11.3 | 13.6 | — |
-| Invested capital (operating) | — | — | **12.0** | — | **12.1** | + DH ~$14B, AV ~$10B |
+| Free cash flow | (0.7) | 0.4 | 3.4 | 6.9 | **9.8** | 10.4 (TTM) |
+| **Owner earnings** (free cash flow − SBC) | (1.9) | (1.4) | 1.4 | 5.1 | **7.9** | ≈8.4 (TTM) |
+| MAPCs (M, Q4; Q3 for 2026) | 118 | 131 | 150 | 171 | 202 | 215 |
+| Trips (B) | 6.4 | 7.6 | 9.4 | 11.3 | 13.6 | ≈16 run-rate |
+| Invested capital (operating) | — | — | **12.0** | — | **12.1** | Not rebuilt; + DH ~$14B, AV ~$10B |
 | **ROIC** | — | — | 7.3% | — | **36%** | — |
-| 3-yr incremental ROIC | — | — | — | — | **n/m: +$3.5B NOPAT on +$0.1B capital** | — |
-| Reinvestment rate | — | — | — | — | ≈0% (capex < D&A) | ≈100%+ (M&A) |
-| SBC % of revenue | 6.7% | 5.6% | 4.8% | 4.1% | 3.5% | $1.95–2.10B guided |
-| FCF ÷ Adj. EBITDA | n/m | 24% | 84% | 106% | 112% | 90%+ guided |
-| Net debt ÷ Adj. EBITDA | — | — | 1.1× | 0.4× | 0.3× | <2.0× gross post-DH |
-| Interest coverage (OI ÷ interest) | n/m | n/m | 2.0× | 5.4× | 12.6× | — |
-| Diluted shares (B) | 1.90 | 1.97 | 2.09 | 2.15 | 2.12 | 2.05 (Q2), −4% |
+| **3-yr incremental ROIC** | — | — | — | — | **n/m: +$3.5B NOPAT on +$0.1B of capital** | — |
+| Reinvestment rate | — | — | — | — | ≈0% (capex below D&A) | ≈100%+ with M&A |
+| SBC % of revenue | 6.7% | 5.6% | 4.8% | 4.1% | 3.5% | ≈3.6% |
+| SBC ÷ free cash flow | n/m | n/m | 58% | 26% | 19% | ≈20% |
+| Net share change (diluted) | — | +4.2% | +5.9% | +2.8% | −1.4% | −3% YoY (Q3) |
+| Buybacks ÷ SBC | 0× | 0× | 0× | 0.7× | 3.6× | 2.7× (9M) |
+| FCF ÷ Adjusted EBITDA | n/m | 24% | 84% | 106% | 112% | ≈91% |
+| Net debt ÷ Adjusted EBITDA | — | — | 1.1× | 0.4× | 0.3× | ≈0.4× (Q3) |
+| Interest coverage (operating income ÷ interest) | n/m | n/m | 2.0× | 5.4× | 12.6× | — |
+| Diluted shares (B) | 1.90 | 1.98 | 2.09 | 2.15 | 2.12 | 2.06 |
 
-The capital rows are the thesis and the risk in one place: NOPAT grew fivefold through 2025 on **no incremental operating capital**, and from 2026 ~$25B goes into an acquisition and vehicle commitments, so the incremental-return row turns decisive. Balance sheet: $5.4B unrestricted cash, $12.5B of marked investments, $12.7B of debt at June 30, a new **$7.7B revolver** (undrawn) and a euro term loan replacing €4B of the €14B bridge, both with a 3.0× EBITDA-to-interest covenant ([Aug 6 8-K](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000414/e26328_uber-8k.htm)).
+*Source: [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json), [FY2025 10-K](../../../raw/UBER/filings/UBER-10K-FY2025.htm), [FY2023 10-K](../../../raw/UBER/filings/UBER-10K-FY2023.htm), [Q3 2026 results](https://seekingalpha.com/pr/20712391). FY2026E is the author's sum of Q1 to Q3 actuals and the Q4 guide midpoint `[Management guidance]`; ROIC and capital rows `[Derived]`. Net debt at Q3 from StockAnalysis `[Derived]`. Built with Claude.*
 
-### Recent quarters
+Invested capital is total assets less cash, investments, deferred tax assets and non-interest-bearing liabilities (insurance reserves included, because restricted assets fund them), and is tagged [Derived]. NOPAT uses a 21% normalized tax rate because reported tax is a benefit from valuation-allowance releases. Cycle position: not cyclical in the commodity sense; ride demand is steady and holiday-seasonal, and driver supply is the cyclical piece.
 
-| | Q2 2025 | Q3 2025 | Q4 2025 | Q1 2026 | **Q2 2026** | Q3 2026 guide |
-|---|---|---|---|---|---|---|
-| Gross bookings ($B) | 46.8 | 49.7 | 54.8 | 53.7 | **58.0** | **58.25–60.25** |
-| Revenue ($B) | 12.7 | 13.5 | 14.3 | 13.2 | **14.2** | — |
-| Adj. EBITDA ($B) | 2.1 | 2.3 | 2.4 | 2.5 | **2.8** | **2.86–2.96** |
-| Non-GAAP EPS | $0.63 | — | $0.71 | $0.72 | **$0.81** | **$0.84–0.88** |
-| Free cash flow ($B) | 2.5 | 2.2 | 2.8 | 2.3 | **2.8** | — |
-| Buyback ($B) | — | — | — | **3.0** | **0.51** | "steadily normalize" |
+#### Latest quarters
 
-Revenue grew 11% against 22% bookings because the UK model change cost **$1.1B (~8 points)** of reported revenue with no effect on profit; Mobility revenue of $7.4B (+1%) is the same artifact. GAAP net income carried a **$1.6B pre-tax gain** on equity stakes. The stock fell ~5% on the print: revenue missed the $14.24B consensus and the Q3 bookings guide sat slightly below the Street.
+|  | Q3 2025 | Q2 2026 | Q3 2026 | Q4 2026 guide |
+|---|---|---|---|---|
+| Gross bookings ($B) | 49.7 | 58.0 | **59.8** | **63.25–65.25** |
+| Revenue ($B) | ≈13.4 | 14.2 | 14.8 | — |
+| Adjusted EBITDA ($B) | 2.26 | 2.8 | 2.96 | 3.13–3.23 (implied) |
+| Non-GAAP EPS | $0.65 | $0.81 | **$0.88** | **$0.95–0.99** |
+| Free cash flow ($B) | 2.2 | 2.8 | 2.5 | UK VAT payment ≈$1.5B |
+| MAPCs (M) | 189 | 208 | 215 | — |
+| Trips (B) | 3.51 | 3.9 | 4.06 | — |
+| Repurchases ($B) | 1.46 | 0.51 | 0.75 | — |
 
-## 2. Growth Levers
+*Q3 EPS was $0.88 against a $0.86–0.90 consensus depending on source `[Analyst consensus]`; sources disagree on beat or miss. Source: [Q3 2026 results](https://seekingalpha.com/pr/20712391), [Q3 2026 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt). Built with Claude.*
+
+#### Growth levers
 
 | Lever | Contribution now | Runway | Evidence | Management intent | Stage |
 |---|---|---|---|---|---|
-| Market growth (penetration) | Large | 10+ yrs | 100+ new cities launched; suburban and sparser markets growing ~1.5× denser ones at higher margin; US trips accelerated where prices fell most | *"Large and still underpenetrated"* (CEO, Q2 remarks) | Proven |
-| Share gain | + | 5+ yrs | Category position improved in all 10 largest international delivery markets; share up in LA, SF, Phoenix even inside AV zones | Compete on reliability and Uber One | Proven |
-| Price and mix | +5 pts of GB/trip | 5+ yrs | Reserve, Black, Uber for Business (+40%) ~2× GB and ~4× contribution per trip vs. UberX; Grocery & Retail baskets | Mix, not price; *"we do not manage to an average price"* (CFO) | Scaling |
-| Attach / new products | Ads $2.5B run-rate (+50%); Uber One >70% of Delivery GB, +20 pts in two years; Grocery & Retail $15B annualized (+40%) | 5+ yrs | Member retention at a multi-year high; hotels, Travel Pass | Expand benefits "in a disciplined, capital-efficient way" | Scaling |
-| New geographies | Via M&A | 5+ yrs | Delivery Hero adds 50 markets and $42B of 2025 bookings; nearly 100 markets, double the two-sided ones; Getir Türkiye, Careem reconsolidated | Close DH H2 2027 | Option |
-| M&A | The new lever | 2027– | DH $13.7B net; Blacklane $550M; Trendyol Go; ~37% DH economic interest built in Q2 for ~$4B | Accretive at close, high-single-digit by year three | Option (unproven) |
-| Margin | +40 bps/yr | 5+ yrs | Adj. EBITDA 4.5% → 4.9% of GB; hiring moderated; California insurance reform savings from 2027; AI agents in support | Operating leverage funds reinvestment | Proven |
-| Share count | −4% YoY | $16B authorized | $11.3B repurchased since 2024; Q2 pace cut to $510M | *"Durably reducing our share count"* | Proven (paused) |
+| Market growth (penetration) | Large | 10+ yrs | Eligible-population penetration in the top 10 markets doubled in five years and is still ~10%; under 10% of eligible consumers in sparse US markets used Uber in a year vs. 50% in dense ones | “The growth runway in front of us is extremely long” (CFO) | Proven |
+| Share gain | + | 5+ yrs | Category position at all-time highs in the UK, France and Türkiye; share up in mature AV markets | Compete on reliability and Uber One | Proven |
+| Price and mix | ≈+4 pts of bookings per trip | 5+ yrs | Premium +35%, Uber for Business ~+50%, Wait & Save $8B run-rate (2×) | Barbell: affordable and premium | Scaling |
+| Attach / new products | Uber One ~55M members, over half of Mobility and Delivery bookings; merchant ads and offers >$10B run-rate; Grocery & Retail $15B run-rate, +40% | 5+ yrs | Members 70% of Delivery bookings; Costco nationwide; richer rewards coming | Deepen membership | Scaling |
+| Attach / new products: autonomy | ~700 driverless vehicles by year-end | 5+ yrs | 2,000+ in 2027, tens of thousands after; 7-pt faster category growth in mature AV markets | Open platform, concentrate capital behind a few partners | Option |
+| New geographies | Via M&A | 5+ yrs | Delivery Hero ~87% secured; Getir closed; Türkiye now the largest international Delivery market by orders | Close DH in H2 2027 | Option |
+| M&A | ezCater, Delivery Hero, Getir, Blacklane, SpotHero | 2027– | Trendyol Go: bookings 2× in a year | “Minimal to no further M&A through at least 2027” | Option (unproven) |
+| Margin | +50 bps non-GAAP operating margin YoY | 5+ yrs | Mobility segment margin record 8.0%; California insurance reform; Q4 supply spending hits take rate, not margin (CFO) | Margin expansion each year | Proven |
+| Share count | −3% YoY diluted | ~$15B authorized | Q3 $750M; 9M $4.3B | “Buying back stock opportunistically” | Proven (slowed) |
 
-The Base rests on **penetration, mix and Uber One attach at ~40 bps of annual margin gain**; the Bull adds autonomy at scale. Delivery Hero passes the adjacency test (same product, same couriers, new countries); autonomy fits no lever above and is valued separately in §5.
+*Source: [Q3 2026 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt), [Q3 2026 call](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt), [Q3 2026 results](https://seekingalpha.com/pr/20712391), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm). Adjacency test (Zook): Delivery Hero and ezCater share customers and couriers with the core; autonomy shares demand but not capabilities and is valued as the Bull-minus-Base gap. Built with Claude.*
 
-## 3. Moat, Customer & Competition
+#### Moat, customer and profit pool
 
 | Read | Call | Evidence |
 |---|---|---|
-| Mechanism | **Network economies** + **scale economies**, with Uber One as an emerging switching cost | Local two-sided liquidity: 10.2M drivers keep waits short, short waits keep riders, riders keep drivers; scale in insurance, mapping and marketplace technology |
-| Trend | **Widening** | Delivery retention at a multi-year high; member share of Delivery bookings +20 pts in two years; category position up in every top-ten international market; share up in the three most mature AV markets |
-| Profit pool | Drivers take ≈43% of bookings, Uber ≈5% as EBITDA | Autonomy moves the driver pool to whoever owns the vehicle; the AV spend is a bid to sit between vehicle owner and rider rather than be bypassed |
-| Customer | 208M monthly consumers wanting a ride or a meal in minutes without owning the asset | Uber One members spend ~3× (46M at year-end, 50M+ by May); US prices were *cut* with insurance savings and trips grew fastest where prices fell most; CAC n/d, proxy is record first-time users |
+| Mechanism | **Network economies** + **scale economies**, with Uber One as a switching cost | Local two-sided liquidity: more drivers shorten waits, short waits keep riders; shared insurance, mapping and marketplace technology; members are over half of Mobility and Delivery bookings |
+| Trend | **Widening**, with a Mobility supply watch | Category position at all-time highs in the UK, France and Türkiye; share up in mature AV markets; but Q3 showed supply, not demand, is the constraint in Brazil, India and Canada |
+| Profit pool | Drivers and couriers ≈42% of bookings, Uber ≈5% as EBITDA | Autonomy moves the driver pool to the vehicle owner; the open-platform strategy is a bid to sit between owner and rider |
+| Customer | 215M monthly consumers who want a ride or a meal in minutes without owning the asset | Uber One ~55M members; record frequency; first-time users still rising; CAC not disclosed; US rider incentives cut and driver incentives raised, so prices drift up |
 
-**Wide, widening**, with the AV caveat that the moat and the disintermediation risk are the same fact.
+*7 Powers vocabulary (Helmer). Source: [Q3 2026 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt), [Q3 2026 call](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt); assessments are the author's. Built with Claude.*
+
+#### Competitors
 
 | Competitor | Arena | Position | Threat read |
 |---|---|---|---|
-| **Waymo** | Robotaxi, US | 3,000+ driverless cars, ~500K paid rides a week, own app; still on Uber in Austin and Atlanta | The bypass risk made concrete; also Uber's proof that AV operators want its demand |
-| **Tesla** | Robotaxi | Cybercab charging fares in Austin ([TSLA](../TSLA/TSLA.md)) | A vertically integrated owner with no reason to share take rate |
-| **DoorDash** | US delivery | ~65% US restaurant share ([DASH](../DASH/DASH.md)) | Structural #2 position for Uber Eats in the US; Uber wins internationally |
-| **Lyft** | US rides | ~25% US share | Multi-homing drivers; no international or AV story |
-| **Delivery Hero** | International delivery | 50 markets, $42B GB | Soon owned; the integration risk sits in §6 |
-| **Bolt, InDrive, Didi, Grab** | International rides | Regional leaders; Uber holds Didi and Grab stakes | Lower take rates; Uber competes on breadth and membership |
+| **Waymo** | Robotaxi, US | Own app; partner on Uber in Austin, Atlanta and Phoenix; reported to operate independently there from January 2028 | The bypass risk made concrete, and Uber's proof that AV operators want its demand |
+| **Tesla** | Robotaxi | First-party fleet; low-teens trips per vehicle per day in new markets ([TSLA](../TSLA/TSLA.md)) | A vertically integrated owner with no reason to share take rate |
+| **DoorDash + Instacart** | US delivery | Combination pending ([DASH](../DASH/DASH.md)) | A larger rival in grocery; Uber says merchants want alternatives |
+| **Lyft** | US rides | Multi-homing drivers | No AV or international story |
+| **Delivery Hero** | International delivery | ~87% held by Uber, closing H2 2027 | Becomes an integration risk |
+| **Bolt, Didi, Grab, InDrive** | International rides | Regional leaders; Uber holds stakes in Didi and Grab | Competition for drivers raised supply costs in Q3 |
 
-**Industry**: ride-hail is still a small share of passenger miles; the structural question is whether autonomy is commercialized through marketplaces or through owned fleets with their own apps. Management's Q2 framing, that AVs will look like foundation models, several winners distributed both directly and through platforms, is the bull case stated as an industry thesis.
+*Source: [Q3 2026 call](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt), [Simply Wall St](https://simplywall.st/stocks/us/transportation/nyse-uber/uber-technologies/news/uber-technologies-uber-is-down-90-after-waymo-seeks-to-end-r) for the Waymo 2028 item (secondary, not in a filing). Built with Claude.*
 
-## 4. Management & Capital
-
-**Dara Khosrowshahi** (CEO since 2017) took Uber from crisis to $10B of free cash flow; **Balaji Krishnamurthy** (CFO since February 2026, internal) has now run two prints. Single-class stock; insider ownership ~1%.
-
-**Incentives** ([2026 proxy](../../../raw/UBER/filings/UBER-DEF14A-2026.htm)): the 2025 cash bonus was 60% on **Gross Bookings, Adjusted EBITDA and Adjusted EBITDA less SBC**, equally weighted, and 40% on five strategic priorities including autonomy; 2026 PRSUs are 90% financial with a **three-year Non-GAAP Operating Income growth** metric replacing annual EBITDA margin, plus a relative-TSR modifier. Nothing is paid on return on capital or per-share value, in the year Uber becomes an acquirer. **Guidance grade: Consistent beater**: bookings above the high end of guidance four quarters running; EPS ahead of consensus in seven of nine ([MarketBeat](https://www.marketbeat.com/stocks/NYSE/UBER/earnings/)).
-
-**Promises ledger**
+#### Promises ledger
 
 | Promised | Where, when | Outcome |
 |---|---|---|
-| Three-year GB CAGR mid-to-high teens; Adj. EBITDA CAGR high-30s to 40%; FCF conversion 90%+ | [Investor update](https://s23.q4cdn.com/407969754/files/doc_events/2024/Feb/14/uber-investor-update.pdf), Feb 2024 | ✅ GB +19%/+19%; EBITDA +60%/+35%; conversion 106%/112% |
-| Return excess capital via repurchases; $7B then $27B authorized | Feb 2024, Jul 2025 | ✅ $11.3B executed; 🟡 Q2 2026 pace cut 83% |
-| 15 AV cities by end-2026; capital framework "unchanged, including buybacks" | Q4 2025 remarks; [DH release](https://www.sec.gov/Archives/edgar/data/0001543151/000155278126000382/e26302_ex99-1.htm), Jul 2026 | 🟡 7 cities at Q2; buyback the open test |
+| Three-year gross bookings CAGR mid-to-high teens; Adjusted EBITDA CAGR high 30s to 40%; FCF conversion 90%+ | [Investor update](https://s23.q4cdn.com/407969754/files/doc_events/2024/Feb/14/uber-investor-update.pdf), Feb 2024 | ✅ Bookings +19% a year, EBITDA +35% a year (FY2025); conversion 106% and 112% |
+| Return excess capital via repurchases; capital framework “unchanged, including buybacks” | Feb 2024 and Q4 2025 remarks; Delivery Hero release, Jul 2026 | ✅ $12.1B repurchased since 2024; 🟡 Q2 and Q3 at 18% and 30% of free cash flow |
+| 15 AV cities by the end of 2026 | Q4 2025 remarks | 🟡 7 at Q2; Q3 reframed the target to ~700 driverless vehicles by year-end |
 
-💰 **[Outsider grade](../../frameworks/outsiders.md): Outsider-leaning, on probation.** The record is genuine: the first buyback (2024) became a $3.0B record quarter into the 52-week low, and the 2020 Aurora sale preserved autonomy optionality without capex. Q2 was the first quarter to fail the signature test: the stock averaged ~$75 and the company bought $510M while spending ~$4B on a stake in someone else's shares. Delivery Hero at ~0.33× bookings against Uber's own ~0.7×, all cash, under 2× leverage, is arguably a Murphy-style deal on the numbers; the grade holds only if repurchases resume at scale by year-end.
+*Source: [Q3 2026 prepared remarks](../../../raw/UBER/transcripts/2026-Q3-prepared-remarks.txt), prior page. Built with Claude.*
 
-**Appearances (May 22 – Sep 7)**: the [Q2 prepared remarks and call](https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q2/transcript/Uber-Q2-26-Prepared-Remarks.pdf) (Aug 5) and an earnings-day [CNBC interview](https://www.cnbc.com/video/2026/08/05/uber-ceo-dara-khosrowshahi-on-q2-results-the-business-continues-to-execute-incredibly-well.html). Off-script: partners have committed **~120,000 vehicles** to the network; external investors will co-finance fleets; Wayve's London launch is "over the coming weeks"; Uber's share in AV markets is *higher* than a year ago. No conference transcript located in the window.
-
-## 5. Scenarios → PW EV
-
-**Anchor**: $155B market cap, ~$159.5B EV; ~14× FY2026E Adjusted EBITDA of ≈$11.3B; ~20× FY2026 non-GAAP EPS of $3.80 *[Analyst consensus]*; 6.3% trailing FCF yield. Peers: [DASH](../DASH/DASH.md) ~50× EBITDA, Lyft ~9× earnings. Five-year terminal is FY2031E; Delivery Hero is assumed closed in H2 2027 and included in every scenario.
-
-| Scenario | FY2031E | Prob. | Contribution | Driving assumption |
-|---|---|---|---|---|
-| 🐂 **Bull** | **$330** | 20% | $66.0 | GB compounds 17% to ~$510B plus DH; margin to 6.5% of GB as autonomy scales through Uber in 50+ cities; $37B EBITDA at 17×; shares to 1.8B |
-| 📊 **Base** | **$190** | 50% | $95.0 | GB 13% CAGR to ~$430B plus DH ~$55B; blended margin 5.3%, $25.6B EBITDA at 15×; ~$18B net debt; 1.9B shares; autonomy real but shared with owned-fleet apps |
-| 🐻 **Bear** | **$55** | 30% | $16.5 | Waymo and Tesla take the premium urban pool direct; a reclassification ruling lifts Mobility costs 15%; DH integration drags margin to 3.0%; $11.7B EBITDA at 11×; buyback stays paused; 2.0B shares |
-| | | | **PW EV $178** | |
-
-| Return math | |
-|---|---|
-| PW return/yr | **18.6% (≥13%)**, no dividend. Entry that clears the hurdle: **$96** |
-| Compounding at a flat multiple | Base non-GAAP EPS ≈$3.80 → ≈$8.70, **~18%/yr** (buybacks ~1.5 points); the Base multiple (15× EBITDA) is within a turn of today's, so **re-rating contributes almost nothing**. The return is earnings |
-| Optionality | Autonomy at scale is the Bull-minus-Base gap, ~$28 of the $178 PW EV (20% × $140); the core without it is ~$150, still 15%/yr |
-| Price-implied expectations | $10.1B of trailing FCF on a $159.5B EV is a 6.3% yield; at a 9% discount rate spot implies ~2.7% growth forever, or ~1% for five years then 3%. The market is pricing a utility |
-| Base rate | The Bull's 17% bookings CAGR is ~14% real; only **3.3%** of companies above $50B of sales have grown that fast for five years, and the Base's ~10% real sits at the 90th percentile ([`compounding.md`](../../frameworks/compounding.md)). Hence Bull 20%, Bear 30% despite three years of 19–20% delivered |
-| Year ten | Autonomy decides it: as the commercialization layer, growth continues past 2031 on penetration and DH markets; if owned fleets win, the 15× terminal is generous |
-| R/R | **12.2:1** (Bull +336% / Bear −27%) |
-
-## 6. Risks & Triggers
+#### Risks and triggers
 
 | Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
 |---|---|---|---|---|
-| ⚠️ **Buyback diverted to M&A and AV**: Q2 $510M vs. $3.0B; ~$25B of commitments ahead | High | Med | Partly | Repurchases stay below ~$1.5B/qtr through Q4 with the stock under entry |
-| **Delivery Hero integration and leverage**: $13.7B net, €14B bridge, low-margin European delivery | High | Med | 🔴 **No** | Acceptance fails (<50%+1 by Nov 5) with the stake stranded, or post-close margin dilution past 100 bps of GB |
-| **AV disintermediation**: Waymo and Tesla own apps | High | Med-Low | Partly: the whole de-rating | Waymo or Tesla exceed ~$5B of annual rides in a Uber market without paying Uber take |
-| **Driver reclassification** (California, EU directive, UK) | High | Medium | Partial | A definitive ruling in a major market lifting Mobility costs 15–20% |
-| **Trips deceleration**: Brazil Moto supply | Med | Med | Partly | Trips growth below 15% for two quarters |
-| **Equity-stake volatility**: $12.5B marked, $1.6B Q2 gain | Med | High | Mostly | Non-cash; matters only if stakes are sold low to fund DH |
-| **Safety liability and insurance**: NC jury verdict; reserves $12.5B | Med | Med | Partly | Insurance cost per trip rising after the 2027 California reform savings |
+| ⚠️ **Mobility supply**: fuel costs, driver labor, immigration in Canada, driver competition; incentive dollars moved from riders to drivers | High | Med | Partly | Mobility growth below 15% cc in Q4, or segment margin below 7.5% (test 2) |
+| ⚠️ **AV take rate and bypass**: Waymo and Tesla own apps; Waymo reported independent in Austin and Atlanta from Jan 2028 | High | Med-Low | Partly: much of the de-rating | AV trips on Uber paying under ~20% of fare, or a partner leaving a market Uber still serves |
+| ⚠️ **Buyback diverted**: Q2 $0.51B, Q3 $0.75B; $1.5B UK VAT, DH, ezCater, vehicles on balance sheet | High | Med | 🔴 **No** | Q4 repurchases below $1B, or a new acquisition above $2B before DH closes (test 1) |
+| **Delivery Hero integration and leverage**: ~$14.8B equity value, low-margin delivery | High | Med | 🔴 **No** | Regulatory remedies beyond the 14 markets already sold, a higher price, or gross leverage guided above 2× (test 3) |
+| **Driver reclassification** (California, EU, UK) | High | Medium | Partial | A definitive ruling in a major market lifting Mobility costs 15–20% |
+| **Legal and tax reserves**: $484M excluded in Q3; $1.5B UK VAT payment; insurance reserves $13.7B | Med | Med | Mostly | Reserve charges recurring above ~$0.5B a quarter |
+| **Equity-stake volatility**: $11.5B of investments; Grab loss in Q3 | Med | High | Mostly | Only if stakes are sold low to fund deals |
+| **AI-agent disintermediation** | Low now | Low | Mostly | Agent-originated trips above ~1% of volume (today: about 500 orders and 4 trips in a record week) |
 
-The FY2021→FY2025 Item 1A arc tightened AV language from "may fail to offer" to "may fail to offer *at competitive scale*", added a standalone AI-regulation paragraph, and kept driver classification as risk #1 near-verbatim: chronic, not escalating.
+*Item 1A was not re-read for this update; risk set is carried from the FY2025 10-K and the Q3 call. Source: [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm), [Q3 2026 call](../../../raw/UBER/transcripts/2026-Q3-call-transcript.txt). Built with Claude.*
 
-## 7. Catalysts & Sentiment
+Reflexive loop: none; Uber does not use its stock as currency beyond stock compensation, and the buyback is paced by free cash flow. Ruin path: none within five years, since maturities are staggered and covered by $10.1 billion of cash and a $7.7 billion undrawn revolver; the larger risk is slow erosion of returns, not insolvency.
 
-**Analysts**: Moderate Buy, 2 Strong Buy / 33 Buy / 4 Hold / 3 Sell, average target ~$104 ([MarketBeat](https://www.marketbeat.com/stocks/NYSE/UBER/forecast/)); the post-print cluster on Aug 6 cut targets (Susquehanna $110 → $90, Bernstein $110 → $95, Cantor $98 → $90) while Jefferies raised to $110, Rosenblatt initiated Buy at $100 (Sep 1) and BMO set $119 (Sep 3). **Short interest**: 46.4M shares, **2.28% of float**, down 10% from 51.8M ([StockAnalysis](https://stockanalysis.com/stocks/uber/statistics/)).
+#### Catalysts
 
-**Insiders (last 90 days)**: no open-market purchases or officer sales; grants, exercises and withholding only. Uber itself sold **~139.5M Aurora shares for ~$951M** (Jun 2, Aug 17) as a 10% owner ([SecForm4](https://www.secform4.com/insider-trading/1543151.htm)), monetizing stakes ahead of Delivery Hero.
-
-| Window | Event | Read |
+| Date | Catalyst | Why it matters |
 |---|---|---|
-| Jul 16 | Delivery Hero business combination agreement: €41.50 cash, $14.8B equity value ([8-K](https://www.sec.gov/Archives/edgar/data/0001543151/000155278126000382/e26302_uber-8k.htm)) | 🟢 All cash, leverage <2×; the acquirer pivot made real |
-| Aug 5 | Q2 results; Wayve London private-hire licences | 🟢 Bookings above guide; stock −5% on revenue and Q3 guide |
-| Aug 6 | Euro term loan and $7.7B revolver; bridge cut by €4B | 🟡 Permanent debt replacing bridge |
-| Sep 2 | Delivery Hero boards recommend acceptance; Prosus (17%) committed; 14 overlap markets to SSW Partners for $1.6B ([TechCrunch](https://techcrunch.com/2026/09/02/delivery-hero-board-backs-ubers-15b-takeover-bid/)) | 🟢 Deal path clearing |
+| ✅ Oct 5 | ezCater agreement, ~$2.3B cash ([10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm)) | Another deal before DH closes; test 1 |
+| ✅ Nov 4 | Q3 results; Mobility +17% cc, buyback $0.75B, Q4 guide | Scores the old tests |
+| ✅ Nov 24 | Delivery Hero additional acceptance period ends; ~87.13% secured | Test 3 progress |
+| 📅 Nov–Dec | Zoox launch in Las Vegas; Motional driverless; ~700 vehicles by year-end | Test 2 |
+| 📅 Q4 | ~$1.5B UK VAT payment | Free cash flow and buyback capacity |
+| 📅 Q1 2027 | Nuro–Lucid Bay Area launch; AV fleet-financing announcements | Capital intensity of autonomy |
+| 📅 **Feb 2027** | Q4 results; first print without the Adjusted EBITDA bridge | All three tests |
+| 📅 H2 2027 | Delivery Hero close; incremental-return row begins | Test 3 |
+| 📅 Jan 2028 | Waymo reported to operate independently in Austin and Atlanta | The take-rate question becomes live |
 
-✅ **Delivered from the prior watch list**: the Q2 print with Mobility bookings re-acceleration (+20%) · the Delivery Hero decision (a full all-cash offer) · buyback pace (slowed, as feared).
+*Source: company releases and the Q3 2026 call; Waymo item from Simply Wall St (secondary). Built with Claude.*
 
-| Upcoming | Event | Why it matters |
-|---|---|---|
-| 📅 **Nov 3** | Q3 2026 earnings | Tests 1 and 3: buyback pace, trips growth |
-| 📅 **Nov 5** | Delivery Hero acceptance period ends | 50%+1 threshold |
-| 📅 Q4 2026 | Lucid-Nuro SF Bay public launch; 15 AV cities target; Blacklane close | Test 2 |
-| 📅 Feb 2027 | Q4 print | The buyback test |
-| 📅 H2 2027 | Delivery Hero close | Incremental-return row begins |
+#### Sentiment and positioning
 
-## 8. Sources
+| Signal | Read |
+|---|---|
+| Analysts | Consensus Buy (50 analysts), average target $98 per StockAnalysis; TipRanks Strong Buy (20 Buy, 3 Hold), target $103; UBS $107 on supply recovery `[Analyst consensus]` |
+| Short interest | 46.59M shares, 2.29% of float, down from 48.81M the month before |
+| Insiders (90 days) | **Open-market purchases**: CEO Khosrowshahi $10.0M at $70.96 (Sep 10), President and COO Macdonald $5.3M at $75.83 (Sep 4); CLO West sold $2.5M at $69.34 (Nov 12) and CCO Hazelbaker $2.0M (Sep 11); the rest is vesting and withholding. Uber sold 29.4M Aurora shares for $182M (Sep 15) |
+| BAIT | Triple (B+A+I), T Weak: a stock at the 52-week low with the CEO buying (B); free cash flow yield 7.7% against 20% bookings growth (A); the supply and take-rate details are in the transcript (I); price below every trend line (T) |
 
-**Primary**: [Q2 2026 release (8-K Ex-99.1)](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000027/uberq226earningspressrelea.htm) · [Q2 2026 prepared remarks](https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q2/transcript/Uber-Q2-26-Prepared-Remarks.pdf) · [Q2 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000032/uber-20260630.htm) · [Delivery Hero offer release](https://www.sec.gov/Archives/edgar/data/0001543151/000155278126000382/e26302_ex99-1.htm) · [Aug 6 financing 8-K](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000414/e26328_uber-8k.htm) · [FY2025 10-K](../../../raw/UBER/filings/UBER-10K-FY2025.htm) · [FY2023 10-K](../../../raw/UBER/filings/UBER-10K-FY2023.htm) · [2026 DEF 14A](../../../raw/UBER/filings/UBER-DEF14A-2026.htm) · [Feb 2024 investor update](https://s23.q4cdn.com/407969754/files/doc_events/2024/Feb/14/uber-investor-update.pdf) · [Q1 2026 release](../../../raw/UBER/press-releases/2026-Q1-results.pdf) · [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json)
+*Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/uber/statistics/), [SecForm4](https://www.secform4.com/insider-trading/1543151.htm) (aggregator; Form 4 XML not read), [TipRanks](https://www.tipranks.com/news/uber-stock-rises-premarket-after-locking-down-87-13-stake-in-delivery-hero), [24/7 Wall St](https://247wallst.com/cards/uber-q3-2026-earnings-uber-01m6k6trxhjn4rq4qdym9215wx). Built with Claude.*
 
-**Window**: [Delivery Hero boards back offer (TechCrunch)](https://techcrunch.com/2026/09/02/delivery-hero-board-backs-ubers-15b-takeover-bid/) · [CNBC earnings-day interview](https://www.cnbc.com/video/2026/08/05/uber-ceo-dara-khosrowshahi-on-q2-results-the-business-continues-to-execute-incredibly-well.html) · [Investing.com Q2 slides summary](https://www.investing.com/news/company-news/uber-q2-2026-slides-bookings-surge-22-stock-falls-on-revenue-miss-93CH-4837741) · [Lucid-Nuro-Uber robotaxi status](https://www.nuro.ai/nuro-lucid-uber-robotaxi)
+### Sources
 
-**Market data**: [Yahoo price](https://finance.yahoo.com/quote/UBER/) · [StockAnalysis statistics](https://stockanalysis.com/stocks/uber/statistics/) · [MarketBeat forecast](https://www.marketbeat.com/stocks/NYSE/UBER/forecast/) · [MarketBeat earnings history](https://www.marketbeat.com/stocks/NYSE/UBER/earnings/) · [SecForm4 insiders](https://www.secform4.com/insider-trading/1543151.htm) · [Base rates](../../frameworks/compounding.md)
+[Q3 2026 results (PR Newswire copy)](https://seekingalpha.com/pr/20712391) · [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm) · [Q3 2026 prepared remarks](https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q3/transcript/Uber-Q3-26-Prepared-Remarks.pdf) · [Q3 2026 earnings call transcript (FactSet)](https://s23.q4cdn.com/407969754/files/doc_events/2026/Nov/04/Uber-Q3-Earnings-Call-Transcript.pdf) · [Delivery Hero offer release (8-K Ex-99.1)](https://www.sec.gov/Archives/edgar/data/0001543151/000155278126000382/e26302_ex99-1.htm) · [Uber secures ~87% of Delivery Hero (Yahoo Finance)](https://finance.yahoo.com/markets/stocks/articles/uber-secures-approximately-87-delivery-084500592.html) · [FY2025 10-K](../../../raw/UBER/filings/UBER-10K-FY2025.htm) · [2026 proxy statement (DEF 14A)](../../../raw/UBER/filings/UBER-DEF14A-2026.htm) · [February 2024 investor update](https://s23.q4cdn.com/407969754/files/doc_events/2024/Feb/14/uber-investor-update.pdf) · [SEC XBRL company facts (UBER)](https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json) · [Stocktwits: CNBC interview and AV targets](https://stocktwits.com/news-articles/markets/equity/uber-ceo-targets-700-fully-driverless-vehicles-by-year-end-over-2000-by-2027/cNGLXAwR93K) · [24/7 Wall St: Q3 2026 summary](https://247wallst.com/cards/uber-q3-2026-earnings-uber-01m6k6trxhjn4rq4qdym9215wx) · [Simply Wall St: Waymo independent from 2028](https://simplywall.st/stocks/us/transportation/nyse-uber/uber-technologies/news/uber-technologies-uber-is-down-90-after-waymo-seeks-to-end-r) · [SecForm4 insider trading](https://www.secform4.com/insider-trading/1543151.htm) · [StockAnalysis statistics](https://stockanalysis.com/stocks/uber/statistics/) · [TipRanks: Delivery Hero stake and consensus](https://www.tipranks.com/news/uber-stock-rises-premarket-after-locking-down-87-13-stake-in-delivery-hero) · [Yahoo Finance](https://finance.yahoo.com/quote/UBER/)
+
+---
+
+*Analysis, not personal investment advice. Every figure traces to a linked primary source or carries a tag ([Estimate], [Analyst consensus], [Management guidance], [Derived]). No position sizing by design. Built from [report/](report/) by kg-investment-analysis v7; edit the sources there, not this file.*

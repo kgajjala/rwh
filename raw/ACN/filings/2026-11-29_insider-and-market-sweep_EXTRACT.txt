@@ -1,0 +1,14 @@
+Insider and market data swept 2026-11-29.
+FORM 4 / OpenInsider (http://openinsider.com/screener?s=ACN&fd=90&cnt=100&xp=1&xs=1; Form 4 XML on www.sec.gov blocked to curl: gap), open-market only, last 90 days:
+2026-11-05 S Egawa Atsushi (Co-CEO Asia Pacific) 10,000 sh @ $270.00 = $2.70M (63% of holdings)
+2026-10-26 P Sweet Julie Spellman (Chair, CEO) 12,200 sh @ $245.99 = $3.00M (+33%, 48,910 held after)  [filed Oct 28]
+2026-10-26 P Price Paula A (Director) 800 sh @ $249.81 = $0.20M
+2026-10-22 S Burgum Melissa A (Chief Accounting Officer) 811 sh @ $250.00 = $0.20M
+2026-10-22 S Sekido Ryoji (Co-CEO Asia Pacific) 5,844 sh @ $244.84 = $1.43M (83% of holdings)
+2026-10-12 S Hogan Catherine Kiernan (COO) 700 sh @ $214.24 = $0.15M
+2026-10-08 S Hogan 1,320 sh @ $200.00 = $0.26M
+Other Form 4s (Oct 6, Oct 22, Nov 9, Nov 17: ~40 filings) not itemized; not open-market per OpenInsider (grants/withholding presumed, unverified). Schedule 13G filed Nov 10 (filer CIK 93751 = State Street; holder detail not read). Form 144s: Oct 8, 13, 22 (x2), Nov 5.
+MARKET (StockAnalysis, 2026-11-29): market cap $142.86B, EV $143.42B, 590.74M shares, net debt $0.56B ($12.84B cash, $13.40B debt), short interest 20.25M = 3.43% of shares, flat MoM (20.23M), 3.39 days to cover, forward P/E 16.5, trailing P/E 17.8, dividend yield 2.83% ($6.84), FCF yield 8.13%.
+CONSENSUS (StockAnalysis, S&P Global, 29 analysts): Buy; 10 Strong Buy / 2 Buy / 17 Hold / 0 Sell; average target $237.16, median $237.50, range $163-$300; FY27 EPS $14.68 (range 14.30-15.00). Recent: Nov 24 Wedbush initiated Buy $266; Nov 23 BofA Buy $288; Nov 20 Morgan Stanley Hold $195; Oct 26 UBS Buy $278->$300; Oct 26 Wells Fargo Hold $210->$252.
+PRICE (Yahoo chart API, 2026-11-27 close $241.84; 52-wk high $291.09 intraday Jan 14, 2026, low $118.15 Jun 22, 2026). Path: Oct 1 $212.30, Oct 6 $193.40, Oct 14 $214.96, Oct 15 $224.92, Oct 26 $247.23, Nov 5 $265.16 (post-Oct-1 peak close), Nov 19 $218.58, Nov 27 $241.84.
+APPEARANCES: Investor Day Oct 14 (see investor-day/). No CEO/CFO media or podcast transcript recovered in the window beyond it (not found; not confirmed absent). Q1 FY27 earnings expected Dec 17, 2026 (Benzinga calendar; IR page 403).

@@ -18,7 +18,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 |--------|--------|---------|------|-----------|--------------|---------|
 | [ABNB](tickers/ABNB/ABNB.md) | Paused | Airbnb | Wide | Moderate | 2026-05-10 | **v2.4→v2.14** + Q1 2026 — rev +18% beat, GBV +19%, FCF $1.7B, FY26 raised; cross-sell quantified; verb upgrade Watch→**Initiate**; PW EV $189 (5-yr); R/R 5.5:1 |
 | [ACLS](tickers/ACLS/ACLS.md) | Paused | Axcelis Technologies | Narrow | Low-Moderate | 2026-05-10 | **v2.4→v2.14** + Q1 beat ($199M / $0.72 EPS) + Q2 guide above; FY26 reaffirmed; B. Riley PT $150→$180; PW EV $180 (5-yr); R/R ~2:1; **Watch / Hold**; entry $95–115 |
-| [ACN](tickers/ACN/ACN.md) | Active | Accenture plc | Wide, narrowing on price | Moderate | 2026-10-06 | 🟡 **Watch (entry ≤$161) / Hold** — the trough buyback at ~$131 was right; at $195, ~3% organic growth, falling price and $8B of M&A pay 8.9%/yr. **PW EV $254: +30% up / −24% down.** |
+| [ACN](tickers/ACN/ACN.md) | Active | Accenture plc | Wide, narrowing on price | Moderate | 2026-11-29 | 🟡 **Watch (≤$168) / Hold** — The price now pays for the Investor Day framework, and organic growth is ~3%. **PW EV $272: +13% up / −44% down.** Next: Dec 17 Q1. |
 | [ADBE](tickers/ADBE/ADBE.md) | Active | Adobe | Wide, narrowing | Moderate | 2026-10-21 | 🟡 **Watch (entry ≤$216) / Hold**. A free funnel and paused pricing defend the creative seat; organic ARR is slowing toward 8% and the buyback does half the compounding. **PW EV $398: +56% up / −30% down.** |
 | [AKAM](tickers/AKAM/AKAM.md) | Active | Akamai | Narrow, mixed | Moderate | 2026-11-06 | 🟡 **Watch (entry ≤$64) / Hold**. $14B of seven-year AI-cloud contracts at a ~13% return, funded by $7.6B of converts and a falling cash pile. **PW EV $119: +41% up / −50% down.** |
 | [AMCR](tickers/AMCR/AMCR.md) | Active | Amcor plc | Narrow-and-widening (post-Berry duopoly) | Moderate | 2026-11-29 | 🟡 **Watch (≤$41) / Hold** — Synergies run ahead of plan, but dividend ≈ owner earnings, capex rising to 5% of sales, leverage 3.76x vs 3.9x covenant. **PW EV $58: +28% up / −28% down.** |
@@ -67,7 +67,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [SPOT](tickers/SPOT/SPOT.md) | Active | Spotify Technology | Wide & Widening | Moderate-High | 2026-11-29 | 🟡 **Watch (≤$346) / Hold** — Business on plan: margins rising, opex peaking, net cash. The multiple, not the business, is the problem. **PW EV $638: +3% up / −53% down.** |
 | [TREX](tickers/TREX/TREX.md) | Active | Trex Company | Narrow & Widening | Low | 2026-11-29 | 🟡 **Watch (≤$35) / Hold** — Decking leader raised guidance twice, but profit lags sales and the stock re-rated to 29× earnings. **PW EV $64: +17% up / −44% down.** |
 | [TSLA](tickers/TSLA/TSLA.md) | Active | Tesla | Narrow, narrowing (autos) + optional Wide (autonomy) | Moderate | 2026-10-22 | 🟡 **Watch** / 🔴 **Trim** — Q3 beat on cash and margin, but robotaxi economics and Optimus units still undisclosed; $386 needs more than my Bull. PW EV $295: −24% up / −85% down |
-| [UBER](tickers/UBER/UBER.md) | Active | Uber Technologies | Wide (network + scale), widening | High | 2026-09-07 | 🟢 **Initiate / Add** — bookings +22% on flat invested capital at a 6.3% FCF yield; Delivery Hero and a paused buyback are the open test. **PW EV $178: +134% up / −27% down.** |
+| [UBER](tickers/UBER/UBER.md) | Active | Uber Technologies | Wide (network + scale), widening | High | 2026-11-29 | 🟢 **Initiate (≤$72) / Add** — Bookings +20% and record FCF, but a Mobility supply miss, unknown AV take rate and a debt-funded Delivery Hero cut buybacks; fragile. **PW EV $133: +100% up / −37% down.** |
 | [UNH](tickers/UNH/UNH.md) | Active | UnitedHealth Group | Wide, narrowing | Moderate | 2026-11-19 | 🟡 **Watch / Hold** — Fell 15% on CMS's RADV clawback proposal; the bill is ≈$7/share risk-weighted, so the fall overshot, but it landed at fair, not cheap. **PW EV $471: +35% up / −20% down.** |
 | [WING](tickers/WING/WING.md) | Paused | Wingstop | Narrow | Lower-Moderate | 2026-11-29 | 🟡 **Watch (≤$84) / Hold** — Franchise still compounds EPS ~11%/yr, but three guide cuts and AUV −10% leave a 36× P/E needing the Bull. **PW EV $150: −5% vs spot / −61% down.** |
 | [ZG](tickers/ZG/ZG.md) | Paused | Zillow Group | Wide consumer / Narrow agent | Moderate | 2026-11-29 | 🟡 **Watch (≤$27) / Hold** — Record audience share and Rentals offset a pay-at-close Preferred transition into 7% rates; stock comp halves owner EPS. **PW EV $50: +61% up / −60% down.** |
@@ -80,7 +80,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 |--------|-----------------|----------------|------|--------------------------------------|
 | ABNB | *(Paused 2026-05-18)* | — | — | — |
 | ACLS | *(Paused 2026-05-18)* | — | — | — |
-| ACN | **$195.05** (10/5/26) | **−33.0%** (~44th %ile) | **Double (B+A)** | 🟡 **Watch / Hold**; entry ≤$161; PW EV $254; 8.9%/yr vs 13% hurdle |
+| ACN | **$241.84** (11/27/26) | −16.9% (72nd %ile) | **Double (B+A)** | 🟡 **Watch (entry ≤$168) / Hold**; PW EV $272; 5.2%/yr vs 13% hurdle |
 | ADBE | **$255.69** (10/21/26) | **−29.7%** (~38th %ile) | **Double (B+A)** | 🟡 **Watch / Hold**; entry ≤$216; PW EV $398; 9.2%/yr vs 13% hurdle |
 | AKAM | **$84.00** (11/6/26) | −49.2% (8th %ile) | **Single (B)** | 🟡 **Watch / Hold**; entry ≤$64; PW EV $119; 7.2%/yr vs 13% hurdle |
 | AMZN | **$254.12** (11/27/26) | −11.5% | Single (I), Moderate | 🟡 **Watch (entry ≤$211) / Hold**; PW EV $389; 8.9%/yr vs 13% hurdle |
@@ -127,7 +127,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | SPOT | **$620.38** (11/27/26) | −2.3% (near 52-wk high) | Double (A-Mod-Strong, B+I+T-Mod) | 🟡 **Watch (entry ≤$346) / Hold**; PW EV $638; 0.6%/yr vs 13% hurdle |
 | TREX | **$54.58** (11/27/26) | −9.4% | None | 🟡 **Watch (entry ≤$35) / Hold**; PW EV $64; 3.2%/yr vs 13% hurdle |
 | TSLA | $386.47 (10/21/26) | −22.5% | None | Watch / Trim; entry ≤$160 |
-| UBER | **$75.76** (9/4/26) | –25.7% (~28th %ile) | Triple (B+A+I; T Weak) | 🟢 **Initiate / Add**; entry ≤$96; PW EV $178; R/R 12.2:1 |
+| UBER | **$66.63** (11/27/26) | −28.2% (11th %ile) | Triple (B+A+I; T Weak) | 🟢 **Initiate (entry ≤$72) / Add**; PW EV $133; 14.9%/yr vs 13% hurdle (fragile) |
 | UNH | **$349.91** (11/18/26) | −24.2% (46th %ile) | **Double (B+A; Mod)** | 🟡 **Watch / Hold**; entry ≤$288; PW EV $471; 8.8%/yr vs 13% hurdle |
 | WING | *(Paused 2026-11-29)* | — | — | — |
 | ZG | *(Paused 2026-11-29)* | — | — | — |

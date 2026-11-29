@@ -1,0 +1,16 @@
+EXTRACT (labelled secondary extract, not verbatim): Uber Q3 2026 results, Nov 4, 2026.
+Primary: https://seekingalpha.com/pr/20712391 (PR Newswire copy); 10-Q https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm
+Extracted via investingnews.com copy of the release and WebFetch of the 10-Q (summaries), 2026-11-29.
+
+MAPCs 215M (+14% from 189M). Trips 4,061M (+16% from 3,512M).
+Gross Bookings ($M, reported / cc growth): Mobility 29,512 (+18% / +17%); Delivery 28,539 (+22% / +23%); Freight 1,768 (+35% / +35%); Total 59,819 (+20% / +20%).
+Revenue ($M): Mobility 7,520 (-2%); Delivery 5,488 (+23%); Freight 1,758 (+34%); Total 14,766 (+10%; business-model changes cost 8 pts).
+Segment operating income ($M): Mobility 2,362 (Q3'25 1,864); Delivery 1,057 (811); Freight (33) ((40)); Corporate G&A and Platform R&D (1,082) ((960)).
+GAAP income from operations 1,447 (+30%). Non-GAAP operating income 2,304 (+38%), 3.9% of GB. Adjusted EBITDA 2,963 (+31%), 5.0% of GB; no longer a key measure, disclosed to ease transition.
+GAAP net income attributable to Uber 512 (Q3'25 6,626, incl. $4.9B tax valuation release); includes $476M pre-tax loss on equity-security revaluations. GAAP diluted EPS $0.25.
+Non-GAAP net income 1,796 (+29%); Non-GAAP EPS $0.88 (+35%).
+Operating cash flow 2,639; free cash flow 2,535 (+14%); TTM FCF $10.4B. Share repurchases $750M ($754M incl. excise tax; 10.0M shares); 9M repurchases $4,279M.
+Unrestricted cash and ST investments $10.1B. Long-term debt net of current 15,664 (Dec 31, 2025: 10,521). Q3 debt proceeds 5,139, repayments 2,000. Acquisitions net of cash 902.
+10-Q: diluted shares Q3 2,050.3M; 9M 2,057.2M. SBC Q3 $554M; 9M $1,614M. 9M capex $239M. Insurance reserves $13.7B. Equity method investments $3,498M (Lime ~23%); marketable equity securities $3,617M.
+Items excluded from non-GAAP (24/7 Wall St summary): $484M legal, non-income tax, regulatory reserves; $186M restructuring.
+Q4 2026 outlook: GB $63.25-65.25B (+18% to +22% cc, ~1 pt FX headwind); Non-GAAP EPS $0.95-0.99 (+34% to +39%); implied Adjusted EBITDA $3.13-3.23B (translation discontinued from the Q4 print). FY2026 SBC $2.00-2.10B; non-GAAP D&A $500-550M; non-GAAP ETR 22-24%; cash tax rate mid-to-high single digits (10-15% over the next few years). ~$1.5B UK VAT cash payment in Q4.

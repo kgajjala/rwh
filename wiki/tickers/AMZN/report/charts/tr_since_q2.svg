@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<defs><clipPath id="plot"><rect x="48" y="40" width="598" height="312"/></clipPath></defs>
+<rect x="48" y="12" width="14" height="3" rx="1.5" fill="#2a78d6"/>
+<text x="68" y="17" fill="#6f6e69">Amazon</text>
+<rect x="119.2" y="12" width="14" height="3" rx="1.5" fill="#eb6834"/>
+<text x="139.2" y="17" fill="#6f6e69">Microsoft</text>
+<rect x="212.0" y="12" width="14" height="3" rx="1.5" fill="#1baf7a"/>
+<text x="232.0" y="17" fill="#6f6e69">S&amp;P 500</text>
+<line x1="48" x2="640" y1="346.0" y2="346.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="350.0" text-anchor="end" fill="#6f6e69">90</text>
+<line x1="48" x2="640" y1="286.0" y2="286.0" stroke="#8a8a8a" stroke-opacity="0.6" stroke-width="1"/>
+<text x="40" y="290.0" text-anchor="end" fill="#6f6e69">100</text>
+<line x1="48" x2="640" y1="226.0" y2="226.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="230.0" text-anchor="end" fill="#6f6e69">110</text>
+<line x1="48" x2="640" y1="166.0" y2="166.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="170.0" text-anchor="end" fill="#6f6e69">120</text>
+<line x1="48" x2="640" y1="106.0" y2="106.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="110.0" text-anchor="end" fill="#6f6e69">130</text>
+<line x1="48" x2="640" y1="46.0" y2="46.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="50.0" text-anchor="end" fill="#6f6e69">140</text>
+<text x="48.0" y="370" text-anchor="start" fill="#6f6e69">2026-07</text>
+<polyline clip-path="url(#plot)" points="48.0,286.0 80.9,167.2 113.8,159.4 146.7,190.6 179.6,201.4 212.4,180.4 245.3,201.4 278.2,206.2 311.1,214.6 344.0,224.8 376.9,220.0 409.8,191.2 442.7,224.2 475.6,229.6 508.4,250.0 541.3,199.6 574.2,179.8 607.1,232.6 640.0,213.4" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="213.4" r="4" fill="#2a78d6"/>
+<polyline clip-path="url(#plot)" points="48.0,286.0 80.9,172.0 113.8,118.0 146.7,124.6 179.6,142.0 212.4,95.8 245.3,116.8 278.2,123.4 311.1,125.8 344.0,91.6 376.9,89.2 409.8,62.2 442.7,71.8 475.6,78.4 508.4,82.6 541.3,69.4 574.2,79.6 607.1,139.0 640.0,125.8" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="125.8" r="4" fill="#eb6834"/>
+<polyline clip-path="url(#plot)" points="48.0,286.0 80.9,271.6 113.8,250.0 146.7,247.6 179.6,256.0 212.4,253.0 245.3,252.4 278.2,257.2 311.1,257.8 344.0,250.0 376.9,251.2 409.8,244.0 442.7,256.6 475.6,259.6 508.4,262.6 541.3,280.0 574.2,263.8 607.1,317.2 640.0,285.4" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="285.4" r="4" fill="#1baf7a"/>
+<text x="649.0" y="129.8" fill="#6f6e69">Microsoft 127</text>
+<text x="649.0" y="217.4" fill="#6f6e69">Amazon 112</text>
+<text x="649.0" y="289.4" fill="#6f6e69">S&amp;P 500 100</text>
+</svg>

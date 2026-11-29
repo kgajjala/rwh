@@ -1,0 +1,16 @@
+# Amazon Q3 2026 earnings call, Oct 29 2026 — labelled extract of verbatim passages
+Full transcript: Motley Fool, https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/ (read in the built-in browser 2026-11-29). Cross-check: MarketBeat call highlights https://www.marketbeat.com/instant-alerts/transcript-amazoncom-q3-earnings-call-highlights-2026-10-29/ (consistent on backlog $578B, capex $75.9B, Trainium external late 2027).
+
+Andy Jassy (prepared): "AWS grew 39.3% year-over-year, accelerating for the sixth straight quarter, our fastest growth in nearly five years. Backlog is $578 billion, growing triple digits year-over-year and well-diversified. We're installing an AI accelerator about every 14 seconds, and almost as fast as we install capacity, customers are gobbling it up."
+Jassy: "We continue to accelerate our CapEx payback and have even more conviction than we already had that the investment we're making in AWS will yield a much larger revenue and free cash flow-generating business than we would have imagined a couple of years ago, with strong return on invested capital."
+Jassy: "We believe that AWS can grow north of 40% in each of 2027 and in 2028 and be a trillion-dollar revenue business in the next five to 10 years."
+Jassy: "We still expect 2026 cash CapEx of approximately $220 billion, the majority for AWS, and expect to spend meaningfully more in 2027 with a clear line of sight to attractive financial returns."
+Jassy to Brian Nowak (Morgan Stanley): "We have very good visibility into 2027 and 2028 and some of 2029 too, with respect to what customers want in those really big chunks of capacity."
+Jassy to Doug Anmuth (JPMorgan): "Would it be more convenient if this type of acceleration and opportunity happened over 25 years and you could spread the CapEx over 25 years? Yeah, it might be more convenient, but that's not the world that we live in... We can fund this plan."
+Jassy on break-even: "We're continuing to move that left... finding ways to extend useful lives and to make the break even sooner."
+Jassy to Ross Sandler (Barclays): "Neoclouds are about 3,500 basis points worse in operating margin than if you long lease them."
+Brian Olsavsky (Mark Mahaney question): "the outsized growth of AI puts margin pressure on the business as a whole because the margins are lower there... There are also headwinds from component pricing."
+Olsavsky: Q3 cash capex $75.9B; Leo costs: "we expect to begin capitalizing certain costs in Q1 of next year... This is later than I've been predicting."
+Jassy on ads: Prime Day shift was "850 basis points sequential impact to Q3 year-over-year growth"; "We expect year-over-year growth will return to the high teens in Q4." On external agents: "Few customers are doing much shopping this way yet."
+Jassy on chips: Graviton and Trainium revenue commitments each up more than 20x; Trainium sold outside AWS "late in 2027".
+Q&A analysts: Justin Post (BofA), Brian Nowak (Morgan Stanley), Mark Mahaney (Evercore ISI), Eric Sheridan (Goldman Sachs), Doug Anmuth (JPMorgan), Ross Sandler (Barclays). Nobody asked about free cash flow, debt or the Anthropic and OpenAI stakes.

@@ -1,586 +1,524 @@
 # AMZN — Amazon.com, Inc.
 
-> **Schema**: v3.0
-> **Last Updated**: 2026-08-19
-> **Status**: Active
-> **Live Price Verified**: **$264.16** at August 19, 2026, 3:02 PM EDT ([Yahoo Finance](https://finance.yahoo.com/quote/AMZN/); 52-wk range $196.00 – $287.20, –8.0% from the high set August 3 when market cap first crossed $3T)
-> **Ticker Type**: Capital-light platform / hyperscaler / e-commerce mega-cap
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $254.12 verified Nov 27, 2026 close, half-day session (Yahoo Finance chart API, cross-checked StockAnalysis and Motley Fool $254.12) ([Yahoo](https://finance.yahoo.com/quote/AMZN/)) · 52-wk $196.00–$287.20 · 64th %ile · −11.5% from high
+> **Type** Hyperscale cloud (AWS) plus e-commerce, advertising and subscriptions: three segments, one capex budget · **Stage** Mature compounder in the largest capex build in corporate history, funded by debt since March · **Cyclical** No (contracted backlog; the capex cycle is the risk) · **Competence** Edge
+
+## Verdict
+
+**Amazon's operating business had its best quarter on record and management now guides AWS above 40% for two more years, but the stock at $254.12 already pays for my Base and the cash is going the wrong way; the probability-weighted value is $389, 8.9% a year against the 13% hurdle, so non-holders wait for $211 and holders hold.**
+
+🟡 **Non-holder: Watch (entry ≤$211)** · 🟡 **Holder: Hold**
+
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY27E P/E | Yield | BAIT | Moat | Next |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **$389** | **8.9% (<13%)** | 16.7% (Base EPS; re-rating -8.0 pts/yr) | 2.9:1 | ≤$211 | $389–$587 | ≥$587 | 23.2× `[Analyst consensus]` | 0.0% | Single (I), Moderate | Wide, stable | 📅 Q4 FY2026 results, early Feb 2027 |
+
+**Breaks if**: the Q4 report (early February 2027) guides 2027 capex above $300 billion, or trailing free cash flow is worse than minus $55 billion with AWS growth below 36%. Either says the capital is outrunning the revenue it was raised for.
+
+⚠️ **Terminal-growth check**: implied perpetual growth exceeds the risk-free rate in Bull.
+
+## The Call
+
+In July the market read Amazon's second quarter as proof that the AI build was working: AWS +37%, the stock +15% in a day, $3 trillion by August 3 ($287.20 intraday). It then gave back 11%, to $254.12, through a quarter in which AWS did better (+39.3%, backlog $578 billion), operating margin hit a record 13.9% and nothing in the call was a disappointment. What fell is the cash. Trailing free cash flow is minus $42.4 billion because net capex was $210.7 billion against operating cash flow of $168.3 billion, and Amazon has borrowed $112 billion since December (long-term debt $68.8 billion to $180.9 billion face), spent $50 billion on OpenAI equity, and says 2027 capex will be 'meaningfully more' than the $220 billion of 2026. At $254.12, earning an ordinary 9% a year needs FY2031 EPS of $17.00 at 23 times (17.0% a year), about my Base of $16.81; earning 13% needs $20.36, between my Base and my Bull of $23.49. The price-implied Bear odds are 20% against my 25%, so the market is not ignoring the risk, it is paying a fair price for a good outcome. The business compounds at 16.7% a year at a flat multiple on my Base, better than the hurdle. The return falls short only because the stock trades at about 33 times my FY2026 EPS ex-marks and I exit at 23, so re-rating takes about 8 points a year off. The probability-weighted value is $389, including $14 for the Anthropic and OpenAI stakes, and returns 8.9% a year; the entry that returns 13% is $211. The call is not probability-fragile: the break-even Bear odds are <0%, so even with no Bear the hurdle is not met. The Bull's 25 times sits just above the ceiling of the terminal-growth check, so I did not give it more. The report that settles the most is the Q4 print in early February: the 2027 capex number, whether trailing free cash flow has stopped falling, and whether AWS is still on a path to the 40% it promised for 2027.
+
+## What I'd Have To Be Wrong About
+
+1. **That AWS demand is still outrunning supply and the backlog converts into revenue at 40% growth.** Test: the Q1 2027 report (late April 2027) shows AWS growth of at least **36%** against management's 'north of 40%' for 2027 and the backlog above **$578 billion** ([Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)). **If Fail →** move 10 points from Bull to Base: growth is slower than the supply-limited story (PW EV $369, 7.7%/yr) → **Watch** (entry $200).
+2. **That the capital is bounded: capex peaks near $300 billion and free cash flow troughs.** Test: the Q4 report (early February 2027) guides 2027 cash capex at or below **$300 billion** (2026: ≈$220B; 'meaningfully more') and trailing free cash flow is no worse than **minus $55 billion** (Q3: minus $42.4B) ([Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/)). **If Fail →** move 10 points from Base to Bear: the capital outruns the revenue (PW EV $364, 7.5%/yr) → **Watch** (entry $198).
+3. **That the AI labs can pay what they signed and the stakes hold their value.** Test: Anthropic prices its IPO at a valuation that supports a carrying value of at least **$240 billion** for Amazon's stake, and no disclosed cut to the OpenAI ($38B + $100B) or Anthropic (>$100B) AWS commitments by the Q1 2027 10-Q ([Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm), [TechCrunch on the S-1](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/)). **If Fail →** move 10 points from Base to Bear: demand and the stakes deteriorate together (PW EV $364, 7.5%/yr) → **Watch** (entry $198).
+
+## Latest update: 2026-11-29 · Two prints, $112 billion of new debt, a $50 billion OpenAI stake and a v7 rebuild
+
+- Free cash flow troughing: trailing FCF still negative through FY2027 would end the capital-light framing — 🟡 Pending — Trailing FCF fell from **−$7.6B** (Q2) to **−$42.4B** (Q3); Q3 capex $75.9B; 2027 capex 'meaningfully more' than $220B. Not a fail yet (the test is dated FY2027), but the direction is wrong. Replaced by the capex-bound test
+- AWS growth below +20% for two consecutive quarters (breaker raised after the +37% base) — ✅ Pass — AWS **+39.3%** in Q3, a sixth straight acceleration; guided 'north of 40%' for 2027 and 2028. Replaced by the 36% test on Q1 2027
+- A material downward revaluation of the Anthropic or OpenAI stakes — ✅ Pass — No write-down: other income was **−$0.7B** in Q3 and the private-equity carrying value is **$143.7B** (from $16.2B in December) plus **$146.2B** of Anthropic notes at fair value. Replaced by the IPO and commitments test
+
+This note covers August 20 to November 27: the Q3 report (October 29), the 10-Q (October 30), a $25 billion note offering in July and a sterling issue in September that took long-term debt to $180.9 billion, completion of the $50 billion OpenAI investment, the amended Anthropic S-1 (November 17), a new director (September 8) and a stock that fell from $265.84 (the last close before this window, August 19) to a low of about $240 and recovered to $254.12. It is also the first v7 report, built on the five-year framework.
+
+**The quarter.** Revenue was $201.9 billion, up 12% (13% excluding FX; about 17% excluding the Prime Day shift), operating income $28.1 billion (+61%), operating margin 13.9% and net income $20.7 billion ($1.89 a share). AWS grew 39.3% to $46.0 billion with a 38.7% margin, backlog reached $578 billion (from $496 billion) and Jassy guided AWS to "north of 40%" in 2027 and 2028. North America earned a 7.7% margin and International 3.7%. Advertising grew 12% on timing; Q4 is guided to the high teens.
+
+**The cash.** Q3 capex was $75.9 billion (purchases of property and equipment $77.3 billion before proceeds). Trailing free cash flow fell from minus $7.6 billion to minus $42.4 billion. Long-term debt rose to $180.9 billion face, with $17.5 billion of a term loan and $162.5 billion of notes averaging 13.9 years. Management reaffirmed about $220 billion of 2026 capex and said 2027 would be "meaningfully more".
+
+**Guidance.** Q4 revenue $240.0 to $247.0 billion (+12% to +16%), operating income $28.5 to $33.5 billion against $25.0 billion a year ago. Amazon Leo costs will be expensed in Q4 and capitalized from Q1 2027, "later than I've been predicting" (Olsavsky).
+
+**What management said and did not say.** Jassy: "We can fund this plan." Olsavsky said AI is lower margin than core and component pricing is a headwind. Six analysts asked one question each; none touched free cash flow, debt or the stakes. The Q&A is the evidence that the market's attention is on growth, not funding.
+
+**Insiders and short interest.** All Form 4 activity in 180 days was sales: Bezos 1.21 million shares at $286.41 on August 3, and quarterly plan sales by Jassy, Garman, Herrington, Zapolsky, Olsavsky and Reynolds on August 21 and November 23. No purchase. Short interest is 101.2 million shares, 1.03% of float, up 7.2% on the month. Consensus is 45 Strong Buy, 14 Buy, 3 Hold, 0 Sell, mean target $326. Analyst moves are context, not a reason for a verb.
+
+**Appearances (R9).** Not retrieved: no podcast or conference transcript was found; the IR events page is blocked to scripts. The window is treated as unchecked, not empty.
+
+**The scorecard.** Test 1 (free cash flow troughing) is pending and heading the wrong way. Test 2 (AWS growth above 20%) passes with 39.3%. Test 3 (a downward revaluation of the stakes) passes: no mark-down and a carrying value of $143.7 billion for private equity investments plus $146.2 billion of Anthropic notes. The older triggers are carried: FY2027 capex above $250 billion is now likely, so I replaced the loose standard with a firmer one ($300 billion) in test 2; AWS margin below 32% has not been approached (38.7%); advertising below 15% growth occurred in Q3 on timing and is guided back above it; the FTC trial remains on February 9, 2027.
+
+**What it does to the debate.** The demand side of the AWS debate got stronger: faster growth, a larger backlog, a longer forward growth guide. The funding side got worse: more debt, more negative free cash flow, an unchanged commitment to spend more. The two stakes became a $290 billion position, and the Anthropic S-1 will put a market price on one of them. I raised nothing in the Bull and cut nothing in the Bear; the Base is about where it was.
+
+**The verdict.** Non-holder: **Watch**, entry $211, because 8.9% a year does not clear 13% and the whole gap is the re-rating from about 33 times this year's EPS to 23. Holder: **Hold**. The stock at $254.12 is 20% above entry and 35% below the probability-weighted value of $389. Bias check: the prior page (August 19) had the same verbs (Watch / Hold) at a PW EV of about $370 and zones of $230–277 on a 25% margin of safety; the new entry is derived from the 13% hurdle, not a margin-of-safety guess, and moves the entry to $211. The five questions: the verb is the same; the evidence that moved it (AWS +39%, backlog $578B) is new; the price is lower; the hurdle method is more demanding; and the Bear is now larger in dollar downside because debt is higher. None argues for Initiate.
 
 ---
 
-## Summary
+## Deep Dive: Amazon: The Best Quarter Yet, and a Cash Flow of Minus $42 Billion
 
-- 🟡 **Thesis**: Q2 FY2026 was a genuinely excellent operating quarter — **AWS +37%, the fastest in 18 quarters**, AWS operating income +64%, a **$496B contracted backlog**, advertising +26%, total operating income +43% — wrapped inside a headline that cannot be taken at face value. Reported net income of **$62.6B included a ~$50.5B non-cash mark-up on Amazon's Anthropic stake**, nearly twice the entire quarter's operating profit. The stock screens at 21× trailing earnings and is closer to **~34× on operating earnings**. Meanwhile capex went to **~$220B for 2026** and trailing free cash flow turned **negative $7.6B**.
-- 🟡 **Non-holder: Watch** · 🟡 **Holder: Hold** — the operating business is compounding; the reported earnings, the free cash flow, and the funding structure all deserve more scrutiny than the multiple implies.
+*On July 31 Amazon rose 15% in a day on AWS growth of 37% and touched a $3 trillion market cap three days later. Four months on, AWS is growing 39%, operating margin is a record, and the stock is $254.12, 11% below that high. What changed is the bill: trailing free cash flow went from minus $7.6 billion to minus $42.4 billion and debt from $68 billion to $181 billion in nine months. Is the best infrastructure business in the world still a 13% a year stock at this price?*
 
-| 52-wk range | Now (+%ile) | Bear | Entry | Base / PW EV | Trim | Bull | R/R |
-|---|---|---|---|---|---|---|---|
-| $196.00 – $287.20 | **$264.16** (~75th) | $160 | $230–277 | $385 / **$370** | $370–550 | $550 | **≈2.7:1** |
+**Contents**: [Business Overview](#business-overview) · [AWS at 40%, and What It Costs](#aws-at-40-and-what-it-costs) · [The Second Debate: Two Customers, Two Stakes](#the-second-debate-two-customers-two-stakes) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-| BAIT | Moat | P/E (clean TTM) | FY27E P/E | TTM FCF | Next Catalyst |
-|---|---|---|---|---|---|
-| Triple (A-Mod-Strong, I+T-Mod; B-Weak) | Wide & Reinforcing | **≈34×** *(21.3× reported)* | ≈25.4× | **–$7.6B** ⚠️ | 📅 **Q3 Oct 29** |
+On July 30, 2026, after the close, Amazon reported that AWS had grown 37%, its fastest in 18 quarters, and the stock rose 15.3% the next day, from $235.50 to $271.58. Three days later, on August 3, it touched $287.20 and the company was worth $3 trillion for the first time. Jeff Bezos sold 1.2 million shares that day at $286.41. Since then the stock has given back 11%, to $254.12, through a quarter in which nothing went wrong. On October 29 AWS grew 39.3%, operating income rose 61% to $28.1 billion, and operating margin reached 13.9%, the highest in the company's history.
 
-- 🟢 **Why**: AWS accelerated to **+37%** with operating margin at **39.4%** and income +64% — this is the strongest cloud print of the cycle, and the **$496B backlog is contracted**, not projected
-- 🟢 **Why**: Advertising +26% to $19.8B on ~50% incremental margins; consolidated operating income +43% to $27.5B — the operating engine is not the problem anywhere in this business
-- 🟢 **Why**: Segment economics are structurally intact — AWS $16.6B, North America $9.1B (7.9% margin), International $1.7B (4.1%) — all three pillars profitable and compounding
-- ⚠️ **Why not**: **Reported EPS is not the business.** A ~$50.5B Anthropic revaluation (~$62.8B across six months) drove reported net income; strip it and the trailing multiple roughly *doubles* from 21× to ~34×
-- ⚠️ **Why not**: **Free cash flow is negative** (–$7.6B TTM) with 2026 capex raised $200B → **$220B**, partly on memory-price inflation — a cost increase, not just more capacity
-- ⚠️ **Why not**: 💰 The **circularity is now material** — Amazon put **$50B into OpenAI** (final $35B tranche closed in July) while OpenAI committed to **$100B+ of AWS spend over eight years**; Amazon also holds the Anthropic stake it just marked up, and Anthropic is an AWS customer. Real demand, but not demand independent of Amazon's own balance sheet
-- 📅 **Next read**: Q3 FY2026 earnings — **October 29, 2026**. Does AWS hold above +30%, does FCF trough, and does capex stay at $220B?
+Over the whole period a dollar put into Amazon the day before the Q2 report, with dividends reinvested, is worth about $1.12. The same dollar is worth $1.27 in Microsoft, the other company building AI capacity at this scale, and $1.00 in the S&P 500.
 
----
+![Total return of Amazon, Microsoft and the S&P 500 from July 29, 2026, the close before Amazon's second-quarter report, to November 27, 2026](report/charts/tr_since_q2.svg)
 
-## Business Overview
+*Weekly (Friday) total return, dividends reinvested, July 29, 2026 (the close before the Q2 report) = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/AMZN/history/) via prices.py. Built with Claude.*
 
-Amazon (NASDAQ: AMZN) runs three durable Wide-moat franchises stitched together by a customer-obsession operating culture: **the world's largest e-commerce retail and marketplace** business, **AWS** — the world's largest cloud-infrastructure platform, now at a **$169B annualized run rate** — and **advertising**, at a ~$77B run rate and the third-largest digital ad business behind Google and Meta. Optionality stacks on top: Kuiper LEO satellites, Zoox robotaxis, Amazon Pharmacy and One Medical, MGM Studios, and equity positions in both Anthropic and OpenAI.
-
-The founding insight (Bezos, 1994) was that the internet would commoditize selection and price discovery, and that a company obsessed with customer experience while ploughing every dollar of profit back into capability would compound at rates traditional retailers could not. The 2002–2006 AWS pivot extended the same logic — Amazon already ran internet-scale infrastructure for itself, and productizing it created the most profitable cloud business in history. **2026 is the third generational bet**: AI infrastructure at ~$220B of annual capex, aimed at owning where the next decade of compute demand lives.
-
-**FY2025 results** ([Q4 8-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm)): revenue **$716.9B** (+12%), operating income **$80.0B** (11.2% margin), net income $77.7B, diluted EPS $7.17, AWS operating income $45.6B, and free cash flow already compressed to **$7.7B** from $32.9B in FY2024. FY2026 is tracking to roughly $790–800B of revenue — and to negative free cash flow.
-
-Jassy's framing has been unusually direct. The *FY25 letter*: *"We're not going to be conservative in how we play this — we're investing to be the meaningful leader."*
-
----
-
-## Pivotal Investment Question
-
-> **AWS just accelerated to +37% and booked a $496B backlog while Amazon simultaneously became a major shareholder in two of its largest AI customers. How much of this demand exists independently of Amazon's own capital?**
-
-The bull answer is: nearly all of it. The backlog is contracted across thousands of enterprise customers, AWS operating margin expanded to 39.4%, and the OpenAI and Anthropic relationships are commercial arrangements that any hyperscaler would have competed hard to win. The bear answer is that Amazon has committed **$50B to OpenAI** and holds an Anthropic stake it just marked up by **~$50.5B**, and that both entities are AWS customers — so a meaningful slice of the reported revenue growth *and* the reported profit traces back to Amazon's own balance sheet.
-
-Both can be true at once, and the honest position is that this is not yet resolvable from outside. What is resolvable is the accounting question underneath it: at $264 the stock trades at **21× reported** trailing earnings and **~34× on operating earnings**, and generates **negative** free cash flow. The market is pricing the first number.
-
----
-
-## Key Stats Snapshot
-
-| Metric | Value | Notes |
-|--------|-------|-------|
-| Live Price | **$264.16** | August 19, 2026, 3:02 PM EDT ([Yahoo Finance](https://finance.yahoo.com/quote/AMZN/)) |
-| 52-Week Range | **$196.00 – $287.20** | High set August 3, 2026 |
-| % From 52-Wk High | **–8.0%** | Faded after crossing $3T |
-| % Above 52-Wk Low | +34.8% | |
-| Market Cap | **≈$2.849T** | Crossed **$3T for the first time on August 3, 2026**, since retraced |
-| **Q2 FY26 Net Sales** | **$200,606M** | **+20% YoY** — first $200B quarter |
-| **Q2 FY26 Operating Income** | **$27,461M** | **+43% YoY** |
-| **Q2 FY26 Net Income** | **$62,647M** | ⚠️ Includes a **~$50.5B non-cash Anthropic revaluation** |
-| **Q2 FY26 Diluted EPS** | **$5.75** | On 10,903M diluted shares — **not an operating result** |
-| **Q2 FY26 AWS Revenue** | **$42,232M** | **+37% YoY — fastest in 18 quarters**; $169B annualized run rate |
-| **Q2 FY26 AWS Op Income** | **$16,621M** | **+64% YoY**; **39.4% margin** |
-| **AWS Backlog** | **$496B** | Contracted, not yet recognized |
-| Q2 FY26 North America Op Income | $9.1B | 7.9% margin |
-| Q2 FY26 International Op Income | $1.7B | 4.1% margin |
-| **Q2 FY26 Advertising** | **$19.8B** | **+26% YoY** |
-| **Q2 FY26 Capex** | **$53.1B** | TTM capex ≈$169B |
-| **Q2 FY26 Free Cash Flow** | **–$7.7B** ⚠️ | **TTM FCF –$7.6B** — negative for the first time since FY2022 |
-| Operating Cash Flow (TTM) | $161,403M | The Anthropic gain is *removed* in the OCF reconciliation |
-| **FY2026 Capex Guide** | **≈$220B** | **Raised from ≈$200B** — higher memory/component prices plus demand |
-| **Q3 FY26 Revenue Guide** | **$197–202B** | ⚠️ Below the ≈$204.1B LSEG consensus |
-| P/E (TTM, reported) | **21.3×** | On TTM EPS $12.43 ([Yahoo Finance](https://finance.yahoo.com/quote/AMZN/)) |
-| **P/E (TTM, ex-investment marks)** | **≈34×** | TTM EPS ≈$7.82 after removing ~$62.8B of six-month marks at a ~20% tax assumption *[Estimate]* |
-| P/E (FY2027E) | ≈25.4× | FY27E EPS $10.40 *[Analyst consensus]* — **below** FY26E $12.46, because the marks roll off |
-| Dividend | None | |
-| Short Interest | <1% of float | Typical mega-cap; not a signal |
-| Analyst Consensus | 🟢 **Strong Buy** | **43 Strong Buy / 15 Buy / 2 Hold / 0 Sell** (60 analysts; [stockanalysis.com](https://stockanalysis.com/stocks/amzn/forecast/)) |
-| Median / Avg Target | **$325** / $326.07 | Range $230 – $400 |
-| **Next Earnings Date** | **October 29, 2026** | Q3 FY2026 |
-
----
-
-## Section 1 — Annual Financial Metrics
-
-| Metric | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026E |
-|--------|--------|--------|--------|--------|--------|---------|
-| Revenue | $469.8B | $514.0B | $574.8B | $638.0B | **$716.9B** | ≈$790B [consensus] |
-| YoY Growth | — | +9% | +12% | +11% | **+12%** | ≈+10% |
-| Operating Income | $24.9B | $12.2B | $36.9B | $68.6B | **$80.0B** | ≈$95B [consensus] |
-| Op Margin | 5.3% | 2.4% | 6.4% | 10.8% | **11.2%** | ≈12% |
-| AWS Revenue | $62.2B | $80.1B | $90.8B | $107.6B | ≈$130B | ≈$160B |
-| AWS Op Income | $18.5B | $22.8B | $24.6B | $39.8B | **$45.6B** | ≈$55B |
-| North America Op Income | $7.3B | –$2.8B | $14.9B | $25.0B | **$29.6B** | ≈$33B |
-| International Op Income | –$0.9B | –$7.7B | –$2.7B | $3.8B | **$4.7B** | ≈$6B |
-| Capex | $61B | $63.6B | $52.7B | $83.0B | ≈$100B *[est]* | **≈$220B (guide)** |
-| FCF | –$14.7B | –$16.9B | $32.2B | $32.9B | **$7.7B** | **negative (–$7.6B TTM)** ⚠️ |
-| EPS (Diluted) | $3.24 | –$0.27 | $2.90 | $5.53 | **$7.17** | $12.46 *[consensus, mark-inflated]* |
-| Shares (Diluted) | 10.18B | 10.24B | 10.38B | 10.59B | 10.73B | 10.90B |
-
-*Sources: [stockanalysis.com](https://www.stockanalysis.com/stocks/amzn/financials/) (FY21–25), [Q4 FY25 8-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm), 10-K segment data via SEC EDGAR.*
-
-### FY2026 Quarterly Progress
-
-| Metric | Q4 FY25 | Q1 FY26 | **Q2 FY26** | Q3 FY26E |
-|--------|---------|---------|-------------|----------|
-| Revenue | $213.4B (+14%) | $181.5B (+17%) | **$200.6B (+20%)** | $197–202B *[guide]* |
-| Operating income | $25.0B | $23.5B *[est]* | **$27.5B (+43%)** | — |
-| AWS revenue | $35.6B (+24%) | $37.6B (+28%) | **$42.2B (+37%)** | — |
-| AWS op income | — | — | **$16.6B (+64%)**, 39.4% margin | — |
-| Advertising | — | $17.24B (+24%) | **$19.8B (+26%)** | — |
-| Diluted EPS (reported) | $1.95 | $2.78 | **$5.75** ⚠️ | — |
-| Capex (cash) | — | $43.2B | **$53.1B** | — |
-| Free cash flow | — | — | **–$7.7B** | — |
-
-### Q2 FY2026 — the quarter's two halves
-
-**The operating half was excellent.** Revenue crossed $200B for the first time. AWS accelerated to **+37%**, its fastest in 18 quarters, against Street expectations near +31%, taking the annualized run rate to $169B. AWS operating income rose **+64%** to $16.6B on a **39.4% margin**, and the disclosed **backlog reached $496B** of contracted, not-yet-recognized work. Advertising added 26% to reach $19.8B. All three segments were profitable: AWS $16.6B, North America $9.1B (7.9% margin), International $1.7B (4.1%). Consolidated operating income rose 43% to $27.5B. Amazon also disclosed that its AI business and its chips business each exceed a **$25B annual run rate**, both growing triple digits.
-
-**The reported half needs unwinding.** Net income of **$62.6B** — more than triple the prior year — includes a **~$50.5B upward revaluation of Amazon's Anthropic non-voting preferred stock** (~$62.8B across the six-month period). That single non-cash, non-operating item is roughly **twice the entire quarter's operating profit**, and it is explicitly *removed* in the operating-cash-flow reconciliation. Reported diluted EPS of $5.75 is therefore not a measure of what the business earned. Applying a ~20% tax assumption to the six-month marks removes roughly **$4.61/share** from trailing EPS, taking TTM EPS from $12.43 to **≈$7.82** *[Estimate]* — which is the number the ~34× multiple in §8 is built on.
-
-**And the cash half turned negative.** Q2 capex of **$53.1B** drove quarterly free cash flow to **–$7.7B**, with trailing-twelve-month FCF at **–$7.6B** on ~$169B of TTM capex. Management raised the 2026 cash capex guide from ~$200B to **~$220B**, attributing part of the increase to **higher memory prices** — an input-cost increase rather than incremental capacity. Q3 revenue guidance of **$197–202B** landed below the ~$204.1B consensus.
-
-*Sources: [Q2 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000024/amzn-20260630xex991.htm) · [Investing.com — Q2 slides, FCF turns negative](https://www.investing.com/news/company-news/amazon-q2-2026-slides-aws-surges-37-free-cash-flow-turns-negative-93CH-4826472) · [Seeking Alpha — Q3 guide + $220B capex](https://seekingalpha.com/news/4622393-amazon-outlines-q3-net-sales-of-197b-202b-while-lifting-2026-cash-capex-to-about-220b)*
-
-### Primary Source: 10-K Segment Detail (FY2024 + multi-year MD&A)
-
-The 5-year segment evolution (FY21 → FY25) tells a clean story that aggregator headlines flatten:
-
-- **AWS op income trajectory**: $18.5B → $22.8B → $24.6B → $39.8B → $45.6B. The **FY24 step-change (+62% YoY)** was the "cost optimization attenuating" inflection Jassy flagged in the *FY23 letter*: *"By the end of 2023, we saw cost optimization attenuating, new deals accelerating, customers renewing at larger commitments over longer time periods."* AWS op margin expanded from ≈24% (FY22) to ≈37% (FY24) on operating leverage as the customer-optimization cycle ended.
-- **North America: structural turn**. NA op income went **–$2.8B (FY22) → +$29.6B (FY25)** — a **+$32B swing in 3 years**. Drivers from MD&A: regionalization of fulfillment (sub-day delivery without cost penalty), advertising operating leverage (≈50% margins on $60–70B run rate), and per-unit cost-to-serve declining for the first time since 2018 ([FY23 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders): *"In 2023, for the first time since 2018, we reduced our cost to serve on a per unit basis globally"*).
-- **International: profitability inflection**. Intl op income went **–$7.7B (FY22) → +$4.7B (FY25)** — first time profitable at scale; same regionalization playbook applied to UK / EU / India / Brazil.
-- **Capex acceleration**: $52.7B (FY23) → $83B (FY24) → ≈$100B (FY25) → **$220B (FY26 guide)** — a 4× acceleration over 3 years, and the reason free cash flow has gone negative. The FY25 letter's framing: *"We only start monetizing this capital investment many months after we spend the capital, and over many years — which leads to attractive long-term FCF and ROIC"* ([FY24 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2024-letter-to-shareholders)).
-
-The MD&A read changes the thesis from "Amazon is spending more on AI" to "Amazon's three-segment op income engine just printed +$45B in 3 years and is being entirely re-deployed into AI infrastructure with disclosed multi-year customer commitments."
-
----
-
-## Section 2 — Revenue Mix & Geographic Split
-
-### Geographic Segment Mix
-
-| Segment | FY2025 Rev | FY2025 Op Inc | **Q2 FY26 Rev** | **Q2 FY26 Op Inc** | Q2 margin |
-|---------|------------|---------------|------------|---------------|-------|
-| North America | ≈$435B (≈61%) | $29.6B | ≈$115.2B | **$9.1B** | 7.9% |
-| International | ≈$152B (≈21%) | $4.7B | ≈$41.5B | **$1.7B** | 4.1% |
-| AWS (global) | ≈$130B (≈18%) | $45.6B | **$42.2B (+37%)** | **$16.6B (+64%)** | **39.4%** |
-
-**The op-income concentration keeps tightening.** AWS produced **61%** of Q2 operating income on **21%** of revenue. North America contributed 33% on 57% of revenue, and International 6% on 21%. Every incremental point of AWS mix is worth several points of consolidated margin, which is the mechanical reason a +37% AWS quarter produced +43% consolidated operating income growth.
-
-**Forward-looking**: AWS revenue and op-income share continue rising as AI workload mix accelerates — the $496B backlog is the visibility. India and Brazil remain the highest-incremental international fronts. Tariff and trade policy primarily affects the North America retail segment.
-
----
-
-### Revenue Streams & Business Model
-
-| Stream | FY25 Approx Mix | Operating Margin Profile |
-|--------|----------------|--------------------------|
-| Online stores (1P retail) | ≈38% | Low single digit |
-| 3P seller services (FBA + commission) | ≈24% | Mid-teens |
-| AWS | ≈18% | ≈35% |
-| Advertising services | ≈10% | ≈50%+ [Estimate] |
-| Subscription services (Prime, Music, etc.) | ≈7% | Embedded value |
-| Physical stores (Whole Foods, Fresh) | ≈3% | Low single digit |
-| Other (Kuiper, devices, healthcare) | ≈1% | Currently negative |
-
-**Operating-leverage signature**: Op income mix differs sharply from revenue mix. AWS contributes ≈57% of total op income on ≈18% of revenue. Advertising at ≈10% of revenue likely contributes ≈25% of op income. The implication for valuation: a sum-of-the-parts lens on AWS + Ads alone supports much of the current $2.74T market cap, with retail effectively free.
-
-**Business-model evolution arc**:
-- **1P retail** (1995–2005)
-- **3P marketplace + Prime** (2005–2015)
-- **AWS dominance** (2015–2025)
-- **AI infrastructure / vertical AI / Kuiper / autonomous** (2025–2035 — current bet)
-
----
-
-## Section 3 — Competitive Moat & Landscape
-
-**Rating: Wide and Reinforcing.** Among the strongest in U.S. equities — three pillars (AWS, advertising, marketplace+logistics) each individually category-leading.
-
-| Source | Strength | Evidence |
-|--------|----------|----------|
-| AWS scale + switching costs | Wide | **$169B annualized run rate; $496B contracted backlog** (Q2 FY26); switching off AWS is operationally prohibitive for most enterprise tenants |
-| Custom silicon (Trainium2/Inferentia2/Trainium4) | Widening | 30–40% better price-performance vs. GPU-only stacks (FY24 letter); Trainium4 reservations placed 18 months ahead of GA (FY25 letter) |
-| Prime ecosystem | Wide | 200M+ members; 90%+ retention; bundling (shipping + Video + Music + Pharmacy + Whole Foods) is unmatched |
-| Logistics + fulfillment network | Wide | 1,500+ U.S. fulfillment / delivery facilities; per-unit cost-to-serve declining for first time since 2018 |
-| Advertising platform | Widening | **~$77B run rate, +26% in Q2 FY26**; first-party purchase data uniquely valuable; closed-loop attribution |
-| Marketplace network effects | Wide | 60%+ of e-commerce GMV is 3P sellers; sellers cannot ignore Amazon's customer base |
-
-**Vulnerabilities**:
-- AI capex ROIC — the active debate, now sharpened by FCF turning negative (§6 thesis-break trigger)
-- **Demand-funding circularity**: Amazon holds equity in two of its largest AI customers (§4). The demand is real and contracted, but it is not fully independent of Amazon's own capital
-- AWS share at ≈30% slipped from a ≈33% peak; Azure leads on Copilot-pull AI workloads — though Q2's +37% is the strongest counter-evidence in three years
-- FTC litigation — bench trial now set for **February 9, 2027** (§7)
-- Tariff / trade policy headwinds on retail
-
-### Competitive Landscape
-
-Amazon is unique in U.S. equities in that it competes across **four distinct competitor sets simultaneously** (retail, cloud, advertising, logistics). The moat differs by pillar.
-
-**Retail (e-commerce + omnichannel)**:
-
-| Peer | Market Share / Scale | Moat / Threat Vector |
-|------|---------------------|---------------------|
-| **Walmart (WMT)** | ≈$650B revenue; #1 U.S. retail; $100B+ U.S. e-commerce | Strongest direct threat in NA — omnichannel + grocery scale + Walmart+ subscription; e-commerce growth has narrowed AMZN's lead |
-| **Costco (COST)** | ≈$260B revenue; membership warehouse | Different model (in-store-anchored membership); not a direct e-commerce threat |
-| **Target (TGT)** | ≈$110B revenue | Niche apparel/home positioning; not a structural threat |
-| **Shopify (SHOP)** | $11.6B platform revenue; $378B GMV across merchants | Indirect — enables independent merchants; Shopify+merchant ecosystem effectively counter-positions AMZN's marketplace |
-| **Temu / Shein (PDD / private)** | $50B+ combined U.S. GMV (est.) | Low-price aggregator threat at the long-tail; AMZN responding with Haul |
-| **MercadoLibre (MELI)** | ≈$20B revenue; LatAm leader | International category leader; AMZN trailing in LatAm |
-
-**Cloud (IaaS / PaaS)**:
-
-| Peer | Market Share | Moat / Threat Vector |
-|------|-------------|---------------------|
-| **AWS** | ≈30% (down from 33% peak) | Service breadth, custom silicon, ecosystem |
-| **Microsoft Azure** | ≈25% (rising) | Copilot-pull AI demand; enterprise Office 365 cross-sell; OpenAI partnership |
-| **Google Cloud (GCP)** | ≈12% (rising) | Gemini AI + TPU silicon; weaker enterprise sales motion |
-| **Oracle Cloud (OCI)** | ≈3% | Niche; benefiting from OpenAI / TikTok deals; punching above weight |
-| **Alibaba Cloud** | ≈5% global, dominant in China | China-only relevance |
-
-**Advertising**:
-
-| Peer | Digital Ad Revenue (run rate) | Moat / Threat Vector |
-|------|------------------------------|---------------------|
-| **Google (GOOGL)** | $300B+ | Search + YouTube; intent-data leader |
-| **Meta (META)** | $170B+ | Social + interest-data leader |
-| **Amazon Ads** | $60–70B (growing 20%+) | First-party purchase data; closed-loop attribution unique to AMZN |
-| **TikTok / ByteDance** | $30B+ U.S. (est.) | Short-form video; Gen Z reach; regulatory risk |
-
-**Logistics**:
-
-| Peer | Scale | Moat / Threat Vector |
-|------|-------|---------------------|
-| **FedEx (FDX)** | ≈$90B revenue | B2B parcel; AMZN reduced reliance |
-| **UPS** | ≈$95B revenue | Same |
-| **USPS** | $80B+ | Last-mile rural; AMZN partner/competitor |
-| **Amazon Logistics** | Internal cost center, exists at hyperscale | Same-day / next-day breadth × speed unmatched |
-
-**How Amazon's moat differs**: The cross-pillar reinforcement is the differentiator. **Prime data feeds advertising** (closed-loop attribution); **logistics scale subsidizes retail margin** (per-unit cost-to-serve declining); **AWS profits subsidize retail capex** (the historical pattern); **Trainium custom silicon** lowers AI cost-per-token, which lowers Bedrock pricing, which pulls AI workloads to AWS. No single peer competes across more than two pillars; only Microsoft (Azure + advertising) comes close, and Microsoft has no retail/marketplace/logistics franchise.
-
-**Honest tail-risk read**: the Microsoft-versus-AWS framing has shifted materially. Q2's **+37%** — the fastest AWS growth in 18 quarters — is the strongest evidence in three years that AWS is not structurally losing the AI workload race, and the OpenAI relationship (§5) means OpenAI capacity no longer clusters exclusively on Azure. The sharper tail risk now runs the other way: if AI infrastructure demand proves cyclical rather than secular, Amazon has committed ~$220B a year against it, holds equity in the customers driving it, and has negative free cash flow while it waits. AWS share trend versus Azure remains the cleanest real-time indicator; **Q3's AWS growth rate against the +37% comp is the single most important number on October 29.**
-
----
-
-## Section 4 — Management & Leadership
-
-**CEO**: Andy Jassy — Bezos-designated successor, former AWS chief. As CEO since 2021, he navigated the post-COVID retail re-balancing, drove cost discipline (27,000 corporate role cuts, [FY22 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2022-letter-to-shareholders)), engineered the FY24 AWS reacceleration, and has now committed the company to the $200B FY26 AI infrastructure cycle.
-
-**Founder**: Jeff Bezos — Executive Chair, ≈9% shareholder. Out of day-to-day operations but the cultural anchor; Bezos's *2020 final letter* succession line — *"Andy is brilliant and has the highest of high standards. I guarantee you that Andy won't let the universe make us typical"* — was the explicit blessing.
-
-**CFO**: Brian Olsavsky — long-tenured, credible.
-
-**Founder**: Jeff Bezos — Executive Chair, ≈9% shareholder; out of day-to-day operations but the cultural anchor.
-
-**[Outsider grade](../../frameworks/outsiders.md) — Reinvestor, with a new caveat**: Bezos's FCF-per-share and decentralized "two-pizza" doctrine is Outsider canon, and minimal buybacks are *consistent* with the rule when reinvestment IRR genuinely exceeds the alternative. But the capital being deployed in 2026 is a different kind. The **$50B OpenAI investment — completed with a final $35B tranche in July 2026 — is capital placed into a customer that then committed to $100B+ of AWS purchases over eight years.** That is closer to vendor financing than to the 2007–2015 AWS build, and it makes reported returns harder to audit from outside: Amazon books the AWS revenue, holds the equity, and marks the equity to market. The ~$50.5B Anthropic revaluation this quarter is the same structure running through the income statement. None of this is improper, and the demand is contracted — but "reinvestment IRR exceeds the alternative" is a claim that becomes much harder to verify when the company is on both sides of the transaction. Grade held at Reinvestor; the countercyclical-repurchase test remains untested and is now further away, since negative FCF removes the capacity for one.
-
-**Capital allocation track record**:
-- **AWS**: ≈$300B+ cumulative reinvestment 2007–2025; built the most profitable cloud business in history
-- **Logistics**: ≈$200B+ cumulative; built unparalleled fulfillment network
-- **AI capex**: **≈$220B FY26 guide** (raised from ≈$200B) — the bet of the next decade
-- **AI equity stakes**: Anthropic (~$8B+ invested, revalued upward ~$50.5B in Q2 FY26) and **OpenAI ($50B — $15B initial plus a $35B tranche completed July 2026)**, alongside an AWS agreement expanded by $100B over eight years and a 2 GW Trainium commitment
-- **Buybacks**: Modest historically; $10B authorization (low priority) — and negative FCF now precludes scale repurchase
-- **Dividend**: None
-- **M&A**: MGM ($8.45B, 2022), One Medical ($3.9B, 2023), iRobot (terminated by EU); mixed track record
-
-**Insider activity (last 90 days)**: CEO Andy Jassy has been a consistent seller under a **Rule 10b5-1 plan adopted November 14, 2025** — 31,000 shares at $255.00 on April 17, 31,352 shares for $8.62M on May 4, and 20,000 shares (~$5M) on May 21, 2026. He retains ≈2.28M shares. Bezos continues routine pre-announced 10b5-1 sales. All of it is scheduled and non-interpretive; the notable point is the *absence* of any discretionary open-market buying by any officer across a period in which the stock crossed $3T and then fell 8%.
-
-### Recent Management Commentary — Primary Source Synthesis
-
-#### Verbatim quotes mapped to investment relevance
-
-- 🟢 *"We're not investing approximately $200 billion in capex in 2026 on a hunch... We already have customer commitments for a substantial portion of it"* ([FY25 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders)) — **Investment relevance**: this was the single most important sentence Jassy had written in four years, and Q2 FY2026 substantiated it — the previously-undisclosed commitments were quantified as a **$496B AWS backlog**, which is what the market bought on July 31. Two caveats now attach: the capex figure itself has since been raised to **≈$220B**, partly on memory-price inflation rather than added capacity, and a portion of the committed demand comes from AI labs Amazon has itself capitalised (§5).
-- 🟢 *"A significant chunk of Trainium4, which is still about 18 months from broad availability, has already been reserved"* ([FY25 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders)) — **Relevance**: Forward-reservation evidence is the cleanest leading indicator that custom silicon has demand pull, not just push.
-- 🟡 *"AWS's AI revenue run rate is over $15 billion in Q1 2026 (nearly 260 times larger)"* (Jassy April 9, 2026 commentary) — **Relevance**: Disclosed AI revenue scale; Street under-models this.
-- 🟢 *"Trainium2 chips offer 30-40% better price-performance than the current GPU-powered compute instances generally available today"* ([FY24 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2024-letter-to-shareholders)) — **Relevance**: Specific quantified moat statement — the cost-per-token advantage.
-- 🟡 *"By the end of 2023, we saw cost optimization attenuating, new deals accelerating, customers renewing at larger commitments over longer time periods"* ([FY23 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders)) — **Relevance**: The exact early signal of the AWS reacceleration that drove FY24 op income +62%; Jassy's framing was 6+ months ahead of the print.
-- 🟢 *"In 2023, for the first time since 2018, we reduced our cost to serve on a per unit basis globally"* ([FY23 letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders)) — **Relevance**: Inflection point on retail margin structure — the FY23 → FY25 NA op income +$15B is the operationalization.
-- 🟡 *"It remains Day 1"* ([FY20 final Bezos letter](https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders)) — **Relevance**: Cultural continuity anchor; Jassy's *FY25 letter* explicitly references the 1997 letter — *"What's written there is as true today as it was in 1997"* — closing the cultural-continuity loop.
-
-#### 5-Year Capital Allocation Arc (FY2020 Bezos final → FY2025 Jassy fourth)
-
-| Letter (FY) | Author | Capital Allocation Frame | Key Quote |
+| Date | Amazon | Microsoft | S&P 500 |
 |---|---|---|---|
-| FY20 | Bezos (final) | Day 1 + customer-obsession + succession blessing | *"It remains Day 1."* / *"Andy won't let the universe make us typical."* |
-| FY21 | Jassy (first) | Iterative innovation; COVID-era fulfillment doubled in 24 months | *"Iterative innovation creates magic for customers."* |
-| FY22 | Jassy | **Restraint cycle** — 27,000 corporate role cuts; AWS sales helping customers optimize spend | *"We took a deep look across the company, business by business, invention by invention."* |
-| FY23 | Jassy | **Reacceleration signal** — cost optimization attenuating; cost-to-serve down for first time since 2018 | *"...new deals accelerating, customers renewing at larger commitments..."* |
-| FY24 | Jassy | **AI build-out announced** — Trainium2 quantified; AWS AI multi-billion run rate | *"We only start monetizing this capital investment many months after we spend the capital, and over many years..."* |
-| FY25 | Jassy | **$200B FY26 capex anchored to customer commitments** — Trainium4 18-mo reservations | *"We're not investing approximately $200 billion in capex in 2026 on a hunch."* |
+| 2026-07-29 | 100 | 100 | 100 |
+| 2026-08-14 | 116 | 127 | 106 |
+| 2026-09-04 | 114 | 128 | 106 |
+| 2026-09-25 | 110 | 132 | 106 |
+| 2026-10-16 | 110 | 136 | 105 |
+| 2026-11-06 | 114 | 136 | 101 |
+| 2026-11-27 | 112 | 127 | 100 |
+
+What fell is the cash. In the twelve months to September 30 Amazon generated $168.3 billion of operating cash flow and spent $210.7 billion on property and equipment, net of proceeds. Free cash flow was minus $42.4 billion, against plus $14.8 billion a year earlier. Since December the company has raised about $112 billion of long-term debt, taking the face value from $68.8 billion to $180.9 billion, and it has put $50 billion into OpenAI. It says that 2027 capex will be "meaningfully more" than the $220 billion planned for 2026. That leaves two questions, and I think the market has only priced the first. Is the demand real? Yes: the backlog is growing at triple digits. Is it still a good price for what it costs to meet that demand?
+
+This piece starts with the three segments and what the nine-month record says. It then takes the debate that decides the stock, whether capex of $220 billion and rising earns a return that justifies a debt-funded build, from management's own words and the numbers. A second chapter looks at the backlog, its largest customers, and the equity stakes Amazon holds in two of them. After that come management, capital allocation and incentives, then valuation. The last question is the one every chapter feeds: at $254.12, does Amazon pay 13% a year?
+
+### Business Overview
+
+Amazon reports three segments, and the mix is the whole story.
 
-The arc reveals a deliberate cadence: restraint (FY22) → reacceleration signal (FY23) → AI build-out (FY24) → demand-anchored mega-capex (FY25). Each year's letter front-ran the next year's print, and FY2026 continued the pattern — Q2's +37% AWS acceleration and $496B backlog are exactly what the FY25 letter implied. This remains an unusually high-fidelity letter arc and the strongest single argument for trusting management's read of demand. What the arc does *not* address, and what the FY26 letter will need to, is the financing structure that has grown up alongside it: equity stakes in customers, and the first sustained period of negative free cash flow since FY2022.
+- **AWS** is cloud infrastructure and, increasingly, AI inference and training capacity. It is 23% of Q3 revenue, 63% of Q3 operating income and the reason capex is $220 billion.
+- **North America** is the US and Canadian stores (first-party sales and third-party seller services), advertising, Prime and other subscriptions. It earns a 7.7% margin on $113 billion a quarter.
+- **International** is the same model abroad. It earns 3.7%.
 
----
+| $ Million | FY2025 | Q3 2025 | Q2 2026 | Q3 2026 | 9M 2026 | Q4 2026 guide |
+|---|---|---|---|---|---|---|
+| **AWS** |  |  |  |  |  |  |
+|  Revenue | 128,725 | 33,006 | 42,232 | 45,984 | 125,803 | — |
+|  Growth | +20% | +20% | +37% | +39% | +35% | — |
+|  Operating income | 45,606 | 11,434 | 16,621 | 17,773 | 48,555 | — |
+|  Operating margin | 35.4% | 34.6% | 39.4% | 38.7% | 38.6% | — |
+| **North America** |  |  |  |  |  |  |
+|  Revenue | 426,305 | 106,267 | 116,177 | 112,852 | 333,172 | — |
+|  Growth (ex-FX) | +10% | +11% | +16% | +6% | +11% | — |
+|  Operating income | 29,619 | 4,789 | 9,123 | 8,723 | 26,113 | — |
+|  Operating margin | 6.9% | 4.5% | 7.9% | 7.7% | 7.8% | — |
+| **International** |  |  |  |  |  |  |
+|  Revenue | 161,894 | 40,896 | 42,197 | 43,108 | 125,094 | — |
+|  Growth (ex-FX) | +11% | +10% | +15% | +8% | +13% | — |
+|  Operating income | 4,750 | 1,199 | 1,717 | 1,580 | 4,721 | — |
+|  Operating margin | 2.9% | 2.9% | 4.1% | 3.7% | 3.8% | — |
+| **Total revenue** | 716,924 | 180,169 | 200,606 | 201,944 | 584,069 | 240,000–247,000 |
+| **Operating income** | 79,975 | 17,422 | 27,461 | 28,076 | 79,389 | 28,500–33,500 |
+|  Operating margin | 11.2% | 9.7% | 13.7% | 13.9% | 13.6% | ≈12–14% |
+|  Advertising (inside NA and Intl) | ≈68,600 `[Estimate]` | 17,703 | 19,809 | 19,637 | 56,689 | high-teens growth |
 
-## Section 5 — Strategic Growth Initiatives
+*[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) (six-quarter supplemental table) and the Q4 2025 results [8-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm); FY2025 segment totals are the sum of reported quarters. Q4 guide is `[Management guidance]`. Advertising is a revenue line carried in North America and International; FY2025 advertising is the sum of four quarterly releases as recalled `[Estimate]`; 9M 2026 sums Q1 17,243, Q2 19,809, Q3 19,637.*
 
-1. **AWS AI infrastructure** — **≈$220B FY2026 capex**; AI business now **>$25B annual run rate growing triple digits**; **$496B contracted backlog**; targeting "meaningful leader" position
-2. **Custom silicon (Trainium2/4, Inferentia2)** — chips business independently **>$25B run rate, triple-digit growth**; Trainium4 reservations placed 18 months ahead of general availability
-3. **OpenAI strategic partnership** — the largest new initiative this pass. Amazon invested **$50B** ($15B initial, **final $35B tranche completed July 2026**) as part of a $110B round alongside SoftBank and NVIDIA at a $730B pre-money valuation. In parallel, the existing $38B AWS agreement was **expanded by $100B over eight years**, with OpenAI committing to consume **2 gigawatts of Trainium capacity**. Analysts estimate ≈$17B/yr of incremental AWS revenue if spread evenly — roughly **11% of AWS's expected 2026 revenue** ([GeekWire](https://www.geekwire.com/2026/amazon-invests-50b-in-openai-deepens-aws-partnership-with-expanded-100b-cloud-deal/); [Amazon](https://www.aboutamazon.com/news/aws/amazon-open-ai-strategic-partnership-investment)). **Read**: strategically this ends the "OpenAI is a Microsoft asset" framing and puts Amazon silicon inside the most-watched AI workload in the world. Financially it is the clearest instance of the circularity flagged in §3 and §4 — Amazon's capital funding Amazon's revenue
-4. **Anthropic partnership** — $8B+ invested; Claude on AWS; the stake was revalued upward **~$50.5B** in Q2 FY26 (§1), which is what produced the headline earnings number
-4. **Advertising scale-up** — $60–70B run rate growing >20% YoY; ≈50% op margin
-5. **Prime Video / MGM monetization** — Ad-supported tier; sports rights (NFL Thursday Night, UEFA Champions League EU per FY24 letter)
-6. **Kuiper LEO satellites** — Multi-billion-dollar deployment underway; Starlink competitor
-7. **Healthcare** — One Medical + Amazon Pharmacy + RxPass; long-fuse optionality
-8. **Robotics / Zoox** — Autonomous robotaxis; 750K+ fulfillment robots already deployed
-9. **International e-commerce** — India, Brazil; first year of profitable Intl segment scale (FY25)
+![Share of Amazon revenue and operating income from AWS, North America and International, nine months and the third quarter of 2026](report/charts/mix.svg)
 
----
+*[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm). Built with Claude.*
 
-## Section 6 — Key Risks
+| Period | AWS | North America | International | Total ($M) |
+|---|---|---|---|---|
+| Revenue 9M 2026 | 125,803 (22%) | 333,172 (57%) | 125,094 (21%) | 584,069 |
+| Op. income 9M 2026 | 48,555 (61%) | 26,113 (33%) | 4,721 (6%) | 79,389 |
+| Revenue Q3 2026 | 45,984 (23%) | 112,852 (56%) | 43,108 (21%) | 201,944 |
+| Op. income Q3 2026 | 17,773 (63%) | 8,723 (31%) | 1,580 (6%) | 28,076 |
 
-Material risks only, per Rule #23 — boilerplate ("we may not retain key personnel," "cyber-attacks may harm our business," "our results may fluctuate") dropped.
+Three accounting points matter before the debate.
 
-| Risk | Impact | Probability | Notes |
-|------|--------|-------------|-------|
-| ⚠️ **Reported earnings quality — investment marks dominate net income** | High | **New this pass** | Q2 FY26 net income $62.6B included a **~$50.5B non-cash Anthropic revaluation**, ~2× the quarter's operating profit. The stock screens at 21× trailing and is ~34× on operating earnings (§8). Marks are volatile and can reverse: a future *down*-round at Anthropic or OpenAI would run through the income statement with the same magnitude. **Not priced in** — the market is anchoring on the reported multiple (Rule #23(b)) |
-| ⚠️ **Free cash flow negative while capex compounds** | High | 45% | TTM FCF **–$7.6B**; 2026 capex raised $200B → **$220B**, partly on *memory-price inflation* rather than added capacity. A capital-light-platform thesis is hard to defend on negative FCF. **Not priced in** (Rule #23(d)) |
-| ⚠️ **Demand-funding circularity (OpenAI / Anthropic)** | High | 30% | Amazon holds equity in two of its largest AI customers and books both the revenue and the mark-up (§4, §5). If AI-lab funding conditions tighten, revenue growth and investment marks would deteriorate *together* rather than independently — a correlation the market is not modelling. **Not priced in** [NEW in Q2 FY26] |
-| ⚠️ AI capex ROIC disappoints (large discretionary investment) | High | 30% | ≈$220B FY26 is >4× FY23; multi-year payback; tied to the §13 thesis-break triggers (Rule #23(d)) |
-| ⚠️ AWS share loss to Azure on AI workloads | Medium | 20% ↓ | Lowered from 35%: Q2's **+37%** (fastest in 18 quarters) plus the OpenAI capacity commitment is the strongest counter-evidence since the debate began |
-| ⚠️ Tariff / trade policy headwinds on retail | Medium | 50% | 2026 dynamics flagged ([Capital.com](https://capital.com/amazon-stock-price-forecast)); compresses NA retail margin |
-| ⚠️ FTC structural remedy ordered (marketplace separation) | High | 15% | Bench trial **moved from October 13, 2026 to February 9, 2027**; partial dismissal already granted. Slow-moving structural tail risk |
-| ⚠️ EU DMA / DSA tightening | Medium | 35% | Manageable but cost; pre-priced |
-| ⚠️ Anthropic strategic disruption (pivot to GCP / independence) | Medium | 15% | Anthropic could renegotiate; AMZN's stake mitigates commercially — but that same stake is now what makes the earnings exposure large |
-| ⚠️ Recession / consumer slowdown | Medium | 25% | Retail margin compression; AWS optimization cycle redux |
+First, **net income is not the business.** Nine-month net income was $113.6 billion, of which $68.4 billion was non-operating gains, nearly all of it marks on Amazon's Anthropic holdings (the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) says upward adjustments on private equity investments were $62.9 billion). In Q3 itself the marks were small, and net income of $20.7 billion was 2% below last year's $21.2 billion, which had a $9.5 billion Anthropic gain in it. I therefore use EPS excluding marks throughout and value the stakes as separate lines in the valuation chapter. FY2026E EPS on that basis is $7.75, against $9.60 of consensus and $10.42 of reported GAAP for nine months.
 
-**5-Year Risk Factor Evolution synthesis** (FY20 → FY24 10-Ks): Across the 5-year window, three risk-factor categories materially shifted in management's framing. **(1) AI / generative AI** appeared as a discrete risk-factor category in the FY23 10-K and was elevated to a top-tier risk in FY24 — 1–2 years ahead of where most peer 10-Ks added comparable language. **(2) Antitrust / regulatory** language broadened in FY22–FY23 to reflect the FTC suit (2023) and EU DMA. **(3) Capex / data-center concentration** language was added in FY24 explicitly tying infrastructure spend to demand-realization risk — the first time AMZN itself flagged the capex-ROIC question in its own risk factors. Removed/de-emphasized over the window: COVID-era logistics overcapacity language (peaked FY21–22, removed by FY24). The implication for the thesis: Amazon's own management has been the earliest signal of the capex-ROIC debate, having added the Item 1A language in FY24 before the market began stress-testing it.
+Second, **the Prime Day shift distorts the quarter.** Prime Day moved into Q2 for most large countries, so Q3 revenue growth of 12% would have been about 400 basis points higher without it, and advertising growth of 12% was held down by 850 basis points from the shift, by NBA timing and by a tough search-marketing comparison (Jassy, Q3 call). Management expects ads to grow in the high teens in Q4.
 
----
+Third, **free cash flow here means operating cash flow less purchases of property and equipment net of proceeds.** It excludes finance-lease additions ($4.5 billion TTM) and equipment received but not yet paid for ($26.8 billion TTM increase, which sits in payables). Both flatter the cash number. The real draw on the balance sheet is a little larger.
 
-## Section 7 — Industry-Specific Macro Analysis
+### AWS at 40%, and What It Costs
 
-**Cloud TAM**: Global cloud infrastructure ≈$300B in 2025; projected $800B–1T by 2030 with AI-as-a-service the dominant new layer. AWS at ≈30% of IaaS/PaaS.
+#### Where things stand
 
-**E-commerce TAM**: Global e-commerce ≈$6.5T retail GMV; Amazon at ≈$700B (1P+3P) ≈ ≈10% global share. U.S. e-commerce share of total retail ≈22% and rising. Per *FY25 letter*: *"Roughly 80% of global retail sales still happens in physical stores. That will change."*
+| Unit economics | Value | What it tells me |
+|---|---|---|
+| Unit of value | Retail: a paid unit shipped (and a Prime member). AWS: a dollar of compute, storage or inference consumed, under a long contract | Two businesses on one balance sheet: units × cost to serve, and consumption × price per unit |
+| Paid units, Q3 | +12% (Q2 +17%; Prime Day shifted into Q2); shipping cost +11%, +8% ex fuel and line-haul | Cost to serve is falling again: per-unit cost down for a fourth year (Jassy) |
+| Net sales per employee | $797B TTM ÷ 1.64M employees ≈ $487K; employees +4% | Headcount is growing again after the 2022–23 cuts; the labor-to-capital swap is happening in AWS, not in retail |
+| AWS run rate and backlog | $184B run rate; backlog **$578B** (Q2: $496B), weighted-average remaining life **6.1 years** | About $95B a year if it converted evenly; the backlog plus usage must still carry 40% growth |
+| Lab commitments inside the backlog | OpenAI $38B + $100B over 8 years; Anthropic >$100B over 10 years | At least **≈41%** of the backlog is two customers in which Amazon also owns equity `[Derived]` |
+| Cash capex (net of proceeds) | TTM **$210.7B** (26% of revenue); Q3 $75.9B; FY2021 $55.4B (12%) | Capital intensity has more than doubled in five years |
+| Revenue per $ of year-end net PP&E | FY2021 2.9 → FY2023 2.8 → FY2025 2.0 → Sep 2026 **1.6** | The capital is growing faster than the revenue it supports; the lag is partly construction in progress `[Derived]` |
+| Depreciation and amortization | TTM $79.4B against net capex $210.7B | Depreciation will keep climbing for years even if capex stops rising |
+| Stores profit per paid unit | NA op income $8.7B ÷ units; margin 7.7% (TTM 8.2%), up ≈10 pts in a few years (Jassy) | The retail margin story is a 6-year compounding of cost to serve, ads and mix |
 
-**Digital advertising TAM**: ≈$650B globally; Amazon at a **≈$77B run rate growing 26%** = a clear top-3 platform.
+*Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm), [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json). The OpenAI and Anthropic commitment figures are announced increments and the share of the backlog is a derived floor, because the 10-Q does not split the $578B by customer. Revenue per net PP&E uses year-end net property and equipment and trailing revenue `[Derived]`.*
 
-**Structural drivers**:
-1. AI compute demand inflection — hyperscaler capex pulled forward 18–24 months
-2. Custom silicon economics — vertical integration matters at hyperscale
-3. Enterprise AI adoption ≈10% penetration; multi-year ramp ahead
-4. Sovereign AI — government / regional AI infrastructure demand emerging
+The case for AWS has not looked this strong since this wiki began following the company. Growth has accelerated six quarters in a row, from 17% to 39%, and operating margin has gone from 33% to 39%. Management now says AWS will grow "north of 40%" in both 2027 and 2028. Backlog is up from $496 billion a quarter earlier.
 
-**Regulatory environment**: **FTC v. Amazon** — the monopoly case brought by the FTC, 18 state attorneys general and Puerto Rico is now scheduled for a **bench trial beginning February 9, 2027**, delayed from an original October 13, 2026 date. Judge John H. Chun granted Amazon's motion to dismiss in part and denied it in part, so the core monopoly-maintenance claims proceed ([Bloomberg Law](https://news.bloomberglaw.com/antitrust/amazon-poised-for-late-2026-trial-in-ftc-monopoly-power-lawsuit)). Separately, Amazon began issuing claim notices in January 2026 under a **$2.5B settlement** over Prime enrollment and cancellation practices, and settled an FCRA matter for $2.25M in June 2026 (immaterial). EU DMA / DSA — manageable cost. **Net read for the thesis**: the trial delay pushes the structural-remedy tail risk out of the current review horizon entirely; it is a 2027 event, not a 2026 one.
+The funding picture has changed just as fast.
 
----
+| $ Billion | FY2024 | FY2025 | TTM Sep 2026 | Comment |
+|---|---|---|---|---|
+| Operating cash flow | 115.9 | 139.5 | 168.3 | +29% a year |
+| Purchases of property and equipment, net of proceeds | −77.7 | −128.3 | −210.7 | Q3 alone −75.9 |
+| **Free cash flow** | 38.2 | 11.2 | **−42.4** | Q2 TTM −7.6; Q3 2025 TTM +14.8 |
+| Acquisitions, non-marketable investments and other | −3.7 | −19.3 | −65.2 | Includes $50B of OpenAI preferred stock |
+| Long-term debt raised (proceeds) | n/m | ≈0.7 | 130.0 | Six note offerings and a $17.5B term loan since March |
+| Long-term debt, face value, period end | ≈57.6 | 68.8 | **180.9** | Weighted-average life of the notes 13.9 years |
+| Cash and marketable securities | 101.2 | 123.0 | 114.2 | Cash $55.8B + securities $58.4B |
+| Interest expense (quarter) | n/m | 0.5 (Q3 2025) | 1.7 (Q3 2026) | Capitalized interest not shown; cash interest TTM $2.6B |
+| Leases not yet commenced | — | — | 164.9 | Data center leases signed, not yet started; 10-Q commitments table |
+| Property and equipment purchase obligations | — | — | 159.6 | $14.0B due within a year, $63.9B in the next |
+| Total commitments in the 10-Q table | — | — | 883.6 | Includes debt, leases and purchase obligations |
 
-## Section 8 — Valuation & Comparable Analysis
+*[Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) cash flow statement; [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) Note 5 (debt) and the commitments table; FY2024 and FY2025 from the [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json) and reported free cash flow. FY2024 debt is XBRL long-term debt plus current portion. Net debt including leases per [StockAnalysis](https://stockanalysis.com/stocks/amzn/statistics/) is $190.6B.*
 
-### Current Multiples (August 19, 2026 — $264.16 / ≈$2.849T market cap)
+#### Management's narrative
 
-| Metric | Value | Notes |
-|--------|-------|-------|
-| P/E (TTM, **reported**) | **21.3×** | On TTM EPS $12.43 — the number screeners show |
-| **P/E (TTM, ex-investment marks)** | **≈34×** | On TTM EPS ≈$7.82, removing ~$62.8B of six-month marks at a ~20% tax assumption *[Estimate]* — **the honest trailing multiple** |
-| P/E (FY2026E) | ≈21.2× | $12.46 consensus — also mark-inflated |
-| **P/E (FY2027E)** | **≈25.4×** | **$10.40** consensus. Note FY27E EPS is *below* FY26E: the Street already models the marks rolling off |
-| EV / Revenue (FY26E ≈$795B) | ≈3.6× | |
-| **FCF Yield** | **negative** ⚠️ | TTM FCF –$7.6B; capex ≈$220B for 2026 |
-| Median / Avg Analyst PT | **$325** / $326.07 | Range $230 – $400 ([stockanalysis.com](https://stockanalysis.com/stocks/amzn/forecast/)) |
+Andy Jassy made the case on the October 29 call, and it has three parts: demand, payback and funding. On demand, in his prepared remarks:
 
-**The two-multiple problem is the whole valuation debate.** At 21× trailing earnings Amazon looks like the cheapest US mega-cap platform. At ~34× on operating earnings it looks fully priced against its own history. The gap is entirely the Anthropic revaluation, and the cleanest confirmation that this is not a semantic quibble is that **consensus FY2027 EPS ($10.40) sits below consensus FY2026 EPS ($12.46)** — the Street is explicitly modelling a decline in reported earnings as the marks stop repeating. A company whose forward EPS falls while revenue grows 20% and operating income grows 43% is a company whose reported earnings are being carried by something other than operations.
+> "AWS grew 39.3% year-over-year, accelerating for the sixth straight quarter, our fastest growth in nearly five years. Backlog is $578 billion, growing triple digits year-over-year and well-diversified. We're installing an AI accelerator about every 14 seconds, and almost as fast as we install capacity, customers are gobbling it up."
+> — Andy Jassy, CEO, Q3 2026 earnings call, October 29, 2026
 
-### Peer Comparison
+On payback and returns:
 
-| Company | P/E (NTM) | EV/Revenue (NTM) | FCF | 2026 cloud growth |
-|---------|-----------|------------------|-----|------|
-| AMZN | ≈25.4× (FY27E) | ≈3.6× | **negative** | **AWS +37%** |
-| MSFT | ≈32× | ≈10× | positive | Azure — Copilot-pull |
-| GOOGL | ≈22× | ≈5× | positive | GCP rising off a smaller base |
-| WMT | ≈30× | ≈0.9× | positive | n/a |
+> "We continue to accelerate our CapEx payback and have even more conviction than we already had that the investment we're making in AWS will yield a much larger revenue and free cash flow-generating business than we would have imagined a couple of years ago, with strong return on invested capital."
+> — Andy Jassy, same call
 
-**Assessment**: on a *forward* basis — the only basis not distorted by the marks — Amazon at ≈25× FY27E is cheaper than Microsoft and roughly in line with Google, while growing AWS faster than either grew their clouds this year. That is a real argument. The counterweight is equally real: Amazon is the only name in this set generating **negative** free cash flow, and its forward earnings estimate declines year-over-year. Sum-of-the-parts still brackets the price — **AWS at 30–35× its ~$66B annualized operating income ≈ $2.0–2.3T, advertising at 20× ≈ $400B, retail and other ≈ $300–500B** aggregates to roughly $2.7–3.2T against a $2.85T market cap — but note that this arithmetic has AWS carrying essentially the entire enterprise value, which is a concentrated way to own a company that also runs the world's largest retailer.
+And when Doug Anmuth of JPMorgan asked what capex 40% growth would require, Jassy gave the clearest statement of the strategy:
 
----
+> "Would it be more convenient if this type of acceleration and opportunity happened over 25 years and you could spread the CapEx over 25 years? Yeah, it might be more convenient, but that's not the world that we live in, and that's not the opportunity. We can fund this plan. I think it will forever change the size of Amazon. It will forever change our revenue, it will forever change our free cash flow."
+> — Andy Jassy, in answer to Doug Anmuth, same call
 
-## Section 9 — Catalyst & Sentiment Tracker
+He added that visibility is good: "We have very good visibility into 2027 and 2028 and some of 2029 too, with respect to what customers want in those really big chunks of capacity," because gigawatt-sized blocks "are reserved well in advance". On structure he argued that Amazon owns or long-leases most of its capacity, and that "Neoclouds are about 3,500 basis points worse in operating margin than if you long lease them." Brian Olsavsky, the CFO, gave the one cautious note: "the outsized growth of AI puts margin pressure on the business as a whole because the margins are lower there," with "headwinds from component pricing".
 
-### Live Price & Positioning
+This is a strong argument, and I take most of it at face value. The demand is contracted. The margin evidence is real. The custom silicon advantage is real. Amazon has the longest record of any company at building infrastructure ahead of demand and then growing into it.
 
-- **Price**: $264.16 (August 19, 2026, 3:02 PM EDT) — [Yahoo Finance](https://finance.yahoo.com/quote/AMZN/); day range $258.58–$265.15, prior close $259.45
-- **52-week range**: **$196.00 – $287.20** | **–8.0%** from the high | **+34.8%** above the low
-- **Market cap**: ≈$2.849T — **crossed $3 trillion for the first time on August 3, 2026**, then retraced
-- 📈 **Post-earnings path**: +9.15% after-hours on July 30, then **+15.32% on July 31** — one of the largest single-day moves in the company's history, and it happened *despite* Q3 revenue guidance landing below consensus. The $496B backlog disclosure is what investors bought
+#### Poking holes in it
 
-### Analyst Consensus (as of August 19, 2026)
+**The first hole is the cash arithmetic, which management did not address and no analyst asked about.** Six analysts asked questions on the call: on the growth rate, on how to reach a trillion dollars, on margins and grocery, on Bedrock and Trainium, on the capex required and on Bedrock economics. None asked about free cash flow, the debt, or the Anthropic and OpenAI stakes. Jassy's "we can fund this plan" is the only answer, and it is an assertion. TTM operating cash flow of $168.3 billion is growing 29%, which is fast, but net capex grew 82%. Q3 alone spent $75.9 billion against $42.4 billion of operating cash flow.
 
-- **Aggregate rating**: 🟢 **Strong Buy** — **43 Strong Buy / 15 Buy / 2 Hold / 0 Sell / 0 Strong Sell** across 60 analysts ([stockanalysis.com](https://stockanalysis.com/stocks/amzn/forecast/))
-- **Median target**: **$325** (+23.0%) | **Average**: $326.07 (+23.4%) | **Range**: $230 – $400
-- **Not a single analyst rates AMZN a Sell.** That is the most important sentiment fact on this page
+**The second hole is depreciation.** Trailing depreciation and amortization is $79.4 billion; trailing net capex is $210.7 billion; and Jassy describes the chips as used "over five to six years". On my rough rule (the unit table below) each year of $200 billion capex adds about $28 billion of annual depreciation, so the line plausibly passes $130 billion within two years `[Estimate]`. AWS operating income of $17.8 billion a quarter absorbs that only if revenue grows as management says. Olsavsky said so himself: AI is lower margin than core, and "we expect AWS operating margins to fluctuate". I model the AWS margin falling from 38% to 33% in the Base. If it ends near 36% the Bull is the right case; if it ends near 24%, it is the Bear.
 
-| Date | Firm | Action | Target |
-|------|------|--------|--------|
-| 2026-08-18 | Bank of America (Justin Post) | Maintained Buy | — |
-| 2026-08-17 | Morgan Stanley (Brian Nowak) | Maintained Buy | $335 |
-| 2026-08-11 | DBS (Sachin Mittal) | Maintained Buy | $332 |
-| 2026-08-10 | **Goldman Sachs** (Eric Sheridan) | 🟢 **PT raised** | $335 → **$375** |
-| 2026-08-05 | J.P. Morgan (Doug Anmuth) | Maintained Buy | $365 |
+**The third hole is concentration.** At least 41% of the $578 billion backlog is two customers, OpenAI ($38 billion plus $100 billion over eight years) and Anthropic (more than $100 billion over ten years), and Amazon also owns equity in both. Jassy calls the backlog "well-diversified", and the release lists new agreements with Meta, NVIDIA, Salesforce, Oracle and others, so the rest of the book is real. But the two labs are the part that scales fastest and the part that depends on outside funding. The second debate covers this.
 
-**Pattern**: uniformly positive, with post-Q2 targets clustering $330–375 and Goldman's raise the most aggressive. The absence of a single Sell rating across 60 analysts, combined with a stock that just touched $3T, is the definition of consensus-long positioning — which is precisely why the Behavioral lens (§10) scores Weak. There is no one left to convert.
+**The fourth hole is that payback is a claim, not a disclosure.** "We're continuing to move that left," Jassy said of infrastructure break-even. A break-even that keeps moving left is a good sign. It is also unaudited: Amazon does not disclose AWS invested capital, capex by segment or the useful life it applies to AI accelerators on the call, so no outsider can check the return. The table below turns the argument into arithmetic.
 
-### Short Interest
+| Per $100 of new AWS capex, steady state | Weak | Mid | Strong |
+|---|---|---|---|
+| Annual revenue the $100 supports | 35 | 50 | 75 |
+| Depreciation (70% servers and chips over 5.5 years, 30% buildings and power over 20) | 14.2 | 14.2 | 14.2 |
+| Cash operating costs (power, support, networking; 30% of revenue) | 10.5 | 15.0 | 22.5 |
+| Operating profit | 10.3 | 20.8 | 38.3 |
+| Operating margin | 29% | 42% | 51% |
+| After-tax return on the $100 (21% tax) | 8% | 16% | 30% |
+| Cash payback (revenue less cash costs, years) | 4.1 | 2.9 | 1.9 |
+| **Reported: AWS margin 38.7%; TTM net capex $210.7B added AWS revenue of $39.5B a year later** |  | ≈19 of revenue per $100 so far, with capex still being installed |  |
 
-- **<1% of float** — typical for a mega-cap and not a meaningful signal in either direction. No squeeze mechanism, no forced-cover risk
+*Illustration built by the author `[Estimate]`: useful lives and the 30% cash-cost ratio are assumptions informed by management's 'five to six years' on chips and 'extend useful lives' comments ([Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/)), not disclosures. 'Weak' is a price-led collapse in revenue per dollar of capacity; 'Strong' is the Trainium case Jassy describes. The last row compares with reported figures: revenue added over twelve months is the TTM AWS growth of $161.4B less $121.9B, and capex is company-wide, majority AWS.*
 
-### Insider Activity (Last 90 Days)
+The Weak column is a market where each dollar of capacity earns 30% less revenue than in the Mid case, which is what happens when token prices fall faster than efficiency gains. It earns 8% on capital, below a plausible cost of capital, and the payback is over four years on assets that last 5.5. The Strong column is where Trainium and 40% growth put Amazon. I do not know where in the table the average dollar of 2026 capex falls. Jassy says Strong and moving left; the reported numbers say that company-wide revenue per dollar of net property has fallen from 2.9 to 1.6, partly because much of the capital is not yet in service.
 
-| Date | Insider | Action | Detail |
-|------|---------|--------|--------|
-| 2026-05-21 | Andy Jassy (CEO) | Sell (10b5-1) | 20,000 shares, ≈$5M |
-| 2026-05-04 | Andy Jassy (CEO) | Sell (10b5-1) | 31,352 shares, $8,621,800 |
-| 2026-04-17 | Andy Jassy (CEO) | Sell (10b5-1) | 31,000 shares at $255.00 |
-| Ongoing | Jeff Bezos (Exec. Chair) | Sell (10b5-1) | Routine pre-announced plan sales |
+Where I come out: the demand evidence is strong enough that I make the Bull 25% likely, not 10%, and I weight the Base, where AWS grows 23.5% a year to about $505 billion, at 50%. My concern is that the return on the extra capex of 2027 and 2028 is a promise while the funding is already a fact.
 
-**Signal**: all sales are scheduled under a Rule 10b5-1 plan adopted November 14, 2025, and carry low informational weight. Jassy retains ≈2.28M shares. The interpretive point is the absence on the other side — **no officer or director made a discretionary open-market purchase** across a window in which the stock crossed $3T and then fell 8%.
+#### Rings of profit
 
-### Recent Corporate News (Last 90 Days)
+| Ring | What it is | FY2026E revenue | Share of operating income | Exposure to the capex-return debate |
+|---|---|---|---|---|
+| 1. Stores, advertising, subscriptions | North America and International: $652B, op income ≈$43B | ≈79% | ≈39% | Low. Self-funded and improving (margins 7.7% and 3.7%); risks are tariffs, fuel and the FTC, not capex returns |
+| 2. AWS for enterprises and everyone else | Core compute, storage, databases and Bedrock for the broad customer base `[Estimate]` | ≈15% | ≈46% `[Estimate]` | Medium. Where the capex earns an ordinary cloud return if utilization holds; margin eases as AI mix and depreciation rise |
+| 3. AWS capacity sold to OpenAI and Anthropic | ≥$238B of announced commitments inside the backlog; Amazon also owns the equity `[Estimate]` | ≈6% | ≈14% `[Estimate]` | High. Growth and the equity marks move together; counterparties need outside capital to pay |
 
-- 🟢 **[2026-08-10] [Analyst]** — Goldman Sachs raises PT $335 → $375
-- 📈 **[2026-08-03] [Price]** — **Market cap crosses $3 trillion for the first time**; 52-wk high $287.20
-- 📈 **[2026-07-31] [Price]** — **+15.32%** — one of the largest single-day gains in company history, on the $496B AWS backlog
-- 🟢 **[2026-07-30] [Earnings]** — **Q2 FY2026**: revenue $200.6B (+20%), operating income $27.5B (+43%), AWS $42.2B (**+37%**, fastest in 18 quarters) with op income +64% and a 39.4% margin, advertising $19.8B (+26%). Reported net income $62.6B ⚠️ **includes a ~$50.5B non-cash Anthropic revaluation**. Capex $53.1B; **FCF –$7.7B**. **FY26 capex raised ≈$200B → ≈$220B**; Q3 revenue guide $197–202B vs. ~$204.1B consensus ([10-Q](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000024/amzn-20260630xex991.htm))
-- 💰 **[2026-07] [Capital Allocation]** — **Amazon completes its $50B OpenAI investment** with a final $35B tranche; AWS agreement expanded by $100B over eight years; OpenAI commits to 2 GW of Trainium capacity ([Seeking Alpha](https://seekingalpha.com/news/4622936-amazon-completes-openai-investment-with-additional-35b-tranche); [GeekWire](https://www.geekwire.com/2026/amazon-invests-50b-in-openai-deepens-aws-partnership-with-expanded-100b-cloud-deal/))
-- ⚖️ **[2026-06/07] [Regulatory]** — FTC monopoly bench trial rescheduled from **October 13, 2026 to February 9, 2027**; partial dismissal previously granted ([Bloomberg Law](https://news.bloomberglaw.com/antitrust/amazon-poised-for-late-2026-trial-in-ftc-monopoly-power-lawsuit))
-- 🟢 **[2026-04-29] [Earnings]** — Q1 FY2026: revenue $181.5B (+17%), AWS $37.6B (+28%), EPS $2.78, advertising $17.24B (+24%), capex $43.2B
+*Operating income is the FY2026E in `model.json` (nine-month actuals plus the midpoint of the Q4 guide, $110B). The AWS split is the author's estimate: about 30% of FY2026E AWS revenue from the two labs at a ≈30% margin, the rest at ≈41% `[Estimate]`; Amazon does not disclose customer revenue. Shares of operating income sum to about 99% from rounding.*
 
-### Upcoming Catalysts
+About 39% of operating profit is stores, advertising and subscriptions, which earned about $43 billion on a North America margin that rose from 4.5% in Q3 2025 to 7.7%. That is safe from the capex argument and exposed to tariffs, fuel costs and the FTC. The other 60% is AWS, and a bit more than half of that is outside the lab relationships but not outside the capex debate.
 
-| Date | Event | Why It Matters |
-|------|-------|---------------|
-| 📅 **October 29, 2026** | **Q3 FY2026 earnings** | Does AWS hold above +30% against the +37% comp; does FCF trough; is $220B capex reaffirmed or raised again; how large is the next Anthropic/OpenAI mark |
-| 📅 Late 2026 | AWS re:Invent | Trainium roadmap, customer wins, AI product announcements |
-| 📅 **February 9, 2027** | **FTC bench trial begins** | Structural-remedy tail risk — now out of the near-term horizon |
-| 📅 Ongoing | OpenAI capacity ramp | Whether the 2 GW Trainium commitment converts to recognized revenue on schedule |
-| 📅 Ongoing | AI-lab funding conditions | The correlated risk (§6): a down-round would hit revenue growth *and* investment marks together |
-| 📅 Ongoing | Kuiper deployment | New revenue stream signal |
+### The Second Debate: Two Customers, Two Stakes
 
----
+Amazon is a supplier to, an investor in and a competitor of the AI labs, and in two cases the supplier and the investor are the same balance-sheet relationship. The 10-Q is explicit.
 
-## Section 10 — BAIT Framework
+**Anthropic.** Amazon invested $8.0 billion in convertible notes between Q3 2023 and Q4 2025. The notes were carried at a fair value of $146.2 billion on September 30, up from $45.8 billion in December, with the unrealized gain of $140.3 billion in accumulated other comprehensive income. Part of the notes converted into 164 million shares of nonvoting preferred stock, which sit in private equity investments at a carrying value that moved up by $62.9 billion in nine months. An ownership cap of 12% applies to the notes. According to [TechCrunch's reading of the amended S-1 filed November 17](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/), Amazon would own about 14.7% of Anthropic after its IPO and about 23.8% if its remaining notes converted. The IPO price and date are not set.
 
-### B — Behavioral: **Weak** (down from Moderate)
+**OpenAI.** Amazon invested $15.0 billion in Series C preferred stock in Q1 and agreed to buy $35.0 billion more, completed in two tranches ($13.7 billion in Q2 and $21.3 billion in Q3). The $50.0 billion is carried at cost until an observable price change. In the same quarter as the agreement OpenAI expanded its AWS commitment by $100 billion over eight years, on top of the existing $38 billion.
 
-There is no fear here to exploit. **Sixty analysts cover the stock and not one rates it a Sell**; 43 of 60 are at Strong Buy; the average target sits 23% above spot; and the company crossed $3 trillion three weeks ago after a +15.3% single-day move. The stock is 8% off its high — a pause, not a drawdown. Consensus-long positioning with universal sell-side endorsement is the opposite of the setup this lens is designed to find, and the honest read is that any edge in AMZN today has to come from analysis, not from sentiment.
+| $ Billion | Q2 2025* | Q4 2025* | Q2 2026 | Q3 2026 |
+|---|---|---|---|---|
+| AWS backlog (performance obligations not yet recognized) | n/d | n/d | 496 | **578** |
+| AWS revenue, quarter | 30.9 | 35.6 | 42.2 | 46.0 |
+| AWS growth, y/y (ex-FX) | +17% | +24% | +37% | +39% |
+| AWS operating margin | 32.9% | 35.0% | 39.4% | 38.7% |
+| Backlog ÷ trailing-twelve-month AWS revenue | n/d | n/d | 3.3× | 3.6× |
+| OpenAI commitment (announced) | 38 (2025) | 38 | 138 | 138 |
+| Anthropic commitment (announced) | n/d | n/d | >100 (10 yrs) | >100 |
 
-### A — Analytical: **Moderate-Strong**
+*Backlog from the [Q2 results](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000024/amzn-20260630xex991.htm) and the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm); *earlier backlog was not stored in this wiki and is not shown. Backlog ÷ TTM revenue is `[Derived]`. Commitments are the increments announced in the 10-Q notes.*
 
-The differentiated view is an earnings-quality claim, and it is arithmetic rather than opinion: **the market is anchoring on a 21× trailing multiple that is ~34× once a ~$50.5B non-cash Anthropic revaluation is removed** (§8). The corroboration is in consensus itself — FY2027E EPS of $10.40 sits *below* FY2026E of $12.46, meaning the Street already models the marks rolling off while headline coverage continues to cite the reported multiple. Layered on top: free cash flow has gone **negative** (–$7.6B TTM) with capex raised to ~$220B partly on *memory-price inflation*, and Amazon now holds equity in two of its largest AI customers, so revenue growth and investment marks are correlated rather than independent (§6).
+Together the two stakes carry at about **$290 billion**, or roughly $27 a share before tax, 11% of the market cap. I do not put them in EPS, because they are not operating profit and because consensus ($9.60 for FY2026) already excludes them. I value them as their own lines in the valuation chapter at 80% after deferred tax, with 70% and 50% probabilities of holding carrying value in FY2031, which adds $14 to the PW EV.
 
-Scored Moderate-Strong rather than Strong because the operating business genuinely justifies enthusiasm — +37% AWS, +64% AWS operating income, a $496B contracted backlog — and because at ≈25× FY2027E the stock is not expensive against Microsoft on forward numbers. **Falsifier**: if Q3 shows FCF inflecting back toward positive while AWS holds above +30%, the capital-intensity leg of this argument weakens materially and the lens drops to Moderate.
+The risk is not that the stakes are worth nothing. The risk is correlation. The same event that cuts the labs' funding (a down round, a weak IPO, a slowdown in token demand) would lower the value of the stakes, slow AWS growth and put 41% of the backlog at risk at once. Revenue and marks have risen together; they would fall together. That is why test 3 asks for the IPO price and the commitments, not for the marks alone.
 
-### I — Informational: **Moderate**
+Retail is a quieter debate that deserves one paragraph. Stores, ads and subscriptions are doing what management says: North America margin has risen to 7.7%, shipping cost grew 8% excluding fuel against 12% unit growth, over a million robots are in the network, and ads are guided to high-teens growth in Q4. Online-store sales grew 2% in Q3 and third-party seller services 9%, both distorted by Prime Day. I do not expect this part of the business to decide the stock, and I model it at 7–8% growth and a 9.5% North America margin in the Base.
 
-The load-bearing details sit in the 10-Q rather than the headlines: the ~$50.5B Anthropic mark (~$62.8B across six months) and its explicit removal in the operating-cash-flow reconciliation, the –$7.7B quarterly FCF, and the memory-price attribution inside the capex raise. The shareholder-letter arc (below) remains unusually high-fidelity. But this decays fast — the 10-Q is public, and the earnings-quality point has begun circulating.
+### Management, Capital Allocation and Incentives
 
-### T — Technical: **Moderate**
+Andy Jassy has been CEO since July 2021 and ran AWS from its early years, so he is the person who made the last infrastructure bet, in 2006 to 2015, work. His record in the job is a retail overbuild in 2021 to 2022 ("We spent Amazon's first 25 years building a very large fulfillment network, and then had to double it in the last 24 months," FY2021 letter) followed by a cost reset (27,000 corporate roles cut), a cost-to-serve program that has reduced per-unit cost for four years, and the AI build. Brian Olsavsky has been CFO through all of it. Jassy, Matt Garman, Doug Herrington and Olsavsky sold shares on 10b5-1 plans again on November 23; Bezos sold 1.2 million shares at the August high. No officer has bought stock.
 
-- Uptrend intact — +34.8% off the 52-week low, and the July 31 gap higher was decisive
-- But momentum broke: the stock crossed $3T on August 3 at $287.20 and has given back 8% in the two weeks since
-- No buyback of scale and now no FCF to fund one — there is no mechanical floor under the stock
-- No insider buying to mark a level; nothing hard until October 29
+| Year | Deal | Price | What happened | Verdict |
+|---|---|---|---|---|
+| 2017 | Whole Foods | $13.7B | Grocery is now ≈$250B of gross sales TTM and about half of units sold (Q3 call); the same-day perishables network was built on it | Good |
+| 2022 | MGM Studios | $8.45B | Prime Video now 'a significant business with a run rate in the tens of billions of dollars, profitable in its own right'; MGM box office $1.2B+ in 2026 | Good |
+| 2023 | One Medical | $3.9B | Pharmacy customers +60% y/y with three-hour delivery in 350 cities; One Medical itself is not disclosed | Unclear |
+| 2022 | iRobot (terminated) | $1.7B | Abandoned under EU scrutiny; no cash lost beyond fees | Neutral |
+| 2023–2025 | Anthropic convertible notes | $8.0B | Carried at fair value $146.2B at Sep 30, 2026, plus preferred stock; Anthropic is also an AWS customer with a >$100B commitment | Good, not yet realized |
+| 2026 | OpenAI Series C preferred | $50.0B | Closed in tranches Q1–Q3 2026; the same quarter OpenAI expanded its AWS commitment by $100B | Too early |
+| 2026 | DuckLabs (DuckDB) | n/d | Acquired in Q3 to make DuckDB the SQL dialect of AWS storage and analytics | Too early |
 
-### BAIT Verdict
+*Prices from the [FY2022 letter](../../../raw/AMZN/shareholder-letters/2022_letter.md) as recorded in the wiki and the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm); verdicts are the author's.*
 
-**Triple overlap (A Moderate-Strong + I Moderate + T Moderate; B Weak)**. **Conviction: Moderate** — held. The operating business is performing better than at any point in this page's history, and the analytical edge is real but points the *cautious* way: the reported multiple understates what you are paying, the cash flow has inverted, and the demand is partially self-funded. That combination supports patience, not urgency.
+| $ Billion | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | TTM Sep-26 | FY21–25 |
+|---|---|---|---|---|---|---|---|
+| Revenue | 469.8 | 514.0 | 574.8 | 638.0 | 716.9 | 797.5 | 2,913.5 |
+| YoY | +22% | +9% | +12% | +11% | +12% | +15% |  |
+| Diluted EPS (GAAP, includes marks) | $3.24 | −$0.27 | $2.90 | $5.53 | $7.17 | $12.37 |  |
+| Operating cash flow | 46.3 | 46.8 | 84.9 | 115.9 | 139.5 | 168.3 | 433.4 |
+| SBC | 12.8 | 19.6 | 24.0 | 22.0 | 19.5 | 19.9 | 98.0 |
+| Capex, net of proceeds | 55.4 | 58.3 | 48.1 | 77.7 | 128.3 | 210.7 | 367.8 |
+| **Free cash flow** | −9.1 | −11.6 | 36.8 | 38.2 | 11.2 | **−42.4** | **65.5** |
+| FCF margin | −1.9% | −2.3% | 6.4% | 6.0% | 1.6% | −5.3% | 2.2% |
+| Dividends | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Buybacks | 0 | 6.0 | 0 | 0 | 0 | 0 | 6.0 |
+| Acquisitions and investments | 7.7 | 5.5 | 5.7 | 3.7 | 19.3 | 65.2 | 42.0 |
+| Long-term debt, end of period | 50.2 | 70.1 | 66.8 | 57.6 | 68.4 | 180.0 |  |
+| Diluted shares (billions) | 10.30 | 10.19 | 10.49 | 10.72 | 10.83 | 10.93 (Q3) | +5.2% |
 
----
+*[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json) for revenue, operating cash flow, SBC, EPS, acquisitions, debt and shares; capex net of proceeds and free cash flow for FY2021–FY2024 are reported figures (operating cash flow less purchases net of proceeds), FY2025 and TTM from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm). FY2022 diluted shares are the loss-year share count. Cumulative row sums FY2021–FY2025. TTM EPS includes about $60B of pre-tax Anthropic marks.*
 
-## Section 11 — Bull / Bear / Base Cases
+The cumulative column says that between FY2021 and FY2025 Amazon produced $433 billion of operating cash flow, spent $368 billion on net capex and kept $65.5 billion of free cash flow, 2.2% of revenue. It paid no dividend, bought back $6.0 billion and added 5.2% to the share count. That is a reinvestor's record, not a shareholder-yield record. The trailing column then shows the break: capex is larger than operating cash flow, the gap is filled with debt, and the share count keeps rising because there is nothing to buy it back with.
 
-*All scenarios are **5-year terminal prices (FY2031)** per Rule #24, valued against the current $264.16. Probabilities sum to 100%. Scenario EPS is stated on an **operating basis** — excluding investment marks — because reported EPS is not a reliable forward anchor for this business (§8).*
+The reinvestment is not unproductive. ROIC on my derived basis is 19%, and the three-year incremental ROIC is 18.5% on the trailing numbers, down from 34% a year earlier because the new capital has not yet earned. A reinvestment rate above 200% of NOPAT only works if returns on the new capital hold; the Appendix shows what that implies for growth.
 
-### 🟢 Bull Case — $550 by FY2031 (+108% from $264.16, ≈15.8% CAGR) — **Probability: 25%**
+| Component | Size | Pays for | Latest |
+|---|---|---|---|
+| Cash salary | $365,000 (CEO) | A fixed salary; no annual bonus or cash incentive plan | Salary plus other pay about $2.1M in 2025, mostly security and travel (press) |
+| Restricted stock units | One CEO grant in 2021, vesting through 2031 (more than 80% in years 5–10, per a third-party summary) | Time and the share price; no operating metric, no return-on-capital hurdle | $43M vested in 2025; $242M unvested at year-end (press) |
+| Return on invested capital | 0% | Not a pay metric | Management cites ROIC in every call; no payout depends on it |
+| Other officers | Mostly RSUs; Jassy, Garman, Herrington, Olsavsky sell on 10b5-1 plans each quarter | Share price | No open-market purchase by any officer in the window |
 
-- AWS compounds ~25% annually from the $169B run rate to **≈$490B**, holding a ~40% operating margin → ≈$195B AWS operating income; the $496B backlog converts on schedule and the OpenAI 2 GW commitment ramps fully
-- North America revenue ≈$700B at an 11% margin (advertising leverage) → ≈$77B; International ≈$260B at 7% → ≈$18B
-- Consolidated operating income ≈**$290B**; net income ≈$232B; EPS ≈**$22**
-- Capex peaks in 2027 and rolls off; FCF recovers decisively positive
-- Multiple ≈25× — a *de-rate* from today's ~34× clean multiple, with the growth doing the work
+*[2026 proxy statement](https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf), read for the cover and summarized through secondary sources ([TechSpot](https://www.techspot.com/news/112028-amazon-laid-off-30000-workers-while-ceo-andy.html), a Fintool summary of the proxy); the metric table was not read in full, and the vesting split is third-party `[Estimate]`. Form 4 sales from [OpenInsider](http://openinsider.com/screener?s=AMZN&fd=180&xp=1&xs=1&sortcol=0&cnt=100&page=1).*
 
-### 🟡 Base Case — $385 by FY2031 (+46% from $264.16, ≈7.8% CAGR) — **Probability: 50%**
+The incentive table is the weak part of the governance picture. Jassy's pay is a small salary and a single 2021 grant of restricted stock that vests mostly in 2026 to 2031. It pays for the share price and for staying; no operating metric or return on capital sets any of it. That is not obviously bad, since it aligns him with shareholders over a long horizon. But nothing in the pay plan tests whether the $220 billion earns its cost of capital, and the CEO's statements on ROIC are verbal commitments, which the promises ledger tests.
 
-- AWS compounds ~18% to **≈$366B** at a 38% margin → ≈$139B; North America ≈$645B at 10% → ≈$64B; International ≈$242B at 6% → ≈$15B
-- Consolidated operating income ≈**$218B**; net income ≈$175B; EPS ≈**$16.50**
-- Capex stays elevated through 2028; FCF returns to positive but modestly
-- Multiple ≈23× — reflecting a maturing mega-cap whose capital intensity is structurally higher than the 2015–2022 era
+| Promised | Where, when | Outcome |
+|---|---|---|
+| 'We took a deep look across the company, business by business... whether we had conviction about each initiative's long-term potential to drive enough revenue, operating income, free cash flow, and return on invested capital' (cut 27,000 corporate roles) | FY2022 shareholder letter, Apr 2023 | Kept on operating income: $12.2B in 2022 to $104.4B TTM; not on free cash flow, which is now minus $42.4B |
+| 'In 2023, for the first time since 2018, we reduced our cost to serve on a per unit basis globally'; more to come | FY2023 shareholder letter, Apr 2024 | Kept: Jassy says per-unit cost to serve is on track to fall for a fourth consecutive year; NA margin 4.5% (Q3 2025) to 7.7% |
+| 'We only start monetizing this capital investment many months after we spend the capital, and over many years — which leads to attractive long-term FCF and ROIC' | FY2024 shareholder letter, Apr 2025 | Open: ROIC is 19% on my derived basis and FCF is minus $42B; the backlog of $578B is the evidence that monetization is coming |
+| 'We're not investing approximately $200 billion in capex in 2026 on a hunch' | FY2025 shareholder letter, Apr 2026 | 2026 guide is now ≈$220B; backlog $578B and AWS +39% say it is not a hunch; the cost is the cash flow |
 
-### 🔴 Bear Case — $160 by FY2031 (–39% from $264.16, ≈–9.6% CAGR) — **Probability: 25%**
+*Quotes from the [stored letter extracts](../../../raw/AMZN/shareholder-letters/2025_letter.md); outcomes from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) and [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/). Guidance grade: **Consistent beater** on operating income: Q3 operating income of $28.1B was above the prior guide, and Q4's $28.5–33.5B brackets the Street's modelling `[Analyst consensus]`; revenue guide for Q3 ($197–202B) was met at $201.9B.*
 
-- **The correlated scenario** (§6): AI infrastructure demand proves cyclical. AI-lab funding tightens, OpenAI and Anthropic moderate commitments, and the same event that slows AWS growth also forces investment marks *down* through the income statement
-- AWS compounds only ~10% to ≈$258B, with margin compressing to 32% on overcapacity and price competition → ≈$83B; North America ≈$580B at 7% → ≈$41B; International ≈$210B at 4% → ≈$8B
-- Consolidated operating income ≈**$132B**; EPS ≈**$10**
-- Multiple compresses to ≈16× on a failed-capital-cycle rating; ~$220B/yr of committed capex becomes a stranded-asset argument
-- Probability raised from 15% because negative FCF removes the shock absorber that made prior bear cases survivable
+**Outsider grade (R12): Reinvestor, unchanged.** Amazon has never paid a dividend or done a countercyclical buyback; the $10 billion authorization has $6.1 billion left and none was used in 2025 or 2026. Reinvestment at a high return is the Outsider canon, and the AWS build from 2006 to 2015 met it. The 2026 build is funded by debt and by customer equity investment, so it cannot yet be graded the same way. This is a material capital-allocation event (the debt raise and the $50 billion equity investment), and the grade holds on the strength of the AWS record, with the caveat that the evidence for 2026 is the backlog and not the returns.
 
----
+### Valuation and Model Assumptions
 
-## Section 12 — Probability-Weighted Expected Value
+I value Amazon by segment on a five-year horizon: AWS, North America and International, each with its own growth and margin, EPS excluding the investment marks, and a terminal multiple. The two equity stakes are separate lines. The base year is FY2026, built from nine months of reported results and the midpoint of the Q4 guide.
 
-| Scenario | FY2031 Price | Probability | PW Contribution |
-|----------|-------------|-------------|-----------------|
-| 🟢 Bull | $550 | 25% | $137.50 |
-| 🟡 Base | $385 | 50% | $192.50 |
-| 🔴 Bear | $160 | 25% | $40.00 |
-| **PW EV (5-year)** | | **100%** | **≈$370** |
+| $ Billion | FY2026A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
+|---|---|---|---|---|---|---|---|
+| **AWS revenue** | 125.8 | 175.6 | 216.9 | 267.8 | 330.8 | 408.5 | 504.5 |
+|  YoY growth | — | 39.6% | **23.5%** | **23.5%** | **23.5%** | **23.5%** | **23.5%** |
+|  Operating margin | 38.6% | 38.3% | 37.2% | 36.2% | 35.1% | 34.1% | **33.0%** |
+|  Operating profit | 48.55 | 67.25 | 80.76 | 96.90 | 116.17 | 139.14 | 166.48 |
+| **North America (stores, ads, subscriptions) revenue** | 333.2 | 470.7 | 503.6 | 538.9 | 576.6 | 617.0 | 660.2 |
+|  YoY growth | — | 41.3% | **7.0%** | **7.0%** | **7.0%** | **7.0%** | **7.0%** |
+|  Operating margin | 7.8% | 7.9% | 8.2% | 8.5% | 8.9% | 9.2% | **9.5%** |
+|  Operating profit | 26.11 | 37.19 | 41.40 | 46.02 | 51.09 | 56.64 | 62.72 |
+| **International (stores, ads, subscriptions) revenue** | 125.1 | 181.3 | 195.8 | 211.5 | 228.4 | 246.7 | 266.4 |
+|  YoY growth | — | 44.9% | **8.0%** | **8.0%** | **8.0%** | **8.0%** | **8.0%** |
+|  Operating margin | 3.8% | 3.2% | 3.7% | 4.1% | 4.6% | 5.0% | **5.5%** |
+|  Operating profit | 4.72 | 5.80 | 7.17 | 8.71 | 10.46 | 12.43 | 14.65 |
+| Corporate and other | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) |
+| **Total revenue** | 584.1 | 827.6 | 916.3 | 1018.2 | 1135.8 | 1272.1 | 1431.1 |
+| **Operating profit** | 79.39 | 110.24 | 129.33 | 151.64 | 177.72 | 208.21 | 243.85 |
+|  Operating margin | 13.6% | 13.3% | 14.1% | 14.9% | 15.6% | 16.4% | 17.0% |
+| Net income | 113.59 | 84.72 | 99.80 | 117.42 | 138.03 | 162.11 | 190.27 |
+| Diluted shares (B) | 10.903 | 10.930 | 11.007 | 11.084 | 11.161 | 11.239 | 11.318 |
+|  Net share change | — | — | +0.7% | +0.7% | +0.7% | +0.7% | +0.7% |
+|  SBC (% of revenue) | — | 2.5% | 2.5% | 2.5% | 2.5% | 2.5% | 2.5% |
+| **EPS ex-marks** | $10.42 | $7.75 | $9.07 | $10.59 | $12.37 | $14.42 | $16.81 |
+|  YoY growth | — | -25.6% | 17.0% | 16.8% | 16.7% | 16.6% | 16.6% |
 
-| Current Price | PW EV | 5-Yr Return | Annualized |
-|--------------|-------|------------|-----------|
-| $264.16 | **≈$370** | **+40%** | **≈7.0%/yr** |
+*FY2026E is the base year: AWS revenue $175.6B, North America $470.7B and International $181.3B with the Q4 guide midpoint split by the author `[Estimate]`; base-year EPS ex-marks of $7.75 compares with $9.60 of non-GAAP consensus `[Analyst consensus]` and $10.42 of reported nine-month GAAP EPS (which includes the marks). My FY2027E EPS of about $9.07 is below the $10.93 consensus `[Analyst consensus]`; consensus probably carries some non-operating income and a faster margin path than the Q4 guide implies, and I did not adopt it. Later years are the author's Base `[Estimate]`. Bold cells are model inputs.*
 
-**R/R**: Bull +108% vs. Bear –39% = **≈2.7:1** — the single canonical figure for this page, anchored to the §11 scenario set.
+The Base grows AWS 23.5% a year to about $505 billion, slowing from 39% today as the backlog converts and the base gets large, while the AWS margin eases from 38% to 33% as depreciation arrives and AI services take a bigger share. North America grows 7% at a 9.5% margin and International 8% at 5.5%. Company operating margin reaches about 17%. EPS reaches $16.81 in FY2031, 16.7% a year from the base year, and at 23 times that is $387.
 
-**Interpretation**: a ~7%/yr expected return with no dividend is a modest proposition for a company of this quality, and that is the honest summary of the setup. Spot at $264.16 does sit just inside a 25%-margin-of-safety entry threshold (~$277), so the price is defensible — but "defensible" is not "compelling," and the gap between them is why §13 keeps the non-holder verb at Watch rather than upgrading it.
+| Case | Prob. | 3P | AWS growth / margin | North America (stores, ads, subscriptions) growth / margin | International (stores, ads, subscriptions) growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bull** | 25% | Plausible | +29.6% / 36.0% | +9.0% / 11.0% | +10.0% / 7.0% | +0.2% | $23.49 | 24.8% | 25.0× EPS ex-marks | $587 | 18.2% | 4.8% | Management's AWS path holds and then some: +42% in 2027 and +40% in 2028 on a $578B backlog, then 28%, 22% and 18%, about 30% a year to ≈$643B by FY2031 (Jassy's trillion-dollar goal reached a few years later). AWS margin eases from 38% to 36% as depreciation on $220B+ a year of capex arrives, offset by Trainium and Graviton. Stores grow 9% in North America and 10% abroad and margins reach 11% and 7% as ads grow in the high teens, robotics lowers cost to serve and grocery scales. Capex then falls toward depreciation and free cash flow turns strongly positive by 2029, so modest buybacks resume. About 29% a year of AWS growth from a $176B base has few precedents; one company in thirty at this size has sustained 15% real growth for five years. FY2031 EPS × 25. |
+| **Base** | 50% | Probable | +23.5% / 33.0% | +7.0% / 9.5% | +8.0% / 5.5% | +0.7% | $16.81 | 16.7% | 23.0× EPS ex-marks | $387 | 8.8% | 4.5% | AWS grows 36%, 30%, 22%, 17% and 14%, about 23.5% a year to ≈$505B: the backlog converts but the rate fades as the base gets large. AWS margin falls from 38% to 33% as depreciation catches up with the capex (D&A was $79B on $215B of trailing capex) and lower-margin AI services grow faster than core. North America grows 7% a year at a 9.5% margin and International 8% at 5.5%. Company margin reaches about 17%. No buybacks: the cash goes to capex, and stock compensation dilutes 0.7% a year. FY2031 EPS × 23, the same as today's 23 times FY2027 consensus, with no premium because the business is still capital-hungry. |
+| **Bear** | 25% | Probable | +12.7% / 24.0% | +4.5% / 6.5% | +5.0% / 3.0% | +0.7% | $8.28 | 1.3% | 17.0× EPS ex-marks | $141 | -11.1% | 2.9% | The overbuild arrives. The AI labs that signed $200B+ of Amazon commitments (OpenAI, Anthropic) cannot fund them as promised, token prices fall faster than efficiency gains, and $160B of property orders plus $165B of leases not yet started become stranded or short-lived. AWS grows 28% in 2027 and then 15%, 9%, 7% and 6% (≈13% a year, ≈$320B) at a 24% margin. Retail growth slows to 4.5% and 5% and margins fall back to 6.5% and 3% as the AI spending crowds out retail investment. EPS is roughly flat on FY2026 for five years, the equity stakes are marked down, and the multiple returns to 17. FY2031 EPS × 17. |
+| **Priced-in (9%/yr)** | — | diagnostic | +23.7% / 33.2% | +7.0% / 9.6% | +8.1% / 5.5% | +0.7% | $17.00 | 17.0% | 23.0× EPS ex-marks | $391 | 9.0% | 4.5% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +26.9% / 34.7% | +8.1% / 10.3% | +9.1% / 6.3% | +0.4% | $20.36 | 21.3% | 23.0× EPS ex-marks | $468 | 13.0% | 4.5% | Solved along Base → Bull for 13%/yr |
+| Option: Anthropic stake (≈14.7% after its IPO; $240B carrying value, 80% after deferred tax, per share in FY2031) | 70% | possible |  |  |  |  |  |  |  | $17 |  |  | valued as probability × value, outside the core |
+| Option: OpenAI Series C stake ($50B at cost, 80% after tax, per share in FY2031) | 50% | possible |  |  |  |  |  |  |  | $4 |  |  | valued as probability × value, outside the core |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $389 | 8.9% |  |  |
 
-The $325 consensus median sits below the $370 PW EV, which is the expected relationship: sell-side targets run 12 months while these are 5-year terminals. The more useful comparison is that the Street's *forward earnings* estimate declines year-over-year (§8) — a sell-side that is unanimously bullish on the stock while modelling lower reported EPS is really expressing confidence in the operating business, not the accounting. This page agrees with that distinction, and prices it accordingly.
+*Exit multiples apply to FY2031 EPS excluding investment marks (stock compensation is expensed in operating income, so EPS is already after it). The Anthropic and OpenAI stakes are valued as separate optionality lines, not in EPS. The FY2026 base year is nine months of reported results plus the midpoint of the Q4 guide ([Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm)) `[Management guidance]`; segment margins are operating margins; other income is about −$3B a year (interest on $181B of debt net of interest income and capitalized interest) `[Estimate]`; tax 21%. Built with Claude.*
 
----
+| Return math |  |
+|---|---|
+| PW return/yr vs. hurdle | **8.9% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$211. 10-year Treasury 4.50%; the hurdle sits 8.5 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 16.7% + 0.0% dividend = **16.7%**. Re-rating subtracts 8.0 points from the Base return: the multiple compresses. |
+| Optionality | Anthropic stake (≈14.7% after its IPO; $240B carrying value, 80% after deferred tax, per share in FY2031): 70% × $17 = $11.9; OpenAI Series C stake ($50B at cost, 80% after tax, per share in FY2031): 50% × $4 = $1.8 |
+| Price-implied expectations | At 9%, spot needs FY2031 EPS of $17.00 at 23×, 17.0% a year, slightly above my Base. Perpetual cross-check: trailing free cash flow is negative, so a cash-yield cross-check fails outright; on FY2026 owner earnings of about $88B NOPAT the $2.75T market cap is a 3.2% yield, which at 9% prices about 5.8% growth forever `[Derived]`. |
+| EPV floor | $110–120 a share: FY2026E NOPAT of about $88B capitalized at 9% with no growth is $0.98T, or $90 a share, plus about $21 a share for the stakes after tax is about $111; the Q4 run-rate NOPAT of about $98B gives about $121. It ignores the $112B of new debt, so it flatters the floor. More than 50% of the price pays for growth `[Derived]`. |
+| Base rate / 3P | The Bull needs about +15% a year in total revenue from $828B (AWS at ≈30%, stores at 9–10%). In [compounding.md](../../frameworks/compounding.md)'s table about one company in thirty above $50B has sustained 15% real growth for five years: Plausible, with the AWS backlog and a stated 40% for two years as the only reason it is not worse. The Base's +11.6% a year is roughly one in ten: Probable only because AWS is contracted for most of the first three years. |
+| Terminal-growth check | Implied perpetual growth at 9%: Bull 4.8%, Base 4.5%, Bear 2.9%, against a 4.5% risk-free rate. The Bull multiple (25×) is slightly above the ceiling the check allows; I did not raise it. The Base sits at the ceiling. |
+| Break-even and price-implied Bear odds | Break-even <0% against 25% assigned; price-implied 20% at 9%. |
+| Year ten | AWS is still growing at year ten, at 10–12% a year, not the Base's 23.5% to FY2031; the retail businesses grow 7–8%. At 23× the exit price implies about 4.5% growth forever, so the multiple is doing part of the work in the Base and more in the Bull. |
+| R/R | **2.9:1** (Bull +131% / Bear −45%). The Bear is a repeat of the capex-return failure in the Microsoft report, with the stake marks written down; the break-even Bear odds are below zero because even the Base returns less than 13%. |
 
-## Section 13 — Recommendation & Bottom Line
+*Computed rows come from model.json.*
 
-**Thesis in one sentence**: Amazon's operating business is performing better than at any point in this page's history — AWS +37% with a $496B contracted backlog, operating income +43%, all three segments profitable — but the reported $62.6B of quarterly net income was carried by a ~$50.5B non-cash mark on an Anthropic stake, free cash flow has turned negative against ~$220B of 2026 capex, and Amazon now holds equity in two of the AI customers driving its growth, which makes the 21× headline multiple (~34× on operating earnings) a worse guide to what you are paying than at any time in the last decade.
+**What the price assumes.** To earn an ordinary 9% a year from $254.12, Amazon needs FY2031 EPS of $17.00 at 23 times, 17.0% a year. That is about my Base. A buyer at $254.12 is already underwriting a company that compounds EPS at about 17% a year for five years while the multiple falls from 33 times this year's operating EPS to 23.
 
-**For a non-holder**: 🟡 **Watch** — the operating case is strong and spot sits just inside a defensible entry, but a ~7%/yr expected return with negative FCF, zero Sell ratings across 60 analysts, and no catalyst before October 29 does not argue for urgency. Prefer initiating below **$250**, or after Q3 confirms FCF is troughing.
+**What the hurdle needs.** To earn 13% a year it needs $20.36, 21.3% a year at the same multiple, which is between my Base and my Bull. That is a path a bit more than halfway from my Base to my Bull: AWS growing about 27% a year at a 35% margin and North America reaching a 10.3% margin. It is possible, and I think the stock offers no margin of safety for it.
 
-**For a current holder**: 🟡 **Hold** — nothing here argues for reducing a position in a business compounding operating income at 43%. Equally, nothing argues for adding at a 75th-percentile price into a quarter that has to answer three open questions at once.
+The probability-weighted value is **$389**, which includes $14 for the two stakes, and returns **8.9% a year**. The entry price that returns 13% on the same case is **$211**. The price-implied Bear odds are 20% against my 25%, so the market is roughly where I am on risk and the shortfall is the price, not a disagreement.
 
-🎯 **Attractive entry zone**: **$230 – $277** — a 25% margin of safety to the $370 PW EV; spot sits near the top of this band, which is why the verb is Watch rather than Initiate.
+The business compounds at 16.7% a year at a flat multiple, well above the hurdle. The return falls short because the stock starts at about 33 times my base-year EPS (23 times FY2027 consensus) and I exit at 23, so the re-rating line is -8.0 pts a year. A holder earns the compounding rate only if the market keeps paying today's multiple for a business that is still capital-hungry in 2031. Re-rating is the whole difference between the return and the hurdle.
 
-🎯 **Trim zone**: **$370 – $550** — at or above PW EV, where the Base case is priced and the Bull case is not yet proved.
+The earnings-power floor in the return-math table is $110–120 a share, so more than half of the price pays for growth.
 
-🔴 **Exit / avoid zone**: **>$550** — Bull-case territory; requires FY2031 operating EPS ≈$22 at a 25× multiple simultaneously.
+### Final Words
 
-**Thesis-break triggers** ⚠️ (would force re-rating toward Reduce / Exit):
+The market was right in August that Amazon is one of the best-run infrastructure businesses in the world, and it was right on October 29 that the quarter was excellent. What it has not done is price the funding. A company that borrowed heavily, put $50 billion into a customer, and says capex rises again next year is not a company with cash to spare. It is a company whose growth depends on external capital and a small number of very large customers continuing to pay.
 
-- ⚠️ **A material *downward* revaluation of the Anthropic or OpenAI stakes** — would confirm that the earnings quality concern was the right frame, and would likely coincide with slowing AWS growth rather than offsetting it
-- ⚠️ **Free cash flow remains negative through FY2027** — would mean the capex cycle has no visible trough and the capital-light platform framing no longer applies
-- ⚠️ AWS YoY revenue growth decelerates below +20% for two consecutive quarters (raised from +18% given the new +37% base)
-- ⚠️ FY2027 capex guided above $250B without commensurate AWS acceleration — supply-driven over-investment
-- ⚠️ FY2027 capex guided *down* more than 10% — the demand-weakness read of the same signal
-- ⚠️ AWS operating margin falls below 32% — the overcapacity/price-competition signature in the Bear case
-- ⚠️ Advertising growth decelerates below +15%
-- ⚠️ FTC structural remedy ordered at the February 2027 trial
-- ⚠️ Any officer-level discretionary selling *outside* the existing 10b5-1 plans
+None of that makes Amazon a bad business. It makes it a fair price at $254.12, not a cheap one. Non-holders should wait for $211, which is 17% below spot, or for evidence that moves the Bull's weight toward the Base. Holders should hold: the franchise compounds well above the hurdle at a flat multiple, nothing in the record says to sell, and the largest uncertainty, whether the capital earns its cost, is one the next two reports begin to answer.
 
-📅 **Next review trigger**: **Q3 FY2026 earnings — October 29, 2026**. In priority order: (1) **free cash flow — is it troughing or still deteriorating**, (2) **AWS growth against the +37% comp**, (3) the size and direction of any new Anthropic/OpenAI revaluation, (4) whether the ~$220B FY2026 capex guide is reaffirmed, raised, or cut, (5) AWS operating margin against 39.4%, (6) backlog progression from $496B, (7) advertising growth against +26%.
+Three things would change my mind, with dates: the Q4 report in early February 2027 (the 2027 capex number and whether free cash flow has stopped falling); the Q1 2027 report in late April (AWS growth against 36%); and the pricing of Anthropic's IPO, which will mark one of the two stakes against the market.
 
----
+*The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
+
+### Appendix: The Numbers
+
+#### Five-year record
+
+| $B, except per share | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | TTM Sep-26 | FY2026E |
+|---|---|---|---|---|---|---|---|
+| Revenue | 469.8 | 514.0 | 574.8 | 638.0 | 716.9 | **797.5** | ≈828 `[Management guidance]` |
+| Operating income | 24.9 | 12.2 | 36.9 | 68.6 | 80.0 | **104.4** | ≈110 |
+| Operating margin | 5.3% | 2.4% | 6.4% | 10.8% | 11.2% | 13.1% | ≈13.3% |
+| AWS revenue | 62.2 | 80.1 | 90.8 | 107.6 | 128.7 | 161.4 | ≈176 |
+| AWS operating margin | 29.8% | 28.5% | 27.1% | 37.0% | 35.4% | 37.8% | ≈38% |
+| NOPAT (operating income × 0.80) | 19.9 | 9.8 | 29.5 | 54.9 | 64.0 | 83.5 | ≈88 `[Derived]` |
+| Invested capital (period end) | 155.0 | 194.5 | 220.1 | 262.1 | 354.4 | 512.4 | — |
+| **ROIC** (NOPAT ÷ average invested capital) | n/a | 5.6% | 14.2% | 22.8% | 20.8% | **19.3%** | — |
+| 3-yr incremental ROIC (ΔNOPAT ÷ ΔIC) | — | — | — | — | 33.9% | **18.5%** | — |
+| Reinvestment rate (ΔIC ÷ NOPAT) | — | — | 87% | 76% | 144% | >200% | — |
+| Implied NOPAT growth (ROIIC × reinvestment) | — | — | — | — | 49% | ≈37%+ if returns hold | — |
+| SBC % of revenue | 2.7% | 3.8% | 4.2% | 3.5% | 2.7% | 2.5% | 2.5% |
+| SBC ÷ NOPAT (owner-earnings proxy) | 64% | 200% | 81% | 40% | 30% | 24% | — |
+| Free cash flow | −9.1 | −11.6 | 36.8 | 38.2 | 11.2 | **−42.4** | negative |
+| FCF conversion (FCF ÷ NOPAT) | neg. | neg. | 125% | 70% | 17% | neg. | — |
+| Diluted shares (B) | 10.30 | 10.19 | 10.49 | 10.72 | 10.83 | 10.93 | 10.93 |
+| Net share change | +1.0% | −1.0% | +3.0% | +2.2% | +1.0% | +0.8% | +0.9% |
+| Buybacks vs SBC | 0× | 0.3× | 0× | 0× | 0× | 0× | 0× |
+| Long-term debt (face) | 50.2 | 70.1 | 66.8 | 57.6 | 68.4 | 180.0 | — |
+| Net debt incl. leases ÷ EBITDA | ≈0.5× | ≈1.5× | ≈0.8× | ≈0.4× | ≈0.3× | ≈1.0× | — |
+| Interest coverage (op. income ÷ interest expense) | n/m | 5.2× | 11.6× | 28.5× | 35.2× | ≈17× (Q3 annualized) | — |
+| Nearest maturity wall | — | — | — | — | — | $6.8B current; notes avg 13.9 yrs | — |
+
+*[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json); TTM and FY2026E from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm). Invested capital (`[Derived]`) = net PP&E + operating lease assets + goodwill + (inventory + receivables − payables − accrued expenses − unearned revenue), which excludes cash, securities and the equity stakes; FY2021–FY2023 net PP&E (160.3, 186.7, 204.2) come from the 10-Ks, not XBRL. NOPAT uses a flat 20% tax. ROIC uses average invested capital (TTM: average of Dec 2025 and Sep 2026). 3-yr ROIIC FY2025: (64.0 − 9.8) ÷ (354.4 − 194.5); TTM: (83.5 − 29.5) ÷ (512.4 − 220.1). SBC ÷ owner earnings uses SBC ÷ (NOPAT + SBC − capex over D&A is not deducted); read as a rough gauge `[Estimate]`. Net debt/EBITDA uses debt + leases − cash and securities, EBITDA = operating income + D&A.*
+
+**Cycle position (Cyclical: No)**: revenue grew in every year of the record. The capital cycle is the risk. Invested capital has risen 3.3 times in five years while after-tax operating profit has more than quadrupled since FY2021, which is why ROIC rose from 5.6% to 22.8% and has since eased to 19%. Amazon does not meet the no-Trim compounder test: ROIC was above 20% in only two of the last five years and the 3-year incremental return is 18.5% on the trailing numbers.
+
+#### Growth levers
+
+| Lever | Contribution now | Runway | Evidence | Management intent | Stage |
+|---|---|---|---|---|---|
+| Market growth | ≈+8–10 pts of AWS growth | 10+ yrs | 'About 85% of global IT spend is still on premises'; stores: 'nearly 80%' of retail still in physical stores (Jassy) | Meet it; 'a 10- to 20-year cycle' | Proven |
+| Share gain | +5 pts in stores `[Estimate]` | 5+ yrs | Adds 'about double the gross sales per quarter' of the next US competitor; paid units +12–17% | Faster delivery (Amazon Now in 450+ towns), grocery | Proven |
+| Price and mix | +2–3 pts | 3–5 yrs | Ads +12% in Q3 (+22% in Q1), ≈$78B run rate, 'high teens' guided for Q4; Prime Video ads and live sports | Ads Agent, full-funnel campaigns | Scaling |
+| Attach / new products | AWS AI revenue growing triple digits; Bedrock tokens +17×; Graviton and Trainium commitments +20× each | 5+ yrs | Backlog $578B; Trainium sold outside AWS from late 2027 | AWS 'north of 40%' in 2027 and 2028 | Scaling |
+| New geographies | Small | 5+ yrs | International margin 3.7%; Alexa+ in Australia, India, Japan | Expand, 'low margin first' | Option |
+| M&A and stakes | Equity marks only; $50B OpenAI, Anthropic stake ≈$240B | — | Marks are not revenue | Strategic, not operating | Option |
+| Margin | +0.5–1 pt a year at company level | 3–5 yrs | Company margin 11.2% → 13.9% in a year; AI mix and depreciation push the other way | Cost to serve, robotics (over 1 million robots) | Proven |
+| Share count | −1% a year (dilution) | — | No repurchases in 2025 or 2026; $6.1B authorization left | None signalled; negative FCF | Headwind |
+
+*Quotes from the [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/); other figures from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) and [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm). Contributions are the author's reading `[Estimate]`. Adjacency test: every lever except the stakes shares customers, costs or capabilities with the core.*
+
+#### Moat, customer and profit pool
+
+| Read | Call | Evidence |
+|---|---|---|
+| Mechanism | **Scale economies** (AWS fleet, custom silicon, the logistics network) + **switching costs** (AWS data and applications) + **network economies** (the marketplace) | Neoclouds are '3,500 basis points worse in operating margin' than long-leased capacity (Jassy); Prime delivers 1.5B+ items same-day or overnight in a quarter; AWS data and apps are the 'rest of their data' inference runs next to |
+| Trend | **Stable** in stores and ads, **stable-to-widening** in AWS | AWS growth accelerated six quarters in a row to 39% on a $184B base; Trainium is a differentiating asset only if it is used (most of Bedrock runs on it); external agentic shopping is 'not meaningfully' hitting ads |
+| Who captures the margin | Amazon in stores and ads; AWS keeps ≈39%, but the chip supplier and the model labs sit above and below it | Component (memory) pricing is a named headwind; the labs buy capacity and own the model margin |
+| Customer block | Stores: hundreds of millions of Prime members, repeat purchase high, price held by lowest-price promise. AWS: enterprises plus two very large labs | Alexa for Shopping: 400M+ customers in 12 months; customers using it spend 50% more per order (Jassy); Fortune 500 Bedrock spend ≈7× y/y |
+
+*[Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm); framework vocabulary from [powers.md](../../frameworks/powers.md).*
+
+#### Competitors
+
+| Competitor | Position | Threat |
+|---|---|---|
+| **Microsoft Azure** | Azure +48% last quarter on a smaller base; $677B backlog; the OpenAI license is now non-exclusive ([MSFT report](../MSFT/MSFT.md)) | Same capex race and now the same bond market; Amazon trades at 23× FY2027 consensus and Microsoft at 25× |
+| **Google Cloud** | Gemini and TPUs; Alphabet owns 13.7% of Anthropic post-IPO ([TechCrunch](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/)) | Anthropic buys capacity from both; the lab can dual-source if Trainium disappoints |
+| **Walmart, Costco and Temu/Shein** | Physical grocery and low-price general merchandise | Jassy: 'adding about double the gross sales per quarter' of the next US competitor; physical stores still hold ≈80% of retail |
+| **Neoclouds (CoreWeave, Oracle, others)** | Short-term GPU rental and colocation | Cheaper to start, worse margin by Jassy's number; also a sign that capacity is being bought wherever it exists |
+
+*[Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/) and the wiki's own [MSFT report](../MSFT/MSFT.md).*
+
+#### Risks and triggers
+
+| Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
+|---|---|---|---|---|
+| ⚠️ **Capital outruns revenue**: trailing net capex $210.7B, 2027 'meaningfully more', free cash flow −$42.4B, debt $181B `[NEW: 10-Q debt note]` | High | Med | Partly: stock −11% from high | 2027 capex guide above $300B or trailing FCF below −$55B (test 2) |
+| ⚠️ **Lab concentration and circularity**: ≥41% of the $578B backlog is OpenAI and Anthropic, and Amazon owns equity in both ($290B carrying value) `[NEW emphasis]` | High | Med | **Not priced in**: the marks are excluded from consensus EPS, the backlog is not | A cut to either commitment, or an Anthropic IPO below carrying value (test 3) |
+| ⚠️ **Earnings quality**: 9M 2026 net income $113.6B includes $68.4B of non-operating gains, mostly Anthropic marks; marks can reverse | Medium | Med | Largely: analysts forecast EPS ex-marks ($9.60 FY2026E) | A mark-down that coincides with slowing AWS growth |
+| ⚠️ **Depreciation wave**: D&A $79.4B TTM against net capex $210.7B; AI services have lower margins than core (Olsavsky) | High | High | Partly | AWS margin below 33% for two quarters |
+| ⚠️ **Memory and component inflation** raised the 2026 capex guide `[Q2 call]` and remains a headwind (Olsavsky) | Medium | Med | Partly | Capex rises without added capacity |
+| ⚠️ **FTC antitrust trial** scheduled for Feb 9, 2027; partial dismissal granted; plus the ad-auction reserve-price complaints (FTC and 22 states, Texas) | High | Low | Mostly | A structural remedy on the marketplace or Prime |
+| ⚠️ **Fuel and line-haul inflation**, higher in Q4 than Q3 (Olsavsky); tariffs | Low | High | Yes | NA margin below 7% for two quarters |
+
+*[Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm); FTC date as reported in the prior wiki entry ([Bloomberg Law](https://news.bloomberglaw.com/antitrust/amazon-poised-for-late-2026-trial-in-ftc-monopoly-power-lawsuit)). Item 1A was not diffed line by line against the FY2024 10-K.*
+
+**Reflexive loop**: a falling Amazon stock would not force financing, since the debt is long-dated (13.9 years) and unsecured, but weak AI sentiment would raise OpenAI's and Anthropic's cost of capital, and they are Amazon's two largest AI counterparties. **Ruin path**: none visible. Debt of $181 billion is covered about 17 times by operating income, and $114 billion of cash and securities sit against $6.8 billion of current maturities; the fixed cost a failed buildout would leave is the $165 billion of leases not yet started and $160 billion of purchase commitments.
+
+#### Catalysts
+
+| Date | Catalyst | Why it matters |
+|---|---|---|
+| 📅 **Early Dec 2026** | AWS re:Invent (Las Vegas) | Trainium and Bedrock product news; Jassy says it and the holidays are the 'most exciting stretch' |
+| 📅 Q4 2026 | Amazon Leo initial service; Q4 ads growth 'high teens' | Leo costs still expensed in Q4, capitalization from Q1 2027 |
+| 📅 **Early Feb 2027** | Q4 FY2026 results; 2027 capex guide | Test 2: capex bound and FCF trough |
+| 📅 **Feb 9, 2027** | FTC v. Amazon bench trial | The structural tail |
+| 📅 Anthropic IPO (date not set) | Amended S-1 filed; Amazon about 14.7% afterwards | Test 3: price discovery for a $240B carrying value |
+| 📅 Late Apr 2027 | Q1 2027 results | Test 1: AWS growth at least 36% |
+
+*[Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/); [TechCrunch](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/). Q4 and Q1 dates are the usual pattern, not announced.*
+
+#### Sentiment and positioning
+
+| Signal | Read |
+|---|---|
+| Price | $254.12 on Nov 27 (half-day); 52-week range $196.00–$287.20; −11.5% from the Aug 3 intraday high; market cap ≈$2.75T, EV ≈$2.94T, net debt with leases ≈$190.6B ([StockAnalysis](https://stockanalysis.com/stocks/amzn/statistics/)). +6% in November while the Nasdaq fell 5% (Motley Fool) |
+| Analysts | 62: 45 Strong Buy, 14 Buy, 3 Hold, 0 Sell; mean target $326, median $328, range $230–$405; FY2026E EPS $9.60, FY2027E $10.93, revenue $829B and $961B `[Analyst consensus]` ([StockAnalysis](https://stockanalysis.com/stocks/amzn/forecast/)). Nov 21–25: UBS initiates Buy $340, RBC Buy $330, Evercore Buy $355, Citi Buy $350 |
+| Short interest | 101.2M shares, 1.03% of float, +7.2% vs the prior month ([StockAnalysis](https://stockanalysis.com/stocks/amzn/statistics/)) |
+| Insiders | No open-market purchases in 180 days. Sales on plans: Bezos 1.21M shares at $286.41 on Aug 3 (≈$346M); Jassy 20,000 shares on Aug 21 and Nov 23; Garman, Herrington, Zapolsky, Olsavsky, Reynolds in the same windows ([OpenInsider](http://openinsider.com/screener?s=AMZN&fd=180&xp=1&xs=1&sortcol=0&cnt=100&page=1)) |
+| BAIT | Single (Informational), Moderate. Behavioral is Weak: 59 of 62 analysts are Buy or better and nobody asked about free cash flow, debt or the stakes on the Q3 call. Analytical is Moderate because the model, not the multiple, carries the decision. Technical is Weak: the stock is range-bound at the $240–$265 shelf `[Estimate]` |
+
+*Targets and ratings are context, never the reason for a verb (R8).*
+
+#### Appearances
+
+No podcast, conference or television appearance by Jassy, Olsavsky or Garman in the window was retrieved: the IR events page blocks automated access, and the earnings-day coverage reviewed (MarketBeat, Motley Fool) contained none. I treat this as an unchecked window, not an absence, and log it in `raw/AMZN/SOURCES.md`.
 
 ### Sources
 
-- [Amazon Investor Relations](https://ir.aboutamazon.com/sec-filings/default.aspx) (SEC filings landing)
-- [Yahoo Finance — AMZN](https://finance.yahoo.com/quote/AMZN/) (live price verification, August 19, 2026)
-- [Q2 FY2026 8-K / results (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000024/amzn-20260630xex991.htm)
-- [stockanalysis.com — AMZN analyst forecast](https://stockanalysis.com/stocks/amzn/forecast/)
-- [Investing.com — Q2 2026 slides: AWS +37%, free cash flow turns negative](https://www.investing.com/news/company-news/amazon-q2-2026-slides-aws-surges-37-free-cash-flow-turns-negative-93CH-4826472)
-- [Seeking Alpha — Q3 guide and ≈$220B 2026 capex](https://seekingalpha.com/news/4622393-amazon-outlines-q3-net-sales-of-197b-202b-while-lifting-2026-cash-capex-to-about-220b)
-- [Investing.com — Q2 2026 earnings call transcript](https://www.investing.com/news/transcripts/earnings-call-transcript-amazon-tops-q2-2026-estimates-as-aws-growth-accelerates-93CH-4826442)
-- [Amazon — OpenAI strategic partnership and investment](https://www.aboutamazon.com/news/aws/amazon-open-ai-strategic-partnership-investment)
-- [GeekWire — Amazon invests $50B in OpenAI, expands AWS deal by $100B](https://www.geekwire.com/2026/amazon-invests-50b-in-openai-deepens-aws-partnership-with-expanded-100b-cloud-deal/)
-- [Seeking Alpha — Amazon completes OpenAI investment with $35B tranche](https://seekingalpha.com/news/4622936-amazon-completes-openai-investment-with-additional-35b-tranche)
-- [Bloomberg Law — FTC monopoly trial timing](https://news.bloomberglaw.com/antitrust/amazon-poised-for-late-2026-trial-in-ftc-monopoly-power-lawsuit)
-- [MediaPost — Amazon advertising +26% in Q2](https://www.mediapost.com/publications/article/416930/amazon-advertising-up-26-in-q2-profits-soar-to.html)
-- [Q4 FY25 8-K (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm)
-- [FY2024 10-K (SEC EDGAR HTML)](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm)
-- [FY2023 10-K (SEC EDGAR HTML)](https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm)
-- [Andy Jassy FY2025 Shareholder Letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders)
-- [Andy Jassy FY2024 Shareholder Letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2024-letter-to-shareholders)
-- [Andy Jassy FY2023 Shareholder Letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders)
-- [Andy Jassy FY2022 Shareholder Letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2022-letter-to-shareholders)
-- [Andy Jassy FY2021 Shareholder Letter](https://www.aboutamazon.com/news/company-news/2021-letter-to-shareholders)
-- [Jeff Bezos FY2020 Shareholder Letter (final)](https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders)
-- [Bezos Original 1997 Letter](https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders)
-- [stockanalysis.com — AMZN financials](https://www.stockanalysis.com/stocks/amzn/financials/) (5-year financials)
-- [TipRanks — AMZN](https://www.tipranks.com/stocks/amzn) (analyst consensus)
-- [TradingKey — Amazon Q1 2026 Earnings Preview](https://www.tradingkey.com/analysis/stocks/us-stocks/261823532-amazon-q1-2026-earnings-report-preview-tradingkey)
-- [Capital.com — AMZN forecast](https://capital.com/amazon-stock-price-forecast) (tariff Mar 2026)
-- [Morningstar — AMZN](https://www.morningstar.com/stocks/xnas/amzn/quote)
+[Q3 FY2026 results, 8-K Ex-99.1 (Oct 29, 2026)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) · [Q3 FY2026 10-Q (filed Oct 30, 2026)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) · [Q3 2026 earnings call transcript (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/) · [Q3 2026 call highlights (MarketBeat)](https://www.marketbeat.com/instant-alerts/transcript-amazoncom-q3-earnings-call-highlights-2026-10-29/) · [Q2 FY2026 results, 8-K Ex-99.1 (Jul 30, 2026)](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000024/amzn-20260630xex991.htm) · [Q4 FY2025 results, 8-K Ex-99.1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm) · [8-K Item 5.02, Mandia elected director (Sep 8, 2026)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000036/amzn-20260908.htm) · [SEC XBRL company facts, Amazon](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json) · [2026 proxy statement (cover; metric table not read)](https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf) · [FY2025 shareholder letter (Jassy, Apr 2026)](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders) · [FY2022 shareholder letter](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2022-letter-to-shareholders) · [TechCrunch: Amazon and Google will own nearly 30% of Anthropic after its IPO (Nov 17, 2026)](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/) · [StockAnalysis: AMZN forecast](https://stockanalysis.com/stocks/amzn/forecast/) · [StockAnalysis: AMZN statistics](https://stockanalysis.com/stocks/amzn/statistics/) · [OpenInsider: AMZN Form 4 filings, last 180 days](http://openinsider.com/screener?s=AMZN&fd=180&xp=1&xs=1&sortcol=0&cnt=100&page=1) · [Yahoo Finance: AMZN](https://finance.yahoo.com/quote/AMZN/) · [Bloomberg Law: FTC trial rescheduled to Feb 9, 2027](https://news.bloomberglaw.com/antitrust/amazon-poised-for-late-2026-trial-in-ftc-monopoly-power-lawsuit)
+
+---
+
+*Analysis, not personal investment advice. Every figure traces to a linked primary source or carries a tag ([Estimate], [Analyst consensus], [Management guidance], [Derived]). No position sizing by design. Built from [report/](report/) by kg-investment-analysis v7; edit the sources there, not this file.*

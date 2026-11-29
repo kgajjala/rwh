@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 216" width="760" height="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<rect x="96" y="10" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="114" y="20" fill="#6f6e69">AWS</text>
+<rect x="147.6" y="10" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="165.6" y="20" fill="#6f6e69">North America</text>
+<rect x="271.2" y="10" width="12" height="12" rx="3" fill="#1baf7a"/>
+<text x="289.2" y="20" fill="#6f6e69">International</text>
+<line x1="96.0" x2="96.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="96.0" y="208" text-anchor="start" fill="#6f6e69">0%</text>
+<line x1="259.0" x2="259.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="259.0" y="208" text-anchor="middle" fill="#6f6e69">25%</text>
+<line x1="422.0" x2="422.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="422.0" y="208" text-anchor="middle" fill="#6f6e69">50%</text>
+<line x1="585.0" x2="585.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="585.0" y="208" text-anchor="middle" fill="#6f6e69">75%</text>
+<line x1="748.0" x2="748.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="748.0" y="208" text-anchor="end" fill="#6f6e69">100%</text>
+<text x="86" y="56.0" text-anchor="end" fill="#6f6e69">Revenue 9M 2026</text>
+<rect x="96.0" y="40" width="139.4" height="24" fill="#2a78d6"/>
+<text x="165.7" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">22%</text>
+<rect x="237.4" y="40" width="369.9" height="24" fill="#eb6834"/>
+<text x="422.4" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">57%</text>
+<rect x="609.4" y="40" width="138.6" height="24" fill="#1baf7a"/>
+<text x="678.7" y="56.0" text-anchor="middle" fill="#1a1a19" font-weight="600">21%</text>
+<text x="86" y="98.0" text-anchor="end" fill="#6f6e69">Op. income 9M 2026</text>
+<rect x="96.0" y="82" width="397.8" height="24" fill="#2a78d6"/>
+<text x="294.9" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">61%</text>
+<rect x="495.8" y="82" width="212.5" height="24" fill="#eb6834"/>
+<text x="602.0" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">33%</text>
+<rect x="710.2" y="82" width="37.8" height="24" fill="#1baf7a"/>
+<text x="86" y="140.0" text-anchor="end" fill="#6f6e69">Revenue Q3 2026</text>
+<rect x="96.0" y="124" width="147.5" height="24" fill="#2a78d6"/>
+<text x="169.7" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">23%</text>
+<rect x="245.5" y="124" width="362.4" height="24" fill="#eb6834"/>
+<text x="426.6" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">56%</text>
+<rect x="609.8" y="124" width="138.2" height="24" fill="#1baf7a"/>
+<text x="678.9" y="140.0" text-anchor="middle" fill="#1a1a19" font-weight="600">21%</text>
+<text x="86" y="182.0" text-anchor="end" fill="#6f6e69">Op. income Q3 2026</text>
+<rect x="96.0" y="166" width="411.7" height="24" fill="#2a78d6"/>
+<text x="301.9" y="182.0" text-anchor="middle" fill="#ffffff" font-weight="600">63%</text>
+<rect x="509.7" y="166" width="200.6" height="24" fill="#eb6834"/>
+<text x="610.0" y="182.0" text-anchor="middle" fill="#ffffff" font-weight="600">31%</text>
+<rect x="712.3" y="166" width="35.7" height="24" fill="#1baf7a"/>
+</svg>

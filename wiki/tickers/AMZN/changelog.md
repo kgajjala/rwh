@@ -4,6 +4,34 @@
 
 ---
 
+## [2026-11-29] — v7 Migration: Q3 FY26 (AWS +39%, FCF −$42B), $112B of new debt, $50B OpenAI stake, Anthropic S-1
+
+**Trigger**: Material events since the last entry (2026-08-19), done as a v7 full deep dive: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) and [10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) (Oct 29–30), debt issuance (July $25B notes, September sterling, term loan), completion of the $50B OpenAI investment, amended Anthropic S-1 (Nov 17, per TechCrunch), Kevin Mandia elected director (8-K, Sep 8).
+**Sources**: raw/AMZN/ (release, call and 10-Q extracts, 8-K, XBRL); gaps in raw/AMZN/SOURCES.md. Price verified $254.12 (Nov 27 close, Yahoo chart API, StockAnalysis, Motley Fool).
+
+### Scorecard
+- Free cash flow troughing (trailing FCF still negative through FY2027 ends the capital-light framing) — 🟡 Pending — trailing FCF −$7.6B → −$42.4B; 2027 capex "meaningfully more" than $220B
+- AWS growth below +20% for two consecutive quarters — ✅ Pass — +39.3%, sixth straight acceleration; guided "north of 40%" for 2027 and 2028
+- A material downward revaluation of the Anthropic or OpenAI stakes — ✅ Pass — no write-down; private equity carrying value $143.7B plus $146.2B of Anthropic notes
+- Also checked: AWS margin below 32% (38.7%, not approached); advertising below +15% (12% in Q3 on Prime Day and NBA timing, high teens guided for Q4); FTC trial (Feb 9, 2027, unchanged)
+
+### Changed
+- Report migrated from v3 to v7: 5-year PW EV framework replaces the 12–18-month scenario set; entry now derived from the 13% hurdle; three new tests resolve on the Q4 (Feb 2027) and Q1 2027 reports and the Anthropic IPO
+- Q3: revenue $201.9B (+12%), operating income $28.1B (+61%, record 13.9% margin), AWS $46.0B (+39.3%, 38.7% margin), backlog $578B (from $496B); Q4 guide revenue $240–247B, operating income $28.5–33.5B; 2026 capex ≈$220B, 2027 "meaningfully more"
+- Balance sheet: long-term debt $68.8B → $180.9B face in nine months; leases not yet commenced $164.9B; trailing capex $210.7B; ROIC 19% (derived), 3-yr incremental ROIC 18.5%
+- Stakes: Anthropic ≈$240B and OpenAI $50B carried (≈$290B, 11% of market cap), valued as separate optionality lines ($14 a share in PW EV); EPS valued ex-marks (FY2026E $7.75)
+- Insiders: no purchases; Bezos sold 1.21M shares at $286.41 on Aug 3; plan sales by Jassy, Garman, Herrington, Olsavsky, Zapolsky, Reynolds
+- Outsider grade unchanged: Reinvestor (caveat: 2026 build is debt-funded and partly customer-funded)
+
+### Status
+- **Thesis**: Unchanged (operations stronger, funding weaker)
+- **PW EV**: ≈$370 → $389 · **PW return/yr**: ≈7% → 8.9% (hurdle 13%) · **R/R**: ≈2.7 → 2.9 · **BAIT**: Single (I), Moderate; Behavioral Weak
+- **Verbs**: non-holder Watch (entry ≤$211) · holder Hold
+
+**Next trigger**: Q4 FY2026 results, early February 2027 (2027 capex guide, trailing FCF); FTC trial Feb 9, 2027; Anthropic IPO pricing.
+
+---
+
 ## [2026-08-19] — Q2 FY2026: Record Operating Quarter Wrapped in a $50.5B Anthropic Mark; FCF Turns Negative; $50B OpenAI Investment Completed — plus v3.0 Schema Migration
 
 **Trigger**: 110-day lookback (2026-05-01 → 2026-08-19). The page had drifted badly out of date — a prior session bumped the header to 2026-08-07 without refreshing any body content, so the analysis, price, market cap, percentile, and catalysts were all still at the 2026-05-01 state with no changelog entry. This pass rebuilds the page on current data and migrates it from the legacy 15-section layout to the **v3.0 13-section schema** (Rule #11, §15 migration discipline).

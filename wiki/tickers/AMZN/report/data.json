@@ -1,0 +1,1581 @@
+{
+ "meta": {
+  "ticker": "AMZN",
+  "company": "Amazon.com, Inc.",
+  "title": "Amazon: The Best Quarter Yet, and a Cash Flow of Minus $42 Billion",
+  "dek": "On July 31 Amazon rose 15% in a day on AWS growth of 37% and touched a $3 trillion market cap three days later. Four months on, AWS is growing 39%, operating margin is a record, and the stock is [[price]], 11% below that high. What changed is the bill: trailing free cash flow went from minus $7.6 billion to minus $42.4 billion and debt from $68 billion to $181 billion in nine months. Is the best infrastructure business in the world still a 13% a year stock at this price?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 254.12,
+  "price_note": "Nov 27, 2026 close, half-day session (Yahoo Finance chart API, cross-checked StockAnalysis and Motley Fool $254.12)",
+  "price_url": "https://finance.yahoo.com/quote/AMZN/",
+  "range52": [
+   196.0,
+   287.2
+  ],
+  "type": "Hyperscale cloud (AWS) plus e-commerce, advertising and subscriptions: three segments, one capex budget",
+  "stage": "Mature compounder in the largest capex build in corporate history, funded by debt since March",
+  "cyclical": "No (contracted backlog; the capex cycle is the risk)",
+  "competence": "Edge",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#b45f06",
+   "dark": "#f0b27a"
+  },
+  "html_name": "AMZN-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../AMZN.md"
+ },
+ "verdict": {
+  "sentence": "Amazon's operating business had its best quarter on record and management now guides AWS above 40% for two more years, but the stock at [[price]] already pays for my Base and the cash is going the wrong way; the probability-weighted value is [[pw_ev]], [[pw_return]] a year against the 13% hurdle, so non-holders wait for [[entry]] and holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "the Q4 report (early February 2027) guides 2027 capex above $300 billion, or trailing free cash flow is worse than minus $55 billion with AWS growth below 36%. Either says the capital is outrunning the revenue it was raised for.",
+  "multiple_label": "FY27E P/E",
+  "multiple": "23.2× `[Analyst consensus]`",
+  "bait": "Single (I), Moderate",
+  "moat": "Wide, stable",
+  "next": "Q4 FY2026 results, early Feb 2027",
+  "compounding": "[[compounding]] (Base EPS; re-rating [[rerating]]/yr)"
+ },
+ "call": "In July the market read Amazon's second quarter as proof that the AI build was working: AWS +37%, the stock +15% in a day, $3 trillion by August 3 ($287.20 intraday). It then gave back 11%, to [[price]], through a quarter in which AWS did better (+39.3%, backlog $578 billion), operating margin hit a record 13.9% and nothing in the call was a disappointment. What fell is the cash. Trailing free cash flow is minus $42.4 billion because net capex was $210.7 billion against operating cash flow of $168.3 billion, and Amazon has borrowed $112 billion since December (long-term debt $68.8 billion to $180.9 billion face), spent $50 billion on OpenAI equity, and says 2027 capex will be 'meaningfully more' than the $220 billion of 2026. At [[price]], earning an ordinary 9% a year needs FY2031 EPS of [[Priced-in.eps]] at 23 times ([[Priced-in.cagr]] a year), about my Base of [[Base.eps]]; earning 13% needs [[Hurdle.eps]], between my Base and my Bull of [[Bull.eps]]. The price-implied Bear odds are [[implied_bear]] against my 25%, so the market is not ignoring the risk, it is paying a fair price for a good outcome. The business compounds at [[compounding]] a year at a flat multiple on my Base, better than the hurdle. The return falls short only because the stock trades at about 33 times my FY2026 EPS ex-marks and I exit at 23, so re-rating takes about 8 points a year off. The probability-weighted value is [[pw_ev]], including [[optionality_value]] for the Anthropic and OpenAI stakes, and returns [[pw_return]] a year; the entry that returns 13% is [[entry]]. The call is not probability-fragile: the break-even Bear odds are [[breakeven_bear]], so even with no Bear the hurdle is not met. The Bull's 25 times sits just above the ceiling of the terminal-growth check, so I did not give it more. The report that settles the most is the Q4 print in early February: the 2027 capex number, whether trailing free cash flow has stopped falling, and whether AWS is still on a path to the 40% it promised for 2027.",
+ "tests": [
+  {
+   "claim": "That AWS demand is still outrunning supply and the backlog converts into revenue at 40% growth.",
+   "test": "the Q1 2027 report (late April 2027) shows AWS growth of at least **36%** against management's 'north of 40%' for 2027 and the backlog above **$578 billion** ([Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)).",
+   "shift": {
+    "from": "Bull",
+    "to": "Base",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Base: growth is slower than the supply-limited story (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]])."
+  },
+  {
+   "claim": "That the capital is bounded: capex peaks near $300 billion and free cash flow troughs.",
+   "test": "the Q4 report (early February 2027) guides 2027 cash capex at or below **$300 billion** (2026: ≈$220B; 'meaningfully more') and trailing free cash flow is no worse than **minus $55 billion** (Q3: minus $42.4B) ([Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear: the capital outruns the revenue (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]])."
+  },
+  {
+   "claim": "That the AI labs can pay what they signed and the stakes hold their value.",
+   "test": "Anthropic prices its IPO at a valuation that supports a carrying value of at least **$240 billion** for Amazon's stake, and no disclosed cut to the OpenAI ($38B + $100B) or Anthropic (>$100B) AWS commitments by the Q1 2027 10-Q ([Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm), [TechCrunch on the S-1](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear: demand and the stakes deteriorate together (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]])."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Two prints, $112 billion of new debt, a $50 billion OpenAI stake and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Free cash flow troughing: trailing FCF still negative through FY2027 would end the capital-light framing",
+     "result": "pending",
+     "evidence": "Trailing FCF fell from **−$7.6B** (Q2) to **−$42.4B** (Q3); Q3 capex $75.9B; 2027 capex 'meaningfully more' than $220B. Not a fail yet (the test is dated FY2027), but the direction is wrong. Replaced by the capex-bound test"
+    },
+    {
+     "test": "AWS growth below +20% for two consecutive quarters (breaker raised after the +37% base)",
+     "result": "pass",
+     "evidence": "AWS **+39.3%** in Q3, a sixth straight acceleration; guided 'north of 40%' for 2027 and 2028. Replaced by the 36% test on Q1 2027"
+    },
+    {
+     "test": "A material downward revaluation of the Anthropic or OpenAI stakes",
+     "result": "pass",
+     "evidence": "No write-down: other income was **−$0.7B** in Q3 and the private-equity carrying value is **$143.7B** (from $16.2B in December) plus **$146.2B** of Anthropic notes at fair value. Replaced by the IPO and commitments test"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2025",
+    "Q3 2025",
+    "Q2 2026",
+    "Q3 2026",
+    "9M 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**AWS**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue",
+      "128,725",
+      "33,006",
+      "42,232",
+      "45,984",
+      "125,803",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Growth",
+      "+20%",
+      "+20%",
+      "+37%",
+      "+39%",
+      "+35%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "45,606",
+      "11,434",
+      "16,621",
+      "17,773",
+      "48,555",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "35.4%",
+      "34.6%",
+      "39.4%",
+      "38.7%",
+      "38.6%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**North America**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue",
+      "426,305",
+      "106,267",
+      "116,177",
+      "112,852",
+      "333,172",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Growth (ex-FX)",
+      "+10%",
+      "+11%",
+      "+16%",
+      "+6%",
+      "+11%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "29,619",
+      "4,789",
+      "9,123",
+      "8,723",
+      "26,113",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "6.9%",
+      "4.5%",
+      "7.9%",
+      "7.7%",
+      "7.8%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**International**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Revenue",
+      "161,894",
+      "40,896",
+      "42,197",
+      "43,108",
+      "125,094",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Growth (ex-FX)",
+      "+11%",
+      "+10%",
+      "+15%",
+      "+8%",
+      "+13%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "4,750",
+      "1,199",
+      "1,717",
+      "1,580",
+      "4,721",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "2.9%",
+      "2.9%",
+      "4.1%",
+      "3.7%",
+      "3.8%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Total revenue**",
+      "716,924",
+      "180,169",
+      "200,606",
+      "201,944",
+      "584,069",
+      "240,000–247,000"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "**Operating income**",
+      "79,975",
+      "17,422",
+      "27,461",
+      "28,076",
+      "79,389",
+      "28,500–33,500"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "11.2%",
+      "9.7%",
+      "13.7%",
+      "13.9%",
+      "13.6%",
+      "≈12–14%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Advertising (inside NA and Intl)",
+      "≈68,600 `[Estimate]`",
+      "17,703",
+      "19,809",
+      "19,637",
+      "56,689",
+      "high-teens growth"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) (six-quarter supplemental table) and the Q4 2025 results [8-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm); FY2025 segment totals are the sum of reported quarters. Q4 guide is `[Management guidance]`. Advertising is a revenue line carried in North America and International; FY2025 advertising is the sum of four quarterly releases as recalled `[Estimate]`; 9M 2026 sums Q1 17,243, Q2 19,809, Q3 19,637."
+  },
+  "drivers": {
+   "columns": [
+    "Unit economics",
+    "Value",
+    "~What it tells me"
+   ],
+   "rows": [
+    [
+     "Unit of value",
+     "Retail: a paid unit shipped (and a Prime member). AWS: a dollar of compute, storage or inference consumed, under a long contract",
+     "Two businesses on one balance sheet: units × cost to serve, and consumption × price per unit"
+    ],
+    [
+     "Paid units, Q3",
+     "+12% (Q2 +17%; Prime Day shifted into Q2); shipping cost +11%, +8% ex fuel and line-haul",
+     "Cost to serve is falling again: per-unit cost down for a fourth year (Jassy)"
+    ],
+    [
+     "Net sales per employee",
+     "$797B TTM ÷ 1.64M employees ≈ $487K; employees +4%",
+     "Headcount is growing again after the 2022–23 cuts; the labor-to-capital swap is happening in AWS, not in retail"
+    ],
+    [
+     "AWS run rate and backlog",
+     "$184B run rate; backlog **$578B** (Q2: $496B), weighted-average remaining life **6.1 years**",
+     "About $95B a year if it converted evenly; the backlog plus usage must still carry 40% growth"
+    ],
+    [
+     "Lab commitments inside the backlog",
+     "OpenAI $38B + $100B over 8 years; Anthropic >$100B over 10 years",
+     "At least **≈41%** of the backlog is two customers in which Amazon also owns equity `[Derived]`"
+    ],
+    [
+     "Cash capex (net of proceeds)",
+     "TTM **$210.7B** (26% of revenue); Q3 $75.9B; FY2021 $55.4B (12%)",
+     "Capital intensity has more than doubled in five years"
+    ],
+    [
+     "Revenue per $ of year-end net PP&E",
+     "FY2021 2.9 → FY2023 2.8 → FY2025 2.0 → Sep 2026 **1.6**",
+     "The capital is growing faster than the revenue it supports; the lag is partly construction in progress `[Derived]`"
+    ],
+    [
+     "Depreciation and amortization",
+     "TTM $79.4B against net capex $210.7B",
+     "Depreciation will keep climbing for years even if capex stops rising"
+    ],
+    [
+     "Stores profit per paid unit",
+     "NA op income $8.7B ÷ units; margin 7.7% (TTM 8.2%), up ≈10 pts in a few years (Jassy)",
+     "The retail margin story is a 6-year compounding of cost to serve, ads and mix"
+    ]
+   ],
+   "note": "Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm), [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json). The OpenAI and Anthropic commitment figures are announced increments and the share of the backlog is a derived floor, because the 10-Q does not split the $578B by customer. Revenue per net PP&E uses year-end net property and equipment and trailing revenue `[Derived]`."
+  },
+  "unit": {
+   "columns": [
+    "Per $100 of new AWS capex, steady state",
+    "Weak",
+    "Mid",
+    "Strong"
+   ],
+   "rows": [
+    [
+     "Annual revenue the $100 supports",
+     "35",
+     "50",
+     "75"
+    ],
+    [
+     "Depreciation (70% servers and chips over 5.5 years, 30% buildings and power over 20)",
+     "14.2",
+     "14.2",
+     "14.2"
+    ],
+    [
+     "Cash operating costs (power, support, networking; 30% of revenue)",
+     "10.5",
+     "15.0",
+     "22.5"
+    ],
+    [
+     "Operating profit",
+     "10.3",
+     "20.8",
+     "38.3"
+    ],
+    [
+     "Operating margin",
+     "29%",
+     "42%",
+     "51%"
+    ],
+    [
+     "After-tax return on the $100 (21% tax)",
+     "8%",
+     "16%",
+     "30%"
+    ],
+    [
+     "Cash payback (revenue less cash costs, years)",
+     "4.1",
+     "2.9",
+     "1.9"
+    ],
+    {
+     "cells": [
+      "Reported: AWS margin 38.7%; TTM net capex $210.7B added AWS revenue of $39.5B a year later",
+      "",
+      "≈19 of revenue per $100 so far, with capex still being installed",
+      ""
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Illustration built by the author `[Estimate]`: useful lives and the 30% cash-cost ratio are assumptions informed by management's 'five to six years' on chips and 'extend useful lives' comments ([Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/)), not disclosures. 'Weak' is a price-led collapse in revenue per dollar of capacity; 'Strong' is the Trainium case Jassy describes. The last row compares with reported figures: revenue added over twelve months is the TTM AWS growth of $161.4B less $121.9B, and capex is company-wide, majority AWS."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~What it is",
+    "FY2026E revenue",
+    "~Share of operating income",
+    "~Exposure to the capex-return debate"
+   ],
+   "rows": [
+    [
+     "1. Stores, advertising, subscriptions",
+     "North America and International: $652B, op income ≈$43B",
+     "≈79%",
+     "≈39%",
+     "Low. Self-funded and improving (margins 7.7% and 3.7%); risks are tariffs, fuel and the FTC, not capex returns"
+    ],
+    [
+     "2. AWS for enterprises and everyone else",
+     "Core compute, storage, databases and Bedrock for the broad customer base `[Estimate]`",
+     "≈15%",
+     "≈46% `[Estimate]`",
+     "Medium. Where the capex earns an ordinary cloud return if utilization holds; margin eases as AI mix and depreciation rise"
+    ],
+    [
+     "3. AWS capacity sold to OpenAI and Anthropic",
+     "≥$238B of announced commitments inside the backlog; Amazon also owns the equity `[Estimate]`",
+     "≈6%",
+     "≈14% `[Estimate]`",
+     "High. Growth and the equity marks move together; counterparties need outside capital to pay"
+    ]
+   ],
+   "note": "Operating income is the FY2026E in `model.json` (nine-month actuals plus the midpoint of the Q4 guide, $110B). The AWS split is the author's estimate: about 30% of FY2026E AWS revenue from the two labs at a ≈30% margin, the rest at ≈41% `[Estimate]`; Amazon does not disclose customer revenue. Shares of operating income sum to about 99% from rounding."
+  },
+  "funding": {
+   "columns": [
+    "$ Billion",
+    "FY2024",
+    "FY2025",
+    "TTM Sep 2026",
+    "~Comment"
+   ],
+   "rows": [
+    [
+     "Operating cash flow",
+     "115.9",
+     "139.5",
+     "168.3",
+     "+29% a year"
+    ],
+    [
+     "Purchases of property and equipment, net of proceeds",
+     "−77.7",
+     "−128.3",
+     "−210.7",
+     "Q3 alone −75.9"
+    ],
+    {
+     "cells": [
+      "**Free cash flow**",
+      "38.2",
+      "11.2",
+      "**−42.4**",
+      "Q2 TTM −7.6; Q3 2025 TTM +14.8"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Acquisitions, non-marketable investments and other",
+     "−3.7",
+     "−19.3",
+     "−65.2",
+     "Includes $50B of OpenAI preferred stock"
+    ],
+    [
+     "Long-term debt raised (proceeds)",
+     "n/m",
+     "≈0.7",
+     "130.0",
+     "Six note offerings and a $17.5B term loan since March"
+    ],
+    [
+     "Long-term debt, face value, period end",
+     "≈57.6",
+     "68.8",
+     "**180.9**",
+     "Weighted-average life of the notes 13.9 years"
+    ],
+    [
+     "Cash and marketable securities",
+     "101.2",
+     "123.0",
+     "114.2",
+     "Cash $55.8B + securities $58.4B"
+    ],
+    [
+     "Interest expense (quarter)",
+     "n/m",
+     "0.5 (Q3 2025)",
+     "1.7 (Q3 2026)",
+     "Capitalized interest not shown; cash interest TTM $2.6B"
+    ],
+    [
+     "Leases not yet commenced",
+     "—",
+     "—",
+     "164.9",
+     "Data center leases signed, not yet started; 10-Q commitments table"
+    ],
+    [
+     "Property and equipment purchase obligations",
+     "—",
+     "—",
+     "159.6",
+     "$14.0B due within a year, $63.9B in the next"
+    ],
+    [
+     "Total commitments in the 10-Q table",
+     "—",
+     "—",
+     "883.6",
+     "Includes debt, leases and purchase obligations"
+    ]
+   ],
+   "note": "[Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) cash flow statement; [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) Note 5 (debt) and the commitments table; FY2024 and FY2025 from the [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json) and reported free cash flow. FY2024 debt is XBRL long-term debt plus current portion. Net debt including leases per [StockAnalysis](https://stockanalysis.com/stocks/amzn/statistics/) is $190.6B."
+  },
+  "backlog": {
+   "columns": [
+    "$ Billion",
+    "Q2 2025*",
+    "Q4 2025*",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "AWS backlog (performance obligations not yet recognized)",
+     "n/d",
+     "n/d",
+     "496",
+     "**578**"
+    ],
+    [
+     "AWS revenue, quarter",
+     "30.9",
+     "35.6",
+     "42.2",
+     "46.0"
+    ],
+    [
+     "AWS growth, y/y (ex-FX)",
+     "+17%",
+     "+24%",
+     "+37%",
+     "+39%"
+    ],
+    [
+     "AWS operating margin",
+     "32.9%",
+     "35.0%",
+     "39.4%",
+     "38.7%"
+    ],
+    [
+     "Backlog ÷ trailing-twelve-month AWS revenue",
+     "n/d",
+     "n/d",
+     "3.3×",
+     "3.6×"
+    ],
+    [
+     "OpenAI commitment (announced)",
+     "38 (2025)",
+     "38",
+     "138",
+     "138"
+    ],
+    [
+     "Anthropic commitment (announced)",
+     "n/d",
+     "n/d",
+     ">100 (10 yrs)",
+     ">100"
+    ]
+   ],
+   "note": "Backlog from the [Q2 results](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000024/amzn-20260630xex991.htm) and the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm); *earlier backlog was not stored in this wiki and is not shown. Backlog ÷ TTM revenue is `[Derived]`. Commitments are the increments announced in the 10-Q notes."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Deal",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2017",
+     "Whole Foods",
+     "$13.7B",
+     "Grocery is now ≈$250B of gross sales TTM and about half of units sold (Q3 call); the same-day perishables network was built on it",
+     "Good"
+    ],
+    [
+     "2022",
+     "MGM Studios",
+     "$8.45B",
+     "Prime Video now 'a significant business with a run rate in the tens of billions of dollars, profitable in its own right'; MGM box office $1.2B+ in 2026",
+     "Good"
+    ],
+    [
+     "2023",
+     "One Medical",
+     "$3.9B",
+     "Pharmacy customers +60% y/y with three-hour delivery in 350 cities; One Medical itself is not disclosed",
+     "Unclear"
+    ],
+    [
+     "2022",
+     "iRobot (terminated)",
+     "$1.7B",
+     "Abandoned under EU scrutiny; no cash lost beyond fees",
+     "Neutral"
+    ],
+    [
+     "2023–2025",
+     "Anthropic convertible notes",
+     "$8.0B",
+     "Carried at fair value $146.2B at Sep 30, 2026, plus preferred stock; Anthropic is also an AWS customer with a >$100B commitment",
+     "Good, not yet realized"
+    ],
+    [
+     "2026",
+     "OpenAI Series C preferred",
+     "$50.0B",
+     "Closed in tranches Q1–Q3 2026; the same quarter OpenAI expanded its AWS commitment by $100B",
+     "Too early"
+    ],
+    [
+     "2026",
+     "DuckLabs (DuckDB)",
+     "n/d",
+     "Acquired in Q3 to make DuckDB the SQL dialect of AWS storage and analytics",
+     "Too early"
+    ]
+   ],
+   "note": "Prices from the [FY2022 letter](../../../raw/AMZN/shareholder-letters/2022_letter.md) as recorded in the wiki and the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm); verdicts are the author's."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "TTM Sep-26",
+    "FY21–25"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "469.8",
+     "514.0",
+     "574.8",
+     "638.0",
+     "716.9",
+     "797.5",
+     "2,913.5"
+    ],
+    [
+     "YoY",
+     "+22%",
+     "+9%",
+     "+12%",
+     "+11%",
+     "+12%",
+     "+15%",
+     ""
+    ],
+    [
+     "Diluted EPS (GAAP, includes marks)",
+     "$3.24",
+     "−$0.27",
+     "$2.90",
+     "$5.53",
+     "$7.17",
+     "$12.37",
+     ""
+    ],
+    [
+     "Operating cash flow",
+     "46.3",
+     "46.8",
+     "84.9",
+     "115.9",
+     "139.5",
+     "168.3",
+     "433.4"
+    ],
+    [
+     "SBC",
+     "12.8",
+     "19.6",
+     "24.0",
+     "22.0",
+     "19.5",
+     "19.9",
+     "98.0"
+    ],
+    [
+     "Capex, net of proceeds",
+     "55.4",
+     "58.3",
+     "48.1",
+     "77.7",
+     "128.3",
+     "210.7",
+     "367.8"
+    ],
+    {
+     "cells": [
+      "**Free cash flow**",
+      "−9.1",
+      "−11.6",
+      "36.8",
+      "38.2",
+      "11.2",
+      "**−42.4**",
+      "**65.5**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "FCF margin",
+     "−1.9%",
+     "−2.3%",
+     "6.4%",
+     "6.0%",
+     "1.6%",
+     "−5.3%",
+     "2.2%"
+    ],
+    [
+     "Dividends",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "Buybacks",
+     "0",
+     "6.0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "6.0"
+    ],
+    [
+     "Acquisitions and investments",
+     "7.7",
+     "5.5",
+     "5.7",
+     "3.7",
+     "19.3",
+     "65.2",
+     "42.0"
+    ],
+    [
+     "Long-term debt, end of period",
+     "50.2",
+     "70.1",
+     "66.8",
+     "57.6",
+     "68.4",
+     "180.0",
+     ""
+    ],
+    [
+     "Diluted shares (billions)",
+     "10.30",
+     "10.19",
+     "10.49",
+     "10.72",
+     "10.83",
+     "10.93 (Q3)",
+     "+5.2%"
+    ]
+   ],
+   "note": "[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json) for revenue, operating cash flow, SBC, EPS, acquisitions, debt and shares; capex net of proceeds and free cash flow for FY2021–FY2024 are reported figures (operating cash flow less purchases net of proceeds), FY2025 and TTM from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm). FY2022 diluted shares are the loss-year share count. Cumulative row sums FY2021–FY2025. TTM EPS includes about $60B of pre-tax Anthropic marks."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Cash salary",
+     "$365,000 (CEO)",
+     "A fixed salary; no annual bonus or cash incentive plan",
+     "Salary plus other pay about $2.1M in 2025, mostly security and travel (press)"
+    ],
+    [
+     "Restricted stock units",
+     "One CEO grant in 2021, vesting through 2031 (more than 80% in years 5–10, per a third-party summary)",
+     "Time and the share price; no operating metric, no return-on-capital hurdle",
+     "$43M vested in 2025; $242M unvested at year-end (press)"
+    ],
+    [
+     "Return on invested capital",
+     "0%",
+     "Not a pay metric",
+     "Management cites ROIC in every call; no payout depends on it"
+    ],
+    [
+     "Other officers",
+     "Mostly RSUs; Jassy, Garman, Herrington, Olsavsky sell on 10b5-1 plans each quarter",
+     "Share price",
+     "No open-market purchase by any officer in the window"
+    ]
+   ],
+   "note": "[2026 proxy statement](https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf), read for the cover and summarized through secondary sources ([TechSpot](https://www.techspot.com/news/112028-amazon-laid-off-30000-workers-while-ceo-andy.html), a Fintool summary of the proxy); the metric table was not read in full, and the vesting split is third-party `[Estimate]`. Form 4 sales from [OpenInsider](http://openinsider.com/screener?s=AMZN&fd=180&xp=1&xs=1&sortcol=0&cnt=100&page=1)."
+  },
+  "promises": {
+   "columns": [
+    "Promised",
+    "Where, when",
+    "Outcome"
+   ],
+   "rows": [
+    [
+     "'We took a deep look across the company, business by business... whether we had conviction about each initiative's long-term potential to drive enough revenue, operating income, free cash flow, and return on invested capital' (cut 27,000 corporate roles)",
+     "FY2022 shareholder letter, Apr 2023",
+     "Kept on operating income: $12.2B in 2022 to $104.4B TTM; not on free cash flow, which is now minus $42.4B"
+    ],
+    [
+     "'In 2023, for the first time since 2018, we reduced our cost to serve on a per unit basis globally'; more to come",
+     "FY2023 shareholder letter, Apr 2024",
+     "Kept: Jassy says per-unit cost to serve is on track to fall for a fourth consecutive year; NA margin 4.5% (Q3 2025) to 7.7%"
+    ],
+    [
+     "'We only start monetizing this capital investment many months after we spend the capital, and over many years — which leads to attractive long-term FCF and ROIC'",
+     "FY2024 shareholder letter, Apr 2025",
+     "Open: ROIC is 19% on my derived basis and FCF is minus $42B; the backlog of $578B is the evidence that monetization is coming"
+    ],
+    [
+     "'We're not investing approximately $200 billion in capex in 2026 on a hunch'",
+     "FY2025 shareholder letter, Apr 2026",
+     "2026 guide is now ≈$220B; backlog $578B and AWS +39% say it is not a hunch; the cost is the cash flow"
+    ]
+   ],
+   "note": "Quotes from the [stored letter extracts](../../../raw/AMZN/shareholder-letters/2025_letter.md); outcomes from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) and [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/). Guidance grade: **Consistent beater** on operating income: Q3 operating income of $28.1B was above the prior guide, and Q4's $28.5–33.5B brackets the Street's modelling `[Analyst consensus]`; revenue guide for Q3 ($197–202B) was met at $201.9B."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "TTM Sep-26",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "469.8",
+     "514.0",
+     "574.8",
+     "638.0",
+     "716.9",
+     "**797.5**",
+     "≈828 `[Management guidance]`"
+    ],
+    [
+     "Operating income",
+     "24.9",
+     "12.2",
+     "36.9",
+     "68.6",
+     "80.0",
+     "**104.4**",
+     "≈110"
+    ],
+    [
+     "Operating margin",
+     "5.3%",
+     "2.4%",
+     "6.4%",
+     "10.8%",
+     "11.2%",
+     "13.1%",
+     "≈13.3%"
+    ],
+    [
+     "AWS revenue",
+     "62.2",
+     "80.1",
+     "90.8",
+     "107.6",
+     "128.7",
+     "161.4",
+     "≈176"
+    ],
+    [
+     "AWS operating margin",
+     "29.8%",
+     "28.5%",
+     "27.1%",
+     "37.0%",
+     "35.4%",
+     "37.8%",
+     "≈38%"
+    ],
+    [
+     "NOPAT (operating income × 0.80)",
+     "19.9",
+     "9.8",
+     "29.5",
+     "54.9",
+     "64.0",
+     "83.5",
+     "≈88 `[Derived]`"
+    ],
+    [
+     "Invested capital (period end)",
+     "155.0",
+     "194.5",
+     "220.1",
+     "262.1",
+     "354.4",
+     "512.4",
+     "—"
+    ],
+    [
+     "**ROIC** (NOPAT ÷ average invested capital)",
+     "n/a",
+     "5.6%",
+     "14.2%",
+     "22.8%",
+     "20.8%",
+     "**19.3%**",
+     "—"
+    ],
+    [
+     "3-yr incremental ROIC (ΔNOPAT ÷ ΔIC)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "33.9%",
+     "**18.5%**",
+     "—"
+    ],
+    [
+     "Reinvestment rate (ΔIC ÷ NOPAT)",
+     "—",
+     "—",
+     "87%",
+     "76%",
+     "144%",
+     ">200%",
+     "—"
+    ],
+    [
+     "Implied NOPAT growth (ROIIC × reinvestment)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "49%",
+     "≈37%+ if returns hold",
+     "—"
+    ],
+    [
+     "SBC % of revenue",
+     "2.7%",
+     "3.8%",
+     "4.2%",
+     "3.5%",
+     "2.7%",
+     "2.5%",
+     "2.5%"
+    ],
+    [
+     "SBC ÷ NOPAT (owner-earnings proxy)",
+     "64%",
+     "200%",
+     "81%",
+     "40%",
+     "30%",
+     "24%",
+     "—"
+    ],
+    [
+     "Free cash flow",
+     "−9.1",
+     "−11.6",
+     "36.8",
+     "38.2",
+     "11.2",
+     "**−42.4**",
+     "negative"
+    ],
+    [
+     "FCF conversion (FCF ÷ NOPAT)",
+     "neg.",
+     "neg.",
+     "125%",
+     "70%",
+     "17%",
+     "neg.",
+     "—"
+    ],
+    [
+     "Diluted shares (B)",
+     "10.30",
+     "10.19",
+     "10.49",
+     "10.72",
+     "10.83",
+     "10.93",
+     "10.93"
+    ],
+    [
+     "Net share change",
+     "+1.0%",
+     "−1.0%",
+     "+3.0%",
+     "+2.2%",
+     "+1.0%",
+     "+0.8%",
+     "+0.9%"
+    ],
+    [
+     "Buybacks vs SBC",
+     "0×",
+     "0.3×",
+     "0×",
+     "0×",
+     "0×",
+     "0×",
+     "0×"
+    ],
+    [
+     "Long-term debt (face)",
+     "50.2",
+     "70.1",
+     "66.8",
+     "57.6",
+     "68.4",
+     "180.0",
+     "—"
+    ],
+    [
+     "Net debt incl. leases ÷ EBITDA",
+     "≈0.5×",
+     "≈1.5×",
+     "≈0.8×",
+     "≈0.4×",
+     "≈0.3×",
+     "≈1.0×",
+     "—"
+    ],
+    [
+     "Interest coverage (op. income ÷ interest expense)",
+     "n/m",
+     "5.2×",
+     "11.6×",
+     "28.5×",
+     "35.2×",
+     "≈17× (Q3 annualized)",
+     "—"
+    ],
+    [
+     "Nearest maturity wall",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "$6.8B current; notes avg 13.9 yrs",
+     "—"
+    ]
+   ],
+   "note": "[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json); TTM and FY2026E from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm). Invested capital (`[Derived]`) = net PP&E + operating lease assets + goodwill + (inventory + receivables − payables − accrued expenses − unearned revenue), which excludes cash, securities and the equity stakes; FY2021–FY2023 net PP&E (160.3, 186.7, 204.2) come from the 10-Ks, not XBRL. NOPAT uses a flat 20% tax. ROIC uses average invested capital (TTM: average of Dec 2025 and Sep 2026). 3-yr ROIIC FY2025: (64.0 − 9.8) ÷ (354.4 − 194.5); TTM: (83.5 − 29.5) ÷ (512.4 − 220.1). SBC ÷ owner earnings uses SBC ÷ (NOPAT + SBC − capex over D&A is not deducted); read as a rough gauge `[Estimate]`. Net debt/EBITDA uses debt + leases − cash and securities, EBITDA = operating income + D&A."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "≈+8–10 pts of AWS growth",
+     "10+ yrs",
+     "'About 85% of global IT spend is still on premises'; stores: 'nearly 80%' of retail still in physical stores (Jassy)",
+     "Meet it; 'a 10- to 20-year cycle'",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "+5 pts in stores `[Estimate]`",
+     "5+ yrs",
+     "Adds 'about double the gross sales per quarter' of the next US competitor; paid units +12–17%",
+     "Faster delivery (Amazon Now in 450+ towns), grocery",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "+2–3 pts",
+     "3–5 yrs",
+     "Ads +12% in Q3 (+22% in Q1), ≈$78B run rate, 'high teens' guided for Q4; Prime Video ads and live sports",
+     "Ads Agent, full-funnel campaigns",
+     "Scaling"
+    ],
+    [
+     "Attach / new products",
+     "AWS AI revenue growing triple digits; Bedrock tokens +17×; Graviton and Trainium commitments +20× each",
+     "5+ yrs",
+     "Backlog $578B; Trainium sold outside AWS from late 2027",
+     "AWS 'north of 40%' in 2027 and 2028",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "Small",
+     "5+ yrs",
+     "International margin 3.7%; Alexa+ in Australia, India, Japan",
+     "Expand, 'low margin first'",
+     "Option"
+    ],
+    [
+     "M&A and stakes",
+     "Equity marks only; $50B OpenAI, Anthropic stake ≈$240B",
+     "—",
+     "Marks are not revenue",
+     "Strategic, not operating",
+     "Option"
+    ],
+    [
+     "Margin",
+     "+0.5–1 pt a year at company level",
+     "3–5 yrs",
+     "Company margin 11.2% → 13.9% in a year; AI mix and depreciation push the other way",
+     "Cost to serve, robotics (over 1 million robots)",
+     "Proven"
+    ],
+    [
+     "Share count",
+     "−1% a year (dilution)",
+     "—",
+     "No repurchases in 2025 or 2026; $6.1B authorization left",
+     "None signalled; negative FCF",
+     "Headwind"
+    ]
+   ],
+   "note": "Quotes from the [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/); other figures from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) and [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm). Contributions are the author's reading `[Estimate]`. Adjacency test: every lever except the stakes shares customers, costs or capabilities with the core."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Scale economies** (AWS fleet, custom silicon, the logistics network) + **switching costs** (AWS data and applications) + **network economies** (the marketplace)",
+     "Neoclouds are '3,500 basis points worse in operating margin' than long-leased capacity (Jassy); Prime delivers 1.5B+ items same-day or overnight in a quarter; AWS data and apps are the 'rest of their data' inference runs next to"
+    ],
+    [
+     "Trend",
+     "**Stable** in stores and ads, **stable-to-widening** in AWS",
+     "AWS growth accelerated six quarters in a row to 39% on a $184B base; Trainium is a differentiating asset only if it is used (most of Bedrock runs on it); external agentic shopping is 'not meaningfully' hitting ads"
+    ],
+    [
+     "Who captures the margin",
+     "Amazon in stores and ads; AWS keeps ≈39%, but the chip supplier and the model labs sit above and below it",
+     "Component (memory) pricing is a named headwind; the labs buy capacity and own the model margin"
+    ],
+    [
+     "Customer block",
+     "Stores: hundreds of millions of Prime members, repeat purchase high, price held by lowest-price promise. AWS: enterprises plus two very large labs",
+     "Alexa for Shopping: 400M+ customers in 12 months; customers using it spend 50% more per order (Jassy); Fortune 500 Bedrock spend ≈7× y/y"
+    ]
+   ],
+   "note": "[Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm); framework vocabulary from [powers.md](../../frameworks/powers.md)."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Microsoft Azure**",
+     "Azure +48% last quarter on a smaller base; $677B backlog; the OpenAI license is now non-exclusive ([MSFT report](../MSFT/MSFT.md))",
+     "Same capex race and now the same bond market; Amazon trades at 23× FY2027 consensus and Microsoft at 25×"
+    ],
+    [
+     "**Google Cloud**",
+     "Gemini and TPUs; Alphabet owns 13.7% of Anthropic post-IPO ([TechCrunch](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/))",
+     "Anthropic buys capacity from both; the lab can dual-source if Trainium disappoints"
+    ],
+    [
+     "**Walmart, Costco and Temu/Shein**",
+     "Physical grocery and low-price general merchandise",
+     "Jassy: 'adding about double the gross sales per quarter' of the next US competitor; physical stores still hold ≈80% of retail"
+    ],
+    [
+     "**Neoclouds (CoreWeave, Oracle, others)**",
+     "Short-term GPU rental and colocation",
+     "Cheaper to start, worse margin by Jassy's number; also a sign that capacity is being bought wherever it exists"
+    ]
+   ],
+   "note": "[Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/) and the wiki's own [MSFT report](../MSFT/MSFT.md)."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Capital outruns revenue**: trailing net capex $210.7B, 2027 'meaningfully more', free cash flow −$42.4B, debt $181B `[NEW: 10-Q debt note]`",
+     "High",
+     "Med",
+     "Partly: stock −11% from high",
+     "2027 capex guide above $300B or trailing FCF below −$55B (test 2)"
+    ],
+    [
+     "⚠️ **Lab concentration and circularity**: ≥41% of the $578B backlog is OpenAI and Anthropic, and Amazon owns equity in both ($290B carrying value) `[NEW emphasis]`",
+     "High",
+     "Med",
+     "**Not priced in**: the marks are excluded from consensus EPS, the backlog is not",
+     "A cut to either commitment, or an Anthropic IPO below carrying value (test 3)"
+    ],
+    [
+     "⚠️ **Earnings quality**: 9M 2026 net income $113.6B includes $68.4B of non-operating gains, mostly Anthropic marks; marks can reverse",
+     "Medium",
+     "Med",
+     "Largely: analysts forecast EPS ex-marks ($9.60 FY2026E)",
+     "A mark-down that coincides with slowing AWS growth"
+    ],
+    [
+     "⚠️ **Depreciation wave**: D&A $79.4B TTM against net capex $210.7B; AI services have lower margins than core (Olsavsky)",
+     "High",
+     "High",
+     "Partly",
+     "AWS margin below 33% for two quarters"
+    ],
+    [
+     "⚠️ **Memory and component inflation** raised the 2026 capex guide `[Q2 call]` and remains a headwind (Olsavsky)",
+     "Medium",
+     "Med",
+     "Partly",
+     "Capex rises without added capacity"
+    ],
+    [
+     "⚠️ **FTC antitrust trial** scheduled for Feb 9, 2027; partial dismissal granted; plus the ad-auction reserve-price complaints (FTC and 22 states, Texas)",
+     "High",
+     "Low",
+     "Mostly",
+     "A structural remedy on the marketplace or Prime"
+    ],
+    [
+     "⚠️ **Fuel and line-haul inflation**, higher in Q4 than Q3 (Olsavsky); tariffs",
+     "Low",
+     "High",
+     "Yes",
+     "NA margin below 7% for two quarters"
+    ]
+   ],
+   "note": "[Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/), [Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm); FTC date as reported in the prior wiki entry ([Bloomberg Law](https://news.bloomberglaw.com/antitrust/amazon-poised-for-late-2026-trial-in-ftc-monopoly-power-lawsuit)). Item 1A was not diffed line by line against the FY2024 10-K."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 **Early Dec 2026**",
+     "AWS re:Invent (Las Vegas)",
+     "Trainium and Bedrock product news; Jassy says it and the holidays are the 'most exciting stretch'"
+    ],
+    [
+     "📅 Q4 2026",
+     "Amazon Leo initial service; Q4 ads growth 'high teens'",
+     "Leo costs still expensed in Q4, capitalization from Q1 2027"
+    ],
+    [
+     "📅 **Early Feb 2027**",
+     "Q4 FY2026 results; 2027 capex guide",
+     "Test 2: capex bound and FCF trough"
+    ],
+    [
+     "📅 **Feb 9, 2027**",
+     "FTC v. Amazon bench trial",
+     "The structural tail"
+    ],
+    [
+     "📅 Anthropic IPO (date not set)",
+     "Amended S-1 filed; Amazon about 14.7% afterwards",
+     "Test 3: price discovery for a $240B carrying value"
+    ],
+    [
+     "📅 Late Apr 2027",
+     "Q1 2027 results",
+     "Test 1: AWS growth at least 36%"
+    ]
+   ],
+   "note": "[Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/); [TechCrunch](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/). Q4 and Q1 dates are the usual pattern, not announced."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$254.12 on Nov 27 (half-day); 52-week range $196.00–$287.20; −11.5% from the Aug 3 intraday high; market cap ≈$2.75T, EV ≈$2.94T, net debt with leases ≈$190.6B ([StockAnalysis](https://stockanalysis.com/stocks/amzn/statistics/)). +6% in November while the Nasdaq fell 5% (Motley Fool)"
+    ],
+    [
+     "Analysts",
+     "62: 45 Strong Buy, 14 Buy, 3 Hold, 0 Sell; mean target $326, median $328, range $230–$405; FY2026E EPS $9.60, FY2027E $10.93, revenue $829B and $961B `[Analyst consensus]` ([StockAnalysis](https://stockanalysis.com/stocks/amzn/forecast/)). Nov 21–25: UBS initiates Buy $340, RBC Buy $330, Evercore Buy $355, Citi Buy $350"
+    ],
+    [
+     "Short interest",
+     "101.2M shares, 1.03% of float, +7.2% vs the prior month ([StockAnalysis](https://stockanalysis.com/stocks/amzn/statistics/))"
+    ],
+    [
+     "Insiders",
+     "No open-market purchases in 180 days. Sales on plans: Bezos 1.21M shares at $286.41 on Aug 3 (≈$346M); Jassy 20,000 shares on Aug 21 and Nov 23; Garman, Herrington, Zapolsky, Olsavsky, Reynolds in the same windows ([OpenInsider](http://openinsider.com/screener?s=AMZN&fd=180&xp=1&xs=1&sortcol=0&cnt=100&page=1))"
+    ],
+    [
+     "BAIT",
+     "Single (Informational), Moderate. Behavioral is Weak: 59 of 62 analysts are Buy or better and nobody asked about free cash flow, debt or the stakes on the Q3 call. Analytical is Moderate because the model, not the multiple, carries the decision. Technical is Weak: the stock is range-bound at the $240–$265 shelf `[Estimate]`"
+    ]
+   ],
+   "note": "Targets and ratings are context, never the reason for a verb (R8)."
+  }
+ },
+ "charts": {
+  "tr_since_q2": {
+   "type": "line",
+   "file": "series/tr_since_q2.json",
+   "baseline": 100,
+   "yTicks": [
+    90,
+    100,
+    110,
+    120,
+    130,
+    140
+   ],
+   "tableEvery": 4,
+   "aria": "Total return of Amazon, Microsoft and the S&P 500 from July 29, 2026, the close before Amazon's second-quarter report, to November 27, 2026",
+   "note": "Weekly (Friday) total return, dividends reinvested, July 29, 2026 (the close before the Q2 report) = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/AMZN/history/) via prices.py. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "AWS",
+    "North America",
+    "International"
+   ],
+   "unit": "$M",
+   "valueLabel": "Amount",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "Revenue 9M 2026",
+     "values": [
+      125803,
+      333172,
+      125094
+     ]
+    },
+    {
+     "label": "Op. income 9M 2026",
+     "values": [
+      48555,
+      26113,
+      4721
+     ]
+    },
+    {
+     "label": "Revenue Q3 2026",
+     "values": [
+      45984,
+      112852,
+      43108
+     ]
+    },
+    {
+     "label": "Op. income Q3 2026",
+     "values": [
+      17773,
+      8723,
+      1580
+     ]
+    }
+   ],
+   "aria": "Share of Amazon revenue and operating income from AWS, North America and International, nine months and the third quarter of 2026",
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm). Built with Claude."
+  }
+ },
+ "sources": [
+  {
+   "label": "Q3 FY2026 results, 8-K Ex-99.1 (Oct 29, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm"
+  },
+  {
+   "label": "Q3 FY2026 10-Q (filed Oct 30, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call transcript (Motley Fool)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Q3 2026 call highlights (MarketBeat)",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-amazoncom-q3-earnings-call-highlights-2026-10-29/"
+  },
+  {
+   "label": "Q2 FY2026 results, 8-K Ex-99.1 (Jul 30, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000024/amzn-20260630xex991.htm"
+  },
+  {
+   "label": "Q4 FY2025 results, 8-K Ex-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm"
+  },
+  {
+   "label": "8-K Item 5.02, Mandia elected director (Sep 8, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000036/amzn-20260908.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, Amazon",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json"
+  },
+  {
+   "label": "2026 proxy statement (cover; metric table not read)",
+   "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf"
+  },
+  {
+   "label": "FY2025 shareholder letter (Jassy, Apr 2026)",
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders"
+  },
+  {
+   "label": "FY2022 shareholder letter",
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2022-letter-to-shareholders"
+  },
+  {
+   "label": "TechCrunch: Amazon and Google will own nearly 30% of Anthropic after its IPO (Nov 17, 2026)",
+   "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/"
+  },
+  {
+   "label": "StockAnalysis: AMZN forecast",
+   "url": "https://stockanalysis.com/stocks/amzn/forecast/"
+  },
+  {
+   "label": "StockAnalysis: AMZN statistics",
+   "url": "https://stockanalysis.com/stocks/amzn/statistics/"
+  },
+  {
+   "label": "OpenInsider: AMZN Form 4 filings, last 180 days",
+   "url": "http://openinsider.com/screener?s=AMZN&fd=180&xp=1&xs=1&sortcol=0&cnt=100&page=1"
+  },
+  {
+   "label": "Yahoo Finance: AMZN",
+   "url": "https://finance.yahoo.com/quote/AMZN/"
+  },
+  {
+   "label": "Bloomberg Law: FTC trial rescheduled to Feb 9, 2027",
+   "url": "https://news.bloomberglaw.com/antitrust/amazon-poised-for-late-2026-trial-in-ftc-monopoly-power-lawsuit"
+  }
+ ],
+ "vars": {},
+ "scenarios": {
+  "note": "Exit multiples apply to FY2031 EPS excluding investment marks (stock compensation is expensed in operating income, so EPS is already after it). The Anthropic and OpenAI stakes are valued as separate optionality lines, not in EPS. The FY2026 base year is nine months of reported results plus the midpoint of the Q4 guide ([Q3 release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm)) `[Management guidance]`; segment margins are operating margins; other income is about −$3B a year (interest on $181B of debt net of interest income and capitalized interest) `[Estimate]`; tax 21%. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026E is the base year: AWS revenue $175.6B, North America $470.7B and International $181.3B with the Q4 guide midpoint split by the author `[Estimate]`; base-year EPS ex-marks of [[Base.eps0]] compares with $9.60 of non-GAAP consensus `[Analyst consensus]` and $10.42 of reported nine-month GAAP EPS (which includes the marks). My FY2027E EPS of about $9.07 is below the $10.93 consensus `[Analyst consensus]`; consensus probably carries some non-operating income and a faster margin path than the Q4 guide implies, and I did not adopt it. Later years are the author's Base `[Estimate]`."
+ },
+ "return_math": {
+  "price_implied": "At 9%, spot needs FY2031 EPS of [[Priced-in.eps]] at 23×, [[Priced-in.cagr]] a year, slightly above my Base. Perpetual cross-check: trailing free cash flow is negative, so a cash-yield cross-check fails outright; on FY2026 owner earnings of about $88B NOPAT the $2.75T market cap is a 3.2% yield, which at 9% prices about 5.8% growth forever `[Derived]`.",
+  "epv": "$110–120 a share: FY2026E NOPAT of about $88B capitalized at 9% with no growth is $0.98T, or $90 a share, plus about $21 a share for the stakes after tax is about $111; the Q4 run-rate NOPAT of about $98B gives about $121. It ignores the $112B of new debt, so it flatters the floor. More than 50% of the price pays for growth `[Derived]`.",
+  "base_rate": "The Bull needs about +15% a year in total revenue from $828B (AWS at ≈30%, stores at 9–10%). In [compounding.md](../../frameworks/compounding.md)'s table about one company in thirty above $50B has sustained 15% real growth for five years: Plausible, with the AWS backlog and a stated 40% for two years as the only reason it is not worse. The Base's +11.6% a year is roughly one in ten: Probable only because AWS is contracted for most of the first three years.",
+  "terminal_growth": "Implied perpetual growth at 9%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], against a 4.5% risk-free rate. The Bull multiple (25×) is slightly above the ceiling the check allows; I did not raise it. The Base sits at the ceiling.",
+  "year_ten": "AWS is still growing at year ten, at 10–12% a year, not the Base's 23.5% to FY2031; the retail businesses grow 7–8%. At 23× the exit price implies about 4.5% growth forever, so the multiple is doing part of the work in the Base and more in the Bull.",
+  "rr_note": ". The Bear is a repeat of the capex-return failure in the Microsoft report, with the stake marks written down; the break-even Bear odds are below zero because even the Base returns less than 13%.",
+  "note": "Computed rows come from model.json."
+ }
+}

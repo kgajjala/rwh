@@ -1,0 +1,14 @@
+# Amazon Q3 FY2026 results (8-K Ex-99.1, filed 2026-10-29) — labelled extract, not the full text
+Source: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm (read in the built-in browser 2026-11-29)
+
+Headlines (verbatim from the release): "Operating income was $28.1 billion and operating margin was 13.9%—Amazon's highest operating margin ever." "AWS net sales increased 39.3%—its fastest growth in nearly five years—to a $184 billion annualized revenue run rate."
+Net sales $201.9B (+12%; +13% ex-FX; Prime Day shift cost ~400bp). NA $112.9B (+6%), International $43.1B (+5%, +8% ex-FX), AWS $46.0B (+39%).
+Operating income $28.1B (Q3 2025 $17.4B): NA $8.7B (7.7%), Intl $1.6B (3.7%), AWS $17.8B (38.7%).
+Net income $20.7B, $1.89 diluted (Q3 2025 $21.2B, $1.95, which included $9.5B pre-tax Anthropic gains).
+TTM operating cash flow $168.3B (+29%). TTM free cash flow -$42.4B (Q3 2025 TTM +$14.8B): purchases of property and equipment net of proceeds $210.7B TTM (+$94.8B).
+Q3 purchases of property and equipment $77.3B (proceeds $1.4B). Q3 operating cash flow $42.4B.
+Q4 guidance: net sales $240.0-247.0B (+12% to +16%; FX -60bp); operating income $28.5-33.5B (Q4 2025 $25.0B). 2026 cash capex "approximately $220 billion". Advertising to grow "high teens" in Q4.
+Jassy quote: "There has never been a trillion dollar revenue business, and we may have two of them in the next 5-10 years."
+Balance sheet 2026-09-30: cash $55.8B, marketable securities $58.4B, PP&E net $508.9B (Dec 31 2025: $357.0B), operating lease assets $96.9B, other assets $358.8B ($122.6B), accounts payable $158.7B, long-term debt $173.1B ($65.6B), long-term lease liabilities $98.8B, equity $613.6B (AOCI $102.3B). Shares outstanding 10,811M.
+Segment table, advertising ($19.6B, +12% ex-FX), subscriptions ($14.0B, +11%), 3P seller services ($46.5B, +9%), online stores ($68.5B, +2%), employees 1,638,000 (+4%), SBC Q3 $5.4B, TTM FCF series and net-sales series: see the exhibit.
+Nine months: revenue $584.1B, operating income $79.4B, other income $68.4B (Anthropic marks), net income $113.6B, diluted EPS $10.42, diluted shares 10,903M.

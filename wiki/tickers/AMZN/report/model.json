@@ -1,0 +1,71 @@
+{
+ "spot": 254.12,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "risk_free": 0.0450,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "EPS ex-marks",
+ "segment_names": {
+  "AWS": "AWS",
+  "NA": "North America (stores, ads, subscriptions)",
+  "INTL": "International (stores, ads, subscriptions)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 10.93,
+  "corp_pct": 0.0,
+  "other": -3.0,
+  "tax": 0.21,
+  "segments": {
+   "AWS": {"rev": 175.6, "margin": 0.383},
+   "NA": {"rev": 470.7, "margin": 0.079},
+   "INTL": {"rev": 181.3, "margin": 0.032}
+  },
+  "sbc_pct": 0.025,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 25, "basis": "eps", "tax": 0.21,
+   "dilution": 0.007, "buyback": 0.005,
+   "segments": {"AWS": {"g": 0.296, "m": 0.36}, "NA": {"g": 0.09, "m": 0.11}, "INTL": {"g": 0.10, "m": 0.07}},
+   "tier": "Plausible",
+   "story": "Management's AWS path holds and then some: +42% in 2027 and +40% in 2028 on a $578B backlog, then 28%, 22% and 18%, about 30% a year to ≈$643B by FY2031 (Jassy's trillion-dollar goal reached a few years later). AWS margin eases from 38% to 36% as depreciation on $220B+ a year of capex arrives, offset by Trainium and Graviton. Stores grow 9% in North America and 10% abroad and margins reach 11% and 7% as ads grow in the high teens, robotics lowers cost to serve and grocery scales. Capex then falls toward depreciation and free cash flow turns strongly positive by 2029, so modest buybacks resume. About 29% a year of AWS growth from a $176B base has few precedents; one company in thirty at this size has sustained 15% real growth for five years. FY2031 EPS × 25."
+  },
+  "Base": {
+   "role": "base", "prob": 0.5, "pe": 23, "basis": "eps", "tax": 0.21,
+   "dilution": 0.007, "buyback": 0.0,
+   "segments": {"AWS": {"g": 0.235, "m": 0.33}, "NA": {"g": 0.07, "m": 0.095}, "INTL": {"g": 0.08, "m": 0.055}},
+   "tier": "Probable",
+   "story": "AWS grows 36%, 30%, 22%, 17% and 14%, about 23.5% a year to ≈$505B: the backlog converts but the rate fades as the base gets large. AWS margin falls from 38% to 33% as depreciation catches up with the capex (D&A was $79B on $215B of trailing capex) and lower-margin AI services grow faster than core. North America grows 7% a year at a 9.5% margin and International 8% at 5.5%. Company margin reaches about 17%. No buybacks: the cash goes to capex, and stock compensation dilutes 0.7% a year. FY2031 EPS × 23, the same as today's 23 times FY2027 consensus, with no premium because the business is still capital-hungry."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.25, "pe": 17, "basis": "eps", "tax": 0.21,
+   "dilution": 0.007, "buyback": 0.0,
+   "segments": {"AWS": {"g": 0.127, "m": 0.24}, "NA": {"g": 0.045, "m": 0.065}, "INTL": {"g": 0.05, "m": 0.03}},
+   "tier": "Probable",
+   "story": "The overbuild arrives. The AI labs that signed $200B+ of Amazon commitments (OpenAI, Anthropic) cannot fund them as promised, token prices fall faster than efficiency gains, and $160B of property orders plus $165B of leases not yet started become stranded or short-lived. AWS grows 28% in 2027 and then 15%, 9%, 7% and 6% (≈13% a year, ≈$320B) at a 24% margin. Retail growth slows to 4.5% and 5% and margins fall back to 6.5% and 3% as the AI spending crowds out retail investment. EPS is roughly flat on FY2026 for five years, the equity stakes are marked down, and the multiple returns to 17. FY2031 EPS × 17."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (9%/yr)", "target_return": 0.09, "pe": 23, "path": ["Bear", "Base"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 23, "path": ["Base", "Bull"]}
+ },
+ "optionality": [
+  {"name": "Anthropic stake (≈14.7% after its IPO; $240B carrying value, 80% after deferred tax, per share in FY2031)", "prob": 0.7, "value": 17.0},
+  {"name": "OpenAI Series C stake ($50B at cost, 80% after tax, per share in FY2031)", "prob": 0.5, "value": 3.5}
+ ],
+ "actual": {
+  "year": 2026,
+  "segments": {
+   "AWS": {"rev": 125.803, "op": 48.555},
+   "NA": {"rev": 333.172, "op": 26.113},
+   "INTL": {"rev": 125.094, "op": 4.721}
+  },
+  "corp": 0, "ni": 113.587, "shares": 10.903, "eps": 10.42
+ }
+}

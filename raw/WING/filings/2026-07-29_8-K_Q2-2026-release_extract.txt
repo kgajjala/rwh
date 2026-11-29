@@ -1,0 +1,9 @@
+SOURCE: Wingstop Inc. 8-K filed 2026-07-29, Exhibit 99.1 (accession 0001628280-26-050401)
+URL: https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/a991wingearningsreleasefin.htm
+CAPTURED: 2026-11-29 via built-in browser. Labelled extract, verbatim passages.
+
+Q2 2026 (13 weeks ended June 27, 2026): system-wide sales $1.4B (+5.3%); 102 net new openings (16% unit growth); domestic AUV $1.9M ($1,893K vs $2,112K); domestic SSS -7.5% (vs -1.9%); company-owned domestic SSS -2.5% (3.6%); digital 71.6% of system-wide sales; total revenue $185.6M (+6.4%); net income $31.3M, $1.15 per diluted share; adjusted EPS $1.18 (+14.9%); adjusted EBITDA $66.6M (+12.5%).
+Restaurants: 3,255 system-wide (2,671 domestic franchised, 57 company-owned, 527 international).
+Cost of sales 73.3% of company-owned sales (vs 75.2%), "reflecting a decrease in the cost of bone-in chicken wings".
+Guidance updated: domestic SSS decline of 4% to 6%; SG&A $140-143M incl. $3M restructuring; SBC about $24M; D&A about $33M; reiterated global unit growth 15% to 16% and interest expense, net about $43M.
+Dividend raised: $0.33 per share (from $0.30), declared July 28, 2026.

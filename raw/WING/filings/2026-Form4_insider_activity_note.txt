@@ -1,0 +1,5 @@
+Form 4 / Form 144 read, window 2026-08 to 2026-11-29 (SEC XML opened in the built-in browser 2026-11-29; labelled notes).
+- 2026-11-02 (trade 2026-11-02): Rajneesh Kapoor, SVP and COO, sold 2,500 shares at $163.61 (code S), 1,659 held after. https://www.sec.gov/Archives/edgar/data/1636222/000162828026069019/wk-form4_1793660062.xml
+- 2026-11-02 (trade 2026-10-30): director Wesley S. McDonald sold 1,520 shares at $145.11 (code S), 3,986 held after. https://www.sec.gov/Archives/edgar/data/1636222/000162828026069011/wk-form4_1793659474.xml
+- 2026-09-29 (trade 2026-08-24): Jonathan Truppman, Chief Legal Officer, RSU awards (code A) of 2,739 and 1,712 units. https://www.sec.gov/Archives/edgar/data/1636222/000162828026063858/wk-form4_1790719815.xml
+- Other filings in the window not opened: Form 3/4 of 2026-08-10 (director Snowden), Form 144s of 2026-10-30 and 2026-11-02, Form 4s of 2026-05/06 (annual awards). No open-market purchase (code P) was seen in any filing read [partial read: gap logged].

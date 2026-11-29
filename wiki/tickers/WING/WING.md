@@ -1,537 +1,532 @@
 # WING — Wingstop Inc.
 
-> **Schema**: v3.0
-> **Last Updated**: 2026-05-01
-> **Status**: Active
-> **Live Price Verified**: **$171** (Apr 30 2026 close, [Yahoo Finance](https://finance.yahoo.com/quote/WING)) — **+3.2% recovery off post-Q1 intraday low of $165.64**; still **-12% vs. $189.37 pre-print close**
-> **Ticker Type**: Franchise royalty (asset-light QSR; key metrics SSS / AUV / unit count / royalty rate; primary valuation EV/EBITDA)
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $156.75 verified Nov 27, 2026 1:00 PM ET close, half-day session (Yahoo Finance, cross-checked StockAnalysis $156.75) ([Yahoo](https://finance.yahoo.com/quote/WING/)) · 52-wk $95.82–$302.80 · 29th %ile · −48.2% from high
+> **Type** Franchise royalty (asset-light QSR; ~98% franchised): units × AUV × royalty rate · **Stage** Growth compounder turning mature: unit growth intact, same-store sales negative · **Cyclical** No (consumer-sensitive, not cyclical in the margin sense) · **Competence** Core · 🔁 **High-ROIIC compounder** (no Trim zone)
+
+## Verdict
+
+**The franchise model still compounds earnings, about 12.1% a year at a flat multiple on units and buybacks, but at 36 times earnings the price needs close to my Bull case; the probability-weighted value is $150, -0.1% a year against the 13% hurdle, so non-holders wait for $84 and holders hold, because the compounder rule bars a valuation-only sale.**
+
+🟡 **Non-holder: Watch (entry ≤$84)** · 🟡 **Holder: Hold**
+
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY26E P/E | Yield | BAIT | Moat | Next |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **$150** | **-0.1% (<13%)** | 12.1% (Base EPS growth plus yield; re-rating -10.8 pts/yr) | 1.3:1 | ≤$84 | — | ≥$280 | 35.5× adj. [Derived] | 0.8% | Single (T), Weak | Narrow, narrowing | 📅 Q4 FY2026 results, late Feb 2027 (date not announced) |
+
+**Breaks if**: the Q4 FY2026 print (late February 2027) shows domestic same-store sales worse than −6.5%, the bottom of the range the guide implies, or Q4 adjusted EBITDA below $58 million. The guide leaves little room: EBITDA is guided flat and the 2,300-restaurant pipeline only matters while franchisee returns hold.
+
+⚠️ **Terminal-growth check**: implied perpetual growth exceeds the risk-free rate in Bull, Base.
+
+## The Call
+
+Wingstop has missed three times in a row on the one number its multiple rests on. Domestic same-store sales fell 8.7% in the first quarter, 7.5% in the second and 5.4% in the third, and the full-year guide went from flat-to-up to a decline of 6.5% to 7%. Domestic AUV fell to $1.85 million from $2.06 million, a 10.3% drop that is larger than the same-store decline, which says the units added last year earn less than the units they joined. The business underneath still works: system sales grew 6%, adjusted EPS is up 8% year to date, and management says franchisee cash-on-cash returns are about 60%. The stock fell from $302 in February to $95.82 in September and has since risen 64% to $156.75. At that price the stock needs FY2031 EPS of $11.04 to earn 10% a year at 22 times, 20.8% a year, which is my Bull case ($10.75) and well above my Base ($7.32). The Base compounds at 12.1% a year at a flat multiple, but the stock starts at about 36 times earnings and I exit at 22, so re-rating costs -10.8 pts a year and the probability-weighted value of $150 returns -0.1%. The entry that clears 13% is $84, about where the stock traded in September. The verb is not probability-fragile: the return stays below the hurdle even with no weight on the Bear. The Q4 print in late February settles the most: whether same-store sales stop getting worse, whether the 165 to 175 net openings the guide needs actually arrive, and whether EBITDA grows again once marketing spending steps up.
+
+## What I'd Have To Be Wrong About
+
+1. **That same-store sales have stopped getting worse.** Test: Q4 FY2026 domestic same-store sales, reported in late February 2027, are no worse than **−5.0%**, against Q3's −5.4% and the −4.5% to −6.5% that the full-year guide implies ([Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm), [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript)). **If Fail →** move 10 points from Base to Bear (PW EV $139, -1.5%/yr) → **Watch** (entry $79). A holder exits: the sales decline is no longer fading.
+2. **That franchisee returns still fund openings at the pace the Base needs.** Test: FY2026 net new restaurants land at **440 or more** (guide 440–450, which needs 165–175 in Q4 against 76 in Q3) and Q4 domestic AUV is at least **$1.80M**, in the Q4 release and 10-K (late February 2027). The FY2027 unit outlook is at least **10%** ([Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm), [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript)). **If Fail →** Base system sales growth falls to about 6.5% a year (Base $145; PW EV $142, -1.1%/yr) → **Watch** (entry $80). A holder exits: the flywheel is no longer funded.
+3. **That the marketing reset buys traffic without breaking the margin.** Test: Q4 FY2026 adjusted EBITDA is at least **$58M** (the guide implies about $62M, flat on last year) and the FY2027 SG&A guide is no higher than **$145M** against $138–140M for FY2026 ([Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript), [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm)). **If Fail →** the Base franchise margin settles at 28% instead of 30% (Base $149; PW EV $144, -0.8%/yr) → **Watch** (entry $81). A holder holds: this test lowers the Base and ends nothing alone.
+
+## Latest update: 2026-11-29 · Q2 and Q3 FY2026: two more guide cuts, an AUV down 10%, and a v7 rebuild
+
+- Q2 2026 same-store sales no worse than −7% (standing test, with an Exit consequence) — 🔴 Fail — Q2 **−7.5%**, Q3 −5.4%, Q4 guide-implied −4.5% to −6.5%. Consequence overridden for the holder (Hold, not Exit); the reasons are in Valuation. Replaced by the Q4 same-store sales test
+- Domestic AUV down no more than 7% year on year (standing test) — 🔴 Fail — Q3 AUV **$1.848M vs $2.061M, −10.3%** (Q2 $1.893M vs $2.112M, −10.4%). Replaced by the franchisee-returns and openings test
+- Global net new unit guide stays at or above 12% (standing test) — ✅ Pass — Guide cut from 15–16% to **14.4–14.7%** (440–450 openings); still above 12%. Q3 openings were 76 and US franchise openings fell 37%, so the Q4 step-up to 165–175 is the thing to watch. Replaced by the margin test
+
+This note covers May 1 to November 27, 2026: the second-quarter print on July 29, the third-quarter print on October 28, a say-on-pay vote that passed with 50.4%, and a stock that fell to $95.82 and is now $156.75. It is also the first v7 report, so the essay below replaces the old page.
+
+**The quarters.** Second quarter: domestic same-store sales −7.5%, adjusted EBITDA +12.5%, adjusted EPS $1.18, 102 net openings. Third quarter: same-store sales −5.4%, system sales +6.0%, domestic AUV $1.848 million against $2.061 million, adjusted EBITDA +0.5% to $64.0 million, adjusted EPS $1.08 (−3.5%), 76 net openings. Revenue was $185.1 million, up 5.3%. Company-owned cost of sales rose to 78.2% from 74.8% as Wingstop integrated 13 Tampa restaurants bought for about $32 million.
+
+**Guidance.** The full-year same-store sales outlook went to −4% to −6% in July and −6.5% to −7% in October. Global unit growth was cut from 15–16% to 14.4–14.7% (440 to 450 openings, which needs 165 to 175 in the fourth quarter). SG&A is $138–140 million including more marketing, so the fourth-quarter adjusted EBITDA implied by the CFO is about flat.
+
+**What management said.** Skipworth said the third-quarter result was "below our expectations" and that "the macro trends we are seeing among customers have intensified over the last few months." He blamed marketing that over-indexed on awareness rather than consideration, said the changes landed in the second week of September, and gave first signals from Club Wingstop (members returning within 30 days 13 points more often) and from reactivation, without numbers. On 2027 units he said US development might "even moderate a little bit." Kaleida said food cost in 2027 should be at or slightly below this year. Analysts' pushback centred on whether the Q4 guide was conservative (the answer was a confident non-answer), on franchisee margins, and on whether the value messaging replaces the sandwich-led new-guest strategy. Skipworth was asked about Walmart's entry into delivery and said Wingstop would evaluate it.
+
+**Off-script.** One appearance in the window: a Nation's Restaurant News interview on July 10 in which Skipworth said new entrants in wings historically help Wingstop. No CEO or CFO appearance on a business channel, podcast or conference stage was found; the IR events page could not be fetched.
+
+**The window.** Annual meeting on May 21: all directors elected, say-on-pay 50.4% in favor against 98.8% in 2025, after a $25 million CEO retention award granted in September 2025. Chief Brand and People Officer Donnie Upshaw resigned effective September 10, and PENN Entertainment's CEO joined the board on August 6. The company bought 190,688 shares at $131.12 in August, none at the September low, and raised the dividend 10% to $0.33. Short interest is 15.8% of float. The COO sold 2,500 shares at $163.61 on November 2 and a director 1,520 at $145.11; no insider bought in anything I read.
+
+**The tests.** Of the three standing tests, two failed and one passed. Same-store sales at −7.5% breached its −7% line, and AUV down 10.3% breached its −7% line. The unit guide stayed above 12%. I replace all three: Q4 same-store sales, the franchisee-return test (openings and AUV), and the margin test. The standing Exit consequence for the first failure is not applied; Valuation explains why, under the compounder rule.
+
+**The verdict.** The probability-weighted value is $150, which returns -0.1% a year against the 13% hurdle; the entry price is $84. Non-holders Watch and holders Hold. The holder verb moves from Reduce on a bounce to Hold on the compounder rule, and the bias check is in the Valuation chapter. The Outsider grade moves from Outsider-leaning to Steward (not Outsider).
 
 ---
 
-## Summary
+## Deep Dive: Wingstop: The Business Still Compounds. The Price Has Not Finished Falling to Meet It.
 
-- 🔴 **Thesis (Weakened — confirmed by 5-firm post-Q1 analyst cluster 2026-04-29 → 2026-05-01)**: Q1 2026 domestic SSS printed **-8.7%** — materially worse than Q4 2025's -5.8% and **below the -7% thesis-break trigger** the page committed to. FY2026 guide cut from "flat-to-LSD" to **"low-single-digit DECLINE"**. **5 firms reset within 48 hours**: Goldman Buy→Neutral $190 (headline downgrade), TD Cowen Hold $175, Mizuho $310→$280, BMO $280→$200, Wells Fargo $200 — consensus center-of-gravity reset to **$190–$200**, aligning with the page's already-cut §11 Base of $190.
-- 🟡 **For a non-holder: Watch** at $171 — wait for $140–$155 entry or for Q2/Q3 sequential SSS improvement before initiating. The binary Q1 catalyst resolved bearish; analyst cluster confirms.
-- 🔴 **For a current holder: Reduce** on any bounce above $180 — thesis-break trigger activated; size down. Hold the residual through Q2 print to reassess.
-- 🎯 **Attractive entry zone**: **$135 – $150** (lowered from $140–$160; 14–17× FY26E EBITDA; matches/breaks 52-wk low if structural read takes hold).
-- 🎯 **Trim zone**: **$220 – $260** (lowered from $280–$320; bull case re-rated lower as analyst targets reset).
-- 📉 **Price action**: **$171 (Apr 30 close)**, +3.2% off post-Q1 intraday low of $165.64; still -12% vs. $189.37 pre-print; -56% from 52-wk high ($388); +20% above 52-wk low ($142).
-- 📅 **Next catalyst**: 📅 **Q2 2026 earnings (late July 2026)** — single key data point: does sequential SSS improve from -8.7% trough, or does it deepen?
-- ⚠️ **Top risk (now elevated)**: Q2/Q3 2026 SSS deepens further or remains at -7% to -10% — structural-saturation thesis becomes consensus; multiple compresses to mature-QSR (≈15× EBITDA) or below.
-- 💰 **Capital allocation signal**: Q1 2026 buyback **374,324 shares at $208.08 avg** (well above current $165); $313.4M remaining authorization (refreshed). 🟢 Management still buying into the trough — the only legible bull signal.
-- 🟢 **EBITDA / EPS resilience**: Q1 adj EBITDA $65.4M (+9.9%); adj EPS $1.18 (+28% YoY; **15% beat vs. $1.03 estimate**); 17% YoY unit growth. The asset-light royalty model held up despite SSS collapse — proof of structural-flywheel argument, but not enough to offset the SSS cut.
-- 🟡 **BAIT verdict (downgraded)**: Triple overlap preserved but conviction now **Lower-Moderate** (was Moderate). B-Strong (severe drawdown intensified); A-Moderate (unit-growth math + EBITDA resilience confirmed); I-Weak; T-Weak (downgraded — broken below prior support). PW EV ≈$192 (18-mo) implies +16% / +10%/yr; **R/R ≈2.6:1** anchored to Section 11.
+*Three same-store sales declines, three guidance cuts and a 10% fall in unit volumes later, Wingstop's earnings still grow and its stock is up 64% from the September low. At $156.75, what does the price already assume?*
 
----
+**Contents**: [Business Overview](#business-overview) · [Same-Store Sales: A Squeeze That Will Pass, or Saturation?](#same-store-sales-a-squeeze-that-will-pass-or-saturation) · [Units: Is the Flywheel Still Funded?](#units-is-the-flywheel-still-funded) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-## Business Overview
+On October 28, 2026, Wingstop told investors that domestic same-store sales had fallen 5.4%, cut its full-year outlook for the third time in six months, and said that fourth-quarter EBITDA would be roughly flat because it was about to spend more on marketing. The stock rose 12.2% that day, from $123.52 to $138.57, and closed at $163.04 five sessions later. It is $156.75 today.
 
-Wingstop Inc. (NASDAQ: WING) is a high-growth, **98% franchised** chicken-wing-and-tender QSR concept founded in Garland, TX in 1994; IPO'd 2015. As of FY2025 year-end (Dec 27, 2025): **3,056 system locations across 47 U.S. states and 18 international countries / U.S. territories** — 2,586 domestic, 470 international. Wingstop earns three revenue streams from a system that generated **$5.3B in system-wide sales (+12.1% YoY) in FY2025**: (1) royalties of 6% of franchisee gross sales, (2) advertising-fund contributions of 5.5% (raised from 4% in 2025), (3) franchise development fees on each new opening. ≈80% of orders flow through digital channels — structurally higher digital mix than peer QSR.
+Wingstop sells chicken wings, and it owns almost none of the restaurants that sell them. About 98% are run by franchisees who pay it about 6% of sales as a royalty and 5.5% for advertising that Wingstop collects and spends. Michael Skipworth, who joined in 2014, became chief executive in March 2022. Through 2024 the model did what its promoters said it would. Same-store sales grew 17.5% in 2023 and 5.6% in 2024, restaurants multiplied, and on September 24, 2024 the stock closed at $426.86, about 114 times that year's adjusted earnings of $3.75.
 
-Reported FY2025 revenue of **$696.9M (+11.4%)** is the royalty/fee line, not system-wide sales. Adjusted EBITDA of **$244.2M (+15.2%; ≈35% margin)** demonstrates the operating leverage of the asset-light model. **Net income of $174.3M (+60.3%)** was inflated by a one-time gain on the sale of an investment; **adjusted EPS of $4.08 (vs. $3.75 prior year, +9%)** is the cleaner profitability signal. The defining concern entering 2026: **first domestic same-store sales decline in 22 years (–3.3% FY2025; Q4 2025 –5.8%)**, which has driven a –51% drawdown from the $388 52-week high.
+Then the sales line turned. Same-store sales fell 3.3% in 2025, 8.7% in the first quarter of 2026, 7.5% in the second and 5.4% in the third. The stock went from an intraday high of $302.80 on February 18 to $95.82 on September 25, a fall of 68%, and has since recovered 64%. The business underneath behaved differently. Since the end of 2024 the system has grown from 2,563 restaurants to 3,331, and trailing revenue is up 17% and adjusted EBITDA up 22% on FY2024. A dollar invested at the 2024 peak, with dividends reinvested, is worth 37 cents. The same dollar in Domino's, the nearest asset-light franchisor, is worth 87 cents, and in the S&P 500, $1.30.
 
----
+![Total return of Wingstop, Domino's and the S&P 500 from September 24, 2024, Wingstop's all-time high close, to November 27, 2026](report/charts/tr_peak.svg)
 
-## Pivotal Investment Question
+*Weekly (Friday) total return, dividends reinvested, Sept 24, 2024 (Wingstop's all-time high close, $426.86) = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/WING/history/) via prices.py. Built with Claude.*
 
-> Is the FY2025 –3.3% domestic SSS decline (Q4 2025 –5.8%) a cyclical reset from value-seeking consumer behavior + chicken-cost inflation that resolves as Smart Kitchen rolls in, Club Wingstop loyalty launches, and ad spend lifts traffic — **or** the first structural signal of concept saturation at 3,000+ domestic units that caps the long-term unit-and-earnings compounding story?
+| Date | Wingstop | Domino's | S&P 500 |
+|---|---|---|---|
+| 2024-09-24 | 100 | 100 | 100 |
+| 2025-01-24 | 66 | 102 | 107 |
+| 2025-06-06 | 88 | 111 | 106 |
+| 2025-10-17 | 60 | 99 | 118 |
+| 2026-02-20 | 61 | 92 | 122 |
+| 2026-07-17 | 34 | 78 | 133 |
+| 2026-11-20 | 36 | 85 | 124 |
+| 2026-11-27 | 37 | 87 | 130 |
 
-This is the only question that matters for WING at $189. If cyclical: 15% unit growth + sequential SSS recovery + Smart Kitchen efficiency gains compound EPS at >15% on a $244M EBITDA base — implied fair value materially above current. If structural: AUV compression at 3,000+ units signals saturation, and the royalty stream stagnates even with continued unit openings — in which case 18× EBITDA is still rich.
+The question is what the market is now paying for. At 36 times this year's earnings Wingstop is still priced as a growth company, and the growth it has left is units, not sales per unit. I want to know whether the units can keep coming if each one earns less, and what has to be true for the stock to return 13% a year from here.
 
----
+This piece first lays out how Wingstop makes money. It then argues the debate that decides the stock: whether the sales decline is a squeeze on a lower-income customer that will pass, or the first sign of a saturating concept. A second chapter looks at the unit-growth flywheel and what a 10% fall in volumes does to a franchisee's return. After that come management, capital allocation and incentives, a record that includes a $25 million retention award and a buyback done at the wrong prices, and then valuation. The last question is the one every chapter feeds: at $156.75, does the stock pay 13% a year?
 
-## Key Stats Snapshot
+### Business Overview
 
-| Metric | Value | Notes |
-|--------|-------|-------|
-| Live Price | **$165.64** | April 29, 2026 intraday — **-4.24% post-Q1 print** ([stockanalysis.com](https://stockanalysis.com/stocks/wing/)) |
-| Pre-print close | $189.37 | April 28, 2026 |
-| Post-print move | **-12.5%** | Pre-print close → intraday April 29 |
-| 52-Week High | $388.14 | All-time high re-test |
-| 52-Week Low | $142.24 | March 2026 |
-| % From 52-Wk High | **-57.3%** | Severe drawdown deepened |
-| % Above 52-Wk Low | +16.5% | Closer to 52-wk low retest |
-| Market Cap | ≈$4.53B | ([stockanalysis.com](https://stockanalysis.com/stocks/wing/)) |
-| EV | ≈$5.7B | Net of ≈$1.6B securitization debt |
-| FY2025 Revenue | $696.9M | +11.4% YoY |
-| FY2025 Adj. EBITDA | $244.2M | +15.2% YoY; ≈35% margin |
-| FY2025 GAAP Net Income | $174.3M | +60.3% (inflated by investment-sale gain) |
-| FY2025 Adj. EPS | $4.08 | +8.8% YoY (cleaner signal) |
-| FY2025 GAAP EPS (Diluted) | $6.21 | |
-| System-Wide Sales | $5.3B | +12.1% YoY |
-| Total Units | 3,056 | 2,586 US + 470 intl; +493 net new in FY25 |
-| Domestic SSS FY2025 | **-3.3%** | First decline in 22 years |
-| Domestic SSS Q4 2025 | **-5.8%** | |
-| **Domestic SSS Q1 2026** | **-8.7%** | **New trough; below -7% thesis-break trigger** |
-| FY2026 SSS Guide | **Low-single-digit DECLINE** | Cut from "flat to LSD" |
-| Domestic AUV | $2.0M | Down from $2.1M (-5%) |
-| Corporate AUV | ≈$2.5M | (60 company-owned units) |
-| EV/EBITDA (TTM post-Q1) | ≈22× | Down from 26× pre-print |
-| EV/EBITDA (FY26E) | ≈20× | On ≈$285M EBITDA midpoint (guide intact) |
-| P/E (TTM) | 41.3× | ([stockanalysis.com](https://stockanalysis.com/stocks/wing/)) |
-| Forward P/E | 33.9× | On ≈$4.90 FY26E EPS (raised post-Q1 EPS beat) |
-| Long-Term Debt | ≈$1.6B | Securitization (≈6.5× EBITDA) |
-| Dividend (annualized) | $1.20 | $0.30/qtr; ≈0.72% yield |
-| Buyback Authorization | **$313.4M remaining** | Refreshed; Q1 2026 alone: 374,324 sh @ $208.08 avg |
-| Short Interest (pre-print) | 14.45% of float | 4.0 days to cover ([Fintel](https://fintel.io/ss/us/wing)) — squeeze setup did NOT trigger |
-| **Q1 2026 result** | **Reported 2026-04-29** | SSS -8.7%; Rev $183.7M (+7.4%); Adj EPS $1.18 (+28%); guide cut |
+Wingstop has three revenue streams, and only one of them is profit.
 
----
+- **Royalties, franchise fees and other** are the franchisor's income: about 6% of franchisee sales, fees on each new opening, and rebates from suppliers. They were $260.6 million in the first nine months of FY2026, 47% of revenue, and grew 8.6%.
+- **Advertising fees** are 5.5% of domestic sales, collected into a fund and spent on marketing. They were $191.9 million and grew 3.0%. Wingstop spent $203.5 million on advertising, $11.6 million more than it collected, so this stream earns nothing and now costs something.
+- **Company-owned restaurants** are 71 restaurants, $102.0 million of sales in nine months. In the third quarter Wingstop bought 13 franchised restaurants in Tampa for about $32 million and says it will build 25 more there.
 
-## Section 1 — Annual Financial Metrics
+| $ Million | 9M FY2025 | 9M FY2026 | Change | FY2026E |
+|---|---|---|---|---|
+| Royalty revenue, franchise fees and other | 239.9 | 260.6 | +8.6% | ≈350 `[Derived]` |
+| Advertising fees (pass-through) | 186.3 | 191.9 | +3.0% | ≈258 `[Derived]` |
+| Company-owned restaurant sales | 95.1 | 102.0 | +7.2% | ≈138 `[Derived]` |
+| **Total revenue** | 521.2 | 554.4 | +6.4% | ≈745 `[Derived]` |
+| Advertising expenses | 196.9 | 203.5 | +3.4% | — |
+| Adjusted EBITDA | 182.3 `[Derived]` | 196.0 | +7.5% | ≈258 `[Derived]` |
+| Adjusted EPS | $3.17 `[Derived]` | $3.44 | +8.4% | ≈$4.41 `[Derived]` |
+| Domestic same-store sales | — | −7.2% |  | −6.5% to −7.0% (guide) |
+| System-wide sales ($B) | ≈3.97 `[Derived]` | 4.2 | +5.7% | ≈5.6 `[Derived]` |
+| Restaurants at period end | 2,932 | 3,331 | +13.6% | ≈3,500 (guide: 440–450 net new) |
 
-### Multi-Year Performance (FY2021–FY2025)
+*Wingstop reports one segment. Streams from the segment note in the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm). Adjusted EBITDA and EPS 9M FY2025 are backed out of the reported growth rates; FY2026E is nine months plus a Q4 that the guide implies is flat on EBITDA ($62M) `[Derived]`. Built with Claude.*
 
-| Metric | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026E |
+![Share of nine-month revenue from royalties and fees, advertising fees and company-owned restaurants, FY2026 and FY2025](report/charts/mix.svg)
+
+*Nine months to Sept 26, 2026 and Sept 27, 2025. Advertising fees are passed through to marketing (and exceeded by advertising expenses). Source: [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) segment note. Built with Claude.*
+
+| Period | Royalties, fees and other | Advertising fees | Company-owned | Total ($M) |
+|---|---|---|---|---|
+| Revenue, 9M FY2026 | 261 (47%) | 192 (35%) | 102 (18%) | 554 |
+| Revenue, 9M FY2025 | 240 (46%) | 186 (36%) | 95 (18%) | 521 |
+
+Operating income is almost entirely the first stream, minus overhead. In the third quarter operating income was $50.7 million on $185.1 million of revenue, a 27% margin that depends on franchisees continuing to sell.
+
+Three accounting points matter before the debate.
+
+First, **revenue growth is flattered by a pass-through.** Total revenue grew 6.4% in nine months, but advertising fees grew 3.0% and the royalty stream 8.6%. I model the two separately.
+
+Second, **GAAP and adjusted earnings differ for a reason that will not repeat.** Nine-month GAAP net income fell 38.8% to $90.3 million because 2025 contained a gain on selling an investment. Adjusted EPS, which adds back system implementation costs only, rose 8.4% to $3.44. Adjusted EBITDA adds back stock compensation; I value on EPS, which does not, so SBC stays a cost.
+
+Third, **some of the EPS growth is accounting.** Stock compensation fell $4.8 million in nine months, and the company says $2.3 million of the Q2 decrease and $2.0 million of the Q3 decrease came from forfeitures. About $0.12 a share of the $0.27 increase in nine-month adjusted EPS is that reversal `[Derived]`. Without it the increase is about 4.7%, not 8.4%.
+
+### Same-Store Sales: A Squeeze That Will Pass, or Saturation?
+
+Where things stand after the third quarter:
+
+|  | Q4 FY2025 | Q1 FY2026 | Q2 FY2026 | Q3 FY2026 |
+|---|---|---|---|---|
+| Domestic same-store sales | −5.8% | −8.7% | −7.5% | **−5.4%** |
+| Same-store sales a year earlier | n/d | +0.5% | −1.9% | −5.6% |
+| Two-year stack | n/d | −8.2% | −9.4% | **−11.0%** |
+| Domestic AUV ($M) | ≈2.0 | ≈2.0 | 1.893 (−10.4%) | **1.848 (−10.3%)** |
+| System-wide sales growth | +9.3% | +5.9% | +5.3% | +6.0% |
+| Net new restaurants | 124 `[Derived]` | 97 | 102 | 76 |
+| Adjusted EBITDA growth | +9.8% | +9.9% | +12.5% | **+0.5%** |
+| Adjusted EPS | $1.00 | $1.18 | $1.18 | $1.08 (−3.5%) |
+| Full-year same-store sales guide after the print | flat to low-single-digit growth | low-single-digit decline | −4% to −6% | **−6.5% to −7%** |
+| Full-year unit growth guide after the print | 15–16% | 15–16% | 15–16% | **14.4–14.7%** |
+
+*Q3 and Q2 from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm) and [Q2 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/a991wingearningsreleasefin.htm). Q1 and Q4 FY2025 from the [earlier source notes](../../../raw/WING/press-releases/2026-04-29_Q1-2026-results-notes.md), which rest on secondary aggregators `[link pending]`. Two-year stack is this year's comp plus last year's. Built with Claude.*
+
+Same-store sales improved sequentially, from −8.7% to −7.5% to −5.4%, and that is the whole case for recovery. The two-year stack says something less comfortable. This year's decline added to last year's has gone from −8.2% to −9.4% to −11.0%, and the guide implies a fourth-quarter stack of −10.3% to −12.3%. Each quarter is lapping an easier comparison and still falling.
+
+Per unit, the model looks like this:
+
+| Unit economics (Q3 FY2026) | Value | Read |
+|---|---|---|
+| Unit of value | A restaurant (3,331; 2,716 US franchised, 71 company-owned, 544 international) | Wingstop owns the brand and takes about 6% of each restaurant's sales |
+| Domestic AUV | $1.848M, −10.3% year on year | Franchisee revenue per restaurant open 52 weeks or more |
+| System sales per average restaurant, annualized | ≈$1.8M `[Derived]` | $4.2B nine-month system sales ÷ ≈3,100 average restaurants |
+| Royalties, fees and other per average restaurant | ≈$112K `[Derived]` | About 6.2% of system sales per restaurant |
+| Advertising fees per average restaurant | ≈$83K `[Derived]` | Pass-through; spent $11.6M more than collected in nine months |
+| Growth split, nine months | Units +13.6% (year end); same-store sales −7.2% | System sales +5.7%: more units, less per unit |
+| Franchisee cash-on-cash return (management) | ≈60% unlevered | Not independently verifiable `[Management guidance]` |
+| Committed pipeline | 2,300+ restaurants | 98% of 2026 openings from existing franchisees |
+
+*Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm), [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript). Per-restaurant figures divide nine-month streams by the average of the Dec 2025 and Sep 2026 restaurant counts and annualize `[Derived]`.*
+
+The decomposition is the point. In nine months the restaurant count grew 13.6% and same-store sales fell 7.2%, so system sales rose 5.7%. All of the growth is more restaurants; none of it is more per restaurant.
+
+#### Management's narrative
+
+Management's case is that the problem is the customer's wallet, not the brand. Skipworth made it on the second-quarter call on July 29, and it is the clearest statement of the thesis:
+
+> "It's increasingly clear that the challenge we're facing today is not structural, and not a reflection of our brand relevance or product quality. ... We find our business more exposed than other restaurant concepts to consumers who have been disproportionately impacted by persistent inflation and ongoing economic uncertainty. ... more than 55% of our domestic restaurants are located in urban trade areas where households are under more financial stress than higher-income households. Digital guest visits in those trade areas and, correspondingly, frequency, declined by approximately 9%, while visits in higher-income trade areas actually grew in the second quarter."
+> — Michael Skipworth, CEO, Q2 FY2026 earnings call, July 29, 2026 ([transcript](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter))
+
+The remedy is a marketing reset toward value. He described the evidence for it on the third-quarter call:
+
+> "Most of the changes in our marketing came to life in the second week of September with the kickoff of the NFL regular season, with limited impact on our third quarter results. The initial readout suggests we are on the right track and reinforces our conviction in this strategy."
+> — Michael Skipworth, Q3 FY2026 earnings call, October 28, 2026 ([transcript](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript))
+
+Some of this is persuasive. The geographic split is specific and disclosed, and on World Cup match days same-store sales swung to double-digit growth, which shows that the brand still wins when a group celebrates. Club Wingstop is real: enrollment ran 22% ahead of plan, and members who complete 90 days order almost 20% more often. A group of four can still eat for about $8 a head. If the squeeze is the whole story, a fall in gasoline prices or a hiring pickup in the cities where Wingstop is concentrated will bring the guest back.
+
+#### Poking holes in it
+
+**The first hole is that every guide this year has been cut.** The full-year same-store sales outlook went from flat-to-up in February to a low-single-digit decline in April, to −4% to −6% in July, to −6.5% to −7% in October. Skipworth said in October that the improvement "is taking longer than we initially anticipated, and the macro trends we are seeing among customers have intensified over the last few months." A cause that keeps intensifying does not prove it is temporary. The fourth-quarter range the guide implies, −4.5% to −6.5%, is no better than the third quarter's −5.4%, against a comparison of −5.8% a year ago. Kaleida was asked by Baird whether that range is conservative and answered that "we know how trends are progressing through the quarter," which is not a yes.
+
+**The second hole is that volume per restaurant is falling faster than same-store sales.** Domestic AUV was $1.848 million in the third quarter, down 10.3% from $2.061 million, and $1.893 million in the second, down 10.4%. The average of the last four quarters of same-store sales is about −6.9%. The other three or so points come from restaurants joining the 52-week base at lower volumes, from overlap with existing restaurants, or both. Management says the overlap is running "at levels well below what we've seen historically," and Wingstop does not disclose new-restaurant volumes, so I cannot separate the two. Either way the average franchisee earns less than the one who signed in 2024, and that franchisee is the customer for the next 2,300 openings.
+
+**The third hole is that the macro explanation cannot be tested from the outside.** Skipworth himself, asked by Morgan Stanley whether Wingstop is losing share in its weak markets, said "I don't know if they're necessarily going somewhere else or just generally pulling back." If those guests are going to value menus, Wingstop's answer is value messaging, which costs margin; if they are pulling back, the fix is time, which the guide has not respected. I did not read competitor filings in this pass, so I cannot say whether peers' lower-income guests fell as hard `[gap]`.
+
+**The fourth hole is that the earnings cushion is gone.** Adjusted EBITDA grew 12.5% in the second quarter and 0.5% in the third. In the fourth, with SG&A guided to $138–140 million including more marketing, Kaleida said "you'd be pretty close" to flat. Depreciation rose $2.8 million in the quarter, about $0.07 a share, from technology spending on Club Wingstop and AI. Nine-month adjusted EPS growth of 8.4% is about 4.7% without the stock-compensation reversal, and the buyback is the rest.
+
+Here is how one franchisee's restaurant behaves as volume changes. The columns are illustrations built from disclosed company-owned costs and management's own return claim.
+
+| $K per franchised restaurant | AUV at Q2 FY2025 ($2.11M) | AUV today ($1.85M) | AUV at Bear ($1.60M) | AUV at $1.30M |
+|---|---|---|---|---|
+| Sales | 2,100 | 1,850 | 1,600 | 1,300 |
+| Variable costs (52% of sales) | (1,092) | (962) | (832) | (676) |
+| Fixed costs | (567) | (567) | (567) | (567) |
+| **Restaurant EBITDA after royalty** | **441** | **321** | **201** | **57** |
+| EBITDA margin | 21.0% | 17.4% | 12.6% | 4.4% |
+| Cash-on-cash on a $535K build | 82% | 60% | 38% | 11% |
+| Change in EBITDA vs today | +37% | — | −37% | −82% |
+| Wingstop's royalty at 6% | 126 | 111 | 96 | 78 |
+| What happened | Q2 FY2025 AUV; prior-year peak run-rate | Management claims ≈60%; consistent by construction | Bear case by FY2031 | Roughly where openings stop |
+
+*An illustration, not a forecast. Calibrated to two disclosed facts: the 78.2% company-owned cost of sales in Q3, which includes advertising and excludes royalty (adjusted here for the Tampa integration costs `[Estimate]`), and management's ≈60% unlevered cash-on-cash return on the [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript). I set variable costs at 52% of sales (food net of rebates ≈34%, royalty 6%, variable labor and other ≈12%) and solve fixed costs so that today's row reproduces 60%; the build cost of $535K is implied by that, not disclosed `[Estimate]`. Company-owned economics are the only restaurant P&L Wingstop discloses.*
+
+Every 10% of volume costs about 27% of restaurant EBITDA, because rent, minimum labor and utilities do not fall with sales. At today's $1.85 million the return is the 60% management claims, and I calibrated the table to that. At $1.6 million it is 38%, and at $1.3 million it is 11%, which is where a franchisee stops building. Wingstop's own royalty falls only in proportion to sales, from $126,000 to $96,000 across the first three columns. That asymmetry is the reason royalty revenue keeps growing while the franchisees' interest in growing it fades.
+
+Where I come out: management is right that the guest who left is the lower-income urban guest and that the brand holds with groups. It is wrong, so far, about timing, and it has not yet shown that a restaurant opened in 2025 earns what the pitch assumes. I expect sales per restaurant to bottom in 2027 and recover slowly. My Base has same-store sales down 3% in 2027, flat in 2028 and up about 2% afterwards.
+
+#### Rings of profit
+
+| Ring | What it is | Share of royalty stream | Exposure to the debate |
+|---|---|---|---|
+| 1. International franchise | 544 restaurants in 20+ markets, +27% in a year; India early 2027, Poland signed | ≈9% `[Estimate]` | Low to medium. Different consumer; AUVs below domestic; 4 closures in Q3 against 2 a year ago |
+| 2. Domestic, higher-income and suburban trade areas | ≈45% of domestic restaurants | ≈40% `[Estimate]` | Low. Digital visits grew in Q2 (management) |
+| 3. Domestic, urban trade areas | >55% of domestic restaurants | ≈50% `[Estimate]` | High. Digital visits and frequency fell ≈9% in Q2; the core guest is lower-income |
+| 4. Company-owned (71 restaurants) | Tampa 13 acquired in Q3; 25 more planned | Revenue ≈19% of total, margin lower | Medium. Cost of sales 78.2%; same-store sales −2.7% |
+| 5. Advertising fund | 5.5% of domestic sales, spent on marketing | Pass-through, loss-making at Wingstop | Medium. Spent $11.6M more than it collected in nine months |
+
+*Wingstop does not split royalties by geography or trade area. Shares are the author's allocation from restaurant counts, an earlier estimate of international's ≈9% share of system sales and the Q2 call's 55% urban figure `[Estimate]`. Sources: [Q2 call](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter), [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm).*
+
+The rings show that the damage is real but concentrated. About 40% of the royalty stream sits in higher-income and suburban trade areas that grew in the second quarter, and 9% is international. The half that is urban and lower-income is where frequency fell, and it is also where most of the openings have gone. A thesis that leaves the urban half permanently weaker, while the rest keeps growing, would leave royalties up and AUV down, which is the pattern in the numbers.
+
+### Units: Is the Flywheel Still Funded?
+
+Wingstop's growth algorithm is units. Management's long-term goal is 10% or more annual unit growth and 10,000 restaurants. The reason the stock still trades at a growth multiple is the belief that franchisees will keep opening restaurants whatever sales per restaurant do.
+
+| Restaurants | Q3 FY2025 | Q1 FY2026 | Q2 FY2026 | Q3 FY2026 | Q4 FY2026 guide |
+|---|---|---|---|---|---|
+| US franchise openings | 93 | n/d | n/d | 59 | — |
+| US franchise openings, nine months | 299 | — | — | 202 | — |
+| International openings | 22 | n/d | n/d | 21 | — |
+| International closures | 2 | n/d | n/d | 4 | — |
+| Net new restaurants, system | n/d | 97 | 102 | **76** | **165–175 needed** |
+| Restaurants at period end | 2,932 | 3,153 | 3,255 | 3,331 | ≈3,500 |
+| Year-over-year unit growth | — | +17% | +16% | +13.6% | 14.4–14.7% (FY) |
+
+*Sources: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) restaurant activity table, [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm), [Q2 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/a991wingearningsreleasefin.htm). Q4 net openings needed = 440–450 FY guide minus 275 nine-month net openings `[Derived]`. Built with Claude.*
+
+#### Management's narrative
+
+Skipworth made the case after the third quarter, answering Bank of America's question about franchisee appetite:
+
+> "We just came off of our annual brand partner convention just a couple weeks ago. And on your question about brand partner sentiment, an example that I would share with you is the fact the sentiment was pretty positive from brand partners. And obviously, as you mentioned, the returns are still really strong and the demand for growth is still really strong. And I even had a handful of brand partners hand me presentations, if you will, that were pitches around asking for more development and more growth."
+> — Michael Skipworth, Q3 FY2026 earnings call, October 28, 2026
+
+The facts support part of it. The committed pipeline is over 2,300 restaurants, 98% of 2026 openings came from existing franchisees, and management puts unlevered cash-on-cash returns at about 60%. International is doing what it was supposed to: 544 restaurants, up 27% in a year, with India expected to open in early 2027 and a Poland agreement signed in the second quarter.
+
+#### Poking holes in it
+
+**The first hole is that the US pipeline is already turning down.** US franchise openings were 59 in the third quarter against 93 a year earlier, and 202 in nine months against 299. Skipworth, asked about 2027, said he might "expect that to even moderate a little bit." Net unit growth fell from 19% in 2025 to 13.6% year over year at the end of September.
+
+**The second hole is the fourth quarter.** The FY2026 guide of 440 to 450 net openings, cut from 15–16% growth, requires 165 to 175 openings in the fourth quarter, against 102 and 76 in the last two quarters and about 124 in the fourth quarter of 2025 `[Derived]`. Kaleida attributes the cut to "ground-up shopping center locations that are experiencing more extensive timelines." That is credible, since those restaurants move to 2027, but it also means the Q4 number is a promise of the year's largest quarter by far.
+
+**The third hole is that commitments are not openings and returns are not disclosed by cohort.** The 2,300 are "sold commitments," about five years of supply at the current pace, but a franchisee who signed when AUV was $2.1 million can slow down when it is $1.85 million. The 60% return is management's, calculated on a model restaurant. My table shows how fast that return falls with volume. A year ago the same arithmetic gave 82%. If returns drop to the 38% of my Bear, the pipeline converts slowly.
+
+**The fourth hole is that the company itself is buying restaurants.** Wingstop bought 13 Tampa restaurants for about $32 million and wants 25 more. Kaleida says "this is not a departure from our strategy to maintain an asset-light, highly franchised model," and I believe the intent. But the price is about 13 times an annualized EBITDA of roughly $2.4 million (management expects $1 million for the rest of 2026) `[Derived]`, a yield of about 7.5% a year, against the 60% a new restaurant is said to earn on its build cost. The contrast shows where the return sits: in building the restaurant, which Wingstop leaves to franchisees, and the owner of a mature restaurant earns far less.
+
+Where I come out: the flywheel is slowing, not stopped. My Base steps net unit growth down from 14% this year to about 11% in 2027 and about 7% by 2031, with new restaurants opening at 85% of system volume. That puts system sales growth at about 8.5% a year, well under half the pace of 2024 and enough to keep EPS growing in the low double digits. The Bear is the case in which restaurants earn what the unit table shows at $1.3 million.
+
+### Management, Capital Allocation and Incentives
+
+Skipworth, who joined Wingstop in 2014, has been chief executive since March 2022; Alex Kaleida is the chief financial officer. Under them the system added over 1,000 net units and grew system sales 95% from the start of 2023, in the proxy's words, and the record that earned them credit is genuine. The leadership bench has changed during the stall. Marisa Carona, the franchise operations chief, left her role in March; Donnie Upshaw, the chief brand and people officer who ran marketing, resigned effective September 10 "to pursue another opportunity"; Rajneesh Kapoor is now chief operating officer, a role that had lapsed; a first Chief AI Officer joined, and Jay Snowden, the CEO of PENN Entertainment, joined the board in August. The marketing head left in the middle of a marketing reset.
+
+#### The deals
+
+| Year | Decision | Price | What happened | Verdict |
+|---|---|---|---|---|
+| 2023–26 | Buyback program (authorized $250M, +$500M Dec 2024, +$300M Mar 2026) | 3.15M shares at $241.75 average ($762M) through Sep 26, 2026 | Spot $156.75 is 35% below the average; 2026: $78M at $208 in Q1, nothing from March 29 to July 25, $25M at $131 in August, nothing at $96–110 in September | Poor so far |
+| Dec 2024 | $500M 5.858% securitized notes | ≈$29M a year of interest | Funded buybacks (FY2024: $315M); net interest rose from $21M to $36M in FY2025 and ≈$41M in FY2026 | Mixed |
+| 2025 | Sale of the LPH interest and reinvestment | $107.7M proceeds, $76.5M reinvested (nine months FY2025) | Produced the gain that lifted FY2025 net income to $174M; the reinvested stake is carried at $94M | Unclear |
+| Q3 2026 | 13 restaurants acquired in Tampa | ≈$32M (≈$2.5M each) | ≈$1M EBITDA for the rest of 2026 per management; Q3 cost of sales 78.2% on integration costs; 25 more to build | Too early |
+| 2026 | Dividend raised 10% to $0.33 | ≈$36M a year | Paid from free cash flow (nine months: $25.6M of $82M) | Good |
+
+*Sources: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) (repurchases, cash flow, restaurant acquisitions), [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm) (cumulative buyback), [Q2 call](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter) (Tampa economics), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm) via XBRL for net interest. LPH sale proceeds and reinvestment from the 10-Q cash flow statement; the carrying value is the Q3 balance-sheet investments line.*
+
+The buyback is the capital decision that matters. Wingstop has retired 3.15 million shares since August 2023 at an average price of $241.75, and the stock is 35% below that average. The Tampa purchase is small, and I will grade it when the restaurants have a year of results.
+
+#### The cash
+
+| $M | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | 9M FY2026 | Cumulative |
+|---|---|---|---|---|---|---|---|
+| Revenue | 282.5 | 357.5 | 460.1 | 625.8 | 696.9 | 554.4 | 2,977.2 |
+| YoY | +13.5% | +26.6% | +28.7% | +36.0% | +11.4% | +6.4% |  |
+| Diluted EPS (GAAP) | $1.42 | $1.77 | $2.35 | $3.70 | $6.21 | $3.30 |  |
+| Operating cash flow | 48.9 | 76.2 | 121.6 | 157.6 | 153.1 | 129.6 | 687.0 |
+| SBC | 9.6 | 4.2 | 15.6 | 22.1 | 24.9 | 12.8 | 89.2 |
+| Capex | 28.0 | 23.9 | 40.8 | 51.9 | 47.4 | 47.5 | 239.5 |
+| **Free cash flow** | 20.9 | 52.3 | 80.8 | 105.7 | 105.6 | **82.1** | **447.4** |
+| FCF margin | 7.4% | 14.6% | 17.6% | 16.9% | 15.2% | 14.8% | 15.0% |
+| Dividends | 19.8 | 141.3 | 24.9 | 28.9 | 32.4 | 25.6 | 272.9 |
+| % of FCF | 95% | 270% | 31% | 27% | 31% | 31% | 61% |
+| Buybacks (cash) | 0 | 0 | 125.4 | 314.7 | 221.9 | **103.8** | **765.8** |
+| % of FCF | 0% | 0% | 155% | 298% | 210% | 126% | 171% |
+| Acquisitions of restaurants | n/d | n/d | n/d | n/d | n/d | 32.0 |  |
+| Long-term debt, net | 469.4 | 706.8 | 712.3 | 1,206.2 | 1,209.1 | 1,211.3 |  |
+| Diluted shares (M) | 29.9 | 30.0 | 29.9 | 29.4 | 28.1 | 27.4 (Q3: 27.1) |  |
+
+*FY2022 dividends are well above the regular rate, which implies a special dividend `[Derived]`. FCF = operating cash flow − purchases of property and equipment `[Derived]`; cumulative covers FY2021 through nine months of FY2026. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001636222.json), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) for the nine months. Share counts for FY2021–FY2025 are weighted diluted from XBRL; the nine-month figure is net income $90.3M ÷ $3.30 `[Derived]`.*
+
+Since FY2021 Wingstop has generated $447 million of free cash flow and returned $1.04 billion, 232% of it: $273 million in dividends and $766 million in buybacks. The difference came from debt. Long-term debt rose from $469 million to $1.21 billion, most of it the $500 million of 5.858% notes issued in December 2024, and the stockholders' deficit widened from $310 million to $773 million. Net interest expense rose from $21 million in FY2024 to $36 million in FY2025 and is guided to about $41 million in FY2026.
+
+The timing is the problem. The 2.59 million shares bought in 2023 to 2025 cost an average of about $255 `[Derived]`, and FY2024 was the largest year at $315 million. In 2026 the pattern repeated: $78 million at $208 in the first quarter, nothing from March 29 to July 25 while the stock traded between $135 and $178 with $313 million of authorization available, $25 million at $131 in August, and nothing in September, when the stock reached $95.82. At the low, management bought less than it did at $208. That moves the Outsider grade from **Outsider-leaning** to **Steward (not Outsider)**. The dividend, raised 10% to $0.33, is a steward's choice, and cash is not short. But the one test that anchors the grade is whether buybacks ramp when the stock is cheap, and these did the opposite.
+
+#### The incentives
+
+| Component | Size | Pays for | Latest |
+|---|---|---|---|
+| Annual cash incentive | CEO target $1.2M (120% of $1.0M salary) | Adjusted EBITDA growth (80%) and net new units (20%); maximum at 17.5% growth and 380 units | FY2025 paid at **142%** of target ($1.71M); 493 net new units against a 360 target |
+| Performance share units | 60% of annual long-term equity | Return on incremental invested capital over FY2025–27: 50% payout at 40%, 100% at 45%, 250% at 50%+ | Cumulative change in adjusted operating income ÷ cumulative investing cash flow; not yet vested |
+| Service-based units | 40% of annual long-term equity | Staying; the share price | Vests over three years |
+| CEO retention award, Sept 2025 | **$25M**: 45,505 performance units and 45,505 time units, $12.5M each | Performance units on system-wide sales targets in the 12 months ending Q2 FY2030; time units vest after five years | Granted after same-store sales turned negative in Q2 2025 (−1.9%); CEO 2025 total pay $35.3M |
+| Return on invested capital | **Yes, as ROIIC**, inside 60% of annual equity | Incremental operating income over cash invested | The metric is measured on Wingstop's capital, not the franchisee's |
+
+*Source: [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1636222/000119312526140360/d49901ddef14a.htm), Compensation Discussion and Analysis and Summary Compensation Table. The 2026 say-on-pay vote is in [the May 22 8-K](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000020/wing-20260521.htm).*
+
+Pay is built on growth in EBITDA and growth in unit count. Together they are 100% of the annual bonus. The 60% of long-term equity that is performance-based pays on incremental return on Wingstop's own capital, which is small, so the metric rewards a franchisor for keeping its own spending low, not for keeping franchisees' returns high. Nothing pays for same-store sales or AUV. In 2025 the bonus paid 142% of target on 493 net openings. If the 2025 schedule repeated, FY2026 adjusted EBITDA growth of about 5.7% would sit below its 7% threshold and pay nothing on that half, while 440 openings would pay full on the unit half `[Estimate]`; the 2026 targets are not in the proxy I read.
+
+The retention award stands out. In September 2025, after same-store sales had turned negative in the second quarter, the board granted Skipworth 91,010 units worth $25 million: half time-vesting after five years, half earned on system sales in the twelve months ending in the second quarter of 2030. The proxy argues the award keeps a proven leader. His 2025 total pay was $35.3 million, against $9.3 million in 2024. At the May 21 annual meeting the say-on-pay proposal passed with 12.47 million votes for and 12.27 million against, 50.4% support after 98.8% the year before. Shareholders have said what they think of that award.
+
+#### The promises
+
+| Promised | Where, when | Outcome |
+|---|---|---|
+| Smart Kitchen installed across the domestic system in 2025, with speed and frequency gains to follow ("has been installed in all domestic restaurants") | Q4 FY2025 call, Feb 2026 ([transcript](https://www.fool.com/earnings/call-transcripts/2026/04/21/wingstop-wing-q4-2025-earnings-call-transcript/)) | Installed everywhere; frequency is lower, not higher: same-store sales −8.7%, −7.5%, −5.4% since. Management now calls it an enabler for execution, not a sales driver |
+| Raise the advertising fund to 5.5% from 4% to defend same-store sales | FY2025 results commentary `[link pending]` | Same-store sales have fallen in every quarter since the Q2 2025 print; the fund spent $11.6M more than it collected in nine months of FY2026 |
+| Club Wingstop national launch would be a frequency driver | Q4 FY2025 call; launched May 2026 | Launch on time and enrollment 22% ahead of plan; members' 30-day return +13 points and purchase frequency up almost 20% after 90 days, but system comps are still negative |
+| 15–16% unit growth in 2026, a record year | FY2026 guide, Feb 2026 | Cut to 14.4–14.7% in October; 275 net openings in nine months, 165–175 needed in Q4 |
+
+*Sources as shown; [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript) and [Q2 call](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter) for outcomes, [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) for the fund. No standalone shareholder letter exists (Pattern C), so commitments come from earnings calls `[link pending]` for the FY2025 annual report letter, which is not text-extractable.*
+
+**Guidance grade: Misser** on the number that decides the stock. Same-store sales guidance started the year at flat-to-up and ended at −6.5% to −7%, a miss of about 8 points; EPS has beaten consensus in at least one quarter (Q1 by 15%), and unit guidance was cut by about a point. Is this the right team? For building the system, yes: 1,000 units in three years with the tooling to run them. For the question that matters now, which is whether a restaurant opened in 2025 earns what franchisees were told, the answer will come from AUV and the openings guide, and I would not give the benefit of the doubt before February.
+
+### Valuation and Model Assumptions
+
+I value Wingstop on GAAP EPS five years out (FY2031), built from two revenue lines. The franchise line, royalties and fees plus the advertising pass-through, is about 82% of revenue and carries the corporate overhead, so its margin is operating income after SG&A and depreciation, about 30%. The company-owned line is the rest, at about 13%. Net interest and other is $41 million this year and rises 7.5% a year as the 2.84% notes, $473 million due for refinancing at their anticipated repayment date of December 2027, and the 3.73% notes are replaced near 6%; that alone costs about $0.40 a share `[Derived]`. SBC is expensed in EPS, so EPS is owner earnings. The business is not cyclical in the margin sense, so I do not normalize margins, but same-store sales are consumer-sensitive and the Bear reflects that.
+
+| $ Billion | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
 |---|---|---|---|---|---|---|
-| Revenue ($M) | 282.5 | 357.5 | 460.1 | 625.8 | **696.9** | ≈$817 ([Analyst consensus](https://stockanalysis.com/stocks/wing/forecast/)) |
-| Revenue Growth | — | +26.5% | +28.7% | +36.0% | **+11.4%** | +17% |
-| System-Wide Sales ($B) | ≈$2.7 | ≈$3.2 | ≈$3.8 | ≈$4.7 | **$5.3** | — |
-| SWS Growth | — | +18% | +19% | +24% | **+12.1%** | — |
-| Total Units | ≈1,802 | ≈2,024 | ≈2,406 | ≈2,563 | **3,056** | ≈3,520 (guide 15–16%) |
-| Net New Units | — | ≈222 | ≈382 | ≈157 | **493** (+509 gross) | 465–510 (guide) |
-| Domestic SSS | +0.6% | +7.7% | **+17.5%** | **+5.6%** | **–3.3%** | flat to LSD (guide) |
-| Domestic AUV ($M) | ≈$1.6 | ≈$1.7 | ≈$1.9 | ≈$2.0 | ≈$2.0 | — |
-| Adj. EBITDA ($M) | ≈$77 | ≈$103 | ≈$126 | ≈$212 | **$244** | ≈$280 |
-| Adj. EBITDA Margin | ≈27% | ≈29% | ≈27% | ≈34% | **35%** | ≈34% |
-| GAAP Net Income ($M) | $33 | $53 | $70 | $109 | **$174** | — |
-| Adj. EPS ($) | — | $1.77 | $2.35 | $3.75 | **$4.08** | ≈$4.74 |
-| GAAP EPS Diluted ($) | $1.10 | $1.77 | $2.35 | $3.70 | **$6.21** | — |
+| **Franchise royalties, fees and ad fund revenue** | 0.6 | 0.7 | 0.7 | 0.8 | 0.8 | 0.9 |
+|  YoY growth | 8.5% | **8.5%** | **8.5%** | **8.5%** | **8.5%** | **8.5%** |
+|  Operating margin | 30.2% | 30.2% | 30.1% | 30.1% | 30.0% | **30.0%** |
+|  Operating profit | 0.18 | 0.20 | 0.22 | 0.23 | 0.25 | 0.27 |
+| **Company-owned restaurants revenue** | 0.1 | 0.2 | 0.2 | 0.2 | 0.2 | 0.2 |
+|  YoY growth | 10.0% | **10.0%** | **10.0%** | **10.0%** | **10.0%** | **10.0%** |
+|  Operating margin | 13.0% | 13.0% | 13.0% | 13.0% | 13.0% | **13.0%** |
+|  Operating profit | 0.02 | 0.02 | 0.02 | 0.02 | 0.03 | 0.03 |
+| Corporate and other | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) |
+| **Total revenue** | 0.7 | 0.8 | 0.9 | 1.0 | 1.0 | 1.1 |
+| **Operating profit** | 0.20 | 0.22 | 0.24 | 0.26 | 0.28 | 0.30 |
+|  Operating margin | 27.0% | 26.9% | 26.9% | 26.8% | 26.7% | 26.7% |
+| Net income | 0.12 | 0.13 | 0.14 | 0.15 | 0.16 | 0.18 |
+| Diluted shares (B) | 0.027 | 0.027 | 0.026 | 0.025 | 0.025 | 0.024 |
+|  Net share change | — | -2.0% | -2.0% | -2.0% | -2.0% | -2.0% |
+|  SBC (% of revenue) | 2.8% | 2.8% | 2.8% | 2.8% | 2.8% | 2.8% |
+| **GAAP EPS** | $4.29 | $4.77 | $5.31 | $5.91 | $6.58 | $7.32 |
+|  YoY growth | — | 11.3% | 11.3% | 11.3% | 11.3% | 11.3% |
 
-*FY25 GAAP NI inflated by one-time investment-sale gain. Adj EPS $4.08 (+8.8%) is the structural read. The 35% adj EBITDA margin demonstrates royalty-model leverage — even on an –3.3% SSS, EBITDA grew +15.2% via unit growth + ad-fund increase.*
+*FY2026E is nine months reported plus a Q4 consistent with the guide (flat adjusted EBITDA, D&A ≈$35M, net interest ≈$41M) `[Management guidance]`; later years are the author's Base `[Estimate]`. Bold cells are model inputs.*
 
-### Quarterly Trajectory (2025)
+The Base grows franchise-line revenue 8.5% a year, which is net unit growth stepping down from 14% to 7% with new units opening below system volume and same-store sales recovering from −3% in 2027 to +2%. The franchise margin holds at 30%: overhead leverage offsets the marketing reinvestment and depreciation from the technology build. Company-owned revenue grows 10% as Tampa builds out, at a 13% margin. Buybacks retire 2.5% of the shares a year, 2% net of 0.5% dilution. That gives FY2031 EPS of $7.32, 11.3% a year from the run-rate, and at 22 times, a little above Domino's for EPS still growing about 10% a year, a value of $161.
 
-| Quarter | Domestic SSS | System-Wide Sales | Comment |
-|---|---|---|---|
-| Q1 2025 | +0.5% | — | Last positive print |
-| Q2 2025 | –1.9% | — | Inflection |
-| Q3 2025 | **–5.6%** | — | Trough begins |
-| Q4 2025 | **-5.8%** | $1.3B (+9.3%) | Revenue $175.7M (+8.6%); adj EBITDA $61.9M (+9.8%); adj EPS $1.00 |
-| **FY 2025** | **-3.3%** | **$5.3B (+12.1%)** | Adj EBITDA $244.2M (+15.2%) |
-| **Q1 2026** | **-8.7%** | **$1.4B (+5.9%)** | **New trough**; revenue $183.7M (+7.4%; missed $192.9M est); adj EBITDA $65.4M (+9.9%); adj EPS $1.18 (+28%; **beat $1.03 est**); 97 net new units (+17% YoY total); 374K-sh buyback at $208 avg |
+| Case | Prob. | 3P | Franchise royalties, fees and ad fund growth / margin | Company-owned restaurants growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bull** | 20% | Plausible | +13.0% / 33.0% | +12.0% / 16.0% | -2.5% | $10.75 | 20.2% | 26.0× GAAP EPS | $280 | 13.1% | 5.9% | Same-store sales turn positive in 2027 and compound at about 3% as the marketing reset, Club Wingstop and value bundles work; net unit growth holds near 11% a year (India, Poland and the 2,300-restaurant pipeline), so system sales grow about 14% a year. Operating leverage lifts the franchise margin to 33% and Tampa builds out. Buybacks retire 3% a year. FY2031 EPS × 26, a premium to Domino's for a franchisor still adding 8% units and growing same-store sales. |
+| **Base** | 45% | Probable | +8.5% / 30.0% | +10.0% / 13.0% | -2.0% | $7.32 | 11.3% | 22.0× GAAP EPS | $161 | 1.4% | 5.2% | Same-store sales fall about 3% in 2027, are flat in 2028 and grow about 2% a year after; net unit growth steps down from 14% to about 7% by 2031 and new units open below the system AUV, so system sales grow about 8.5% a year. The franchise margin holds at 30% as marketing reinvestment offsets overhead leverage; net interest rises from $41M to about $59M as the 2.84% notes (due December 2027) and the 3.73% notes are refinanced near 6%. Buybacks retire 2.5% a year, 2% net. FY2031 EPS × 22, a little above Domino's for EPS still growing about 10% a year. |
+| **Bear** | 35% | Probable | +3.5% / 26.0% | +4.0% / 6.0% | -0.4% | $3.78 | -2.5% | 16.0× GAAP EPS | $60 | -16.5% | 3.5% | The trade-down is permanent and unit growth cannibalizes volume: domestic AUV keeps falling toward $1.6M, franchisee returns drop below the level that funds new builds, openings fall below 5% a year and same-store sales stay negative through 2028. System sales grow about 3.5% a year, the franchise margin slips to 26% as marketing spend rises against flat royalties; net interest rises as in the Base. FY2031 EPS × 16, a mature, ex-growth franchisor. |
+| **Priced-in (10%/yr)** | — | diagnostic | +13.3% / 33.2% | +12.1% / 16.2% | -2.5% | $11.04 | 20.8% | 22.0× GAAP EPS | $243 | 10.0% | 5.2% | Solved along Base → Bull for 10%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +15.1% / 34.4% | +12.9% / 17.4% | -2.7% | $12.65 | 24.2% | 22.0× GAAP EPS | $278 | 13.0% | 5.2% | Solved along Base → Bull for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  | $150 | -0.1% |  |  |
 
-### Primary Source: 10-K Segment Detail (FY2025)
+*Exit multiples apply to FY2031 GAAP EPS (SBC is expensed in it, so EPS ≈ owner earnings). The franchise segment carries the corporate overhead; its margin is operating income after SG&A and D&A. Net interest rises 7.5% a year from $41M as the 2.84% and 3.73% notes are refinanced near 6%. Base year FY2026E uses nine months reported plus a flat Q4 on the ≈27.05M-share count `[Derived]`; base EPS is a GAAP run-rate, a little below the adjusted ≈$4.41. Priced-in and Hurdle are solved along Base→Bull at 22×. Built with Claude.*
 
-Synthesized from [FY2025 10-K filed 2026-02-18 (accession 0001636222-26-000008)](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm) (direct fetch rate-limited; data corroborated via [stocktitan](https://www.stocktitan.net/sec-filings/WING/8-k-wingstop-inc-reports-material-event-ab1a6aea6412.html) and [last10k.com](https://last10k.com/sec-filings/wing)).
+| Return math |  |
+|---|---|
+| PW return/yr vs. hurdle | **-0.1% (<13%)**, of which 0.8% is the dividend yield. Entry ≤$84. 10-year Treasury 4.85%; the hurdle sits 8.2 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 11.3% + 0.8% dividend = **12.1%**. Re-rating subtracts 10.8 points from the Base return: the multiple compresses. |
+| Optionality | None valued. |
+| Price-implied expectations | At 10%, spot needs FY2031 EPS of $11.04 at 22× (20.8% a year), more than my Bull; the perpetual cross-check is ≈$105M of free cash flow on a $5.4B EV, a 1.9% yield, which at 10% prices ≈8% growth forever `[Derived]`. |
+| EPV floor | $43 a share: FY2026E net income of ≈$117M capitalized at 10% with no growth on 27.05M shares. About 73% of the price pays for growth. The Bear ($60) sits above the floor because it still grows system sales ≈3.5% a year. |
+| Base rate / 3P | The Bull needs ≈13% a year nominal revenue growth for five years from $0.75B, roughly 10% real: in the nearest Mauboussin bucket ($2–3B of sales) about 24% of companies cleared 10% real over five years, so the Bull is **Plausible**, not likely ([compounding.md](../../../frameworks/compounding.md)). The Base's ≈8.7% nominal (≈6% real) is above the 5% floor and near the middle: Probable. Wingstop's size is below the table's smallest bucket `[Estimate]`. |
+| Terminal-growth check | Implied perpetual growth at 10%: Bull 5.9%, Base 5.2%, Bear 3.5%. The Bull and Base exceed the 4.85% Treasury, so both multiples depend on growth continuing well past year five: a flagged risk, which is part of why I use 22× rather than the 30× or more the stock has carried. |
+| Break-even and price-implied Bear odds | Break-even <0% against 35% assigned; price-implied <0% at 10%. |
+| Year ten | At year ten Wingstop is a mature franchisor with ≈5,000 restaurants and growth from international units, about 2% comps and the buyback. The 22× exit is already below the multiple it carries today, so the terminal multiple is not doing the work; units are. |
+| R/R | **1.3:1** (Bull +78% / Bear −61%). The Bear here is a permanent trade-down plus cannibalization, not a balance-sheet failure. |
 
-The MD&A explains *why* numbers moved over the 5-year window:
+*Computed rows come from model.json.*
 
-- **Royalty revenue growth (+11% in FY25 vs. +28% in FY24)** is decomposed as a +19% unit-growth contribution offset by a –3.3% domestic SSS drag and an FX/international AUV-mix headwind. The mechanical takeaway: even at flat SSS, unit growth alone delivers ≈12–15% royalty growth — the asymmetric appeal of the asset-light model.
-- **Adjusted EBITDA margin expansion (+110 bps to 35%)** was driven by: (a) advertising-fund contribution rate raised to 5.5% from 4% (effective 2025) — pure operating leverage at the franchisor level, (b) lower wing-input costs in supply chain and ([per management on Q4 call](https://www.fool.com/earnings/call-transcripts/2026/04/21/wingstop-wing-q4-2025-earnings-call-transcript/)) "*strong visibility and predictability into food costs*", (c) corporate restaurant cost-of-sales 200 bps better at 75.6%.
-- **Cumulative 5-year pattern**: Revenue compounded 25%+ from FY21 to FY25; SSS-driven contribution flipped negative in FY25 for the first time in modern company history. Unit growth accelerated from ≈12% (FY22) to 19% (FY25) — *the unit-growth pace ramped exactly as SSS turned*. This is consistent with management deliberately leaning into supply-side flywheel during a demand-side reset.
-- **Cash flow / capital structure**: Asset-light capex <5% of revenue; FCF conversion >1× net income. ≈$1.6B securitization (≈6.5× EBITDA) is standard franchise leverage; interest coverage adequate at ≈5×. Negative book equity reflects leveraged recapitalizations + $250M+ returned to shareholders in 2025 (dividends + buybacks).
+**What the price assumes.** To earn an ordinary 10% a year from $156.75, the stock needs FY2031 EPS of $11.04 at 22 times, 20.8% a year. That is my Bull case, not my Base. The market is paying today for system sales growing 13% a year, with same-store sales positive by 2027 and margins rising. It is paying for the pre-2025 company.
 
----
+**What the hurdle needs.** To earn 13% a year it needs $12.65, 24.2% a year at the same multiple, which is above my Bull. My Bull earns about 13% only because I give it 26 times. I would not underwrite that from here.
 
-## Section 2 — Revenue Mix & Geographic Split
+The probability-weighted value is **$150**, which returns **-0.1% a year**, and the entry price that returns 13% on the same case is **$84**. That is about where the stock traded in September, when it reached $95.82. Reward to risk is 1.3:1: the Bull is 78% above the price and the Bear 61% below it. The business compounds at 12.1% a year at a flat multiple, 11.3% from EPS and 0.8% from the dividend, which is not far from the hurdle. The return is low because the stock starts at about 36 times earnings and I exit at 22, so re-rating costs -10.8 pts a year. An investor earns the compounding rate only if the market keeps paying today's multiple through 2031. It did pay that, and more, for most of its history; I do not think it should pay it for a company with falling AUV. The Base alone would need about 38 times to earn 13%.
 
-### Revenue Streams (FY2025)
+The earnings-power cross-check puts the floor at $43 a share: this year's roughly $117 million of net income, capitalized at 10% with no growth. About 73% of the price pays for growth. The Bear, at $60, sits above the floor because it still grows system sales.
 
-| Stream | FY2025 ($M est.) | % of Revenue | Driver |
-|---|---|---|---|
-| Royalties (6% of GS) | ≈$320 | ≈46% | Unit count × AUV × SSS |
-| Advertising fund (5.5%) | ≈$290 | ≈42% | P&L-neutral pass-through; 2025 step-up from 4% |
-| Franchise development fees | ≈$50 | ≈7% | Net-new-unit velocity (493 in FY25) |
-| Company-owned + other (≈60 stores) | ≈$37 | ≈5% | Test/data lab; AUV ≈$2.5M |
-| **Total** | **$697** | **100%** | |
+**Why the holder verb is Hold.** Wingstop meets all four tests for the compounder rule. Return on invested capital was above 20% in all five years, and 53% in FY2025; three-year incremental ROIC is 61%; the reinvestment rate is about 30% of NOPAT; and international units give a lever with a runway of more than five years. Under that rule the holder verb is Hold above the entry price and a holder exits only when a kill criterion fails. One did: the standing rule said a second-quarter decline of 7% or worse meant exit, and it printed −7.5%. A second standing test, AUV down no more than 7%, also failed at −10.3%. I do not apply the exit consequence, for three reasons that did not exist when it was written. Sales improved in the third quarter to −5.4%, so the deepening the rule was built to catch has not occurred. The company has since disclosed that the weakness is concentrated in urban lower-income trade areas while the others grew. And the cost of being wrong is lopsided: the probability-weighted value is within 5% of the price, so selling saves little in expectation, while a business earning 50% on its capital is costly to sell and hard to buy back. I moved no further probability, because the Bear was already 35% before these prints and the AUV failure is why the new second test asks for $1.80 million. A failure of either of the first two new tests below ends the Hold.
 
-**Mechanical revenue formula**: Revenue ≈ Unit count × AUV × Royalty rate. At 3,056 × $2.0M × 6% ≈ $367M royalties (reconciled to ≈$320M after international AUV mix below domestic, and timing of new-unit royalties ramping mid-year).
+*Bias check (holder verb moves from Reduce on a bounce to Hold): the new view does not depend on a source paid to hold it, because the inputs are company disclosures, and the Q4 guide is the company's own; I would write Hold with no earlier view, because the compounder rule is mechanical and the verb carries no valuation call; the sell-side cluster after Q3 was two firms and was not used; I do not own the stock, so there is no loss to defend; and the verb moves on a rule, not on the 64% rebound or a single quarter. The change is driven by the migration to the new rules and the evidence in the scorecard, not by price. The non-holder verb, Watch, is unchanged.*
 
-### Geographic Mix
+### Final Words
 
-| Region | Units (FY25) | System-Wide Sales | % of SWS | Note |
-|---|---|---|---|---|
-| U.S. Domestic | 2,586 | ≈$4.8B | ≈91% | 47 states; primary market |
-| International | 470 | ≈$0.5B | ≈9% | 18 countries; AUV below domestic; 122 net new intl in 2025 |
-| **Total** | **3,056** | **$5.3B** | **100%** | |
+The market has one thing right. The decline in sales per restaurant is real, it has now lasted five quarters, and the company's own guide does not promise it ends in the fourth. At $156.75 the stock prices a recovery to positive same-store sales, steady 11% unit growth and a stable margin, and the multiple stays at a growth company's. It is a fair price for a good business, not a cheap one.
 
-**Forward-looking shifts**:
-- 6 new international markets entered in 2025 (notably Australia, Saudi Arabia, Netherlands)
-- 100+ international restaurants opened in 2025 alone; international unit growth pace > domestic
-- **India entry targeted 2026** — represents a **1,000+ unit long-term opportunity** per CEO Skipworth on Q4 call
-- "House of Flavors" experiential concept launched in Milan during 2026 Olympics — brand-building ahead of EU expansion
-- Long-term target: **7,000+ global units** (≈2.3× current); long-term ambition >10,000 globally
+What the market may be underweighting is that the franchise is not broken. Royalties grew 8.6%, free cash flow was $82 million in nine months, return on invested capital is above 50%, franchisees still report 60% returns, and chicken costs are falling. A holder does not need to sell this business at $157, and I do not recommend it, because a 12% compounding rate in EPS is a fine thing to own. But the stock's multiple needs the growth to continue, and the hurdle needs more than that.
 
-International is the multi-decade greenfield opportunity — chicken QSR is structurally underpenetrated globally relative to burger/pizza categories (KFC excepted).
+Non-holders should wait for $84, which the stock reached in September, or for evidence that sales per restaurant have bottomed. Holders hold.
 
----
+Three things would change my mind, and all three arrive with the fourth-quarter release and the FY2027 outlook in late February 2027, a date the company has not yet announced: whether fourth-quarter same-store sales are no worse than −5.0%, whether the 165 to 175 openings arrive with AUV at or above $1.80 million, and whether adjusted EBITDA holds at $58 million or more as marketing spending rises.
 
-## Section 3 — Competitive Moat & Landscape
+*The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
 
-**Verdict: Narrow — and arguably widening on the AUV + digital + Smart Kitchen leg.** Brand and franchise economics are real but shallower than wide-moat franchisors like McDonald's. AUV leadership ($2.0M domestic — best-in-class among emerging QSR concepts) is the most defensible piece.
+### Appendix: The Numbers
 
-### Moat Sources & Vulnerabilities
+#### Five-year record
 
-| Source | Strength | Evidence |
+| $M, except per share | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026E |
+|---|---|---|---|---|---|---|
+| Revenue | 282.5 | 357.5 | 460.1 | 625.8 | **696.9** | **≈745** |
+| Operating income (GAAP) | 73.8 | 91.9 | 112.6 | 165.6 | 179.3 | ≈201 `[Derived]` |
+| Operating margin | 26.1% | 25.7% | 24.5% | 26.5% | 25.7% | ≈27.0% |
+| Adjusted EBITDA | n/d | n/d | n/d | 212.0 `[Derived]` | 244.2 | ≈258 `[Derived]` |
+| Adjusted EPS | $1.42 | $1.77 | $2.35 | $3.75 | **$4.08** | **≈$4.41** `[Derived]` |
+| Net income ex one-offs (≈ owner earnings) | 42.7 | 52.9 | 70.2 | 110.2 | 114.5 | ≈119 |
+| Owner earnings per share | $1.42 | $1.77 | $2.35 | $3.75 | $4.08 | ≈$4.41 |
+| Maintenance capex (est. = D&A) | 7.9 | 10.9 | 13.2 | 19.5 | 25.1 | ≈35 |
+| Free cash flow | 20.9 | 52.3 | 80.8 | 105.7 | 105.6 | ≈105 `[Derived]` |
+| FCF conversion (FCF ÷ net income ex one-offs) | 49% | 99% | 115% | 96% | 92% | ≈88% |
+| Diluted shares (M) | 29.9 | 30.0 | 29.9 | 29.4 | 28.1 | ≈27.1 |
+| Net share change | — | +0.1% | −0.4% | −1.6% | −4.5% | ≈−3.4% |
+| SBC % of revenue | 3.4% | 1.2% | 3.4% | 3.5% | 3.6% | ≈2.8% |
+| SBC ÷ owner earnings | 22% | 8% | 22% | 20% | 22% | ≈18% |
+| Buybacks vs SBC | 0× | 0× | 8.1× | 14.3× | 8.9× | ≈8× (9M) |
+| Invested capital `[Derived]` | 125.5 | 146.0 | 182.8 | 264.4 | 246.8 | — |
+| **ROIC** (after tax) | 42.6% | 48.1% | 45.8% | 46.3% | **53.4%** | — |
+| 3-yr incremental ROIC | — | — | — | — | **61%** | — |
+| Reinvestment rate (3-yr ΔIC ÷ NOPAT) | — | — | — | — | ≈30% | — |
+| Net debt ÷ EBITDA (GAAP) | 5.3× | 5.3× | 5.0× | 4.9× | 5.0× | ≈4.7× |
+| Interest coverage (EBIT ÷ net interest) | 4.9× | 4.3× | 6.2× | 7.8× | 5.0× | ≈4.9× |
+
+*Invested capital = total assets − cash − long-term investments − current liabilities − non-current deferred revenue − deferred taxes; NOPAT at each year's effective tax rate `[Derived]`. Restricted cash ($26M) is not deducted, which slightly overstates capital. ROIC is on year-end capital. The 3-year ROIIC is ΔNOPAT ÷ ΔIC from FY2022 to FY2025; the reinvestment rate is ΔIC FY2022–25 ÷ cumulative NOPAT FY2023–25. Adjusted EPS FY2024–25 from the Q4 release `[link pending]`; FY2021–23 shown as GAAP diluted EPS because no adjustments were material `[Estimate]`. FY2025 net income of $174.3M includes a one-time investment gain, so FY2025 owner earnings use adjusted net income. Maintenance capex is set equal to D&A, so owner earnings equal adjusted net income, with SBC expensed `[Estimate]`. Net debt uses debt principal $1.22B less unrestricted cash. FY2026E is nine months plus a flat Q4 `[Derived]`. Sources: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001636222.json), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm).*
+
+**Cycle position (Cyclical: No)**: operating margin has stayed between 24.5% and 27% for five years, so the margin carries no cycle. Same-store sales have swung from +17.5% to −8.7% in three years, which is a demand cycle with a margin that barely moved. The margin is the least vulnerable thing here; the royalty base is the exposed one. Invested capital grew from $126 million to $247 million while after-tax operating profit rose from $53 million to $132 million, which is why returns are so high: franchisees, not Wingstop, put up the capital for the restaurants.
+
+#### Growth levers
+
+| Lever | Contribution now | Runway | Evidence | Management intent | Stage |
+|---|---|---|---|---|---|
+| Market growth | ≈0 pts | Indefinite, low | Chicken QSR growing; category promotions by McDonald's, Popeyes and Casey's | "Historically seen a benefit" when others promote wings (Skipworth, NRN) | Proven |
+| Share gain / new units (US) | +8–9 pts of system sales | 5+ yrs | US franchise openings 202 in nine months vs 299; "may even moderate" | Comfortable with the pace of recent years | Scaling, slowing |
+| New geographies | +3–4 pts | 10+ yrs | 544 international restaurants (+27%); India early 2027, Poland signed, 8 markets in 18 months | 10,000+ restaurants long term | Scaling |
+| Price and mix | − | Cyclical | Ticket up on group bundles; transactions down; $1 wing and 30 for $30 offers | "Value per person" messaging | Option |
+| Same-store sales (traffic) | **−7.2% nine months** | Unknown | Q3 −5.4%; Q4 guide −4.5% to −6.5% | Return to growth via marketing, Club Wingstop, operations | Option |
+| Attach / loyalty | Small, early | 3+ yrs | Club Wingstop enrollment 22% ahead; members' frequency +20% after 90 days | Personalization, AI engine | Scaling |
+| M&A / company-owned | Small | Limited | 13 Tampa restaurants for ≈$32M; 25 more planned | "Not a departure" from asset-light | Option |
+| Margin | Flat | — | Q3 adjusted EBITDA +0.5%; Q4 guided flat on higher marketing | SG&A $138–140M incl. more marketing | Option |
+| Share count | ≈−3.4% | $288M authorized | 190,688 shares at $131 in August; none at the September low | "Balanced approach" | Proven |
+
+*Sources: [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript), [Q2 call](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm), [NRN interview, July 10, 2026](https://www.nrn.com/fast-casual/wingstop-ceo-michael-skipworth-isn-t-worried-about-growing-wing-competition). Contribution is the author's decomposition of system-sales growth `[Estimate]`. Every lever uses the same customers, franchisees and brand, so none is diversification.*
+
+#### Moat, customer and profit pool
+
+| Read | Call | Evidence |
 |---|---|---|
-| **AUV leadership** | Strong | $2.0M domestic AUV; $2.5M corporate AUV — top-tier among multi-unit QSR concepts; sustains franchisee demand for new units |
-| Brand recognition (wings) | Moderate | Top-3 unprompted awareness in chicken-wings category |
-| Franchisee switching costs | Moderate | $390K–$887K invested per unit; brand training; digital integration |
-| Digital flywheel (≈80% mix) | Moderate–Strong | Proprietary data layer; ≈60M-user database (+20% YoY); structurally higher than QSR avg of 20–30% |
-| **Smart Kitchen technology** | Moderate (new in FY25) | Fully deployed across **all domestic restaurants** in 2025; 15% YoY delivery-time reductions; speed-of-service to <10 min in ≈50% of stores |
-| Operational simplicity | Moderate | Lowest-labor QSR format; ≈17% franchisee net margin; ≈30–40% cash-on-cash — sustains demand for new openings |
+| Mechanism | **Branding** (flavor-led wing brand) and **scale economies** (supply and advertising fund) | Top-tier quality scores and +5 points of aided awareness over a year (Skipworth, Q2 call); a ≈$256M annual advertising fund and supplier rebates that a small chain cannot match `[Estimate]` |
+| Trend | **Narrowing** | AUV −10.3%, three straight same-store sales declines of 5% to 9%, price-pointed messaging across the industry (management), new wing entrants and delivery-platform change; unit volumes are falling while the brand score is not |
+| Profit pool | Franchisees own the restaurant P&L; Wingstop takes ≈6% off the top | Royalty is insulated from franchisee margin, but not from franchisee returns: if returns fall, openings and then royalties follow. Delivery platforms take a commission on the growing off-premise share `[link pending]` |
+| Customer | Lower-income, urban and young; group occasions | >55% of US restaurants in urban trade areas; frequency there −9% in Q2; 73.7% digital mix; Club Wingstop members return 13 points more often within 30 days; CAC and LTV not disclosed |
 
-**Vulnerabilities**:
-- No consumer switching costs — multi-homing trivial; pivot to BWW, Cane's, Zaxby's, McDonald's value menu is frictionless
-- No proprietary recipe IP
-- Wing-input commodity volatility hits franchisee COGS (avian flu cycles)
-- McDonald's / BK value campaigns directly pressure value-seeking QSR consumers — visible in FY25's –3.3% SSS print
-- International execution at scale unproven — early-market AUVs below domestic
-- Multiple-compression history: 40–60× peak EV/EBITDA was justified by 17.5% / 5.6% SSS in 2023 / 2024 — premium evaporated within 12 months when SSS turned
+*Sources: [Q2 call](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter), [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript), [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm). The advertising fund size is nine-month fees of $191.9M annualized `[Derived]`.*
 
-### Competitive Landscape
+#### Competitors
 
-| Peer | Asset Type / Format | US Share (chicken QSR) | Moat Read | Threat to WING |
-|---|---|---|---|---|
-| **Chick-fil-A** (private) | Chicken QSR | ≈50% of US chicken QSR sales | **Wide moat** — service brand, AUV leadership ($9M+ AUV) | Adjacent format (sandwich-led, drive-thru-heavy); minimal direct overlap |
-| **KFC** ([YUM](https://finance.yahoo.com/quote/YUM)) | Chicken QSR / global | ≈10–12% US chicken | Wide global moat; declining US relevance | Indirect; international expansion threat |
-| **Popeyes** ([QSR](https://finance.yahoo.com/quote/QSR)) | Chicken QSR | ≈6–8% | Sandwich-driven re-rating; aggressive intl rollout | Sandwich-led — direct overlap on chicken-tender occasions |
-| **Raising Cane's** (private) | Chicken-tender single-protein | ≈3–4%, fastest-growing | **Strong unit economics** (≈$8M AUV); aggressive store-build | **Most direct competitor on single-protein simplicity model**; co-located store openings putting pressure on WING in select markets |
-| **Buffalo Wild Wings** ([Inspire, private](https://inspirebrands.com)) | Casual-dining wings | ≈2–3% wings | Bar-format moat; declining unit economics | Direct on wings occasions but different daypart (sit-down vs. takeout) |
-| **WingStreet** (Pizza Hut / [YUM](https://finance.yahoo.com/quote/YUM)) | Wings-add-on | <1% standalone | None — co-brand inside Pizza Hut units | Marginal |
-| **Zaxby's** (Goldman / private) | Chicken QSR | ≈2% | Regional brand; low AUV | Indirect |
-| **Bojangles** (Bain / private) | Chicken QSR — Southeast | ≈1% | Regional | Indirect |
-
-**How WING's moat differs**:
-- **AUV-per-square-foot leadership**: WING units are typically <2,000 sq ft (vs. Cane's ≈3,500 sq ft) yet generate $2.0M AUV. Real-estate efficiency is the structural advantage that sustains 19% unit growth without market saturation in dense markets.
-- **80% digital order mix** is structurally above peer (BWLD <40%, Cane's <30%) — the 60M-user database is a *proprietary* customer asset that competitors cannot replicate without comparable digital pivot history.
-- **Royalty-model insulation**: Unlike vertically-integrated chicken concepts (Cane's, BWW), WING earns 6% gross royalties insulated from franchisee margin pressure. When wing-input costs spike, franchisees absorb COGS pressure — WING's revenue line is unaffected.
-- **International runway**: WING's 470 international units = ≈15% of system. Cane's, Chick-fil-A, BWW all have <5% international. WING's intl-first roadmap (UK, Saudi, Australia, India 2026) is the asymmetric long-duration moat extension.
-
-**Tail-risk peer**: **Raising Cane's** — well-capitalized (private, ≈$5B+ revenue), aggressive store-build, single-protein simplicity model directly mimics WING's playbook. If Cane's moves into franchising at scale (currently ≈95% company-owned), the competitive dynamics shift materially. *[Watch]*
-
----
-
-## Section 4 — Management & Leadership
-
-| Executive | Role | Tenure | Credibility |
-|---|---|---|---|
-| **Michael Skipworth** | CEO + Chairman | CEO since Mar 2022 (prior CFO/COO; with WING since Dec 2014) | Yellow → Green — 4 years in seat; oversaw record FY25 unit growth + Smart Kitchen full rollout under SSS pressure; first real test of pricing/value equation |
-| **Alex Kaleida** | CFO | Promoted 2022 (with WING since 2018) | Yellow — first CFO seat; clean execution on capital allocation |
-| **Stacy Peterson** | Chief Digital Officer | Multi-year | Green — architect of 80% digital mix and Smart Kitchen rollout |
-
-### Capital Allocation Track Record
-
-**[Outsider grade](../../frameworks/outsiders.md) — Outsider-leaning**: Q4 2025 $91.3M buyback at ≈$241 average — management was buying *into* the early SSS reset, ahead of the deterioration that has since pushed the stock to ≈$189. That buyback above current is the only legible bull-conviction signal in the current cycle; at 30× EV/EBITDA even post-reset, whether $241 avg proves countercyclical-genius or premature will be determined by the SSS recovery arc in 2026–2027.
-
-- **Dividend**: $1.20 annualized ($0.30/qtr) — modest; ≈0.63% yield
-- **Buybacks**: **$300M program newly authorized in 2025**; **$250M+ total returned** in 2025 (combined dividends + buybacks); $91.3M remaining authorization; **Q4 2025 alone: 248,278 shares at ≈$241.65 average price** — *management bought into the early stages of the SSS reset*
-- **Securitization debt**: ≈$1.6B at ≈6.5× EBITDA — standard franchise-model leveraged-recap; refinanced opportunistically
-- **2025 advertising-fund contribution raised to 5.5% from 4%** — concrete management investment to defend SSS; pure flow-through benefit to franchisor revenue
-
-The Q4 2025 buyback at $242 average — well above current $189 — is the single most legible management-conviction signal. They were buying ahead of the Q3/Q4 SSS deterioration.
-
-### Recent Management Commentary — Primary Source Synthesis
-
-WING is a **Pattern C company** per CLAUDE.md Rule #19 (no standalone annual CEO letter; chairman commentary appears in proxy / annual-report front matter, with the primary management surface being earnings calls + DEF 14A). The 2025 Annual Report PDF was fetched ([source](https://ir.wingstop.com/wp-content/uploads/2026/04/2025-Annual-Report.pdf)) but the embedded letter is non-text-extractable; primary-source synthesis below pulls from the most recent earnings call ([Q4 2025 / FY2025 transcript, Feb 2026](https://www.fool.com/earnings/call-transcripts/2026/04/21/wingstop-wing-q4-2025-earnings-call-transcript/)) and press releases.
-
-**Skipworth on Smart Kitchen** (Q4 2025 call): *"Wingstop Smart Kitchen has been installed in all domestic restaurants"* with *"15% year-over-year delivery time reductions."* — Investment relevance: this is a 2-year project completed; the operational-leverage payoff is now in front of the company, not behind. Speed-of-service improvements directly support frequency / repeat-visit metrics that drive SSS.
-
-**Kaleida on speed** (Q4 2025 call): *"Approximately 50% of restaurants hitting 10 minutes"* speed-of-service. — Investment relevance: a measurable, reportable operating KPI that compounds. The other 50% is the gap to close in 2026.
-
-**Skipworth on operational excellence** (Q4 2025 call / FY25 PR): *"Our team continues to demonstrate operational excellence as we opened 493 net new restaurants and expanded into six new international markets."* — Investment relevance: framing is supply-side execution (units, intl) rather than demand-side defense (SSS). This is consistent with the asset-light playbook — but is also why the demand-side trough surprised the market.
-
-**Skipworth on input costs** (Q4 2025 call): *"Lower wing costs in supply chain strategy, which continues to provide strong visibility and predictability into food costs."* — Investment relevance: WING manages a multi-year wing-supply contract that smooths commodity volatility. Franchisee margins are protected; the 35% EBITDA margin is durable.
-
-**Skipworth on long-term vision** (multiple calls): Confidence in reaching **10,000+ restaurants globally** long-term (vs. current 3,056). India 2026 entry is *"a 1,000-unit-plus opportunity."*
-
-### 5-Year Strategic Framework Arc
-
-| Year | Strategic Focus | Implementation Signal |
+| Competitor | Position | Threat |
 |---|---|---|
-| **2021** | Digital-first pivot consolidation; ≈65% digital mix | New Skipworth/Kaleida exec team; pandemic-accelerated digital adoption |
-| **2022** | Skipworth becomes CEO (Mar); operational depth focus | Wingstop Restaurant Partners JV cultivated; multi-unit operator scaling |
-| **2023** | Hyper-growth phase: SSS +17.5% — peak frequency/check growth | Stock peaks at $388 |
-| **2024** | Continued SSS strength (+5.6%) but normalizing; international acceleration | New markets seeded |
-| **2025** | **Pivot to supply-side flywheel under demand-side reset** — Smart Kitchen full rollout, ad fund 5.5%, $300M buyback, India prep | First negative SSS in 22 yrs; management responds with *more* capital deployed, not retrenchment |
+| **Chick-fil-A, Raising Cane's, Popeyes, KFC** | Larger chicken QSR systems; Cane's and Chick-fil-A at far higher AUVs | Share of the chicken occasion; Cane's co-locates and competes for the same group order |
+| **McDonald's, Popeyes, Casey's** (new wing offers) | Entering or promoting wings | Skipworth is not worried: wing promotions by others have historically brought "a benefit to our business"; a lower-income guest also trades down to value menus |
+| **Buffalo Wild Wings, Domino's, Pizza Hut** | Sit-down and pizza-led wings | Value bundles on the same occasion; Domino's is the nearest asset-light franchisor to compare multiples |
+| **Delivery platforms (DoorDash, Uber Eats, Walmart's new entry)** | Gatekeepers of the off-premise channel | Algorithms reward conversion; Skipworth: speed alone did not lift orders (Q2). Walmart's entry is something Wingstop "will evaluate" |
 
-The arc reveals a deliberate management framework: when demand-side drivers softened in 2025, Skipworth accelerated supply-side investment (units, tech, international, ad fund) and bought stock at $242 — a high-conviction internal signal. The 2026 thesis hinges on whether these supply-side investments translate back into demand-side recovery via Smart Kitchen frequency lift + Club Wingstop loyalty (launching nationally end-Q2) + national "Wingstop is Here" ad campaign.
+*Sources: [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript), [Q2 call](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter), [NRN, July 10, 2026](https://www.nrn.com/fast-casual/wingstop-ceo-michael-skipworth-isn-t-worried-about-growing-wing-competition). Competitor position is the author's read `[Estimate]`; no competitor filings were read in this pass `[gap]`.*
 
----
+#### Risks and triggers
 
-## Section 5 — Strategic Growth Initiatives
-
-1. **International expansion** — 15–16% global unit growth guidance for 2026 implies ≈465–510 net new units. **India 2026 entry = 1,000+ unit long-term opportunity**. Australia, Netherlands, Saudi Arabia first-mover positions. House of Flavors Milan launch (Olympics 2026) is brand-building ahead of EU expansion.
-2. **Smart Kitchen technology rollout — COMPLETE in domestic** — fully deployed across all 2,586 US restaurants in 2025. 15% delivery-time reduction; ≈50% of stores at 10-min speed-of-service. The remaining 50% is the 2026 KPI.
-3. **Club Wingstop loyalty program** — national launch end-Q2 2026. Designed to lift frequency among 60M-user digital database. First-party retention engine. ROI visible in 2H 2026 SSS.
-4. **"Wingstop is Here" national advertising campaign** — funded by 5.5% ad fund (raised from 4%); targets $50K–$150K household income demographics. Direct counter-program to McDonald's value-meal pressure.
-5. **Menu innovation** — Bone-in tenders, limited-time flavors, virtual brands.
-6. **Delivery-channel mix optimization** — shift between own-channel (lower fee) and third-party (DoorDash, Uber Eats; 25–30% commissions) to improve franchisee economics.
-7. **Franchisee profitability defense** — maintaining $2.0M AUV and ≈17% net margins is non-negotiable; the unit-build flywheel depends on it.
-
----
-
-## Section 6 — Key Risks
-
-Per CLAUDE.md Rule #23, the table below filters out universal QSR / franchisor boilerplate (cyber, generic earnings volatility, generic talent risk, generic third-party reliance) and keeps only risks that are (a) materially differentiated from peers, (b) not yet priced in, (c) tied to a thesis-break trigger, or (d) tied to a specific large discretionary investment.
-
-| Risk | Impact | Probability | Priced In? | Notes / Source |
+| Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
 |---|---|---|---|---|
-| ⚠️ **Q1 2026 SSS thesis-break trigger ACTIVATED [2026-04-29]** | High | **Realized** | Partially (-57% drawdown, -12.5% post-print) | **Q1 SSS -8.7% > -7% threshold; FY26 guide cut to LSD-decline.** Cyclical-vs-structural debate now genuinely open; Q2 print is the resolution catalyst |
-| ⚠️ **Q2/Q3 2026 SSS deepens or stays at -7% to -10%** | High | Medium-High | Partially | If trough deepens or extends, structural saturation becomes consensus; multiple compresses below 20× |
-| ⚠️ **Multiple compression to mature-QSR (≈15× EBITDA)** if structural | High | Medium-High (elevated post-Q1) | Partially | Already moved from 50× → 22× post-Q1; further leg if Q2 confirms |
-| **Chicken-wing input cost spike** (avian flu / commodity) | Medium | Medium | Not priced in | Peer-differentiated — WING is mono-protein on a volatile commodity; supply contracts only smooth, do not eliminate. ([10-K Item 1A — link pending]) |
-| **Smart Kitchen ROI shortfall** | Medium | Low–Medium | Not priced in (Rule #23(d) — large discretionary investment) | Multi-year tech project just completed; 50% of stores not yet at 10-min target. If frequency lift does not materialize through 2026, expensive sunk cost |
-| **India + EU international AUV underperformance** | Medium | Medium | Partially | International AUV runs below US; if 2026 intl ramp stalls or AUV compresses further, the 7K-unit long-term thesis weakens |
-| **Cane's competitive escalation** (well-capitalized peer single-protein model) | Medium | Low–Medium | Not priced in | Most direct moat-vector peer; if Cane's franchises at scale, share dynamics shift. *[Analyst speculation]* layered on observable Cane's 2025 store-build pace. |
-| **Consumer trade-down to value QSR** (McDonald's $5 meal pressure) | Medium | High | Yes (in current SSS print) | Active driver of FY25's –3.3%; partially priced in but recovery cadence unknown |
-| **Franchisee distress / closures accelerate** | High | Low | Not priced in | AUV $2.0M still healthy; closure rate would be the canary. Watch FY25 10-K closure disclosures. |
+| ⚠️ **Same-store sales stay negative**: trade-down by the lower-income core becomes permanent; Q4 guide implies no improvement on Q3 | High | Med-High | Partly (stock −48% from the Feb high) | Q4 comp worse than −5.0% (test 1) and 2027 guide has no growth |
+| ⚠️ **Unit growth cannibalizes volume**: AUV −10.3% against comps ≈−7%; US openings −32% in nine months | High | Med | **Not priced in**: the stock still carries a growth multiple | AUV below $1.80M or FY2027 unit outlook below 10% (test 2) |
+| ⚠️ **Refinancing the cheap notes**: $473M at 2.84% reaches its anticipated repayment date in December 2027 | Med | High | **Not priced in** | Net interest above $55M in 2028; ≈$0.40 a share `[Derived]` at a 6% coupon |
+| **Leverage near the 5.0× securitization threshold**: gross debt $1.22B on ≈$258M adjusted EBITDA is ≈4.7× | Med-High | Low-Med | Partly | EBITDA falls ≈5%: scheduled principal payments resume (10-Q); a larger fall closes the buyback |
+| **Margin reinvestment**: advertising spend exceeds the fund by $11.6M in nine months; Q4 SG&A steps up | Med | Med-High | Partly | Adjusted EBITDA below $58M in Q4 or FY2027 SG&A above $145M (test 3) |
+| **Marketing and operations leadership churn**: Chief Brand and People Officer left Sept 10; COO role reinstated; first Chief AI Officer; new director | Med | Med | No | A second senior departure before the Q4 print |
+| **Governance and pay**: $25M retention award; say-on-pay 50.4% in May after 98.8% in 2025 | Low-Med | Certain | Yes (the vote was public) | A further award or a failed vote in 2027 |
+| **Chicken input costs**: falling now, a tailwind; a spike squeezes franchisee returns the unit math depends on | Med | Low | Yes (tailwind) | Bone-in wing prices spike while AUV is falling |
 
-### 5-Year Risk Factor Evolution — Synthesis
+*Risks from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) and [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript), the [DEF 14A](https://www.sec.gov/Archives/edgar/data/1636222/000119312526140360/d49901ddef14a.htm) and the [May 22 8-K](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000020/wing-20260521.htm), filtered for decision materiality (CLAUDE.md R11). The FY2025 10-K Item 1A was not re-read in this pass, so no risk is tagged new against the prior year `[gap]`.*
 
-Per CLAUDE.md Rule #21 (synthesis over transcription), Risk Factor evolution across the FY2021–FY2025 10-Ks is summarized in prose rather than a multi-row table.
+**Reflexive loop**: lower AUV cuts franchisee returns and openings, slower openings remove the growth premium in the multiple, and the lower multiple makes the buyback that supports EPS less effective. **Ruin path**: none visible within five years. Gross debt of $1.22 billion is about 4.7 times adjusted EBITDA, no notes mature before December 2027, the $300 million revolver is undrawn, and the dividend takes about $36 million of a free cash flow of about $105 million. The nearest wall is the December 2027 anticipated repayment of $473 million, and a refinancing at a higher coupon, not a default, is the realistic cost.
 
-**What genuinely changed**: The FY2025 10-K (filed Feb 18, 2026) is the first WING annual filing where consumer-discretionary trade-down language and same-store-sales-decline risk move from generic to specifically quantified. Prior 10-Ks (FY21–FY24) framed "fluctuations in same-store sales" as forward-looking risk; the FY25 10-K characterizes the trough as observed and the recovery cadence as the open question — material framing shift. The chicken-supply / commodity risk language has been consistent across all five years; tariff and geopolitical-supply-chain language was added in FY2024 and intensified in FY2025 (consistent with broader QSR sector). AI / digital-disruption risk language has been *less* prominent than peers — WING's framing is that ≈80% digital mix is a moat, not a vulnerability. **Implication for thesis**: management views the SSS reset as cyclical (recoverable via Smart Kitchen / loyalty / advertising) rather than structural (saturation) — and this framing is explicit in FY25 MD&A. The Q1 2026 print is the test of whether that framing is correct.
+#### Catalysts
 
----
-
-## Section 7 — Industry-Specific Macro Analysis
-
-- **QSR consumer-spending cycle**: WING's $25–30 average check sits in mid-range QSR — vulnerable to consumer trade-down toward McDonald's $5 value meals. The 2025 SSS decline coincides with elevated housing + food cost stress on lower-income consumers. Industry-wide: McDonald's same-store traffic turned negative in 2025; Wendy's flat; Cane's positive. The macro cycle is QSR-broad, not WING-specific.
-- **Chicken-wing commodity prices**: Driven by avian flu cycles + demand spikes (Super Bowl, sports). WING smooths via multi-year supply contracts but franchisees still feel COGS pressure in spike periods; menu price increases drive volume loss in value-sensitive environments — exactly the 2025 dynamic.
-- **Delivery ecosystem economics**: DoorDash / Uber Eats commissions (≈25–30%) are a structural COGS headwind for franchisees. Own-channel digital app at lower commission is the offset. The DoorDash dependency is real but bilateral (DASH needs WING for selection; WING needs DASH for incremental orders).
-- **TAM**: Global chicken QSR underpenetrated relative to burger/pizza outside of Chick-fil-A US dominance. The 7,000-unit long-term target is ≈2.3× current footprint, mostly international. India alone could be 1,000+ units.
-- **Regulatory**: No active material regulatory threat. Franchise-disclosure regulation (FDD) is stable. Chicken-supply tariffs intensified in FY24/FY25 but did not pass through to franchisee COGS materially.
-
----
-
-## Section 8 — Valuation & Comparable Analysis
-
-### Current Multiples (April 24, 2026 close, $189.37 / ≈$5.17B market cap, ≈$6.3B EV)
-
-| Metric | Value | Notes |
+| Date | Catalyst | Why it matters |
 |---|---|---|
-| EV/EBITDA (TTM) | ≈26× | $244M TTM EBITDA |
-| EV/EBITDA (FY26E) | ≈22× | ≈$285M EBITDA midpoint guidance |
-| P/E (TTM, GAAP) | ≈31× | $6.21 GAAP EPS (inflated by investment-sale gain) |
-| P/E (TTM, Adj) | ≈46× | $4.08 adj EPS — cleaner |
-| Forward P/E (FY26E) | ≈41× | $4.74 EPS consensus; resets from one-time gain rolling off |
-| Dividend Yield | 0.63% | $1.20 annualized |
-| Historical EV/EBITDA range | 25–60× | Peak compression vs. trough; current at the low end of the historical band |
+| 📅 Dec 4, 2026 | $0.33 dividend payable (record Nov 13) | Third dividend at the higher rate |
+| 📅 Q4 FY2026 | Largest opening quarter of the year (165–175 net openings needed) | Test 2: does the pipeline convert |
+| 📅 **Late Feb 2027** | Q4 FY2026 results, FY2027 outlook and 10-K (date not announced) | All three tests: Q4 comp, openings and AUV, EBITDA and SG&A |
+| 📅 Early 2027 | India market opening | The 1,000-restaurant claim gets its first restaurant |
+| 📅 May 2027 | Annual meeting and say-on-pay vote | After the 50.4% vote |
+| 📅 Dec 2027 | Anticipated repayment of the $473M 2.84% notes | Interest step-up decides 2028 EPS growth |
+| 📅 H1 2027 | Q1 and Q2 FY2027 lap −8.7% and −7.5% | A recovery on easy comparisons will flatter 2027; judge it on the two-year stack |
 
-### Peer Comparison (EV/EBITDA basis; per [stockanalysis.com](https://stockanalysis.com/stocks/wing/) and peer aggregator data)
+*Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm) (dividend), [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript) (India, Q4 openings), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) (debt). The Q4 date has not been announced; last year's release came on Feb 18.*
 
-| Company | EV/EBITDA | Unit Growth | SSS | Model Quality |
-|---|---|---|---|---|
-| **WING** | **≈26×** | +19% | –3.3% | Narrow; SSS headwind |
-| CMG (Chipotle) | ≈32× | +8% | +1% | Wide moat; growth |
-| TXRH (Texas Roadhouse) | ≈17× | +3% | +4% | Narrow; mature |
-| DPZ (Domino's) | ≈21× | +3% | +1% | Wide global; mature |
-| QSR (BK / Tim Hortons) | ≈18× | +4% | flat | Wide moat; global |
-| MCD (McDonald's) | ≈17× | +2% | flat | Wide moat; mature |
-| SHAK (Shake Shack) | ≈38× | +9% | +2% | Narrow; growth |
-| **CAVA** | ≈60× | +23% | +10% | High-growth; no proven moat |
+#### Sentiment and positioning
 
-**Assessment**: WING at 26× sits between mature franchisors (MCD, QSR ≈17–18×) and high-growth concepts (CAVA, SHAK, CMG ≈32–60×) — a mid-pack premium that is justifiable IF unit growth + SSS recovery resumes. If SSS stays negative through 2026, the multiple compresses toward DPZ-like ≈21× or TXRH-like ≈17× — implying $140–$160 fair value. If Q1/Q2 2026 SSS inflects, re-rating to ≈30× on $300M EBITDA = ≈$280–$310 fair value. The **$140 – $160** entry zone aligns with the structural-saturation downside case (15–18× FY26E EBITDA); the **$280 – $320** trim zone aligns with the cyclical-recovery upside case.
+| Signal | Read |
+|---|---|
+| Price | $156.75 on Nov 27; 52-week range $95.82 (Sep 25 intraday) to $302.80 (Feb 18); all-time high $433.86 (Sep 24, 2024); +64% from the low, −48% from the 52-week high; market cap $4.24B; EV $5.41B (≈21× FY2026E adjusted EBITDA) ([StockAnalysis](https://stockanalysis.com/stocks/wing/statistics/)) |
+| Analysts | 27, consensus Buy, mean target $184.92, median $182, range $120–$265 ([StockAnalysis](https://stockanalysis.com/stocks/wing/forecast/)). After Q3: Morgan Stanley Buy $202 → $198 (Oct 29), BMO Hold $165 → $160 (Oct 29), Bernstein Hold $155 (Nov 3), Raymond James Buy $185 (Nov 17), Bank of America Buy $234 (Nov 20). StockAnalysis shows FY2026 EPS $4.14 and FY2027 $5.01, below my nine-month-plus-flat-Q4 of ≈$4.41, so I read it as stale `[Analyst consensus]`. No cluster of three firms in a week |
+| Short interest | 4.01M shares, **15.8% of float**, 2.75 days to cover, flat on 3.99M a month earlier ([StockAnalysis](https://stockanalysis.com/stocks/wing/statistics/)). Covering likely added to the move from $99 |
+| Insiders | No open-market purchase in anything read (partial). COO Rajneesh Kapoor sold 2,500 shares at $163.61 on Nov 2 ($0.41M); director Wesley McDonald sold 1,520 at $145.11 on Oct 30 ($0.22M). Neither is above the $1M threshold; no cluster |
+| BAIT | **Technical** (weak): 15.8% of float short after a 64% rally. **Behavioral** has unwound with the rebound. **Analytical** and **Informational**: weak, because the AUV arithmetic is on the front page of every sell-side note. Single, weak |
 
----
-
-## Section 9 — Catalyst & Sentiment Tracker
-
-### Live Price & Positioning
-
-- **Price**: **$171** (Apr 30 2026 close, [Yahoo Finance](https://finance.yahoo.com/quote/WING)) — **+3.2% recovery off post-Q1 intraday low of $165.64**
-- **Pre-print close**: $189.37 → post-print intraday low $165.64 → Apr 30 close $171 = **-9.7% net Q1 reaction** (from -12.5% intraday trough)
-- **52-week range**: $142.24 – $388.14
-- **% from 52-wk high**: **-55.9%**
-- **% above 52-wk low**: +20.2%
-- **Market cap**: ≈$4.68B
-- **EV**: ≈$5.85B
-
-### Analyst Consensus (refreshed 2026-05-01 post-Q1 cluster)
-
-**5-firm post-Q1 cluster confirmed within 48 hours** — consensus center-of-gravity reset to **$190–$200**, aligned with §11 Base of $190:
-
-| Firm | Action (post-Q1) | New PT | Prior PT | Source |
-|---|---|---|---|---|
-| **Goldman Sachs** | **Buy → Neutral (downgrade — headline)** | **$190** | (prior Buy) | [Investing.com](https://www.investing.com/news/analyst-ratings/goldman-cuts-wingstop-rating) |
-| TD Cowen | Hold (initiated/maintained) | $175 | — | post-Q1 cluster |
-| Mizuho | PT cut | $280 | $310 | post-Q1 cluster |
-| **BMO** | PT cut | **$200** | $280 | [Investing.com](https://www.investing.com/news/analyst-ratings/bmo-pt-cut-200-wing) |
-| Wells Fargo | PT set | $200 | — | post-Q1 cluster |
-| RBC Capital | Cautious note (Apr 29) | — | — | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/rbc-capital-cautious-wingstop-wing-160336402.html) |
-
-| Metric | Pre-Q1 | Post-Q1 (refreshed) |
-|---|---|---|
-| Coverage | 27 analysts | 27+ analysts |
-| Consensus rating | Strong Buy | **Buy / Hold-leaning** (downgraded from Strong Buy on Goldman cut) |
-| Median 12-mo target | $310 | **≈$190–$200** (center-of-gravity post-cluster) |
-| Range | $175 – $440 | **$175 – ≈$280** (high tail compressed) |
-| Implied upside from $171 | n/a | **+11% to +17%** at cluster median |
-
-**Read**: The cluster confirms the page's already-applied 2026-04-29 thesis-break read. Sell-side reset *to* — not below — the page's Base of $190 means consensus is now aligned with the cyclical-trough scenario; further cuts would require Q2 SSS to deepen vs. -8.7% trough.
-
-### Short Interest
-
-- Pre-print: **14.45% of float** ([Fintel](https://fintel.io/ss/us/wing)); 4.0 days to cover
-- **Squeeze setup did NOT trigger** — shorts were correct on the SSS print direction; expect short interest to remain elevated or build through Q2 as the structural-saturation thesis is debated
-- Refresh post-print pending; [link pending]
-
-### Insider Activity (Last 90 days)
-
-[Refresh pending — OpenInsider / SEC Form 4 direct fetch rate-limited; [link pending]]
-
-The relevant inside-corporate signal is the **company's own buying** at $241.65 average in Q4 2025 — well above current $189. That is the highest-fidelity insider conviction signal available.
-
-### Recent Corporate News (Last 90 days)
-
-- 🔴 **[2026-04-29 → 2026-05-01] [Analyst cluster]** — **5-firm post-Q1 reset within 48hr**: Goldman Buy→Neutral $190 (headline downgrade); TD Cowen Hold $175; Mizuho $310→$280; BMO $280→$200 ([Investing.com](https://www.investing.com/news/analyst-ratings/bmo-pt-cut-200-wing)); Wells Fargo $200; Goldman cut ([Investing.com](https://www.investing.com/news/analyst-ratings/goldman-cuts-wingstop-rating)). **Consensus center-of-gravity reset to $190–$200**, aligning with §11 Base. Stock recovered to $171 (+3.2% off intraday low) as the reset matched, did not undercut, the page's already-applied bear read.
-- 🔴 **[2026-04-29] [Earnings] Q1 2026** ([StockStory summary](https://stockstory.org/us/stocks/nasdaq/wing/news/earnings/wingstop-nasdaqwing-reports-sales-below-analyst-estimates-in-q1-cy2026-earnings-stock-drops) · [8-K aggregator](https://www.stocktitan.net/sec-filings/WING/8-k-wingstop-inc-reports-material-event-bbdd3422e711.html)):
-  - Q1 domestic SSS: **−8.7%** (vs. Q4 −5.8% — sequential WORSENING; **breaks the −7% thesis-break trigger**)
-  - Q1 revenue: $183.7M (+7.4% YoY) — missed $192.9M est
-  - Q1 Adj EBITDA: $65.4M (+9.9% YoY)
-  - Q1 Adj EPS: **$1.18** (beat $1.03 est by 15%)
-  - Q1 net new units: 97 (+17% YoY total → 3,153)
-  - FY26 SSS guide: cut from "flat to LSD" to **"low-single-digit DECLINE"**
-- 💰 **[2026-Q1] [Capital]** — Buyback **374,324 shares at $208.08 avg** ($77.9M deployed); **$313.4M remaining authorization** (refreshed); $0.30/qtr dividend payable June 5, 2026 — management buying $43 above current $165 strike
-- 📊 **[2026-04-29] [Analyst]** — RBC Capital flagged caution on soft SSS trends ([Yahoo](https://finance.yahoo.com/markets/stocks/articles/rbc-capital-cautious-wingstop-wing-160336402.html)); broader sell-side target reset expected over next 1–2 weeks
-- 📊 **[2026-02-18] [Earnings]** — ≈≈Q4 2025 / FY2025≈≈ — superseded; see prior changelog for full data
-- ✅ **[2025] [Strategic]** — ≈≈Smart Kitchen fully deployed across all domestic restaurants≈≈ DELIVERED [pre-Q1] — but the operational-leverage payoff did NOT translate to Q1 SSS recovery; the cyclical-recovery argument took a hit
-- 📅 **[2026-04-24] [Earnings preview]** — ≈≈Q1 2026 earnings confirmed April 29≈≈ ✅ DELIVERED [2026-04-29]
-
-### Upcoming Catalysts
-
-| Date | Event | Why It Matters |
-|---|---|---|
-| ✅ ≈≈April 29, 2026≈≈ | ≈≈Q1 2026 earnings≈≈ | DELIVERED — Q1 SSS -8.7%, FY26 guide cut |
-| 📅 **Late July 2026 (est.)** | **Q2 2026 earnings** | **NEW dominant catalyst** — does sequential SSS improve from -8.7% trough? Or deepen? Resolves cyclical-vs-structural debate. |
-| Late Q2 2026 | **Club Wingstop national loyalty launch** | Frequency-driver test on 60M-user database; key SSS-recovery lever |
-| 2026 ongoing | **India market entry** | Validates 1,000+ unit long-term TAM (still intact) |
-| Q3 2026 | Smart Kitchen 10-min speed-of-service rollout (50% → 100% target) | Operational KPI; supports SSS recovery if frequency-lift hypothesis holds |
-| ⚠️ Ongoing | Chicken-wing commodity prices | Franchisee margin signal; menu pricing flexibility |
-| ⚠️ Ongoing | Sell-side target revisions post-Q1 | Watch for cluster of downgrades; will re-anchor consensus |
-
----
-
-## Section 10 — BAIT Framework
-
-### B — Behavioral: **Strong**
-
-The -57% drawdown from $388 in <12 months is intensified post-Q1's -8.7% SSS print and -12.5% reaction. Momentum holders capitulated months ago; **the company itself bought back stock at $208 average in Q1 2026** (and at $242 in Q4 2025) — both above current $165. Insider conviction cuts against the bear narrative. But the behavioral setup is now layered with a *legitimately* deteriorating fundamentals signal — not pure narrative overshoot. The asymmetric-bargain framing requires Q2 SSS to inflect; if it does not, the behavioral edge converts to value-trap risk.
-
-### A — Analytical: **Moderate**
-
-Analytical edges:
-- **Unit-growth math**: 19% unit growth in FY25 mechanically grows the royalty base regardless of SSS. EPS can compound 12–15% even at 0% SSS purely from unit growth + ad-fund leverage — systematically underweighted by SSS-focused sell-side.
-- **Smart Kitchen completion**: Multi-year tech investment is *now in front of* the company, not behind. Operational-leverage payoff (frequency lift, speed-of-service) maps to 2H 2026 SSS recovery.
-- **Capital-allocation signal**: $300M buyback at $242 average — the most credible internal-conviction signal available.
-- **Royalty insulation**: 6% gross royalty insulates franchisor revenue from franchisee margin pressure during chicken-cost spikes.
-
-*Limits the signal*: At 22× FY26E EBITDA the multiple still embeds growth-stock pricing. The structural-saturation downside scenario is real and not yet priced in.
-
-### I — Informational: **Weak**
-
-The SSS decline is the most-covered topic in QSR sell-side. Little informational asymmetry. The marginal edge is detailed franchisee-level economics (AUV, cash-on-cash, ≈17% margins) that suggest the system is healthier than the headline SSS implies — but this is a marginal informational advantage.
-
-### T — Technical: **Weak (downgraded from Moderate)**
-
-- -57% from 52-wk high; only +16% from low — "broken lower after failed consolidation" pattern post-Q1
-- Pre-Q1 short setup did NOT trigger; shorts were correct on direction
-- Below all key MAs (50/100/200); trend negative; 52-wk-low retest scenario in play if Q2 disappoints
-- Beta elevated at 2.03; sector rotation against discretionary QSR
-
-### BAIT Verdict
-
-**Triple overlap downgraded to (B-Strong, A-Moderate, T-Weak)** post-Q1. Conviction **Lower-Moderate** at $165 (was Moderate at $189 pre-print). The binary Q1 catalyst resolved bearish; the next binary is Q2 in late July. PW EV math has compressed but remains positive on the unit-growth + EBITDA-resilience leg.
-
----
-
-## Section 11 — Bull / Bear / Base Cases
-
-*All scenarios are 18-month price targets. Probabilities sum to 100%.*
-
-*Probabilities re-weighted post-Q1 print. Bull weight reduced; Bear weight elevated.*
-
-### 🟢 Bull Case — $250–$290 (+51–75% from $165) — **Probability: 20%** (was 30%)
-- Q2/Q3 2026 SSS sharply inflects upward to -3% to flat (Club Wingstop loyalty launch + ad campaign breaks through; chicken cost easing)
-- 15–16% unit growth + Smart Kitchen leverage continues; India entry on track; FY2026 adj EBITDA $290–305M
-- Multiple re-rates to ≈26–28× EV/EBITDA on confirmed inflection (off depressed entry)
-- ≈$295M EBITDA × 27× = ≈$8.0B EV → ≈**$270/share**
-
-### 🟡 Base Case — $175–$210 (+6% to +27% from $165) — **Probability: 45%** (unchanged)
-- Sequential SSS improves modestly through 2H to -3% to -1%; FY26 SSS lands at LSD-decline as guided
-- Unit growth holds at 15%; FY26 adj EBITDA $275–290M (intact)
-- Multiple stabilizes at 20–22× EV/EBITDA (modest re-rating off post-print depression)
-- ≈$282M EBITDA × 21× = ≈$5.9B EV → ≈**$190/share**
-
-### 🔴 Bear Case — $115–$145 (-30% to -12% from $165) — **Probability: 35%** (was 25%)
-- Q2 2026 SSS prints -7% or worse — structural-saturation thesis becomes consensus
-- Franchisee distress emerges; unit growth slows below guide to ≈12%; AUV breaks below $1.9M
-- Multiple compresses to 14–17× EV/EBITDA (mature-QSR / damaged-growth territory)
-- ≈$240M EBITDA × 16× = ≈$3.8B EV → ≈**$130/share**
-
----
-
-## Section 12 — Probability-Weighted Expected Value
-
-| Scenario | 18-Month Price | Probability | PW Contribution |
-|---|---|---|---|
-| Bull | $270 | 20% | $54.00 |
-| Base | $190 | 45% | $85.50 |
-| Bear | $130 | 35% | $45.50 |
-| **PW EV (18-month)** | | | **≈$185** |
-
-| Current Price | PW EV | Return (18-mo) | Annualized |
-|---|---|---|---|
-| $165.64 | ≈$185 | **+12%** | ≈+8%/yr |
-
-### Risk / Reward (per CLAUDE.md Rule #24)
-
-- **Bull upside**: ($270 – $165) / $165 = **+64%**
-- **Bear downside**: ($165 – $130) / $165 = **-21%**
-- **Headline R/R = 64% / 21% ≈ 3.0:1** (Bull / Bear midpoints) — *higher* than pre-print 2.8:1 because the entry price moved closer to bear-floor while the bull tail still extends to $270
-- Note: Higher R/R ratio with *lower* probability-weighted EV means the asymmetric setup has improved at the entry level — but the Bull-tail probability is now thinner (20% vs. 30%)
-
-**Interpretation**: PW EV of ≈$185 implies +12% upside over 18 months (≈+8% annualized) — meaningfully *worse* than the +22% PW EV at $189 pre-print, despite the lower entry. The math reflects: (a) Bull case price target cut from $310 to $270 to reflect actual SSS trajectory, (b) Bull probability reduced 30% → 20%, (c) Bear probability raised 25% → 35%. **The Q1 print did not just move price; it moved the distribution of outcomes against the bull thesis.** R/R 3.0:1 is favorable at $165, but the entry is no longer asymmetric on probability — it requires high-conviction belief that Q2 sequential SSS inflects. The genuinely asymmetric entry has migrated lower to **$140–$150** where bear downside compresses to <-10%.
-
----
-
-## Section 13 — Recommendation & Bottom Line
-
-**Thesis in one sentence**: Wingstop's Q1 2026 -8.7% domestic SSS print **activated the page's defined thesis-break trigger** ("Q1 worse than -7%") and forced a guide cut from "flat-to-LSD" to "low-single-digit DECLINE" — converting the cyclical-vs-structural debate from open question to genuinely contested; the asset-light royalty model's EBITDA / EPS resilience (Q1 +9.9% / +28% YoY despite the SSS collapse) and management's continued buyback at $208 keep the long-duration unit-growth thesis alive, but the next 2–3 quarters of SSS prints determine whether this is a 22-quarter cyclical reset or the first chapter of a structural saturation story.
-
-**For a non-holder**: 🟡 **Watch** at $165 — the binary Q1 catalyst resolved bearish. Two reasonable paths: (a) wait for Q2 2026 print (late July) to confirm sequential SSS inflection vs. -8.7% trough — initiation in $150–$180 zone if Q2 shows -3% to -5% improvement; (b) wait for pullback to **$135–$150** entry zone (52-wk-low retest scenario) where structural-bear case is more priced in. **Avoid initiating mid-range at $165–$180** — this is dead-zone risk where neither bull nor bear is priced.
-
-**For a current holder**: 🔴 **Reduce on bounce above $180** — thesis-break trigger activated; size down to a residual position. **Hold the residual** through Q2 print to reassess. Do NOT add at $165 — the asymmetry has compressed (PW EV +12% vs. pre-print +22%) and the distribution of outcomes shifted against the bull case.
-- Q2 2026 SSS at -3% or better → 🟢 Reverse to Hold / Add — sequential inflection confirms cyclical thesis
-- Q2 2026 SSS at -5% to -7% → 🟡 Hold residual; ambiguous trough-extending pattern
-- Q2 2026 SSS at -7% or worse → 🔴 Exit residual — structural saturation confirmed
-
-🎯 **Attractive entry zone**: **$135 – $150** (rationale: ≈14–17× FY26E EBITDA; tests/breaks 52-wk low if structural read prices in; bear-case downside compressed to single digits)
-
-🎯 **Trim zone**: **$220 – $260** (rationale: 22–26× FY26E EBITDA; reset bull case priced; expect sell-side targets to cluster in this band post-print)
-
-🔴 **Exit / avoid zone**: **>$280** absent confirmed Q2/Q3 SSS inflection back to flat-or-better
-
-**Thesis-break triggers** ⚠️ (post-Q1 refreshed):
-- ✅ ≈≈Q1 2026 SSS worse than -7%≈≈ **TRIGGERED [2026-04-29]** — was -8.7%; reduce action verb engaged
-- ⚠️ **Q2 2026 SSS at -7% or worse** (sequential trough deepening or extending) — would confirm structural saturation; full Exit
-- ⚠️ FY2026 SSS guidance cut further (e.g., to mid-single-digit decline) on Q2 release
-- ⚠️ Net new unit guidance cut below 12% (current 15–16%) — undermines flywheel
-- ⚠️ AUV decline >7% YoY (current -5%) — accelerating franchisee distress
-- ⚠️ International AUVs compressing further (signals 7K / India-1K thesis shakier than expected)
-- ⚠️ Smart Kitchen speed-of-service progress stalls (stuck at ≈50% of stores at 10-min target through Q3)
-- ⚠️ CEO Skipworth departure or management discontinuity
-
-📅 **Next review trigger**: **Q2 2026 earnings — late July 2026 (estimated)**. Specific items: (1) sequential SSS vs. -8.7% trough, (2) net new unit pace, (3) Club Wingstop loyalty launch results (launches end-Q2), (4) Smart Kitchen 10-min-speed % of stores, (5) chicken input cost outlook, (6) any India-entry execution update, (7) FY26 guide refresh — particularly whether SSS is held at "LSD decline" or cut further.
-
----
+*Price from [Yahoo Finance](https://finance.yahoo.com/quote/WING/) and the Yahoo chart API; the 2024 high from the same series. Insider trades from SEC Form 4 XML (`raw/WING/filings/2026-Form4_insider_activity_note.txt`); the read of Form 4 and 144 filings was partial `[gap]`.*
 
 ### Sources
 
-- [Wingstop Investor Relations — Q4 2025 / FY2025 release](https://ir.wingstop.com/wingstop-inc-reports-fourth-quarter-and-fiscal-year-2025-financial-results/)
-- [Wingstop Investor Relations — annual reports archive](https://ir.wingstop.com/financials/annual-reports/)
-- [SEC EDGAR — Wingstop filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001636222&type=10-K)
-- [SEC EDGAR — FY2025 10-K (wing-20251227)](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm) (direct fetch rate-limited; [link pending] for final URL verification)
-- [SEC EDGAR — FY2024 10-K (wing-20241228)](https://www.sec.gov/Archives/edgar/data/1636222/000163622225000008/wing-20241228.htm)
-- [Motley Fool — Q4 2025 transcript](https://www.fool.com/earnings/call-transcripts/2026/04/21/wingstop-wing-q4-2025-earnings-call-transcript/)
-- [stockanalysis.com — WING quote](https://stockanalysis.com/stocks/wing/) (live price, fundamentals)
-- [stockanalysis.com — WING analyst forecast](https://stockanalysis.com/stocks/wing/forecast/) (27-analyst consensus, $310 median)
-- [Fintel — WING short interest](https://fintel.io/ss/us/wing) (14.45% of float)
-- [StockTitan — Q1 2026 earnings date confirmation](https://www.stocktitan.net/news/WING/wingstop-inc-to-announce-fiscal-first-quarter-2026-financial-results-2wdwdx66t0ij.html)
-- [Yahoo Finance — WING quote page](https://finance.yahoo.com/quote/WING) (live fetch returned 503; quote sourced from stockanalysis.com)
-- [MarketBeat — WING coverage](https://www.marketbeat.com/stocks/NASDAQ/WING/)
-- [Public.com — WING analyst forecast](https://public.com/stocks/wing/forecast-price-target)
-- [Yahoo Finance article — WING valuation Apr 2026](https://finance.yahoo.com/markets/stocks/articles/look-wingstop-wing-valuation-recent-011004305.html)
-- 2025 Annual Report PDF (fetched but non-text-extractable; [link pending] for OCR pass)
+[Q3 FY2026 results, 8-K Ex-99.1 (Oct 28, 2026)](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm) · [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) · [Q3 FY2026 earnings call transcript (Benzinga)](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript) · [Q2 FY2026 results, 8-K Ex-99.1 (Jul 29, 2026)](https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/a991wingearningsreleasefin.htm) · [Q2 FY2026 earnings call transcript (ROIC.AI)](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter) · [Q4 FY2025 earnings call transcript (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/04/21/wingstop-wing-q4-2025-earnings-call-transcript/) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm) · [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1636222/000119312526140360/d49901ddef14a.htm) · [8-K: annual meeting vote results and charter amendment (May 22, 2026)](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000020/wing-20260521.htm) · [8-K: director appointment (Aug 6, 2026)](https://www.sec.gov/Archives/edgar/data/1636222/000162828026054376/wing-20260806.htm) · [8-K: Chief Brand and People Officer resignation (Aug 25, 2026)](https://www.sec.gov/Archives/edgar/data/1636222/000162828026058878/wing-20260824.htm) · [Nation's Restaurant News: Skipworth interview (Jul 10, 2026)](https://www.nrn.com/fast-casual/wingstop-ceo-michael-skipworth-isn-t-worried-about-growing-wing-competition) · [Q1 FY2026 source notes (earlier notes, secondary aggregators)](../../../raw/WING/press-releases/2026-04-29_Q1-2026-results-notes.md) · [SEC XBRL company facts, CIK 1636222](https://data.sec.gov/api/xbrl/companyfacts/CIK0001636222.json) · [StockAnalysis statistics (short interest, EV)](https://stockanalysis.com/stocks/wing/statistics/) · [StockAnalysis forecast (consensus, targets)](https://stockanalysis.com/stocks/wing/forecast/) · [Yahoo Finance quote](https://finance.yahoo.com/quote/WING/) · [FRED 10-year Treasury (DGS10)](https://fred.stlouisfed.org/series/DGS10) · [Base rates (compounding.md)](../../../frameworks/compounding.md)
+
+---
+
+*Analysis, not personal investment advice. Every figure traces to a linked primary source or carries a tag ([Estimate], [Analyst consensus], [Management guidance], [Derived]). No position sizing by design. Built from [report/](report/) by kg-investment-analysis v7; edit the sources there, not this file.*

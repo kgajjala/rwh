@@ -4,6 +4,33 @@
 
 ---
 
+## [2026-11-29] — Migration to v7 (Material Events: Q2 and Q3 FY2026)
+
+**Trigger**: Two earnings prints and two guidance cuts since the last entry (Q2 FY2026, July 29: same-store sales −7.5%, guide −4% to −6%; Q3 FY2026, October 28: −5.4%, guide −6.5% to −7%, domestic AUV $1.848M vs $2.061M, unit guide cut to 14.4–14.7%), plus the May 21 say-on-pay vote (50.4%), an executive departure and an August director appointment. The page was rebuilt as a v7 full deep dive (Workflow A) with these events as its first update note; the old eight-section page is replaced.
+**Sources**: [Q3 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm) · [Q3 call](https://www.benzinga.com/news/26/10/62660444/wingstop-q3-2026-earnings-call-transcript) · [Q2 release](https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/a991wingearningsreleasefin.htm) · [Q2 call](https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter) · [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1636222/000119312526140360/d49901ddef14a.htm) · [May 22 8-K](https://www.sec.gov/Archives/edgar/data/1636222/000163622226000020/wing-20260521.htm) · local extracts in raw/WING/filings, transcripts, appearances; gaps in [raw/WING/SOURCES.md](../../../raw/WING/SOURCES.md)
+
+### Scorecard
+- Q2 SSS no worse than −7% (standing test, Exit consequence) — 🔴 Fail — Q2 −7.5%; consequence not applied for the holder (Q3 improved to −5.4%, weakness disclosed as urban lower-income, PW EV within 5% of spot); Hold under the compounder rule
+- Domestic AUV down no more than 7% YoY — 🔴 Fail — Q3 −10.3% ($1.848M vs $2.061M)
+- Net new unit guide at or above 12% — ✅ Pass — cut to 14.4–14.7% but above the line; Q4 needs 165–175 openings
+
+### Changed
+- Spot $171 (Apr 30) → $156.75 (Nov 27); the stock fell to $95.82 on Sep 25 and has since risen 64%; 52-week range $95.82–$302.80
+- Scenarios rebuilt on a five-year, two-line model: Bull/Base/Bear 20/45/35 at 26×/22×/16× FY2031 GAAP EPS of $10.75/$7.32/$3.78; 18-month price targets ($270/$190/$130) retired
+- Net interest assumed to rise from $41M to about $59M as the 2.84% notes (anticipated repayment December 2027) and 3.73% notes refinance
+- New tests: Q4 same-store sales ≥ −5.0%; FY2026 openings ≥ 440 with Q4 AUV ≥ $1.80M; Q4 adjusted EBITDA ≥ $58M and FY2027 SG&A ≤ $145M
+- Outsider grade: Outsider-leaning → **Steward (not Outsider)**: $78M at $208 in Q1, nothing from March 29 to July 25, $25M at $131 in August, nothing at the September low; 3.15M shares since 2023 at $241.75 against $156.75 today
+- Corrections to the old page: gross debt is $1.22B (not $1.6B); FY2025 CEO pay was $35.3M including a $25M retention award; Chair and CEO roles are separate per the proxy
+
+### Status
+- **Thesis**: Weakened (unchanged verb pair on a rule change)
+- **PW EV**: ≈$185 (18-month) → $150 (5-year) · **PW return/yr**: ≈8% → −0.1% (hurdle 13%) · **R/R**: 3.0 → 1.3 · **BAIT**: B-Strong/A-Moderate/T-Weak → Single (T), Weak
+- **Verbs**: non-holder Watch (entry ≤$84) · holder Hold (🔁 compounder rule; was Reduce on a bounce above $180)
+
+**Next trigger**: Q4 FY2026 results and FY2027 outlook, late February 2027 (date not announced).
+
+---
+
 ## [2026-05-01] — Post-Q1 Analyst Cluster — 5 Firms Within 48hr (Goldman Downgrade Headline)
 
 **Trigger**: 5-firm post-Q1 sell-side cluster confirmed within 48 hours of the 2026-04-29 print. Goldman headline action: **Buy → Neutral, PT $190**. Other firms: TD Cowen Hold $175; Mizuho $310→$280; BMO $280→$200; Wells Fargo PT $200. Consensus center-of-gravity reset to **$190–$200** — aligns with the page's already-cut §11 Base of $190. Stock recovered to $171 (+3.2% off post-print intraday low of $165.64) as the cluster matched, did not undercut, the page's bear read.

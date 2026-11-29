@@ -1,0 +1,121 @@
+{
+ "spot": 156.75,
+ "dps": 1.32,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "GAAP EPS",
+ "segment_names": {
+  "FR": "Franchise royalties, fees and ad fund",
+  "CO": "Company-owned restaurants"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.02705,
+  "corp_pct": 0.0,
+  "other": -0.0413,
+  "tax": 0.275,
+  "segments": {
+   "FR": {
+    "rev": 0.607,
+    "margin": 0.302
+   },
+   "CO": {
+    "rev": 0.138,
+    "margin": 0.13
+   }
+  },
+  "sbc_pct": 0.028,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.075,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 26,
+   "basis": "eps",
+   "tax": 0.265,
+   "dilution": 0.005,
+   "buyback": 0.03,
+   "segments": {
+    "FR": {
+     "g": 0.13,
+     "m": 0.33
+    },
+    "CO": {
+     "g": 0.12,
+     "m": 0.16
+    }
+   },
+   "tier": "Plausible",
+   "story": "Same-store sales turn positive in 2027 and compound at about 3% as the marketing reset, Club Wingstop and value bundles work; net unit growth holds near 11% a year (India, Poland and the 2,300-restaurant pipeline), so system sales grow about 14% a year. Operating leverage lifts the franchise margin to 33% and Tampa builds out. Buybacks retire 3% a year. FY2031 EPS \u00d7 26, a premium to Domino's for a franchisor still adding 8% units and growing same-store sales."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.45,
+   "pe": 22,
+   "basis": "eps",
+   "tax": 0.265,
+   "dilution": 0.005,
+   "buyback": 0.025,
+   "segments": {
+    "FR": {
+     "g": 0.085,
+     "m": 0.3
+    },
+    "CO": {
+     "g": 0.1,
+     "m": 0.13
+    }
+   },
+   "tier": "Probable",
+   "story": "Same-store sales fall about 3% in 2027, are flat in 2028 and grow about 2% a year after; net unit growth steps down from 14% to about 7% by 2031 and new units open below the system AUV, so system sales grow about 8.5% a year. The franchise margin holds at 30% as marketing reinvestment offsets overhead leverage; net interest rises from $41M to about $59M as the 2.84% notes (due December 2027) and the 3.73% notes are refinanced near 6%. Buybacks retire 2.5% a year, 2% net. FY2031 EPS \u00d7 22, a little above Domino's for EPS still growing about 10% a year."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.35,
+   "pe": 16,
+   "basis": "eps",
+   "tax": 0.275,
+   "dilution": 0.006,
+   "buyback": 0.01,
+   "segments": {
+    "FR": {
+     "g": 0.035,
+     "m": 0.26
+    },
+    "CO": {
+     "g": 0.04,
+     "m": 0.06
+    }
+   },
+   "tier": "Probable",
+   "story": "The trade-down is permanent and unit growth cannibalizes volume: domestic AUV keeps falling toward $1.6M, franchisee returns drop below the level that funds new builds, openings fall below 5% a year and same-store sales stay negative through 2028. System sales grow about 3.5% a year, the franchise margin slips to 26% as marketing spend rises against flat royalties; net interest rises as in the Base. FY2031 EPS \u00d7 16, a mature, ex-growth franchisor."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.1,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": []
+}

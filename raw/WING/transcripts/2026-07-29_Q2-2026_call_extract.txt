@@ -1,0 +1,14 @@
+SOURCE: Wingstop Q2 2026 earnings call, July 29, 2026 (ROIC.AI transcript page)
+URL: https://www.roic.ai/quote/WING/transcripts/2026-year/2-quarter
+CAPTURED: 2026-11-29 via built-in browser. Labelled extract, verbatim passages.
+
+Skipworth: "our financial performance this quarter fell short of our expectations, with second quarter same-store sales declining 7.5%. The pressure on our core guests remained more pronounced than we anticipated."
+Skipworth: "It's increasingly clear that the challenge we're facing today is not structural, and not a reflection of our brand relevance or product quality."
+Skipworth: "We find our business more exposed than other restaurant concepts to consumers who have been disproportionately impacted by persistent inflation and ongoing economic uncertainty... more than 55% of our domestic restaurants are located in urban trade areas where households are under more financial stress than higher-income households. Digital guest visits in those trade areas and, correspondingly, frequency, declined by approximately 9%, while visits in higher-income trade areas actually grew in the second quarter."
+Skipworth: "Guests can still feed a group at Wingstop for approximately $8 per person, just as they could several years ago." On key World Cup match days "same-store sales swing into double-digit growth". $1 wing promotion; "30 for $30 bundle... increasing average first-party ticket by nearly 17%".
+Skipworth: "In just a matter of weeks, Club Wingstop enrollments are tracking ahead of expectations by 22%, and loyalty sales represent nearly half of our first-party digital sales."
+Skipworth on development: "Our brand partners in the US opened more than 300 restaurants across 46 states in the last 12 months, a more than 13% growth rate." Poland development agreement signed (100+ restaurant opportunity); first Chief AI Officer added.
+Skipworth (Q&A, Salera): "we're only winning, call it, 2% to 3% of that demand space today, and benchmarks suggest we should be winning close to 20%... the majority of the spend in that demand space is represented by households that have an income level of above $100,000... you would expect our footprint to evolve."
+Kaleida: Q2 acquisition: acquired restaurants "anticipated to contribute approximately $7 million of revenue and $1 million of adjusted EBITDA for the balance of 2026"; "this is not a departure from our strategy to maintain an asset-light, highly franchised model... In addition to the 13 restaurants, we see another potential 25 restaurants for us to build over time."
+Kaleida: dividend raised to $0.33; "through the first half of the year, we have repurchased 374,324 shares of common stock for $78.5 million"; guidance cut "to reflect... the current macroeconomic environment, including recent inflation in fuel prices."
+Skipworth on delivery: "not necessarily seeing the lift we maybe initially would have expected just from the improvements in speed alone."

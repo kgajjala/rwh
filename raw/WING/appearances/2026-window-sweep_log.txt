@@ -1,0 +1,5 @@
+Appearance sweep, window 2026-05-01 to 2026-11-29 (run 2026-11-29):
+(a) IR events page: not reachable by script (403); IR events page not read [gap].
+(b) Earnings-day media: none found beyond the calls and trade-press write-ups (NRN, QSR Magazine, Restaurant Dive).
+(c) Podcasts and non-financial shows: none found.
+(d) Conference transcripts: none found for May-Nov 2026; the one off-script item is the NRN interview of 2026-07-10 (see file). The annual franchisee convention in mid-October 2026 is mentioned on the Q3 call; no transcript exists.

@@ -1,0 +1,12 @@
+SOURCE: Wingstop Inc. Form 10-Q for the quarter ended Sept 26, 2026, filed 2026-10-28 (accession 0001628280-26-067883)
+URL: https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm
+CAPTURED: 2026-11-29 via built-in browser. Labelled extract, verbatim passages.
+
+YTD (39 weeks): system-wide sales +5.7% to $4.2B; 275 net new openings; domestic SSS -7.2%; total revenue +6.4% to $554.4M; net income -38.8% to $90.3M ($3.30 diluted; prior year included a gain on sale of LPH interest); adjusted EPS +8.4% to $3.44; adjusted EBITDA +7.5% to $196.0M.
+Segment note (39 weeks, $K; 2026 vs 2025): royalty revenue, franchise fees and other 260,615 vs 239,851; advertising fees 191,855 vs 186,252; company-owned restaurant sales 101,950 vs 95,056; total 554,420 vs 521,159. Advertising expenses 203,476 vs 196,869. SBC 12,798 vs 17,601. System implementation costs 1,060 vs 4,909; restructuring 2,467 vs 0.
+Cash flow (39 weeks, $K): operating 129,634 (95,750); purchases of property and equipment (47,529) ((24,601)); acquisition of restaurants from franchisees (32,002) ((9,221)); purchases of common stock (103,755) ((160,746)); tax payments for restricted stock (8,598); dividends paid (25,598).
+Note 11: "The Company acquired thirteen existing restaurants from two franchisees during the thirty-nine weeks ended September 26, 2026..." funded by cash from operations. CFO (Q3 call): 13 restaurants in the Tampa market for approximately $32 million.
+Debt: 2020-1 Class A-2 2.84% $472.8M; 2022-1 Class A-2 3.734% $248.1M; 2024-1 Class A-2 5.858% $500.0M; Variable Funding Notes capacity $300M, undrawn; leverage ratio under the notes "less than 5.0x"; principal payments suspended at the borrower's election while leverage is below 5.0x. (Anticipated repayment of the 2020 Class A-2 notes: December 2027 per the FY2020 10-K; 2022 and 2024 dates not retrieved.)
+Share repurchases (Item 2): Jan 25-Feb 21, 2026: 56,136 sh at $225.82; Feb 22-Mar 28: 318,188 at $204.94; no purchases Mar 29-Jul 25; Jul 26-Aug 22: 190,688 at $131.12; none Aug 23-Sep 26. Total 565,012 at $182.10; $288.4M authorization remains (additional $300M authorized March 5, 2026).
+Dividends: $0.30 in Q1 and Q2, $0.33 in Q3; $25.6M declared in 39 weeks.
+Item 1A: refers to the Annual Report; no change disclosed.

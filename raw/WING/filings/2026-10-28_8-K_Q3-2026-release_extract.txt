@@ -1,0 +1,36 @@
+SOURCE: Wingstop Inc. 8-K filed 2026-10-28, Exhibit 99.1 (accession 0001628280-26-067723)
+URL: https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm
+CAPTURED: 2026-11-29 via built-in browser (document.body.innerText). Labelled extract of the key passages, copied verbatim.
+
+Q3 2026 Highlights (13 weeks ended Sept 26, 2026)
+- System-wide sales of $1.4 billion increased 6.0% vs. Q3 2025
+- 76 net new openings
+- Domestic restaurant AUV of $1.85 million
+- Domestic same store sales decreased 5.4% vs. Q3 2025
+- Digital sales represented 73.7% of system-wide sales
+- Total revenue of $185.1 million, an increase of 5.3%, vs. Q3 2025
+- Net income, increased 2.2% to $29.1 million, or $1.07 per diluted share
+- Adjusted net income and adjusted EPS decreased 3.5% to $29.3 million, or $1.08 per diluted share
+- Adjusted EBITDA increased 0.5% vs. Q3 2025 to $64.0 million
+
+Key operating metrics (Sept 26, 2026 vs Sept 27, 2025): system-wide restaurants 3,331 vs 2,932; domestic franchise 2,716 vs 2,450; international franchise 544 vs 427; system-wide sales $1,437M vs $1,356M; domestic AUV $1,848K vs $2,061K; domestic SSS (5.4)% vs (5.6)%; company-owned domestic SSS (2.7)% vs 3.8%; adjusted EBITDA $63,999K vs $63,658K.
+
+Revenue: royalty revenue, franchise fees and other $86,301K (vs $81,187K); advertising fees $64,050K (vs $62,018K); company-owned restaurant sales $34,780K (vs $32,531K); total $185,131K (vs $175,736K).
+Costs: cost of sales $27,209K (78.2% of company-owned sales vs 74.8%); advertising expenses $67,748K (vs $65,541K); SG&A $30,474K (vs $30,659K); D&A $9,005K (vs $6,233K); operating income $50,695K (vs $48,961K); interest expense, net $10,576K (vs $9,201K); income tax $10,921K (27.3% ETR); net income $29,104K. Diluted shares 27,137K (vs 27,991K). Dividends per share $0.33 (vs $0.30).
+Cost of sales detail (% of company-owned sales): food, beverage, packaging 36.9% (36.2%); labor 24.7% (23.1%); other restaurant operating expenses 19.4% (17.9%); vendor rebates (2.8)% ((2.4)%).
+Adjusted EBITDA reconciliation: EBITDA $59,606K + system implementation costs 0 (2,063) + amortization of capitalized implementation costs 311 (457) + SBC 4,082 (6,072) = $63,999K.
+
+Financial Outlook (updated for 2026):
+- A decline of approximately 6.5% to 7% in domestic same store sales growth;
+- Global net new units of 440 to 450, or 14.4% to 14.7% unit growth;
+- SG&A of between $138 - $140 million, which includes $3 million of restructuring charges related to corporate realignment;
+- Stock-based compensation expense of approximately $21 million;
+- Depreciation and amortization of approximately $35 million; and
+- Interest expense, net of approximately $41 million.
+
+Restaurants: 3,331 system-wide; 2,787 US (2,716 franchised, 71 company-owned); 544 international franchised incl. territories. 76 net openings in Q3. Q3 domestic franchise openings 59 (vs 93), closures 1, acquired by Company 13; international openings 21 (22), closures 4 (2).
+Dividend: $0.33 declared Oct 27, 2026, payable Dec 4, 2026 to holders of record Nov 13, 2026 (about $9.0 million).
+Repurchase: "We repurchased and retired 190,688 shares of our common stock at an average price of $131.12 per share during the third quarter of 2026. As of September 26, 2026, $288.4 million remained available... Since the inception of our share repurchase program in August 2023, we have repurchased and retired 3,150,161 shares of our common stock at an average price of $241.75 per share."
+CEO quote: "While we are not satisfied with our third quarter results and the improvement in sales performance is taking time, we are encouraged by the early indicators from the changes we've made..." (Michael Skipworth)
+
+Balance sheet, Sept 26, 2026 vs Dec 27, 2025 ($K): cash 104,787 (196,572); restricted cash 25,994 (25,994); AR 32,729 (20,823); PP&E net 160,132 (130,581); operating lease assets 52,226 (48,637); goodwill 102,650 (83,875); trademarks 32,700; investments 93,614 (87,164); total assets 686,605 (693,409); long-term debt, net 1,211,349 (1,209,094); operating lease liabilities 60,698 (58,080) plus current 3,623; deferred revenues non-current 52,526 (47,721); total stockholders' deficit (772,548) ((736,762)); shares outstanding 27,053,023 (27,540,619).

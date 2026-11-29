@@ -1,0 +1,11 @@
+SOURCE: Wingstop Inc. 2026 DEF 14A filed 2026-04-02 (accession 0001193125-26-140360)
+URL: https://www.sec.gov/Archives/edgar/data/1636222/000119312526140360/d49901ddef14a.htm
+CAPTURED: 2026-11-29 via built-in browser. Labelled extract, verbatim passages.
+
+- 2025 annual cash incentive: "The Adjusted EBITDA growth performance measure was weighted at 80%, and the net new units performance measure was weighted at 20%." Maximum at 17.5% EBITDA growth / 380 net new units; target 15.0% / 360; threshold 7.0% / 325. Paid at 142% of target (CEO target $1,200,000; paid $1,708,800). Actual: 493 net new units.
+- Long-term incentive: performance-based RSUs 60% (Return on Incremental Invested Capital over a three-year period FY2025-FY2027; 0% below 40%, 50% at 40%, 80% at 42.5%, 100% at 45%, 250% at 50% or more) and service-based RSUs 40%. ROIIC = cumulative change in Adjusted Operating Income divided by cumulative cash used for investing activities.
+- CEO one-time retention award, September 2025: 45,505 performance-based RSUs and 45,505 service-based RSUs, "each having a grant date value of $12.5 million". Performance units eligible 0-100% on system-wide sales targets over the 12 months from the first day of fiscal Q3 2029 to the last day of fiscal Q2 2030; time units vest after five years.
+- Summary compensation table, Skipworth: 2025 total $35,288,595 (stock awards $32,590,697; non-equity incentive $1,708,800); 2024 $9,251,656; 2023 $6,845,715.
+- Prior year say-on-pay support: 98.8% (2025 vote).
+- Peer group: Bloomin' Brands, Brinker, CAVA, Darden, Dine Brands, Domino's, Dutch Bros, Five9, Freshpet, Jack in the Box, Papa John's, Planet Fitness, Shake Shack, Tenable, Texas Roadhouse, Cheesecake Factory, Wendy's.
+- "We have added over 1,000 net new units... and achieved system-wide sales growth of 95.1% since the beginning of fiscal year 2023."

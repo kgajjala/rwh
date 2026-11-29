@@ -1,0 +1,1311 @@
+{
+ "meta": {
+  "ticker": "HD",
+  "company": "The Home Depot, Inc.",
+  "title": "Home Depot, Paying for the Housing Recovery in Advance",
+  "dek": "The CEO has changed, the stock has bounced 31% off its October low, and housing has not turned. What does $362 assume about the margin that three acquisitions and a frozen housing market have taken from 15% to 12.7%?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 362.15,
+  "price_note": "Nov 27, 2026 close",
+  "price_url": "https://finance.yahoo.com/quote/HD/",
+  "range52": [
+   277.15,
+   397.63
+  ],
+  "type": "Home-improvement retail and Pro distribution (housing-linked, cyclical)",
+  "stage": "Mature compounder, in a cyclical trough",
+  "cyclical": "Yes",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#c2410c",
+   "dark": "#fdba74"
+  },
+  "html_name": "HD-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../HD.md"
+ },
+ "verdict": {
+  "sentence": "A wide-moat retailer at a cyclical low in earnings power, but at about 24 times this year's adjusted EPS the price already sits between my Base and Bull cases; the probability-weighted case pays [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "Q4 FY2026 adjusted operating margin comes in below the ~10.8% the guidance implies, or the FY2027 guide shows margin falling again, which would put the Base margin rebuild out of reach.",
+  "multiple_label": "FY26E adj. P/E",
+  "multiple": "≈24×",
+  "bait": "None",
+  "moat": "Wide, stable",
+  "next": "late Feb 2027 (Q4 and FY2027 guide)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "The market has bought the recovery before the housing market has delivered it. Shares rose from $277 on October 1 to $362 while the company cut its gross margin outlook, cut SRS organic growth to low single digits and moved FY2026 EPS growth to the midpoint of its earlier range. At $362 even a world with no Bear case earns less than the 9% ordinary return from my Base and Bull mix, so the price needs FY2031 adjusted EPS of about [[Priced-in.eps]], [[Priced-in.cagr]] a year, which sits between my Base ([[Base.eps]]) and Bull ([[Bull.eps]]). What the market has right: Q3 comps of +2.2% were the fourth straight sequential improvement, every Pro cohort comped positive, and the business earns a 24.5% ROIC with 1.3% of the float short. What it has wrong: the margin. Gross margin fell 60 basis points in Q3 and management says it needs a 3% comp just to stop expenses rising as a share of sales, against a 1.4% FY2026 guide and October at +1.8%. Add $52.5B of debt, $9.5B due within twelve months, no buyback until at least FY2027, and a CEO who has been in the job a week. This is a good business whose PW case returns [[pw_return]] and clears 13% only at [[entry]].",
+ "tests": [
+  {
+   "claim": "That the margin stops falling.",
+   "test": "Q4 FY2026 adjusted operating margin at or above the ~10.8% the full-year guide implies (Q4 release, late February 2027), and an FY2027 guide that holds adjusted operating margin at or above 12.8%.",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That comps can reach the 3% fulcrum.",
+   "test": "FY2027 comparable-sales guide of at least 2.5% in the February release, and Q1 FY2027 (late May 2027) comps of at least +2.0% against this year's +0.6%.",
+   "if_fail": "Base FY2031 EPS cut to $18.50, comps stuck below the fulcrum (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]].",
+   "shift": {
+    "case": "Base",
+    "eps": 18.5
+   }
+  },
+  {
+   "claim": "That the balance sheet frees capital for the owners.",
+   "test": "FY2026 year-end total debt at or below $50B (10-K, March 2027) and a stated buyback restart in the FY2027 plan; also no further acquisition above $2B before a restart.",
+   "if_fail": "move 10 points from Bull to Base, since buybacks are what lift the Bull share count (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**; the Outsider grade stays Steward and a $2B+ deal before any buyback drops it to Anti-Outsider.",
+   "shift": {
+    "from": "Bull",
+    "to": "Base",
+    "points": 0.1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Two quarters, a new CEO and a 31% rebound: the migration update",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Comparable sales not negative for two quarters",
+     "result": "pass",
+     "evidence": "Q2 +1.7%, Q3 +2.2%, Q3 the fourth straight sequential improvement"
+    },
+    {
+     "test": "Quarterly gross margin stays above 32.5%",
+     "result": "pass",
+     "evidence": "Q3 32.8%, 60 bps below last year and 30 bps above the line"
+    },
+    {
+     "test": "SRS and distribution deliver on the $1.5B EBITDA path",
+     "result": "pending",
+     "evidence": "cross-sell on track for $400M, but SRS organic growth cut to low single digits; Other segment operating income $410M for nine months"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "YoY",
+    "Diluted EPS",
+    "OCF",
+    "Capex",
+    "FCF",
+    "Dividends",
+    "% FCF",
+    "Buybacks",
+    "% FCF",
+    "Acquisitions",
+    "Total debt",
+    "Dil. shares"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "151.2",
+     "+14.4%",
+     "$15.53",
+     "16.6",
+     "2.6",
+     "14.0",
+     "7.0",
+     "50%",
+     "14.8",
+     "106%",
+     "0.4",
+     "40.1",
+     "1.058"
+    ],
+    [
+     "FY2022",
+     "157.4",
+     "4.1%",
+     "$16.69",
+     "14.6",
+     "3.1",
+     "11.5",
+     "7.8",
+     "68%",
+     "6.7",
+     "58%",
+     "0.0",
+     "43.2",
+     "1.025"
+    ],
+    [
+     "FY2023",
+     "152.7",
+     "-3.0%",
+     "$15.11",
+     "21.2",
+     "3.2",
+     "17.9",
+     "8.4",
+     "47%",
+     "8.0",
+     "44%",
+     "1.5",
+     "44.1",
+     "1.002"
+    ],
+    [
+     "FY2024",
+     "159.5",
+     "4.5%",
+     "$14.91",
+     "19.8",
+     "3.5",
+     "16.3",
+     "8.9",
+     "55%",
+     "0.6",
+     "4%",
+     "17.6",
+     "53.4",
+     "0.993"
+    ],
+    [
+     "FY2025",
+     "164.7",
+     "3.2%",
+     "$14.23",
+     "16.3",
+     "3.7",
+     "12.6",
+     "9.2",
+     "72%",
+     "0.0",
+     "0%",
+     "5.4",
+     "55.8",
+     "0.995"
+    ],
+    [
+     "9M FY2026",
+     "133.0",
+     "+5.2%",
+     "$11.82",
+     "15.5",
+     "2.7",
+     "12.8",
+     "7.0",
+     "54%",
+     "0.0",
+     "0%",
+     "1.8",
+     "52.5",
+     "0.996"
+    ],
+    {
+     "cells": [
+      "**Cumulative FY2021–FY2025**",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "72.4",
+      "41.2",
+      "57%",
+      "30.1",
+      "42%",
+      "25.0",
+      "+18.5 vs FY2020",
+      "−6%"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: SEC XBRL company facts; [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm) for the nine months (debt and cash as of November 1, 2026). FCF = operating cash flow − capex. Cumulative row: shareholder returns plus acquisitions of $96B against FCF of $72B; the gap went on the balance sheet. Diluted shares in billions; the cumulative share change is from FY2021 to FY2025. Built with Claude."
+  },
+  "segments": {
+   "columns": [
+    "$ Million",
+    "Q3 FY2026",
+    "9M FY2026",
+    "% of 9M sales"
+   ],
+   "rows": [
+    [
+     "Building Materials",
+     "14,113",
+     "41,516",
+     "31%"
+    ],
+    [
+     "Décor",
+     "13,125",
+     "39,659",
+     "30%"
+    ],
+    [
+     "Hardlines",
+     "11,292",
+     "37,924",
+     "29%"
+    ],
+    {
+     "cells": [
+      "**Primary segments (retail and HD Supply)**",
+      "38,530",
+      "119,099",
+      "90%"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "5,332",
+      "16,889",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "13.8%",
+      "14.2%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Other (SRS, GMS, Mingledorff's)**",
+      "4,868",
+      "13,925",
+      "10%"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Operating income",
+      "147",
+      "410",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "3.0%",
+      "2.9%",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Roofing as a share of Other sales",
+      "38%",
+      "39%",
+      "(50% and 57% a year earlier)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Total net sales",
+      "43,398",
+      "133,024",
+      "100%"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Adjusted operating margin",
+      "13.0%",
+      "≈13.4%",
+      "—"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "GAAP segment operating income, after acquired-intangible amortization in Other. The nine-month adjusted margin is derived from the three quarterly releases `[Derived]`. Source: [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Comparable sales",
+    "FY2025",
+    "Q1 FY26",
+    "Q2 FY26",
+    "Q3 FY26",
+    "9M FY26"
+   ],
+   "rows": [
+    [
+     "Comparable sales",
+     "+0.3%",
+     "+0.6%",
+     "+1.7%",
+     "**+2.2%**",
+     "+1.5%"
+    ],
+    [
+     "U.S. comparable sales",
+     "—",
+     "+0.4%",
+     "+1.3%",
+     "+2.2%",
+     "—"
+    ],
+    [
+     "Average ticket",
+     "+1.4%",
+     "—",
+     "—",
+     "+3.0% ($93.09)",
+     "+2.7%"
+    ],
+    [
+     {
+      "v": "Transactions",
+      "cls": ""
+     },
+     {
+      "v": "−1.0%",
+      "cls": "neg"
+     },
+     "—",
+     "—",
+     {
+      "v": "−0.5%",
+      "cls": "neg"
+     },
+     {
+      "v": "−1.0%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Big-ticket transactions (over $1,000)",
+     "—",
+     "+0.8%",
+     "+2.4%",
+     "**+4.5%**",
+     "—"
+    ],
+    [
+     "Gross margin",
+     "33.3%",
+     "33.0%",
+     "33.7%",
+     "32.8%",
+     "33.2%"
+    ],
+    [
+     "Adjusted operating margin",
+     "—",
+     "12.3%",
+     "14.7%",
+     "13.0%",
+     "≈13.4%"
+    ],
+    {
+     "cells": [
+      "Adjusted EPS",
+      "$14.69",
+      "$3.43",
+      "$4.92",
+      "$3.86",
+      "$12.22"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Q2 gross margin is calculated from reported gross profit `[Derived]` and includes about 145 bps from $685M of tariff refunds. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm), [Q2 release](https://www.sec.gov/Archives/edgar/data/354950/000035495026000145/hd_exhibit991x08022026.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm); Q3 big-ticket and ticket detail from [a Q3 call summary](https://finviz.com/news/424204/home-depots-comp-momentum-hits-a-four-year-high-but-margin-slippage-and-an-srs-cut-leave-eps-stuck-at-the-midpoint). Built with Claude."
+  },
+  "store": {
+   "columns": [
+    "Illustrative: a year of comparable sales",
+    "US comp",
+    "Expense growth",
+    "Change in expense ratio",
+    "Operating margin after one year"
+   ],
+   "rows": [
+    [
+     "Housing stays frozen",
+     "0%",
+     "+3%",
+     {
+      "v": "+0.56 pt",
+      "cls": "neg"
+     },
+     "12.2%"
+    ],
+    [
+     "FY2026 guide",
+     "+1.4%",
+     "+3%",
+     {
+      "v": "+0.29 pt",
+      "cls": "neg"
+     },
+     "12.5%"
+    ],
+    {
+     "cells": [
+      "**The fulcrum, per management**",
+      "**+3.0%**",
+      "+3%",
+      "0.00 pt",
+      "12.8%"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Bull-like year",
+     "+4.5%",
+     "+3%",
+     {
+      "v": "−0.27 pt",
+      "cls": "pos"
+     },
+     "13.1%"
+    ],
+    [
+     "Housing unlock",
+     "+6.0%",
+     "+3%",
+     {
+      "v": "−0.53 pt",
+      "cls": "pos"
+     },
+     "13.3%"
+    ],
+    {
+     "cells": [
+      "Years at +4.5% to rebuild retail margin by 1.5 points",
+      "≈5.6",
+      "—",
+      "—",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Actual: Q3 FY2026 adjusted margin vs. a year earlier",
+      "+2.2%",
+      "—",
+      "—",
+      "13.0% vs. 13.3%"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Source: author's arithmetic `[Estimate]`. The ratio change is 18.6% (FY2025 SG&A as a share of sales, [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm)) × (1.03 ÷ (1 + comp) − 1), holding gross margin flat from the 12.8% FY2026 adjusted guide. The 3% expense growth and the 3% comp fulcrum are management's, from the Q3 call as summarized by [Zacks and others](https://finviz.com/news/424204/home-depots-comp-momentum-hits-a-four-year-high-but-margin-slippage-and-an-srs-cut-leave-eps-stuck-at-the-midpoint). Gross margin and distribution mix move the result by more than this table shows. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of segment profit",
+    "Operating margin",
+    "Main threat",
+    "~Exposure"
+   ],
+   "rows": [
+    [
+     "**1 · Retail Pro and DIY**",
+     "≈90% of sales; 97% of segment profit",
+     "14.2% (9M)",
+     "Housing turnover, input costs, expense deleverage below a 3% comp",
+     "High; this is the debate"
+    ],
+    [
+     "**2 · SRS distribution (roofing, pool, landscape)**",
+     "≈7% of sales",
+     "Low single digits after amortization",
+     "Two weak storm seasons; roofing pricing; $23B goodwill base",
+     "High near term; small in profit"
+    ],
+    [
+     "**3 · GMS and Mingledorff's (wallboard, HVAC)**",
+     "≈3% of sales",
+     "Lower than retail",
+     "Mix drag on gross margin; construction cycle",
+     "Moderate; adds mix drag"
+    ]
+   ],
+   "note": "Primary segments earned $16.9B of the $17.3B combined segment operating income in the first nine months of FY2026. The split of Other between SRS roofing and the later acquisitions is the author's approximation from the roofing share (39% of Other) `[Estimate]`. Source: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm). Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "Deal",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "FY2020",
+     "HD Supply (Pro MRO)",
+     "≈$7.8B",
+     "The seed of the Pro-distribution model; Pro mix and cross-sell grew from it",
+     "Good"
+    ],
+    [
+     "FY2023",
+     "Bolt-ons, including Temco (managed delivery)",
+     "≈$1.5B",
+     "Supports Express delivery, now in nearly all stores",
+     "Unclear"
+    ],
+    [
+     "FY2024",
+     "SRS Distribution, closed June 2024",
+     "$18.25B",
+     "Roofing hit by two weak storm seasons; organic growth now low single digits; Other segment earns 2.9% operating margin",
+     "Mixed, too early"
+    ],
+    [
+     "FY2025",
+     "GMS (wallboard), closed September 4, 2025",
+     "$5.1B cash",
+     "About $3.3B of added nine-month sales; mix drag on gross margin",
+     "Mixed, too early"
+    ],
+    [
+     "FY2026",
+     "Mingledorff's (HVAC), closed May 11, 2026",
+     "$1.1B",
+     "New HVAC vertical inside SRS; $456M of goodwill",
+     "Too early"
+    ]
+   ],
+   "note": "Source: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm) for GMS and Mingledorff's, XBRL acquisition payments for FY2020 and FY2023, the prior wiki page for SRS. Verdicts are the author's. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size / weight",
+    "What it pays for",
+    "~Status"
+   ],
+   "rows": [
+    [
+     "**Annual cash incentive (MIP)**",
+     "50% / 30% / 10% / 10%",
+     "Sales, operating profit, inventory turns, a Pro strategic goal",
+     "FY2025 CEO payout $2.66M against a $1.4M salary"
+    ],
+    [
+     "**Performance shares**",
+     "50% of equity (50% / 50%)",
+     "Three-year average ROIC and three-year average operating profit",
+     "ROIC 25.7% vs. 31.3%; operating profit down three years"
+    ],
+    [
+     "**Performance-based restricted stock**",
+     "30% of equity",
+     "Forfeits if operating profit is below 90% of the MIP target",
+     "—"
+    ],
+    [
+     "**Stock options**",
+     "20% of equity",
+     "Share price",
+     "—"
+    ],
+    [
+     "**Return on invested capital**",
+     "25% of the equity grant",
+     "Three-year average ROIC, inside the performance shares",
+     "Measured on HD's own definition, which excludes the extra leases the model counts"
+    ],
+    [
+     "**New CEO terms (McPhail)**",
+     "$1.5M base, 200% MIP target, $11.5M FY2027 equity, $1.5M options",
+     "Offer letter to be filed with the next 10-K",
+     "—"
+    ]
+   ],
+   "note": "Source: [2026 proxy](https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm) (FY2025 metrics, as read from the filing text) and the [November 13 8-K](https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm). The ROIC weight is 50% of the 50% performance-share slice, which is 25% of the equity mix. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "151.2",
+     "157.4",
+     "152.7",
+     "159.5",
+     "**164.7**"
+    ],
+    [
+     "Operating margin (GAAP)",
+     "15.2%",
+     "15.3%",
+     "14.2%",
+     "13.5%",
+     "**12.7%**"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$15.53",
+     "$16.69",
+     "$15.11",
+     "$14.91",
+     "**$14.23**"
+    ],
+    [
+     "Adjusted EPS",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d",
+     "**$14.69**"
+    ],
+    [
+     "Operating cash flow",
+     "16.6",
+     "14.6",
+     "21.2",
+     "19.8",
+     "16.3"
+    ],
+    [
+     "Capex",
+     "2.6",
+     "3.1",
+     "3.2",
+     "3.5",
+     "3.7"
+    ],
+    [
+     "Maintenance capex (est.)",
+     "1.5",
+     "2.1",
+     "3.2",
+     "2.3",
+     "2.8"
+    ],
+    [
+     "**Owner earnings**",
+     "14.6",
+     "12.2",
+     "17.6",
+     "17.0",
+     "**13.0**"
+    ],
+    [
+     "Owner earnings per share",
+     "$13.83",
+     "$11.88",
+     "$17.53",
+     "$17.15",
+     "**$13.06**"
+    ],
+    [
+     "Owner-earnings conversion (÷ GAAP net income)",
+     "89%",
+     "71%",
+     "116%",
+     "115%",
+     "92%"
+    ],
+    [
+     "Dividends",
+     "7.0",
+     "7.8",
+     "8.4",
+     "8.9",
+     "9.2"
+    ],
+    [
+     "Dividends ÷ owner earnings",
+     "48%",
+     "64%",
+     "48%",
+     "52%",
+     "**70%**"
+    ],
+    [
+     "Buybacks",
+     "14.8",
+     "6.7",
+     "8.0",
+     "0.6",
+     "0.0"
+    ],
+    [
+     "Acquisitions",
+     "0.4",
+     "0.0",
+     "1.5",
+     "17.6",
+     "5.4"
+    ],
+    [
+     "Total debt (ex operating leases)",
+     "40.1",
+     "43.2",
+     "44.1",
+     "53.4",
+     "55.8"
+    ],
+    [
+     "Net debt incl. operating leases",
+     "43.9",
+     "47.6",
+     "48.5",
+     "60.6",
+     "64.0"
+    ],
+    [
+     "Invested capital",
+     "42.2",
+     "49.2",
+     "49.5",
+     "67.3",
+     "76.8"
+    ],
+    [
+     "**ROIC** (derived)",
+     "43.0%",
+     "40.0%",
+     "33.4%",
+     "28.1%",
+     "**22.1%**"
+    ],
+    [
+     "ROIC as reported by HD",
+     "—",
+     "—",
+     "—",
+     "31.3%",
+     "25.7%"
+    ],
+    [
+     "**3-yr incremental ROIC**",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**Negative** (NOPAT -2.4B on +27.6B of capital)"
+    ],
+    [
+     "Reinvestment rate ((capex − D&A + acquisitions) ÷ NOPAT)",
+     "1%",
+     "2%",
+     "10%",
+     "108%",
+     "35%"
+    ],
+    [
+     "SBC % of revenue",
+     "0.26%",
+     "0.23%",
+     "0.25%",
+     "0.28%",
+     "0.32%"
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "85%",
+     "67%",
+     "119%",
+     "110%",
+     "89%"
+    ],
+    [
+     "Net debt ÷ EBITDA (ex-leases)",
+     "1.5×",
+     "1.5×",
+     "1.6×",
+     "2.1×",
+     "2.2×"
+    ],
+    [
+     "Interest coverage (operating income ÷ interest)",
+     "17.1×",
+     "14.9×",
+     "11.2×",
+     "9.3×",
+     "8.7×"
+    ],
+    [
+     "Diluted shares (B)",
+     "1.058",
+     "1.025",
+     "1.002",
+     "0.993",
+     "0.995"
+    ],
+    [
+     "Net share change",
+     "-1.9%",
+     "-3.1%",
+     "-2.2%",
+     "-0.9%",
+     "+0.2%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "2.7%",
+     "3.0%",
+     "2.2%",
+     "2.6%",
+     "4.0%"
+    ],
+    [
+     "Buybacks ÷ SBC",
+     "37×",
+     "18×",
+     "21×",
+     "1×",
+     "0×"
+    ]
+   ],
+   "note": "Fiscal years end around February 1 (FY2025 ended February 1, 2026). Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json); [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm) for reported ROIC. Derived rows `[Derived]`: invested capital = equity + debt including finance leases and commercial paper + operating leases − cash; ROIC = operating income × (1 − effective tax rate) ÷ average invested capital; maintenance capex `[Estimate]` = capex − 0.168 × revenue growth, floored at 60% of capex; owner earnings = operating cash flow − SBC − maintenance capex (operating cash flow carries working-capital swings, so FY2021–FY2023 are noisy). Adjusted EPS was not disclosed before FY2025 in this record. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Contribution now",
+    "Runway",
+    "~Evidence",
+    "Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "≈0 to +1 pt",
+     "Cyclical",
+     "Existing-home turnover near multi-decade lows; mortgage rate near 7.3%",
+     "Wait for housing",
+     "Option (cyclical)"
+    ],
+    [
+     "Share gain (Pro)",
+     "Pro comps positive nine straight quarters",
+     "5+ yrs",
+     "Every Pro cohort positive in Q3; 13 of 16 departments positive",
+     "Pro ecosystem, Express delivery",
+     "Proven"
+    ],
+    [
+     "Price and mix",
+     "**+3.0%** ticket, half same-SKU inflation",
+     "Ongoing",
+     "Transactions −0.5%; inflation from fuel, resin, metals",
+     "Selective price",
+     "Proven (inflation-led)"
+    ],
+    [
+     "Attach / new products",
+     "$400M cross-sell this year, target double in 2027",
+     "3–5 yrs",
+     "Online +13%, fastest in five years; next-day appliances to 85% of the U.S.",
+     "Enterprise cross-sell, AI",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "≈15 stores a year (0.6% of the base)",
+     "10+ yrs",
+     "12 opened in FY2025; Canada and Mexico 13.7% of stores",
+     "Selective",
+     "Proven, small"
+    ],
+    [
+     "M&A",
+     "SRS, GMS, Mingledorff's: about 10% of sales",
+     "Ongoing",
+     "$24B deployed in three years; HVAC tuck-ins continue",
+     "Pro distribution",
+     "Scaling"
+    ],
+    [
+     "Margin",
+     "Adjusted 13.0% in Q3 vs. 13.3%",
+     "Cyclical",
+     "Gross margin down on mix and input costs; tax rate 24.6%",
+     "Reinvest productivity",
+     "Option"
+    ],
+    [
+     "Share count",
+     "0% (buyback paused since March 2024)",
+     "Restart FY2027+",
+     "$11.7B authorization left; 10-Q says no plan to resume in FY2026",
+     "Delever first",
+     "Option"
+    ]
+   ],
+   "note": "Source: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm), [Q3 call summary](https://finviz.com/news/424204/home-depots-comp-momentum-hits-a-four-year-high-but-margin-slippage-and-an-srs-cut-leave-eps-stuck-at-the-midpoint), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Scale economies** + **switching costs** (Pro)",
+     "About 2,372 stores and 1,320 SRS branches on one purchasing and delivery network; Pro accounts, credit and delivery embedded in contractors' workflow. Company ROIC 24.5%, well above a 9% cost of capital"
+    ],
+    [
+     "Trend",
+     "**Stable**, with pressure on margin not share",
+     "Pro comps positive nine straight quarters; operating margin 15.3% (FY2022) → 12.7% (FY2025) on mix, amortization and expense deleverage, not on lost customers"
+    ],
+    [
+     "Profit pool",
+     "Shifting toward distribution and labor",
+     "GMS, SRS and HVAC add sales at lower margin; roofing fell from 50% to 38% of Other sales"
+    ],
+    [
+     "Customer",
+     "Pros (about half of sales) and homeowners doing repairs",
+     "Ticket +3.0%, half same-SKU inflation; transactions −0.5%; retention and cohort data not disclosed"
+    ]
+   ],
+   "note": "7 Powers vocabulary (Helmer). Source: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm); assessments are the author's. Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Lowe's**",
+     "Second at about half HD's revenue; own Pro push and Artisan Design Group",
+     "Medium; also trades near 18 times forward earnings against HD's 23"
+    ],
+    [
+     "**Distribution peers (Beacon/QXO, GMS before acquisition, Ferguson)**",
+     "Branch-based Pro specialists",
+     "Medium; SRS competes where roofing is severe"
+    ],
+    [
+     "**Menards, Ace, Floor & Decor**",
+     "Regional or category specialists",
+     "Low to medium"
+    ],
+    [
+     "**Amazon and Walmart**",
+     "Long-tail catalog and price",
+     "Low in heavy building materials; rising in small-ticket Pro supplies"
+    ]
+   ],
+   "note": "Valuation comparison from [a Q3 earnings summary](https://finviz.com/news/424204/home-depots-comp-momentum-hits-a-four-year-high-but-margin-slippage-and-an-srs-cut-leave-eps-stuck-at-the-midpoint) and its linked source; threat reads are the author's. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "Pause buybacks to delever after SRS; restart once leverage falls",
+     "SRS financing, March–June 2024; restated in the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm)",
+     "🟡 Paused since March 2024; total debt $55.8B (FY2025) → $52.5B; no restart planned in FY2026"
+    ],
+    [
+     "SRS organic growth of mid-single digits in FY2026, 40–50 new branches",
+     "[Q2 outlook](https://www.nasdaq.com/articles/home-depot-q2-earnings-call-highlights), August 18, 2026",
+     "🔴 Cut to low single digits on November 17 on roofing pressure"
+    ],
+    [
+     "FY2026 adjusted EPS flat to +4%",
+     "Q4 FY2025 call, February 2026; reaffirmed in May and August",
+     "🟡 Now about +2%, the midpoint, with the tariff refund inside it"
+    ]
+   ],
+   "note": "Source: company releases and 10-Qs linked in the rows; [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm). Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Housing lock-in persists**: comps slowed from +3.8% in September to +1.8% in October as mortgage rates reached about 7.3%",
+     "High",
+     "High",
+     "🟡 **Partly**: shares rose 31% off the low",
+     "Q1 FY2027 comp below +2% (test 2)"
+    ],
+    [
+     "⚠️ **Margin keeps falling**: Q3 gross margin 32.8% vs. 33.4%; Q4 guided below last year; 3% comp needed to leverage expenses",
+     "High",
+     "Med",
+     "🔴 **No**: the price implies Base-to-Bull margins",
+     "Q4 adjusted margin below ~10.8% (test 1)"
+    ],
+    [
+     "⚠️ **SRS roofing and distribution do not earn the $24B**: organic growth cut to low single digits; Other earns a 2.9% margin",
+     "High",
+     "Med",
+     "🔴 **No**",
+     "Other segment operating income not above $0.5B for FY2026, or another cut to SRS growth"
+    ],
+    [
+     "**Leverage and refinancing**: $52.5B debt; $5.6B commercial paper plus $3.9B current maturities; net interest ≈$2.2B",
+     "Med",
+     "Low",
+     "Mostly",
+     "Debt above $50B at fiscal year-end or an acquisition before a buyback restart (test 3)"
+    ],
+    [
+     "**New CEO and CFO at once**: McPhail since Nov 23, Broggi (43) CFO; Decker's leave began in August",
+     "Med",
+     "Med",
+     "🟡 **Partly**",
+     "Guidance cut within two quarters of the handover"
+    ],
+    [
+     "**One-time refund in FY2026**: $740M of IEEPA refunds, $685M in Q2 cost of sales, offset by unplanned fuel, resin and metals costs",
+     "Med",
+     "Observed",
+     "Mostly",
+     "FY2027 gross margin guide below FY2026's ≈33.0%"
+    ]
+   ],
+   "note": "Source: [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm), [Q3 call summary](https://finviz.com/news/424204/home-depots-comp-momentum-hits-a-four-year-high-but-margin-slippage-and-an-srs-cut-leave-eps-stuck-at-the-midpoint), [Fortune on the refund](https://fortune.com/2026/08/19/home-depot-730-million-tariff-refund-largely-offset-rising-costs-cfo/). Reflexive loops and ruin paths: none. HD funds itself from operations and the commercial-paper market with an investment-grade profile, interest coverage is 8.7× and there is no maturity it cannot refinance, so the stock price does not feed back into the business. Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Nov 17",
+     "Q3 FY2026: comps +2.2%, EPS guide ≈+2%, SRS cut ([8-K](https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm))",
+     "Tests 1 and 2 set up"
+    ],
+    [
+     "✅ Nov 23",
+     "McPhail CEO, Campbell President and COO, Broggi CFO ([8-K](https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm))",
+     "Continuity; capital allocation voice changes"
+    ],
+    [
+     "📅 Dec 2026",
+     "Existing-home sales and mortgage rates",
+     "The valve for comps"
+    ],
+    [
+     "📅 **Late Feb 2027**",
+     "Q4 FY2026 and the FY2027 guide",
+     "Tests 1, 2 and 3"
+    ],
+    [
+     "📅 March 2027",
+     "FY2026 10-K and new CEO offer letters",
+     "Year-end debt, incentive metrics"
+    ],
+    [
+     "📅 Late May 2027",
+     "Q1 FY2027",
+     "Test 2: comps against +0.6%"
+    ]
+   ],
+   "note": "Source: company filings; dates for 2027 are typical timings, not yet announced. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "Consensus Buy of 36: 18 Strong Buy, 4 Buy, 14 Hold, 0 Sell; mean target $375, median $385, range $310–$417; Guggenheim and Telsey trimmed to $400 after the print `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "13.0M shares, 1.30% of float, up from 12.2M the month before"
+    ],
+    [
+     "Insiders (90 days, Form 4)",
+     "No open-market purchases found; Ann-Marie Campbell exercised 12,338 options at $181.76 and sold them at $346.70 on November 23 (≈$4.3M)"
+    ],
+    [
+     "BAIT",
+     "None: the market is neither mispricing nor ignoring the story, and the analytical read (PW case 6.6% a year) is below the hurdle"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [StockAnalysis forecast](https://stockanalysis.com/stocks/hd/forecast/), [StockAnalysis statistics](https://stockanalysis.com/stocks/hd/statistics/), [Campbell Form 4](https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/wk-form4_1795641486.xml). Other Form 4s from November 20 and September 22 were not read. Built with Claude."
+  }
+ },
+ "charts": {
+  "since_srs": {
+   "type": "line",
+   "file": "series/since_srs.json",
+   "baseline": 100,
+   "yTicks": [
+    80,
+    100,
+    120,
+    140,
+    160
+   ],
+   "tableEvery": 12,
+   "aria": "Total return index from March 27, 2024 = 100 for Home Depot, Lowe's and the S&P 500",
+   "note": "Total return including dividends, weekly, March 27, 2024 = 100, through November 27, 2026. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "sales_mix": {
+   "type": "bar100",
+   "keys": [
+    "Building Materials",
+    "Décor",
+    "Hardlines",
+    "Other (SRS, GMS, HVAC)"
+   ],
+   "unit": "$M",
+   "valueLabel": "Net sales",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "Q3 FY2026",
+     "values": [
+      14113,
+      13125,
+      11292,
+      4868
+     ]
+    },
+    {
+     "label": "9M FY2026",
+     "values": [
+      41516,
+      39659,
+      37924,
+      13925
+     ]
+    }
+   ],
+   "aria": "Share of net sales by merchandising category and Other, Q3 and nine months of FY2026",
+   "note": "Share of net sales. Source: [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm). Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case, adjusted EPS basis. Highlighted cells are inputs; margins move linearly from the FY2026 estimate to the FY2031 input. Segment margins are adjusted (before acquired-intangible amortization). FY2026 is calibrated to the November guide: sales about $172B, adjusted operating margin about 12.8%, net interest $2.2B, tax 24.6%, adjusted EPS about $15. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value plus today's [[yield]] dividend yield. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved by the model along the Base→Bull path at a 22× exit. Source: author's model. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"
+  },
+  {
+   "label": "Q3 FY2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+  },
+  {
+   "label": "Q3 FY2026 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm"
+  },
+  {
+   "label": "Q2 FY2026 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000145/hd_exhibit991x08022026.htm"
+  },
+  {
+   "label": "CEO succession 8-K, November 13, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm"
+  },
+  {
+   "label": "CEO medical leave 8-K, August 11, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000141/hd-20260811.htm"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm"
+  },
+  {
+   "label": "SEC XBRL company facts (HD)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json"
+  },
+  {
+   "label": "Fortune: McPhail on homeowners, November 18, 2026",
+   "url": "https://fortune.com/2026/11/18/home-depot-ceo-richard-mcphail-homeowners-financial-pressure-repairs/"
+  },
+  {
+   "label": "Fortune: $730M tariff refund, August 19, 2026",
+   "url": "https://fortune.com/2026/08/19/home-depot-730-million-tariff-refund-largely-offset-rising-costs-cfo/"
+  },
+  {
+   "label": "Q3 FY2026 call summary (Finviz)",
+   "url": "https://finviz.com/news/424204/home-depots-comp-momentum-hits-a-four-year-high-but-margin-slippage-and-an-srs-cut-leave-eps-stuck-at-the-midpoint"
+  },
+  {
+   "label": "StockAnalysis: analyst forecast",
+   "url": "https://stockanalysis.com/stocks/hd/forecast/"
+  },
+  {
+   "label": "StockAnalysis: statistics",
+   "url": "https://stockanalysis.com/stocks/hd/statistics/"
+  },
+  {
+   "label": "Campbell Form 4, November 25, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/wk-form4_1795641486.xml"
+  },
+  {
+   "label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/HD/"
+  },
+  {
+   "label": "FRED 10-year Treasury (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  }
+ ],
+ "vars": {},
+ "return_math": {
+  "epv": "$166 per share (five-year average owner earnings of $14.9B ÷ 9% ÷ 0.997B shares). About 54% of the price pays for growth. EPV ÷ invested capital is well above 1 (ROIC ÷ r ≈ 2.5), so HD is still a franchise. The Bear ($290) sits above EPV because it keeps about 1.5% EPS growth and an 18× multiple; a no-growth Bear would be near $166–$200.",
+  "base_rate": "The Bull needs about 5.8% a year nominal sales growth (about 3.5% real) to FY2031. For companies above $50B, 27% reach 5% real growth over five years and the median is 1.5%, so the Bull is plausible but above the median. The constraint is margin, not sales.",
+  "year_ten": "Still growing low to mid single digits through Pro share, distribution roll-ups and about 15 stores a year, but the multiple does part of the work: the Bull exit implies 4.6% perpetual growth against a 4.85% 10-year Treasury.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ }
+}

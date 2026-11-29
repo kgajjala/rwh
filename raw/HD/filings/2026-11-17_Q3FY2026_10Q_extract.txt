@@ -1,0 +1,6 @@
+EXTRACT (WebFetch summary of 10-Q, https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm), read 2026-11-29
+Segments Q3/9M ($M): primary net sales 38,530/119,099, op income 5,332/16,889; Other 4,868/13,925, op income 147/410. Categories: Building Materials 14,113/41,516; Decor 13,125/39,659; Hardlines 11,292/37,924. Roofing 38%/39% of Other (50%/57% yr ago).
+Mingledorff's closed May 11, 2026, $1.1B cash, $410M intangibles, $456M goodwill. GMS closed Sep 4, 2025, $5.1B cash, ~$3.3B incremental 9M sales.
+No repurchases in 9M; paused since March 2024; no plans to resume in FY2026; ~$11.7B of $15.0B authorization left. Diluted shares 997M Q3.
+Total debt ~$52.5B; CP $5.6B at 4.0%; leases operating $9,488M, finance $3,066M. SBC $461M 9M. Dividend $2.33/qtr.
+Comps Q3 +2.2% (ticket +3.0%, transactions -0.5%); 9M +1.5% (ticket +2.7%, transactions -1.0%). GM Q3 32.8% (33.4%); 9M 33.2%. IEEPA refunds ~$740M: $685M Q2, $55M Q3. ROIC 24.5% TTM vs 26.3%.

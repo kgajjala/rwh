@@ -1,0 +1,6 @@
+EXTRACT (WebFetch summary of 8-K Ex. 99.1, https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm), read 2026-11-29
+Q3 FY2026 (qtr ended Nov 1, 2026): net sales $43.4B (+4.9%); comps +2.2% total, +2.2% US; gross profit $14.2B; op margin 12.6% GAAP / 13.0% adjusted; net earnings $3,713M; diluted EPS $3.72 GAAP / $3.86 adjusted.
+9M: sales $133.0B (+5.2%); EPS $11.82 GAAP / $12.22 adjusted; OCF $15,496M; capex $2,679M; acquisitions net $1,813M; dividends $6,968M; cash $1,968M.
+Debt: ST $5,609M; current LTD $3,945M; LTD $42,929M. Stores 2,372; SRS >1,320 locations.
+FY2026 guidance: sales ~+4.5%; comps ~+1.4%; ~15 new stores; GM ~33.0%; op margin ~12.4% (adj ~12.8%); tax ~24.6%; net interest ~$2.2B; diluted EPS ~+1.5% from $14.23; adjusted EPS ~+2.0% from $14.69; capex ~2.5% of sales.
+SRS acquired-intangible amortization $128M Q3, $372M YTD.

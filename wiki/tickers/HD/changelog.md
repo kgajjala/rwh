@@ -4,6 +4,32 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-11-29] — Q2/Q3 FY2026, CEO succession (Workflow A migration to v7)
+
+**Trigger**: Q2 (Aug 18) and Q3 FY2026 (Nov 17) earnings, Decker medical leave (Aug 12), McPhail named CEO effective Nov 23; migrated to a v7 deep dive.
+**Sources**: [Q3 release](https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm) · [Q2 release](https://www.sec.gov/Archives/edgar/data/354950/000035495026000145/hd_exhibit991x08022026.htm) · [CEO 8-K](https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm) · raw/HD/
+
+### Scorecard
+- Comps not negative for 2+ quarters — ✅ Pass — Q2 +1.7%, Q3 +2.2%
+- Quarterly gross margin above 32.5% — ✅ Pass — Q3 32.8%, thin cushion
+- SRS EBITDA on the $1.5B path — 🟡 Pending — cross-sell on track for $400M, organic growth cut to low single digits
+
+### Changed
+- Price $320 → $362.15 (+13%); 52-wk $277.15–$397.63, −8.9% from high
+- FY2026 guide: comps ~1.4%, adjusted operating margin ~12.8% (low end), adjusted EPS ~+2% (midpoint); SRS organic cut to low single digits
+- Net debt corrected: total debt $52.5B, net of $2.0B cash and before $12.6B of leases (the earlier page's ~$42B understated it)
+- Outsider grade Outsider-leaning → Steward (not Outsider): FY2021–23 buybacks near $320 were not countercyclical, buyback paused since March 2024 and debt-funded deals
+- BAIT Double (B+A) → None; scenarios rebuilt on a segment model (Bull $609 / Base $448 / Bear $290)
+
+### Status
+- **Thesis**: Weakened (price up, margin outlook down; PW case below hurdle)
+- **PW EV**: $377 → $441 · **PW return/yr**: 6.2% → 6.6% (hurdle 13%) · **R/R**: 2.0 → 3.4 · **BAIT**: Double → None
+- **Verbs**: non-holder Watch (entry ≤$269) · holder Hold
+
+**Next trigger**: late Feb 2027, Q4 FY2026 and FY2027 guide.
+
+---
+
 ## [2026-05-31] — Q1 FY2026 Earnings (Post-Print Workflow B)
 
 **Trigger**: Q1 FY2026 earnings reported May 19, 2026; pre-print binary resolved positively. Full Workflow B section-refresh.

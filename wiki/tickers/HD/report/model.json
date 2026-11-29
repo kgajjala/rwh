@@ -1,0 +1,35 @@
+{
+ "spot": 362.15,
+ "dps": 9.32,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {"RET": "Retail and Pro (primary segments)", "SRS": "SRS, GMS and HVAC distribution (Other)"},
+ "base": {
+  "year": 2026, "shares": 0.997, "corp_pct": 0.0, "other": -2.2, "tax": 0.246,
+  "segments": {"RET": {"rev": 154.2, "margin": 0.135}, "SRS": {"rev": 17.9, "margin": 0.065}},
+  "sbc_pct": 0.003, "eps_excludes_sbc": false, "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {"role": "bull", "prob": 0.2, "pe": 24, "corp_pct": 0.0, "share_change": -0.015, "tax": 0.246,
+   "segments": {"RET": {"g": 0.055, "m": 0.153}, "SRS": {"g": 0.08, "m": 0.095}},
+   "tier": "Plausible",
+   "story": "Housing turnover unlocks as mortgage rates fall toward 5.5-6%; retail comps run 4-5% with operating leverage and the Pro cross-sell doubles; buybacks restart in FY2027; adjusted margin ~14.5% and 24x."},
+  "Base": {"role": "base", "prob": 0.55, "pe": 22, "corp_pct": 0.0, "share_change": -0.006, "tax": 0.246,
+   "segments": {"RET": {"g": 0.04, "m": 0.142}, "SRS": {"g": 0.05, "m": 0.075}},
+   "tier": "Probable",
+   "story": "Slow housing normalization: retail grows 4% (comps back to about 3%, the expense fulcrum, plus new stores), margin rebuilds from 13.5% to 14.2% as input costs ease and expenses leverage; roofing recovers and distribution reaches 7.5%; buybacks restart in FY2028; 22x, below HD's own history."},
+  "Bear": {"role": "bear", "prob": 0.25, "pe": 18, "corp_pct": 0.0, "share_change": -0.002, "tax": 0.246, "other": -2.3,
+   "segments": {"RET": {"g": 0.025, "m": 0.128}, "SRS": {"g": 0.02, "m": 0.05}},
+   "tier": "Probable",
+   "story": "Mortgage rates stay above 6.5% through FY2030; comps stay near 1-2% on inflation, fuel and input costs eat the gross margin and SRS roofing never recovers; adjusted margin ~12%, almost no buyback while debt is paid down; 18x, the October 2026 trough multiple."}
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (9%/yr)", "target_return": 0.09, "pe": 22, "path": ["Base", "Bull"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 22, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.0485
+}

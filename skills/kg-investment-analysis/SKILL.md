@@ -57,6 +57,14 @@ python3 -I SKILL_DIR/scripts/build_report.py . --check
 python3 -I SKILL_DIR/scripts/build_report.py .
 ```
 
+**Main table (README) — required after every refresh.** In a research repo, the README's ticker tables (Active and Inactive) are generated from the ticker folders. After any ingest, update, pause or resume — and after the cross-files are edited — edit the ticker's punchline in its README row (the only hand-written cell; ≤30 words, verdict + the one number behind it), then run, from the repo root:
+
+```
+python3 -I SKILL_DIR/scripts/readme_table.py          # rewrites the tables; --check reports staleness only
+```
+
+It takes Status and Updated from the `[TICKER].md` header, and PW EV, Entry and Trim from `report/model_out.json`, and Next from `data.json` `verdict.next`. So a refresh that moves the model or the next catalyst must go through `data.json`/`model.json` and a rebuild first. A quiet week does not touch `[TICKER].md`, so its row correctly keeps its old date and numbers. Commit the README with the ticker.
+
 `--check` lists unresolved tokens and missing tables, charts or update files; fix everything it reports. Then read the rendered Markdown once (a preview, or the file), and look at each chart SVG. Fix what you see.
 
 ---
@@ -234,6 +242,7 @@ Pull these for Mode A. Log gaps; never fabricate a number.
    - update `meta`, `verdict` and `call`.
 5. **Edit body prose that the news made false**, in place. The essay must stay true on its own.
 6. Re-derive verbs and zones; run the bias check before changing a verb. Rebuild with `--check` and read the result once.
+7. Update the README row (punchline) and run `scripts/readme_table.py` (see *Pipeline*).
 
 ## Mode C: news and price update
 

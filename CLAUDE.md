@@ -198,7 +198,7 @@ Trigger: *"ingest [TICKER]"* / *"add [TICKER]"* / *"build a page for [TICKER]"*,
 4. **Write the report** per the skill: grade before valuing, run the premortem, build `model.json` and run `model.py`, then write `report.md` + `data.json` in the deep-dive style (§4), applying R7–R12 and R16.
 5. **Build and check**: `build_report.py report --check`, then build. This writes `[TICKER].md` and the chart SVGs. Read the result once and fix what you see. Write the `changelog.md` initial entry. Delete any legacy `overview.md` / `thesis.md` / `financials.md`.
 6. **Run the closing audit** (R7).
-7. **Update the cross-file layer** (§8), including the `index.md` Summary cell with its verb and fresh upside/downside pair, and the `Updated` date in the same edit. Then **commit and push** (§9).
+7. **Update the cross-file layer** (§8), including the `index.md` Summary cell with its verb and fresh upside/downside pair, and the `Updated` date in the same edit. Set the README punchline, then run `readme_table.py` to regenerate the README tables. Then **commit and push** (§9).
 
 ## 7. Workflow B — Incremental Update
 
@@ -217,7 +217,7 @@ Trigger: *"weekly update"* / *"update [TICKER]"*.
 
    Do not touch chapters the news did not touch. The key-debate and moat chapters rarely move on a single print.
 5. **Quiet week** → write only a `[YYYY-MM-DD] — No Material Events` changelog entry with a price / short-interest / consensus snapshot. **Do not rebuild the report or modify `[TICKER].md`, and do not bump any dates.**
-6. **Changelog** entry (concise, R7) recording what changed and why. Then §8: re-derive the `index.md` Summary against the new price and scenario set, since both the verb and the upside/downside pair move whenever the model or the price does. Then §9.
+6. **Changelog** entry (concise, R7) recording what changed and why. Then §8 (set the README punchline, then run `readme_table.py`): re-derive the `index.md` Summary against the new price and scenario set, since both the verb and the upside/downside pair move whenever the model or the price does. Then §9.
 
 ## 8. Cross-File Layer
 
@@ -225,7 +225,7 @@ Three files summarize the ticker set. **Each carries only what is unique to it**
 
 | File | Carries | Hard cap |
 |---|---|---|
-| `README.md` | `Ticker \| Status \| Updated \| Punchline`, alphabetical; `*N tickers.*` counter below | **Punchline ≤ 30 words** — the verdict and the one number behind it |
+| `README.md` | Two tables, alphabetical: **Active** (`Ticker \| Updated \| Punchline \| PW EV \| Entry \| Trim \| Next`) and **Inactive** (`Ticker \| Paused since \| Last updated \| Punchline`), plus a `*N tickers.*` counter. **Generated** by `skills/kg-investment-analysis/scripts/readme_table.py` from each ticker's header, `model_out.json` and `data.json`; only the punchline is hand-written | **Punchline ≤ 30 words** — the verdict and the one number behind it |
 | `wiki/index.md` | `Ticker \| Status \| Company \| Moat \| Conviction \| Updated \| Summary` + a price/BAIT/recommendation table + pending data gaps. **Summary format below.** | **Summary ≤ 40 words.** No "last refresh" narrative — a bare `*Last updated: YYYY-MM-DD*` line only |
 | `wiki/watchlist.md` | Attractiveness ranking: `Rank \| Ticker \| Conviction \| BAIT \| PW EV vs. price \| Recommendation \| Next catalyst` + price-target table + earnings calendar + macro watch items. Active only; Paused in a footer | **Ranking cell ≤ 40 words.** No header changelog |
 
@@ -257,7 +257,7 @@ The commit body is where rationale, migration history and cross-ticker context l
 
 ## 10. Workflow C — Pause / Resume
 
-**Pause** — verify Active, get the date (R6), set the header, append a changelog entry with the reason and last baseline, update the three cross-files (README/index Status → Paused, watchlist → Paused footer; do **not** bump Updated), commit `PAUSE`.
+**Pause** — verify Active, get the date (R6), set the header, append a changelog entry with the reason and last baseline, update the three cross-files (index Status → Paused, watchlist → Paused footer; do **not** bump Updated) and run `readme_table.py` (moves the row to the Inactive table), commit `PAUSE`.
 
 **Resume** — a multi-quarter pause spans earnings, analyst clusters and macro events; reconstruct them, don't just re-price. Scan the full window (all 10-Q/10-K, earnings and transcripts, 8-Ks, the full analyst-action record noting clusters, current short interest / insiders / consensus, plus management, M&A, regulatory and capital-allocation events). Apply the Workflow B refresh; the resume update note enumerates each earnings print in order before settling on the current state. Set Active, bump Updated, append a `## [date] — Resumed (Catch-Up)` entry, update cross-files, commit `RESUME`.
 

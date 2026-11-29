@@ -4,6 +4,34 @@
 
 ---
 
+## [2026-11-29] — Earnings (Q2, Q3 2026) + distributor change; v3 → v7 migration
+
+**Trigger**: Material events since 2026-05-10: Q2 pre-announcement and distributor realignment (Jul 13, [8-K](https://www.sec.gov/Archives/edgar/data/1069878/000119312526302012/trex-20260713.htm)), Q2 results (Aug 4), Chief Commercial Officer hire (Aug 24), Q3 results with a second guidance raise (Nov 4, [release](https://www.sec.gov/Archives/edgar/data/0001069878/000119312526446144/trex-ex99_1.htm)). Page rebuilt as a v7 deep dive (Workflow A shape) with the update note `report/updates/2026-11-29.md`.
+**Sources**: `raw/TREX/SOURCES.md`, `raw/TREX/filings/`, `raw/TREX/transcripts/2026-08-04_Q2_call_excerpts.txt`, `raw/TREX/transcripts/2026-11-04_Q3_call_summary.md`; XBRL company facts; Yahoo and StockAnalysis for price.
+
+### Scorecard
+- FY2026 net sales guide not cut below $1.10B — ✅ Pass — raised twice, to $1.296–1.306B
+- Q2 or Q3 gross margin not below 35% sustained — ✅ Pass — 37.9% and 36.0% (adjusted 36.9%); Q4 implied 34–35%, the nearest to failing
+- Arkansas 2027 launch not delayed materially — ✅ Pass — decking production started Q3 2026, six months early
+
+### Changed
+- Price $39.91 → $54.58 (+37%); 52-week range $33.76–$60.21, 9% below the high
+- FY2026 guide: net sales $1.185–1.230B → $1.296–1.306B; adjusted EBITDA $315–340M → $355–360M; Q3 sales $359.5M (+26%, about +15% ex $30M load-in) vs guide $305–320M
+- Distribution: Boise Cascade terminated (effective Aug 12), SBP sole national distributor plus WS, Coastal, BlueLinx; Boise became James Hardie's sole national distributor (AZEK, TimberTech)
+- Profit did not follow sales: Q3 adjusted EBITDA +10%, gross margin 36.0% vs 40.5%, nine-month adjusted EPS −4% on sales +11%
+- Valuation rebuilt on 5-year adjusted EPS × 19× (Base), 20× (Bull), 15× (Bear), normalized margins 24% / 27% / 18.5%; Bull 25% / Base 50% / Bear 25%
+- Three new kill criteria (channel fill vs conversion, Little Rock margin, conversion pace); promises ledger shows the 2023 investor-day 2028 targets missed
+- Incentives: bonus on pre-tax income and operating cash flow, PSUs on EBITDA, no ROIC metric. CFO is Prith Gandhi (since Oct 2025); CCO Brian Taylor (Aug 2026)
+
+### Status
+- **Thesis**: Unchanged on the business (stronger on demand, weaker on profit per dollar of sales); Weakened on the stock, which now prices the Bull case
+- **PW EV**: $58 (3-yr-style EV/EBITDA basis, prior page) → $64 (5-yr EPS basis) · **PW return/yr**: 7.7% → 3.2% (hurdle 13%) · **R/R**: 3.7 → 1.6 · **Entry**: <$42 → ≤$35 · **BAIT**: Moderate-to-High → None (Outsider grade unchanged, Outsider-leaning)
+- **Verbs**: non-holder Watch (was Initiate) · holder Hold
+
+**Next trigger**: Q4 2026 results and FY2027 guide, late February 2027 (tests 1 and 3); Q2 2027 print in August for Little Rock margin (test 2).
+
+---
+
 ## [2026-05-10] — Earnings Q1 2026 + v2.9 → v2.14 Schema Migration
 
 **Trigger**: Q1 2026 earnings printed 2026-05-07 (first print under CEO Zambanini); simultaneous v2.14 lazy migration.

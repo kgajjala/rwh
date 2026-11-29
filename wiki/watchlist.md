@@ -83,7 +83,7 @@
 | 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $15.23 = **+26%**; **4.7%/yr vs the 13% hurdle**. Customers back and Q3 on guidance; negative TTM FCF and a possible KFTC split of WOW from Eats keep the state in charge of the multiple | 🟡 **Watch (entry ≤$10.42) / Hold** | 📅 KFTC Eats/WOW decisions; Q4 late Feb 2027 |
 | 16b | FICO | **Low-Moderate** | **Single** (B) | PW EV $1,033 vs. $708.07 = **+46%**; **7.8%/yr vs the 13% hurdle**; the Base alone earns 11.3%. Mortgage royalties, 55% of segment profit, are frozen at $10 against a $1 rival; leverage 3.7× against a 4.0× covenant from Dec 31 | 🟡 **Watch (entry ≤$561) / Hold** | 📅 Q4 FY26 and FY27 guide Nov 4 |
 | 17 | NFLX | Moderate | Triple (B+A+I-Mod/Mod-Strong) | PW EV $105 vs. $73.37 = +43% (3yr); R/R ~5.7:1 (mechanical, price-driven) | **Initiate (small, scaled)**; entry $65–75 | Q2 2026 earnings — Jul 16, 2026 (confirmed) |
-| 19 | TREX | Moderate (post-Q1 channel de-risk) | Double (B+A-Mod) | PW EV $58 (5-yr); R/R 3.7:1 — Q1 (May 7) beat; channel inv 30–40 days vs. 90–120 historical = thesis-break trigger DE-RISKED ✅; capex cut $224M→$100–120M | **Initiate** / **Hold (add <$37)** | Q2 2026 — Aug 2026 |
+| 19 | TREX | Low | None | PW EV $64 vs. $54.58 = **+17%**; **3.2%/yr vs the 13% hurdle**; R/R 1.6:1. ROIC 26%→16% | 🟡 **Watch (entry ≤$35) / Hold** | Q4 2026 + FY2027 guide — late Feb 2027 |
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
 | 19c | AMCR | Moderate (income-compounder) | Double (B+A) | PW EV $58 vs. $45.56 = **+28%** + 5.8% div; **10.9%/yr vs the 13% hurdle**; R/R 3.6:1. Dividend ≈ owner earnings, leverage 3.76x | 🟡 **Watch (entry ≤$41) / Hold** | Transition-period results + CY2027 outlook — Feb 2027 |
 | 20 | RH | Moderate | Double (B-Strong, T-Mod via 35.6% short) | PW EV $196 vs. $111.10 = **+76%**; **12.0%/yr vs the 13% hurdle** (fragile); R/R 3.5:1. $2.4B loans due Oct 2028 | 🟡 **Watch (entry ≤$106) / Hold** | Q3 FY2026 — ~Dec 10, 2026 |
@@ -269,7 +269,7 @@
 | ONON | **$29.10** (8/27/26) | $25 (25%) | $56 (50%) | $85 (25%) | **~$55.50** (5-yr) | **+91% (~13.8%/yr); R/R ~13.6:1** ⚠️ spot-inflated |
 | ZG | $45.41 | $32 (20%) | $65 (50%) | $115 (30%) | ~$68 | +50% (3yr); R/R ~3:1 |
 | SN | **$236.98** (11/27/26) | $67 (25%) | $188 (50%) | $287 (25%) | **~$182** | **−23% (5yr); −5.1%/yr vs 13% hurdle; R/R 0.3:1** |
-| TREX | $41.90 | $28 (25%) | $55 (50%) | $90 (25%) | ~$57 | +36% (3yr); R/R ~3.6:1 |
+| TREX | **$54.58** (11/27/26) | $30.7 (25%) | $65.8 (50%) | $93.4 (25%) | **~$64** | **+17% (5yr); 3.2%/yr vs 13% hurdle; R/R 1.6:1** |
 | FDX | ~$297 (6/24/26) | $230 (25%) | $380 (50%) | $500 (25%) | ~$372 | +25% (5yr / ~4.6%/yr) + ~1.6% div; R/R ~3:1 |
 | CPNG | **$15.23** (11/3/26) | $7.50 (35%) | $19.30 (45%) | $34.50 (20%) | **~$19.20** | **+26% (5yr / 4.7%/yr); R/R 2.5:1** |
 | TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |

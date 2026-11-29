@@ -1,0 +1,58 @@
+{
+ "spot": 54.58,
+ "dps": 0.0,
+ "discount_rate": 0.10,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {"TREX": "Trex (decking, railing and accessories)"},
+ "actual": {
+  "year": 2025,
+  "segments": {"TREX": {"rev": 1.174, "op": 0.258}},
+  "corp": 0.0,
+  "ni": 0.190,
+  "shares": 0.107,
+  "eps": 1.78
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.1025,
+  "corp_pct": 0.0,
+  "other": -0.005,
+  "tax": 0.265,
+  "segments": {"TREX": {"rev": 1.301, "margin": 0.2065}},
+  "sbc_pct": 0.007,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 20, "basis": "eps",
+   "corp_pct": 0.0, "tax": 0.265, "sbc_pct": 0.007, "dilution": 0.003, "buyback": 0.037,
+   "segments": {"TREX": {"g": 0.095, "m": 0.27}},
+   "tier": "Plausible",
+   "story": "Wood conversion runs at about 150 basis points a year, so revenue compounds 9.5% to $2.05B and the $2B goal is met a year late; the Arkansas plant and operating leverage rebuild the operating margin to 27% (2024 peak 28%); buybacks retire 3.7% of shares a year; 20x earnings."
+  },
+  "Base": {
+   "role": "base", "prob": 0.50, "pe": 19, "basis": "eps",
+   "corp_pct": 0.0, "tax": 0.265, "sbc_pct": 0.007, "dilution": 0.003, "buyback": 0.034,
+   "segments": {"TREX": {"g": 0.06, "m": 0.24}},
+   "tier": "Probable",
+   "story": "Conversion continues near its 80 to 100 basis point historical pace plus tertiary-brand share; revenue grows 6% a year to $1.74B, short of the $2B goal; the operating margin recovers to 24% (10-year median 25%) as Arkansas fills; buybacks retire 3.4% of shares a year; 19x earnings."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.25, "pe": 15, "basis": "eps",
+   "corp_pct": 0.0, "tax": 0.265, "sbc_pct": 0.007, "dilution": 0.003, "buyback": 0.021,
+   "segments": {"TREX": {"g": 0.02, "m": 0.185}},
+   "tier": "Probable",
+   "story": "Housing turnover stays weak and the Boise-Hardie pairing takes shelf and dealer share, so revenue grows 2% to $1.44B; Arkansas depreciation sits on a half-used plant and the operating margin settles at 18.5%; buybacks slow to 2.1% a year; 15x earnings."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (10%/yr)", "target_return": 0.10, "pe": 19, "path": ["Base", "Bull"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 19, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.0485
+}

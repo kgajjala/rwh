@@ -1,0 +1,3 @@
+# Credit agreement (8-K filed 2026-04-01) and ASR (8-K filed 2026-03-03), extract
+https://www.sec.gov/Archives/edgar/data/1069878/000119312526135874/trex-20260401.htm : $700M revolver (from $550M) maturing March 26, 2031; Bank of America agent; SOFR + 1.00-1.75%; secured; covenants: interest coverage at least 2.50x, debt/EBITDA at most 3.75x (4.25x after a qualifying acquisition of $75M or more).
+https://www.sec.gov/Archives/edgar/data/1069878/000119312526086881/trex-20260303.htm : $100M accelerated share repurchase with Wells Fargo entered Feb 26, 2026, prepaid Feb 27 from the revolver, about 1.9M initial shares, settlement by May 21.

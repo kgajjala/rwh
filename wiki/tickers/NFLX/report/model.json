@@ -1,0 +1,135 @@
+{
+ "spot": 60.93,
+ "dps": 0.0,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "GAAP EPS (ex break fee in FY2026)",
+ "segment_names": {
+  "SUBS": "Subscription and other",
+  "ADS": "Advertising"
+ },
+ "actual": {
+  "year": 2025,
+  "segments": {
+   "SUBS": {
+    "rev": 43.7,
+    "op": 12.83
+   },
+   "ADS": {
+    "rev": 1.5,
+    "op": 0.5
+   }
+  },
+  "corp": 0.0,
+  "ni": 10.981,
+  "shares": 4.344,
+  "eps": 2.53
+ },
+ "base": {
+  "year": 2026,
+  "shares": 4.22,
+  "corp_pct": 0.0,
+  "other": -0.5,
+  "tax": 0.175,
+  "segments": {
+   "SUBS": {
+    "rev": 48.4,
+    "margin": 0.3131
+   },
+   "ADS": {
+    "rev": 2.7,
+    "margin": 0.35
+   }
+  },
+  "sbc_pct": 0.0105,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 0.85
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 22,
+   "dilution": 0.005,
+   "buyback": 0.0275,
+   "basis": "eps",
+   "segments": {
+    "SUBS": {
+     "g": 0.1,
+     "m": 0.37
+    },
+    "ADS": {
+     "g": 0.35,
+     "m": 0.45
+    }
+   },
+   "tier": "Plausible",
+   "story": "Price rises, live events and a better US slate hold subscription growth at 10%; advertising reaches about $12B (35%/yr) at a 45% margin; consolidated margin near 38%; 22x because growth is still near double digits in year five."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 20,
+   "dilution": 0.005,
+   "buyback": 0.03,
+   "basis": "eps",
+   "segments": {
+    "SUBS": {
+     "g": 0.085,
+     "m": 0.335
+    },
+    "ADS": {
+     "g": 0.25,
+     "m": 0.37
+    }
+   },
+   "tier": "Probable",
+   "story": "Subscription grows 8.5% a year, mostly price plus the 2027 ad-tier launch in 15 countries; advertising compounds 25% to about $8B; margin widens about 0.6 points a year to roughly 34%; buybacks retire about 2.5% of the shares a year net; 20x for a business still growing high single digits."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 14,
+   "dilution": 0.005,
+   "buyback": 0.03,
+   "basis": "eps",
+   "segments": {
+    "SUBS": {
+     "g": 0.035,
+     "m": 0.275
+    },
+    "ADS": {
+     "g": 0.1,
+     "m": 0.25
+    }
+   },
+   "tier": "Probable",
+   "story": "Attention keeps moving to YouTube, US membership stalls, price rises start to cost members and content costs climb to hold share: subscription grows 3.5%, ads 10%, margin slips to about 27%; 14x for a company growing mid single digits."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 20,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 20,
+   "path": [
+    "Bear",
+    "Base"
+   ]
+  }
+ },
+ "risk_free": 0.0492,
+ "optionality": []
+}

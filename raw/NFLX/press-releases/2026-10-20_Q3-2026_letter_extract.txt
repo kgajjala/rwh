@@ -1,0 +1,9 @@
+EXTRACT (WebFetch summary of https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm; fetched 2026-11-29; not verbatim)
+Q3 2026: revenue $12,874M (+12%, +11% FX-neutral); operating income $4,459M (34.6% margin vs 28.2%); net income $3,664M; diluted EPS $0.87 vs $0.59; FCF $2,884M vs $2,660M.
+Buybacks: 63.9M shares for $4.8B, largest quarter ever; $22.3B authorization remaining.
+Regions (rev, y/y reported, fx-neutral): UCAN $5,628M 11%/11%; EMEA $4,107M 11%/9%; LATAM $1,603M 17%/12%; APAC $1,537M 12%/15%.
+Q4 2026 forecast: revenue $13.44B (+~11.5%); operating margin 26.0% incl ~120bps from headcount reductions; diluted EPS $0.67.
+FY2026: revenue $51.1B (+13%); operating margin 31.5% (29.5% FY25); FCF ~$12.0B (was ~$12.5B; lowered mainly for an expected real-estate transaction closing in Q4); ad revenue ~$2.7B (was ~$3B; some ad product capabilities rolling out more slowly).
+Ad tier launches in 15 new countries in 2027 (first group March 2027). Q4 live slate largest to date (NFL Thanksgiving Eve game; Christmas doubleheader).
+Gross debt $15.3B; cash $8.2B. Management: member response to 2026 price changes consistent with prior changes and expectations.
+Q3 10-Q (https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm): content assets net $34.6B; 9M additions to content assets $14.93B, amortization $12.76B; short-term debt $2.47B, long-term debt $12.66B (par $15.34B); next maturities $1.0B 4.375% notes Nov 2026 and $1.476B 3.625% notes May 2027; $3B revolver undrawn to Apr 2029; shares outstanding 4,106M at Sep 30; 9M buybacks $10.78B; 9M effective tax 17.3%.

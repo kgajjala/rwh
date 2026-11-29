@@ -4,6 +4,35 @@
 
 ---
 
+## [2026-11-29] — Material Events (Q2 and Q3 2026 prints, ad reset, content reset); migrated to v7
+
+**Trigger**: Q2 2026 letter (Jul 16) and Q3 2026 letter and 10-Q (Oct 20-21): [Q3 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm). Also the Oct 13-20 headcount cut (~1,000, ~6%) and content-chief change, the Jul 22 $1B 2036 note, the Jul 26 Sweeney board resignation, Nielsen August Gauge, Luminate Q3 data, and Deadline's November report on executive unrest.
+**Sources**: raw/NFLX/press-releases/ (Q2, Q3 extracts), raw/NFLX/transcripts/2026-10-20_Q3-2026_call_notes.txt, raw/NFLX/appearances/, raw/NFLX/xbrl/, raw/NFLX/SOURCES.md (gaps: no full call transcripts, 10-Q Note 9 and MD&A, Form 4 XML, short-interest and consensus sources disagree).
+
+### Scorecard
+- Ad revenue tracking at or above $2.5B for 2026 (prior trigger) — ✅ Pass — target cut to ~$2.7B from ~$3.0B
+- Nielsen share below 7.0% together with slowing ad revenue — ✅ Pass — Nielsen 7.7% (Aug 2026), ads still +80%
+- 2026 operating-margin guide kept at or above 30% — ✅ Pass — 31.5% reaffirmed Oct 20
+
+### Changed
+- Page migrated from v3.0 to a v7 full deep dive; legacy sections replaced. The old page's 2028 horizon, $105 PW EV and 25/50/25 case set are replaced by the five-year (FY2031) model: Bull $163 / Base $120 / Bear $51 at 25/50/25.
+- Growth slowed: revenue +17.6% (Q4 2025) to +11.8% (Q3 2026); view hours +2% in H1; Q4 2026 guided to +11.5% with a 26.0% margin (about 120 bps from headcount cuts).
+- 2026 ad target cut to ~$2.7B from ~$3.0B; free cash flow guide cut to ~$12.0B from ~$12.5B (real-estate timing); revenue $51.1B and margin 31.5% held.
+- Content leadership: Peter Rice replaces Bela Bajaria; film chief Dan Lin out; about 6% of staff cut. Hastings off the board; Deadline reports executive unrest (unconfirmed).
+- Buybacks $4.7B (Q2) and $4.8B (Q3), $22.3B authorization left; debt $15.1B, cash $8.2B.
+- Corrected prior-page errors: the old claim that cash content spend ran below amortization for three years is wrong (1.11x in 2024 and 1.08x in 2025); Q2 2025 operating margin was 34.1%, not 31.7%.
+- Price $73.37 → $60.93 (-17%); 52-week range $56.56-$109.73, -44.5% from the high.
+
+### Status
+- **Thesis**: Weakened (growth and engagement evidence worse, ad and content missteps on the record), offset by a lower price.
+- **PW EV**: $105 (2028 basis) → $113 (2031 basis) · **PW return/yr**: n/a → 13.2% (hurdle 13%) · **R/R**: 5.7 → 10.2 · **BAIT**: Triple (B+A+I) → Double (B+A)
+- **Verbs**: non-holder Initiate (entry ≤$61.44) · holder Add. Probability-fragile: break-even Bear odds 26% vs 25% assigned.
+- **Outsider grade**: unchanged, Outsider-leaning.
+
+**Next trigger**: Q4 2026 results and first 2027 outlook, January 2027 (date not announced).
+
+---
+
 ## [2026-07-13] — Pre-Earnings Update: Engagement Deep-Dive + WBD Correction
 
 **Trigger**: User-requested update ahead of Q2 2026 earnings (July 16, 2026) — scope: business changes since the 2026-04-26 baseline, analyst rating actions (upgrades/downgrades), management commentary from podcasts/interviews, and a deep dive on the Nielsen-reported Netflix engagement decline and whether it threatens the thesis.

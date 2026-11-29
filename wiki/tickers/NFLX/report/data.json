@@ -1,0 +1,1357 @@
+{
+ "meta": {
+  "ticker": "NFLX",
+  "company": "Netflix, Inc.",
+  "title": "Netflix, Priced for Doubt",
+  "dek": "Revenue is up 19% since the stock peaked and the stock is down 54%. The market has stopped paying for growth and started pricing attention. What does $61 assume about the part that has not come back yet, the US viewer?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 60.93,
+  "price_note": "Nov 27, 2026 close",
+  "price_url": "https://finance.yahoo.com/quote/NFLX/",
+  "range52": [
+   56.56,
+   109.73
+  ],
+  "type": "Global subscription streaming with a scaling advertising layer",
+  "stage": "Mature compounder",
+  "cyclical": "No",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#b3202a",
+   "dark": "#f08a90"
+  },
+  "html_name": "NFLX-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../NFLX.md"
+ },
+ "verdict": {
+  "sentence": "At $61 the price already assumes much of the slowdown; the probability-weighted case returns [[pw_return]] a year, two tenths above the 13% hurdle, so I would start a position, knowing the call is fragile.",
+  "non_holder": {
+   "emoji": "🟢",
+   "verb": "Initiate (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟢",
+   "verb": "Add"
+  },
+  "breaks_if": "the January 2027 print shows 2026 advertising below the reset $2.7B or a 2027 operating-margin guide below 32.5%, or US revenue growth falls below 9%.",
+  "multiple_label": "FY26E P/E (ex break fee)",
+  "multiple": "≈20×",
+  "bait": "Double (B + A)",
+  "moat": "Wide, stable",
+  "next": "Jan 2027 (Q4 and 2027 outlook; date TBA)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth"
+ },
+ "call": "The market is pricing Netflix as if growth has ended. At $61 the price earns an ordinary 9% a year only if my Bear has about [[implied_bear]] odds, and it needs just [[Priced-in.eps]] of 2031 earnings per share ([[Priced-in.cagr]] a year) from about $3.05 now. I give the Bear 25%. The market is right about three things: US attention is slipping (Nielsen 7.7% of TV time against 8.7%; Luminate minutes down 3%), advertising is behind its own target, and management has just replaced its content chief. It is wrong to read that as the end of growth. Price increases are landing, churn improved in Q3, the business earns about 33% on its capital, and net buybacks retire 2 to 3% of the shares a year. The probability-weighted return is [[pw_return]] against the 13% hurdle, which is a thin margin and makes the verb probability-fragile: the Bear can be at most [[breakeven_bear]] and I assign 25%. The Bull's 22 times multiple is also at the edge of what the terminal-growth check allows. The numbers that settle it are US revenue growth (+11% in Q3) and view hours, then the January ad and margin outlook.",
+ "tests": [
+  {
+   "claim": "That advertising is delayed, not broken.",
+   "test": "in the Q4 letter (January 2027), FY2026 ad revenue at or above the reset $2.7B and an FY2027 ad outlook of at least $4.5B (about +65%).",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]**, entry [[test1.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That the US still grows.",
+   "test": "US and Canada revenue growth at or above 9% in Q4 2026 and Q1 2027 (it was +11% in Q3), and total view hours up year over year in the next engagement report.",
+   "if_fail": "Base 2031 earnings per share cut to $5.20 (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]**, entry [[test2.entry]].",
+   "shift": {
+    "case": "Base",
+    "eps": 5.2
+   }
+  },
+  {
+   "claim": "That content spend stays disciplined while margin grows.",
+   "test": "an FY2027 operating-margin guide at or above 32.5% (January 2027) and 2026 cash content spend within 1.10× amortization in the FY2026 10-K.",
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**, entry [[test3.entry]]; the Outsider grade falls to Reinvestor if buybacks are then funded with debt.",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Two prints, a reset ad target and a reorganized content team",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "2026 advertising tracking at or above $2.5B (prior page's trigger)",
+     "result": "pass",
+     "evidence": "target cut to about $2.7B from $3.0B, still above $2.5B"
+    },
+    {
+     "test": "Nielsen share below 7.0% together with decelerating ad revenue",
+     "result": "pass",
+     "evidence": "Nielsen 7.7% in August; ads still +80% in 2026"
+    },
+    {
+     "test": "2026 operating-margin guide kept at or above 30%",
+     "result": "pass",
+     "evidence": "31.5% reaffirmed on October 20"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "regions": {
+   "columns": [
+    "$ Million",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "Q3 2026",
+    "Q3 y/y",
+    "Q3 y/y, FX-neutral"
+   ],
+   "rows": [
+    [
+     "United States and Canada",
+     "14,874",
+     "17,359",
+     "19,957",
+     "5,628",
+     "+11%",
+     "+11%"
+    ],
+    [
+     "Europe, Middle East and Africa",
+     "10,556",
+     "12,387",
+     "14,515",
+     "4,107",
+     "+11%",
+     "+9%"
+    ],
+    [
+     "Latin America",
+     "4,446",
+     "4,840",
+     "5,358",
+     "1,603",
+     "+17%",
+     "+12%"
+    ],
+    [
+     "Asia-Pacific",
+     "3,764",
+     "4,415",
+     "5,354",
+     "1,537",
+     "+12%",
+     "+15%"
+    ],
+    {
+     "cells": [
+      "Total revenue",
+      "33,723",
+      "39,001",
+      "45,183",
+      "12,874",
+      "+12%",
+      "+11%"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating income",
+     "6,954",
+     "10,418",
+     "13,327",
+     "4,459",
+     "+37%",
+     ""
+    ],
+    {
+     "cells": [
+      "Operating margin",
+      "20.6%",
+      "26.7%",
+      "29.5%",
+      "34.6%",
+      "",
+      ""
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Netflix reports one operating segment; regional figures are revenue only. FY2023 regions sum to $33,640M; the rest is DVD revenue. Q3 2025 operating margin was 28.2% after a Brazilian tax charge. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm), [Q3 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Quarterly, as reported",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "~Q4 2026 guide"
+   ],
+   "rows": [
+    [
+     "Revenue ($B)",
+     "11.51",
+     "12.05",
+     "12.25",
+     "12.56",
+     "**12.87**",
+     "13.44"
+    ],
+    [
+     "Revenue growth y/y",
+     "+17.2%",
+     "+17.6%",
+     "+16.2%",
+     {
+      "v": "+13.4%",
+      "cls": "neg"
+     },
+     {
+      "v": "**+11.8%**",
+      "cls": "neg"
+     },
+     "+11.5%"
+    ],
+    [
+     "US and Canada revenue growth y/y",
+     "n/a",
+     "n/a",
+     "+18%",
+     "+10%",
+     "+11%",
+     "—"
+    ],
+    [
+     "Operating margin",
+     "28.2%",
+     "24.5%",
+     "32.3%",
+     "33.4%",
+     "**34.6%**",
+     "26.0%"
+    ],
+    [
+     "Diluted EPS",
+     "$0.59",
+     "$0.56",
+     "$1.23*",
+     "$0.80",
+     "$0.87",
+     "$0.67"
+    ],
+    [
+     "Free cash flow ($B)",
+     "2.66",
+     "n/a",
+     "5.30*",
+     "1.5",
+     "2.88",
+     "~2.5"
+    ],
+    [
+     "Share repurchases ($B)",
+     "1.86",
+     "2.08",
+     "1.27",
+     "4.71",
+     "4.80",
+     "—"
+    ],
+    {
+     "cells": [
+      "First-half view hours",
+      "",
+      "",
+      "",
+      "+2% y/y (97B)",
+      "",
+      ""
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "*Includes the $2.8B Warner Bros. Discovery break fee before tax. Q3 2025 includes a Brazilian tax charge. Q4 2025 EPS and buybacks are [Derived] from full-year XBRL less nine months. Q1 2026 free cash flow from the Q1 2026 letter; Q4 2026 free cash flow is the full-year guide less nine months [Derived]. Source: [Q2 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm), [Q3 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm), [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json). Built with Claude."
+  },
+  "member": {
+   "columns": [
+    "Per average member, per month",
+    "2025 actual",
+    "Price +6%",
+    "Price +6%, 2% of members leave",
+    "Content amortization +10%, no price"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "$12.03",
+     "$12.75",
+     "$12.75",
+     "$12.03"
+    ],
+    [
+     "Content amortization",
+     "−$4.37",
+     "−$4.37",
+     "−$4.37",
+     "−$4.81"
+    ],
+    [
+     "All other costs",
+     "−$4.11",
+     "−$4.11",
+     "−$4.11",
+     "−$4.11"
+    ],
+    {
+     "cells": [
+      "**Operating profit per member**",
+      "**$3.55**",
+      "**$4.27**",
+      "**$4.27**",
+      "**$3.11**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating margin",
+     "29.5%",
+     "33.5%",
+     "33.5%",
+     "25.9%"
+    ],
+    [
+     "Total profit vs. today (members × profit)",
+     "100%",
+     "120%",
+     {
+      "v": "**118%**",
+      "cls": "pos"
+     },
+     {
+      "v": "88%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Members that could leave before the price gain is gone",
+     "—",
+     "17%",
+     "—",
+     "—"
+    ]
+   ],
+   "note": "Illustrative. Average paying members of about 313 million is an [Estimate] from the last two disclosed year-end counts (about 302M and 325M+); revenue, amortization and operating margin are FY2025 actuals; 'all other costs' is the residual. Price increases are assumed to pass through at 100% with no change in other costs. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm), [Q4 2025 letter](https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf). Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of Q3 2026 revenue",
+    "Q3 growth y/y",
+    "~Main threat",
+    "~Exposure"
+   ],
+   "rows": [
+    [
+     "**1 · United States and Canada**",
+     "44%",
+     "+11%",
+     "YouTube and short video taking TV time; price fatigue; the weak US slate",
+     "High; highest price per member and most of the ad revenue"
+    ],
+    [
+     "**2 · Europe, Middle East and Africa**",
+     "32%",
+     "+11% (+9% FX-neutral)",
+     "Local streamers and broadcasters; regulation; currency",
+     "Moderate"
+    ],
+    [
+     "**3 · Latin America and Asia-Pacific**",
+     "24%",
+     "+17% and +12%",
+     "Low price per member; currency; piracy",
+     "Low to moderate; volume-led"
+    ]
+   ],
+   "note": "Share of revenue, not profit; regional margin is not disclosed. Exposure reads are the author's. Source: [Q3 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm). Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Deal",
+    "Year",
+    "~Price",
+    "~What happened",
+    "~Verdict"
+   ],
+   "rows": [
+    [
+     "Studio, VFX and game acquisitions",
+     "2021–22",
+     "$1.56B paid in cash in total",
+     "Cash-flow statement shows $788M (2021) and $757M (2022); returns are not disclosed and none have been done since",
+     "Unclear"
+    ],
+    [
+     "Warner Bros. Discovery bid",
+     "2025–26",
+     "$82.7B offered",
+     "WBD's board judged Paramount Skydance's ~$111B counter superior (Feb 26, 2026); Netflix declined to raise, WBD terminated, Netflix received a $2.8B break fee",
+     "**Good**"
+    ],
+    [
+     "Live sports and event rights (NFL Christmas, WWE Raw, boxing)",
+     "2024–27",
+     "Not disclosed",
+     "Live is just over 5% of content spend and about 1% of view hours, but six of the top ten sign-up days in five years",
+     "Too early"
+    ]
+   ],
+   "note": "Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm) cash-flow statement, [Q2 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm), prior-page record of the WBD bid (WBD 8-K, Fortune, TechCrunch). Built with Claude. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Revenue",
+    "YoY",
+    "GAAP EPS",
+    "OCF",
+    "SBC",
+    "Capex",
+    "FCF",
+    "FCF margin",
+    "Dividends",
+    "Buybacks",
+    "% FCF",
+    "Acquisitions",
+    "Total debt",
+    "Dil. shares"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "29.7",
+     "+18.8%",
+     "$1.12",
+     "0.4",
+     "0.4",
+     "0.5",
+     "−0.1",
+     "−0.4%",
+     "0.0",
+     "0.6",
+     "n/m",
+     "0.8",
+     "14.7",
+     "4.55"
+    ],
+    [
+     "FY2022",
+     "31.6",
+     "+6.5%",
+     "$1.00",
+     "2.0",
+     "0.6",
+     "0.4",
+     "1.6",
+     "5.1%",
+     "0.0",
+     "0.0",
+     "0%",
+     "0.8",
+     "14.4",
+     "4.51"
+    ],
+    [
+     "FY2023",
+     "33.7",
+     "+6.7%",
+     "$1.20",
+     "7.3",
+     "0.3",
+     "0.3",
+     "6.9",
+     "20.5%",
+     "0.0",
+     "6.0",
+     "87%",
+     "0.0",
+     "14.5",
+     "4.50"
+    ],
+    [
+     "FY2024",
+     "39.0",
+     "+15.7%",
+     "$1.98",
+     "7.4",
+     "0.3",
+     "0.4",
+     "6.9",
+     "17.7%",
+     "0.0",
+     "6.3",
+     "91%",
+     "0.0",
+     "15.6",
+     "4.39"
+    ],
+    [
+     "FY2025",
+     "45.2",
+     "+15.9%",
+     "$2.53",
+     "10.1",
+     "0.4",
+     "0.7",
+     "9.5",
+     "20.9%",
+     "0.0",
+     "9.1",
+     "96%",
+     "0.0",
+     "14.5",
+     "4.34"
+    ],
+    [
+     "9M FY2026",
+     "37.7",
+     "+13.7%",
+     "$2.90*",
+     "10.2",
+     "0.4",
+     "0.7",
+     "9.5*",
+     "25.2%",
+     "0.0",
+     "10.8",
+     "113%",
+     "—",
+     "15.1",
+     "4.25"
+    ],
+    {
+     "cells": [
+      "Cum. FY2021–25",
+      "179.2",
+      "",
+      "",
+      "27.2",
+      "2.0",
+      "2.4",
+      "24.8",
+      "13.8%",
+      "0.0",
+      "22.0",
+      "89%",
+      "1.6",
+      "−0.2",
+      "−4.5%"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "FCF = operating cash flow minus capital expenditure. EPS is split-adjusted (10-for-1, November 2025). *Includes the $2.8B Warner Bros. break fee before tax. Netflix pays no dividend. Total debt is short- plus long-term debt on the balance sheet. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm). Built with Claude."
+  },
+  "content": {
+   "columns": [
+    "$ Billion",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M FY2026"
+   ],
+   "rows": [
+    [
+     "Additions to content assets",
+     "17.7",
+     "16.8",
+     "12.6",
+     "16.2",
+     "17.1",
+     "14.9"
+    ],
+    [
+     "Cash content spend (additions less change in liabilities)",
+     "17.5",
+     "16.7",
+     "13.1",
+     "17.0",
+     "17.7",
+     "n/a"
+    ],
+    [
+     "Amortization of content assets",
+     "12.2",
+     "14.0",
+     "14.2",
+     "15.3",
+     "16.4",
+     "12.8"
+    ],
+    {
+     "cells": [
+      "**Cash content ÷ amortization**",
+      "1.43×",
+      "1.19×",
+      "0.93×",
+      "1.11×",
+      "**1.08×**",
+      "n/a"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Amortization % of revenue",
+     "41.2%",
+     "44.4%",
+     "42.1%",
+     "39.2%",
+     "36.3%",
+     "33.9%"
+    ],
+    [
+     "Content assets, net (year end)",
+     "n/a",
+     "32.7",
+     "31.7",
+     "32.5",
+     "32.8",
+     "34.6"
+    ]
+   ],
+   "note": "Cash content spend is [Derived]: additions to content assets less the change in content liabilities, both from the cash-flow statement. FY2026 amortization is guided to grow about 10%. Source: [FY2023 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm). Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "~Size / weight",
+    "~What it pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Salary**",
+     "$3.0M each",
+     "Fixed",
+     "Unchanged since 2024"
+    ],
+    [
+     "**Annual cash bonus**",
+     "Target 200% of salary; 35% revenue, 65% operating margin",
+     "FX-neutral revenue and FX-neutral operating margin",
+     "2025: revenue paid 138%, margin 106.6%; $7.05M each, 117.6% of target"
+    ],
+    [
+     "**Performance share units**",
+     "$15.5M target each (half of a $31M target grant)",
+     "Three-year relative TSR against the S&P 500, 2025–27; 0–200%, target at the 55th percentile",
+     "Stock is −54% since the June 2025 peak against +20% for the index, so tracking well below target [Estimate]"
+    ],
+    [
+     "**Restricted stock units**",
+     "$15.5M target each",
+     "Time-based vesting",
+     "Vesting"
+    ],
+    [
+     "**Stock options**",
+     "None granted to named officers in 2025 except Hastings",
+     "—",
+     "—"
+    ],
+    [
+     "**Return on invested capital**",
+     "0%",
+     "Not measured anywhere in the plan",
+     "—"
+    ]
+   ],
+   "note": "Source: [2026 proxy statement](https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm). Co-CEOs must hold shares worth 6× salary; say-on-pay support was 85.3% in 2025. Total 2025 pay: Sarandos $53.9M, Peters $53.2M. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "29.7",
+     "31.6",
+     "33.7",
+     "39.0",
+     "**45.2**"
+    ],
+    [
+     "Operating margin",
+     "20.9%",
+     "17.8%",
+     "20.6%",
+     "26.7%",
+     "**29.5%**"
+    ],
+    [
+     "GAAP EPS (split-adjusted)",
+     "$1.12",
+     "$1.00",
+     "$1.20",
+     "$1.98",
+     "**$2.53**"
+    ],
+    [
+     "Operating cash flow",
+     "0.4",
+     "2.0",
+     "7.3",
+     "7.4",
+     "10.1"
+    ],
+    [
+     "Capex",
+     "0.5",
+     "0.4",
+     "0.3",
+     "0.4",
+     "0.7"
+    ],
+    [
+     "Maintenance capex (est. = D&A)",
+     "0.2",
+     "0.3",
+     "0.4",
+     "0.3",
+     "0.3"
+    ],
+    [
+     "**Owner earnings**",
+     "−0.2",
+     "1.1",
+     "6.6",
+     "6.8",
+     "**9.5**"
+    ],
+    [
+     "Owner earnings per share",
+     "−$0.05",
+     "$0.25",
+     "$1.46",
+     "$1.54",
+     "**$2.17**"
+    ],
+    [
+     "Owner-earnings conversion (÷ net income)",
+     "−4%",
+     "25%",
+     "122%",
+     "78%",
+     "86%"
+    ],
+    [
+     "Cash content ÷ amortization",
+     "1.43×",
+     "1.19×",
+     "0.93×",
+     "1.11×",
+     "1.08×"
+    ],
+    [
+     "Buybacks",
+     "0.6",
+     "0.0",
+     "6.0",
+     "6.3",
+     "9.1"
+    ],
+    [
+     "Net debt incl. leases",
+     "11.4",
+     "10.9",
+     "9.8",
+     "8.4",
+     "7.9"
+    ],
+    [
+     "Invested capital",
+     "27.2",
+     "31.7",
+     "30.4",
+     "33.2",
+     "34.5"
+    ],
+    [
+     "NOPAT",
+     "5.4",
+     "4.8",
+     "6.1",
+     "9.1",
+     "11.5"
+    ],
+    [
+     "**ROIC**",
+     "19.9%",
+     "15.2%",
+     "19.9%",
+     "27.5%",
+     "**33.3%**"
+    ],
+    [
+     "**3-yr incremental ROIC**",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**233%** (NOPAT +$6.7B on +$2.9B of capital)"
+    ],
+    [
+     "Reinvestment rate (net content + net capex ÷ NOPAT)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "14%"
+    ],
+    [
+     "SBC % of revenue",
+     "1.4%",
+     "1.8%",
+     "1.0%",
+     "0.7%",
+     "0.8%"
+    ],
+    [
+     "FCF conversion (FCF ÷ NI)",
+     "−3%",
+     "36%",
+     "128%",
+     "79%",
+     "86%"
+    ],
+    [
+     "Net debt ÷ EBITDA (ex-leases)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "0.4×"
+    ],
+    [
+     "Interest coverage (EBIT ÷ interest, or net non-operating expense from FY2024)",
+     "8.1×",
+     "8.0×",
+     "9.9×",
+     "~23×",
+     "~22×"
+    ],
+    [
+     "Diluted shares (B)",
+     "4.55",
+     "4.51",
+     "4.50",
+     "4.39",
+     "**4.34**"
+    ],
+    [
+     "Net share change",
+     "+0.2%",
+     "−0.9%",
+     "−0.3%",
+     "−2.3%",
+     "**−1.1%**"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "n/m",
+     "52%",
+     "5.2%",
+     "4.0%",
+     "**3.9%**"
+    ]
+   ],
+   "note": "Calendar fiscal years. Source: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json), [FY2023 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm). Capital rows are [Derived]: invested capital = equity + debt + operating leases − cash and short-term investments; NOPAT = operating income × (1 − cash-tax rate from the income statement); owner earnings = operating cash flow − SBC − maintenance capex, with D&A as the proxy because Netflix's capex is small. Nearest maturities: $1.0B in November 2026 and $1.5B in May 2027. Cycle position: not cyclical; 2021 and 2022 reflect the content-cash catch-up after the pandemic. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "~Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "n/d",
+     "Long",
+     "About $300B pay-TV and streaming and $180B branded TV advertising in the 2022 letter",
+     "—",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "Negative in the US",
+     "—",
+     "Nielsen share 7.7% vs 8.7% a year ago; Luminate 58% of US original minutes vs >67% in 2024",
+     "Better US execution, Peter Rice",
+     "Reversing in the US; proven abroad"
+    ],
+    [
+     "Price and mix",
+     "**Main driver** of the 12% growth",
+     "3–5 yrs",
+     "US, Mexico and Spain increases performed in line with past ones; churn better than forecast",
+     "Price tied to value delivered",
+     "Proven"
+    ],
+    [
+     "Attach / new products",
+     "Ads ~$2.7B (5% of revenue); live ~5% of content spend",
+     "5+ yrs",
+     "Ads +80% but behind plan; video podcasts, games early",
+     "Ads a \"top priority\"; ad tier to 15 more countries March 2027",
+     "Scaling (ads); option (podcasts, games)"
+    ],
+    [
+     "New geographies",
+     "Latin America and Asia-Pacific +17% and +12%",
+     "5+ yrs",
+     "India viewing hours +24%",
+     "Local originals",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "None; WBD bid ended",
+     "—",
+     "$2.8B break fee received",
+     "Not a stated priority",
+     "Option"
+    ],
+    [
+     "Margin",
+     "29.5% → 31.5% (2026)",
+     "To 2028+",
+     "Content amortization 36% of revenue vs 44% in 2022; Q4 2026 guided to 26% with cuts",
+     "\"Steadily growing margin each year\"",
+     "Scaling"
+    ],
+    [
+     "Share count",
+     "−1% to −2% net a year; −2.5% in the Base",
+     "—",
+     "$32B bought since 2023; $22.3B authorized",
+     "Buy back with excess cash",
+     "Proven"
+    ]
+   ],
+   "note": "Source: [Q3 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm), [Q2 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm), [Q4 2022 letter](../../../raw/NFLX/shareholder-letters/2022_Q4_letter.pdf), Nielsen and Luminate via press as cited in the essay. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Scale economies** + **branding**",
+     "Content cost of about $17B cash a year spread over a global member base; the recommendation system and a ~190-country distribution network; the habit of one monthly bill. EPV ÷ invested capital ≈ ROIC ÷ r ≈ 3.7, a franchise"
+    ],
+    [
+     "Trend",
+     "**Stable**, narrowing at the attention edge",
+     "Pricing power intact (churn improving, increases performing) while US share of TV time and original viewing minutes fall"
+    ],
+    [
+     "Profit pool",
+     "Moving toward talent and rights owners",
+     "Live sports and tentpole creators capture margin; Netflix is paying more for US talent relations (Rice appointment)"
+    ],
+    [
+     "Customer",
+     "Households buying entertainment for a monthly fee; the job is something good to watch tonight",
+     "Churn improved in Q3 globally and in the US; ad-tier mix rising; cohort data and CAC not disclosed"
+    ]
+   ],
+   "note": "7 Powers vocabulary (Helmer). Source: company filings and calls as cited; assessments are the author's. Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**YouTube (Alphabet)**",
+     "15.8% of US TV time in August 2026, up from 13.1%; free and ad-funded",
+     "**Rising**; the main taker of attention"
+    ],
+    [
+     "**Disney (Disney+, Hulu, ESPN)**",
+     "9.3% of US TV time in August; sports and kids",
+     "Medium; also a Netflix licensor"
+    ],
+    [
+     "**Amazon Prime Video**",
+     "Bundled with shipping; trails Netflix by about 600B original viewing minutes",
+     "Medium"
+    ],
+    [
+     "**Paramount Skydance and Warner Bros. Discovery**",
+     "Merging after Netflix walked from the bid; HBO Max and Paramount+ libraries",
+     "Medium; a larger rival studio and catalog"
+    ],
+    [
+     "**Peacock, Apple TV and others**",
+     "Sports and prestige drama; Love Island USA, The Pitt cited by Luminate",
+     "Low to medium"
+    ]
+   ],
+   "note": "Source: Nielsen Gauge August 2026 via TheWrap; Luminate via Señal News; threat reads are the author's. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "FY2023 operating margin 18–20%; \"sustain double digit revenue growth, expand operating margin and deliver growing positive free cash flow\"",
+     "[Q4 2022 letter](../../../raw/NFLX/shareholder-letters/2022_Q4_letter.pdf), January 2023",
+     "✅ Margin 20.6%, 26.7%, 29.5% in 2023–25; revenue +7%, +16%, +16%; free cash flow $6.9B, $6.9B, $9.5B"
+    ],
+    [
+     "Ad revenue to \"roughly double\" in 2026 from more than $1.5B",
+     "[Q4 2025 letter](../../../raw/NFLX/shareholder-letters/2025_Q4_letter.pdf), January 2026",
+     "🟡 Cut to about $2.7B (+80%) in October 2026"
+    ],
+    [
+     "2026 operating margin 31.5% and free cash flow about $12.5B",
+     "Q4 2025 and Q1 2026 letters",
+     "🟡 Margin reaffirmed through Q3; free cash flow cut to about $12.0B for timing of a real-estate transaction"
+    ]
+   ],
+   "note": "Netflix does not hold investor days. Source: company letters; Q3 2026 letter for outcomes. Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "⚠️ **US attention keeps leaking to YouTube**: Nielsen 7.7% vs 8.7%; Luminate −3% in minutes",
+      "High",
+      "Med",
+      "Partly: the price needs only [[implied_bear]] Bear odds",
+      "US revenue growth below 9% for two quarters or view hours down year over year (test 2)"
+     ]
+    },
+    [
+     "⚠️ **Advertising slips again**: already $0.3B below the January target",
+     "Med",
+     "Med",
+     "Partly",
+     "FY2026 ads below $2.7B or an FY2027 outlook under $4.5B (test 1)"
+    ],
+    [
+     "⚠️ **Price-led growth meets a ceiling**: view hours +2% against revenue +12%",
+     "High",
+     "Low–Med",
+     "🔴 **No**",
+     "A US increase that raises churn above past increases"
+    ],
+    [
+     "⚠️ **Content cost rises under a new chief**: cash content already 1.08× amortization",
+     "High",
+     "Med",
+     "🔴 **No**",
+     "FY2027 margin guide below 32.5% or cash content above 1.10× amortization (test 3)"
+    ],
+    [
+     "**Leadership and governance**: reported unrest around Sarandos; Hastings off the board",
+     "High",
+     "Low–Med",
+     "🔴 **No**",
+     "A co-CEO departure or a forced board change before a successor path is clear"
+    ],
+    [
+     "**Buybacks above underlying cash flow**: 113% of nine-month FCF, partly debt-funded",
+     "Med",
+     "Low",
+     "Partly",
+     "Net debt above $12B with FCF below the guide"
+    ],
+    [
+     "**Nielsen method change from September 2026**: the share series becomes less comparable",
+     "Low",
+     "High",
+     "Yes",
+     "—"
+    ],
+    [
+     "~~WBD merger and its $82.7B price~~",
+     "—",
+     "—",
+     "✅",
+     "*DE-RISKED Feb 2026: WBD terminated; $2.8B break fee received.*"
+    ]
+   ],
+   "note": "Filtered for materiality. Assessments are the author's. Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Oct 20",
+     "Q3 2026: revenue +12%, margin 34.6%; ads cut to $2.7B; Q4 margin guide 26%",
+     "Ad rollout and US slowdown now on the record"
+    ],
+    [
+     "✅ Oct 13–20",
+     "About 1,000 jobs cut; Peter Rice replaces Bela Bajaria; Dan Lin out",
+     "Content strategy reset"
+    ],
+    [
+     "📅 **Dec 25**",
+     "NFL Christmas Day doubleheader and the largest live quarter on the Q4 slate",
+     "Test of live as a driver of sign-ups and ad inventory"
+    ],
+    [
+     "📅 **January 2027**",
+     "Q4 2026 results and the first 2027 outlook (date not yet announced)",
+     "Tests 1, 2 and 3"
+    ],
+    [
+     "📅 March 2027",
+     "Ad tier launches in 15 more countries",
+     "Advertising reach"
+    ],
+    [
+     "📅 May 2027",
+     "$1.5B of 3.625% notes mature",
+     "Refinancing; net debt"
+    ]
+   ],
+   "note": "Source: [Q3 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm), [Deadline coverage via Euronext](https://live.euronext.com/en/financial-news/netflix-co-ceo-sarandos-says-we-could-do-better-after-weak-forecast). Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "Mostly Buy with cuts after Q3: UBS $110, Guggenheim $78, Seaport $85, Jefferies $85, Deutsche $93, TD Cowen $100; Wells Fargo downgraded to Underweight, $57 target (date unclear); average target about $96–103 `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "About 1.5–2.4% of float, sources disagree; no squeeze setup `[Analyst consensus]`"
+    ],
+    [
+     "Insiders (90 days)",
+     "Sarandos sold about $1.8M on November 4, reported as tax withholding on vesting; Peters also sold; no open-market purchases found. Form 4 XML not read"
+    ],
+    [
+     "Institutions",
+     "Pershing Square disclosed a new position in its Q2 filing (Aug 13); size reported variously"
+    ],
+    [
+     "BAIT",
+     "Double (B + A): sentiment is washed out (stock −54%, ~20× earnings) and the numbers argue against the market's Bear odds; the informational edge from the prior page is gone. Technical weak"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [TheWrap](https://www.thewrap.com/industry-news/business/netflix-q3-2026-earnings-stock-reaction/), [Investing.com](https://uk.investing.com/news/stock-market-news/netflix-coceo-sarandos-sells-18m-in-shares-on-nov-4-93CH-4963100), [EDGAR filing list](https://data.sec.gov/submissions/CIK0001065280.json). Built with Claude."
+  }
+ },
+ "charts": {
+  "since_peak": {
+   "type": "line",
+   "file": "series/since_peak.json",
+   "baseline": 100,
+   "yTicks": [
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160
+   ],
+   "tableEvery": 8,
+   "aria": "Total return index from June 27, 2025 = 100 for Netflix, Disney, Alphabet and the S&P 500",
+   "note": "Total return including dividends, weekly, June 27, 2025 (the last Friday before Netflix's peak) = 100. Source: Yahoo Finance adjusted closes through November 27, 2026. Built with Claude."
+  },
+  "region_mix": {
+   "type": "bar100",
+   "keys": [
+    "United States and Canada",
+    "Europe, Middle East and Africa",
+    "Latin America",
+    "Asia-Pacific"
+   ],
+   "unit": "$M",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2023",
+     "values": [
+      14874,
+      10556,
+      4446,
+      3764
+     ]
+    },
+    {
+     "label": "FY2024",
+     "values": [
+      17359,
+      12387,
+      4840,
+      4415
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      19957,
+      14515,
+      5358,
+      5354
+     ]
+    },
+    {
+     "label": "Q3 2026",
+     "values": [
+      5628,
+      4107,
+      1603,
+      1537
+     ]
+    }
+   ],
+   "aria": "Share of revenue by region, FY2023 to Q3 2026",
+   "note": "Share of streaming revenue by region. Source: company filings. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; margins move linearly from the FY2026 guide to the FY2031 input. 2026 excludes the $2.8B break fee. The split of profit between subscription and advertising is an [Estimate]; Netflix does not disclose it. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value; Netflix pays no dividend. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved by the model along the Bear to Base path at a 20× exit. Source: author's model. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+  },
+  {
+   "label": "FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm"
+  },
+  {
+   "label": "Q3 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 shareholder letter (Oct 20, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
+  },
+  {
+   "label": "Q2 2026 shareholder letter (Jul 16, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm"
+  },
+  {
+   "label": "Q4 2025 shareholder letter",
+   "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf"
+  },
+  {
+   "label": "2026 proxy statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
+  },
+  {
+   "label": "8-K: Anne Sweeney resignation (Jul 30, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000214/nflx-20260726.htm"
+  },
+  {
+   "label": "8-K: $1B 5.25% notes due 2036 (Jul 22, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526312575/d171951d8k.htm"
+  },
+  {
+   "label": "StockStory: Q3 2026 call highlights",
+   "url": "https://stockstory.org/us/stocks/nasdaq/nflx/news/earnings-call/nflx-q3-deep-dive-management-highlights-content-strategy-us-execution-and-ad-expansion"
+  },
+  {
+   "label": "Reuters via Euronext: Sarandos says 'we could do better'",
+   "url": "https://live.euronext.com/en/financial-news/netflix-co-ceo-sarandos-says-we-could-do-better-after-weak-forecast"
+  },
+  {
+   "label": "TheWrap: analyst reactions to Q3 2026",
+   "url": "https://www.thewrap.com/industry-news/business/netflix-q3-2026-earnings-stock-reaction/"
+  },
+  {
+   "label": "TheWrap: Nielsen Gauge, August 2026",
+   "url": "https://www.thewrap.com/media-platforms/tv/youtube-netflix-disney-tv-viewership-nielsen-gauge-august-2026/"
+  },
+  {
+   "label": "Señal News: Luminate viewing data, Nov 17, 2026",
+   "url": "https://senalnews.com/en/data/netflixs-original-content-viewing-declined-through-q3-2026"
+  },
+  {
+   "label": "Señal News: Q3 2026 headcount and ad cut",
+   "url": "https://senalnews.com/en/data/netflix-shares-drop-6-as-growth-slows-and-content-shake-up-deepens"
+  },
+  {
+   "label": "Investing.com: Sarandos share sale, Nov 4",
+   "url": "https://uk.investing.com/news/stock-market-news/netflix-coceo-sarandos-sells-18m-in-shares-on-nov-4-93CH-4963100"
+  },
+  {
+   "label": "SEC XBRL company facts (NFLX)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json"
+  },
+  {
+   "label": "SEC EDGAR filing list (NFLX)",
+   "url": "https://data.sec.gov/submissions/CIK0001065280.json"
+  },
+  {
+   "label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/NFLX/"
+  }
+ ],
+ "vars": {},
+ "return_math": {
+  "epv": "$26 per share: FY2025 owner earnings of about $9.5B capitalized at 9% with no growth, over about 4.1B shares. Roughly 57% of the price pays for growth. The Bear sits well above EPV because it keeps about 3.6% earnings growth and a 14× multiple.",
+  "base_rate": "Revenue grows from $51B at about 12% a year nominal in the Bull (roughly 9.5% real) and 9.6% in the Base (roughly 7% real). Among companies above $50B, 10.3% have grown at least 10% real over five years and 27.2% at least 5%, so the Base is ordinary for the class and the Bull is a stretch. 3P tiers: Base probable, Bear probable, Bull plausible.",
+  "year_ten": "In the Base, revenue is still growing high single digits at year five, with advertising near 10% of sales and the ad tier in 15 more countries, so the 20× multiple is not doing most of the work; the open question for year ten is US saturation.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ }
+}

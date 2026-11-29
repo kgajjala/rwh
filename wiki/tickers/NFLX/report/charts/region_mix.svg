@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 216" width="760" height="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<rect x="96" y="10" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="114" y="20" fill="#6f6e69">United States and Canada</text>
+<rect x="298.8" y="10" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="316.8" y="20" fill="#6f6e69">Europe, Middle East and Africa</text>
+<rect x="544.8" y="10" width="12" height="12" rx="3" fill="#1baf7a"/>
+<text x="562.8" y="20" fill="#6f6e69">Latin America</text>
+<rect x="668.4" y="10" width="12" height="12" rx="3" fill="#eda100"/>
+<text x="686.4" y="20" fill="#6f6e69">Asia-Pacific</text>
+<line x1="96.0" x2="96.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="96.0" y="208" text-anchor="start" fill="#6f6e69">0%</text>
+<line x1="259.0" x2="259.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="259.0" y="208" text-anchor="middle" fill="#6f6e69">25%</text>
+<line x1="422.0" x2="422.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="422.0" y="208" text-anchor="middle" fill="#6f6e69">50%</text>
+<line x1="585.0" x2="585.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="585.0" y="208" text-anchor="middle" fill="#6f6e69">75%</text>
+<line x1="748.0" x2="748.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="748.0" y="208" text-anchor="end" fill="#6f6e69">100%</text>
+<text x="86" y="56.0" text-anchor="end" fill="#6f6e69">FY2023</text>
+<rect x="96.0" y="40" width="287.3" height="24" fill="#2a78d6"/>
+<text x="239.6" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">44%</text>
+<rect x="385.3" y="40" width="202.6" height="24" fill="#eb6834"/>
+<text x="486.6" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">31%</text>
+<rect x="589.9" y="40" width="84.2" height="24" fill="#1baf7a"/>
+<text x="632.0" y="56.0" text-anchor="middle" fill="#1a1a19" font-weight="600">13%</text>
+<rect x="676.0" y="40" width="72.0" height="24" fill="#eda100"/>
+<text x="712.0" y="56.0" text-anchor="middle" fill="#1a1a19" font-weight="600">11%</text>
+<text x="86" y="98.0" text-anchor="end" fill="#6f6e69">FY2024</text>
+<rect x="96.0" y="82" width="289.2" height="24" fill="#2a78d6"/>
+<text x="240.6" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">45%</text>
+<rect x="387.2" y="82" width="205.1" height="24" fill="#eb6834"/>
+<text x="489.7" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">32%</text>
+<rect x="594.3" y="82" width="78.9" height="24" fill="#1baf7a"/>
+<text x="633.7" y="98.0" text-anchor="middle" fill="#1a1a19" font-weight="600">12%</text>
+<rect x="675.2" y="82" width="72.8" height="24" fill="#eda100"/>
+<text x="711.6" y="98.0" text-anchor="middle" fill="#1a1a19" font-weight="600">11%</text>
+<text x="86" y="140.0" text-anchor="end" fill="#6f6e69">FY2025</text>
+<rect x="96.0" y="124" width="287.0" height="24" fill="#2a78d6"/>
+<text x="239.5" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">44%</text>
+<rect x="385.0" y="124" width="207.4" height="24" fill="#eb6834"/>
+<text x="488.7" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">32%</text>
+<rect x="594.4" y="124" width="75.3" height="24" fill="#1baf7a"/>
+<text x="632.1" y="140.0" text-anchor="middle" fill="#1a1a19" font-weight="600">12%</text>
+<rect x="671.7" y="124" width="76.3" height="24" fill="#eda100"/>
+<text x="709.9" y="140.0" text-anchor="middle" fill="#1a1a19" font-weight="600">12%</text>
+<text x="86" y="182.0" text-anchor="end" fill="#6f6e69">Q3 2026</text>
+<rect x="96.0" y="166" width="284.0" height="24" fill="#2a78d6"/>
+<text x="238.0" y="182.0" text-anchor="middle" fill="#ffffff" font-weight="600">44%</text>
+<rect x="382.0" y="166" width="206.0" height="24" fill="#eb6834"/>
+<text x="485.0" y="182.0" text-anchor="middle" fill="#ffffff" font-weight="600">32%</text>
+<rect x="590.0" y="166" width="79.2" height="24" fill="#1baf7a"/>
+<text x="629.6" y="182.0" text-anchor="middle" fill="#1a1a19" font-weight="600">12%</text>
+<rect x="671.2" y="166" width="76.8" height="24" fill="#eda100"/>
+<text x="709.6" y="182.0" text-anchor="middle" fill="#1a1a19" font-weight="600">12%</text>
+</svg>

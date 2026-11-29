@@ -82,7 +82,7 @@
 | 15 | RKT | Low | None | PW EV $11.81 vs. $15.06 = **−22%**; **−4.7%/yr vs the 13% hurdle**; R/R 0.6:1. Q4 guide −15% QoQ | 🔴 **Watch (entry ≤$6.41) / Trim** | Q4 2026 + Q1 guide — late Feb 2027 |
 | 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $15.23 = **+26%**; **4.7%/yr vs the 13% hurdle**. Customers back and Q3 on guidance; negative TTM FCF and a possible KFTC split of WOW from Eats keep the state in charge of the multiple | 🟡 **Watch (entry ≤$10.42) / Hold** | 📅 KFTC Eats/WOW decisions; Q4 late Feb 2027 |
 | 16b | FICO | **Low-Moderate** | **Single** (B) | PW EV $1,033 vs. $708.07 = **+46%**; **7.8%/yr vs the 13% hurdle**; the Base alone earns 11.3%. Mortgage royalties, 55% of segment profit, are frozen at $10 against a $1 rival; leverage 3.7× against a 4.0× covenant from Dec 31 | 🟡 **Watch (entry ≤$561) / Hold** | 📅 Q4 FY26 and FY27 guide Nov 4 |
-| 17 | NFLX | Moderate | Triple (B+A+I-Mod/Mod-Strong) | PW EV $105 vs. $73.37 = +43% (3yr); R/R ~5.7:1 (mechanical, price-driven) | **Initiate (small, scaled)**; entry $65–75 | Q2 2026 earnings — Jul 16, 2026 (confirmed) |
+| 17 | NFLX | Moderate | Double (B+A) | PW EV $113 vs. $60.93 = **+86%**; **13.2%/yr vs the 13% hurdle** (fragile); R/R 10.2:1 | 🟢 **Initiate (entry ≤$61) / Add** | Q4 2026 + 2027 outlook — Jan 2027 |
 | 19 | TREX | Low | None | PW EV $64 vs. $54.58 = **+17%**; **3.2%/yr vs the 13% hurdle**; R/R 1.6:1. ROIC 26%→16% | 🟡 **Watch (entry ≤$35) / Hold** | Q4 2026 + FY2027 guide — late Feb 2027 |
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
 | 19c | AMCR | Moderate (income-compounder) | Double (B+A) | PW EV $58 vs. $45.56 = **+28%** + 5.8% div; **10.9%/yr vs the 13% hurdle**; R/R 3.6:1. Dividend ≈ owner earnings, leverage 3.76x | 🟡 **Watch (entry ≤$41) / Hold** | Transition-period results + CY2027 outlook — Feb 2027 |
@@ -261,7 +261,7 @@
 | ACN | **$195.05** (10/5/26) | $148 (30%) | $263 (50%) | $392 (20%) | **~$254** | **+30% (5yr); 8.9%/yr vs 13% hurdle; R/R 4.2:1** |
 | HD | **$362.15** (11/27/26) | $290 (25%) | $448 (55%) | $609 (20%) | **~$441** | **+22% (5yr); 6.6%/yr vs 13% hurdle; R/R 3.4:1** |
 | INTU | $341.75 (8/26/26) | $265 (30%) | $530 (45%) | $845 (25%) | **~$529** | +55% (5yr); R/R ≈6.5:1 |
-| NFLX | $73.37 | $60 (25%) | $105 (50%) | $150 (25%) | ~$105 | +43% (3yr); R/R ~5.7:1 |
+| NFLX | **$60.93** (11/27/26) | $51 (25%) | $120 (50%) | $163 (25%) | **~$113** | **+86% (5yr); 13.2%/yr vs 13% hurdle; R/R 10.2:1** |
 | RIVN | **$12.16** (10/30/26) | $2 (30%) | $5.90 (45%) | $22 (25%) | **~$10.26** (incl. $1.50 optionality) | **−16% (5yr); −3.4%/yr vs 13% hurdle; R/R 1.0:1** |
 | NKE | **$40.96** (8/19/26) | $29 (28%) | $66 (50%) | $100 (22%) | **~$63** (5-yr) + ~20% div = ~13%/yr | R/R **~4.9:1** |
 | SPCX | **$147.79** (10/20/26) | $28 (25%) | $146 (50%) | $510 (25%) | **~$220** (incl. $13 optionality) | **+49% (5yr); 8.3%/yr vs 13% hurdle; R/R 3.0:1** |

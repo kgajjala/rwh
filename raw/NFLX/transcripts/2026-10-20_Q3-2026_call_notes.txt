@@ -1,0 +1,11 @@
+NOT A TRANSCRIPT. Notes assembled 2026-11-29 from secondary write-ups (full transcript not obtainable: Benzinga 403; Fortune/Quartr and MarketBeat pages summarize only).
+Sources: StockStory call deep-dive; MarketBeat call highlights; Euronext/Reuters "Sarandos says 'we could do better'"; TheWrap analyst roundup; Senal News 2026-10-21.
+- Peters: "Churn, both globally and in the United States, improved year-on-year ... better than forecast."
+- Peters on ads: "a bit behind our aggressive target for the year"; delays in some ad products and partner integrations; ads still expected to grow >80% in 2026.
+- Peters on headcount cuts (~1,000, ~6% of workforce, week before print): "We do not take these decisions lightly."
+- Sarandos: US "just not growing as fast as it could or as fast as we'd like"; "I know that we could do better"; "We do need better execution in the US"; no "fundamental shift" in strategy. Peter Rice (ex-Disney, 21st Century Fox) named Chief Content Officer replacing Bela Bajaria; film chief Dan Lin departs. Rice "understands talent relations."
+- Neumann: no 2027 guidance yet; objectives unchanged: sustain double-digit revenue growth, expand margin, increase FCF; "investing in our business to drive growth and innovation and also steadily growing margin each year."
+- India viewing hours +24%; revenue growth in India nearly 20% attributable.
+- Add-on subscriptions / integrations: "nothing to announce today."
+Stock: $68.69 close Oct 20, $65.04 close Oct 21 (-5.3%) (Yahoo chart API).
+Analysts after Q3 (TheWrap): UBS Buy PT $115->$110; Guggenheim Buy $80->$78; Seaport Buy $90->$85; Jefferies Buy $85; Deutsche Buy $93; TD Cowen Buy $100; William Blair Outperform. Wells Fargo downgraded to Underweight, PT $57 (date unclear).

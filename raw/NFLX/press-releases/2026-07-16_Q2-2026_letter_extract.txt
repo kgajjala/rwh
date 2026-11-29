@@ -1,0 +1,8 @@
+EXTRACT (WebFetch summary of https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm; fetched 2026-11-29; not verbatim)
+Q2 2026: revenue $12.6B (+13%, +12% FXN); operating income $4.2B (+11%), margin 33.4% vs 34.1%; diluted EPS $0.80 vs $0.72; FCF $1.5B vs $2.3B (higher cash taxes incl. on the Warner Bros. termination fee).
+Regions y/y: UCAN +10%, EMEA +14%, LATAM +21%, APAC +16%.
+Ads: ~$3B 2026 target; "a top priority". H1 view hours >97B, +2% y/y (2025: +1.5%). Non-English >1/3 of viewing. "engagement is healthy, reflecting the quality, quantity, and variety of our offering."
+Price increases (US, Mexico, Spain) "have gone well with the impact consistent with prior price changes and our expectations."
+Q2 buybacks $4.7B; ~$27.1B authorization remaining; gross debt $14.4B, cash $9.1B; $1B maturity to be refinanced.
+Guide: Q3 revenue $12.86B, op margin 33.2%. FY26 revenue $51.0-51.4B, op margin 31.5%, FCF ~$12.5B, content amortization growth ~10%, ads ~$3B.
+Stock: $74.35 close Jul 16, $68.95 close Jul 17 (-7.3%) (Yahoo chart API).

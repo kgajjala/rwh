@@ -4,6 +4,31 @@ Append-only record of thesis updates. Format defined in CLAUDE.md.
 
 ---
 
+## [2026-11-29] — October activity report, Q3 10-Q, $3.0B notes · price through the entry
+
+**Trigger**: October activity report (Nov 13): sweep cash $485.8B, short credits $69.3B; $3.0B senior notes (8-K Nov 12); Q3 10-Q (Nov 6); co-chairman Schwab sold $32.3M since Oct 28 ([8-K](https://www.sec.gov/Archives/edgar/data/316709/000119312526458663/d82828d8k.htm)).
+**Sources**: [October report extract](../../../raw/SCHW/press-releases/2026-11-13_October-2026-activity-report_EXTRACT.txt) · [8-K, 10-Q and Form 4 extract](../../../raw/SCHW/filings/2026-11_8-K-Nov12_and_Form4-sweep_EXTRACT.txt) · [gap log](../../../raw/SCHW/SOURCES.md) · [Yahoo](https://finance.yahoo.com/quote/SCHW/) Nov 27 close
+
+### Scorecard
+- Cash ex-long/short stays ≥$415B at Dec 31 — 🟡 Pending — October $416.5B, −$13.0B in a month, $1.5B above the line
+- Q4 NIM ≥3.15% and 2027 revenue guide ≥+8% — 🟡 Pending — no NIM data until Jan 21
+- Core NNA ≥5% annualized and buyback ≥$1B — 🟡 Pending — October core NNA $66.5B ≈6.0% annualized; Q4 buyback not visible
+
+### Changed
+- **Price** $89.73 → **$94.06** (+4.8%); 52-wk $83.96–$114.53, 33rd %ile, −17.9% from high. Model unchanged, spot only.
+- **Return** 13.2% → **12.1%** (below 13%); entry $91 → **$90**; R/R 7.2 → **5.7**; break-even Bear odds 26% → 19%.
+- Short credits kept rising (+$6.0B to $69.3B) after the Sept 16 curbs; $3.0B of senior notes at 5.3–5.7% vs 4.43% bank-loan yield; Q3 buyback $0.5B, adjusted Tier 1 7.0% (10-Q).
+- ⚠️ Insiders: Charles Schwab sold 356,975 shares (~$32.3M, ~0.4% of holding), no purchases. 💰 Outsider grade **Steward** unchanged.
+
+### Status
+- **Thesis**: **Unchanged** (value unchanged; test 1 closer to its line)
+- **PW EV**: $157 → $157 · **PW return/yr**: 13.2% → 12.1% (hurdle 13%) · **R/R**: 7.2 → 5.7 · **BAIT**: Double (B+A), unchanged
+- **Verbs**: non-holder **Watch (entry ≤$90)** (from Initiate; price-driven) · holder **Hold** (from Add)
+
+**Next trigger**: 📅 mid-Dec November activity report (test 1); Dec 8–9 FOMC; ~Jan 21, 2027 Q4 and Winter Business Update.
+
+---
+
 ## [2026-10-26] — Q3 2026 earnings · migrated v5.0 → v7.0
 
 **Trigger**: Q3 2026 release and Fall Business Update (Oct 15) ([8-K](https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm)); stock −2.7% that day and −7.5% over three sessions.

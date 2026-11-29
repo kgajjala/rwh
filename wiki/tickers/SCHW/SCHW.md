@@ -1,79 +1,80 @@
 # SCHW — The Charles Schwab Corporation
 
-> **Schema** v7.0 · **Updated** 2026-10-26 · **Status** Active
-> **Price** $89.73 verified Oct 26, 2026 close, cross-checked on StockAnalysis ([Yahoo](https://finance.yahoo.com/quote/SCHW/)) · 52-wk $83.96–$114.53 · 19th %ile · −21.7% from high
+> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
+> **Price** $94.06 verified Nov 27, 2026 close, cross-checked on Yahoo Finance chart data ([Yahoo](https://finance.yahoo.com/quote/SCHW/)) · 52-wk $83.96–$114.53 · 33rd %ile · −17.9% from high
 > **Type** Brokerage and custody with an integrated bank · **Stage** Mature compounder · **Cyclical** No (rate-sensitive) · **Competence** Core
 
 ## Verdict
 
-**Schwab printed a record quarter and guided its net interest margin lower, so I cut my value 8%; the price fell 11% over the same weeks, and the probability-weighted case now pays 13.2% a year against the 13% hurdle, a pass by a thin margin.**
+**Schwab's value is unchanged but the stock rose 4.8% to $94.06, so the probability-weighted case now pays 12.1% a year against the 13% hurdle, a miss, while October's cash excluding long/short credits sits $1.5B above the line that would cut my value.**
 
-🟢 **Non-holder: Initiate (entry ≤$91, probability-fragile)** · 🟢 **Holder: Add**
+🟡 **Non-holder: Watch (entry ≤$90)** · 🟡 **Holder: Hold**
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY26E adj P/E | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$157** | **13.2% (≥13%)** | 10.9% | 7.2:1 | ≤$91 | $157–$232 | ≥$232 | ≈13.9× | 1.4% | Double (B+A) | Wide, stable | 📅 Oct 29 IMPACT · Jan 21 (Q4, est.) |
+| **$157** | **12.1% (<13%)** | 10.9% | 5.7:1 | ≤$90 | $157–$232 | ≥$232 | ≈14.6× | 1.4% | Double (B+A) | Wide, stable | 📅 Nov activity report (mid-Dec) · Jan 21 (Q4, est.) |
 
-**Breaks if**: sweep cash excluding the long/short credits (Q3: $429.5B) falls below ~$415B at December 31 while the Fed is still hiking, or Q4 NIM prints under 3.15%.
+**Breaks if**: sweep cash excluding the long/short credits (October: $416.5B; Q3: $429.5B) falls below ~$415B at December 31 while the Fed is still hiking, or Q4 NIM prints under 3.15%.
 
-⚠️ **Probability-fragile**: break-even Bear odds 26% against 25% assigned.
+⚠️ **Probability-fragile**: break-even Bear odds 19% against 25% assigned.
 
 ## The Call
 
-The market is selling a record. Third-quarter adjusted EPS rose 29% to $1.69 and revenue 17%, and the stock fell 2.7% on the day, 7.5% over three sessions and is now 22% below its August high. It is reacting to a real change. Management moved full-year revenue and NIM to the low end of its July ranges, and the 25 to 30 bps of year-over-year NIM expansion the CFO described puts Q4 near 3.15 to 3.20%, about 10 bps under the 3.25 to 3.30% given in July. The headline sweep-cash figure hides the cause. Cash rose $7.1B only because long/short short credits rose $19.6B; without them it fell $12.5B in the quarter and is up 1.6% in a year while client assets grew 15%. Money-fund balances were flat and clients put cash into the market, so this is not 2023, but NIM now depends on old assets repricing, not on free cash growing.
+The market is no longer selling the record. Third-quarter adjusted EPS rose 29% to $1.69 and revenue 17%; the stock fell to $88.05 on October 30, then recovered 7% to $94.06 and is 18% below its August high. The reasons for the October worry are intact. Management moved full-year revenue and NIM to the low end of its July ranges, and the CFO's 25 to 30 bps of year-over-year NIM expansion puts Q4 near 3.15 to 3.20%. The headline sweep-cash figure hides the cause: cash excluding long/short short credits fell $12.5B in the third quarter, and the October report shows a further $13.0B fall to $416.5B, $1.5B above the line of my first test, while the short credits themselves kept rising. October is seasonal and core flow was a strong 6.0% annualized, so this is not 2023, but NIM depends on old assets repricing, not on free cash growing.
 
-I cut my five-year value 8%: Base EPS $10.15 at 16×, a multiple I now derive from a 9.5% cost of equity. The price fell further than the value, so the probability-weighted case returns 13.2% and clears 13% at $91. The price asks for only 5.1% a year of EPS growth, against 9.5% in my Base. The verb is probability-fragile: the break-even Bear odds are 26% against 25% assigned. December's cash balance excluding long/short settles it. The buyback fell to $0.5B at about $106 a share in the quarter, which keeps the Outsider grade at Steward.
+My five-year value is unchanged: Base EPS $10.15 at 16×, a multiple derived from a 9.5% cost of equity. The price rose 4.8% and the probability-weighted case returns 12.1%, below 13%, so the verb is Watch until the price is at $90 or the evidence improves. At $94.06 the price asks for 6.2% a year of EPS growth, against 9.5% in my Base. December's cash balance excluding long/short settles the first test. The buyback was $0.5B in the third quarter at about $106 a share, which keeps the Outsider grade at Steward.
 
 ## What I'd Have To Be Wrong About
 
-1. **That cash holds without the long/short balances.** Test: transactional sweep cash less long/short short credits (Q3: $429.5B; June: $442.0B) stays at or above $415B at December 31 (Jan 21 release) and in the October and November monthly reports. **If Fail →** move 10 points from Base to Bear (PW EV $147, 11.9%/yr) → **Watch**, entry falls to $85.
-2. **That NIM reaches the guided exit rate on stable funding costs.** Test: Q4 NIM at or above 3.15% in the Jan 21 release, and a January Winter Business Update that guides 2027 revenue growth to at least +8% (the low end of the high-single-digit framework) with positive operating leverage. **If Fail →** Base FY2031 EPS cut to ≈$9.00, NIM stuck near 3.1% (PW EV $147, 11.9%/yr) → **Watch**, entry $85.
-3. **That asset gathering and capital return both hold.** Test: Q4 core net new assets at or above a 5% annualized rate (≈$165B) with Advisor Services at or above 5% after the September long/short curbs, and a Q4 buyback of at least $1.0B with adjusted Tier 1 leverage at or below 7.0% (Jan 21 release). **If Fail →** move 10 points from Bull to Bear (PW EV $140, 10.8%/yr) → **Watch**; the Outsider grade stays Steward and a second weak quarter moves it to Anti-Outsider.
+1. **That cash holds without the long/short balances.** Test: transactional sweep cash less long/short short credits (Oct: $416.5B; Q3: $429.5B; June: $442.0B) stays at or above $415B at December 31 (Jan 21 release) and in the October and November monthly reports. **If Fail →** move 10 points from Base to Bear (PW EV $147, 10.8%/yr) → **Watch**, entry falls to $85.
+2. **That NIM reaches the guided exit rate on stable funding costs.** Test: Q4 NIM at or above 3.15% in the Jan 21 release, and a January Winter Business Update that guides 2027 revenue growth to at least +8% (the low end of the high-single-digit framework) with positive operating leverage. **If Fail →** Base FY2031 EPS cut to ≈$9.00, NIM stuck near 3.1% (PW EV $147, 10.8%/yr) → **Watch**, entry $85.
+3. **That asset gathering and capital return both hold.** Test: Q4 core net new assets at or above a 5% annualized rate (≈$165B) with Advisor Services at or above 5% after the September long/short curbs, and a Q4 buyback of at least $1.0B with adjusted Tier 1 leverage at or below 7.0% (Jan 21 release). **If Fail →** move 10 points from Bull to Bear (PW EV $140, 9.7%/yr) → **Watch**; the Outsider grade stays Steward and a second weak quarter moves it to Anti-Outsider.
 
-## Latest update: 2026-10-26 · Record Q3, a lower NIM exit rate, and a stock down 7.5% in three sessions
+## Latest update: 2026-11-29 · October activity report: cash ex-long/short at $416.5B, and a price above the entry
 
-- Sweep cash does not fall more than ~$15B in a quarter while the Fed hikes — ✅ Pass — +$7.1B to $492.8B on the letter; excluding long/short short credits it fell $12.5B, the closest call of the four
-- Earnings step-up survives peak NIM (4Q26 NIM inside 3.25–3.30%) — 🔴 Fail — the CFO's 25–30 bps year-over-year expansion implies 3.15–3.20% against 2.90% a year earlier; the Base is cut and the multiple re-derived
-- Core NNA and Advisor Services at or above 5% annualized — 🟡 Pending — Q3 core NNA 5.8%, Advisor Services about 8.4%; resolves with the Q4 print and the first full quarter after the September long/short curbs
-- Buyback at about $1B a quarter or more — 🔴 Fail — $0.5B in Q3 (4.7M shares), half of Q2, with adjusted Tier 1 leverage at the 7.0% top of the range
+- That cash holds without the long/short balances (≥$415B at December 31) — 🟡 Pending — October sweep cash $485.8B less short credits $69.3B is $416.5B, down $13.0B in a month and $1.5B above the line; the short credits rose $6.0B after the September curbs
+- That NIM reaches the guided exit rate on stable funding costs (Q4 NIM ≥3.15%) — 🟡 Pending — no new NIM data until the January 21 release; Schwab issued $3.0B of senior notes at 5.3–5.7% on November 12
+- That asset gathering and capital return both hold — 🟡 Pending — October core net new assets $66.5B, about 6.0% annualized and +50% year over year; the Q4 buyback and Advisor Services split are not yet visible
 
-Schwab reported the best quarter in its history on October 15 and the stock closed at $94.16, down 2.7% from $96.80. The next two sessions closed at $91.96 and $89.58, 7.5% below the pre-print close. It is $89.73 today, 22% under the August high of $114.53 and about 11% under the $101.14 on the last page.
+The first look at the long/short throttle came on November 13, and it says the cash I flagged on October 26 is thinner than the headline. Schwab's October report showed transactional sweep cash down $7.0 billion to $485.8 billion. Short credits in advisers' long/short accounts rose $6.0 billion to $69.3 billion over the same month, from $63.3 billion at September 30, so the cash that earns the spread fell $13.0 billion to $416.5 billion `[Derived]`. The first test on this page sets its line at $415 billion at December 31. It is $1.5 billion above that line with two months to run. The stock closed at $94.06 on November 27, up 4.8% from $89.73 on October 26 and 17.9% below the August high, and my value has not moved, so the price crossed the entry.
 
-| | Q3 2026 | Q3 2025 | Change | Against expectations |
-|---|---|---|---|---|
-| Net revenue | $7,171M | $6,135M | +17% | Press reports put it marginally under ~$7.2B; I could not verify a consensus figure |
-| Adjusted EPS | $1.69 | $1.31 | +29% | $1.66 consensus `[Analyst consensus]` |
-| Net interest revenue | $3,476M | $3,050M | +14% | +4% on Q2 |
-| Net interest margin | 3.04% | 2.88% | +16 bps | +4 bps on Q2 |
-| Adjusted pre-tax margin | 54.8% | 51.3% | +3.5 pts | Expenses +9% against revenue +17% |
-| Net new assets | $192.4B | $134.4B | +43% | JPMorgan's Worthington had about $160B `[Analyst estimate]` |
-| Buyback | $0.5B | n/d | | $1.0B in Q2 |
+| | Oct 2026 | Sep 2026 | Read |
+|---|---|---|---|
+| Core net new assets | $66.5B | $67.5B | +50% year over year, a record October; about 6.0% annualized on $13.3T of assets `[Derived]` |
+| Total client assets | $13.27T | $13.33T | +12% year over year; flat to slightly lower on the month |
+| Transactional sweep cash | $485.8B | $492.8B | Schwab cites heavy client purchases and the seasonal advisory-fee payments |
+| Short credits (long/short) | $69.3B | $63.3B | Still rising after the September 16 curbs |
+| Sweep cash excluding short credits | $416.5B | $429.5B | −$13.0B in a month `[Derived]`; the test-1 line is $415B |
+| Margin balances | $196.7B | n/d | Long/short margin loans $66.7B against $60.7B in September |
+| Daily average trades / new accounts | 10.6M / 409K | n/d | |
 
-Sources: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm), [TIKR](https://www.tikr.com/blog/schwab-stock-falls-5-despite-record-190-billion-in-flows-heres-why).
+Sources: [Schwab October 2026 activity report (Business Wire, Nov 13)](https://finviz.com/news/422599/schwab-reports-monthly-activity-highlights), [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/schw-20260930.htm).
 
-The quarter was strong everywhere except the line the market watches most. NIM rose only 4 bps when the July guide had the fourth quarter at 3.25–3.30%. On the call Goldman's Alex Blostein asked where Q4 would land against that range. Mike Verdeschi answered with 25 to 30 bps of expansion over Q4 2025's 2.90%, which is 3.15–3.20%, and he did not repeat the old range. He also said full-year revenue and NIM would come in toward the low end of July's ranges because "loan growth has outpaced deposit growth." Expenses will also land at the low end, which is why EPS expectations barely moved: consensus is $6.44 for 2026 and $7.81 for 2027, within a nickel of the $6.49 and $7.83 on September 23.
+Two readings are open. The benign one is the company's own: October carries advisory-fee billing, clients bought securities with cash, and core flows were strong at 6.0% annualized, above the 5% that test 3 asks for. Money-fund balances stand at $701.3 billion, so cash that left the sweep did not necessarily leave Schwab. The harder one is that long/short credits kept growing, by $6.0 billion, a month after Schwab raised the minimum to $10 million, which means the balances that flatter the headline have not been throttled yet and the ex-long/short cash is the number that matters. I cannot separate the two with one month. Test 1 is pending and I have applied no consequence. If November and December each fall as October did, the line breaks well before January 21.
 
-The cash is the part I checked. Transactional sweep cash rose $7.1B to $492.8B, and Verdeschi said the rise reflected "an increase in the long/short strategy and organic growth, partially offset by clients reinvesting in markets." Schwab's own definition of the line includes the short credits in advisers' long/short accounts, which rose by $19.6B in the quarter, so the cash that earns the spread did not grow. The first debate below sets out the arithmetic and what it does to NIM. I accept his reading that clients put cash to work, because money-fund balances were flat, and I do not read this as the 2023 pattern.
+The 10-Q on November 6 adds balance-sheet detail but no surprise. Schwab repurchased $0.5 billion in the quarter and $3.9 billion in nine months, adjusted Tier 1 leverage stayed at 7.0% (consolidated 8.9%, from 9.3% at year-end), and bank loans reached $72.3 billion, up 8% in the quarter and 25% since December. Shares outstanding were 1,726.0 million at October 30. I could not read the repurchase table in Part II or the dynamic interest-sensitivity table from the filing text available to me, so October's buyback and the updated rate sensitivity are open.
 
-On the other points, Rick Wurster said Schwab blocks agents that log in for clients but lets their own AI models connect through Schwab's authentication, that such traders have doubled in six months, and that they hold more cash than other active traders. That is the first evidence against the Altruist fear, and it is anecdotal. He said long/short growth was throttled in mid-September, when the minimum rose to $10M, that Advisor Services flows have shown no slowdown since, and that a proprietary long/short product is coming without a date. On capital, adjusted Tier 1 leverage ended at 7.0%, the top of the 6.75–7.00% range, because Schwab "allowed capital to build" to support clients. Bill Katz asked how the repurchase pace fits limited earning-asset growth, and the answer was priorities, not a number: lending first, then flexibility.
+On November 12 Schwab issued $3.0 billion of senior notes, $0.3 billion floating due 2030, $1.3 billion at 5.334% due 2030 and $1.4 billion at 5.732% due 2034, for net proceeds of about $2.98 billion ([8-K](https://www.sec.gov/Archives/edgar/data/316709/000119312526458663/d82828d8k.htm)). The filing does not say what the money is for. Set against the 4.43% Q3 yield on bank loans, coupons of 5.3% to 5.7% cost more than that asset earns, so if the proceeds fund lending the spread is negative, and it is the same funding pattern that the first debate describes: loans growing faster than deposits. It is also a normal liquidity step for a company that has issued $5.85 billion since the spring and renewed its shelf on November 25 (S-3ASR). I treat it as consistent with the cash worry, not as new evidence of stress.
 
-What this does to the debate: the franchise is intact and the earnings are still compounding, but the pace of NIM expansion now depends on lending and on old securities repricing, which is slower than free cash growth would have been. The cash test I set on the last page passed on its letter and passes on this evidence only narrowly, so I have moved its line to cash excluding long/short.
+Charles Schwab sold 356,975 shares in four Form 4 filings between October 28 and November 18 at $89.12 to $93.01, about $32.3 million, and no insider bought. That is about 0.4% of his 94 million shares `[Derived]`. Hathi, who runs Wealth Advisory, sold $0.44 million on November 2. I count the founder's sales as a cluster over $1 million and not as a signal about the next quarter: they are regular, continue into the rally and into the dip, and he keeps over 99% of the position. They are context; no verb depends on them.
 
-The scorecard consequences are applied as written. The NIM leg of the second test failed, so the Base is cut: FY2031 EPS from $10.35 to $10.15, and the exit multiple, which I now derive from a 9.5% cost of equity and a 23% return on equity, goes from 17× to 16×. The Bear is harsher, with a 2022–23 rerun worth $70 against $85. Probability-weighted value falls from $171 to $157 and the entry from $98 to $91. The buyback test failed, so the Outsider grade stays Steward and the third test now ties capital return to asset gathering.
+Appearances in the window: Rick Wurster's keynote at IMPACT in Boston on October 28 or 29, reported by trade press (WealthManagement, InvestmentNews), where he said Schwab is working with third-party providers to expand long/short capacity and is building a proprietary offering, and that it will keep supporting registered advisers with under $100 million as Fidelity retreats. That repeats what he said on October 15 and adds no date. I did not retrieve a transcript. I found no CNBC, Bloomberg or podcast appearance. The Winter Business Update in January is next.
 
-The verb moves from Watch to Initiate, and it is price that moved it. My value fell 8%; the stock fell 11%, through a lower entry. Bias check: nobody paid to hold a view supplied an input; I would write Initiate with no previous page, but only barely, at 13.2% against 13%; analysts are cutting targets while I am cutting less than the price, so I am not following them; the deprival risk is that I am anchored to the $98 entry I set on September 23, and the stock is only now below a lower one; one quarter carries the change against a five-year record that has not changed. Because the break-even Bear odds are 26% against 25% assigned, I would treat the verb as Watch with a trigger if you read the cash numbers more darkly than I do.
+The scorecard: test 1 pending, with the October ex-long/short balance within 0.4% of the line; test 2 pending until the January 21 release; test 3 pending, with October core flow at 6.0% annualized in its favor and the Q4 buyback not yet visible.
 
-Appearances in the window: the Fall Business Update (Oct 15, notes stored) and Wurster on Bloomberg Television on October 16 (a repost, no transcript retrieved). I found no CNBC or podcast appearance. Next are IMPACT on October 29 and the Winter Business Update in January. Insiders sold one block of $0.49M since September 23 and short interest is 1.05% of float, both in the Appendix.
+The verb moves from Initiate to Watch, and price moved it. The model is unchanged, so probability-weighted value is $157, and at $94.06 it returns 12.1% a year against 13%. The Bear is $70, so the downside is 26% and the upside to the probability-weighted case 67%, a reward-to-risk of 5.7:1. The price now implies 6.2% a year of EPS growth, up from 5.1%, and the break-even Bear odds fall to 19% against 25% assigned, so the case no longer carries the thin margin it had at $89.73. The entry that earns 13% is $90. Bias check: no analyst or insider supplied an input; the verb change comes from a price move of 4.8% on an unchanged model, so I am not rewarding the rally by trusting it or punishing the page for a close call; the prior page's Initiate was "probability-fragile" and I said I would write Watch if the cash looked darker, which October's ex-long/short balance now does; the deprival risk is that I am holding an unchanged value after a month that moved the cash test toward failing, and I accept it because one seasonal month does not resolve a December 31 test; the evidence is a single monthly report and a press-covered keynote.
+
+**Earlier updates**: [2026-10-26 · Record Q3, a lower NIM exit rate, and a stock down 7.5% in three sessions](report/updates/2026-10-26.md)
 
 ---
 
 ## Deep Dive: Schwab: A Record Quarter and the Cash Under It
 
-*Adjusted EPS rose 29% in the third quarter and the stock is 22% below its August high. The market is worried about cash, and the numbers back part of that worry. What does $89.73 already assume?*
+*Adjusted EPS rose 29% in the third quarter and the stock is 18% below its August high. The market is worried about cash, and October's numbers back part of that worry. What does $94.06 already assume?*
 
 **Contents**: [Business Overview](#business-overview) · [The Cash, and What It Funds](#the-cash-and-what-it-funds) · [The Engine That Gathers Assets](#the-engine-that-gathers-assets) · [Wurster, Capital Allocation and Incentives](#wurster-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-On October 15, Schwab reported the best quarter in its history. Adjusted earnings per share were $1.69, up 29%. Revenue was $7.2 billion, up 17%. Clients added a record $192 billion of net new assets. The stock closed down 2.7% that day, and down 7.5% from the pre-print close three sessions later. It is $89.73 now, 22% below its August high, at 13.9 times the $6.44 of adjusted earnings expected for 2026.
+On October 15, Schwab reported the best quarter in its history. Adjusted earnings per share were $1.69, up 29%. Revenue was $7.2 billion, up 17%. Clients added a record $192 billion of net new assets. The stock closed down 2.7% that day, and down 7.5% from the pre-print close three sessions later. It closed at $89.73 on October 26 and at $94.06 on November 27, 18% below its August high, at 14.6 times the $6.44 of adjusted earnings expected for 2026 (the consensus as of October 26).
 
 The gap between the business and the stock is not new. Rick Wurster became CEO on January 1, 2025, taking over from Walt Bettinger, who stays as co-chairman with the founder, Charles Schwab. Since then adjusted EPS has gone from $3.25 to an expected $6.44, and revenue from $19.6 billion to about $28 billion. A shareholder who owned the stock on the last day of 2024 has made 24% including dividends. The S&P 500 made 33%. Interactive Brokers, which competes hardest for Schwab's active traders, made 84%.
 
@@ -94,7 +95,7 @@ The gap between the business and the stock is not new. Rick Wurster became CEO o
 
 The usual explanation is that Schwab's earnings are a rate trade. Net interest revenue is 48% of revenue, the Fed raised rates on September 16, its first increase since 2023, and the last time rates rose, in 2022 and 2023, clients moved cash out and the stock lost about 40% between month-ends. I take that reading seriously and want to check it against the balance sheet. What the check turns up is narrower than the fear. The headline cash number is flattered by one product, and the pace at which Schwab adds cheap funding has slowed. It does not show clients leaving.
 
-This piece starts with the business and its segments. It then takes the cash and funding question, which is the debate that decides the stock, followed by the engine that gathers assets. After that come management's capital allocation and incentives, and valuation: what $89.73 already assumes, and what has to be true to earn 13% a year. Schwab reports the fourth quarter around January 21, and its 2027 scenario arrives the same day, so the three tests are close.
+This piece starts with the business and its segments. It then takes the cash and funding question, which is the debate that decides the stock, followed by the engine that gathers assets. After that come management's capital allocation and incentives, and valuation: what $94.06 already assumes, and what has to be true to earn 13% a year. Schwab reports the fourth quarter around January 21, and its 2027 scenario arrives the same day, so the three tests are close.
 
 ### Business Overview
 
@@ -389,41 +390,41 @@ In the Base, Investor Services revenue grows 5.8% a year and Advisor Services 7.
 
 | Case | Prob. | 3P | Investor Services growth / margin | Advisor Services growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Bull** | 25% | Plausible | +7.8% / 57.0% | +10.5% / 56.5% | -3.2% | $12.19 | 13.6% | 19.0× Adjusted EPS | $232 | 22.3% | 4.0% | The mid-teens framework holds: revenue ~8%/yr as advice, lending and trading replace NIM, adjusted pre-tax margin to ~57%, buybacks ~3.9% of shares a year; 19×. |
-| **Base** | 50% | Probable | +5.8% / 56.0% | +7.8% / 55.5% | -2.0% | $10.15 | 9.5% | 16.0× Adjusted EPS | $162 | 14.0% | 3.1% | NIM peaks near 3.3% in 2027 and settles ~3.1–3.2% by 2031; asset-linked fees compound ~10%; revenue ~6.3%/yr; expense ratio 46% to 44%; net buyback ~2%/yr; 16×, what a 23% return on equity, 4% growth and a 9.5% cost of equity justify. |
-| **Bear** | 25% | Probable | +2.5% / 41.5% | +4.5% / 41.0% | -0.4% | $5.84 | -2.0% | 12.0× Adjusted EPS | $70 | -3.4% | 1.1% | A 2022–23 rerun: rates cut back toward 2.5%, cash sorts into money funds and is replaced with wholesale funding, equities fall a quarter; NIM toward 2.6%, expenses sticky, margin back to the FY2024–25 range; capital goes to lending, not buybacks; 12×. |
-| **Priced-in (9.5%/yr)** | — | diagnostic | +4.5% / 50.3% | +6.5% / 49.8% | -1.4% | $8.27 | 5.1% | 16.0× Adjusted EPS | $132 | 9.5% | 3.1% | Solved along Bear → Base for 9.5%/yr |
-| **Hurdle (13%/yr)** | — | diagnostic | +5.5% / 54.7% | +7.5% / 54.2% | -1.9% | $9.70 | 8.5% | 16.0× Adjusted EPS | $155 | 13.0% | 3.1% | Solved along Bear → Base for 13%/yr |
-| **Probability-weighted** | 100% |  |  |  |  |  |  |  | $157 | 13.2% |  |  |
+| **Bull** | 25% | Plausible | +7.8% / 57.0% | +10.5% / 56.5% | -3.2% | $12.19 | 13.6% | 19.0× Adjusted EPS | $232 | 21.1% | 4.0% | The mid-teens framework holds: revenue ~8%/yr as advice, lending and trading replace NIM, adjusted pre-tax margin to ~57%, buybacks ~3.9% of shares a year; 19×. |
+| **Base** | 50% | Probable | +5.8% / 56.0% | +7.8% / 55.5% | -2.0% | $10.15 | 9.5% | 16.0× Adjusted EPS | $162 | 12.9% | 3.1% | NIM peaks near 3.3% in 2027 and settles ~3.1–3.2% by 2031; asset-linked fees compound ~10%; revenue ~6.3%/yr; expense ratio 46% to 44%; net buyback ~2%/yr; 16×, what a 23% return on equity, 4% growth and a 9.5% cost of equity justify. |
+| **Bear** | 25% | Probable | +2.5% / 41.5% | +4.5% / 41.0% | -0.4% | $5.84 | -2.0% | 12.0× Adjusted EPS | $70 | -4.4% | 1.1% | A 2022–23 rerun: rates cut back toward 2.5%, cash sorts into money funds and is replaced with wholesale funding, equities fall a quarter; NIM toward 2.6%, expenses sticky, margin back to the FY2024–25 range; capital goes to lending, not buybacks; 12×. |
+| **Priced-in (9.5%/yr)** | — | diagnostic | +4.8% / 51.7% | +6.8% / 51.2% | -1.5% | $8.69 | 6.2% | 16.0× Adjusted EPS | $139 | 9.5% | 3.1% | Solved along Bear → Base for 9.5%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +5.8% / 56.1% | +7.8% / 55.6% | -2.0% | $10.19 | 9.6% | 16.0× Adjusted EPS | $163 | 13.0% | 3.1% | Solved along Bear → Base for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  | $157 | 12.1% |  |  |
 
 *Annual return = price change to the FY2031 value plus today's 1.4% dividend yield. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved by the model along the Bear→Base path at a 16× exit. Per-share earnings are adjusted EPS. Source: author's model. Built with Claude.*
 
 | Return math |  |
 |---|---|
-| PW return/yr vs. hurdle | **13.2% (≥13%)**, of which 1.4% is the dividend yield. Entry ≤$91. 10-year Treasury 5.00%; the hurdle sits 8.0 points above it. |
-| Compounding at a flat multiple | Base per-share earnings growth 9.5% + 1.4% dividend = **10.9%**. Re-rating adds 3.1 points to the Base return (22% of it). |
+| PW return/yr vs. hurdle | **12.1% (<13%)**, of which 1.4% is the dividend yield. Entry ≤$90. 10-year Treasury 5.00%; the hurdle sits 8.0 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 9.5% + 1.4% dividend = **10.9%**. Re-rating adds 2.0 points to the Base return (16% of it). |
 | Optionality | None valued. |
-| Price-implied expectations | At 9.5%, spot needs $8.27 of per-share earnings in the terminal year (5.1% a year) at 16×. |
+| Price-implied expectations | At 9.5%, spot needs $8.69 of per-share earnings in the terminal year (6.2% a year) at 16×. |
 | EPV floor | $68 a share on 2026's earnings held flat ($11.2B ÷ 9.5% ÷ 1.73B), $44 on five-year average earnings (FY2022–26E). Growth pays for 24% of today's price on the first measure and 51% on the second. The Bear ($70) sits at the first because it keeps earnings roughly flat at 12×. |
 | Base rate / 3P | Revenue of $28B puts Schwab in the >$25B bucket, where 31.8% of companies grew sales at least 5% a year in real terms over five years and the median is 2.0% ([`compounding.md`](../../frameworks/compounding.md)). The Bull's 8.4% nominal (about 5.9% real) is plausible. The Base's 6.3% nominal (about 3.8% real) sits above the median, carried by asset-linked fees that compound with markets and 5%+ organic gathering; it is the part I would trim first if the cash test fails. Tiers: Bull plausible, Base probable, Bear probable. |
 | Terminal-growth check | Implied perpetual growth on owner earnings at 9.5%: Bull 4.0%; Base 3.1%; Bear 1.1%. All below the risk-free rate. |
-| Break-even and price-implied Bear odds | Break-even 26% against 25% assigned — ⚠️ **probability-fragile**; price-implied 46% at 9.5%. |
+| Break-even and price-implied Bear odds | Break-even 19% against 25% assigned — ⚠️ **probability-fragile**; price-implied 40% at 9.5%. |
 | Year ten | Still growing: client assets compound on 5%+ organic gathering plus market returns without needing retained capital, and 16× is a mature-financial multiple, so the terminal multiple is not doing the work. |
-| R/R | **7.2:1** (Bull +158% / Bear −22%) The ratio is flattered by a Bull worth 2.6× spot; the Bear sits only 22% below spot because I value it near current earnings power. |
+| R/R | **5.7:1** (Bull +146% / Bear −26%) The ratio is flattered by a Bull worth 2.6× spot; the Bear sits only 22% below spot because I value it near current earnings power. |
 
 *Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude.*
 
-Here is where the price stands. To earn an ordinary 9.5% from $89.73 at a 16 times exit, Schwab needs 2031 EPS of $8.27, which is 5.1% a year from 2026, a growth rate halfway between my Bear and my Base. In scenario terms the price implies a Bear probability of 46%. For an investor, that is a gloomy price. It assumes the cash and funding concerns are mostly right.
+Here is where the price stands. To earn an ordinary 9.5% from $94.06 at a 16 times exit, Schwab needs 2031 EPS of $8.69, which is 6.2% a year from 2026, a growth rate between my Bear and my Base, closer to the Base. In scenario terms the price implies a Bear probability of 40%. For an investor, that is a cautious price. It assumes the cash and funding concerns are about half right.
 
-To earn 13% a year, the stock needs $9.70, or 8.5% a year, which is a little below my Base. Weighted 25% Bull, 50% Base and 25% Bear, the value is $157 and the annual return including the dividend is 13.2%. The price at which the same case returns exactly 13% is $91, a little above where the stock trades. Of the Base return, about a fifth is re-rating from 13.9 to 16 times, so the compounding rate at a flat multiple is 10.9% a year, below the hurdle, and the verb leans on a modest multiple recovery. The break-even Bear probability is 26% against my 25%. That is the sense in which I call it fragile: just over one percentage point more of Bear weight turns Initiate into Watch. I will not pretend my probabilities are that precise, so the real content is that the stock is priced very close to where it earns the hurdle.
+To earn 13% a year, the stock needs $10.19, or 9.6% a year, which is a little below my Base. Weighted 25% Bull, 50% Base and 25% Bear, the value is $157 and the annual return including the dividend is 12.1%. The price at which the same case returns exactly 13% is $90, a little above where the stock trades. Of the Base return, about a fifth is re-rating from 13.9 to 16 times, so the compounding rate at a flat multiple is 10.9% a year, below the hurdle, and the verb leans on a modest multiple recovery. The break-even Bear probability is 19% against my 25%. That is the sense in which I call it fragile: just over one percentage point more of Bear weight turns Initiate into Watch. I will not pretend my probabilities are that precise, so the real content is that the stock is priced very close to where it earns the hurdle.
 
 ### Final Words
 
-Schwab is better at its business than at any time in its history, and the stock is down because the best part of the earnings story, free cash growing and NIM rising on its own, has slowed. The market is right to see that. It is wrong to price as if the cash were leaving, since money-fund balances were flat and the cash that left went into the market. At $89.73 the stock assumes about 5.1% a year of EPS growth, against 32% this year and 21% expected next. I assume 9.5% a year in the Base and have cut my value 8% since the last page.
+Schwab is better at its business than at any time in its history, and the stock is down because the best part of the earnings story, free cash growing and NIM rising on its own, has slowed. The market is right to see that. It is wrong to price as if the cash were leaving, since money-fund balances were flat and the cash that left went into the market. At $94.06 the stock assumes about 6.2% a year of EPS growth, against 32% this year and 21% expected next. I assume 9.5% a year in the Base and have cut my value 8% since the last page.
 
 What I have right is the direction of NIM, the quality of the franchise, the cost position and the integration. What I have to be careful about is the funding of lending, the long/short flows Schwab is now rationing, and a buyback that fell from $2.4 billion to $0.5 billion in two quarters while the stock fell. The valuation lands almost exactly on the hurdle, so the stock is neither cheap nor dear for a patient owner. It is fairly priced to earn what I need, with no margin for error beyond my assumption that the Bear is a one-in-four event.
 
-The three tests that would change my mind each resolve by January 21, 2027. Cash excluding long/short stays above $415 billion at the December 31 print. Q4 NIM prints at least 3.15% with a 2027 scenario that guides revenue growth to at least 8%. And core net new assets hold a 5% rate while the buyback returns to $1 billion. Any one failing takes the stock back to Watch at my numbers. The price at which the numbers work is about $91.
+The three tests that would change my mind each resolve by January 21, 2027. Cash excluding long/short stays above $415 billion at the December 31 print. Q4 NIM prints at least 3.15% with a 2027 scenario that guides revenue growth to at least 8%. And core net new assets hold a 5% rate while the buyback returns to $1 billion. Any one failing takes the stock back to Watch at my numbers. The price at which the numbers work is about $90.
 
 Here are the three tests, with their consequences fixed in advance:
 
@@ -533,10 +534,10 @@ Reflexive loops: activity, because revenue tracks market levels and trading, and
 |---|---|---|
 | ✅ Oct 15 | Q3 2026 and the Fall Business Update ([release](https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm)) | Tests 1 and 2 of the prior page resolved |
 | 📅 **Oct 27–28** | FOMC | A further hike would test the cash and NIM claims |
-| 📅 **Oct 29** | Schwab IMPACT conference | Advisor-facing; watch long/short and AI comments |
-| 📅 Early Nov | Q3 10-Q | Funding table, dynamic NII sensitivity, Item 1A diff |
-| 📅 Nov 13 | Ex-dividend, $0.32 | Yield 1.43% |
-| 📅 **Mid-Nov and mid-Dec** | October and November activity reports | Sweep cash, NNA after the long/short curbs: test 1 |
+| ✅ Oct 29 | Schwab IMPACT conference | Wurster: more long/short capacity via third parties and a proprietary product, no date |
+| ✅ Nov 6 | Q3 10-Q | Buyback $0.5B, bank loans $72.3B; the rate-sensitivity table was not read |
+| ✅ Nov 13 | Ex-dividend, $0.32 | Yield 1.43% |
+| ✅ Nov 13 · 📅 **mid-Dec** | October report out ($416.5B ex-long/short); November report due mid-December | Test 1: $415B line |
 | 📅 Dec 8–9 | FOMC | Management's July scenario assumed a December hike |
 | 📅 **Jan 21, 2027 (est.)** | Q4 2026 and the Winter Business Update with the 2027 scenario | All three tests |
 
@@ -546,10 +547,10 @@ Reflexive loops: activity, because revenue tracks market levels and trading, and
 
 | Signal | Read |
 |---|---|
-| Analysts | 24 polled, consensus Buy, mean target $117.59 (range $82–$147); post-print cuts at Morgan Stanley ($141 → $132), Goldman ($122 → $117), Deutsche ($130 → $125), BMO ($105 → $97, Hold); holds rose from 3 to 5 since September `[Analyst consensus]` |
+| Analysts | 24 polled, consensus Buy, mean target $117.59 (range $82–$147); post-print cuts at Morgan Stanley ($141 → $132), Goldman ($122 → $117), Deutsche ($130 → $125), BMO ($105 → $97, Hold); holds rose from 3 to 5 since September `[Analyst consensus]` (as of Oct 26; not refreshed Nov 29) |
 | Consensus EPS | FY2026 $6.44, FY2027 $7.81 `[Analyst consensus]` |
-| Short interest | 16.98M shares, 1.05% of float, −11.3% vs. the prior report, 2.1 days to cover (Oct 15) |
-| Insiders (90 days, Form 4) | 23 filings, all sales, no purchases, about $135M: co-chairmen Schwab and Bettinger, directors Schwab-Pomerantz and Sneed, five officers. One filing since September 23: Hathi, $0.49M at $97.80 |
+| Short interest | 16.98M shares, 1.05% of float, −11.3% vs. the prior report, 2.1 days to cover (Oct 15) (as of Oct 26; not refreshed Nov 29) |
+| Insiders (90 days, Form 4) | 30 filings in about 90 days, all sales, no purchases. Since October 26: co-chairman Schwab sold 356,975 shares for about $32.3M at $89.12–$93.01 (four filings, Oct 28–Nov 18) and Hathi $0.44M at $88.92 |
 
 *Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/schw/forecast/), [MarketBeat](https://www.marketbeat.com/stocks/NYSE/SCHW/short-interest/), [OpenInsider](http://openinsider.com/screener?s=SCHW&fd=90&xp=1&xs=1&cnt=100&page=1). Built with Claude.*
 

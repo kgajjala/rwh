@@ -69,7 +69,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [RIVN](wiki/tickers/RIVN/RIVN.md) | Active | 2026-10-31 | Record Q3, R2 the best seller, guide raised; but ~6%/yr dilution and a $1.1B quarterly burn mean $12.16 needs the Bull. PW return −3.4%. **Watch / Trim**; entry ≤$5.57. |
 | [RKT](wiki/tickers/RKT/RKT.md) | Active | 2026-11-29 | Watch/Trim: share gains are real, but at $15.06 the price pays for a recovery; PW EV $11.81 returns −4.7%/yr against the 13% hurdle. |
 | [SBUX](wiki/tickers/SBUX/SBUX.md) | Active | 2026-10-31 | Q4 cleared every bar and FY27 EPS is guided $3.15–3.25, but at 32× the price still needs near-Bull margins. PW return 4.4% vs 13%. **Watch / Hold**; entry ≤$69. |
-| [SCHW](wiki/tickers/SCHW/SCHW.md) | Active | 2026-10-26 | Record Q3 but the NIM exit guide fell; after the 22% pullback the PW case returns 13.2%/yr, a thin pass. **Initiate** (fragile); entry ≤$91. |
+| [SCHW](wiki/tickers/SCHW/SCHW.md) | Active | 2026-11-29 | **Watch** (≤$90). Value unchanged at $157, but a 4.8% rally cuts PW return to 12.1%/yr vs the 13% hurdle; October cash ex-long/short sits $1.5B above the test line. |
 | [SHOP](wiki/tickers/SHOP/SHOP.md) | Active | 2026-11-05 | 🟡 **Watch (entry ≤$113) / Hold** — Q3 grew 32% and every new agent checks out on Shop Pay, but ≈80× owner earnings pays 6.4%/yr vs 13%. |
 | [SKYD](wiki/tickers/SKYD/SKYD.md) | Active | 2026-11-18 | Bought Warner Bros. Discovery with $87B of debt; synergies roughly cover the new $6B interest bill. PW return 6.5%/yr vs 13%. **Watch / Hold**; entry ≤$5.04. |
 | [SN](wiki/tickers/SN/SN.md) | Active | 2026-11-29 | Excellent growth business (sales +21%) at 35× adjusted EPS, 0.3% off its high; PW EV $182 returns −5.1%/yr vs 13% hurdle. **Watch** ≤$99 / Trim. |

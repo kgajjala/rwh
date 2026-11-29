@@ -3,12 +3,12 @@
   "ticker": "SCHW",
   "company": "The Charles Schwab Corporation",
   "title": "Schwab: A Record Quarter and the Cash Under It",
-  "dek": "Adjusted EPS rose 29% in the third quarter and the stock is 22% below its August high. The market is worried about cash, and the numbers back part of that worry. What does $89.73 already assume?",
-  "date": "2026-10-26",
-  "date_long": "October 26, 2026",
+  "dek": "Adjusted EPS rose 29% in the third quarter and the stock is 18% below its August high. The market is worried about cash, and October's numbers back part of that worry. What does $94.06 already assume?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
   "status": "Active",
-  "price": 89.73,
-  "price_note": "Oct 26, 2026 close, cross-checked on StockAnalysis",
+  "price": 94.06,
+  "price_note": "Nov 27, 2026 close, cross-checked on Yahoo Finance chart data",
   "price_url": "https://finance.yahoo.com/quote/SCHW/",
   "range52": [
    83.96,
@@ -28,28 +28,28 @@
   "report_path": "../SCHW.md"
  },
  "verdict": {
-  "sentence": "Schwab printed a record quarter and guided its net interest margin lower, so I cut my value 8%; the price fell 11% over the same weeks, and the probability-weighted case now pays [[pw_return]] a year against the 13% hurdle, a pass by a thin margin.",
+  "sentence": "Schwab's value is unchanged but the stock rose 4.8% to $94.06, so the probability-weighted case now pays [[pw_return]] a year against the 13% hurdle, a miss, while October's cash excluding long/short credits sits $1.5B above the line that would cut my value.",
   "non_holder": {
-   "emoji": "🟢",
-   "verb": "Initiate (entry ≤[[entry]], probability-fragile)"
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
   },
   "holder": {
-   "emoji": "🟢",
-   "verb": "Add"
+   "emoji": "🟡",
+   "verb": "Hold"
   },
-  "breaks_if": "sweep cash excluding the long/short credits (Q3: $429.5B) falls below ~$415B at December 31 while the Fed is still hiking, or Q4 NIM prints under 3.15%.",
+  "breaks_if": "sweep cash excluding the long/short credits (October: $416.5B; Q3: $429.5B) falls below ~$415B at December 31 while the Fed is still hiking, or Q4 NIM prints under 3.15%.",
   "multiple_label": "FY26E adj P/E",
-  "multiple": "≈13.9×",
+  "multiple": "≈14.6×",
   "bait": "Double (B+A)",
   "moat": "Wide, stable",
-  "next": "Oct 29 IMPACT · Jan 21 (Q4, est.)",
+  "next": "Nov activity report (mid-Dec) · Jan 21 (Q4, est.)",
   "price_implies": "~[[Priced-in.cagr]] EPS growth"
  },
- "call": "The market is selling a record. Third-quarter adjusted EPS rose 29% to $1.69 and revenue 17%, and the stock fell 2.7% on the day, 7.5% over three sessions and is now 22% below its August high. It is reacting to a real change. Management moved full-year revenue and NIM to the low end of its July ranges, and the 25 to 30 bps of year-over-year NIM expansion the CFO described puts Q4 near 3.15 to 3.20%, about 10 bps under the 3.25 to 3.30% given in July. The headline sweep-cash figure hides the cause. Cash rose $7.1B only because long/short short credits rose $19.6B; without them it fell $12.5B in the quarter and is up 1.6% in a year while client assets grew 15%. Money-fund balances were flat and clients put cash into the market, so this is not 2023, but NIM now depends on old assets repricing, not on free cash growing.\n\nI cut my five-year value 8%: Base EPS [[Base.eps]] at 16×, a multiple I now derive from a 9.5% cost of equity. The price fell further than the value, so the probability-weighted case returns [[pw_return]] and clears 13% at [[entry]]. The price asks for only [[Priced-in.cagr]] a year of EPS growth, against [[Base.cagr]] in my Base. The verb is probability-fragile: the break-even Bear odds are [[breakeven_bear]] against 25% assigned. December's cash balance excluding long/short settles it. The buyback fell to $0.5B at about $106 a share in the quarter, which keeps the Outsider grade at Steward.",
+ "call": "The market is no longer selling the record. Third-quarter adjusted EPS rose 29% to $1.69 and revenue 17%; the stock fell to $88.05 on October 30, then recovered 7% to $94.06 and is 18% below its August high. The reasons for the October worry are intact. Management moved full-year revenue and NIM to the low end of its July ranges, and the CFO's 25 to 30 bps of year-over-year NIM expansion puts Q4 near 3.15 to 3.20%. The headline sweep-cash figure hides the cause: cash excluding long/short short credits fell $12.5B in the third quarter, and the October report shows a further $13.0B fall to $416.5B, $1.5B above the line of my first test, while the short credits themselves kept rising. October is seasonal and core flow was a strong 6.0% annualized, so this is not 2023, but NIM depends on old assets repricing, not on free cash growing.\n\nMy five-year value is unchanged: Base EPS [[Base.eps]] at 16×, a multiple derived from a 9.5% cost of equity. The price rose 4.8% and the probability-weighted case returns [[pw_return]], below 13%, so the verb is Watch until the price is at [[entry]] or the evidence improves. At $94.06 the price asks for [[Priced-in.cagr]] a year of EPS growth, against [[Base.cagr]] in my Base. December's cash balance excluding long/short settles the first test. The buyback was $0.5B in the third quarter at about $106 a share, which keeps the Outsider grade at Steward.",
  "tests": [
   {
    "claim": "That cash holds without the long/short balances.",
-   "test": "transactional sweep cash less long/short short credits (Q3: $429.5B; June: $442.0B) stays at or above $415B at December 31 (Jan 21 release) and in the October and November monthly reports.",
+   "test": "transactional sweep cash less long/short short credits (Oct: $416.5B; Q3: $429.5B; June: $442.0B) stays at or above $415B at December 31 (Jan 21 release) and in the October and November monthly reports.",
    "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]**, entry falls to [[test1.entry]].",
    "shift": {
     "from": "Base",
@@ -78,6 +78,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "October activity report: cash ex-long/short at $416.5B, and a price above the entry",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "That cash holds without the long/short balances (≥$415B at December 31)",
+     "result": "pending",
+     "evidence": "October sweep cash $485.8B less short credits $69.3B is $416.5B, down $13.0B in a month and $1.5B above the line; the short credits rose $6.0B after the September curbs"
+    },
+    {
+     "test": "That NIM reaches the guided exit rate on stable funding costs (Q4 NIM ≥3.15%)",
+     "result": "pending",
+     "evidence": "no new NIM data until the January 21 release; Schwab issued $3.0B of senior notes at 5.3–5.7% on November 12"
+    },
+    {
+     "test": "That asset gathering and capital return both hold",
+     "result": "pending",
+     "evidence": "October core net new assets $66.5B, about 6.0% annualized and +50% year over year; the Q4 buyback and Advisor Services split are not yet visible"
+    }
+   ]
+  },
   {
    "date": "2026-10-26",
    "title": "Record Q3, a lower NIM exit rate, and a stock down 7.5% in three sessions",
@@ -1490,24 +1512,24 @@
      "A further hike would test the cash and NIM claims"
     ],
     [
-     "📅 **Oct 29**",
+     "✅ Oct 29",
      "Schwab IMPACT conference",
-     "Advisor-facing; watch long/short and AI comments"
+     "Wurster: more long/short capacity via third parties and a proprietary product, no date"
     ],
     [
-     "📅 Early Nov",
+     "✅ Nov 6",
      "Q3 10-Q",
-     "Funding table, dynamic NII sensitivity, Item 1A diff"
+     "Buyback $0.5B, bank loans $72.3B; the rate-sensitivity table was not read"
     ],
     [
-     "📅 Nov 13",
+     "✅ Nov 13",
      "Ex-dividend, $0.32",
      "Yield 1.43%"
     ],
     [
-     "📅 **Mid-Nov and mid-Dec**",
-     "October and November activity reports",
-     "Sweep cash, NNA after the long/short curbs: test 1"
+     "✅ Nov 13 · 📅 **mid-Dec**",
+     "October report out ($416.5B ex-long/short); November report due mid-December",
+     "Test 1: $415B line"
     ],
     [
      "📅 Dec 8–9",
@@ -1530,7 +1552,7 @@
    "rows": [
     [
      "Analysts",
-     "24 polled, consensus Buy, mean target $117.59 (range $82–$147); post-print cuts at Morgan Stanley ($141 → $132), Goldman ($122 → $117), Deutsche ($130 → $125), BMO ($105 → $97, Hold); holds rose from 3 to 5 since September `[Analyst consensus]`"
+     "24 polled, consensus Buy, mean target $117.59 (range $82–$147); post-print cuts at Morgan Stanley ($141 → $132), Goldman ($122 → $117), Deutsche ($130 → $125), BMO ($105 → $97, Hold); holds rose from 3 to 5 since September `[Analyst consensus]` (as of Oct 26; not refreshed Nov 29)"
     ],
     [
      "Consensus EPS",
@@ -1538,11 +1560,11 @@
     ],
     [
      "Short interest",
-     "16.98M shares, 1.05% of float, −11.3% vs. the prior report, 2.1 days to cover (Oct 15)"
+     "16.98M shares, 1.05% of float, −11.3% vs. the prior report, 2.1 days to cover (Oct 15) (as of Oct 26; not refreshed Nov 29)"
     ],
     [
      "Insiders (90 days, Form 4)",
-     "23 filings, all sales, no purchases, about $135M: co-chairmen Schwab and Bettinger, directors Schwab-Pomerantz and Sneed, five officers. One filing since September 23: Hathi, $0.49M at $97.80"
+     "30 filings in about 90 days, all sales, no purchases. Since October 26: co-chairman Schwab sold 356,975 shares for about $32.3M at $89.12–$93.01 (four filings, Oct 28–Nov 18) and Hathi $0.44M at $88.92"
     ]
    ],
    "note": "Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/schw/forecast/), [MarketBeat](https://www.marketbeat.com/stocks/NYSE/SCHW/short-interest/), [OpenInsider](http://openinsider.com/screener?s=SCHW&fd=90&xp=1&xs=1&cnt=100&page=1). Built with Claude."

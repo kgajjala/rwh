@@ -64,7 +64,7 @@
 | 9e | DIS | Moderate | Single (I) | PW EV $175 vs. $127.24 = **+37%**; **8.1%/yr vs the 13% hurdle**; R/R 2.7:1. Stock at its high | 🟡 **Watch (entry ≤$102) / Hold** | Q1 FY2027 — early Feb 2027 |
 | 9f | ONON | Moderate | Double (B+A) | PW EV $57 vs. $31.79 = **+80%**; **12.5%/yr vs the 13% hurdle** (fragile); R/R 5.9:1. Q3 beat refund-flattered | 🟡 **Watch (entry ≤$31) / Hold** | Cloudsurfer 3 wide release Jan 2027; Q4 early Mar 2027 |
 | 9g | CHWY | **Moderate** | **Double** (B+A) | PW EV $34.70 vs. $18.27 = **+90%**; **13.7%/yr vs the 13% hurdle** — clears by 70 bps; the return is margin expansion, not re-rating, and BC Partners (44%) has a live shelf | 🟢 **Initiate (entry ≤$18.83) / Add** | 📅 Q3 FY2026 — ~Dec 9, 2026 |
-| 9h | SCHW | **Moderate** | **Double** (B+A) | PW EV $157 vs. $89.73 = **+75%** + 1.43% yield; **13.2%/yr vs the 13% hurdle**, probability-fragile (break-even Bear 26% vs 25%). Record Q3, NIM exit guide cut; sweep cash ex-long/short −$12.5B | 🟢 **Initiate (entry ≤$91) / Add** | 📅 Oct 29 IMPACT; Q4 + 2027 scenario ~Jan 21, 2027 |
+| 9h | SCHW | **Moderate** | **Double** (B+A) | PW EV $157 vs. $94.06 = **+67%**; **12.1%/yr vs the 13% hurdle**; R/R 5.7:1. Cash ex-long/short near test line | 🟡 **Watch (entry ≤$90) / Hold** | Nov activity report mid-Dec; Q4 ~Jan 21, 2027 |
 | 10 | NKE | Moderate (held — China diagnosis clarified, near-term deliberately worse) | Double (B+A, Moderate) | PW EV $44.55 vs. $37.32 = **+19%** + 4.4% yield; **8.0%/yr vs the 13% hurdle**; R/R 2.4:1. FY27 EPS reset; dividend > EPS | 🟡 **Watch (entry ≤$29) / Hold** | Q2 FY2027 — mid-Dec 2026 |
 | 10b | INTU | **Moderate** *(was Moderate-High)* | **Double** (B+I-Mod-Strong; A+T-Mod) | PW EV $515 vs. $271.94 = **+89%**; **19.3%/yr vs the 13% hurdle**; R/R 10.4:1. Credit Karma guide cut | 🟢 **Initiate (entry ≤$340) / Add** | Q2 FY2027 — Feb 2027; tax season late Jan |
 | 10c | DKS | **Moderate** | **Double** (A+T) | PW EV $228 vs. $164.41 = **+39%** + 3.04% yield; **9.8%/yr vs the 13% hurdle**. Q3 raised the DICK'S guide and spent $903M of the new notes on stock at $134; the stock rose 23% to about my Base | 🟡 **Watch (entry ≤$142) / Hold** | 📅 Q4 + FY2027 outlook, Mar 9, 2027 |
@@ -237,7 +237,7 @@
 | LLY | **$1,392.38** (11/27/26) | $651 (25%) | $1,491 (50%) | $2,145 (25%) | **~$1,445** | **+4% (5yr); 1.2%/yr vs 13% hurdle; R/R 1.0:1** |
 | HOOD | **$67.12** (11/27/26) | $27 (30%) | $79 (45%) | $144 (25%) | **~$85** (incl. +$6 Chain/international line) | **+27% (5yr); 5.0%/yr vs 13% hurdle; R/R 1.9:1** |
 | UNH | **$349.91** (11/18/26) | $278 (30%) | $513 (50%) | $706 (20%) | **~$471** (incl. −$10 CRUSH line) | **+35% (5yr); 8.8%/yr vs 13% hurdle; R/R 5.0:1** |
-| SCHW | **$89.73** (10/26/26) | $70 (25%) | $162 (50%) | $232 (25%) | **~$157** | **+75% (5yr); 13.2%/yr vs 13% hurdle; R/R 7.2:1** |
+| SCHW | **$94.06** (11/27/26) | $70.0 (25%) | $162.4 (50%) | $231.6 (25%) | **~$157** | **+67% (5yr); 12.1%/yr vs 13% hurdle; R/R 5.7:1** |
 | RKT | **$15.06** (11/27/26) | $2.89 (25%) | $11.04 (50%) | $22.27 (25%) | **~$11.81** | **−22% (5yr); −4.7%/yr vs 13% hurdle; R/R 0.6:1** |
 | SHOP | **$153.03** (11/4/26) | $77 (25%) | $208 (50%) | $324 (25%) | **~$208** | **+36% (5yr); 6.4%/yr vs 13% hurdle; R/R 2.2:1** |
 | DASH | $178.26 | $64 (25%) | $237 (50%) | $425 (25%) | ~$241 | +35% (5yr, 6.2%/yr); R/R 2.2:1 |

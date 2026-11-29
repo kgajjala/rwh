@@ -27,3 +27,10 @@ Schwab (CIK 0000316709). Inventory kept so a later session knows what is stored 
 - **Short interest** from MarketBeat (FINRA data, settlement Oct 15, 2026).
 - **IR events page** (aboutschwab.com/schwabevents) not fetched; forward dates (IMPACT Oct 29, Winter Business Update January 2027) from Yahoo and the call.
 - WebFetch returns summaries, not verbatim text, for sec.gov pages; a browser read of the page text was used for the call transcript.
+
+## Gaps (logged 2026-11-29)
+
+- **Q3 10-Q** (filed Nov 6) read through WebFetch summaries only: Part II Item 2 repurchase table (October buyback), dynamic NII sensitivity and Item 1A diff not retrieved. Extract in filings/2026-11_8-K-Nov12_and_Form4-sweep_EXTRACT.txt.
+- **October activity report** read from a Finviz repost (Business Wire/Morningstar 403); Advisor Services NNA split for October not retrieved.
+- **IMPACT keynote (Oct 28-29)**: trade-press summaries only (WealthManagement, InvestmentNews); no transcript.
+- **Short interest, analyst rating/target changes, consensus EPS**: MarketBeat 403 to WebFetch; not refreshed since Oct 26. Form 4s from OpenInsider, not XML.

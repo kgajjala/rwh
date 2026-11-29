@@ -1,0 +1,6 @@
+EXTRACT (labelled, not verbatim) - Schwab Monthly Activity Report, October 2026, Business Wire Nov 13 2026 7:45 AM.
+Source: https://finviz.com/news/422599/schwab-reports-monthly-activity-highlights (repost); morningstar.com Business Wire link returned 403.
+Core net new assets $66.5B (+50% y/y; record October). Total net new assets $65.9B. Total client assets $13,267.4B (+12% y/y, ~flat vs Sept).
+Daily average trades 10,577K. New brokerage accounts 409K. Banking accounts 2,450K. Margin balances $196.7B. Short credits $69.3B (footnote 4).
+Transactional sweep cash $485.8B, down $7.0B (heavy client net purchasing, seasonal advisory-fee payments, partly offset by NNA). Money market funds $701.3B.
+Long/short margin loans $66.7B (per search summary). Derived: sweep cash ex short credits = 485.8 - 69.3 = $416.5B (Sept: 492.8 - 63.3 = 429.5).

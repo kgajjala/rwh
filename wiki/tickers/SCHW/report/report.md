@@ -2,7 +2,7 @@
 
 ::updates
 
-On October 15, Schwab reported the best quarter in its history. Adjusted earnings per share were $1.69, up 29%. Revenue was $7.2 billion, up 17%. Clients added a record $192 billion of net new assets. The stock closed down 2.7% that day, and down 7.5% from the pre-print close three sessions later. It is $89.73 now, 22% below its August high, at 13.9 times the $6.44 of adjusted earnings expected for 2026.
+On October 15, Schwab reported the best quarter in its history. Adjusted earnings per share were $1.69, up 29%. Revenue was $7.2 billion, up 17%. Clients added a record $192 billion of net new assets. The stock closed down 2.7% that day, and down 7.5% from the pre-print close three sessions later. It closed at $89.73 on October 26 and at $94.06 on November 27, 18% below its August high, at 14.6 times the $6.44 of adjusted earnings expected for 2026 (the consensus as of October 26).
 
 The gap between the business and the stock is not new. Rick Wurster became CEO on January 1, 2025, taking over from Walt Bettinger, who stays as co-chairman with the founder, Charles Schwab. Since then adjusted EPS has gone from $3.25 to an expected $6.44, and revenue from $19.6 billion to about $28 billion. A shareholder who owned the stock on the last day of 2024 has made 24% including dividends. The S&P 500 made 33%. Interactive Brokers, which competes hardest for Schwab's active traders, made 84%.
 
@@ -10,7 +10,7 @@ The gap between the business and the stock is not new. Rick Wurster became CEO o
 
 The usual explanation is that Schwab's earnings are a rate trade. Net interest revenue is 48% of revenue, the Fed raised rates on September 16, its first increase since 2023, and the last time rates rose, in 2022 and 2023, clients moved cash out and the stock lost about 40% between month-ends. I take that reading seriously and want to check it against the balance sheet. What the check turns up is narrower than the fear. The headline cash number is flattered by one product, and the pace at which Schwab adds cheap funding has slowed. It does not show clients leaving.
 
-This piece starts with the business and its segments. It then takes the cash and funding question, which is the debate that decides the stock, followed by the engine that gathers assets. After that come management's capital allocation and incentives, and valuation: what $89.73 already assumes, and what has to be true to earn 13% a year. Schwab reports the fourth quarter around January 21, and its 2027 scenario arrives the same day, so the three tests are close.
+This piece starts with the business and its segments. It then takes the cash and funding question, which is the debate that decides the stock, followed by the engine that gathers assets. After that come management's capital allocation and incentives, and valuation: what $94.06 already assumes, and what has to be true to earn 13% a year. Schwab reports the fourth quarter around January 21, and its 2027 scenario arrives the same day, so the three tests are close.
 
 ## Business Overview {#overview}
 
@@ -147,13 +147,13 @@ In the Base, Investor Services revenue grows [[base_is_g]] a year and Advisor Se
 
 ::return_math
 
-Here is where the price stands. To earn an ordinary 9.5% from $89.73 at a 16 times exit, Schwab needs 2031 EPS of [[Priced-in.eps]], which is [[Priced-in.cagr]] a year from 2026, a growth rate halfway between my Bear and my Base. In scenario terms the price implies a Bear probability of [[implied_bear]]. For an investor, that is a gloomy price. It assumes the cash and funding concerns are mostly right.
+Here is where the price stands. To earn an ordinary 9.5% from $94.06 at a 16 times exit, Schwab needs 2031 EPS of [[Priced-in.eps]], which is [[Priced-in.cagr]] a year from 2026, a growth rate between my Bear and my Base, closer to the Base. In scenario terms the price implies a Bear probability of [[implied_bear]]. For an investor, that is a cautious price. It assumes the cash and funding concerns are about half right.
 
 To earn 13% a year, the stock needs [[Hurdle.eps]], or [[Hurdle.cagr]] a year, which is a little below my Base. Weighted 25% Bull, 50% Base and 25% Bear, the value is [[pw_ev]] and the annual return including the dividend is [[pw_return]]. The price at which the same case returns exactly 13% is [[entry]], a little above where the stock trades. Of the Base return, about a fifth is re-rating from 13.9 to 16 times, so the compounding rate at a flat multiple is [[compounding]] a year, below the hurdle, and the verb leans on a modest multiple recovery. The break-even Bear probability is [[breakeven_bear]] against my 25%. That is the sense in which I call it fragile: just over one percentage point more of Bear weight turns Initiate into Watch. I will not pretend my probabilities are that precise, so the real content is that the stock is priced very close to where it earns the hurdle.
 
 ## Final Words {#final}
 
-Schwab is better at its business than at any time in its history, and the stock is down because the best part of the earnings story, free cash growing and NIM rising on its own, has slowed. The market is right to see that. It is wrong to price as if the cash were leaving, since money-fund balances were flat and the cash that left went into the market. At $89.73 the stock assumes about [[Priced-in.cagr]] a year of EPS growth, against 32% this year and 21% expected next. I assume [[Base.cagr]] a year in the Base and have cut my value 8% since the last page.
+Schwab is better at its business than at any time in its history, and the stock is down because the best part of the earnings story, free cash growing and NIM rising on its own, has slowed. The market is right to see that. It is wrong to price as if the cash were leaving, since money-fund balances were flat and the cash that left went into the market. At $94.06 the stock assumes about [[Priced-in.cagr]] a year of EPS growth, against 32% this year and 21% expected next. I assume [[Base.cagr]] a year in the Base and have cut my value 8% since the last page.
 
 What I have right is the direction of NIM, the quality of the franchise, the cost position and the integration. What I have to be careful about is the funding of lending, the long/short flows Schwab is now rationing, and a buyback that fell from $2.4 billion to $0.5 billion in two quarters while the stock fell. The valuation lands almost exactly on the hurdle, so the stock is neither cheap nor dear for a patient owner. It is fairly priced to earn what I need, with no margin for error beyond my assumption that the Bear is a one-in-four event.
 

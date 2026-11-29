@@ -4,6 +4,16 @@ Append-only event log. Newest first.
 
 ---
 
+## [2026-11-29] — No Material Events
+
+**Window**: 2026-10-24 → 2026-11-29
+**Snapshot**: price $276.29 (Nov 27 close, −15.1% vs the $325.43 on the page) · 52-wk $118.30–$384.56, 59th %ile, −28.2% from high · short interest not re-pulled (gap) · consensus not re-pulled (gap)
+**Dismissed**: no 8-K filed in the window (EDGAR submissions index); Q3 FY2027 prints Dec 2, so the three tests stay Pending. Product launches (Business Ontology, Cortex AI Gateway, Nov 3) are not disclosed financials. Form 4 sales continue the pattern already on the page: Slootman about $84M (300k shares, Nov 17-19 range $270–$296, option exercise then sale), Dageville about $28M (100k shares, Nov 4 and Nov 18), Kleinerman about $3M, small Speiser tax-style sales; no open-market purchases. Stock fell 7.2% on Nov 5 and 7.3% on Oct 30 with no company news. Headlines on an Anthropic deal and a raised outlook are the Dec 2025 and Sep 2026 events already ingested.
+
+**Recommendation**: Unchanged. At $276.29 the PW EV $241 is −12.7% from spot and returns about −2.7%/yr against the 13% hurdle; entry (≤$131) is unchanged, so Watch / Trim holds (spot sits inside the $241–$396 Trim zone). Bear $105 is −62% from spot, Bull $396 is +43%, about 0.7:1 at this spot. **Next trigger**: 📅 Q3 FY2027, December 2, 2026 (tests 1 and 2).
+
+---
+
 ## [2026-10-24] — Initial ingest (Workflow A, schema v7.0)
 
 **Trigger**: User request to add SNOW to the tracker with a full analysis, specifically asking what caused the stock's collapse at the onset of powerful LLMs and what drove the recovery.

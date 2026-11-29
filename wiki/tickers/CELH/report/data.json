@@ -1,0 +1,1334 @@
+{
+ "meta": {
+  "ticker": "CELH",
+  "company": "Celsius Holdings, Inc.",
+  "title": "Celsius: Retail Sales Up 15%. Why Is EBITDA Down?",
+  "dek": "Since PepsiCo took over its distribution in August 2022, Celsius has grown revenue about fivefold and bought two brands, yet the stock is flat. Retail sales of its portfolio rose 15% in the third quarter while adjusted EBITDA fell 3%. Does growth at the register reach the income statement?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 30.21,
+  "price_note": "Nov 27, 2026 close, half-day session (Yahoo, cross-checked StockAnalysis $30.21)",
+  "price_url": "https://finance.yahoo.com/quote/CELH/",
+  "range52": [
+   23.56,
+   59.31
+  ],
+  "type": "Consumer staples: multi-brand functional energy drinks (three brands, one distributor)",
+  "stage": "Scaling, acquisition-built; organic growth uneven",
+  "cyclical": "No (margin follows aluminum and diesel, demand does not)",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#1a4f9e",
+   "dark": "#86b6ef"
+  },
+  "html_name": "CELH-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../CELH.md"
+ },
+ "verdict": {
+  "sentence": "Celsius sells about one in five energy drinks in the United States and its retail sales are still growing 15%, but PepsiCo's system takes a larger share of each retail dollar every quarter and the flagship brand is shrinking; the probability-weighted value is [[pw_ev]], [[pw_return]] a year against the 13% hurdle, so non-holders wait for [[entry]] and holders hold.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "revenue per retail dollar keeps falling below 50% while gross margin stays under 47% into the second quarter of 2027: PepsiCo's system is then keeping the growth, and the Bear, not the Base, describes the business.",
+  "multiple_label": "FY26E adj P/E",
+  "multiple": "20.7× (EV/EBITDA ≈11.6×) [Derived]",
+  "bait": "Double (B Strong, I Moderate)",
+  "moat": "Narrow, stable",
+  "next": "Q4/FY2026 results and first 2027 outlook (late Feb 2027)",
+  "price_implies": "~[[Priced-in.cagr]] EPS growth at 10%",
+  "compounding": "[[compounding]] (Base EPS; re-rating [[rerating]]/yr)"
+ },
+ "call": "Celsius has fallen from a $56.69 close on January 20 to [[price]], and 25 analysts still rate it a consensus Buy with a mean target of $41.59 [Analyst consensus]. I think the market has the business right and the margin wrong. Retail sales of the portfolio rose 14.7% in the third quarter, but each retail dollar now brings Celsius 51 cents of revenue, down from 55 in the fourth quarter, and gross margin fell from 51.3% to 46.8% in a year. That is why adjusted EBITDA fell 3% on 15% retail growth. My Base lets revenue grow about 7% a year, takes the blended operating margin from 19.6% to about 22%, and retires 2% of the shares a year; that compounds adjusted EPS at [[compounding]] a year to [[Base.eps]] in 2031, worth [[Base.value]] at 18×. At [[price]] and 20.7× this year's adjusted EPS, the price needs [[Priced-in.eps]] to earn 10% a year, which is my Base. The probability-weighted value is [[pw_ev]], or [[pw_return]] a year, short of the hurdle by three and a half points; the multiple falls from 20.7× to 18× in my Base, so the shortfall is not re-rating, it is margin that has not arrived yet. The break-even Bear odds are [[breakeven_bear]] against the [[Bear.prob]] I assign, so the call is not probability-fragile. In May I rated it Watch / Initiate small on a $52 value that assumed gross margin back in the low 50s in the second half of 2026; it printed 48.1% and 46.8%. The next print, in late February, settles most: whether CELSIUS stops shrinking and whether management still believes in a 2027 margin walk.",
+ "tests": [
+  {
+   "claim": "That the CELSIUS brand stops shrinking in 2027.",
+   "test": "CELSIUS brand net revenue in **Q1 2027** (reported in **May 2027**) is at least the **$348M** of Q1 2026 ([Q1 2026 release](https://ir.celsiusholdingsinc.com/news/news-details/2026/Celsius-Holdings-Reports-First-Quarter-2026-Financial-Results/default.aspx), [Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]])."
+  },
+  {
+   "claim": "That gross margin turns up in 2027.",
+   "test": "gross margin in **Q2 2027** (reported in **August 2027**) is at least **49.0%**, against 48.1% in Q2 2026 ([Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm)).",
+   "shift": {
+    "case": "Base",
+    "value": 43.0
+   },
+   "if_fail": "the Base blended margin settles near 20.5%, not 22% (Base $43; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]** (entry [[test2.entry]])."
+  },
+  {
+   "claim": "That Alani Nu's retail growth reaches the income statement.",
+   "test": "Alani Nu reported net sales in **Q2 2027** (reported in **August 2027**) are at least **$419M**, +15% on Q2 2026's $364M, the quarter the CFO said the scanner and reported figures should line up ([Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf)).",
+   "shift": {
+    "from": "Bull",
+    "to": "Base",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Base (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]** (entry [[test3.entry]])."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q2, Q3 and the Pepsi system: a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "CELSIUS brand revenue grows <5% two quarters running (thesis break)",
+     "result": "fail",
+     "evidence": "Brand revenue −12% in Q2 and −6% in Q3; scans −2% and −7%. Management: \"We went too deep on the CELSIUS rationalization.\""
+    },
+    {
+     "test": "Alani Nu growth below +20% two quarters running",
+     "result": "pass",
+     "evidence": "Reported +21% in Q2 and +24% in Q3; tracked retail +56% and +58%"
+    },
+    {
+     "test": "Gross margin back above 50% in Q3 or Q4 2026",
+     "result": "fail",
+     "evidence": "48.1% in Q2, 46.8% in Q3; full year guided to \"the high 40s\""
+    },
+    {
+     "test": "PepsiCo changes distribution terms or distances itself",
+     "result": "pass",
+     "evidence": "Captaincy kept; May 21 channel amendment moved more Alani Nu territory to Pepsi; Pepsi still holds two board seats and 65% of Q3 revenue"
+    },
+    {
+     "test": "FY2026 revenue at or above $3.2B (consensus not cut >7%)",
+     "result": "pending",
+     "evidence": "No guide issued; nine months $2.448B, consensus $3.19B after a Q4 the CFO called the hardest comparison"
+    },
+    {
+     "test": "Cannibalization of CELSIUS by Alani Nu confirmed",
+     "result": "pending",
+     "evidence": "Management points to incremental consumers; the CELSIUS fall is tied to SKU cuts, and no overlap data has been given"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Q3 2026 earnings release, Ex-99.1 (Nov 5, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm"
+  },
+  {
+   "label": "Q3 2026 Form 10-Q (Nov 5, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call transcript (IR PDF, S&P Global)",
+   "url": "https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf"
+  },
+  {
+   "label": "Q3 2026 investor presentation",
+   "url": "https://s203.q4cdn.com/427437840/files/content_files/CELH-Q3-2026-Investor-Presentation.pdf"
+  },
+  {
+   "label": "Q2 2026 earnings call transcript (IR PDF, S&P Global)",
+   "url": "https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf"
+  },
+  {
+   "label": "Q2 2026 earnings release (Aug 6, 2026, Business Wire via Finviz)",
+   "url": "https://finviz.com/news/378263/celsius-holdings-reports-second-quarter-2026-financial-results"
+  },
+  {
+   "label": "June 2, 2026 conference fireside transcript (IR)",
+   "url": "https://s203.q4cdn.com/427437840/files/doc_events/2026/Jun/02/3532355_32343826_1999610491_3745049_Transcript_EditedCopy_20260602172442.pdf"
+  },
+  {
+   "label": "September 8, 2026 conference fireside transcript (IR)",
+   "url": "https://s203.q4cdn.com/427437840/files/doc_events/2026/09/19071_32343826_2017499879_3810129_Transcript_EditedCopy_20260909004127-1.pdf"
+  },
+  {
+   "label": "FY2025 Form 10-K (Mar 2, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000134176626000024/celh-20251231.htm"
+  },
+  {
+   "label": "FY2025 results release (Feb 26, 2026)",
+   "url": "https://ir.celsiusholdingsinc.com/news/news-details/2026/Celsius-Holdings-Reports-Full-Year-2025-and-Fourth-Quarter-Financial-Results/default.aspx"
+  },
+  {
+   "label": "2026 proxy statement, DEF 14A (Apr 14, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm"
+  },
+  {
+   "label": "SEC XBRL company facts, CIK 1341766",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json"
+  },
+  {
+   "label": "Form 8-K, July 15, 2026 (term-loan refinancing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001341766/000119312526304791/d64754d8k.htm"
+  },
+  {
+   "label": "Just Drinks: Celsius shakes up leadership team (Aug 2026)",
+   "url": "https://www.just-drinks.com/newsletters/celsius-shakes-up-leadership-team"
+  },
+  {
+   "label": "Monster Beverage Q3 2026 release, Ex-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000865752/000110465926123387/tm2629095d1_ex99-1.htm"
+  },
+  {
+   "label": "StockAnalysis: CELH forecast and ratings",
+   "url": "https://stockanalysis.com/stocks/celh/forecast/"
+  },
+  {
+   "label": "StockAnalysis: CELH statistics (short interest, shares)",
+   "url": "https://stockanalysis.com/stocks/celh/statistics/"
+  },
+  {
+   "label": "Yahoo Finance: CELH quote and 52-week range",
+   "url": "https://finance.yahoo.com/quote/CELH/"
+  },
+  {
+   "label": "OpenInsider: CELH Form 4 filings",
+   "url": "http://openinsider.com/CELH"
+  },
+  {
+   "label": "FRED: 10-year Treasury yield (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  },
+  {
+   "label": "Compounding framework: base rates",
+   "url": "../../../frameworks/compounding.md"
+  }
+ ],
+ "vars": {},
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2025",
+    "Q3 2025",
+    "Q2 2026",
+    "Q3 2026",
+    "YoY"
+   ],
+   "rows": [
+    [
+     "**CELSIUS brand** (incl. international)",
+     "1,457.7",
+     "381.0",
+     "≈387",
+     "**356.8**",
+     "**−6%**"
+    ],
+    [
+     "**Alani Nu**",
+     "1,001.9*",
+     "332.0",
+     "364.4",
+     "**410.1**",
+     "+24%"
+    ],
+    [
+     "**Rockstar**",
+     "55.6*",
+     "≈12",
+     "≈66",
+     "**80.3**",
+     "n/m"
+    ],
+    {
+     "cells": [
+      "**Revenue**",
+      "**2,515.3**",
+      "**725.1**",
+      "**817.9**",
+      "**847.2**",
+      "**+17%**"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Gross margin",
+      "≈50.1%",
+      "51.3%",
+      "48.1%",
+      "**46.8%**",
+      "**−450 bps**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA",
+      "655",
+      "205.6",
+      "184",
+      "**198.6**",
+      "**−3%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA margin",
+      "26.0%",
+      "28.4%",
+      "22.5%",
+      "23.4%",
+      "−5.0 pts"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted diluted EPS",
+      "$1.34",
+      "$0.42",
+      "$0.36",
+      "$0.41",
+      "−2%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "[Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [Q2 call](https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [FY2025 release](https://ir.celsiusholdingsinc.com/news/news-details/2026/Celsius-Holdings-Reports-Full-Year-2025-and-Fourth-Quarter-Financial-Results/default.aspx), [proxy](https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm) for FY2025 adjusted EBITDA. *Alani Nu from April 1, 2025 and Rockstar from August 28, 2025. Q2 2026 CELSIUS is total revenue less Alani Nu and Rockstar `[Derived]`; Q3 2025 Rockstar is total less the other two brands `[Derived]`; FY2025 gross margin is nine-month gross profit plus a Q4 estimate `[Derived]`. Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "Per $1 of tracked retail sales",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "Tracked retail sales, portfolio ($B)",
+     "1.30",
+     "1.45",
+     "1.56",
+     "**1.65**"
+    ],
+    [
+     "Celsius revenue ($M)",
+     "721.6",
+     "782.6",
+     "817.9",
+     "**847.2**"
+    ],
+    {
+     "cells": [
+      "**Revenue per retail dollar**",
+      "**55.5¢**",
+      "**54.0¢**",
+      "**52.4¢**",
+      "**51.3¢**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Gross margin",
+     "n/d",
+     "48.3%",
+     "48.1%",
+     "46.8%"
+    ],
+    [
+     "Gross profit per retail dollar",
+     "n/d",
+     "26.1¢",
+     "25.2¢",
+     "**24.0¢**"
+    ],
+    [
+     "Adjusted EBITDA ($M)",
+     "169.4",
+     "195.5",
+     "184",
+     "198.6"
+    ],
+    {
+     "cells": [
+      "**Adjusted EBITDA per retail dollar**",
+      "**13.0¢**",
+      "**13.5¢**",
+      "**11.8¢**",
+      "**12.0¢**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Portfolio U.S. dollar share (RTD energy)",
+     "≈20.0%",
+     "20.9%",
+     "≈20%",
+     "20.7%"
+    ]
+   ],
+   "note": "Tracked retail from the [Q3 investor presentation](https://s203.q4cdn.com/427437840/files/content_files/CELH-Q3-2026-Investor-Presentation.pdf) (Circana MULO+ with convenience, 13-week periods, Alani Nu throughout, Rockstar from Aug 28, 2025); revenue and EBITDA from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [Q2 call](https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf) and the Q1 2026 release (prior page). Q4 2025 EBITDA is FY2025 $655M less nine months $485.6M `[Derived]`. Ratios `[Derived]`. Built with Claude."
+  },
+  "celsius": {
+   "columns": [
+    "CELSIUS brand",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "Reported net revenue ($M)",
+     "≈307",
+     "348",
+     "≈387",
+     "**356.8**"
+    ],
+    [
+     "Reported growth",
+     "−8%",
+     "+6%",
+     "−12%",
+     "**−6%**"
+    ],
+    [
+     "Tracked retail growth (Circana)",
+     "+13%",
+     "n/d",
+     "−2%",
+     "**−7%**"
+    ],
+    [
+     "U.S. dollar share (RTD energy)",
+     "n/d",
+     "9.9%",
+     "n/d",
+     "9.1%"
+    ],
+    [
+     "Management's read",
+     "\"Temporary integration timing\"",
+     "Fizz-free ramp",
+     "\"Rationalization … went too deep\"",
+     "\"Ran a lot like the second\""
+    ]
+   ],
+   "note": "[Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [Q2 call](https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [FY2025 release](https://ir.celsiusholdingsinc.com/news/news-details/2026/Celsius-Holdings-Reports-Full-Year-2025-and-Fourth-Quarter-Financial-Results/default.aspx); Q1 2026 from the prior page's Q1 release extract. Q4 2025 and Q2 2026 revenue are derived from totals less the other two brands `[Derived]`. Built with Claude."
+  },
+  "unit": {
+   "columns": [
+    "Cents per $1.00 of retail sales",
+    "Q3 2026 run-rate",
+    "Aluminum and diesel stay, DSD mix grows",
+    "Revenue growth management works",
+    "Low-50s gross margin"
+   ],
+   "rows": [
+    [
+     "Revenue to Celsius",
+     "51.3",
+     "49.5",
+     "52.5",
+     "52.5"
+    ],
+    [
+     "Gross margin",
+     "46.8%",
+     "46.0%",
+     "49.0%",
+     "52.0%"
+    ],
+    {
+     "cells": [
+      "**Gross profit**",
+      "**24.0**",
+      "**22.8**",
+      "**25.7**",
+      "**27.3**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Adjusted SG&A",
+     "−13.1",
+     "−13.1",
+     "−13.1",
+     "−13.1"
+    ],
+    [
+     "Add back D&A and SBC",
+     "+1.2",
+     "+1.2",
+     "+1.2",
+     "+1.2"
+    ],
+    {
+     "cells": [
+      "**Adjusted EBITDA**",
+      "**12.1**",
+      "**10.9**",
+      "**13.8**",
+      "**15.4**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Change vs run-rate, annual $M on $6.6B of retail",
+     "—",
+     "−79",
+     "+112",
+     "+218"
+    ],
+    [
+     "EPS effect, $ a share after 21.5% tax and 283M shares",
+     "—",
+     "−0.22",
+     "+0.31",
+     "+0.60"
+    ],
+    [
+     "Compare: reported Q3 2026",
+     "12.0",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "note": "Adjusted SG&A held at Q3's 13.1 cents of retail to isolate the margin; tracked retail annualized at $6.6B (Q3's $1.65B × 4). Illustrations, not forecasts `[Estimate]`; Q3 run-rate from the [Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm) and [Q3 investor presentation](https://s203.q4cdn.com/427437840/files/content_files/CELH-Q3-2026-Investor-Presentation.pdf) `[Derived]`. One cent of EBITDA per retail dollar is about $66M a year, or $0.18 a share. Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~What it is",
+    "Share of Q3 2026 revenue",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "1. International and powders",
+     "CELSIUS in the Nordics, UK, Iberia, France, Australia; powders; not in the scanner data",
+     "≈5% (international $41.0M, +78%)",
+     "Low: sells outside the Pepsi U.S. system; real but still small"
+    ],
+    [
+     "2. Alani Nu core",
+     "Permanent Alani Nu flavors and its non-energy lines",
+     "≈40% `[Estimate]`",
+     "Medium: scanner +50% ex-LTO, but DSD mix and billbacks take 24–25 points of the growth before it reaches revenue"
+    ],
+    [
+     "3. CELSIUS in the U.S.",
+     "The flagship, RTD, cans and club packs",
+     "≈37%",
+     "High: shrinking, the highest-margin ring, and dependent on 2027 innovation"
+    ],
+    [
+     "4. Alani Nu limited-time flavors and Rockstar",
+     "Witch's Brew (over $130M of retail in the quarter), winter LTOs, Rockstar",
+     "≈18% (Rockstar 9.5%) `[Estimate]`",
+     "Highest: LTOs are a fashion cycle, Rockstar's retail is down 13% and its margin is thin"
+    ]
+   ],
+   "note": "[Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf). Ring shares of revenue from reported brand revenue; the split of Alani Nu between core and limited-time flavors is the author's estimate (Witch's Brew retail ÷ the Alani Nu retail-to-revenue ratio) `[Estimate]`. No ring profit is disclosed. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "~Deal",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "2022",
+     "PepsiCo Series A preferred and U.S. distribution agreement",
+     "$550M cash for 1.47M preferred shares, 5% cumulative",
+     "Moved Celsius from 300 small distributors to Pepsi's system; revenue $0.65B (FY2022) to a $3.2B run-rate; the preferred now costs ≈$27.5M a year in dividends plus participation",
+     "Good"
+    ],
+    [
+     "2024",
+     "Nordic distributor (Func Food)",
+     "≈$75M cash (XBRL) `[link pending]`",
+     "Small; international revenue now $104M in nine months",
+     "Unclear"
+    ],
+    [
+     "2025",
+     "Alani Nu",
+     "$1.28B cash + $0.72B stock (≈$2.0B)",
+     "Revenue $1.0B in three quarters of 2025 and $1.14B in nine months of 2026; margin lower under DSD; retail +58%",
+     "Good"
+    ],
+    [
+     "2025",
+     "Rockstar (U.S. and Canada) plus the PepsiCo captaincy",
+     "Series B preferred, $585M stated, $908M fair value at issue",
+     "Revenue ≈$0.27B a year, retail −13%, integrated in June; the preferred takes ≈$29M of dividends a year plus participation",
+     "Too early"
+    ],
+    [
+     "2025–26",
+     "Alani Nu distributor terminations",
+     "$247M in 2025, $88.8M in 9M 2026 (partly reimbursed by Pepsi)",
+     "Cleared the independent distributors; $210.8M of Pepsi reimbursement received by year-end 2025",
+     "Mixed"
+    ]
+   ],
+   "note": "[Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000024/celh-20251231.htm), [XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json). Preferred dividends: 5% on the stated values `[Derived]`. Func Food deal inferred from the 2024 acquisition line; name and price unverified `[link pending]`. Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$B",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2026",
+    "Cumulative"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "0.31",
+     "0.65",
+     "1.32",
+     "1.36",
+     "2.52",
+     "2.45",
+     "8.61"
+    ],
+    [
+     "YoY",
+     "+140%",
+     "+108%",
+     "+102%",
+     "+3%",
+     "+85%",
+     "+36%",
+     ""
+    ],
+    [
+     "Net income (GAAP)",
+     "0.00",
+     "−0.19",
+     "0.23",
+     "0.15",
+     "0.11",
+     "0.29",
+     "0.59"
+    ],
+    [
+     "Operating cash flow",
+     "−0.10",
+     "0.11",
+     "0.14",
+     "0.26",
+     "0.36",
+     "0.45",
+     "1.22"
+    ],
+    [
+     "Capex",
+     "0.00",
+     "0.01",
+     "0.02",
+     "0.02",
+     "0.04",
+     "0.05",
+     "0.14"
+    ],
+    [
+     "Stock compensation",
+     "0.04",
+     "0.02",
+     "0.02",
+     "0.02",
+     "0.03",
+     "0.03",
+     "0.15"
+    ],
+    [
+     "Buybacks",
+     "0",
+     "0",
+     "0",
+     "≈0.00",
+     "≈0.05",
+     "0.17",
+     "0.22"
+    ],
+    [
+     "Preferred dividends",
+     "0",
+     "≈0.01",
+     "0.03",
+     "0.03",
+     "≈0.04",
+     "0.04",
+     "≈0.15"
+    ],
+    [
+     "Acquisitions (cash)",
+     "0",
+     "0",
+     "0",
+     "0.08",
+     "1.28",
+     "0",
+     "1.35"
+    ],
+    [
+     "Equity and preferred issued",
+     "0",
+     "0.55 cash (Series A)",
+     "0",
+     "0",
+     "0.72 stock + 0.91 Series B (non-cash)",
+     "0",
+     "2.18"
+    ],
+    [
+     "Cash (year end, excl. restricted)",
+     "0.02",
+     "0.61",
+     "0.76",
+     "0.89",
+     "0.40",
+     "0.70",
+     ""
+    ],
+    [
+     "Debt (principal)",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0.68",
+     "0.69",
+     ""
+    ],
+    [
+     "Shares (M): diluted weighted to 2024, outstanding at period end after",
+     "233",
+     "227",
+     "237",
+     "237",
+     "256.9",
+     "251.7",
+     "+8% since 2021"
+    ]
+   ],
+   "note": "[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm). Buybacks for FY2025 and FY2024 are changes in treasury stock `[Derived]`; XBRL shows $0.006B for FY2025, which does not tie to the Q4 2025 purchases of ≈$42M. Preferred dividends are cash dividends on the Series A and B `[Derived]` before FY2025. Share counts for 2021–24 are diluted weighted averages from XBRL; 2025 and 9M 2026 are shares outstanding `[Derived]`. Dividends on common: none. Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Annual cash bonus (CEO)",
+     "Target 120% of salary; 75% financial, 25% individual",
+     "Revenue, gross profit and adjusted EBITDA, 25% each",
+     "FY2025 paid 149% of target ($1.90M): revenue $2,460M vs $2,127M target, gross profit $1,247M vs $1,014M, adjusted EBITDA $655M vs $420M. The cap is 200% from 2026"
+    ],
+    [
+     "Performance stock units (CEO)",
+     "50% of annual long-term pay, three-year cliff",
+     "50% three-year cumulative revenue, 50% relative TSR",
+     "2025–27 cycle; 36,492 target units per metric"
+    ],
+    [
+     "Special leadership award",
+     "55,666 PSUs (≈$2.5M), Nov 2025",
+     "DSD transition to Pepsi (65% and 80% by volume) and 90% ACV for CELSIUS and Alani Nu",
+     "First tranche vested Dec 1, 2025"
+    ],
+    [
+     "Return on invested capital",
+     "0%",
+     "Nothing",
+     "No ROIC, margin or per-share metric in the plan"
+    ]
+   ],
+   "note": "[2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm). CEO 2025 total pay $9.61M (salary $1.02M, stock $6.65M, bonus $1.90M); say-on-pay support about 98% in 2025. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "Promised",
+    "Where, when",
+    "Outcome"
+   ],
+   "rows": [
+    [
+     "Gross margin back to \"the low 50s\" as integrations complete, expanding through 2026",
+     "FY2025 release, Feb 26, 2026",
+     "Missed: 48.3%, 48.1%, 46.8%; Q3 call: \"it's going to take a little longer than we had anticipated a year ago\""
+    ],
+    [
+     "Alani Nu integrated by end of Q1 and Rockstar by end of Q2 2026",
+     "FY2025 release, Feb 26, 2026",
+     "Delivered: Rockstar completed in June \"on the 9-month time line we set\" (Q2 call)"
+    ],
+    [
+     "Third-quarter gross margin to \"remain in the high 40s\" and CELSIUS to look \"a lot like\" Q2",
+     "Q2 call, Aug 6, 2026",
+     "Mixed: CELSIUS scans −7% and revenue −6% as said; margin 46.8%, 130 bps under Q2 as aluminum and diesel rose"
+    ]
+   ],
+   "note": "[FY2025 release](https://ir.celsiusholdingsinc.com/news/news-details/2026/Celsius-Holdings-Reports-Full-Year-2025-and-Fourth-Quarter-Financial-Results/default.aspx), [Q2 call](https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf). Guidance grade: **Mixed**. Celsius gives no numeric guidance; it has met every integration date and missed every margin milestone. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "0.31",
+     "0.65",
+     "1.32",
+     "1.36",
+     "**2.52**",
+     "≈3.20"
+    ],
+    [
+     "Growth",
+     "+140%",
+     "+108%",
+     "+102%",
+     "+3%",
+     "+85%",
+     "≈+27%"
+    ],
+    [
+     "Gross margin",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d",
+     "≈50.1%",
+     "≈47.5%"
+    ],
+    [
+     "GAAP operating income",
+     "0.00",
+     "−0.16",
+     "0.27",
+     "0.16",
+     "0.14",
+     "≈0.54"
+    ],
+    [
+     "Adjusted operating income (adj. EBITDA − D&A − SBC)",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d",
+     "≈0.60",
+     "≈0.67"
+    ],
+    [
+     "Adjusted operating margin",
+     "n/d",
+     "n/d",
+     "n/d",
+     "n/d",
+     "≈23.8%",
+     "≈20.8%"
+    ],
+    [
+     "Net income (GAAP)",
+     "0.00",
+     "−0.19",
+     "0.23",
+     "0.15",
+     "0.11",
+     "≈0.39"
+    ],
+    [
+     "Adjusted diluted EPS (after preferred)",
+     "n/d",
+     "n/d",
+     "n/d",
+     "$0.70",
+     "**$1.34**",
+     "≈$1.46"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$0.02",
+     "−$0.88",
+     "$0.77",
+     "$0.45",
+     "$0.25",
+     "≈$1.1"
+    ],
+    [
+     "Invested capital (equity + preferred + debt − cash)",
+     "0.20",
+     "0.25",
+     "0.33",
+     "0.34",
+     "3.08",
+     "3.01 (Sep)"
+    ],
+    [
+     "ROIC on year-end capital (GAAP NOPAT FY23–24; adjusted after)",
+     "n/m",
+     "n/m",
+     "62%",
+     "36%",
+     "**15%**",
+     "≈17%"
+    ],
+    [
+     "3-yr incremental ROIC (FY2023 → FY2026E)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "**≈12%** (ΔNOPAT 0.32 on Δcapital 2.67)"
+    ],
+    [
+     "Reinvestment rate (capex − D&A + acquisitions + ΔNWC) ÷ NOPAT",
+     "—",
+     "—",
+     "—",
+     "—",
+     "≈280% (Alani Nu)",
+     "≈10% organic"
+    ],
+    [
+     "SBC % of revenue",
+     "11.5%",
+     "3.2%",
+     "1.6%",
+     "1.5%",
+     "1.1%",
+     "≈1.1%"
+    ],
+    [
+     "SBC ÷ adjusted earnings to common",
+     "n/m",
+     "n/m",
+     "n/m",
+     "n/m",
+     "8%",
+     "≈9%"
+    ],
+    [
+     "Diluted shares (M, weighted)",
+     "233",
+     "227",
+     "237",
+     "237",
+     "255",
+     "≈255 (+31.6 as-converted preferred)"
+    ],
+    [
+     "Net share change (year-end outstanding)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "+8% (Alani Nu stock)",
+     "−2.0% (to Sep)"
+    ],
+    [
+     "Buybacks vs SBC ($B)",
+     "0 vs 0.04",
+     "0 vs 0.02",
+     "0 vs 0.02",
+     "≈0 vs 0.02",
+     "≈0.05 vs 0.03",
+     "0.17 vs 0.03 (9M)"
+    ],
+    [
+     "Free cash flow (OCF − capex)",
+     "−0.10",
+     "0.10",
+     "0.12",
+     "0.24",
+     "0.32",
+     "0.40 (9M)"
+    ],
+    [
+     "Net debt ÷ adjusted EBITDA",
+     "net cash",
+     "net cash",
+     "net cash",
+     "net cash",
+     "≈0.4×",
+     "0.0× (Sep)"
+    ],
+    [
+     "Interest coverage (adjusted EBITDA ÷ net interest)",
+     "n/m",
+     "n/m",
+     "n/m",
+     "n/m",
+     "≈20×",
+     "≈24× (9M)"
+    ]
+   ],
+   "note": "[SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json), [FY2025 release](https://ir.celsiusholdingsinc.com/news/news-details/2026/Celsius-Holdings-Reports-Full-Year-2025-and-Fourth-Quarter-Financial-Results/default.aspx), [proxy](https://www.sec.gov/Archives/edgar/data/1341766/000119312526154918/d907156ddef14a.htm) (FY2025 adjusted EBITDA $655M), [Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm). Invested capital is financing-side: equity plus Series A and B preferred at carrying value plus debt less cash and restricted cash; for the years before 2025 the preferred is the Series A only `[Derived]`. NOPAT at a 22% tax rate on GAAP operating income for FY2023–24 and on adjusted operating income after, which excludes the $247M distributor-termination charge `[Derived]`. FY2026E is the author's build: nine-month actuals plus a Q4 of ≈$750M revenue and ≈$165M adjusted EBITDA, set to consensus EPS `[Estimate]`. Free cash flow in 2026 is flattered by a $171M rise in accrued promotional allowances, $156M of it owed to Pepsi. Nearest maturity: the $100M revolver in 2030 (undrawn); the term loan runs to April 2032; the preferred's holder-redemption dates start in August 2032. Adjusted EPS before FY2024 not found `[link pending]`. Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "≈8–10% a year",
+     "5+ yrs",
+     "U.S. energy is $28.5B; the Celsius portfolio's tracked sales rose 14.7% while it supplied ≈28% of zero-sugar growth; Monster sales +16.7% in Q3",
+     "\"Energy has gone mainstream\" (Fieldly, Jun 2)",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "**Main driver, Alani Nu**",
+     "3–5 yrs",
+     "Alani Nu share 9.8%, up nearly 3 points; CELSIUS share 9.1% and falling; portfolio share flat near 20–21%",
+     "Hold 1 in 5; win \"secondary placements, third placements\" as category captain",
+     "Proven (Alani Nu), reversing (CELSIUS)"
+    ],
+    [
+     "Price and mix",
+     "**Negative**",
+     "2027–28 (RGM)",
+     "Revenue per retail dollar 55.5¢ → 51.3¢; Monster and Red Bull took price; Celsius \"follow[s] the category\"",
+     "Price-pack architecture and trade discipline in 2027",
+     "Option"
+    ],
+    [
+     "Attach / new products",
+     "Small",
+     "3 yrs",
+     "Energy+ (hydration-adjacent), fizz-free subline, 8-ounce cans, hydration powders; Alani Nu core SKUs graduated from LTOs",
+     "\"Incredible innovation planned\" for 2027",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "≈5% of revenue",
+     "5 yrs",
+     "International +78% to $41.0M in Q3; aided awareness doubled in the UK and France",
+     "More than 15% of revenue outside the U.S. in five years; Alani Nu launches abroad in 2027",
+     "Scaling"
+    ],
+    [
+     "M&A",
+     "None planned",
+     "—",
+     "Alani Nu and Rockstar done; integration complete",
+     "No stated pipeline",
+     "Proven"
+    ],
+    [
+     "Margin",
+     "**Negative now**",
+     "2027–29",
+     "Gross margin 51.3% → 46.8%; second North Carolina line running, full benefit in 2027",
+     "Low-50s gross margin, later than planned",
+     "Option"
+    ],
+    [
+     "Share count",
+     "−2% a year",
+     "Through 2031",
+     "$169M bought YTD, $91M left on the $300M authorization; Pepsi's preferred is 31.6M as-converted shares",
+     "\"We intend to continue utilizing the $300 million authorization this year\"",
+     "Proven"
+    ]
+   ],
+   "note": "[Q3 investor presentation](https://s203.q4cdn.com/427437840/files/content_files/CELH-Q3-2026-Investor-Presentation.pdf), [Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [Q2 call](https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [Jun 2 conference](https://s203.q4cdn.com/427437840/files/doc_events/2026/Jun/02/3532355_32343826_1999610491_3745049_Transcript_EditedCopy_20260602172442.pdf), [Monster Q3 release](https://www.sec.gov/Archives/edgar/data/0000865752/000110465926123387/tm2629095d1_ex99-1.htm). Stage for each lever is the author's call. Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Brand** (CELSIUS in fitness, Alani Nu in flavor and self-expression) plus **scale access** to Pepsi's DSD system, which Celsius rents rather than owns",
+     "Portfolio share ≈20.7% of U.S. RTD energy; Pepsi named Celsius energy \"category captain\"; the preferred and two board seats tie Pepsi to the equity"
+    ],
+    [
+     "Trend",
+     "**Stable**: widening for Alani Nu, narrowing for CELSIUS",
+     "Alani Nu share +3 points; CELSIUS tracked retail −2% and −7% in Q2 and Q3; Rockstar −13%; gross margin 7.9 points below Monster's"
+    ],
+    [
+     "Profit pool",
+     "PepsiCo and the can makers keep the margin the brands do not",
+     "Revenue per retail dollar down 4.2 cents in three quarters; accrued promotional allowance $479M, $285M of it to Pepsi; aluminum and diesel at multi-year highs"
+    ],
+    [
+     "Customer",
+     "Pepsi 65% of Q3 revenue and 61% of nine months; Costco 10%; consumers are Gen Z, female and fitness-minded",
+     "Repeat purchase \"strong\" per management, not quantified; no retention or cohort data disclosed"
+    ]
+   ],
+   "note": "[Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [Monster Q3](https://www.sec.gov/Archives/edgar/data/0000865752/000110465926123387/tm2629095d1_ex99-1.htm). Mechanism vocabulary from [powers.md](../../../frameworks/powers.md). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**Monster Beverage**",
+     "$8.03B YTD U.S. retail sales (+$0.70B); Q3 net sales +16.7%, gross margin 54.7%, operating margin 28.0%",
+     "The profit benchmark: same aluminum, 8 points more gross margin, and it takes price"
+    ],
+    [
+     "**Red Bull**",
+     "$7.74B YTD U.S. retail (+$0.58B)",
+     "Premium incumbent; the McDonald's refreshers tie-up Fieldly cited"
+    ],
+    [
+     "**Coca-Cola and Pepsi's own brands**",
+     "Coke distributes Monster; Pepsi sells Celsius, Alani Nu, Rockstar and its own energy lines",
+     "Pepsi is partner and competitor: its reps carry hundreds of SKUs"
+    ],
+    [
+     "**Keurig Dr Pepper (Ghost) and new entrants**",
+     "Fastest-growing challengers in the cooler",
+     "Me-too flavored energy that Fieldly says Celsius answers with \"iconic brands\""
+    ]
+   ],
+   "note": "[Q3 investor presentation](https://s203.q4cdn.com/427437840/files/content_files/CELH-Q3-2026-Investor-Presentation.pdf) (Circana YTD to Sep 27, 2026), [Monster Q3 release](https://www.sec.gov/Archives/edgar/data/0000865752/000110465926123387/tm2629095d1_ex99-1.htm), [Jun 2 conference](https://s203.q4cdn.com/427437840/files/doc_events/2026/Jun/02/3532355_32343826_1999610491_3745049_Transcript_EditedCopy_20260602172442.pdf). Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Retail dollars leak to the Pepsi system**: revenue per retail dollar 55.5¢ → 51.3¢",
+     "High",
+     "Medium",
+     "Partly: stock −49% from the high",
+     "Below 50¢ in Q2 2027, when management says scanner and reported growth should line up"
+    ],
+    [
+     "⚠️ **Gross margin stuck in the high 40s**: aluminum, diesel, DSD mix",
+     "High",
+     "Medium–High",
+     "Partly: 20.7× adjusted EPS prices a recovery",
+     "Q2 2027 below 49.0% (test 2)"
+    ],
+    [
+     "⚠️ **CELSIUS keeps shrinking**: SKU cuts \"too deep\", 16-ounce line weak, innovation absent",
+     "High",
+     "Medium",
+     "Not priced: consensus has 2027 EPS +15%",
+     "Q1 2027 revenue below $348M (test 1)"
+    ],
+    [
+     "**Pepsi concentration and preferred overhang**: 65% of revenue, $390M receivable, 31.6M as-converted shares, holder-redemption from Aug 2032 on $1.135B",
+     "High",
+     "Low",
+     "Not priced",
+     "Pepsi changes captaincy terms, or redemption is demanded with debt markets closed"
+    ],
+    [
+     "**Alani Nu fashion cycle**: Witch's Brew was $130M of retail in one quarter; the next comparison is the hardest",
+     "Medium",
+     "Medium",
+     "Partly",
+     "Alani Nu reported growth below +15% in Q2 2027 (test 3)"
+    ],
+    [
+     "**Management churn**: President and COO left Aug 10; a Chief Supply Chain Officer died in Nov; CMO and a new brand president moving",
+     "Medium",
+     "Medium",
+     "Not priced",
+     "A second senior departure before the 2027 plan lands"
+    ],
+    [
+     "**Litigation and one-offs**: Strong Arm settlement $85M ($25M still owed); distributor terminations $336M since 2025",
+     "Low",
+     "Low",
+     "Priced (excluded from adjusted EPS)",
+     "A new settlement of similar size"
+    ]
+   ],
+   "note": "[Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm), [Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [Just Drinks](https://www.just-drinks.com/newsletters/celsius-shakes-up-leadership-team). Risks are chosen under the materiality filter; no 10-K Item 1A diff was done (see raw/CELH/SOURCES.md). Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Weekly, Dec 2026–Jan 2027",
+     "Circana scans: CELSIUS vs the $50–55M weekly run-rate; Alani Nu Winter Wonderland",
+     "Fieldly: CELSIUS \"slight growth breakeven\" in some weeks if $50M holds"
+    ],
+    [
+     "📅 Jan 2027",
+     "Innovation wave 1 lands (two CELSIUS SKUs around Thanksgiving, Energy+, Cranberry Apple)",
+     "Tests whether permanent innovation restores distribution"
+    ],
+    [
+     "📅 Late Feb 2027",
+     "Q4/FY2026 results and first 2027 outlook",
+     "The 2027 margin walk; whether the Q4 comparison is as hard as the CFO said"
+    ],
+    [
+     "📅 Early May 2027",
+     "Q1 2027 results",
+     "Test 1: CELSIUS ≥ $348M"
+    ],
+    [
+     "📅 Early Aug 2027",
+     "Q2 2027 results",
+     "Tests 2 and 3: gross margin ≥ 49%, Alani Nu ≥ $419M, scanner and reported aligned"
+    ],
+    [
+     "📅 2027",
+     "Alani Nu international launches; $91M left on the buyback, new authorization likely",
+     "Capital return and the 15%-international target"
+    ]
+   ],
+   "note": "[Q3 call](https://s203.q4cdn.com/427437840/files/content_files/Celsius-Holdings-Third-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), [Q3 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm). Dates for results are inferred from 2026's calendar (Feb 26, May 7, Aug 6, Nov 5) `[Estimate]`. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$30.21 on Nov 27; 52-week range $23.56–$59.31; −49% from the high; the closing low was $23.77 on Aug 6 (−18.5% on the Q2 print, then +16.8% the next day); market cap ≈$7.57B on 250.6M shares; EV ≈$8.7B including $1.135B of preferred at liquidation preference `[Derived]`"
+    ],
+    [
+     "Analysts",
+     "25, consensus Buy (13 Strong Buy, 6 Buy, 6 Hold), mean target $41.59, median $40.50, range $29–$64 ([StockAnalysis](https://stockanalysis.com/stocks/celh/forecast/)). In the window: Wolfe initiates Buy at $39 (Nov 17), JPMorgan Buy $48 (Nov 16), BofA Buy $37 and Roth Buy $48 (Nov 6) `[Analyst consensus]`. Consensus FY2026 revenue $3.19B, EPS $1.45; FY2027 $3.45B, $1.67"
+    ],
+    [
+     "Short interest",
+     "27.54M shares, 11.0% of shares and 14.4% of float, down 7% from 29.63M; 4.8 days to cover ([StockAnalysis](https://stockanalysis.com/stocks/celh/statistics/))"
+    ],
+    [
+     "Insiders",
+     "Cluster of open-market buys in September: CEO Fieldly 18,000 shares at $27.44 ($494K, Sep 10), director Damon DeSantis 36,000 at $27.78 ($1.0M, Sep 14), director Hal Kravitz 12,000 at $28.00 ($336K, Sep 15); no open-market sales in six months ([OpenInsider](http://openinsider.com/CELH))"
+    ],
+    [
+     "Pepsi",
+     "31.6M shares as-converted (≈11% of the fully converted count) in two preferred series; two designated directors (Christy Jacoby, John Short, from Feb 2026)"
+    ]
+   ],
+   "note": "Short-interest and analyst data as of Nov 29, 2026. Built with Claude."
+  }
+ },
+ "charts": {
+  "tr_pepsi": {
+   "type": "line",
+   "file": "series/tr_pepsi.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    250
+   ],
+   "tableEvery": 6,
+   "aria": "Total return of Celsius, Monster Beverage and the S&P 500 from July 29, 2022, just before the PepsiCo agreement, to November 27, 2026",
+   "note": "Month-end total return, dividends reinvested, July 29, 2022 (the last close before the August 1 PepsiCo agreement) = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/CELH/history/) via prices.py. Built with Claude."
+  },
+  "revenue_mix": {
+   "type": "bar100",
+   "keys": [
+    "CELSIUS",
+    "Alani Nu",
+    "Rockstar"
+   ],
+   "unit": "$M",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2025",
+     "values": [
+      1457.7,
+      1001.9,
+      55.6
+     ]
+    },
+    {
+     "label": "9M 2026",
+     "values": [
+      1091.7,
+      1142.6,
+      213.5
+     ]
+    },
+    {
+     "label": "Q3 2026",
+     "values": [
+      356.8,
+      410.1,
+      80.3
+     ]
+    }
+   ],
+   "aria": "Revenue by brand: full-year 2025, nine months of 2026 and the third quarter of 2026",
+   "note": "Alani Nu is in FY2025 from April 1 and Rockstar from August 28. Sources: [FY2025 release](https://ir.celsiusholdingsinc.com/news/news-details/2026/Celsius-Holdings-Reports-Full-Year-2025-and-Fourth-Quarter-Financial-Results/default.aspx), [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm). Built with Claude."
+  }
+ },
+ "scenarios": {
+  "note": "Exit multiples apply to FY2031 adjusted EPS, which keeps SBC in costs. Segment margins are pre-tax operating margins calibrated so FY2026E adjusted EPS is ≈$1.46 `[Estimate]`; Celsius reports one segment, so the brand margins are the author's allocation. Per-share figures use 282.5M shares: 251.7M common plus 31.6M as-converted preferred, with the 5% preferred dividend ($57M a year, grossed up for tax) charged below operating profit; interest, preferred dividend and other cost ≈$100M a year pre-tax. Priced-in is solved along Bear→Base and Hurdle along Base→Bull, both at 18×. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026E is the author's build: nine-month actuals ($2.448B revenue, $578M adjusted EBITDA) plus a Q4 of ≈$750M revenue and ≈$165M adjusted EBITDA, near consensus (revenue $3.19B, EPS $1.45) `[Estimate]`. Brand revenue for Q4: CELSIUS ≈$315M, Alani Nu ≈$375M, Rockstar ≈$60M. Net share change nets 0.4% of stock compensation against the buyback."
+ },
+ "return_math": {
+  "price_implied": "At 10%, spot needs FY2031 adjusted EPS of [[Priced-in.eps]] at 18× ([[Priced-in.cagr]] a year), which is my Base ([[Base.eps]]). The price assumes the Base and nothing else. Perpetual cross-check: $1.46 of earnings on a $30.21 price is a 4.8% earnings yield, which at 10% prices ≈4.9% growth forever [Derived], about the 4.85% Treasury yield.",
+  "epv": "≈$15 a share: FY2026 adjusted operating profit after tax (≈$0.49B) less the preferred dividend ($0.06B), capitalized at 10%, over 282.5M shares, plus about nil net cash. The Bear ([[Bear.value]]) sits at that floor: a Celsius that stops growing and holds a 17% margin is worth about what the Bear says. About half the price pays for growth.",
+  "base_rate": "The Bull's ≈11% nominal (≈8.5% real) revenue growth from a $3.2B base is achieved by about a third of companies of that size over five years: roughly 48% reach 5% real and 23% reach 10% ([compounding.md](../../../frameworks/compounding.md)). The Bull is Plausible. The Base's ≈7% nominal (≈4.5% real) is done by about half: Probable. The Bear is Probable for a branded-beverage business whose flagship fell in two of the last three quarters.",
+  "terminal_growth": "Implied perpetual growth at 10%: Bull [[Bull.g]] (above the 4.85% Treasury yield: flagged), Base [[Base.g]], Bear [[Bear.g]].",
+  "year_ten": "Probably still growing at year ten: the category grows high single digits and Celsius is under 15% international today. But the Base exit at 18× is a growth multiple, and about half of the Base value is terminal.",
+  "rr_note": ". The Bear is a flat-revenue Celsius earning a 17% margin on a 13× multiple, not a collapse.",
+  "note": "Computed rows come from model.json. Adjusted EPS keeps SBC in costs, so EPS and owner earnings are the same."
+ }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 174" width="760" height="174" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<rect x="96" y="10" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="114" y="20" fill="#6f6e69">CELSIUS</text>
+<rect x="176.4" y="10" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="194.4" y="20" fill="#6f6e69">Alani Nu</text>
+<rect x="264.0" y="10" width="12" height="12" rx="3" fill="#1baf7a"/>
+<text x="282.0" y="20" fill="#6f6e69">Rockstar</text>
+<line x1="96.0" x2="96.0" y1="36" y2="148" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="96.0" y="166" text-anchor="start" fill="#6f6e69">0%</text>
+<line x1="259.0" x2="259.0" y1="36" y2="148" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="259.0" y="166" text-anchor="middle" fill="#6f6e69">25%</text>
+<line x1="422.0" x2="422.0" y1="36" y2="148" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="422.0" y="166" text-anchor="middle" fill="#6f6e69">50%</text>
+<line x1="585.0" x2="585.0" y1="36" y2="148" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="585.0" y="166" text-anchor="middle" fill="#6f6e69">75%</text>
+<line x1="748.0" x2="748.0" y1="36" y2="148" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="748.0" y="166" text-anchor="end" fill="#6f6e69">100%</text>
+<text x="86" y="56.0" text-anchor="end" fill="#6f6e69">FY2025</text>
+<rect x="96.0" y="40" width="376.9" height="24" fill="#2a78d6"/>
+<text x="284.4" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">58%</text>
+<rect x="474.9" y="40" width="257.7" height="24" fill="#eb6834"/>
+<text x="603.7" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">40%</text>
+<rect x="734.6" y="40" width="13.4" height="24" fill="#1baf7a"/>
+<text x="86" y="98.0" text-anchor="end" fill="#6f6e69">9M 2026</text>
+<rect x="96.0" y="82" width="289.8" height="24" fill="#2a78d6"/>
+<text x="240.9" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">45%</text>
+<rect x="387.8" y="82" width="302.3" height="24" fill="#eb6834"/>
+<text x="539.0" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">47%</text>
+<rect x="692.1" y="82" width="55.9" height="24" fill="#1baf7a"/>
+<text x="720.1" y="98.0" text-anchor="middle" fill="#1a1a19" font-weight="600">9%</text>
+<text x="86" y="140.0" text-anchor="end" fill="#6f6e69">Q3 2026</text>
+<rect x="96.0" y="124" width="273.6" height="24" fill="#2a78d6"/>
+<text x="232.8" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">42%</text>
+<rect x="371.6" y="124" width="313.6" height="24" fill="#eb6834"/>
+<text x="528.4" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">48%</text>
+<rect x="687.2" y="124" width="60.8" height="24" fill="#1baf7a"/>
+<text x="717.6" y="140.0" text-anchor="middle" fill="#1a1a19" font-weight="600">9%</text>
+</svg>

@@ -1,0 +1,56 @@
+{
+ "spot": 30.21,
+ "dps": 0.0,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {
+  "CEL": "CELSIUS brand (incl. international)",
+  "ALA": "Alani Nu",
+  "ROC": "Rockstar and other"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.2825,
+  "corp_pct": 0.0,
+  "other": -0.100,
+  "tax": 0.215,
+  "segments": {
+   "CEL": {"rev": 1.407, "margin": 0.225},
+   "ALA": {"rev": 1.518, "margin": 0.19},
+   "ROC": {"rev": 0.2735, "margin": 0.08}
+  },
+  "sbc_pct": 0.011,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 22, "basis": "eps", "dilution": 0.004, "buyback": 0.03,
+   "segments": {"CEL": {"g": 0.07, "m": 0.27}, "ALA": {"g": 0.15, "m": 0.24}, "ROC": {"g": 0.05, "m": 0.13}},
+   "tier": "Plausible",
+   "story": "CELSIUS returns to growth in 2027 on permanent innovation and Energy+, then compounds at about 7% with international above 15% of its sales; Alani Nu keeps growing 15% a year as DSD reach, new channels and its first foreign launches add to a base that is no longer one limited-time flavor; the revenue-growth-management program and the second North Carolina line lift gross margin to the low 50s and the blended operating margin to about 24%. Revenue grows about 11% a year to roughly $5.4B. FY2031 adjusted EPS × 22, a premium for a business still growing double digits at year five."
+  },
+  "Base": {
+   "role": "base", "prob": 0.45, "pe": 18, "basis": "eps", "dilution": 0.004, "buyback": 0.025,
+   "segments": {"CEL": {"g": 0.035, "m": 0.245}, "ALA": {"g": 0.10, "m": 0.215}, "ROC": {"g": 0.02, "m": 0.10}},
+   "tier": "Probable",
+   "story": "CELSIUS stabilizes in 2027 and grows 3 to 4% (international and powders carry it), Alani Nu grows 10% a year as its scanner growth fades toward the category, and Rockstar holds its base. Gross margin recovers only to about 50% by 2029 as aluminum stays high and Pepsi's DSD mix keeps trade costs up, so the blended operating margin edges from 19.6% to about 22%. Revenue grows about 7% a year to roughly $4.4B, and about 2% a year of the share count is bought back. FY2031 adjusted EPS × 18, the multiple for a growing branded-beverage company with one distribution partner."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.30, "pe": 13, "basis": "eps", "dilution": 0.006, "buyback": 0.015,
+   "segments": {"CEL": {"g": -0.03, "m": 0.20}, "ALA": {"g": 0.02, "m": 0.16}, "ROC": {"g": -0.04, "m": 0.05}},
+   "tier": "Probable",
+   "story": "CELSIUS keeps shrinking as flavored energy from Monster, Red Bull and Pepsi's own brands crowd the cooler, Alani Nu's limited-time flavors fade into a fashion cycle (growth falls to 2% a year), and aluminum plus a mix of more DSD cases hold gross margin at about 46%. Revenue is flat at about $3.1B and the operating margin falls to about 17%. The preferred dividend and participation take the same dollars out of a smaller profit. FY2031 adjusted EPS × 13, a mature-beverage multiple."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (10%/yr)", "target_return": 0.1, "pe": 18, "path": ["Bear", "Base"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 18, "path": ["Base", "Bull"]}
+ },
+ "optionality": []
+}

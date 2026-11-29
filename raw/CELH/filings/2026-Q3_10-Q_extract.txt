@@ -1,0 +1,9 @@
+# Extract, not verbatim: Celsius Holdings Form 10-Q for the quarter ended 2026-09-30 (filed 2026-11-05)
+Source: https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm (read in the built-in browser 2026-11-29)
+Cash flow 9M26: operating $450.2M (9M25 $478.9M); capex $51.2M; net income $292.3M; D&A $29.9M; SBC $26.9M; deferred revenue +$61.8M; accrued promotional allowance +$171.2M (related party $156.4M); distributor termination accrual -$262.0M; accounts receivable +$86.4M release
+Customers >10% of revenue: Pepsi 64.6% of 3Q26 revenue (35.4% 3Q25), 61.3% of 9M26 (38.5%); Costco 10.2% (11.1%), 9.5% (10.4%)
+Debt: principal $693.0M, net $674.7M; term loan matures 2032-04-01, revolver ($100M) 2030-04-01; amortization $6.9M a year; fair value of term loan $661.1M. First refinancing Oct 2025 (-75 bp); second refinancing 2026-07-15 (new $694.75M term loan, -25 bp per press summaries, a further -25 bp possible)
+Preferred (all held by Pepsi): Series A 1,466,666 sh, stated $375, liquidation preference $550.0M, issued 2022-08-01 for $550M cash; Series B 390,000 sh, stated $1,500, liquidation preference $585.0M, issued 2025-08-28 (fair value $907.9M), ~29 common shares each (~11.3M). Cumulative 5% dividend. Optional conversion 2032-08-28, automatic 2031-08-28, company redemption 2032-08-28, holder redemption dates 2032, 2035, 2038. Pepsi designates two directors while it holds >=~31.6M as-converted shares; board rights end below ~11.0M. Dividends paid 9M26: $42.4M. Income allocated to participating preferred 9M26: $28.9M
+Litigation: Strong Arm Productions accrual raised from $59.5M to $85.0M; settled Sept 2026; $60.0M paid, $25.0M remaining
+Acquisition of Alani Nu (2025-04-01): cash $1,278.8M net of cash acquired plus $722.0M of common stock
+Channel Transition Amendment with Pepsi dated 2026-05-21 (further Alani Nu distributor terminations)

@@ -4,6 +4,36 @@
 
 ---
 
+## [2026-11-29] — Q2 and Q3 2026 prints, brand-led reorganization; v3 → v7 migration
+
+**Trigger**: Q2 2026 results ([call](https://s203.q4cdn.com/427437840/files/doc_financials/2026/q2/Celsius-Holdings-Second-Quarter-2026-Earnings-Conference-Call-Transcript.pdf), Aug 6; stock −18.5%) and Q3 2026 results ([release](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000059/ex9913q2026.htm), [10-Q](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000062/celh-20260930.htm), Nov 5); President/COO departure (Aug 10); September insider purchases; Strong Arm settlement. Page rebuilt as a v7 deep dive.
+**Sources**: `raw/CELH/transcripts/2026-08-06_Q2-2026_transcript.txt`, `2026-11-05_Q3-2026_transcript.txt`, `raw/CELH/appearances/` (Jun 2, Sep 8), `raw/CELH/press-releases/2026-11-05_Q3-2026_PR_extract.txt`, `raw/CELH/filings/2026-Q3_10-Q_extract.txt`, `raw/CELH/SOURCES.md` (gaps)
+
+### Scorecard
+- CELSIUS brand revenue <5% growth two quarters running — 🔴 Fail — −12% (Q2), −6% (Q3); scans −2%, −7%
+- Alani Nu growth <+20% two quarters running — ✅ Pass — reported +21%, +24%; retail +56%, +58%
+- Gross margin back above 50% in Q3 or Q4 — 🔴 Fail — 48.1%, 46.8%; FY guided "high 40s"
+- PepsiCo changes distribution terms — ✅ Pass — captaincy intact; May 21 amendment moved more territory to Pepsi
+- FY2026 revenue ≥$3.2B — 🟡 Pending — 9M $2.448B, no guide, Q4 hardest comparison
+- Cannibalization of CELSIUS by Alani Nu confirmed — 🟡 Pending — no overlap data given
+
+### Changed
+- Valuation rebuilt on adjusted EPS (preferred charged: 5% dividend + as-converted participation, 282.5M share basis); old EBITDA-multiple Base ($50) and PW EV $52 retired. PW EV now $47.5 (Bull $84.5 / Base $48.1 / Bear $15.9 at 25/45/30%)
+- Revenue per retail dollar 55.5¢ → 51.3¢ over Q4 2025–Q3 2026 becomes the central debate; gross margin target (low 50s) pushed out; Base reaches ~50% by 2029
+- BAIT Triple → Double (B Strong, I Moderate): the analytical edge weakened with two failed tests and ≈12% 3-yr ROIIC; insider cluster (CEO $494K, two directors $1.34M) added to I
+- Outsider grade unchanged (Outsider-leaning): $169M YTD buyback at ≈$27.60 in Q3 and insider buying, offset by $1.135B of PepsiCo preferred; `outsiders.md` row needs the Q3 detail
+- Tests replaced: (1) CELSIUS Q1 2027 revenue ≥ $348M, (2) Q2 2027 gross margin ≥ 49.0%, (3) Alani Nu Q2 2027 reported sales ≥ $419M
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $52 → $47.5 · **PW return/yr**: ≈10% → 9.5% (hurdle 13%) · **R/R**: 3.7 → 3.8 · **BAIT**: Triple → Double
+- **Verbs**: non-holder Watch (entry ≤$26; was Watch / Initiate small) · holder Hold
+
+**Next trigger**: Q4/FY2026 results and first 2027 outlook (late Feb 2027); Circana weekly scans for CELSIUS ($50–55M a week).
+
+---
+
+
 ## [2026-05-10] — Q1 2026 Earnings + v2.4→v2.14 Schema Migration
 
 **Trigger**: Q1 2026 earnings print confirmed 2026-05-07 (actual; prior wiki listed 2026-05-12 estimate — corrected). Workflow B incremental + full v2.14 lazy migration overlay.

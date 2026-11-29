@@ -1,0 +1,11 @@
+EXTRACT (WebFetch summary of SEC Exhibit 99.1, not verbatim). Source: https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm
+Q3 2026 (quarter ended Sep 30, 2026), $M unless noted: total revenue, net 3,284 (Q3-25 1,695); adjusted revenue 2,574 (1,873); total expenses 2,326 (1,880); GAAP net income 709 (-124); adjusted net income 419 (158); adjusted EBITDA 748 (349); GAAP diluted EPS 0.25; adjusted diluted EPS 0.15 (0.07).
+YTD 2026: total revenue 9,009; adjusted revenue 8,157; GAAP NI 1,235; adjusted NI 1,282; adjusted EBITDA 2,252; GAAP EPS 0.43; adjusted EPS 0.45.
+Volume: net rate lock 40.4B; closed 43.6B; total GOS margin 2.54%. Ex-correspondent: rate lock 30.4B, closed 33.5B, GOS 3.33%. DTC: lock 22.1B, closed 24.6B, GOS 4.31%. Rocket Pro: 8.2B/9.0B, 0.70%. Correspondent 10.0B/10.1B, 0.15%.
+Servicing: UPB $2.0T, 9.1M loans; servicing fee income 1,032 (Q3-25 413); YTD 3,181. MSR sales Q3: $23B UPB, $379M proceeds; subservicing/recapture retained on nearly 70% of MSRs sold. MSRs at FV 20,257 (Dec 31 2025: 19,442). Change in FV of MSRs, net: Q3 +156; YTD -945.
+Balance sheet Sep 30 2026: liquidity 11.4B; cash 2,699; undrawn lines 2.5B; undrawn MSR/advance lines 6.2B; secured financing 14,187 (Dec 17,936); unsecured financing net 10,716 (10,423); total equity 24,311 (22,898); total assets 60,154 (60,685).
+Shares: weighted diluted Q3 2,845,400,003; YTD 2,844,794,900.
+Segments: Mortgage total revenue 2,802, adjusted revenue 2,092, directly attributable expenses 954, contribution margin 1,138 (YTD adj rev 6,746; CM 3,572). All Other revenue 482, expenses 293, CM 189 (YTD revenue 1,411; CM 478).
+Q4 2026 guidance: adjusted revenue $2.1-2.3B. (Secondary: RISMedia/Earnings Whispers: total expenses ~$2.05B incl. ~$110M intangible amortization, ~$80M SBC, ~$10M one-time; ex-items ~$1.85B, down ~$165M from Q3.)
+CEO quotes: "Rocket gained market share in both purchase and refinance, quarter over quarter and year over year"; "We changed the economics of our business."; "Rates went up. We took share. Profits grew. That's not a coincidence."
+Not in the release: Redfin attach rate, buybacks, quantified synergies, CFO quote.

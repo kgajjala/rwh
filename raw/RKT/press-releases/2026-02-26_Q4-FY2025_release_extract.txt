@@ -1,0 +1,8 @@
+EXTRACT (WebFetch summary of SEC Exhibit 99.1). Source: https://www.sec.gov/Archives/edgar/data/1805284/000180528426000012/rkt-123120258xkearningsxex.htm
+FY2025 / FY2024: total revenue 6,695 / 5,101; adjusted revenue 6,859 / 4,902; GAAP NI (234) / 636; adjusted NI 628 / 456; adjusted EBITDA 1,281 / 862; GAAP EPS (0.05) / 0.21; adjusted EPS 0.28 / 0.23; servicing fee income 2,317 / 1,462; SBC 341 / 145.
+Q4-25: adj revenue 2,440; adjusted EBITDA 592; adjusted NI 316; adjusted EPS 0.11.
+Closed volume FY25 130.4B; GOS 2.83% (ex-correspondent 2.93%). DTC sold 68,465 GOS 4.18%; Partner Network 57,149 GOS 1.08%.
+Balance sheet Dec 31 2025/2024: equity 22,898/9,043; MSRs 19,442/7,633; senior notes 10,423/4,039.
+Adjusted EBITDA reconciliation FY25: NI (234) + interest/amort non-funding debt 335 + taxes 20 + D&A 116 + SBC 341 + MSR valuation 164 + acquisition costs 333 + acquired-intangible amortization 174 + restructuring 18 + other 14 = 1,281.
+Segments FY25: DTC adj revenue 4,955, CM 2,093; Partner Network 668, CM 386; All Other revenue 1,236, CM 426. FY24: DTC 3,693/1,550; PN 670/430; All Other 539/133.
+Diluted shares: FY25 weighted 1,322M GAAP; adjusted diluted 2,234M; Q4-25 2,843M.

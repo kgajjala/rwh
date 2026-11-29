@@ -4,6 +4,33 @@
 
 ---
 
+## [2026-11-29] — Q2 and Q3 2026 earnings + v7 migration (full deep dive)
+
+**Trigger**: Two earnings prints since the last page (Q2 on Aug 6, Q3 on Oct 29; Q4 guide cut 15%) plus a debt refinancing, a new revolver and two board changes. The page was rebuilt as a v7 deep dive with the update as its first note ([update note](report/updates/2026-11-29.md)).
+**Sources**: [Q3 release](../../../raw/RKT/press-releases/2026-10-29_Q3-2026_release_extract.txt) · [Q2 release](../../../raw/RKT/press-releases/2026-08-06_Q2-2026_release_extract.txt) · [Q2 call transcript](../../../raw/RKT/transcripts/2026-08-06_Q2-2026_earnings-call.txt) · [10-Q, 8-K and proxy extracts](../../../raw/RKT/filings/2026-Q3_10-Q_and_8-K_extracts.txt) · [Q3 call summaries](../../../raw/RKT/appearances/2026-10-29_Q3-call_secondary-summaries.txt) · [gap log](../../../raw/RKT/SOURCES.md)
+
+### Scorecard
+- Q2 adjusted revenue at or above the $2.5B floor — ✅ Pass — $2.76B in Q2, $2.57B in Q3
+- Redfin attach above 35%, Cooper synergies on the end-2026 timeline — ✅ Pass — 47% in June; about $300M of $400M by Q3, a further $100M added for 1H27
+- Gain-on-sale margin ex-correspondent above 2.5% for two quarters; 30-year rate under 7.5% — ✅ Pass — 3.11% and 3.33%; rate 7.21% (Nov 25), nearer the trigger than in May
+
+### Changed
+- Page migrated v3.0 to v7.0; valuation moved from adjusted-EBITDA multiples to owner earnings per share at 14× (Bull 16×, Bear 10×) on a FY2031 horizon at a 10% discount rate.
+- Scenarios: Bull $22.27 (25%), Base $11.04 (50%), Bear $2.89 (25%) against the old Bull $40 / Base $24 / Bear $9; PW EV $25.80 to $11.81.
+- Evidence behind the cut: Q4 adjusted revenue guide $2.1–2.3B (down 15% at the midpoint, EBITDA near $540M by my estimate), Q1 to Q3 profit stability traced to Cooper cost savings arriving in installments, refinance volume expected to fall by nearly half, 2027 guided as hard.
+- Dilution and returns rows added: share count +43% in two years, ROIC about 6.8% on a run-rate, ROIIC 7.6% on the new capital; SBC at 3.2% of revenue.
+- Three new tests: Q4 EBITDA and Q1 2027 guide; share gains paid in volume not margin; share count and leverage ahead of the June 2027 Class L-2 unlock.
+
+### Status
+- **Thesis**: Weakened (platform evidence strengthened; the earnings-power claim and price did not)
+- **PW EV**: $25.80 → $11.81 · **PW EV vs. spot**: +64% → −22% · **PW return/yr**: −4.7% (hurdle 13%) · **R/R**: 3.6:1 → 0.6:1 · **BAIT**: Double (B + A) → None (behavioral edge gone with the price, analytical edge not in evidence; consensus mean target $14.65)
+- **Outsider**: Steward (not Outsider), unchanged; no buyback at the trough, stock issued for the 2025 deals
+- **Verbs**: non-holder Watch (entry ≤$6.41; was Add) · holder Trim (was Hold / Add)
+
+**Next trigger**: Q4 2026 print and Q1 2027 guide (late Feb 2027, est.); Dec 8–9 FOMC.
+
+---
+
 ## [2026-05-10] — Q1 2026 Earnings + v2.14 Schema Migration
 
 **Trigger**: Q1 2026 earnings released May 7, 2026 (post-close). Schema migrated from v2.9 → v2.14 per CLAUDE.md lazy-migration rule.

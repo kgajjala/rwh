@@ -1,0 +1,7 @@
+EXTRACT (WebFetch summary of SEC Exhibit 99.1). Source: https://www.sec.gov/Archives/edgar/data/1805284/000180528426000082/rkt-063020268xkex991earnin.htm
+Q2 2026: total revenue 2,784; total expenses 2,503; GAAP NI 229; adjusted revenue 2,761; adjusted NI 441; adjusted EBITDA 766; GAAP EPS 0.08; adjusted EPS 0.16. YTD: total revenue 5,725; adjusted revenue 5,583; adjusted NI 863; adjusted EBITDA 1,504; adjusted EPS 0.30.
+Volume: net rate lock 47.0B; closed 49.1B; total GOS 2.48%; ex-correspondent closed 39.2B, GOS 3.11%; DTC closed 28.1B GOS 4.13%; Rocket Pro 11.1B 0.69%; Correspondent 10.0B 0.19%.
+Servicing: UPB $2.0T, 9.1M loans; MSR sales $53B UPB, $795M proceeds; fee income 1,066; change in FV of MSRs net -616; MSRs at FV 18,905.
+Liquidity 11.2B; cash 3.1B; secured 16,639; unsecured 10,772; equity 23,546. June 9 notes: $900M 6.125% due 2031 and $600M 6.500% due 2034.
+Segments: Mortgage adj revenue 2,251, CM 1,174; All Other revenue 510, CM 181.
+Q3 guide: adjusted revenue 2.5-2.7B. CEO: "Rocket reached record levels of purchase and refinance market share in one of the toughest spring housing markets in years"; "Markets change. Systems endure."

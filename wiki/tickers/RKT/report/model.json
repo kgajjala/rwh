@@ -1,0 +1,58 @@
+{
+ "spot": 15.06,
+ "dps": 0.0,
+ "discount_rate": 0.10,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adjusted EPS",
+ "segment_names": {"MTG": "Mortgage", "OTH": "All Other (Redfin, Rocket Money, loans)"},
+ "actual": {
+  "year": 2025,
+  "segments": {"MTG": {"rev": 5.623, "op": 2.479}, "OTH": {"rev": 1.236, "op": 0.426}},
+  "corp": -1.624,
+  "ni": 0.628,
+  "shares": 2.234,
+  "eps": 0.28
+ },
+ "base": {
+  "year": 2026,
+  "shares": 2.845,
+  "corp_pct": 0.214,
+  "other": -0.70,
+  "tax": 0.255,
+  "segments": {"MTG": {"rev": 8.47, "margin": 0.514}, "OTH": {"rev": 1.89, "margin": 0.345}},
+  "sbc_pct": 0.033,
+  "eps_excludes_sbc": true,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull", "prob": 0.25, "pe": 16, "basis": "owner",
+   "corp_pct": 0.165, "tax": 0.25, "sbc_pct": 0.030, "dilution": 0.008, "buyback": 0.018,
+   "segments": {"MTG": {"g": 0.098, "m": 0.57}, "OTH": {"g": 0.11, "m": 0.40}},
+   "tier": "Plausible",
+   "story": "Rates settle near 5.5% and the market recovers to about $3T; share gains continue (purchase 6.5% to 8%); mortgage revenue ~9.8%/yr to $13.5B, contribution margin 57%, overhead flat in dollars; buybacks resume at ~1.8% a year; 16× owner earnings."
+  },
+  "Base": {
+   "role": "base", "prob": 0.50, "pe": 14, "basis": "owner",
+   "corp_pct": 0.18, "tax": 0.25, "sbc_pct": 0.030, "dilution": 0.008, "buyback": 0.004,
+   "segments": {"MTG": {"g": 0.044, "m": 0.53}, "OTH": {"g": 0.066, "m": 0.36}},
+   "tier": "Probable",
+   "story": "A slow thaw: 2027 is smaller, rates ease toward 6%, the market reaches ~$2.5T by 2030; mortgage revenue +4.4%/yr to $10.5B on share gains and recapture, margin 53%, the $500M of Cooper savings held; 14× owner earnings."
+  },
+  "Bear": {
+   "role": "bear", "prob": 0.25, "pe": 10, "basis": "owner",
+   "corp_pct": 0.22, "tax": 0.25, "sbc_pct": 0.033, "dilution": 0.010, "buyback": 0.0,
+   "segments": {"MTG": {"g": -0.01, "m": 0.47}, "OTH": {"g": 0.03, "m": 0.30}},
+   "tier": "Probable",
+   "story": "Rates stay near 7% into 2029, the origination market stays under $2T, MSR marks and credit costs bite; mortgage revenue slips ~1%/yr, margin 47%, no buyback, SBC dilution continues; 10×."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (10%/yr)", "target_return": 0.10, "pe": 14, "path": ["Base", "Bull"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 14, "path": ["Base", "Bull"]}
+ },
+ "risk_free": 0.049
+}

@@ -1,0 +1,1432 @@
+{
+ "meta": {
+  "ticker": "RKT",
+  "company": "Rocket Companies, Inc.",
+  "title": "Rocket Companies, Paid for the Recovery",
+  "dek": "Rocket took share in what its CEO calls the toughest mortgage market in 30 years, and margins widened. At $15 the stock has already paid for the market coming back. What is the company worth in an ordinary year?",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 15.06,
+  "price_note": "Nov 27, 2026 close (half-day session), cross-checked on StockAnalysis",
+  "price_url": "https://finance.yahoo.com/quote/RKT/",
+  "range52": [
+   10.18,
+   24.36
+  ],
+  "type": "Mortgage originator and servicer with a home-search and personal-finance platform",
+  "stage": "Cyclical platform build",
+  "cyclical": "Yes",
+  "competence": "Core",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#b3261e",
+   "dark": "#f1948e"
+  },
+  "html_name": "RKT-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../RKT.md"
+ },
+ "verdict": {
+  "sentence": "Rocket gained share and kept margins widening through the weakest mortgage market in 30 years, but at $15.06 the price already pays for a recovery management says will not arrive in 2027; the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🔴",
+   "verb": "Trim"
+  },
+  "breaks_if": "Q1 2027 adjusted revenue is guided below $2.0B, which would mean 2026's profit was a high-water mark and not a floor.",
+  "multiple_label": "FY26E adj. P/E",
+  "multiple": "≈27×",
+  "bait": "None",
+  "moat": "Narrow, stable",
+  "next": "Late Feb 2027 (Q4)",
+  "price_implies": "~[[Priced-in.cagr]] owner-EPS growth"
+ },
+ "call": "Rocket has done the hard part of the platform build: purchase share is up from 3.8% to nearly 6.5%, Redfin attach is 47%, and Cooper savings are ahead of plan. The price banked that and more. At $15.06 the stock is about 27 times 2026 adjusted EPS, 40 times the quarterly run rate the Q4 guide implies, and 3.6 times tangible book. To earn an ordinary 10% a year it needs 2031 owner EPS of about [[Priced-in.owner_eps]], above our Bull; no Bear probability, even zero, lets the Base-and-Bull mix reach 13% (break-even Bear odds [[breakeven_bear]]). We still give the Bear 25% because revenue is falling (Q4 guide $2.1-2.3B, refinance volume off about half), the Q1-Q3 profit stability was Cooper cost savings arriving in installments, and 2027 is guided as weak. The probability-weighted case is worth [[pw_ev]] and returns [[pw_return]] a year; it clears 13% only at [[entry]], which is below the October low. Good business, hard market, full price.",
+ "tests": [
+  {
+   "claim": "That profit holds when the Cooper savings stop arriving.",
+   "test": "Q4 2026 adjusted EBITDA of at least $500M on $2.1-2.3B of adjusted revenue, and Q1 2027 adjusted revenue guidance of at least $2.0B, at the late-February print.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]]."
+  },
+  {
+   "claim": "That share gains are paid for in volume, not in margin.",
+   "test": "Q4 gain-on-sale margin excluding correspondent of at least 3.0% with purchase share at or above 6.5% on the Q4 call, and the Compass pricing credit not extended again at a deeper level.",
+   "shift": {
+    "case": "Base",
+    "eps": 0.65
+   },
+   "if_fail": "Base 2031 owner EPS cut to about $0.65 (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]."
+  },
+  {
+   "claim": "That the share count has stopped growing.",
+   "test": "Diluted shares at or below 2.87 billion in the Q1 2027 10-Q (May), net corporate debt not above the 0.9x management reports, and no new stock-funded acquisition, ahead of the June 30, 2027 Class L-2 unlock.",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**; the Outsider grade falls to Anti-Outsider if a second all-stock deal is announced."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Two prints in the toughest market in 30 years: share up, Q4 guided down 15%",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Q2 2026 adjusted revenue at or above $2.5B (the old page's floor)",
+     "result": "pass",
+     "evidence": "$2.76B in Q2 and $2.57B in Q3, both inside guide"
+    },
+    {
+     "test": "Redfin attach rate above 35%, Cooper synergies on the end-2026 timeline",
+     "result": "pass",
+     "evidence": "attach 47% in June; $100M annualized savings in Q2, about $300M by Q3, target raised by $100M for 1H27"
+    },
+    {
+     "test": "Gain-on-sale margin excluding correspondent at or above 2.5% for two quarters; 30-year rate under 7.5%",
+     "result": "pass",
+     "evidence": "3.11% and 3.33%; mortgage rate 7.21% on Nov 25, closer to the trigger than in May"
+    }
+   ]
+  }
+ ],
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2024",
+    "FY2025",
+    "9M 2025",
+    "9M 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Mortgage**",
+      "4,363",
+      "5,623",
+      "3,854",
+      "6,746"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Contribution margin",
+      "1,980",
+      "2,479",
+      "1,479",
+      "3,572"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Contribution margin %",
+      "45.4%",
+      "44.1%",
+      "38.4%",
+      "**52.9%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**All Other**",
+      "539",
+      "1,236",
+      "811",
+      "1,411"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Contribution margin",
+      "133",
+      "426",
+      "291",
+      "478"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Contribution margin %",
+      "24.7%",
+      "34.5%",
+      "35.9%",
+      "33.9%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted revenue",
+      "4,902",
+      "6,859",
+      "4,665",
+      "8,157"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA",
+      "862",
+      "1,281",
+      "690",
+      "2,252"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA margin",
+      "17.6%",
+      "18.7%",
+      "14.8%",
+      "27.6%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted net income",
+      "456",
+      "628",
+      "313",
+      "1,282"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP net income",
+      "636",
+      "(234)",
+      "(302)",
+      "1,235"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted diluted EPS",
+      "$0.23",
+      "$0.28",
+      "$0.15",
+      "$0.45"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Adjusted revenue excludes valuation-driven changes in servicing rights, net of hedges. FY2024 and FY2025 Mortgage is Direct to Consumer plus Partner Network from the old segment format; Cooper consolidated from October 1, 2025 and Redfin from July 1, 2025. Source: [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000012/rkt-123120258xkearningsxex.htm), [Q2 2026 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000082/rkt-063020268xkex991earnin.htm), [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm). Built with Claude."
+  },
+  "drivers": {
+   "columns": [
+    "",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Results**",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Adjusted revenue ($M)",
+      "2,820",
+      "2,761",
+      "2,574",
+      "**2,100–2,300**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA ($M)",
+      "738",
+      "766",
+      "748",
+      "≈540 `[Estimate]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA margin",
+      "26%",
+      "28%",
+      "29%",
+      "≈25% `[Estimate]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EPS",
+      "$0.15",
+      "$0.16",
+      "$0.15",
+      "≈$0.09 `[Estimate]`"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Volume and price**",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Closed loan volume ($B)",
+      "44.7",
+      "49.1",
+      "43.6",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Gain-on-sale margin, ex-correspondent",
+      "3.22%",
+      "3.11%",
+      "**3.33%**",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Direct-to-consumer gain-on-sale margin",
+      "n/d",
+      "4.13%",
+      "4.31%",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Share and servicing**",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Purchase market share",
+      "n/d",
+      "6.2%",
+      "≈6.5%",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Refinance market share",
+      "n/d",
+      "14.3%",
+      "15.5%",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Servicing UPB ($T) / loans (M)",
+      "2.1 / 9.4",
+      "2.0 / 9.1",
+      "2.0 / 9.1",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Servicing fee income ($M)",
+      "1,083",
+      "1,066",
+      "1,032",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Core expenses, ex-items ($M)",
+      "n/d",
+      "n/d",
+      "≈2,015",
+      "≈1,850"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Market shares are management's estimates from industry data. The Q4 EBITDA and EPS are my estimate: guided revenue midpoint less the guided $1.85B of core expenses (which include about $175M of interest and depreciation), taxed at 25.5%. Core expenses exclude stock compensation, intangible amortization and one-time costs. Sources: [Q2 2026 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000082/rkt-063020268xkex991earnin.htm), [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm), [Q2 call](https://s205.q4cdn.com/636124780/files/doc_financials/2026/q2/RKT-US-CORRECTED-TRANSCRIPT-Rocket-Cos-IncRKTUS-Q2-2026-Earnings-Call-6August2026-430-ET-PM-05-08-2026-2026-08-05-0-1.pdf), [HousingWire on the Q3 call](https://www.housingwire.com/articles/rocket-q3-profit-tougher-market/), RISMedia and Earnings Whispers for the Q4 expense guide. Q1 figures from the prior page. Built with Claude."
+  },
+  "unit_economics": {
+   "columns": [
+    "Quarterly adjusted revenue",
+    "Adj. EBITDA ($M)",
+    "Adj. net income ($M)",
+    "Adj. EPS",
+    "Annualized EPS",
+    "$15.06 ÷ annualized"
+   ],
+   "rows": [
+    [
+     "$1.8B (a 2023-style trough)",
+     "315",
+     "104",
+     "$0.037",
+     "$0.15",
+     "103×"
+    ],
+    [
+     "**$2.2B (Q4 guide midpoint)**",
+     "539",
+     "271",
+     "$0.095",
+     "$0.38",
+     "40×"
+    ],
+    [
+     "$2.57B (Q3 actual)",
+     "748",
+     "427",
+     "$0.150",
+     "$0.60",
+     "25×"
+    ],
+    [
+     "$2.8B (Q1/Q2 level)",
+     "875",
+     "521",
+     "$0.183",
+     "$0.73",
+     "21×"
+    ],
+    [
+     "$3.5B (recovery)",
+     "1,267",
+     "813",
+     "$0.286",
+     "$1.14",
+     "13×"
+    ]
+   ],
+   "note": "Illustration, not a forecast. Built from the Q3 print: adjusted EBITDA $748M on $2,574M of revenue; 56% of each dollar of revenue change flows to EBITDA (the cost reduction implied by the Q4 guide: revenue down about $374M, core expenses down $165M); $175M a quarter of interest and depreciation on non-funding debt (Q4 2025 reconciliation); 25.5% tax; 2,845M diluted shares. The 56% is an estimate from one guide `[Estimate]`. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm), [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000012/rkt-123120258xkearningsxex.htm). Built with Claude."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "What is in it",
+    "~Q3 2026 revenue",
+    "~Exposure to the debate"
+   ],
+   "rows": [
+    [
+     "**1. Recurring**",
+     "Servicing fees on $2.0T of loans; Rocket Money subscriptions",
+     "$1,032M of servicing fees (about 40% of adjusted revenue), before the run-off of the servicing asset",
+     "Low on volume. Gains value when rates rise. The fee is gross of run-off: in 2025, $1.40B of fair-value decay against $2.32B of fees"
+    ],
+    [
+     "**2. Purchase and equity**",
+     "Purchase mortgages, cash-out refinance, home equity, Rocket Loans, Redfin, title",
+     "All Other $482M, plus a large part of the $1.06B of non-servicing Mortgage revenue",
+     "Medium. Follows home sales (about 4M a year) and affordability; where Redfin and Compass feed the funnel"
+    ],
+    [
+     "**3. Rate-sensitive**",
+     "Rate-and-term refinance; correspondent (0.15% margin); Rocket Pro (0.70%)",
+     "About 30% of revenue by management's estimate",
+     "High. The Q4 guide: refinance volume expected to fall by nearly half"
+    ]
+   ],
+   "note": "Revenue split is approximate `[Derived]`: servicing fees from the Q3 release; the 70%/30% split from the Q2 call ([transcript](https://s205.q4cdn.com/636124780/files/doc_financials/2026/q2/RKT-US-CORRECTED-TRANSCRIPT-Rocket-Cos-IncRKTUS-Q2-2026-Earnings-Call-6August2026-430-ET-PM-05-08-2026-2026-08-05-0-1.pdf)); Mortgage adjusted revenue of $2,092M less fees gives about $1.06B. The balance cannot be split further from disclosures. Built with Claude."
+  },
+  "deals": {
+   "columns": [
+    "Deal",
+    "~When and what",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "**Truebill (Rocket Money)**",
+     "2021; about $1.2B cash (XBRL, 2021 acquisitions)",
+     "Personal-finance app inside All Other; no standalone economics disclosed; Rocket Loans volume nearly doubled in H1 2026",
+     "Unclear"
+    ],
+    [
+     "**Redfin**",
+     "Closed Jul 1, 2025; $1.75B in stock",
+     "Attach 47% against a 50% target; mortgage leads doubled in June; Redfin's founder CEO left in January 2026, Krishna was interim CEO there until he hired a former Meta executive",
+     "Too early, promising"
+    ],
+    [
+     "**Mr. Cooper**",
+     "Closed Oct 1, 2025; about $14.2B in stock (11 Rocket shares per Cooper share)",
+     "$2.0T servicing book; $400M cost target on schedule plus $100M more for 1H27; recapture records; $23B and $53B of UPB sold in Q3 and Q2",
+     "Too early, on plan"
+    ],
+    [
+     "**Compass partnership**",
+     "Feb 2026; commercial alliance, no capital",
+     "Nearly 40,000 listings; over $3B of rate locks since February",
+     "Good so far"
+    ]
+   ],
+   "note": "Source: [8-K Oct 1, 2025](https://www.sec.gov/Archives/edgar/data/1805284/000095014225002622/eh250684731_8k.htm), [Q2 call](https://s205.q4cdn.com/636124780/files/doc_financials/2026/q2/RKT-US-CORRECTED-TRANSCRIPT-Rocket-Cos-IncRKTUS-Q2-2026-Earnings-Call-6August2026-430-ET-PM-05-08-2026-2026-08-05-0-1.pdf), [HousingWire](https://www.housingwire.com/articles/rocket-q3-profit-tougher-market/), [Real Estate News](https://www.realestatenews.com/2026/10/29/rocket-built-to-grow-in-any-rate-environment-ceo-says), [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json). Built with Claude."
+  },
+  "capital": {
+   "columns": [
+    "$ Billion",
+    "Total revenue",
+    "Net income (incl. NCI)",
+    "Adj. EPS",
+    "SBC",
+    "Buybacks",
+    "Common dividends",
+    "Acquisitions",
+    "Diluted shares (B)"
+   ],
+   "rows": [
+    [
+     "FY2021",
+     "12.91",
+     "6.10",
+     "n/d",
+     "0.16",
+     "0.23",
+     "0.14",
+     "1.23 cash",
+     "n/d"
+    ],
+    [
+     "FY2022",
+     "5.84",
+     "0.70",
+     "n/d",
+     "0.22",
+     "0.18",
+     "0.15",
+     "0",
+     "n/d"
+    ],
+    [
+     "FY2023",
+     "3.80",
+     "(0.39)",
+     "n/d",
+     "0.18",
+     "0",
+     "0",
+     "0",
+     "n/d"
+    ],
+    [
+     "FY2024",
+     "5.10",
+     "0.64",
+     "$0.23",
+     "0.15",
+     "0",
+     "0",
+     "0",
+     "1.99 (adjusted)"
+    ],
+    [
+     "FY2025",
+     "6.70",
+     "(0.23)",
+     "$0.28",
+     "0.34",
+     "0",
+     "0.12 special",
+     "2.32 cash; about 16 in stock",
+     "2.23 (adjusted); 2.84 in Q4"
+    ],
+    [
+     "9M 2026",
+     "9.01",
+     "1.24",
+     "$0.45",
+     "0.26",
+     "0",
+     "0",
+     "0",
+     "2.845"
+    ],
+    {
+     "cells": [
+      "FY2021–25 cumulative",
+      "34.35",
+      "6.82",
+      "",
+      "1.05",
+      "0.41",
+      "0.41",
+      "",
+      ""
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Distributions to pre-IPO unit holders of $1.4B, $4.0B and $2.1B in 2020–22 are not shown. SBC is the cash-flow add-back; dividends are common dividends in XBRL (FY2025 is the $0.80 special, $120M). Adjusted share counts include Class L. Source: [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json), [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000012/rkt-123120258xkearningsxex.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1805284/000162828026068434/rkt-20260930.htm). Built with Claude."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~What it pays for",
+    "~Latest outcome"
+   ],
+   "rows": [
+    [
+     "**Annual incentive**",
+     "Mostly variable: about 95% of target pay is at risk",
+     "Two-thirds objective company financial metrics (metrics and weights not captured), one-third scorecard of execution, client and culture",
+     "Not retrieved"
+    ],
+    [
+     "**Long-term equity**",
+     "2025 grants split 50% RSUs, 50% PSUs",
+     "PSUs vest on performance goals (not captured); RSUs on service",
+     "Not retrieved"
+    ],
+    [
+     "**Integration award**",
+     "One-time, all PSUs, excluded from target pay",
+     "Mr. Cooper and Redfin integration",
+     "Cost synergies on schedule"
+    ],
+    [
+     "**Return on invested capital**",
+     "None found",
+     "Nothing in the sections read ties pay to returns",
+     "—"
+    ],
+    [
+     "**Control**",
+     "Gilbert holds a majority of the votes",
+     "Controlled company under NYSE rules; 4 of 9 directors independent at the proxy",
+     "Board now 10"
+    ]
+   ],
+   "note": "Source: [2026 proxy statement](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm). The proxy page was read to about 100,000 characters; summary compensation table, CD&A weights and clawback terms were not reached and are listed as a gap in the sources file. Built with Claude."
+  },
+  "five_year": {
+   "columns": [
+    "",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Earnings**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Total revenue ($B)",
+      "12.91",
+      "5.84",
+      "3.80",
+      "5.10",
+      "6.70",
+      "9.01"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted revenue ($B)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "4.90",
+      "6.86",
+      "8.16"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted EBITDA ($B)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "0.86",
+      "1.28",
+      "2.25"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted net income ($B)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "0.46",
+      "0.63",
+      "1.28"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP net income, incl. NCI ($B)",
+      "6.10",
+      "0.70",
+      "(0.39)",
+      "0.64",
+      "(0.23)",
+      "1.24"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Balance sheet and returns**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Equity ($B)",
+      "9.76",
+      "8.48",
+      "8.30",
+      "9.04",
+      "22.90",
+      "24.31"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Unsecured debt ($B)",
+      "4.02",
+      "4.03",
+      "4.03",
+      "4.04",
+      "10.42",
+      "10.72"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Cash ($B)",
+      "2.13",
+      "0.72",
+      "1.11",
+      "1.27",
+      "2.70",
+      "2.70"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Invested capital ($B) `[Derived]`",
+      "11.65",
+      "11.79",
+      "11.23",
+      "11.81",
+      "30.62",
+      "32.33"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted NOPAT ($B), annualized in 2026 `[Derived]`",
+      "n/d",
+      "n/d",
+      "n/d",
+      "0.57",
+      "0.88",
+      "2.13"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "ROIC on average capital `[Derived]`",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "4.1%",
+      "6.8%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "3-year ROIIC `[Derived]`",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "7.6% (FY2024 to 2026 run rate)"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Reinvestment rate",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "n/m",
+      "No cash redeployed; growth bought with stock"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Quality and dilution**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "SBC ($B) / % of adjusted revenue",
+      "0.16 / n/d",
+      "0.22 / n/d",
+      "0.18 / n/d",
+      "0.15 / 3.0%",
+      "0.34 / 5.0%",
+      "0.26 / 3.2%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Adjusted diluted shares (B)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "1.99",
+      "2.23 (2.84 in Q4)",
+      "2.845"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Net share change",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "+12% (average)",
+      "+43% on Q4 2024"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "SBC ÷ owner earnings",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/m",
+      "about 18%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Buybacks vs. SBC ($B)",
+      "0.23 vs 0.16",
+      "0.18 vs 0.22",
+      "0 vs 0.18",
+      "0 vs 0.15",
+      "0 vs 0.34",
+      "0 vs 0.26"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Unsecured debt ÷ LTM adjusted EBITDA",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/d",
+      "n/m",
+      "2.8× (all unsecured debt less cash); management's net corporate leverage 0.9×"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Interest cover (adj. EBITDA ÷ non-funding interest)",
+      "n/d",
+      "n/d",
+      "n/d",
+      "5.6×",
+      "3.8×",
+      "about 5×"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Nearest maturity",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Convertible note Apr 1, 2027; senior notes from Jan 2028"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "GAAP revenue, net income, equity, senior notes and cash from the [XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json); adjusted figures from the [FY2025 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000012/rkt-123120258xkearningsxex.htm) and [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm). FY2021–23 adjusted figures not re-pulled. NOPAT is adjusted net income plus after-tax interest on unsecured debt (interest from the Q4 2025 reconciliation, $140M a quarter). Operating cash flow is omitted because loan inventory runs through it ($2.55B in nine months of 2026, negative in 2024 and 2025). Built with Claude."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Negative: originations near a three-decade low; purchase applications down about 20%, refinance more than 50%",
+     "Cyclical; recovery depends on rates",
+     "30-year rate 7.21% (Nov 25)",
+     "Not forecasting a recovery in 2027",
+     "Option"
+    ],
+    [
+     "Share gain",
+     "Purchase 3.8% (end 2024) to 6.5%; refinance 12.2% to 15.5%",
+     "3–5 yrs",
+     "Redfin leads doubled; recapture 57% of refinance closings",
+     "Record share each quarter",
+     "Proven, partly priced"
+    ],
+    [
+     "Price and mix",
+     "Gain-on-sale margin excluding correspondent 3.33%; Rocket Pro and correspondent below 1%",
+     "Limited",
+     "Incentives of up to $20,000 come out of margin",
+     "Flex by channel for a return on each unit",
+     "Scaling"
+    ],
+    [
+     "Attach and new products",
+     "Home equity (largest lender, $24B lent), Rocket Loans, Rocket Money, title",
+     "5+ yrs",
+     "Loans volume nearly doubled in H1; over half from servicing clients",
+     "Cross-sell on servicing relationships",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "None; U.S. only",
+     "n/a",
+     "—",
+     "—",
+     "n/a"
+    ],
+    [
+     "M&A",
+     "Cooper and Redfin integrated; $16B of stock",
+     "Done for now",
+     "Cost synergies on schedule",
+     "No new deal indicated",
+     "Proven; option for the next one"
+    ],
+    [
+     "Margin",
+     "Contribution margin 38% to 53%; $400M Cooper savings plus $100M more for 1H27; AI handles 65% of inbound servicing calls",
+     "2 yrs",
+     "Q4 guide shows decremental margin of about 56%",
+     "Operating leverage as volume returns",
+     "Proven, delivered in installments"
+    ],
+    [
+     "Share count",
+     "+43% in two years; no buyback",
+     "Flat to down if the Bull plays out",
+     "Class L conversions; L-2 unlock Jun 30, 2027",
+     "Invest through the cycle",
+     "Option (buyback)"
+    ]
+   ],
+   "note": "Sources: [Q2 call](https://s205.q4cdn.com/636124780/files/doc_financials/2026/q2/RKT-US-CORRECTED-TRANSCRIPT-Rocket-Cos-IncRKTUS-Q2-2026-Earnings-Call-6August2026-430-ET-PM-05-08-2026-2026-08-05-0-1.pdf), [HousingWire on Q3](https://www.housingwire.com/articles/rocket-q3-profit-tougher-market/), [Q3 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm). Built with Claude."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Scale economies** in servicing and origination cost, with **switching costs** at the margin through recapture",
+     "Largest lender and servicer; AI lets each loan officer serve nearly 40% more clients; 57% of refinance closings come from existing servicing clients at near-zero acquisition cost"
+    ],
+    [
+     "Trend",
+     "**Stable**, with share rising",
+     "Purchase share 3.8% to 6.5% in two years, but part of it is bought through pricing credits and a smaller market; no durable price premium shown"
+    ],
+    [
+     "Profit pool",
+     "Moving toward servicing and recapture and away from pure gain on sale",
+     "Servicing fees $1.03B a quarter, but $1.40B of 2025's $2.32B decayed; the margin is captured by the owner of the client relationship, not the broker or the portal"
+    ],
+    [
+     "Customer",
+     "Home buyers, refinancers and 9.1M servicing households",
+     "97% annual net client retention in servicing (FY2025 10-K); Redfin about 50M monthly users; last price move: incentives widened, not raised"
+    ]
+   ],
+   "note": "Sources: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/rkt-20251231.htm), [Q2 call](https://s205.q4cdn.com/636124780/files/doc_financials/2026/q2/RKT-US-CORRECTED-TRANSCRIPT-Rocket-Cos-IncRKTUS-Q2-2026-Earnings-Call-6August2026-430-ET-PM-05-08-2026-2026-08-05-0-1.pdf). Built with Claude."
+  },
+  "competitors": {
+   "columns": [
+    "Competitor",
+    "~Position",
+    "~Threat"
+   ],
+   "rows": [
+    [
+     "**United Wholesale Mortgage (UWMC)**",
+     "Wholesale-only; stock down 67% since July 2025 (total return)",
+     "High in broker channel; no servicing book or consumer brand"
+    ],
+    [
+     "**PennyMac Financial (PFSI)**",
+     "Servicing-led; stock down 33% since July 2025",
+     "Medium. Strong servicer without a direct consumer funnel"
+    ],
+    [
+     "**JPMorgan, Wells Fargo, Bank of America**",
+     "Bank balance sheets; mortgage not core",
+     "Medium. Price competitors in purchase; shrinking in servicing"
+    ],
+    [
+     "**Zillow and portals**",
+     "Home search with partner lenders",
+     "Medium. Redfin competes for the same early-stage buyer"
+    ],
+    [
+     "**Mr. Cooper**",
+     "Now part of Rocket",
+     "None"
+    ]
+   ],
+   "note": "Price moves are Yahoo Finance total returns from July 1, 2025 to November 27, 2026 ([Yahoo Finance](https://finance.yahoo.com/quote/RKT/)). Market-share rankings for the others were not re-verified. Built with Claude."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "About $500M of run-rate Cooper synergies",
+     "Deal announcement, Mar 31, 2025",
+     "🟡 $400M of cost on schedule for year-end 2026 plus $100M more in 1H27; revenue synergies more than halfway on the Q2 call"
+    ],
+    [
+     "$300B of origination capacity",
+     "2027 target, per the prior page",
+     "✅ Reached in 2026, two years early"
+    ],
+    [
+     "Redfin mortgage attach of 50%",
+     "Redfin synergy case, 2025",
+     "🟡 47% in June; Redfin leads doubled"
+    ],
+    [
+     "Purchase share of 7–8% by 2027",
+     "Q4 2025 call, per the prior page",
+     "🟡 About 6.5% in Q3; two quarters of 0.3–0.7 points gained, but the market is shrinking"
+    ],
+    [
+     "Q2 and Q3 2026 revenue guides",
+     "May and August 2026 calls",
+     "🟡 Landed in the lower half of the ranges both times"
+    ]
+   ],
+   "note": "Sources: [Q2 call](https://s205.q4cdn.com/636124780/files/doc_financials/2026/q2/RKT-US-CORRECTED-TRANSCRIPT-Rocket-Cos-IncRKTUS-Q2-2026-Earnings-Call-6August2026-430-ET-PM-05-08-2026-2026-08-05-0-1.pdf), [Q3 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm), prior wiki page (git history). Built with Claude."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Rates stay at 7% and the market stays under $2T into 2028**: 30-year at 7.21%; management expects 2027 to be hard",
+     "High",
+     "Med",
+     "Partly (the stock fell to $10.53 in October, then recovered)",
+     "Q1 2027 adjusted revenue guide under $2.0B"
+    ],
+    [
+     "⚠️ **Cost savings fade as the Q4 guide shows**: $400M of Cooper savings delivered in installments; decremental margin about 56%",
+     "High",
+     "Med–High",
+     "🔴 No",
+     "Q4 adjusted EBITDA under $500M"
+    ],
+    [
+     "⚠️ **Servicing-rights marks and hedges**: change in fair value was −$616M in Q2 and +$156M in Q3; in 2025, $1.40B of decay against $2.32B of fees",
+     "High",
+     "Med",
+     "Partly",
+     "A quarter with an unhedged mark above $1B"
+    ],
+    [
+     "⚠️ **Share overhang and control**: Class L fell from 1.85B to 0.92B while Class A doubled; L-2 unlocks Jun 30, 2027; Gilbert holds the votes",
+     "Med",
+     "Med",
+     "🔴 No",
+     "A large Gilbert disposal, or a second stock-funded deal"
+    ],
+    [
+     "**Goodwill and intangibles of $12.6B** against tangible equity of $11.7B",
+     "Med",
+     "Low–Med",
+     "🔴 No (GAAP only)",
+     "A prolonged downturn that leads to an impairment above $2B"
+    ],
+    [
+     "**Funding mix**: $14.2B of warehouse lines roll with inventory; $10.7B unsecured, new issues at 6.1–6.5%; $2.5B revolver to 2029",
+     "Med",
+     "Low",
+     "Partly",
+     "A tangible-net-worth or liquidity covenant breach"
+    ]
+   ],
+   "note": "Item 1A filtered to risks that are worse here than for peers, unpriced, or tied to a trigger (R11). Sources: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/rkt-20251231.htm), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1805284/000162828026068434/rkt-20260930.htm), [Q2 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000082/rkt-063020268xkex991earnin.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm). The 10-K Item 7A rate sensitivities were not captured. Built with Claude."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "✅ Oct 29",
+     "Q3 2026 results ([release](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm))",
+     "Q4 guide $2.1–2.3B; tests 1–3 of the old page resolved"
+    ],
+    [
+     "📅 **Dec 8–9**",
+     "FOMC",
+     "Rate path is the whole market for 2027 originations"
+    ],
+    [
+     "📅 Year-end",
+     "Cooper $400M cost run-rate complete",
+     "The savings stop being an installment; Q1 shows the new base"
+    ],
+    [
+     "📅 **Late Feb 2027 (est.)**",
+     "Q4 2026 results and Q1 2027 guide",
+     "Tests 1 and 2"
+    ],
+    [
+     "📅 Early Mar 2027 (est.)",
+     "FY2026 10-K",
+     "Item 1A diff, 7A sensitivities, buyback authorization"
+    ],
+    [
+     "📅 Apr 1, 2027",
+     "Convertible note matures",
+     "Share count and refinancing"
+    ],
+    [
+     "📅 **May 2027 (est.)**",
+     "Q1 2027 10-Q",
+     "Test 3: share count and leverage"
+    ],
+    [
+     "📅 Jun 30, 2027",
+     "Class L-2 transfer restriction ends",
+     "Overhang"
+    ]
+   ],
+   "note": "Dates marked est. are inferred from last year's calendar; Rocket had not published them. Built with Claude."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Analysts",
+     "15 polled, consensus Buy, mean target $14.65, 2.7% below the price `[Analyst consensus]`; forward P/E 26"
+    ],
+    [
+     "Short interest",
+     "169.62M shares, 23.57% of float, +20.1% on the prior month"
+    ],
+    [
+     "Insiders (90 days)",
+     "Four sales by Jesse Bray, President and CEO of Rocket Mortgage: 675,000 shares for about $8.8M between Sep 15 and Nov 2, each about 1% of his holding; no purchases"
+    ],
+    [
+     "Rates",
+     "30-year mortgage rate 7.21% (Nov 25); 10-year Treasury 4.85%"
+    ],
+    [
+     "Price context",
+     "52-week range $10.18–$24.36; −38% from the high; the stock is up 43% from the October 14 close of $10.53, and was $15.69 on the last page (May 8)"
+    ]
+   ],
+   "note": "Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/rkt/statistics/), OpenInsider (Form 4 XML blocked), FRED. Built with Claude."
+  }
+ },
+ "charts": {
+  "since_deals": {
+   "type": "line",
+   "file": "series/since_deals.json",
+   "baseline": 100,
+   "yTicks": [
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180
+   ],
+   "tableEvery": 10,
+   "aria": "Total return index from March 28, 2025 = 100 for Rocket, PennyMac Financial and the S&P 500",
+   "note": "Total return including dividends, weekly, March 28, 2025 (the Friday before the Mr. Cooper announcement) = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "since_krishna": {
+   "type": "line",
+   "file": "series/since_krishna.json",
+   "baseline": 100,
+   "yTicks": [
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200
+   ],
+   "tableEvery": 6,
+   "aria": "Total return index from August 2023 = 100 for Rocket, PennyMac Financial and the S&P 500",
+   "note": "Total return including dividends, monthly, end of August 2023 (Krishna started September 5) = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "profit_mix": {
+   "type": "bar100",
+   "keys": [
+    "Mortgage",
+    "All Other"
+   ],
+   "unit": "$M",
+   "valueLabel": "Contribution margin",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "FY2024",
+     "values": [
+      1980,
+      133
+     ]
+    },
+    {
+     "label": "FY2025",
+     "values": [
+      2479,
+      426
+     ]
+    },
+    {
+     "label": "9M 2026",
+     "values": [
+      3572,
+      478
+     ]
+    }
+   ],
+   "aria": "Share of segment contribution margin, Mortgage and All Other, FY2024 to 9M 2026",
+   "note": "Segment contribution margin before unallocated overhead. FY2024 and FY2025 Mortgage is Direct to Consumer plus Partner Network. Source: company releases. Built with Claude."
+  }
+ },
+ "model_build": {
+  "note": "Base case. Highlighted cells are inputs; margins are contribution margins and move linearly from the FY2026 estimate to the FY2031 input; corporate and other is the overhead between contribution margin and adjusted EBITDA, net income is after interest and depreciation of about $0.70B, and owner earnings take stock compensation out. FY2025A is the adjusted-revenue and adjusted-net-income basis. Source: author's model (model.json). Built with Claude."
+ },
+ "scenarios": {
+  "note": "Annual return = price change to the FY2031 value; Rocket pays no dividend. Probabilities apply to Bull, Base and Bear; Priced-in and Hurdle rows are solved along the Base to Bull path at 14× owner earnings. Per-share earnings shown are adjusted EPS (before stock compensation); the exit multiple applies to owner earnings per share. Source: author's model. Built with Claude."
+ },
+ "return_math": {
+  "epv": "$4.50 a share on FY2026 owner earnings held flat (adjusted net income of about $1.54B less $0.25B of after-tax stock compensation, ÷ 10% ÷ 2.845B shares), against tangible book of $4.14. About 70% of the price pays for growth and recovery. The Bear ([[Bear.value]]) sits below both because it also takes the multiple to 10×.",
+  "base_rate": "Revenue of about $10.4B puts Rocket in the $7–12B bucket, where 40.6% of companies grew real sales at least 5% a year over five years and 17.1% at least 10%, with a median of 3.5% ([`compounding.md`](../../frameworks/compounding.md)). The Base's 4.8% nominal total revenue growth (about 2.5% real) sits below the median, as it should from a trough. The Bull's 10% nominal (about 7.5% real) is between the 5% and 10% real rungs, so roughly one company in four or five; it needs the cycle to turn, not just share to rise.",
+  "year_ten": "In the Base the market grows with home prices and share gains are finished; the 14× is a mature-cyclical multiple, so growth at year ten is low single digits and the multiple is not doing the work. In the Bull the 16× rests on share gains continuing and on buybacks, so the terminal multiple does more of the work.",
+  "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000121/rkt-093020268xkex991earnin.htm"
+  },
+  {
+   "label": "Q3 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026068434/rkt-20260930.htm"
+  },
+  {
+   "label": "Q2 2026 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000082/rkt-063020268xkex991earnin.htm"
+  },
+  {
+   "label": "Q2 2026 earnings call, corrected transcript (FactSet)",
+   "url": "https://s205.q4cdn.com/636124780/files/doc_financials/2026/q2/RKT-US-CORRECTED-TRANSCRIPT-Rocket-Cos-IncRKTUS-Q2-2026-Earnings-Call-6August2026-430-ET-PM-05-08-2026-2026-08-05-0-1.pdf"
+  },
+  {
+   "label": "Q4 and FY2025 earnings release (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000012/rkt-123120258xkearningsxex.htm"
+  },
+  {
+   "label": "FY2025 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/rkt-20251231.htm"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm"
+  },
+  {
+   "label": "8-K, June 9, 2026 (senior notes)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000095014226001715/eh260791957_8k.htm"
+  },
+  {
+   "label": "8-K, July 16, 2026 (revolving credit facility)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000095014226002106/eh260807194_8k.htm"
+  },
+  {
+   "label": "8-K, November 12, 2026 (director change)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000123/rkt-20261112.htm"
+  },
+  {
+   "label": "8-K, October 1, 2025 (Mr. Cooper closing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000095014225002622/eh250684731_8k.htm"
+  },
+  {
+   "label": "HousingWire: Rocket Q3 profit in a tougher market",
+   "url": "https://www.housingwire.com/articles/rocket-q3-profit-tougher-market/"
+  },
+  {
+   "label": "Real Estate News: Krishna on Q3",
+   "url": "https://www.realestatenews.com/2026/10/29/rocket-built-to-grow-in-any-rate-environment-ceo-says"
+  },
+  {
+   "label": "Inman: Rocket Q3 2026 earnings",
+   "url": "https://www.inman.com/2026/10/29/rocket-q3-2026-earnings/"
+  },
+  {
+   "label": "Earnings Whispers via Finviz: Q3 versus consensus",
+   "url": "https://finviz.com/news/412331/rocket-companies-matches-estimates-and-widens-margins-but-a-weak-q4-revenue-guide-shows-the-rate-shock-catching-up"
+  },
+  {
+   "label": "SEC XBRL company facts (Rocket)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json"
+  },
+  {
+   "label": "StockAnalysis: RKT statistics",
+   "url": "https://stockanalysis.com/stocks/rkt/statistics/"
+  },
+  {
+   "label": "FRED: 30-year mortgage rate",
+   "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+  },
+  {
+   "label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/RKT/"
+  }
+ ],
+ "vars": {}
+}

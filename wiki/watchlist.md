@@ -79,7 +79,7 @@
 | 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
 | 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
 | 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $680 (5-yr) vs. $489.93 = **+39%** (~7%/yr); R/R **~5:1** (Bull $850 / Bear $420) — May 21 Investor Day 2030 targets (35–40% GM, >20% op margin, 1B MAU) + landmark UMG AI-covers deal de-risked label/AI; **+17% to ~$490 closed the deep-value entry** | **Watch** / **Hold** | Q2 2026 — late July 2026 |
-| 15 | RKT | Moderate-High (post-Q1; verb upgrade) | Double (B+A; B-Strong, A-Mod-Strong) | PW EV $25.80 (5-yr); R/R 3.6:1 — Q1 most-profitable in 4 yrs (EBITDA $738M / 26%); Mr. Cooper synergies pulled 1 yr forward; Redfin attach 45% w/ line-of-sight 50% | **Add** / **Hold-Add** (verb upgrade Speculative→Add) | Q2 2026 — Aug 2026 |
+| 15 | RKT | Low | None | PW EV $11.81 vs. $15.06 = **−22%**; **−4.7%/yr vs the 13% hurdle**; R/R 0.6:1. Q4 guide −15% QoQ | 🔴 **Watch (entry ≤$6.41) / Trim** | Q4 2026 + Q1 guide — late Feb 2027 |
 | 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $15.23 = **+26%**; **4.7%/yr vs the 13% hurdle**. Customers back and Q3 on guidance; negative TTM FCF and a possible KFTC split of WOW from Eats keep the state in charge of the multiple | 🟡 **Watch (entry ≤$10.42) / Hold** | 📅 KFTC Eats/WOW decisions; Q4 late Feb 2027 |
 | 16b | FICO | **Low-Moderate** | **Single** (B) | PW EV $1,033 vs. $708.07 = **+46%**; **7.8%/yr vs the 13% hurdle**; the Base alone earns 11.3%. Mortgage royalties, 55% of segment profit, are frozen at $10 against a $1 rival; leverage 3.7× against a 4.0× covenant from Dec 31 | 🟡 **Watch (entry ≤$561) / Hold** | 📅 Q4 FY26 and FY27 guide Nov 4 |
 | 17 | NFLX | Moderate | Triple (B+A+I-Mod/Mod-Strong) | PW EV $105 vs. $73.37 = +43% (3yr); R/R ~5.7:1 (mechanical, price-driven) | **Initiate (small, scaled)**; entry $65–75 | Q2 2026 earnings — Jul 16, 2026 (confirmed) |
@@ -248,7 +248,7 @@
 | UNH | **$349.91** (11/18/26) | $278 (30%) | $513 (50%) | $706 (20%) | **~$471** (incl. −$10 CRUSH line) | **+35% (5yr); 8.8%/yr vs 13% hurdle; R/R 5.0:1** |
 | SCHW | **$89.73** (10/26/26) | $70 (25%) | $162 (50%) | $232 (25%) | **~$157** | **+75% (5yr); 13.2%/yr vs 13% hurdle; R/R 7.2:1** |
 | FICO | **$708.07** (10/26/26) | $383 (35%) | $1,212 (45%) | $1,768 (20%) | **~$1,033** | **+46% (5yr); 7.8%/yr vs 13% hurdle; R/R 3.3:1** |
-| RKT | $15.60 | $9 (20%) | $22 (55%) | $35 (25%) | ~$22.65 | +45% (2-3yr) |
+| RKT | **$15.06** (11/27/26) | $2.89 (25%) | $11.04 (50%) | $22.27 (25%) | **~$11.81** | **−22% (5yr); −4.7%/yr vs 13% hurdle; R/R 0.6:1** |
 | SHOP | **$153.03** (11/4/26) | $77 (25%) | $208 (50%) | $324 (25%) | **~$208** | **+36% (5yr); 6.4%/yr vs 13% hurdle; R/R 2.2:1** |
 | DASH | $178.26 | $64 (25%) | $237 (50%) | $425 (25%) | ~$241 | +35% (5yr, 6.2%/yr); R/R 2.2:1 |
 | PG | **$147.40** (9/2/26) | $126 (30%) | $172 (50%) | $203 (20%) | **~$164** | **+12% (5yr / ≈+2.2%/yr) + 2.98% div; R/R 2.6:1** |

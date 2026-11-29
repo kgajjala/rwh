@@ -4,6 +4,40 @@
 
 ---
 
+## [2026-11-29] — Q2 + Q3 2026 · revenue guide $82–85B → $91–92B · Foundayo trigger failed · migrated v3.0 → v7.0
+
+**Trigger**: [Q2 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000077/q226lillysalesandearningsp.htm) (Aug 5) and [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm) (Oct 29) with the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm); user-requested refresh. Material events on a v3 page, so done as a v7 deep dive.
+**Sources**: [raw/LLY extracts](../../../raw/LLY/) (releases, 10-Q, 10-K, DEF 14A, Q2 and Q3 call extracts) · [gap log](../../../raw/LLY/SOURCES.md) · [Yahoo](https://finance.yahoo.com/quote/LLY/) and [StockAnalysis](https://stockanalysis.com/stocks/lly/statistics/) Nov 27 close · [SEC XBRL](https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json)
+
+### Scorecard
+- Foundayo ≥$800M by end of Q3 2026 — 🔴 Fail — $281M in nine months ($98M Q2, $184M Q3); Wegovy pill ≈$810M in Q3. Replaced by Q4 ≥$350M
+- Viking oral VK2735 approved with comparable data — 🟡 Pending — no approval found; not re-checked in depth
+- IRA action on tirzepatide before 2028 — ✅ Pass — Trulicity and Verzenio were selected (effective 2028); tirzepatide not eligible before the Feb 2030 list `[Derived]`
+- Manufacturing delay or write-down — ✅ Pass — Houston $6.5B and Richmond $5B broke ground; Limerick first commercial batch
+- Guidance withdrawn or cut below $80B — ✅ Pass — revenue guide $91–92B
+- Retatrutide Phase 3 below 20% weight loss — ✅ Pass — 20–21% in the head-to-head T2D trial; BLA Q1 2027
+- CEO departure — ✅ Pass — Ricks remains; Jonsson retires, Yuffa to global markets
+
+### Changed
+- **Page rebuilt as a v7 deep dive** (`report/`): opening chart since the Q1 print (LLY +64% total return vs Novo +3%, S&P +3%), volume-vs-price debate with management quotes, price-cut arithmetic table, rings of profit, oral race, Ricks tenure chart, deal list, capital table FY2021–9M 2026, incentives, promises.
+- **Guide**: revenue $82–85B → $85–87B → **$91–92B**; performance margin 46–47.5% (Feb) → **52–52.5%**; non-GAAP EPS $35.50–37.00 → **$35.00–36.00** (underlying +$2.78 and +$4.07, less $3.03 and $4.57 of IPR&D).
+- **Price $974.39 → $1,392.38** (+43%); 52-week range $850.51–$1,475.25, 87th percentile.
+- **Lens**: April's 18-month targets (PW EV $1,264) replaced by the five-year, 13%-hurdle model: Bull $2,145 (25%) / Base $1,491 (50%) / Bear $651 (25%).
+- **Compounder flag 🔁**: ROIC ≥20% in 4 of 5 years, 3-yr ROIIC 38.9%, reinvestment 28%; no Trim zone.
+- **Moat** Wide stays; trend **stable** (price −15%, share up). **BAIT** Triple → **Single (A), Moderate**: the behavioral and informational edges are gone with the rally.
+- 💰 **Outsider grade Reinvestor, unchanged**: 9M buybacks $4.3B (0.35% of market cap), $10.7B of cash acquisitions, $7.5B of expensed IPR&D.
+- ⚠️ New risks: Wegovy pill and Novo's ≈50% list cut from Jan 1, 2027; tirzepatide ANDAs noticed Jul 2026 (suits Aug); Medicare Bridge ends Dec 31, 2027.
+- **New tests**: FY2027 guide ≥$106B revenue, ≥52% margin, US price ≥−12% (holder exits on fail); Foundayo ≥$350M in Q4 and FDA T2D action; retatrutide BLA by Mar 31, 2027.
+
+### Status
+- **Thesis**: Unchanged on the business (strengthened); weakened as an entry at this price.
+- **PW EV**: $1,264 (18-month) → $1,445 (five-year) · **PW return/yr**: 1.2% (hurdle 13%) · **R/R**: 2.9 → 1.0 · **BAIT**: Triple → Single (A)
+- **Verbs**: non-holder **Watch** (entry ≤$802; was Initiate at $974) · holder **Hold** (was Hold/Add)
+
+**Next trigger**: 📅 Q4 2026 results and FY2027 guidance, late Jan / early Feb 2027 (tests 1 and 2); retatrutide BLA by Mar 31, 2027 (test 3).
+
+---
+
 ## [2026-05-01] — Earnings Q1 2026 — rev +56%, Mounjaro +125%, EPS +25% beat; FY26 guide raised; PW EV $1,180→$1,264
 
 **Trigger**: Q1 2026 earnings print on April 30, 2026 — clean beat across the board with raised FY26 guidance.

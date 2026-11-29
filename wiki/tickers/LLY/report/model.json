@@ -1,0 +1,125 @@
+{
+ "spot": 1392.38,
+ "dps": 6.92,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "risk_free": 0.0485,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Non-GAAP EPS",
+ "segment_names": {
+  "INC": "Incretins (Mounjaro, Zepbound, Foundayo, retatrutide)",
+  "REST": "Rest of portfolio (oncology, immunology, neuroscience, legacy)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.893,
+  "corp_pct": 0.05,
+  "other": -0.8,
+  "tax": 0.195,
+  "segments": {
+   "INC": {
+    "rev": 61.4,
+    "margin": 0.62
+   },
+   "REST": {
+    "rev": 30.1,
+    "margin": 0.31
+   }
+  },
+  "sbc_pct": 0.008,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 24,
+   "basis": "eps",
+   "tax": 0.205,
+   "dilution": 0.002,
+   "buyback": 0.008,
+   "corp_pct": 0.04,
+   "segments": {
+    "INC": {
+     "g": 0.18,
+     "m": 0.66
+    },
+    "REST": {
+     "g": 0.05,
+     "m": 0.33
+    }
+   },
+   "tier": "Plausible",
+   "story": "Volume keeps compounding faster than price erodes: retatrutide launches in 2027–28 and is used above tirzepatide in the heaviest patients, Foundayo closes part of the gap with Novo's pill as ex-US launches land in 2027, Medicare and employer coverage widen, and manufacturing scale lifts the incretin margin to about 66%. Incretin sales grow about 18% a year to about $140B; the rest of the portfolio grows 5% to about $38B with Kisunla and the Ebglyss, Jaypirca and Omvoh launches offsetting Trulicity and Verzenio price setting. FY2031 non-GAAP EPS × 24, the highest multiple that keeps the implied perpetual growth under the 4.85% Treasury yield, for a company still growing double digits with the tirzepatide patent in 2036."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 22,
+   "basis": "eps",
+   "tax": 0.205,
+   "dilution": 0.002,
+   "buyback": 0.005,
+   "corp_pct": 0.04,
+   "segments": {
+    "INC": {
+     "g": 0.13,
+     "m": 0.63
+    },
+    "REST": {
+     "g": 0.03,
+     "m": 0.3
+    }
+   },
+   "tier": "Plausible",
+   "story": "Incretin sales grow about 20% in 2027 (consensus has total revenue near $107B), then slow as the US obesity market matures, net price falls 8–10% a year and orals share the volume: about 13% a year to about $113B by FY2031. The rest of the portfolio grows 3% to about $35B (total ≈$148B; the July 2026 consensus for 2028 was ≈$111B, before two guide raises) as Trulicity and Verzenio take IRA prices in 2028 and the newer launches fill in. Incretin margin holds near 63%; business-development charges settle at 4% of revenue. FY2031 non-GAAP EPS × 22, a mature-pharma-plus multiple with the 2036 patent five years out."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 16.5,
+   "basis": "eps",
+   "tax": 0.21,
+   "dilution": 0.002,
+   "buyback": 0.003,
+   "corp_pct": 0.045,
+   "other": -1.2,
+   "segments": {
+    "INC": {
+     "g": 0.03,
+     "m": 0.58
+    },
+    "REST": {
+     "g": 0.0,
+     "m": 0.28
+    }
+   },
+   "tier": "Probable",
+   "story": "Net price falls faster than volume rises: Novo's Wegovy list-price cut of about 50% in January 2027 and Medicare and employer contracts drag tirzepatide's net price down 12–15% a year, the Wegovy pill and later orals take the new-to-brand volume that Foundayo needs, and generic semaglutide spreads beyond India, Brazil and Canada. Incretin sales grow only 3% a year to about $71B at a 58% margin; the rest of the portfolio is flat as IRA prices land. Interest rises as the debt-funded business-development program continues. FY2031 non-GAAP EPS × 16.5, a pharma multiple for a franchise that has stopped growing."
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ },
+ "optionality": []
+}

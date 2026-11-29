@@ -1,0 +1,1575 @@
+{
+ "meta": {
+  "ticker": "LLY",
+  "company": "Eli Lilly and Company",
+  "title": "Lilly: The Volume Is Real. So Is the Discount.",
+  "dek": "Since the first-quarter print on April 30, Lilly raised its revenue guide twice and the stock rose from $974 to [[price]]. Its realized price fell 15% in the third quarter while volume rose 53%. The business is winning; the question is what a five-year holder is paid for owning it at this price.",
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "status": "Active",
+  "price": 1392.38,
+  "price_note": "Nov 27, 2026 1:00 PM ET close, half-day session (Yahoo, cross-checked StockAnalysis $1,392.38)",
+  "price_url": "https://finance.yahoo.com/quote/LLY/",
+  "range52": [
+   850.51,
+   1475.25
+  ],
+  "type": "Large-cap pharma: incretin (GLP-1/GIP) franchise plus oncology, immunology and neuroscience",
+  "stage": "Scaling (volume +53%, performance margin 52%)",
+  "cyclical": "No",
+  "competence": "Edge",
+  "compounder": true,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#c8102e",
+   "dark": "#ff8a9b"
+  },
+  "html_name": "LLY-deep-dive.html",
+  "artifact_url": "",
+  "report_path": "../LLY.md"
+ },
+ "verdict": {
+  "sentence": "Lilly is winning on volume (+53% in the third quarter) and paying for it in price (−15%), and at [[price]] the stock already assumes more than my Bull case: the probability-weighted value is [[pw_ev]], [[pw_return]] a year against the 13% hurdle, because earnings that compound at [[compounding]] meet a multiple that shrinks from about 37 times to 22; non-holders wait for [[entry]], and holders hold, since this is a high-return compounder with no Trim zone.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "the FY2027 guide on the fourth-quarter call (January or early February 2027) puts revenue below about $106 billion or the performance margin below 52%, or US realized price excluding rebate adjustments falls worse than −12%. Volume is the thesis; if price outruns it, the holder exits.",
+  "multiple_label": "FY26E P/E",
+  "multiple": "39.2× guide midpoint [Derived]",
+  "bait": "Single (A), Moderate",
+  "moat": "Wide, stable",
+  "next": "Q4 2026 results and FY2027 guide, late Jan/early Feb 2027",
+  "compounding": "[[compounding]] (Base EPS; re-rating [[rerating]]/yr)"
+ },
+ "call": "Since I last wrote on April 30 the business beat what I expected and the stock beat the business. Third-quarter revenue was $24.4 billion, up 39%, on volume up 53% and realized price down 15%; the full-year revenue guide has gone from $82–85 billion to $91–92 billion. The EPS guide went the other way, to $35–36, because Lilly bought $7.5 billion of pipeline through nine months and expenses it. Foundayo, the pill I leaned on in April, sold $281 million in nine months against the $1.7 billion I noted then, and Novo's Wegovy pill sold about $810 million in the third quarter alone. None of that has hurt the stock, which rose 43% since the print. At [[price]] the price needs FY2031 EPS of [[Priced-in.eps]] at 22 times to earn 9% a year, more than my Bull's [[Bull.eps]]; to earn the 13% hurdle it needs [[Hurdle.eps]]. My Base compounds earnings at [[Base.cagr]] a year and the business at [[compounding]] including the dividend, which would clear the hurdle if the multiple held, but it starts at about 37 times run-rate earnings and ends at 22, so the re-rating line is [[rerating]] a year and the Base returns [[Base.return]]. The probability-weighted value is [[pw_ev]], returning [[pw_return]] a year, and the entry that clears 13% is [[entry]]. The call is not probability-fragile: no Bear probability, even zero, lifts the return to 13% (break-even [[breakeven_bear]]). The verb is a price verb. Three dated things settle the next move: the FY2027 guide, whether Foundayo reaches $350 million a quarter, and retatrutide's filing in the first quarter of 2027.",
+ "tests": [
+  {
+   "claim": "That volume still outruns price.",
+   "test": "the FY2027 guidance on the Q4 2026 call (**January or early February 2027**; the CFO said January) gives revenue of at least **$106B** at the midpoint (consensus $106.8B `[Analyst consensus]`), a non-GAAP performance margin of at least **52%**, and Q4 US realized price excluding rebate adjustments no worse than **−12%** (Q2 −9%, Q3 −10%) ([Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm), [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/)).",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr, entry [[test1.entry]]) and the **holder exits**: this is the thesis, and a compounder is sold only when a test fails."
+  },
+  {
+   "claim": "That Foundayo is a second franchise, not a niche.",
+   "test": "Foundayo net revenue is at least **$350M** in Q4 2026 (Q3: $184M; 9M: $281M) and the FDA acts on the type 2 diabetes submission in Q4 as management said ([Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm), [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/)). Reported with the Q4 results.",
+   "shift": {
+    "case": "Base",
+    "value": 1415
+   },
+   "if_fail": "the Base loses about $8B of 2031 revenue (Base ≈$1,415; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr, entry [[test2.entry]]); the verbs do not change, and the Foundayo line leaves the growth-levers table."
+  },
+  {
+   "claim": "That retatrutide arrives on schedule and clean.",
+   "test": "the US BLA for retatrutide is submitted by **March 31, 2027** (management: Q1 2027, \"under the BLA pathway\") and FDA accepts it for filing by **June 30, 2027** ([Q2 call](https://www.fool.com/earnings/call-transcripts/2026/08/12/eli-lilly-lly-q2-2026-earnings-call-transcript/), [Q2 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000077/q226lillysalesandearningsp.htm)).",
+   "shift": {
+    "from": "Bull",
+    "to": "Base",
+    "points": 0.1
+   },
+   "if_fail": "move 10 points from Bull to Base: the next-generation upside slips a year or more (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr, entry [[test3.entry]]); verbs unchanged."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-29",
+   "title": "Q2 and Q3 2026: revenue guide up $9B, Foundayo behind, EPS guide down, and a v7 rebuild",
+   "file": "updates/2026-11-29.md",
+   "scorecard": [
+    {
+     "test": "Foundayo launch tracking at least $800M by end of Q3 2026",
+     "result": "fail",
+     "evidence": "**$281M** in nine months ($98M Q2, $184M Q3); Wegovy pill $355M in Q2 and about $810M in Q3. Replaced by the Q4 $350M test"
+    },
+    {
+     "test": "Viking oral VK2735 approved with comparable or better head-to-head data",
+     "result": "pending",
+     "evidence": "No approval found; status not re-checked this window (gap logged). The oral threat that arrived is Novo's pill"
+    },
+    {
+     "test": "IRA negotiation for tirzepatide announced materially before 2028",
+     "result": "pass",
+     "evidence": "January 2026 selections were **Trulicity and Verzenio** (effective 2028); tirzepatide cannot be selected before the February 2030 list on the seven-year rule `[Derived]`"
+    },
+    {
+     "test": "Manufacturing delay or write-down at the Texas or Pennsylvania plants",
+     "result": "pass",
+     "evidence": "No delay disclosed; **Houston $6.5B and Richmond $5B** groundbreakings and the first commercial batch at Limerick (Q2 call)"
+    },
+    {
+     "test": "Raised FY2026 guidance withdrawn or cut below $80B by Q3",
+     "result": "pass",
+     "evidence": "Revenue guide raised twice to **$91–92B**; EPS guide midpoint $36.25 → $35.50 only because of $7.5B of expensed IPR&D"
+    },
+    {
+     "test": "Retatrutide Phase 3 obesity efficacy miss (<20% weight loss)",
+     "result": "pass",
+     "evidence": "Head-to-head Phase 3 in T2D: **20–21%** weight loss vs 9.4% on Ozempic 2 mg (Skovronsky, Q3 call); BLA planned Q1 2027. Replaced by the filing test"
+    },
+    {
+     "test": "CEO David Ricks departs",
+     "result": "pass",
+     "evidence": "No change; Patrik Jonsson retires and Ilya Yuffa becomes president, Lilly Global Markets (Q3 release)"
+    }
+   ]
+  }
+ ],
+ "charts": {
+  "tr_since": {
+   "type": "line",
+   "file": "series/tr_since_q1.json",
+   "baseline": 100,
+   "yTicks": [
+    75,
+    100,
+    125,
+    150,
+    175
+   ],
+   "tableEvery": 6,
+   "aria": "Total return of Eli Lilly, Novo Nordisk and the S&P 500 from April 29, 2026, the close before Lilly's first-quarter print, to November 27, 2026",
+   "note": "Weekly (Friday) total return, dividends reinvested, April 29, 2026 (the close before the Q1 print) = 100; last point Nov 27, 2026. Novo Nordisk is the US ADR; S&P 500 is SPY. Source: [Yahoo Finance](https://finance.yahoo.com/quote/LLY/history/) via prices.py. Built with Claude."
+  },
+  "tr_ricks": {
+   "type": "line",
+   "file": "series/tr_ricks.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000,
+    2500
+   ],
+   "tableEvery": 24,
+   "aria": "Total return of Eli Lilly, Novo Nordisk and the S&P 500 from December 30, 2016 to November 27, 2026, covering David Ricks's tenure as CEO",
+   "note": "Month-end total return, dividends reinvested, Dec 30, 2016 (the last close before Ricks became CEO in January 2017) = 100; last point Nov 27, 2026. Source: [Yahoo Finance](https://finance.yahoo.com/quote/LLY/history/) via prices.py; CEO start date from the prior wiki page. Built with Claude."
+  },
+  "mix": {
+   "type": "bar100",
+   "keys": [
+    "Mounjaro",
+    "Zepbound",
+    "Foundayo",
+    "Rest of portfolio"
+   ],
+   "unit": "$M",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "M",
+   "rows": [
+    {
+     "label": "Q3 2025",
+     "values": [
+      6515,
+      3588,
+      0,
+      7498
+     ]
+    },
+    {
+     "label": "Q3 2026",
+     "values": [
+      10723,
+      5352,
+      184,
+      8138
+     ]
+    }
+   ],
+   "aria": "Share of third-quarter revenue from Mounjaro, Zepbound, Foundayo and everything else, 2025 and 2026",
+   "note": "Rest of portfolio is total revenue less the three incretins, and includes about $0.9B of Q3 2026 milestones and rebate adjustments. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm). Built with Claude."
+  }
+ },
+ "sources": [
+  {
+   "label": "Q3 2026 results, 8-K Ex-99.1 (Oct 29, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+  },
+  {
+   "label": "Q3 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"
+  },
+  {
+   "label": "Q3 2026 earnings call (Singju Post transcript; official transcript not retrieved)",
+   "url": "https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Q2 2026 results, 8-K Ex-99.1 (Aug 5, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000077/q226lillysalesandearningsp.htm"
+  },
+  {
+   "label": "Q2 2026 earnings call (Motley Fool transcript)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/eli-lilly-lly-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Q4 2025 results, 8-K Ex-99.1 (Feb 4, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/q425lillysalesandearningsp.htm"
+  },
+  {
+   "label": "FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+  },
+  {
+   "label": "2026 DEF 14A",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm"
+  },
+  {
+   "label": "SEC XBRL company facts (CIK 59478)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json"
+  },
+  {
+   "label": "Yahoo Finance quote",
+   "url": "https://finance.yahoo.com/quote/LLY/"
+  },
+  {
+   "label": "StockAnalysis statistics",
+   "url": "https://stockanalysis.com/stocks/lly/statistics/"
+  },
+  {
+   "label": "StockAnalysis forecast",
+   "url": "https://stockanalysis.com/stocks/lly/forecast/"
+  },
+  {
+   "label": "CMS: Medicare GLP-1 Bridge launch (Jul 1, 2026)",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications"
+  },
+  {
+   "label": "Fierce Pharma: Novo Q3 and the Wegovy pill",
+   "url": "https://www.fiercepharma.com/pharma/novo-catches-wegovy-pill-tailwind-q3-ceo-eyes-new-launch-horizons-2027"
+  },
+  {
+   "label": "Fierce Pharma: Oral GLP-1 tracker",
+   "url": "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill"
+  },
+  {
+   "label": "BioSpace: Lilly Q2 and Foundayo",
+   "url": "https://www.biospace.com/business/lillys-23b-q2-soars-over-expectations-but-foundayo-lags-novos-rival-oral-glp-1"
+  },
+  {
+   "label": "Lilly: Foundayo pricing",
+   "url": "https://pricinginfo.lilly.com/foundayo"
+  },
+  {
+   "label": "Fierce Pharma: Ricks 2025 pay",
+   "url": "https://www.fiercepharma.com/pharma/lilly-rewards-ceo-ricks-367m-pay-package-2025"
+  },
+  {
+   "label": "24/7 Wall St: Nov 9, 2026 (consensus target, retatrutide BLA)",
+   "url": "https://247wallst.com/investing/2026/11/09/eli-lilly-may-have-just-found-a-new-23-billion-market-for-its-glp-1-pill/"
+  },
+  {
+   "label": "FRED 10-year Treasury (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
+  },
+  {
+   "label": "Base rates (compounding.md)",
+   "url": "../../../frameworks/compounding.md"
+  },
+  {
+   "label": "Prior page changelog",
+   "url": "../changelog.md"
+  }
+ ],
+ "vars": {},
+ "scenarios": {
+  "note": "Segment margins are the author's allocation of the company's 52% performance margin and are not disclosed by Lilly `[Estimate]`; FY2026 base year uses revenue $91.5B (guide midpoint) and a run-rate EPS that charges acquired IPR&D at 5% of revenue, against $7.5B (8% of full-year revenue) in the guide. Exit multiples apply to FY2031 non-GAAP EPS (SBC is expensed in it). Priced-in and Hurdle are solved along Base→Bull at 22×. Built with Claude."
+ },
+ "model_build": {
+  "note": "FY2026E segment sales are the guide midpoint split by the author `[Estimate]` (nine-month Mounjaro + Zepbound + Foundayo were $44.1B of $67.2B, so about $61.4B for the year with Q4 near $17B). 'Corporate' is acquired IPR&D and business-development cost held at 5% of revenue in the base year and 4% in the Base and Bull. Other expense is net interest and other, $(0.8)B (Q3: $(0.2)B). Tax 19.5% rising to 20.5% as the guide's 19–20% drifts up. Built with Claude."
+ },
+ "return_math": {
+  "price_implied": "At 9%, spot needs FY2031 EPS of [[Priced-in.eps]] at 22× ([[Priced-in.cagr]] a year from the run-rate), which is above my Bull ([[Bull.eps]]). Perpetual cross-check: about $19.7B of trailing free cash flow on a ≈$1.29T EV is a 1.5% yield, and about 2.1% if I add back ≈$8B of growth capex; at 9% that prices about 7% growth forever, against a 2036 patent date `[Derived]`.",
+  "epv": "≈$400 a share: FY2026 guided non-GAAP net income of ≈$31.8B ($35.50 × 894M shares), capitalized at 9% with no growth. Growth pays for ≈71% of the price. The Bear ([[Bear.value]]) sits above the floor because it still assumes ≈1% a year EPS growth and implied perpetual growth of [[Bear.g]]; a lost-franchise Bear would be below ≈$400 and I give it no probability beyond the 25% Bear.",
+  "base_rate": "The Bull needs ≈14.3% nominal revenue growth for five years (≈11.8% real) from a base above $50B, where about 10% of companies manage ≥10% real and 3% manage ≥15% ([compounding.md](../../../frameworks/compounding.md)): Plausible, just above the 5% floor. The Base's ≈10.1% nominal (≈7.6% real) is above the 1.5% median of that class; it is Plausible, not Probable, and I accept it only because it starts from a year already at +40% with disclosed volume +53%. Forcing it to the median would lower the PW EV, so this error runs in the stock's favour.",
+  "terminal_growth": "Implied perpetual growth at 9%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]; all below the 4.85% Treasury, with the Bull capped at 24× for that reason.",
+  "year_ten": "At year ten (2036) the tirzepatide compound patent expires and the Base is growing about 5–6% as the US obesity market matures; the 22× terminal multiple assumes retatrutide, orals and the neuroscience and immunology launches are visible replacements. Growth is not the doubt; the multiple is.",
+  "rr_note": ". The ratio is low because the Bear (about −53%) is a pharma multiple on flat earnings, and the Bull (about +54%) is capped by the terminal-growth check.",
+  "compounding": "Base EPS growth [[Base.cagr]] a year + 0.5% dividend = **[[compounding]]**. Re-rating subtracts [[rerating]] a year from the Base return: the stock is at ≈37× run-rate EPS and the Base exits at 22×. Compounding at a flat multiple is near the hurdle; the entry price is what is missing.",
+  "optionality": "None valued separately: retatrutide and Foundayo ex-US sit inside the incretin lines of the Bull and Base.",
+  "note": "Computed rows come from model.json."
+ },
+ "tables": {
+  "segments": {
+   "columns": [
+    "$ Million",
+    "FY2024",
+    "FY2025",
+    "9M 2025",
+    "9M 2026",
+    "Q3 2026",
+    "FY2026 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Revenue by franchise**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Mounjaro",
+      "11,540",
+      "22,965",
+      "15,556",
+      "29,328",
+      "10,723",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Zepbound",
+      "4,926",
+      "13,542",
+      "9,281",
+      "14,440",
+      "5,352",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Foundayo (launched Apr 9, 2026)",
+      "—",
+      "—",
+      "—",
+      "281",
+      "184",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Rest of portfolio",
+      "28,577",
+      "28,672",
+      "21,050",
+      "23,121",
+      "8,138",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "**Total revenue**",
+      "45,043",
+      "65,179",
+      "45,887",
+      "67,170",
+      "24,397",
+      "**91,000–92,000**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Incretins as % of revenue",
+     "36.6%",
+     "56.0%",
+     "54.1%",
+     "65.6%",
+     "66.6%",
+     "n/d"
+    ],
+    [
+     "Volume / realized price (worldwide)",
+     "n/d",
+     "+50% / −6%",
+     "n/d",
+     "n/d",
+     "**+53% / −15%**",
+     "—"
+    ],
+    {
+     "cells": [
+      "**Profit**",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "GAAP gross margin",
+      "81.3%",
+      "83.0%",
+      "83.3%",
+      "84.0%",
+      "83.9%",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Acquired IPR&D charge",
+      "3,280",
+      "2,910",
+      "2,381",
+      "7,541",
+      "4,181",
+      "excl. after Sep 30"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "GAAP operating income",
+      "12,899",
+      "26,302",
+      "17,927",
+      "26,501",
+      "8,608",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Operating margin",
+      "28.6%",
+      "40.4%",
+      "39.1%",
+      "39.5%",
+      "35.3%",
+      "perf. margin 52.0–52.5%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Non-GAAP EPS",
+      "$12.99",
+      "$24.21",
+      "$16.67",
+      "$24.41",
+      "$7.48",
+      "**$35.00–36.00**"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Lilly reports one operating segment; 'Rest of portfolio' is total revenue less the three incretins `[Derived]` and in 2026 includes about $2B of one-time items (Jardiance milestones, rebate-estimate changes). Performance margin = (gross margin − R&D − marketing, selling and administrative) ÷ revenue. Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm), [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/q425lillysalesandearningsp.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm); FY2024 gross margin from the prior wiki page."
+  },
+  "pricing": {
+   "columns": [
+    "Growth, YoY",
+    "FY2025",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Worldwide revenue**",
+      "+45%",
+      "+48%",
+      "+39%"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Volume",
+      "+50%",
+      "+60%",
+      "**+53%**"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Realized price",
+      "−6%",
+      "−13%",
+      "**−15%**"
+     ],
+     "cls": "sub"
+    },
+    [
+     "US revenue",
+     "+43%",
+     "+33%",
+     "+34%"
+    ],
+    {
+     "cells": [
+      "US volume / price",
+      "+53% / −10%",
+      "+37% / −3%",
+      "+41% / −7%"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "US price excluding rebate-estimate changes",
+      "−10%",
+      "≈−9%",
+      "**−10%**"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Outside-US revenue",
+     "+48%",
+     "+80%",
+     "+47%"
+    ],
+    {
+     "cells": [
+      "Outside-US volume / price",
+      "n/d",
+      "+113% / −36%",
+      "+76% / −29%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Price in the outside-US lines is mostly Mounjaro's addition to China's national reimbursement list. Sources: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm), [Q2 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000077/q226lillysalesandearningsp.htm), [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm), [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/) (US price excluding the adjustment)."
+  },
+  "drivers": {
+   "columns": [
+    "Unit economics",
+    "Value",
+    "Source / basis"
+   ],
+   "rows": [
+    [
+     "Unit of value",
+     "A patient-month of incretin therapy (a prescription or a vial)",
+     "Lilly does not disclose patients; prescriptions are the closest disclosed unit"
+    ],
+    [
+     "US obesity-market prescriptions, Q2",
+     "+78% YoY; Lilly about 6 in 10",
+     "Montarce, Q2 call"
+    ],
+    [
+     "Foundayo prescriptions, Q3",
+     "> 500,000; share of new oral starts \"approaching around 4 out of 10\"",
+     "Yuffa, Q3 call (Novo claims about 80% of new-to-brand across channels)"
+    ],
+    [
+     "Net price points",
+     "LillyDirect Zepbound $299–449; Medicare Bridge $245 to the plan, $50 copay; Foundayo self-pay $149–349",
+     "Montarce, Q2 call; [CMS](https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications); [Lilly](https://pricinginfo.lilly.com/foundayo)"
+    ],
+    [
+     "Channel mix, Q2",
+     "Self-pay ≈45% of Zepbound Rx, ≈55% of new Rx; Bridge ≈60–70% of new starts",
+     "Montarce and Yuffa, Q2 call"
+    ],
+    [
+     "Gross margin per unit",
+     "83.9% (COGS ≈16% of today's net price)",
+     "Q3 release `[Derived]`"
+    ],
+    [
+     "Growth split, Q3",
+     "Volume +53% (more units) vs price −15% (less per unit)",
+     "[Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm)"
+    ],
+    [
+     "Capacity",
+     "10 US sites announced since 2020; $6.5B Houston and $5B Richmond broke ground in Q3; 9M capex $8.4B",
+     "Q3 release and call, 10-Q"
+    ]
+   ],
+   "note": "Prescription and price-point figures are management statements from the calls (the Q3 transcript is a third-party copy); the Bridge $245 figure is as stated by the CFO. Net revenue per prescription is n/d."
+  },
+  "unit": {
+   "columns": [
+    "Net price vs today",
+    "Gross profit per unit (today = 84)",
+    "Volume needed to hold gross profit dollars",
+    "Where it appears"
+   ],
+   "rows": [
+    [
+     "0% (Q3 2026 gross margin 83.9%)",
+     "84",
+     "—",
+     "Base year"
+    ],
+    [
+     "−10%",
+     "74",
+     "+13.5%",
+     "US price excluding adjustments, Q3 (−10%)"
+    ],
+    [
+     "−15%",
+     "69",
+     "+21.8%",
+     "**Q3 worldwide: price −15%, volume +53%**"
+    ],
+    [
+     "−30%",
+     "54",
+     "+55.7%",
+     "Outside US, Q3 (−29%): volume +76%"
+    ],
+    [
+     "−50%",
+     "34",
+     "+147.5%",
+     "Novo's announced Wegovy list cut from Jan 1, 2027"
+    ],
+    {
+     "cells": [
+      "**Reported Q3 2026**",
+      "gross margin 83.9% vs 82.9% a year ago",
+      "**+53% delivered vs +21.8% needed**",
+      "Gross profit +40%"
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Illustration, not a forecast: each dollar of net price lost falls straight through to gross profit because cost per unit does not change; I hold COGS at 16.1% of today's price `[Derived]` and ignore opex. Reported Q3 figures from the [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm); Novo's list-price cut from [Fierce Pharma](https://www.fiercepharma.com/pharma/novo-catches-wegovy-pill-tailwind-q3-ceo-eyes-new-launch-horizons-2027)."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "What is in it",
+    "Q3 2026 revenue",
+    "Share",
+    "Price exposure"
+   ],
+   "rows": [
+    [
+     "1. US tirzepatide",
+     "Mounjaro US $5.0B + Zepbound US $5.3B",
+     "≈$10.3B",
+     "42%",
+     "**Highest**: Medicare Bridge, the government pricing agreement, cash-pay prices and Novo's cuts all land here"
+    ],
+    [
+     "2. Ex-US tirzepatide",
+     "Mounjaro outside the US $5.7B, Zepbound ≈$0.05B",
+     "≈$5.8B",
+     "24%",
+     "Already repriced: China list inclusion cut price 29–36%; semaglutide generics in India, Brazil and Canada"
+    ],
+    [
+     "3. Foundayo",
+     "Oral GLP-1, US and UAE",
+     "$0.18B",
+     "1%",
+     "Self-pay band $149–349; contest with the Wegovy pill"
+    ],
+    [
+     "4. Rest of portfolio",
+     "Verzenio, Taltz, Kisunla, Ebglyss, Jaypirca, Omvoh, legacy, milestones",
+     "≈$8.1B",
+     "33%",
+     "Low near term; Trulicity and Verzenio negotiated prices in 2028, Taltz patent 2030"
+    ]
+   ],
+   "note": "Revenue split from the [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm) product table; ring 4 includes about $0.9B of milestones and rebate adjustments. Lilly does not disclose profit by product, so exposure is shown by revenue share."
+  },
+  "oral": {
+   "columns": [
+    "",
+    "Foundayo (Lilly)",
+    "Wegovy pill (Novo)"
+   ],
+   "rows": [
+    [
+     "Q2 2026 sales",
+     "$98M (US $67M, UAE $31M)",
+     "$355M"
+    ],
+    [
+     "Q3 2026 sales",
+     "$184M",
+     "≈$810M (DKK 5.39B, +53% vs Q2)"
+    ],
+    [
+     "Weekly US prescriptions, mid-August",
+     "≈34,200",
+     "≈172,000"
+    ],
+    [
+     "Share of new US starts, as claimed",
+     "\"approaching around 4 out of 10\" (Lilly, Q3)",
+     "\"about 80%\" of new-to-brand across channels (Novo, Q3)"
+    ],
+    [
+     "Self-pay price",
+     "$149–349 a month by dose",
+     "n/d"
+    ],
+    [
+     "Ex-US",
+     "Mexico and UAE; most launches in 2027",
+     "Launched in the UAE, 50% share in three weeks per an analyst on Lilly's Q2 call"
+    ]
+   ],
+   "note": "The two companies' share claims cannot both be right; they appear to use different channel and population definitions. Sources: [BioSpace](https://www.biospace.com/business/lillys-23b-q2-soars-over-expectations-but-foundayo-lags-novos-rival-oral-glp-1) (Q2), [Fierce Pharma](https://www.fiercepharma.com/pharma/novo-catches-wegovy-pill-tailwind-q3-ceo-eyes-new-launch-horizons-2027) (Novo Q3), [Fierce Pharma oral tracker](https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill) (IQVIA scripts, which may undercount telehealth), [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/), [Q2 call](https://www.fool.com/earnings/call-transcripts/2026/08/12/eli-lilly-lly-q2-2026-earnings-call-transcript/)."
+  },
+  "deals": {
+   "columns": [
+    "Deal",
+    "Closed",
+    "Amount",
+    "What it is",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Centessa Pharmaceuticals",
+     "Q1–Q2 2026",
+     "$6.06B",
+     "Sleep-wake disorder portfolio (business combination)",
+     "Too early"
+    ],
+    [
+     "Kelonia Therapeutics",
+     "Q2 2026",
+     "$4.70B",
+     "In vivo CAR-T (business combination)",
+     "Too early"
+    ],
+    [
+     "AtaiBeckley",
+     "Q3 2026",
+     "$2.61B (IPR&D)",
+     "Treatment-resistant depression, Phase 2",
+     "Too early"
+    ],
+    [
+     "Orna Therapeutics",
+     "Q2 2026",
+     "$1.23B (IPR&D)",
+     "mRNA cell therapy, Phase 1",
+     "Too early"
+    ],
+    [
+     "Ventyx",
+     "2026",
+     "$0.98B",
+     "Inflammation (business combination)",
+     "Too early"
+    ],
+    [
+     "Curevo",
+     "Q3 2026",
+     "$0.95B (IPR&D)",
+     "Shingles vaccine, Phase 2",
+     "Too early"
+    ],
+    [
+     "Ajax Therapeutics",
+     "Q2 2026",
+     "$0.91B (IPR&D)",
+     "Phase 1",
+     "Too early"
+    ],
+    [
+     "Merida Biosciences",
+     "Oct 2026",
+     "up to $2.9B",
+     "Autoimmune and allergic disease",
+     "Too early"
+    ],
+    [
+     "Morphic Therapeutic",
+     "2024",
+     "$3.2B",
+     "Oral integrin inhibitors",
+     "Unclear"
+    ]
+   ],
+   "note": "Amounts from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm) (Note 3) and the [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm); closing dates for Centessa and Ventyx and the Morphic row are from the prior wiki page. None has a revenue line yet, so a verdict is not possible."
+  },
+  "capital": {
+   "columns": [
+    "$B",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M FY2026",
+    "Cumulative"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "28.3",
+     "28.5",
+     "34.1",
+     "45.0",
+     "65.2",
+     "67.2",
+     "268.4"
+    ],
+    [
+     "YoY",
+     "+15%",
+     "+1%",
+     "+20%",
+     "+32%",
+     "+45%",
+     "+46%",
+     ""
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$6.12",
+     "$6.90",
+     "$5.80",
+     "$11.71",
+     "$22.95",
+     "$23.42",
+     ""
+    ],
+    [
+     "Operating cash flow",
+     "7.4",
+     "7.6",
+     "4.2",
+     "8.8",
+     "16.8",
+     "27.4",
+     "72.2"
+    ],
+    [
+     "SBC",
+     "0.34",
+     "0.37",
+     "0.63",
+     "0.65",
+     "0.63",
+     "0.56",
+     "3.2"
+    ],
+    [
+     "Capex",
+     "1.3",
+     "1.9",
+     "3.4",
+     "5.1",
+     "7.8",
+     "8.4",
+     "27.9"
+    ],
+    {
+     "cells": [
+      "**Free cash flow**",
+      "6.1",
+      "5.7",
+      "0.8",
+      "3.8",
+      "9.0",
+      "**19.0**",
+      "**44.4**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "FCF margin",
+     "21.5%",
+     "20.0%",
+     "2.3%",
+     "8.4%",
+     "13.8%",
+     "28.3%",
+     "16.5%"
+    ],
+    [
+     "Dividends",
+     "3.1",
+     "3.5",
+     "4.1",
+     "4.7",
+     "5.4",
+     "4.6",
+     "25.4"
+    ],
+    [
+     "% of FCF",
+     "51%",
+     "62%",
+     "509%",
+     "123%",
+     "60%",
+     "24%",
+     "57%"
+    ],
+    [
+     "Buybacks",
+     "1.25",
+     "1.5",
+     "0.75",
+     "2.5",
+     "4.1",
+     "4.3",
+     "14.4"
+    ],
+    [
+     "% of FCF",
+     "20%",
+     "26%",
+     "94%",
+     "66%",
+     "46%",
+     "23%",
+     "33%"
+    ],
+    [
+     "Cash for acquisitions",
+     "0.75",
+     "0.33",
+     "n/d",
+     "n/d",
+     "n/d",
+     "10.7",
+     ""
+    ],
+    [
+     "Acquired IPR&D charge",
+     "n/d",
+     "n/d",
+     "n/d",
+     "3.3",
+     "2.9",
+     "7.5",
+     ""
+    ],
+    [
+     "Total debt",
+     "16.9",
+     "16.2",
+     "25.2",
+     "33.6",
+     "42.5",
+     "49.5",
+     ""
+    ],
+    [
+     "Diluted shares (M)",
+     "912",
+     "905",
+     "903",
+     "904",
+     "899",
+     "894",
+     ""
+    ]
+   ],
+   "note": "FCF = operating cash flow − capex `[Derived]`; FY2021–FY2025 capex from the prior wiki page, FY2026 from the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm). Other series: [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json). Acquisitions in FY2023–25 and IPR&D before FY2024 are absent from the XBRL tags used and the pages I read."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~Pays for",
+    "~Latest"
+   ],
+   "rows": [
+    [
+     "Annual bonus",
+     "Target 175% of a $1.7M salary for Ricks (up from 150%)",
+     "Product revenue 33.3%, EPS 33.3%, pipeline progression 33.3%",
+     "2025 paid 218% of target; Ricks $6.49M"
+    ],
+    [
+     "Shareholder Value Award",
+     "50% of the stock grant (annual target $23.3M)",
+     "Share price against a cost-of-capital hurdle (9.48% less 0.78% yield) over three years",
+     "2023 award paid 200%"
+    ],
+    [
+     "Relative Value Award",
+     "50% of the stock grant",
+     "Three-year TSR against peers; median earns target",
+     "2023 award paid 200%: 190.1% vs peer median 22.0%"
+    ],
+    [
+     "Return on invested capital",
+     "**0%**",
+     "Nothing",
+     "No ROIC or free-cash-flow metric in any plan; EPS is adjusted to exclude BD and IPR&D charges"
+    ]
+   ],
+   "note": "Source: [2026 DEF 14A](https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm) CD&A (read through character 200,000; the pay-mix chart is an image). Ricks's total 2025 pay was $36.7M per [Fierce Pharma](https://www.fiercepharma.com/pharma/lilly-rewards-ceo-ricks-367m-pay-package-2025); he held 412× salary in stock at Dec 31, 2025 against a 12× guideline."
+  },
+  "promises": {
+   "columns": [
+    "~Commitment",
+    "~What happened",
+    "~Grade"
+   ],
+   "rows": [
+    [
+     "Feb 4, 2026: FY2026 revenue $80–83B (CFO)",
+     "Raised three times to $91–92B; Ricks: \"roughly $10 billion improvement over first-time guide\" ([Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/))",
+     "🟢"
+    ],
+    [
+     "Apr 2026: Foundayo $1.7B in FY2026 (prior wiki page, from the Q1 call; `[link pending]`)",
+     "$281M in nine months; Q3 $184M; CFO says new patients doubled Q2 to Q3",
+     "🔴"
+    ],
+    [
+     "2023–25: build US capacity ahead of demand; \"supply constraints substantially resolved\"",
+     "Ten US sites since 2020; Houston and Richmond broke ground in Q3; \"full supply\" on the Q2 call (Yuffa)",
+     "🟢"
+    ]
+   ],
+   "note": "Letters and investor-day decks three to five years back were not retrieved (Pattern C; gap logged in raw/LLY/SOURCES.md), so the ledger uses the last year of guidance and the capacity build, the only commitments I could source."
+  },
+  "five_year": {
+   "columns": [
+    "$B unless stated",
+    "FY2021",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026E"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "28.3",
+     "28.5",
+     "34.1",
+     "45.0",
+     "**65.2**",
+     "**91–92** `[Management guidance]`"
+    ],
+    [
+     "Growth",
+     "+15%",
+     "+1%",
+     "+20%",
+     "+32%",
+     "+45%",
+     "≈+40%"
+    ],
+    [
+     "Operating income (GAAP, after IPR&D)",
+     "6.4",
+     "7.1",
+     "6.5",
+     "12.9",
+     "26.3",
+     "9M: 26.5"
+    ],
+    [
+     "Operating margin",
+     "22.5%",
+     "25.0%",
+     "18.9%",
+     "28.6%",
+     "40.4%",
+     "9M: 39.5%"
+    ],
+    [
+     "Net income",
+     "5.58",
+     "6.25",
+     "5.24",
+     "10.59",
+     "20.64",
+     "9M: 20.94"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$6.12",
+     "$6.90",
+     "$5.80",
+     "$11.71",
+     "$22.95",
+     "9M: $23.42"
+    ],
+    [
+     "Non-GAAP EPS",
+     "n/d",
+     "n/d",
+     "n/d",
+     "$12.99",
+     "**$24.21**",
+     "**$35.00–36.00**"
+    ],
+    [
+     "Owner earnings `[Derived]`",
+     "5.5",
+     "5.7",
+     "2.1",
+     "6.4",
+     "14.2",
+     "n/d"
+    ],
+    [
+     "Owner earnings per share",
+     "$6.00",
+     "$6.29",
+     "$2.30",
+     "$7.08",
+     "$15.78",
+     "n/d"
+    ],
+    [
+     "Free cash flow",
+     "6.1",
+     "5.7",
+     "0.8",
+     "3.8",
+     "9.0",
+     "9M: **19.0**"
+    ],
+    [
+     "Invested capital `[Derived]`",
+     "22.6",
+     "25.4",
+     "34.2",
+     "45.6",
+     "62.9",
+     "Sep 30: ≈86"
+    ],
+    [
+     "**ROIC** (NOPAT ÷ year-end capital)",
+     "25.6%",
+     "25.6%",
+     "15.2%",
+     "23.6%",
+     "**33.6%**",
+     "—"
+    ],
+    [
+     "3-yr incremental ROIC",
+     "—",
+     "—",
+     "—",
+     "21.6%",
+     "**38.9%**",
+     "—"
+    ],
+    [
+     "Reinvestment rate (capex − D&A) ÷ NOPAT",
+     "−4%",
+     "6%",
+     "36%",
+     "31%",
+     "28%",
+     "—"
+    ],
+    [
+     "Net share change (diluted)",
+     "−0.1%",
+     "−0.8%",
+     "−0.2%",
+     "+0.1%",
+     "−0.6%",
+     "−0.6% (Q3)"
+    ],
+    [
+     "SBC % of revenue",
+     "1.2%",
+     "1.3%",
+     "1.8%",
+     "1.4%",
+     "1.0%",
+     "9M: 0.8%"
+    ],
+    [
+     "SBC ÷ owner earnings",
+     "6%",
+     "7%",
+     "30%",
+     "10%",
+     "4%",
+     "—"
+    ],
+    [
+     "Buybacks ÷ SBC",
+     "3.6×",
+     "4.0×",
+     "1.2×",
+     "3.9×",
+     "6.6×",
+     "9M: 7.7×"
+    ],
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "109%",
+     "91%",
+     "15%",
+     "36%",
+     "44%",
+     "9M: 91%"
+    ],
+    [
+     "Owner-earnings conversion (÷ net income)",
+     "98%",
+     "91%",
+     "40%",
+     "60%",
+     "69%",
+     "—"
+    ],
+    [
+     "SBC-adjusted accruals (÷ avg assets)",
+     "n/d",
+     "n/d",
+     "n/d",
+     "+3.4%",
+     "**+4.7%** ⚠️",
+     "9M: −4.5%"
+    ],
+    [
+     "Net debt ÷ EBITDA",
+     "1.6×",
+     "1.6×",
+     "2.8×",
+     "2.1×",
+     "1.2×",
+     "Sep 30: 1.2×"
+    ],
+    [
+     "Interest coverage (EBIT ÷ interest)",
+     "19×",
+     "21×",
+     "13×",
+     "n/d",
+     "n/d",
+     "Q3: ≈43× (net other expense)"
+    ],
+    [
+     "Nearest maturity",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "$2.5B current at Sep 30 vs $4.9B cash and $19B 9M FCF"
+    ]
+   ],
+   "note": "NOPAT = GAAP operating income × (1 − reported tax rate: 9%, 8%, 20%, 17%, 20%). Invested capital = equity + debt + lease liabilities − cash and short-term investments `[Derived]`; the FY2025 lease figure (≈$1.2B) is an estimate because the tag is absent. Owner earnings = CFO − SBC − maintenance capex taken as D&A `[Derived]` (a Greenwald calculation over FY2021–25 gives about $1.7B a year, close to D&A). ROIIC and the reinvestment rate exclude R&D and IPR&D, which are expensed. FY2024–25 operating income and non-GAAP EPS from the [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/q425lillysalesandearningsp.htm); other series from [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json), the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm) and the prior wiki page."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "US obesity-market Rx +78% (Q2)",
+     "10+ yrs",
+     "Medicare Bridge covers ≈20M seniors from Jul 1, 2026 and drove 60–70% of new starts",
+     "\"Expanded access\" (Ricks)",
+     "Proven"
+    ],
+    [
+     "Share gain",
+     "≈6 in 10 US obesity Rx",
+     "2–3 yrs",
+     "Novo's US injectable Wegovy −13% in Q3; but its pill leads orals ≈4:1",
+     "Combined incretin share held steady even with a second oral entering (Jonsson, Q2)",
+     "Proven (injectables); Option (orals)"
+    ],
+    [
+     "Price and mix",
+     "**−15%** worldwide, Q3",
+     "Negative through 2027",
+     "US −10% ex-adjustments; China −29%; Bridge $245, cash $299–449",
+     "\"A headwind more than offset by volume\" (Montarce)",
+     "Proven (negative)"
+    ],
+    [
+     "Attach / new products",
+     "Foundayo $184M; Kisunla $193M (+175%); Ebglyss, Jaypirca, Omvoh",
+     "5+ yrs",
+     "Retatrutide BLA Q1 2027; EloraTZP Phase 3 starts Q4 2026",
+     "Launch broadly in 2027",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "Outside-US volume +76%",
+     "5+ yrs",
+     "Mounjaro > $1B in China in its first full year; Foundayo ex-US launches mostly in 2027",
+     "Disciplined pricing outside the US",
+     "Proven"
+    ],
+    [
+     "M&A",
+     "Negative so far",
+     "—",
+     "$10.7B cash for acquisitions and $7.5B of IPR&D in nine months; no revenue yet",
+     "\"Risk allows us to actually create value\" (Van Naarden)",
+     "Option"
+    ],
+    [
+     "Margin",
+     "**+5.5 pts since Feb**",
+     "2–3 yrs",
+     "Performance margin guide 46–47.5% (Feb) → 52–52.5% (Oct)",
+     "Scale from volume",
+     "Proven"
+    ],
+    [
+     "Share count",
+     "−0.6% a year",
+     "$6.6B authorized",
+     "9M buybacks $4.3B, 0.35% of market cap a year",
+     "Dividend first, buybacks \"executed\" ($0.4B in Q3)",
+     "Proven (small)"
+    ]
+   ],
+   "note": "Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm), [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/), [Q2 call](https://www.fool.com/earnings/call-transcripts/2026/08/12/eli-lilly-lly-q2-2026-earnings-call-transcript/), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm). Price and volume are the two levers that decide the debate; the Base carries volume and margin, the Bull adds retatrutide and Foundayo ex-US."
+  },
+  "moat": {
+   "columns": [
+    "~Row",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Cornered resource**: tirzepatide compound patent to 2036 and Kisunla to 2036 (US data protection ends 2027, so generic filers can already sue), and **scale economies**: ten US sites, 84% gross margin on a drug that cost the same to make last year. Branding at the prescriber is real but I do not count it separately."
+    ],
+    [
+     "Trend",
+     "**Stable.** Pricing power is weaker (price −15%) but share is higher: Lilly ≈6 in 10 US obesity Rx, Novo's US injectable Wegovy −13%, outside-US volume +76%. The Wegovy pill (≈4:1 over Foundayo) and Novo's 50% list cut from Jan 2027 are the narrowing evidence. Scale gains are being **shared**: price down 15%, gross margin up one point, volume up 53%."
+    ],
+    [
+     "Profit pool",
+     "Payers and the US government capture price (Bridge, the government agreement, PBM contracts) while Lilly keeps a 52% performance margin; self-pay (≈45% of Zepbound Rx) and direct-to-consumer move the channel toward Lilly. Shifting toward payers on price, toward Lilly on volume."
+    ],
+    [
+     "Customer",
+     "Patients with obesity or type 2 diabetes on chronic therapy, bought through prescribers and payers. Persistence and retention are not disclosed `n/d`; the proxy is Bridge adherence \"improved\" (Yuffa). No CAC; the last price moves are the cuts above."
+    ]
+   ],
+   "note": "Patent dates from the [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm) Item 1; share and price from the [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/) and [Fierce Pharma](https://www.fiercepharma.com/pharma/novo-catches-wegovy-pill-tailwind-q3-ceo-eyes-new-launch-horizons-2027). Rating: **Wide, stable**."
+  },
+  "competitors": {
+   "columns": [
+    "~Competitor",
+    "~Product",
+    "~Latest datapoint",
+    "~Threat read"
+   ],
+   "rows": [
+    [
+     "Novo Nordisk (NVO, $181B, 12.4× forward EPS)",
+     "Wegovy (injection and pill), Ozempic",
+     "Q3: pill ≈$810M; US injectable Wegovy −13%; list prices cut ≈50% (Wegovy) and ≈35% (Ozempic) from Jan 1, 2027; 2026 guide raised to −2% to +2%",
+     "**High** in orals and price; injectables losing"
+    ],
+    [
+     "Pfizer (Metsera)",
+     "Berobenatide (monthly)",
+     "More than 20 obesity studies in 2026, ten Phase 3",
+     "Medium, 2029+"
+    ],
+    [
+     "Amgen",
+     "MariTide",
+     "Broad Phase 3 program",
+     "Medium, 2029+"
+    ],
+    [
+     "Semaglutide generics",
+     "India, Brazil, Canada",
+     "Lilly holding share after launches (Jonsson, Q3)",
+     "Medium: sets a price floor ex-US"
+    ],
+    [
+     "Tirzepatide generic filers",
+     "ANDA",
+     "Filings noticed Jul 2026; Lilly sued in Aug; compound patent 2036",
+     "Low to medium; the 2027 data-protection end starts the clock"
+    ],
+    [
+     "Compounders",
+     "Copies of tirzepatide",
+     "More than two dozen suits; a court declined a consent judgment in Jul 2026",
+     "Low, shrinking as cash prices fall to $299"
+    ]
+   ],
+   "note": "Sources: [Fierce Pharma](https://www.fiercepharma.com/pharma/novo-catches-wegovy-pill-tailwind-q3-ceo-eyes-new-launch-horizons-2027), [StockAnalysis NVO](https://stockanalysis.com/stocks/nvo/statistics/), [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm) (ANDAs), [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/). Pfizer, Amgen, compounder and ANDA lines are from secondary news summaries `[link pending]`; Viking and Roche programs were not re-checked this window."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Net price outruns volume**: price −15% in Q3 and a 2027 headwind management will not size; Medicare Bridge ends Dec 31, 2027 and moves to carriers in 2028",
+     "High",
+     "Med",
+     "Partly",
+     "FY2027 guide below $106B, margin below 52%, or US price worse than −12% (test 1)"
+    ],
+    [
+     "⚠️ **Wegovy pill and Novo's 50% list cut** `[NEW]`: the oral market is being set by Novo; the 2027 cash-price war starts Jan 1",
+     "Med-High",
+     "High",
+     "**Not priced in** at 37× run-rate EPS",
+     "Foundayo below $350M in Q4 (test 2); Lilly share of US new starts below 3 in 10 on a like-for-like count"
+    ],
+    [
+     "⚠️ **Tirzepatide generics**: ANDAs noticed Jul 2026, suits filed Aug; US data protection ends 2027, compound patent 2036",
+     "High",
+     "Low",
+     "**Not priced in**",
+     "A court invalidates the compound patent or a settlement allows entry before 2032"
+    ],
+    [
+     "**Earnings quality of the IPR&D stream**: $7.5B in nine months (11% of revenue) and a cut EPS guide while underlying rose $4.07; recurring BD is a cost, not an exclusion",
+     "Med",
+     "High",
+     "Partly",
+     "IPR&D above 8% of revenue for FY2027 with no new revenue line by 2028"
+    ],
+    [
+     "**Capex and capacity**: $8.4B in nine months, $11.5B of new plants; a demand miss strands fixed cost",
+     "Med",
+     "Low-Med",
+     "Partly",
+     "Capex guide above ≈$12B in 2027 with volume growth below 25%"
+    ],
+    [
+     "**Concentration**: incretins are 67% of revenue; three wholesalers are each >10% of sales",
+     "High",
+     "Low",
+     "Partly",
+     "A safety or label action on tirzepatide"
+    ],
+    [
+     "**Retatrutide filing risk**: CMC work outstanding; litigation over whether it is a biologic",
+     "Med",
+     "Med",
+     "Partly",
+     "BLA slips past Mar 31, 2027 (test 3)"
+    ],
+    [
+     "**IRA** `[Derived]`: Trulicity and Verzenio (≈$9B) take negotiated prices in 2028; tirzepatide first eligible on the Feb 2030 list for 2032",
+     "Low-Med",
+     "Certain (2028)",
+     "Yes for 2028; not for 2032",
+     "—"
+    ]
+   ],
+   "note": "Risk factors and patents from the [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm) Item 1 and 1A (the Q3 10-Q Item 1A diff was not retrieved), Q3 [release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm) and [call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/). [NEW] marks risks not in the prior page. Wholesaler concentration is stated in the 10-K without percentages in the text I read."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "~Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Dec 2026",
+     "FDA action on Foundayo for type 2 diabetes (Q4, per Montarce); dividend decision (raised 15% last December to $1.73 a quarter)",
+     "Test 2 input; second indication for the pill"
+    ],
+    [
+     "📅 Jan 1, 2027",
+     "Novo's Wegovy list price −≈50%, Ozempic −≈35%",
+     "The cash-price war that decides the Bear"
+    ],
+    [
+     "📅 **Late Jan–early Feb 2027**",
+     "Q4 2026 results and 2027 guidance (CFO: \"in January\"; one aggregator lists Feb 2)",
+     "Tests 1 and 2"
+    ],
+    [
+     "📅 Q1 2027",
+     "Retatrutide BLA submission",
+     "Test 3"
+    ],
+    [
+     "📅 May 2027",
+     "US data-protection period for tirzepatide ends (10-K: 2027)",
+     "Starts the generic-challenge clock"
+    ],
+    [
+     "📅 2027",
+     "Foundayo ex-US launches; EMBER-4; retatrutide low-back-pain readout; Merida and AtaiBeckley programs",
+     "Option value and Foundayo reach"
+    ],
+    [
+     "📅 Dec 31, 2027",
+     "Medicare Bridge ends; carriers take over for 2028",
+     "The government-priced volume must convert to plan coverage"
+    ],
+    [
+     "📅 Jan 1, 2028",
+     "Negotiated Medicare prices for Trulicity and Verzenio",
+     "≈$9B of revenue repriced"
+    ]
+   ],
+   "note": "Sources: [Q3 call](https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/), [Q3 release](https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm), [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm), [CMS](https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications), [Fierce Pharma](https://www.fiercepharma.com/pharma/novo-catches-wegovy-pill-tailwind-q3-ceo-eyes-new-launch-horizons-2027)."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$1,392.38 on Nov 27; 52-week range $850.51–$1,475.25 (87th percentile, −5.6% from the high); +43% from $974.39 after the Q1 print; market cap ≈$1.24T on ≈893M diluted shares, EV ≈$1.29T, net debt ≈$44.5B `[Derived]`; trailing P/E 45, forward 29.7, FY2027 consensus EPS $51.08 → 27.3× ([Yahoo](https://finance.yahoo.com/quote/LLY/), [StockAnalysis](https://stockanalysis.com/stocks/lly/statistics/))"
+    ],
+    [
+     "Analysts",
+     "31, consensus Buy: 20 Strong Buy, 5 Buy, 4 Hold, 1 Sell, 1 Strong Sell; mean target $1,479, median $1,573, range $940–$1,700. Nov 17–24: Citi $1,650, BMO $1,650, BofA $1,600, RBC $1,600, Wells Fargo $1,500 ([StockAnalysis](https://stockanalysis.com/stocks/lly/forecast/)). FY2026 EPS $35.48, FY2027 $51.08, revenue $106.8B `[Analyst consensus]`"
+    ],
+    [
+     "Short interest",
+     "7.38M shares, **0.83% of float**, 2.5 days to cover, +6% month on month; settlement date not shown ([StockAnalysis](https://stockanalysis.com/stocks/lly/statistics/))"
+    ],
+    [
+     "Insiders",
+     "31 Form 4 filings since Aug 30, 2026 on EDGAR; contents not read (XML blocked; gap logged), so no read on open-market buys or sells"
+    ],
+    [
+     "BAIT",
+     "**Analytical** (moderate): consensus EPS is built on guidance that excludes future IPR&D and on a price that stops falling. Behavioral weak (87th percentile, no fear), Informational weak (calls are public), Technical weak. Single, moderate"
+    ]
+   ],
+   "note": "Short interest and consensus from aggregators `[Analyst consensus]`; price from [Yahoo Finance](https://finance.yahoo.com/quote/LLY/)."
+  }
+ }
+}

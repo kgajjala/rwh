@@ -1,0 +1,7 @@
+LABELLED EXTRACT (WebFetch of https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm, offsets 0-300K). Retrieved 2026-11-29.
+FY2025: revenue $65,179M (US 43,481; OUS 21,698); price -6%, volume +50%, FX +1% (US: volume +53%, price -10%). Gross margin $54,127M (83.0%); R&D $13,337M; MS&A $11,094M; acquired IPR&D $2,910M; pre-tax income $25,731M. Capex $7.8B ("meaningfully higher" ahead). Buybacks $4.1B; $10.9B left of the $15.0B program at year-end. Total debt $42.5B.
+Mounjaro + Zepbound = 56% of revenue; Mounjaro, Zepbound, Verzenio, Trulicity, Taltz, Jardiance each >$3B (82% together). About 50,000 employees (12,000 R&D).
+Patents (US compound): tirzepatide 2036 (US data protection 2027); Trulicity 2027; Verzenio 2031; Jardiance 2029; Taltz 2030; Kisunla 2036; Ebglyss 2026.
+IRA: Jardiance price set (66% discount, effective 2026); Trulicity and Verzenio selected Jan 2026, effective 2028.
+Nov 2025 US agreement (preliminary): Medicare access to discounted obesity medicines by Jul 1, 2026; lower Medicaid prices; direct-to-patient platform; three-year Section 232 tariff grace tied to US manufacturing investment.
+Cover: 943.4M shares outstanding Feb 9, 2026.

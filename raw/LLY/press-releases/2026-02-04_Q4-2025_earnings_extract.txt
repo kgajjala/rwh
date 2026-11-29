@@ -1,0 +1,4 @@
+LABELLED EXTRACT (WebFetch summary). Source: https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/q425lillysalesandearningsp.htm (2026-02-04). Retrieved 2026-11-29.
+FY2025: non-GAAP EPS $24.21 (FY2024 $12.99); non-GAAP net income $21,768M ($11,747M); GAAP operating income $26,302M ($12,899M); acquired IPR&D $2,910M ($3,280M).
+Mounjaro $22,965M (+99%); Zepbound $13,542M (+175%); Verzenio $5,723M (+8%). Q4 revenue $19,292M (+43%); Q4 non-GAAP EPS $7.54.
+Initial 2026 guidance: revenue $80-83B; non-GAAP EPS $33.50-35.00; performance margin 46.0-47.5%; tax 18-19%; ~894M shares. Dividends paid per share $6.00 (2025).

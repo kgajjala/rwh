@@ -1,0 +1,8 @@
+LABELLED EXTRACT (WebFetch summary of 8-K Ex-99.1). Source:
+https://www.sec.gov/Archives/edgar/data/59478/000005947826000077/q226lillysalesandearningsp.htm (filed 2026-08-05). Retrieved 2026-11-29.
+Q2 revenue $22,974M vs $15,558M (+48%); volume +60%, price -13%. US $14.4B (+33%; volume +37%, price -3%; ex rebate adjustments about -9%). OUS $8.6B (+80%; volume +113%, price -36%, China NRDL).
+GAAP gross margin 85.8%; R&D $3,819M; MS&A $3,430M; acquired IPR&D $2,776M; operating income $8,978M; EPS $7.94; non-GAAP EPS $8.38 vs $6.31 incl. IPR&D $3.03 ($0.14).
+Guidance: revenue $85-87B (prior $82-85B); performance margin 49.0-50.5%; non-GAAP EPS $35.50-36.50 (prior $35.50-37.00).
+Products Q2: Mounjaro 9,943 (+91%; US 4.8B, OUS 5.2B); Zepbound 4,928 (+46%); Foundayo 98; Kisunla 167; Ebglyss 201; Jaypirca 192; Inluriyo 75. 1H: Mounjaro 18,605, Zepbound 9,088.
+Retatrutide: three further positive Phase 3 obesity trials; US BLA submission planned Q1 2027. Orforglipron submitted for T2D in the US.
+BD completed in Q2: Orna, Ajax, Centessa, Kelonia; three infectious-disease deals after quarter-end; AtaiBeckley agreed.

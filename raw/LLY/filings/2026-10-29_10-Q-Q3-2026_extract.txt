@@ -1,0 +1,8 @@
+LABELLED EXTRACT (WebFetch of https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm; the fetch was truncated before MD&A and risk factors). Retrieved 2026-11-29.
+9M 2026 cash flow ($M): operating 27,420; purchases of property and equipment (8,437); dividends (4,635); purchases of common stock (4,334); cash for acquisitions net of cash acquired (10,692); proceeds from long-term debt 8,941; repayments (1,623); SBC expense 562.
+Balance sheet Sep 30, 2026: cash 4,885; short-term investments 74; short-term borrowings and current maturities 2,517; long-term debt 46,986 (total debt 49,503); equity 40,271; PP&E net 32,188; goodwill 9,874; total assets 148,072.
+Repurchase authorization remaining $6.6B of the $15.0B program (Dec 2024). Cover shares outstanding 940.7M at Oct 26, 2026 (includes shares held in the employee benefit trust; EPS uses ~893M diluted).
+May 2026 notes: $9.0B, maturities 2028-2066, 4.150%-5.700%, incl. $1.3B floating (SOFR+0.35/0.46%).
+Acquired IPR&D (asset acquisitions) 9M $7.5B: AtaiBeckley 2,610; Orna 1,233; Curevo 954; Ajax 909. Business combinations capitalized: Centessa 6,058; Kelonia 4,695; Ventyx 977. Subsequent: Merida Biosciences up to $2.9B (Oct 2026).
+Litigation: Emgality (Teva) Federal Circuit reversed invalidity Apr 2026, charge in Q1; Verzenio Cipla ANDA suit June 2026 (trial May 2028); tirzepatide ANDA filings noticed July 2026, suits filed Aug 2026.
+GAP: MD&A price/volume, Medicare Bridge, IRA, tariff detail and risk-factor changes not retrieved.

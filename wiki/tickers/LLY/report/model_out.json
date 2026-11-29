@@ -1,0 +1,978 @@
+{
+ "spot": 1392.38,
+ "yield": 0.0049699076401557045,
+ "years": 5,
+ "segments": [
+  "INC",
+  "REST"
+ ],
+ "segment_names": {
+  "INC": "Incretins (Mounjaro, Zepbound, Foundayo, retatrutide)",
+  "REST": "Rest of portfolio (oncology, immunology, neuroscience, legacy)"
+ },
+ "eps_label": "Non-GAAP EPS",
+ "fy_prefix": "FY",
+ "actual": null,
+ "cases": {
+  "Bull": {
+   "rows": {
+    "year": [
+     2026,
+     2027,
+     2028,
+     2029,
+     2030,
+     2031
+    ],
+    "seg": {
+     "INC": {
+      "rev": [
+       61.4,
+       72.452,
+       85.49336,
+       100.88216479999998,
+       119.04095446399998,
+       140.46832626751996
+      ],
+      "margin": [
+       0.62,
+       0.628,
+       0.636,
+       0.644,
+       0.652,
+       0.66
+      ],
+      "op": [
+       38.068,
+       45.499856,
+       54.37377696,
+       64.9681141312,
+       77.61470231052799,
+       92.70909533656318
+      ]
+     },
+     "REST": {
+      "rev": [
+       30.1,
+       31.605000000000004,
+       33.18525,
+       34.84451250000001,
+       36.58673812500001,
+       38.41607503125001
+      ],
+      "margin": [
+       0.31,
+       0.314,
+       0.318,
+       0.322,
+       0.326,
+       0.33
+      ],
+      "op": [
+       9.331,
+       9.92397,
+       10.552909500000002,
+       11.219933025000003,
+       11.927276628750004,
+       12.677304760312504
+      ]
+     }
+    },
+    "corp": [
+     -4.575,
+     -4.9947360000000005,
+     -5.459216059999999,
+     -5.971973801200001,
+     -6.536363088738,
+     -7.155376051950799
+    ],
+    "rev": [
+     91.5,
+     104.057,
+     118.67860999999999,
+     135.7266773,
+     155.627692589,
+     178.88440129876997
+    ],
+    "op": [
+     42.824,
+     50.42909,
+     59.467470399999996,
+     70.21607335499999,
+     83.00561585054,
+     98.2310240449249
+    ],
+    "opm": [
+     0.46802185792349726,
+     0.48462948191856386,
+     0.5010799368142246,
+     0.5173343571934623,
+     0.5333601910410061,
+     0.5491313011739964
+    ],
+    "ni": [
+     33.829319999999996,
+     39.85215927,
+     46.992643790399995,
+     55.463442610645,
+     65.51787583288038,
+     77.4576641157153
+    ],
+    "shares": [
+     0.893,
+     0.887642,
+     0.882316148,
+     0.877022251112,
+     0.871760117605328,
+     0.866529556899696
+    ],
+    "eps": [
+     37.88277715565509,
+     44.8966579657114,
+     53.26055053726614,
+     63.24063333663588,
+     75.15585366861471,
+     89.38836938562883
+    ],
+    "sbc": [
+     0.732,
+     0.8324560000000001,
+     0.9494288799999999,
+     1.0858134184000001,
+     1.245021540712,
+     1.4310752103901598
+    ],
+    "owner_ni": [
+     33.829319999999996,
+     39.85215927,
+     46.992643790399995,
+     55.463442610645,
+     65.51787583288038,
+     77.4576641157153
+    ],
+    "owner_eps": [
+     37.88277715565509,
+     44.8966579657114,
+     53.26055053726614,
+     63.24063333663588,
+     75.15585366861471,
+     89.38836938562883
+    ],
+    "share_change": [
+     0.0,
+     -0.006,
+     -0.006,
+     -0.006,
+     -0.006,
+     -0.006
+    ]
+   },
+   "value": 2145.320865255092,
+   "return": 0.09527212681940966,
+   "eps_cagr": 0.18732015784581102,
+   "inputs": {
+    "role": "bull",
+    "prob": 0.25,
+    "pe": 24,
+    "basis": "eps",
+    "tax": 0.205,
+    "dilution": 0.002,
+    "buyback": 0.008,
+    "corp_pct": 0.04,
+    "segments": {
+     "INC": {
+      "g": 0.18,
+      "m": 0.66
+     },
+     "REST": {
+      "g": 0.05,
+      "m": 0.33
+     }
+    },
+    "tier": "Plausible",
+    "story": "Volume keeps compounding faster than price erodes: retatrutide launches in 2027\u201328 and is used above tirzepatide in the heaviest patients, Foundayo closes part of the gap with Novo's pill as ex-US launches land in 2027, Medicare and employer coverage widen, and manufacturing scale lifts the incretin margin to about 66%. Incretin sales grow about 18% a year to about $140B; the rest of the portfolio grows 5% to about $38B with Kisunla and the Ebglyss, Jaypirca and Omvoh launches offsetting Trulicity and Verzenio price setting. FY2031 non-GAAP EPS \u00d7 24, the highest multiple that keeps the implied perpetual growth under the 4.85% Treasury yield, for a company still growing double digits with the tirzepatide patent in 2036."
+   },
+   "prob": 0.25,
+   "role": "bull",
+   "story": "Volume keeps compounding faster than price erodes: retatrutide launches in 2027\u201328 and is used above tirzepatide in the heaviest patients, Foundayo closes part of the gap with Novo's pill as ex-US launches land in 2027, Medicare and employer coverage widen, and manufacturing scale lifts the incretin margin to about 66%. Incretin sales grow about 18% a year to about $140B; the rest of the portfolio grows 5% to about $38B with Kisunla and the Ebglyss, Jaypirca and Omvoh launches offsetting Trulicity and Verzenio price setting. FY2031 non-GAAP EPS \u00d7 24, the highest multiple that keeps the implied perpetual growth under the 4.85% Treasury yield, for a company still growing double digits with the tirzepatide patent in 2036.",
+   "tier": "Plausible",
+   "basis": "eps",
+   "implied_g": 0.046400000000000004
+  },
+  "Base": {
+   "rows": {
+    "year": [
+     2026,
+     2027,
+     2028,
+     2029,
+     2030,
+     2031
+    ],
+    "seg": {
+     "INC": {
+      "rev": [
+       61.4,
+       69.38199999999999,
+       78.40165999999998,
+       88.59387579999996,
+       100.11107965399995,
+       113.12552000901994
+      ],
+      "margin": [
+       0.62,
+       0.622,
+       0.624,
+       0.626,
+       0.628,
+       0.63
+      ],
+      "op": [
+       38.068,
+       43.155604,
+       48.922635839999984,
+       55.45976625079998,
+       62.86975802271197,
+       71.26907760568255
+      ]
+     },
+     "REST": {
+      "rev": [
+       30.1,
+       31.003000000000004,
+       31.933090000000004,
+       32.891082700000005,
+       33.87781518100001,
+       34.89414963643001
+      ],
+      "margin": [
+       0.31,
+       0.308,
+       0.306,
+       0.304,
+       0.302,
+       0.3
+      ],
+      "op": [
+       9.331,
+       9.548924000000001,
+       9.77152554,
+       9.998889140800001,
+       10.231100184662003,
+       10.468244890929002
+      ]
+     }
+    },
+    "corp": [
+     -4.575,
+     -4.81848,
+     -5.0753984999999995,
+     -5.345338173999999,
+     -5.627533583069999,
+     -5.920786785817998
+    ],
+    "rev": [
+     91.5,
+     100.38499999999999,
+     110.33474999999999,
+     121.48495849999998,
+     133.98889483499997,
+     148.01966964544994
+    ],
+    "op": [
+     42.824,
+     47.886047999999995,
+     53.618762879999984,
+     60.11331721759998,
+     67.47332462430397,
+     75.81653571079356
+    ],
+    "opm": [
+     0.46802185792349726,
+     0.4770239378393186,
+     0.4859644208193701,
+     0.49482107052454555,
+     0.5035740066920747,
+     0.5122058162431802
+    ],
+    "ni": [
+     33.829319999999996,
+     37.810096544,
+     42.30782906687999,
+     47.39134045686239,
+     53.13863972557027,
+     59.638145890080885
+    ],
+    "shares": [
+     0.893,
+     0.890321,
+     0.887650037,
+     0.884987086889,
+     0.882332125628333,
+     0.8796851292514479
+    ],
+    "eps": [
+     37.88277715565509,
+     42.467937456265766,
+     47.662735654096515,
+     53.55031859668985,
+     60.225212459229894,
+     67.79487785684053
+    ],
+    "sbc": [
+     0.732,
+     0.8030799999999999,
+     0.8826779999999999,
+     0.9718796679999998,
+     1.0719111586799999,
+     1.1841573571635995
+    ],
+    "owner_ni": [
+     33.829319999999996,
+     37.810096544,
+     42.30782906687999,
+     47.39134045686239,
+     53.13863972557027,
+     59.638145890080885
+    ],
+    "owner_eps": [
+     37.88277715565509,
+     42.467937456265766,
+     47.662735654096515,
+     53.55031859668985,
+     60.225212459229894,
+     67.79487785684053
+    ],
+    "share_change": [
+     0.0,
+     -0.003,
+     -0.003,
+     -0.003,
+     -0.003,
+     -0.003
+    ]
+   },
+   "value": 1491.4873128504917,
+   "return": 0.01881676051460013,
+   "eps_cagr": 0.12344292784025312,
+   "inputs": {
+    "role": "base",
+    "prob": 0.5,
+    "pe": 22,
+    "basis": "eps",
+    "tax": 0.205,
+    "dilution": 0.002,
+    "buyback": 0.005,
+    "corp_pct": 0.04,
+    "segments": {
+     "INC": {
+      "g": 0.13,
+      "m": 0.63
+     },
+     "REST": {
+      "g": 0.03,
+      "m": 0.3
+     }
+    },
+    "tier": "Plausible",
+    "story": "Incretin sales grow about 20% in 2027 (consensus has total revenue near $107B), then slow as the US obesity market matures, net price falls 8\u201310% a year and orals share the volume: about 13% a year to about $113B by FY2031. The rest of the portfolio grows 3% to about $35B (total \u2248$148B; the July 2026 consensus for 2028 was \u2248$111B, before two guide raises) as Trulicity and Verzenio take IRA prices in 2028 and the newer launches fill in. Incretin margin holds near 63%; business-development charges settle at 4% of revenue. FY2031 non-GAAP EPS \u00d7 22, a mature-pharma-plus multiple with the 2036 patent five years out."
+   },
+   "prob": 0.5,
+   "role": "base",
+   "story": "Incretin sales grow about 20% in 2027 (consensus has total revenue near $107B), then slow as the US obesity market matures, net price falls 8\u201310% a year and orals share the volume: about 13% a year to about $113B by FY2031. The rest of the portfolio grows 3% to about $35B (total \u2248$148B; the July 2026 consensus for 2028 was \u2248$111B, before two guide raises) as Trulicity and Verzenio take IRA prices in 2028 and the newer launches fill in. Incretin margin holds near 63%; business-development charges settle at 4% of revenue. FY2031 non-GAAP EPS \u00d7 22, a mature-pharma-plus multiple with the 2036 patent five years out.",
+   "tier": "Plausible",
+   "basis": "eps",
+   "implied_g": 0.042608695652173914
+  },
+  "Bear": {
+   "rows": {
+    "year": [
+     2026,
+     2027,
+     2028,
+     2029,
+     2030,
+     2031
+    ],
+    "seg": {
+     "INC": {
+      "rev": [
+       61.4,
+       63.242,
+       65.13926,
+       67.09343779999999,
+       69.10624093399998,
+       71.17942816201999
+      ],
+      "margin": [
+       0.62,
+       0.612,
+       0.604,
+       0.596,
+       0.588,
+       0.58
+      ],
+      "op": [
+       38.068,
+       38.704104,
+       39.344113039999996,
+       39.98768892879999,
+       40.634469669191986,
+       41.28406833397159
+      ]
+     },
+     "REST": {
+      "rev": [
+       30.1,
+       30.1,
+       30.1,
+       30.1,
+       30.1,
+       30.1
+      ],
+      "margin": [
+       0.31,
+       0.304,
+       0.298,
+       0.29200000000000004,
+       0.28600000000000003,
+       0.28
+      ],
+      "op": [
+       9.331,
+       9.1504,
+       8.9698,
+       8.789200000000001,
+       8.608600000000001,
+       8.428
+      ]
+     }
+    },
+    "corp": [
+     -4.575,
+     -4.573758,
+     -4.5714844800000005,
+     -4.5680915766,
+     -4.5634870829639995,
+     -4.557574267290899
+    ],
+    "rev": [
+     91.5,
+     93.342,
+     95.23926,
+     97.1934378,
+     99.206240934,
+     101.27942816202
+    ],
+    "op": [
+     42.824,
+     43.280746,
+     43.74242855999999,
+     44.208797352199994,
+     44.67958258622799,
+     45.154494066680684
+    ],
+    "opm": [
+     0.46802185792349726,
+     0.46367922264361167,
+     0.4592898827647337,
+     0.45485372626875015,
+     0.4503706839971132,
+     0.44584072882447134
+    ],
+    "ni": [
+     33.829319999999996,
+     34.069558292,
+     34.31100041943999,
+     34.5534026923512,
+     34.7965089908788,
+     35.04005031267774
+    ],
+    "shares": [
+     0.893,
+     0.892107,
+     0.891214893,
+     0.890323678107,
+     0.8894333544288929,
+     0.888543921074464
+    ],
+    "eps": [
+     37.88277715565509,
+     38.189990989870054,
+     38.49913268834926,
+     38.80993344557387,
+     39.12210939426902,
+     39.43536102335365
+    ],
+    "sbc": [
+     0.732,
+     0.746736,
+     0.76191408,
+     0.7775475024,
+     0.7936499274719999,
+     0.81023542529616
+    ],
+    "owner_ni": [
+     33.829319999999996,
+     34.069558292,
+     34.31100041943999,
+     34.5534026923512,
+     34.7965089908788,
+     35.04005031267774
+    ],
+    "owner_eps": [
+     37.88277715565509,
+     38.189990989870054,
+     38.49913268834926,
+     38.80993344557387,
+     39.12210939426902,
+     39.43536102335365
+    ],
+    "share_change": [
+     0.0,
+     -0.001,
+     -0.001,
+     -0.001,
+     -0.001,
+     -0.001
+    ]
+   },
+   "value": 650.6834568853352,
+   "return": -0.13617005063358378,
+   "eps_cagr": 0.008065617545916393,
+   "inputs": {
+    "role": "bear",
+    "prob": 0.25,
+    "pe": 16.5,
+    "basis": "eps",
+    "tax": 0.21,
+    "dilution": 0.002,
+    "buyback": 0.003,
+    "corp_pct": 0.045,
+    "other": -1.2,
+    "segments": {
+     "INC": {
+      "g": 0.03,
+      "m": 0.58
+     },
+     "REST": {
+      "g": 0.0,
+      "m": 0.28
+     }
+    },
+    "tier": "Probable",
+    "story": "Net price falls faster than volume rises: Novo's Wegovy list-price cut of about 50% in January 2027 and Medicare and employer contracts drag tirzepatide's net price down 12\u201315% a year, the Wegovy pill and later orals take the new-to-brand volume that Foundayo needs, and generic semaglutide spreads beyond India, Brazil and Canada. Incretin sales grow only 3% a year to about $71B at a 58% margin; the rest of the portfolio is flat as IRA prices land. Interest rises as the debt-funded business-development program continues. FY2031 non-GAAP EPS \u00d7 16.5, a pharma multiple for a franchise that has stopped growing."
+   },
+   "prob": 0.25,
+   "role": "bear",
+   "story": "Net price falls faster than volume rises: Novo's Wegovy list-price cut of about 50% in January 2027 and Medicare and employer contracts drag tirzepatide's net price down 12\u201315% a year, the Wegovy pill and later orals take the new-to-brand volume that Foundayo needs, and generic semaglutide spreads beyond India, Brazil and Canada. Incretin sales grow only 3% a year to about $71B at a 58% margin; the rest of the portfolio is flat as IRA prices land. Interest rises as the debt-funded business-development program continues. FY2031 non-GAAP EPS \u00d7 16.5, a pharma multiple for a franchise that has stopped growing.",
+   "tier": "Probable",
+   "basis": "eps",
+   "implied_g": 0.02771428571428571
+  }
+ },
+ "diagnostics": {
+  "Priced-in": {
+   "rows": {
+    "year": [
+     2026,
+     2027,
+     2028,
+     2029,
+     2030,
+     2031
+    ],
+    "seg": {
+     "INC": {
+      "rev": [
+       61.4,
+       73.16818605222299,
+       87.19191286926254,
+       103.90348702064199,
+       123.81807279806303,
+       147.54957308007113
+      ],
+      "margin": [
+       0.62,
+       0.6293997121541818,
+       0.6387994243083635,
+       0.6481991364625452,
+       0.6575988486167269,
+       0.6669985607709087
+      ],
+      "op": [
+       38.068,
+       46.05203524011277,
+       55.6981437452299,
+       67.35015056222741,
+       81.42262210994832,
+       98.41535288676945
+      ]
+     },
+     "REST": {
+      "rev": [
+       30.1,
+       31.745437786136236,
+       33.4808245924733,
+       35.31107754581067,
+       37.24138257116162,
+       39.27720908579766
+      ],
+      "margin": [
+       0.31,
+       0.3153997121541817,
+       0.3207994243083635,
+       0.3261991364625452,
+       0.331598848616727,
+       0.33699856077090873
+      ],
+      "op": [
+       9.331,
+       10.012501939955852,
+       10.740629254634733,
+       11.51844300300541,
+       12.349199581492238,
+       13.23636293301187
+      ]
+     }
+    },
+    "corp": [
+     -4.575,
+     -5.035853944241243,
+     -5.550945923239849,
+     -6.125440840923917,
+     -6.764497125507436,
+     -7.4730712866347515
+    ],
+    "rev": [
+     91.5,
+     104.91362383835923,
+     120.67273746173584,
+     139.21456456645265,
+     161.05945536922465,
+     186.8267821658688
+    ],
+    "op": [
+     42.824,
+     51.02868323582739,
+     60.887827076624774,
+     72.74315272430891,
+     87.00732456593313,
+     104.17864453314658
+    ],
+    "opm": [
+     0.46802185792349726,
+     0.4863875764547744,
+     0.5045698668759522,
+     0.5225254480438052,
+     0.5402186687299487,
+     0.5576215750515606
+    ],
+    "ni": [
+     33.829319999999996,
+     40.33363263836939,
+     48.13034948837644,
+     57.482579026722824,
+     68.70723767904872,
+     82.18602240385154
+    ],
+    "shares": [
+     0.893,
+     0.8870170285231579,
+     0.8810741420941239,
+     0.8751710721488469,
+     0.8693075519226163,
+     0.8634833164380066
+    ],
+    "eps": [
+     37.88277715565509,
+     45.47109169428575,
+     54.62690049441349,
+     65.68153456624573,
+     79.03674312628641,
+     95.17962980788182
+    ],
+    "sbc": [
+     0.732,
+     0.8393089907068738,
+     0.9653818996938867,
+     1.1137165165316212,
+     1.2884756429537971,
+     1.4946142573269503
+    ],
+    "owner_ni": [
+     33.829319999999996,
+     40.33363263836939,
+     48.13034948837644,
+     57.482579026722824,
+     68.70723767904872,
+     82.18602240385154
+    ],
+    "owner_eps": [
+     37.88277715565509,
+     45.47109169428575,
+     54.62690049441349,
+     65.68153456624573,
+     79.03674312628641,
+     95.17962980788182
+    ],
+    "share_change": [
+     0.0,
+     -0.006699856077090869,
+     -0.006699856077090869,
+     -0.006699856077090869,
+     -0.006699856077090869,
+     -0.006699856077090869
+    ]
+   },
+   "value": 2093.9518557734,
+   "return": 0.09000000000000008,
+   "eps_cagr": 0.20232102146346742,
+   "inputs": {
+    "role": "base",
+    "prob": 0.5,
+    "pe": 22,
+    "basis": "eps",
+    "tax": 0.205,
+    "dilution": 0.002,
+    "buyback": 0.008699856077090869,
+    "corp_pct": 0.04,
+    "segments": {
+     "INC": {
+      "g": 0.19166426795151448,
+      "m": 0.6669985607709087
+     },
+     "REST": {
+      "g": 0.05466570718060579,
+      "m": 0.33699856077090873
+     }
+    },
+    "tier": "Plausible",
+    "story": "Incretin sales grow about 20% in 2027 (consensus has total revenue near $107B), then slow as the US obesity market matures, net price falls 8\u201310% a year and orals share the volume: about 13% a year to about $113B by FY2031. The rest of the portfolio grows 3% to about $35B (total \u2248$148B; the July 2026 consensus for 2028 was \u2248$111B, before two guide raises) as Trulicity and Verzenio take IRA prices in 2028 and the newer launches fill in. Incretin margin holds near 63%; business-development charges settle at 4% of revenue. FY2031 non-GAAP EPS \u00d7 22, a mature-pharma-plus multiple with the 2036 patent five years out."
+   },
+   "implied_g": 0.042608695652173914,
+   "basis": "eps",
+   "lambda": 1.2332853590302895,
+   "target_return": 0.09,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ],
+   "label": "Priced-in (9%/yr)"
+  },
+  "Hurdle": {
+   "rows": {
+    "year": [
+     2026,
+     2027,
+     2028,
+     2029,
+     2030,
+     2031
+    ],
+    "seg": {
+     "INC": {
+      "rev": [
+       61.4,
+       75.2733873338784,
+       92.28147949049,
+       113.13256595164512,
+       138.6949748689532,
+       170.03323395070436
+      ],
+      "margin": [
+       0.62,
+       0.6335141120531825,
+       0.6470282241063651,
+       0.6605423361595477,
+       0.6740564482127303,
+       0.6875705602659128
+      ],
+      "op": [
+       38.068,
+       47.686753138057256,
+       59.70872179263969,
+       74.72884940942377,
+       93.48824214512048,
+       116.90984593131081
+      ]
+     },
+     "REST": {
+      "rev": [
+       30.1,
+       32.15824924266932,
+       34.35724233733029,
+       36.70660340115143,
+       39.21661465202794,
+       41.898261409755214
+      ],
+      "margin": [
+       0.31,
+       0.31951411205318253,
+       0.3290282241063651,
+       0.33854233615954765,
+       0.34805644821273024,
+       0.3575705602659128
+      ],
+      "op": [
+       9.331,
+       10.275014451956418,
+       11.304502431443806,
+       12.426739267907804,
+       13.649595606712161,
+       14.981584806453844
+      ]
+     }
+    },
+    "corp": [
+     -4.575,
+     -5.156718555674291,
+     -5.825381204079734,
+     -6.592923451523049,
+     -7.472286759881209,
+     -8.477259814418383
+    ],
+    "rev": [
+     91.5,
+     107.43163657654773,
+     126.63872182782029,
+     149.83916935279655,
+     177.91158952098115,
+     211.93149536045956
+    ],
+    "op": [
+     42.824,
+     52.80504903433938,
+     65.18784302000377,
+     80.56266522580853,
+     99.66555099195143,
+     123.41417092334628
+    ],
+    "opm": [
+     0.46802185792349726,
+     0.491522336595091,
+     0.5147544296019825,
+     0.5376609171939789,
+     0.5601970690065576,
+     0.5823304870917826
+    ],
+    "ni": [
+     33.829319999999996,
+     41.76005437457452,
+     51.574662259023015,
+     63.730369515421025,
+     78.7958441405853,
+     97.47826588406029
+    ],
+    "shares": [
+     0.893,
+     0.885179948968254,
+     0.8774283785615238,
+     0.8697446890911393,
+     0.862128286119938,
+     0.8545785804162765
+    ],
+    "eps": [
+     37.88277715565509,
+     47.17690953489074,
+     58.77934144730502,
+     73.27480157656106,
+     91.396890009503,
+     114.06588945463311
+    ],
+    "sbc": [
+     0.732,
+     0.8594530926123819,
+     1.0131097746225624,
+     1.1987133548223723,
+     1.4232927161678492,
+     1.6954519628836766
+    ],
+    "owner_ni": [
+     33.829319999999996,
+     41.76005437457452,
+     51.574662259023015,
+     63.730369515421025,
+     78.7958441405853,
+     97.47826588406029
+    ],
+    "owner_eps": [
+     37.88277715565509,
+     47.17690953489074,
+     58.77934144730502,
+     73.27480157656106,
+     91.396890009503,
+     114.06588945463311
+    ],
+    "share_change": [
+     0.0,
+     -0.008757056026591275,
+     -0.008757056026591275,
+     -0.008757056026591275,
+     -0.008757056026591275,
+     -0.008757056026591275
+    ]
+   },
+   "value": 2509.4495680019286,
+   "return": 0.13000000000000012,
+   "eps_cagr": 0.24664499109083593,
+   "inputs": {
+    "role": "base",
+    "prob": 0.5,
+    "pe": 22,
+    "basis": "eps",
+    "tax": 0.205,
+    "dilution": 0.002,
+    "buyback": 0.010757056026591275,
+    "corp_pct": 0.04,
+    "segments": {
+     "INC": {
+      "g": 0.22595093377652123,
+      "m": 0.6875705602659128
+     },
+     "REST": {
+      "g": 0.0683803735106085,
+      "m": 0.3575705602659128
+     }
+    },
+    "tier": "Plausible",
+    "story": "Incretin sales grow about 20% in 2027 (consensus has total revenue near $107B), then slow as the US obesity market matures, net price falls 8\u201310% a year and orals share the volume: about 13% a year to about $113B by FY2031. The rest of the portfolio grows 3% to about $35B (total \u2248$148B; the July 2026 consensus for 2028 was \u2248$111B, before two guide raises) as Trulicity and Verzenio take IRA prices in 2028 and the newer launches fill in. Incretin margin holds near 63%; business-development charges settle at 4% of revenue. FY2031 non-GAAP EPS \u00d7 22, a mature-pharma-plus multiple with the 2036 patent five years out."
+   },
+   "implied_g": 0.042608695652173914,
+   "basis": "eps",
+   "lambda": 1.9190186755304248,
+   "target_return": 0.13,
+   "pe": 22,
+   "path": [
+    "Base",
+    "Bull"
+   ],
+   "label": "Hurdle (13%/yr)"
+  }
+ },
+ "summary": {
+  "pw_ev": 1444.7447369603528,
+  "pw_return": 0.01238086187041754,
+  "entry": 801.6234725332848,
+  "hurdle": 0.13,
+  "discount_rate": 0.09,
+  "trim_low": 1444.7447369603528,
+  "core_pw_ev": 1444.7447369603528,
+  "optionality": [],
+  "optionality_value": 0,
+  "risk_free": 0.0485,
+  "g_above_risk_free": [],
+  "trim_high": 2145.320865255092,
+  "avoid": 2145.320865255092,
+  "rr": 1.01516027308582,
+  "breakeven_bear": -0.7556259426296937,
+  "implied_bear": -0.3631835808236184,
+  "vnb": 1709.431830318692,
+  "bear_prob": 0.25,
+  "fragile": false,
+  "compounding": 0.12841283548040883,
+  "rerating": -0.1095960749658087,
+  "rerating_share": -5.824385918116559
+ }
+}

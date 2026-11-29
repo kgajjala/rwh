@@ -1,0 +1,16 @@
+LABELLED EXTRACT (WebFetch summary of the 8-K Ex-99.1, not verbatim text). Source:
+https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm  (filed 2026-10-29)
+Retrieved 2026-11-29.
+
+Q3 2026 revenue $24,397M vs $17,601M (+39%); volume +53%, realized price -15%. 9M revenue $67,170M vs $45,887M (+46%).
+Q3 benefited ~$900M, mainly $410M Jardiance ex-US milestones (none remaining) and favorable rebate/discount estimate adjustments.
+US $15.1B (+34%; volume +41%, price -7%). Outside US $9.3B (+47%; volume +76%, price -29%, mainly Mounjaro on China NRDL).
+GAAP Q3: gross margin $20,464M (83.9%); R&D $4,247M; MS&A $3,125M; acquired IPR&D $4,181M ($656M); operating income $8,608M (+17%); net income $6,451M; EPS $7.22 (+16%); tax rate 23.3%.
+Non-GAAP Q3: EPS $7.48 vs $7.02 (+7%), including acquired IPR&D $4.57/share ($0.71); non-GAAP gross margin 84.4%; tax rate 24.0%. IPR&D mainly AtaiBeckley and Curevo.
+9M GAAP: operating income $26,501M (+48%); net income $20,942M; EPS $23.42 vs $15.56. 9M non-GAAP EPS $24.41 vs $16.67; acquired IPR&D $7,541M vs $2,381M.
+Dividends per share Q3 $1.73 (+15%). Diluted shares Q3 893.4M, 9M 894.4M.
+2026 guidance: revenue $91-92B (prior $85-87B); performance margin 52.0-52.5% (49.0-50.5%); non-GAAP tax 19-20% (18-19%); non-GAAP EPS $35.00-36.00 (prior $35.50-36.50): underlying +$4.07 at midpoint offset by $4.57 of Q3 IPR&D. ~894M shares; excludes IPR&D after Sep 30, 2026.
+Products Q3 2026 vs Q3 2025 ($M): Mounjaro 10,723 vs 6,515 (+65%; US 5.0B +41%, OUS 5.7B +93%); Zepbound 5,352 vs 3,588 (+49%; US 5.3B +48%); Foundayo 184; Inluriyo 73; Kisunla 193 vs 70; Ebglyss 202 vs 127; Jaypirca 228 vs 143; Omvoh 114 vs 65.
+9M: Mounjaro 29,328 (+89%); Zepbound 14,440 (+56%); Foundayo 281; Kisunla 484.
+Regulatory/pipeline: Mounjaro CV-risk approval; Onswik (efsitora) approved; retatrutide head-to-head Phase 3 vs Ozempic 2 mg positive; EloraTZP Phase 3 starts Q4 2026; orforglipron T2D submitted.
+BD: AtaiBeckley closed in Q3; Curevo; Merida Biosciences after quarter-end. Leadership: Patrik Jonsson retiring after 36 years; Ilya Yuffa named president, Lilly Global Markets. Houston and Richmond groundbreakings.

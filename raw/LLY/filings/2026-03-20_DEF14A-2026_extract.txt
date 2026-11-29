@@ -1,0 +1,4 @@
+LABELLED EXTRACT (WebFetch of https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm, offsets 0-200K). Retrieved 2026-11-29.
+Annual bonus 2025: product revenue 33.3%, EPS 33.3%, pipeline progression 33.3%; payout 218% of target (pipeline multiple 230%); EPS adjusted to exclude BD/IPR&D charges, FX neutralized. CEO base $1.7M, bonus target 175% (from 150%), paid $6,485,500; annual stock target $23,325,000.
+LTI: Shareholder Value Award 50% (share price vs cost of capital; 2025 target uses 9.48% less 0.78% yield) and Relative Value Award 50% (3-yr TSR vs peers). 2023 awards paid 200%: Lilly 3-yr TSR 190.1% vs peer median 22.0%.
+CEO ownership guideline 12x salary; Ricks held 412x at Dec 31, 2025. Board 12 directors; Chair and CEO combined; lead independent director Juan R. Luciano. Say-on-pay >94% for five years, >96% in 2025. No ROIC or FCF metric.

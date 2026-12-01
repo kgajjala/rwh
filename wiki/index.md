@@ -12,7 +12,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ## Tickers
 
-*Alphabetical. 57 tickers covered (44 Active / 13 Paused).*
+*Alphabetical. 58 tickers covered (45 Active / 13 Paused).*
 
 | Ticker | Status | Company | Moat | Conviction | Last Updated | Summary |
 |--------|--------|---------|------|-----------|--------------|---------|
@@ -45,6 +45,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [LOW](tickers/LOW/LOW.md) | Active | Lowe's Companies | Narrow | Moderate | 2026-11-29 | 🟡 **Watch (≤$185) / Hold** — Good retailer at a cyclical low, but margin down three years and the $10.1B FBM/ADG bet reports no earnings. **PW EV $311: +32% up / −21% down.** |
 | [LNTH](tickers/LNTH/LNTH.md) | Paused | Lantheus Holdings | Narrow | Moderate | 2026-05-10 | **v2.9→v2.14** + Q1 rev $377M beat / EPS $1.46 beat; PYLARIFY –6.5% net price; FY26 reaffirmed; **strategic pivot to pure radiodiagnostics — exploring alternatives for radiotherapeutic pipeline**; LNTH-2501 PDUFA Jun 29 / MK-6240 Aug 13; PW EV $96 (5-yr); R/R 1.5:1 spot / 3.6:1 entry; **Watch / Hold**; entry $65–78 |
 | [LULU](tickers/LULU/LULU.md) | Active | Lululemon Athletica | Narrow, eroding | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$70) / Hold** — Real brand at ~12× clean EPS, but Americas profit still falling and the leadership team is new. **PW EV $128: +19% up / −45% down.** Q3 on Dec 8. |
+| [LYFT](tickers/LYFT/LYFT.md) | Active | Lyft | Narrow, stable | Moderate | 2026-12-01 | 🟢 **Initiate (entry ≤$18.87) / Add** — Margin is rising and the price asks little, but most free cash flow is float and robotaxis loom; probability-fragile. **PW EV $34.76: +102% up / −64% down.** |
 | [MP](tickers/MP/MP.md) | Paused | MP Materials | Wide-Strategic | Moderate-High | 2026-05-10 | **v2.9→v2.14** + Q1 huge beat (rev $90.6M +49%, NdPr 917 MT Q1 record, +63% YoY; Magnetics +306%); **10X campus groundbreaking confirmed with full DoW support**; HREE separation commissioning Q2; cash $1.74B; Wedbush PT $90→$100; PW EV $86 (5-yr); R/R 2.5:1; **Initiate dips $55–68 / Hold** |
 | [MSFT](tickers/MSFT/MSFT.md) | Active | Microsoft | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$373) / Hold** — Best franchise, but capex is 35% of revenue, incremental returns are falling and $329B of leases have not started. **PW EV $664: +35% up / −33% down.** |
 | [NFLX](tickers/NFLX/NFLX.md) | Active | Netflix | Wide | Moderate | 2026-11-29 | 🟢 **Initiate / Add** — Growth slowed to +12% and ads missed, but the price still works. **PW EV $113: +86% up / −16% down.** Entry ≤$61; fragile (13.2% vs 13%). |
@@ -105,6 +106,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | LNTH | *(Paused 2026-05-10)* | — | — | — |
 | LOW | **$236.46** (11/27/26) | −19.3% | Single (A) | 🟡 **Watch (entry ≤$185) / Hold**; PW EV $311; 7.7%/yr vs 13% hurdle |
 | LULU | **$108.01** (11/27/26) | −52.2% (13th %ile) | Double (B+T) | 🟡 **Watch (entry ≤$70) / Hold**; PW EV $128; 3.5%/yr vs 13% hurdle |
+| LYFT | **$17.24** (12/1/26, intraday) | −26.1% (44th %ile) | **Double (B+A)** | 🟢 **Initiate / Add**; entry ≤$18.87; PW EV $34.76; 15.1%/yr vs 13% hurdle |
 | MP | *(Paused 2026-05-18)* | — | — | — |
 | MSFT | **$492.85** (11/27/26) | −11.9% | **Quadruple (B+A+T-Strong, I-Mod)** | 🟡 **Watch (entry ≤$373) / Hold**; PW EV $664; 6.9%/yr vs 13% hurdle |
 | NFLX | **$60.93** (11/27/26) | −44.5% (8th %ile) | Double (B+A) | 🟢 **Initiate (entry ≤$61) / Add**; PW EV $113; 13.2%/yr vs 13% hurdle (fragile) |
@@ -185,6 +187,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | NXPI | Full-text filings, transcripts and 8-Ks could not be stored (SEC and the IR site returned 403 to scripted fetches; extracts only, see `raw/NXPI/SOURCES.md`); no shareholder letter exists (Pattern C); monthly buyback tables (shares and average price); short-interest date and month-over-month change; the 2021 and 2024 Analyst Day decks (targets taken from press summaries); no earnings-day CEO/CFO media hit found for Q2 2026 | Q3 2026 call (Oct 27) and 10-Q; IR events page via browser; Investor Day deck |
 | SHOP | Executed insider sales behind the Aug–Sep Form 144 notices (SEDI); merchant count; agent-originated GMV and any agent fee share; Goldman Sachs Sep 10 transcript | SEDI; Q4 2026 call |
 | SKYD | IR site not fetched (shareholder letter, trending schedules, official transcript); 10-K Items 1A/7 FY2021–25 unread; DEF 14A CD&A incentive metrics; 90-day Form 4s; no combined pro forma financials yet (FY2026 base is an estimate) | Q4 2026 call and pro forma financials (~Mar 2027); EDGAR |
+| LYFT | Q3 2026 10-Q and the Q4 2025, Q1 and Q2 2026 releases and transcripts not read in full; 10-Ks FY2021–24 beyond key metrics and the Item 1A diff unread; no standalone shareholder letters; 90-day Form 4 XML (OpenInsider table used); Waymo and Uber figures third-party | Q4 FY26 print and 2027 guide ~Feb 10, 2027; FY2026 10-K |
 | RKT | Short interest % of float | Fintel / aggregator |
 | RKT | Insider activity (last 90 days) | OpenInsider / SEC Form 4 |
 | RKT | Full FY2025 adj revenue (post-acquisition, full year) | RKT 10-K |

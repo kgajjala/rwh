@@ -1,0 +1,16 @@
+EXTRACT. Lyft Q3 2026 earnings release, Nov 5, 2026 (8-K Ex. 99.1). Source: https://www.sec.gov/Archives/edgar/data/1759509/000162828026071043/lyft-20260930xpressrelease.htm
+
+Q3 2026 vs Q3 2025 ($M unless noted): Active Riders 31.6M (28.7M); Rides 273.5M (248.8M); Gross Bookings 5,616.9 (4,780.4), +17%; Revenue 1,821.8 (1,685.2), +8% (1.9B ex a $69.1M reduction); Net (loss) income (9.7) (46.1); Adjusted EBITDA 203.9 (138.9), +47%, margin 3.6% of GB (2.9%); OCF 328.4 (291.3); FCF 294.7 (277.8). TTM OCF 1,232.3; TTM FCF 1,129.2.
+Charge: $117.9M "certain legal, tax, and regulatory reserve changes and settlements", of which $69.1M is a reduction to revenue.
+Q4 2026 outlook: GB $5.74-5.94B (+13-17%); Adj. EBITDA $188-213M (+22-38%), margin 3.3-3.6% of GB.
+Quotes: CEO David Risher: "Looking ahead, our AV partnerships are preparing us to be the best hybrid operator in the business." CFO Michael Brous (new CFO).
+
+Statement of operations, Q3'26 / Q3'25 / 9M'26 / 9M'25 ($K): Revenue 1,821,822 / 1,685,195 / 5,315,855 / 4,723,550. Cost of revenue 871,401 / 927,221 / 2,661,966 / 2,725,829. Ops & support 134,040 / 131,424 / 387,103 / 355,192. R&D 109,069 / 109,615 / 352,441 / 331,435. Sales & marketing 381,998 / 243,317 / 974,920 / 616,256. G&A 344,692 / 250,565 / 916,571 / 698,204. (Loss) income from ops (19,378) / 23,053 / 22,854 / (3,366). Interest expense (8,407)/(4,742)/(19,103)/(15,924). Other income, net 33,643/25,804/100,271/113,710. Tax 15,589/(1,959)/49,209/5,465. Net income (9,731)/46,074/54,813/88,955. Diluted shares 378,540/412,674/391,259/420,268 (K).
+SBC (Q3'26, 9M'26, 9M'25): 53.9M (Q3 adj-EBITDA table); 217.3M; 241.8M.
+
+Cash flow 9M'26 / 9M'25 ($K): D&A 115,248/97,962; SBC 217,342/241,845; insurance reserves +122,441/+369,225; accrued and other liabilities +461,376/+179,227; OCF 986,040/922,213; capex (84,476)/(34,220); acquisitions (69,141)/(202,908); repurchase of Class A (450,000)/(400,000); taxes paid on net share settlement (99,523)/(95,699); finance lease principal (34,010)/(30,804); purchases of marketable securities (2,578,243)/(2,532,663).
+Quarterly OCF / capex / FCF: Q3'26 328.4/33.8/294.7; Q2'26 349.9/30.3/319.6; Q1'26 307.7/20.4/287.3; Q4'25 246.2/18.6/227.6; Q3'25 291.3/13.4/277.8.
+
+Balance sheet Sep 30, 2026 / Dec 31, 2025 ($K): cash 1,308,869 / 1,132,009; short-term investments 595,993 / 705,172; prepaid & other current 1,064,537 / 1,082,334; restricted cash 833,374 / 705,361; restricted investments 1,313,166 / 1,230,758; PP&E 419,572 / 418,530; goodwill 491,327 / 439,754; intangibles 159,299 / 178,944; deferred tax assets 2,871,311 / 2,906,135; total assets 9,280,523 / 9,030,053. Accounts payable 106,297 / 120,464; insurance reserves 2,302,867 / 2,180,426; accrued & other current 2,486,356 / 2,196,863; LT debt 999,515 / 1,002,404; op lease liabilities 148,101+31,782 / 159,904+28,068; other liabilities 224,732 / 68,401; equity 2,980,873 / 3,273,523. Class A shares outstanding 379,216K / 400,856K; Class B none issued; Class B authorization eliminated.
+
+Adj. EBITDA reconciliation Q3'26: net loss (9.7); interest 9.4; other income (33.6); taxes 15.6; D&A 39.9; SBC 53.9; payroll tax on SBC 2.3; acquisition costs 8.4; legal/tax/regulatory reserves 117.9 => 203.9. Q2'26: 177.2 (SBC 76.6; reserves 2.1). Q3'25: 138.9 (SBC 66.6).

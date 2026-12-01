@@ -1,0 +1,112 @@
+{
+ "spot": 17.24,
+ "dps": 0.0,
+ "discount_rate": 0.10,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "GAAP EPS (normalized tax)",
+ "segment_names": {
+  "LYFT": "Lyft platform (one reportable segment)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.385,
+  "corp_pct": 0.0,
+  "other": 0.105,
+  "tax": 0.25,
+  "segments": {
+   "LYFT": {
+    "rev": 7.31,
+    "margin": 0.0326
+   }
+  },
+  "sbc_pct": 0.037,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 16,
+   "corp_pct": 0.0,
+   "share_change": -0.025,
+   "tax": 0.24,
+   "segments": {
+    "LYFT": {
+     "g": 0.13,
+     "m": 0.12
+    }
+   },
+   "tier": "Plausible",
+   "story": "Gross bookings compound ~13% (the 2024 investor-day pace, helped by Europe, premium and partnerships) and AVs on the network add rides rather than take them; insurance savings drop through, so Adjusted EBITDA reaches ~5.8% of bookings and GAAP operating margin 12%. 16× a business still growing ~10% at year five."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 14,
+   "corp_pct": 0.0,
+   "share_change": -0.03,
+   "tax": 0.24,
+   "segments": {
+    "LYFT": {
+     "g": 0.085,
+     "m": 0.085
+    }
+   },
+   "tier": "Probable",
+   "story": "Revenue compounds ~8.5% (rides ~8-9%, Europe and premium offset by AV competition in the densest markets). Adjusted EBITDA reaches 4% of bookings in 2029, two years after management's target, and about 4.7% by 2031, so GAAP operating margin reaches 8.5% after SBC. 14×, a normal multiple for a mid-single-digit grower with AV risk."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.3,
+   "pe": 9,
+   "corp_pct": 0.0,
+   "share_change": -0.02,
+   "tax": 0.22,
+   "segments": {
+    "LYFT": {
+     "g": 0.02,
+     "m": 0.025
+    }
+   },
+   "tier": "Probable",
+   "story": "Waymo, Tesla and Zoox win the densest US markets on their own apps or Uber's; Lyft keeps the low-scale, Canada and Europe business but has to spend its insurance savings on rider incentives to hold share. Revenue grows 2%, margin stalls near 2.5%, no re-rating (9×)."
+  }
+ },
+ "optionality": [
+  {
+   "name": "Tax shield: $7.9B federal NOLs, $344M R&D credits (remaining after FY2031)",
+   "prob": 0.7,
+   "value": 3.2
+  },
+  {
+   "name": "AV fleet operations for partners (Flexdrive model, ~20K vehicles by 2031)",
+   "prob": 0.2,
+   "value": 8.0
+  }
+ ],
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.10,
+   "pe": 14,
+   "path": [
+    "Bear",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 14,
+   "path": [
+    "Bear",
+    "Bull"
+   ]
+  }
+ },
+ "risk_free": 0.0494
+}

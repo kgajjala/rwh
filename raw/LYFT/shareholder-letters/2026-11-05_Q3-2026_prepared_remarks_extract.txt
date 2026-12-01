@@ -1,0 +1,9 @@
+EXTRACT. Lyft Q3 2026 earnings prepared remarks, Nov 5, 2026. Source: https://www.lyft.com/blog/posts/lyft-q3-2026-earnings-prepared-remarks
+
+- Strategy framed as "up, out, and forward": up = premium (Lyft Black, XXL, Extra Comfort, premium rides up double digits 13 straight quarters; TBR acquired Oct 2025; new Alcove chauffeur brand launching early 2027); out = Europe (Freenow closed July 31, 2025; Lyft app live for riders in 160+ European cities since late Sept 2026); forward = AVs (Waymo in Nashville on the Lyft app since September, 80,000 sq ft depot opened October; Baidu Apollo Go RT6 testing in London, commercial launch targeted 2027).
+- Lyft Go: launched Nov 5, 2026, $9.99/month, up to 8% back in Lyft Credits on rides and DoorDash; included with DashPass; Lyft Go Core $4.99 for 5% back.
+- Insurance: "Cost of revenue in the third quarter decreased year over year ... due to lower insurance cost per ride driven by reform in California, continued growth in low-scale markets and Canada, as well as continued favorable developments in our insurance portfolio." The 10/1 renewal expected to lift Q4 insurance cost modestly vs Q3. "we will continue to reinvest the benefits of these efforts into our growth."
+- Charge: $117.9M accrued for regulatory matters including the California agreement (2016-2020 driver classification) announced Oct 1, 2026; revenue after a $69.1M impact; without the charge net income would have been $108.2M before related tax effect.
+- Buybacks: ~$50M repurchased in Q3; full-year 2026 buybacks expected ~$500M.
+- Full year 2026 at Q4 guide midpoint: GB growth ~18% to ~$21.9B; Adj. EBITDA growth ~35%; margin ~3.3% of GB. Rides >1 billion; H2 rides growth similar to H1. North American rides growth accelerated for the second quarter in a row; expected to accelerate again in Q4.
+- 2023 comparison: 709M rides, $222M Adj. EBITDA, -$248M FCF.

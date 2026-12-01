@@ -1,0 +1,7 @@
+EXTRACT. Lyft 2026 proxy statement (DEF 14A filed 2026-04-10; annual meeting June 3, 2026). Source: https://www.sec.gov/Archives/edgar/data/1759509/000162828026024680/lyft-20260410.htm
+
+NEOs: David Risher (CEO), Erin Brewer (CFO in FY2025), Lindsay Llewellyn (Chief Legal and Business Officer).
+2025 highlights cited: GB $18,507.0M (+15%); FCF $1,115.6M (+46%); Adj. EBITDA $528.8M (+38%); rides 945.5M (+14%); Freenow; DoorDash and United partnerships; AV partnerships with Waymo, May Mobility and Baidu. SBC: $751M (2022) -> $485M (2023) -> $331M (2024) -> $322M (2025). Tax withholding moved from "sell to cover" to net share settlement in 2024.
+Annual cash incentive: Gross Bookings and Adjusted EBITDA, 50% each. Risher target = 100% of $725,000 base plus extra $1,000,000 target on same metrics. FY2025 table: Gross Bookings threshold/target/max $17.71B / $18.62B / $19.56B; Adj. EBITDA $478M / $502M / $527M. Actual $18.51B (adjusted to exclude Freenow and TBR, organic) and $528.8M; payout 108.5% of target; Risher bonus $1,871,625.
+CEO equity: sole equity award is the 2023 new-hire grant of PSUs "tied to aggressive stock price goals": nine stock-price goals, two achieved; next requires a $25 average price for 90 consecutive calendar days; all nine require $80 average for 90 consecutive days. No annual equity award in 2024 or 2025 and none expected in 2026. 2025 pay mix for Risher: 27.9% salary, 72.1% non-equity incentive, 0% equity.
+Non-CEO NEOs: 50% PSUs / 50% RSUs target mix. No return-on-capital metric anywhere in the plan.

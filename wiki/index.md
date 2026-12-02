@@ -29,6 +29,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [CHWY](tickers/CHWY/CHWY.md) | Paused | Chewy | Narrow, stable | Moderate | 2026-09-25 | 🟢 **Initiate (entry ≤$18.83) / Add** — subscription pet staples at 8× EBITDA; the return rests on margin rising to ~9%, not re-rating, with a sponsor overhang. **PW EV $34.70: +90% up / −23% down.** |
 | [CMG](tickers/CMG/CMG.md) | Active | Chipotle Mexican Grill | Narrow, narrowing | Moderate | 2026-10-31 | 🟡 **Watch (entry ≤$23) / Hold** — Q3 traffic held but the restaurant margin missed and Q4 is guided under 22%; the 16% rebound leaves the price above value. **PW EV $42: +31% up / −42% down.** |
 | [CPNG](tickers/CPNG/CPNG.md) | Active | Coupang | Wide | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$10.42) / Hold** — Customers are back, but cash, Taiwan losses and Korean regulators weigh; Eats fined ₩300.8B, WOW ruling pending. **PW EV $19.20: +18% up / −54% down.** |
+| [CRM](tickers/CRM/CRM.md) | Active | Salesforce | Wide, stable, under test | Moderate | 2026-12-02 | 🟡 **Watch (entry ≤$182) / Hold** — A durable system of record borrowed $25B to retire 14% of its shares while seats face agents; Q4 guide missed (−10.6% after hours). **PW EV $323: +68% up / −32% down.** |
 | [DASH](tickers/DASH/DASH.md) | Active | DoorDash | Narrow | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$131) / Hold** — Strong core, but a $17B Instacart bet to feed DashMart; $1.8B term loan signed, rating pending. **PW EV $241: +43% up / −62% down.** |
 | [DELL](tickers/DELL/DELL.md) | Active | Dell Technologies | Narrow | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$244) / Hold** — AI backlog $132B is real, but ~70% of profit sits in traditional servers priced up by memory, a margin at risk. **PW EV $433: +37% up / −59% down.** |
 | [DIS](tickers/DIS/DIS.md) | Active | The Walt Disney Company | Wide (bifurcated) | Moderate-High | 2026-11-29 | 🟡 **Watch (≤$102) / Hold** — Earnings beat every guide and the stock caught up; payouts exceed free cash flow and the streaming profit line is being retired. **PW EV $175: +37% up / −39% down.** |
@@ -91,6 +92,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | CHWY | *(Paused 2026-11-29)* | — | — | — |
 | CMG | **$31.89** (10/30/26) | −23.0% (32nd %ile) | **Single (B)** | 🟡 **Watch / Hold**; entry ≤$23; PW EV $42; 5.6%/yr vs 13% hurdle |
 | CPNG | **$16.33** (11/27/26) | −41% | Single (B) | 🟡 **Watch (entry ≤$10.42) / Hold**; PW EV $19.20; 3.3%/yr vs 13% hurdle |
+| CRM | **$192.37** (12/2/26 close; $171.91 after hours) | −28.5% (38th %ile) | **Double (B+A)** | 🟡 **Watch (entry ≤$182) / Hold**; PW EV $323; 11.8%/yr vs 13% hurdle; Initiate if $171.91 holds |
 | DASH | **$167.90** (11/27/26) | −29.7% (26th %ile) | Double (B+A; Low-Mod) | 🟡 **Watch (entry ≤$131) / Hold**; PW EV $241; 7.5%/yr vs 13% hurdle |
 | DELL | **$316.96** (11/27/26) | −46.8% | Single (A), Moderate | 🟡 **Watch (entry ≤$244) / Hold**; PW EV $433; 7.3%/yr vs 13% hurdle |
 | DIS | **$127.24** (11/27/26) | −0.2% (at 52-wk high) | Single (I), Moderate | 🟡 **Watch (entry ≤$102) / Hold**; PW EV $175; 8.1%/yr vs 13% hurdle |
@@ -188,6 +190,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | SHOP | Executed insider sales behind the Aug–Sep Form 144 notices (SEDI); merchant count; agent-originated GMV and any agent fee share; Goldman Sachs Sep 10 transcript | SEDI; Q4 2026 call |
 | SKYD | IR site not fetched (shareholder letter, trending schedules, official transcript); 10-K Items 1A/7 FY2021–25 unread; DEF 14A CD&A incentive metrics; 90-day Form 4s; no combined pro forma financials yet (FY2026 base is an estimate) | Q4 2026 call and pro forma financials (~Mar 2027); EDGAR |
 | LYFT | Q3 2026 10-Q and the Q4 2025, Q1 and Q2 2026 releases and transcripts not read in full; 10-Ks FY2021–24 beyond key metrics and the Item 1A diff unread; no standalone shareholder letters; 90-day Form 4 XML (OpenInsider table used); Waymo and Uber figures third-party | Q4 FY26 print and 2027 guide ~Feb 10, 2027; FY2026 10-K |
+| CRM | Q3 FY27 call (after the close Dec 2) and 10-Q unread; Investor Day Q&A and Dreamforce keynote transcripts; competitor financials; Form 4 XML and short interest (third-party only); Contentful price | Dec 7 webinar; Q4 FY27 print ~late Feb 2027; Braze close FY2028 |
 | RKT | Short interest % of float | Fintel / aggregator |
 | RKT | Insider activity (last 90 days) | OpenInsider / SEC Form 4 |
 | RKT | Full FY2025 adj revenue (post-acquisition, full year) | RKT 10-K |
@@ -201,4 +204,4 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ---
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-12-02*

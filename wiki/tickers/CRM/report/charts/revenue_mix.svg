@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 216" width="760" height="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<rect x="96" y="10" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="114" y="20" fill="#6f6e69">Apps</text>
+<rect x="154.8" y="10" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="172.8" y="20" fill="#6f6e69">Data 360, Platform and Other</text>
+<rect x="386.4" y="10" width="12" height="12" rx="3" fill="#1baf7a"/>
+<text x="404.4" y="20" fill="#6f6e69">Professional services and other</text>
+<line x1="96.0" x2="96.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="96.0" y="208" text-anchor="start" fill="#6f6e69">0%</text>
+<line x1="259.0" x2="259.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="259.0" y="208" text-anchor="middle" fill="#6f6e69">25%</text>
+<line x1="422.0" x2="422.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="422.0" y="208" text-anchor="middle" fill="#6f6e69">50%</text>
+<line x1="585.0" x2="585.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="585.0" y="208" text-anchor="middle" fill="#6f6e69">75%</text>
+<line x1="748.0" x2="748.0" y1="36" y2="190" stroke="#8a8a8a" stroke-opacity="0.25"/>
+<text x="748.0" y="208" text-anchor="end" fill="#6f6e69">100%</text>
+<text x="86" y="56.0" text-anchor="end" fill="#6f6e69">9M FY26</text>
+<rect x="96.0" y="40" width="424.8" height="24" fill="#2a78d6"/>
+<text x="308.4" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">65%</text>
+<rect x="522.8" y="40" width="189.5" height="24" fill="#eb6834"/>
+<text x="617.6" y="56.0" text-anchor="middle" fill="#ffffff" font-weight="600">29%</text>
+<rect x="714.4" y="40" width="33.6" height="24" fill="#1baf7a"/>
+<text x="86" y="98.0" text-anchor="end" fill="#6f6e69">9M FY27</text>
+<rect x="96.0" y="82" width="410.2" height="24" fill="#2a78d6"/>
+<text x="301.1" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">63%</text>
+<rect x="508.2" y="82" width="208.3" height="24" fill="#eb6834"/>
+<text x="612.4" y="98.0" text-anchor="middle" fill="#ffffff" font-weight="600">32%</text>
+<rect x="718.5" y="82" width="29.5" height="24" fill="#1baf7a"/>
+<text x="86" y="140.0" text-anchor="end" fill="#6f6e69">Q3 FY26</text>
+<rect x="96.0" y="124" width="429.8" height="24" fill="#2a78d6"/>
+<text x="310.9" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">66%</text>
+<rect x="527.8" y="124" width="185.4" height="24" fill="#eb6834"/>
+<text x="620.4" y="140.0" text-anchor="middle" fill="#ffffff" font-weight="600">29%</text>
+<rect x="715.1" y="124" width="32.9" height="24" fill="#1baf7a"/>
+<text x="86" y="182.0" text-anchor="end" fill="#6f6e69">Q3 FY27</text>
+<rect x="96.0" y="166" width="414.0" height="24" fill="#2a78d6"/>
+<text x="303.0" y="182.0" text-anchor="middle" fill="#ffffff" font-weight="600">64%</text>
+<rect x="512.0" y="166" width="205.3" height="24" fill="#eb6834"/>
+<text x="614.6" y="182.0" text-anchor="middle" fill="#ffffff" font-weight="600">32%</text>
+<rect x="719.3" y="166" width="28.7" height="24" fill="#1baf7a"/>
+</svg>

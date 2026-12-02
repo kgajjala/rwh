@@ -1,0 +1,147 @@
+{
+ "spot": 192.37,
+ "dps": 1.76,
+ "discount_rate": 0.09,
+ "hurdle": 0.13,
+ "last_year": 2032,
+ "fy_prefix": "FY",
+ "eps_label": "EPS after stock compensation, before purchased-intangible amortization (normalized tax)",
+ "segment_names": {
+  "APPS": "Apps (Sales, Service, Marketing, Commerce, Slack)",
+  "DATA": "Data 360, Platform and Other (Informatica, MuleSoft, Tableau)",
+  "SVC": "Professional services and other"
+ },
+ "base": {
+  "year": 2027,
+  "shares": 0.807,
+  "corp_pct": 0.0,
+  "other": -1.55,
+  "tax": 0.22,
+  "segments": {
+   "APPS": {
+    "rev": 29.0,
+    "margin": 0.253
+   },
+   "DATA": {
+    "rev": 15.1,
+    "margin": 0.253
+   },
+   "SVC": {
+    "rev": 2.15,
+    "margin": 0.253
+   }
+  },
+  "sbc_pct": 0.09,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.0,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.2,
+   "pe": 22,
+   "corp_pct": 0.0,
+   "dilution": 0.025,
+   "buyback": 0.05,
+   "tax": 0.22,
+   "sbc_pct": 0.085,
+   "segments": {
+    "APPS": {
+     "g": 0.085,
+     "m": 0.33
+    },
+    "DATA": {
+     "g": 0.17,
+     "m": 0.33
+    },
+    "SVC": {
+     "g": 0.02,
+     "m": 0.33
+    }
+   },
+   "tier": "Plausible",
+   "story": "Agentforce and Data 360 monetize through premium editions and consumption credits, so Apps seats hold and grow 8.5% (Braze and Slack included) while Data 360, Platform and Informatica compound 17%. Revenue reaches about $79B in FY2032, close to management's $63B+ FY2030 target extended two years. Margin after stock compensation rises to 33%, the 50-framework path. 22\u00d7 a business still growing about 10% at year five."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.45,
+   "pe": 18,
+   "corp_pct": 0.0,
+   "dilution": 0.027,
+   "buyback": 0.042,
+   "tax": 0.22,
+   "sbc_pct": 0.087,
+   "segments": {
+    "APPS": {
+     "g": 0.06,
+     "m": 0.285
+    },
+    "DATA": {
+     "g": 0.12,
+     "m": 0.285
+    },
+    "SVC": {
+     "g": 0.0,
+     "m": 0.285
+    }
+   },
+   "tier": "Probable",
+   "story": "Apps grow 6% (seat growth flat, price and premium-edition mix carry it) and Data 360, Platform and Informatica 12%, so revenue compounds about 8% to $67B, a little under management's FY2030 target pace. Margin after stock compensation expands to 28.5% as sales and marketing leverage outruns AI inference costs. Buybacks of about $9B a year net of stock compensation shrink the share count 1.5% a year. 18\u00d7, below today's 19.6\u00d7 on the same basis."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.35,
+   "pe": 12,
+   "corp_pct": 0.0,
+   "dilution": 0.032,
+   "buyback": 0.035,
+   "tax": 0.22,
+   "sbc_pct": 0.09,
+   "segments": {
+    "APPS": {
+     "g": 0.02,
+     "m": 0.23
+    },
+    "DATA": {
+     "g": 0.07,
+     "m": 0.23
+    },
+    "SVC": {
+     "g": -0.02,
+     "m": 0.23
+    }
+   },
+   "tier": "Probable",
+   "story": "Agents and frontier-model interfaces cut the number of paid seats and push pricing to consumption; Apps grow 2%, Data 7%, and the margin stalls near 23% because AI inference, Informatica integration and debt-funded M&A absorb the leverage. Buybacks slow with the stock and leverage; 12\u00d7, a no-growth software multiple."
+  }
+ },
+ "optionality": [
+  {
+   "name": "Strategic investment portfolio ($12.2B at fair value, after tax, 80% realized)",
+   "prob": 0.8,
+   "value": 11.0
+  }
+ ],
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (9%/yr)",
+   "target_return": 0.09,
+   "pe": 18,
+   "path": [
+    "Bear",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 18,
+   "path": [
+    "Bear",
+    "Bull"
+   ]
+  }
+ },
+ "risk_free": 0.0508
+}

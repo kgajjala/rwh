@@ -1,0 +1,8 @@
+Source: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm (read 2026-12-02, labelled extract)
+Q3 FY27 (quarter ended Oct 31, 2026): revenue $11,630M (+13%; +13% CC; Informatica $470M); subscription & support $11,100M (+14%); cRPO $33.6B (+14%, +15% CC); RPO $65.3B (+10%).
+GAAP op income $2,657M (22.8%); non-GAAP op margin 36.4%; GAAP EPS $2.47; non-GAAP EPS $4.14 (incl. $0.47 strategic-investment gains). SBC $990M; amortization of purchased intangibles $462M; interest expense $467M; gains on strategic investments $482M.
+OCF $1,634M (-29%); capex $168M; FCF $1,466M (-33%). Business combinations $4,719M. Dividends $366M. ASR final settlement: 133M shares total, 14% of shares outstanding.
+Balance sheet Oct 31, 2026: cash $6,624M; marketable securities $702M; strategic investments $12,226M; goodwill $62,695M; unearned revenue $17,040M; noncurrent debt $39,295M; operating lease liabilities $2,408M; equity $40,963M.
+Apps $7,397M (+9% CC); Data 360, Platform and Other $3,695M (+26% CC). Diluted shares 823M; basic 813M.
+Guidance Q4 FY27: revenue $12.14-12.29B (+8-10%); cRPO ~+9% (~10% CC); GAAP EPS $1.42-1.44; non-GAAP EPS $3.39-3.41; diluted shares 807M.
+Guidance FY27: revenue $46.25-46.40B; sub & support growth slightly above 12%; GAAP op margin 20.0%; non-GAAP 34.3%; non-GAAP EPS $17.31-17.33; OCF and FCF growth ~4-5%; capex ~1.5% of revenue; SBC 9.0% of revenue; amortization 4.4%.

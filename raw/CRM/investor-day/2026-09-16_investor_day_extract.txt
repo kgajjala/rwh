@@ -1,0 +1,6 @@
+Source: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000210/investorday2026.htm (text layer; slides are images)
+FY30 revenue target $63B+ (set May 2026; 11%+ FY26-FY30 CAGR including Informatica and announced M&A). FY30 profitable-growth framework of 50 (sub & support CC growth + non-GAAP operating margin).
+Capital: $25B ASR (largest ever), expected average price $182, >=14% expected share-count reduction, 190% of FY27 FCF returned. $60B+ cumulative shareholder returns to date.
+FY27 revenue at high end of $46.1-46.4B; non-GAAP margin 34.3%; FCF ~3x FY22 ($5.3B FY22, $14.4B FY26).
+Non-GAAP op margin: FY22 18.7%, FY23 22.5%, FY24 30.5%, FY25 33.0%, FY26 34.1%.
+AI: Agentforce ARR $1.5B (Q2 FY27); AI and data ARR ~ $4B; ~5 clouds per customer; 190% FCF return.

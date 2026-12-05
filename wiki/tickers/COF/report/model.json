@@ -1,0 +1,100 @@
+{
+ "spot": 184.31,
+ "dps": 3.2,
+ "discount_rate": 0.12,
+ "hurdle": 0.13,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "Adj. EPS (normalized)",
+ "segment_names": {
+  "Bank": "Capital One (consolidated)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 0.595,
+  "corp_pct": 0.0,
+  "other": 0.0,
+  "tax": 0.21,
+  "segments": {
+   "Bank": {
+    "rev": 64.3,
+    "margin": 0.25266972459003484
+   }
+  },
+  "sbc_pct": 0.0,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 12.667,
+   "segments": {
+    "Bank": {
+     "g": 0.06,
+     "m": 0.2638153430265005
+    }
+   },
+   "dilution": 0.0,
+   "buyback": 0.035,
+   "basis": "eps",
+   "story": "Network + synergies land, credit normal (card NCO ~5%), no rate cap; adj ROTE 25%. FY2031 TBV/sh $144 \u00d7 justified P/TBV 3.17x ((ROTE 25% \u2212 g 6.0%) \u00f7 (r 12% \u2212 g)) = $456 = EPS $36.02 \u00d7 12.7",
+   "tier": "Plausible"
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 10.884,
+   "segments": {
+    "Bank": {
+     "g": 0.04,
+     "m": 0.22180410144127333
+    }
+   },
+   "dilution": 0.0,
+   "buyback": 0.035,
+   "basis": "eps",
+   "story": "Synergies offset by interchange cut and marketing; normalized credit; adj ROTE 21%. FY2031 TBV/sh $131 \u00d7 justified P/TBV 2.29x ((ROTE 21% \u2212 g 5.0%) \u00f7 (r 12% \u2212 g)) = $300 = EPS $27.53 \u00d7 10.9",
+   "tier": "Probable"
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 8.824,
+   "segments": {
+    "Bank": {
+     "g": 0.01,
+     "m": 0.16827977040181483
+    }
+   },
+   "dilution": 0.0,
+   "buyback": 0.01,
+   "basis": "eps",
+   "story": "2027-28 card credit cycle (NCO 7%+) plus APR/interchange regulation reset; adj ROTE 14% terminal. FY2031 TBV/sh $113 \u00d7 justified P/TBV 1.24x ((ROTE 14% \u2212 g 3.5%) \u00f7 (r 12% \u2212 g)) = $140 = EPS $15.88 \u00d7 8.8",
+   "tier": "Probable"
+  }
+ },
+ "risk_free": 0.0506,
+ "optionality": [],
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (12%/yr)",
+   "target_return": 0.12,
+   "pe": 10.884,
+   "path": [
+    "Bear",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 10.884,
+   "path": [
+    "Bear",
+    "Bull"
+   ]
+  }
+ }
+}

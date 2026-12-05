@@ -1,0 +1,27 @@
+# COF — Changelog
+
+*Append-only. Most recent entry first. Format defined in CLAUDE.md.*
+
+---
+
+## [2026-12-03] — Initial ingest (Workflow A, v7.0)
+
+**Trigger**: First report for Capital One. Price **$184.31** (Dec 2, 2026 intraday, [StockAnalysis](https://stockanalysis.com/stocks/cof/history/); Dec 1 close $182.54; Yahoo Finance was stale at the Oct 22 close, so it was not used) · 52-wk $174.24–$259.64, 13th %ile, 29% below the Jan 6 high · short interest 1.5% of float.
+**Sources**: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0000927628/000092762826000142/ex991q32026earningsrelease.htm), [Q3 IR deck](https://investor.capitalone.com/static-files/36a3bfb0-0fb4-4a31-b153-bedfa4b9cbdd), [Finviz Q3 recap](https://finviz.com/news/405162/capital-ones-discover-payoff-arrives-early-as-669-beat-shows-earnings-power-but-interchange-and-marketing-headwinds-loom), [Trefis Dec 3](https://www.trefis.com/stock/cof/articles/630895/own-capital-one-its-bad-loan-set-asides-are-shrinking/2026-12-03), FRED DGS10. No files stored under `raw/COF/`.
+**Gaps**: The page was assembled by hand because the cloud shell blocked SEC and Yahoo, so `xbrl.py`, `prices.py` and `build_report.py` did not run: no five-year XBRL record, no charts, no `report.md` / `data.json`. No 10-K Item 1A/7 pass, no DEF 14A (incentive metrics), no shareholder letters, no Form 4 XML, no Q3 call transcript or appearance sweep, and no raw files stored. `model.py` did run. The page is complete enough to carry a verdict and needs a proper rebuild at its next material event.
+
+### Scorecard
+- No prior tests (first page). The three tests written now: Q4 2026 card 30+ delinquency ≤ ~4.0% and FY2027 card NCO ≤ 6.0% (late Jan 2027) · Discover synergies at the $2.5B run-rate by Q2 2027 with adjusted efficiency ratio ≤ 50% · no enacted APR cap or card-routing mandate by Dec 31, 2027 — all 🟡 Pending.
+
+### Changed
+- New v7-shaped page, *The Network Bank at a No-Growth Price*, with two debates: how much Discover earnings power survives the interchange settlement and the 2027 marketing step-up, and the credit cycle against APR-cap regulation.
+- Valuation: justified P/TBV = (ROTE − g) ÷ (r − g) at a 12% discount rate (above the skill's 10–11% cyclical band, flagged on the page). Bull 25% ($456) / Base 50% ($300) / Bear 25% ($140). Normalized adjusted EPS ~$21.6 [Derived]; EPV at 12% with zero growth is $180, so the market pays about 2% of the price for growth.
+- Return: 6.7%/yr compounding at a flat multiple, 5.2 points re-rating (44% of the PW return). Break-even Bear 18% vs 25% assigned; price-implied Bear 24%, so the odds are fairly priced and the call is probability-fragile.
+- Grades: management A−, capital allocation B+. No Outsiders grade yet (buybacks $7.9B year to date at ~1.8–2.0× TBV; TBV/share fell 2% in Q3).
+
+### Status
+- **Thesis**: n/a (first entry)
+- **PW EV**: $299 · **PW return/yr**: 11.9% (hurdle 13%) · **R/R**: 6.2:1 · **BAIT**: Double (B+T, Moderate)
+- **Verbs**: non-holder Watch (Initiate ≤$175) · holder Hold
+
+**Next trigger**: 📅 Q4 2026 print, late Jan 2027 (estimated); the Dec 8–9 Fed meeting is the macro event.

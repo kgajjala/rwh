@@ -3,15 +3,15 @@
   "ticker": "NVDA",
   "company": "NVIDIA Corporation",
   "title": "Nvidia: The Platform, the Price Umbrella and the Balance Sheet",
-  "dek": "Revenue is now guided to grow about 75% next year, the stock is a third off its high, and the founder resigned last week. Every large buyer now has a second chip in volume. What does $163 assume, and is that enough?",
-  "date": "2026-11-17",
-  "date_long": "November 17, 2026",
+  "dek": "The stock has fallen by half since October while revenue doubled, the delayed 10-Q restated nothing, and the founder is back. Export licensing in Southeast Asia and a funding squeeze at the neoclouds are the new worries. What does $126 assume, and is that enough?",
+  "date": "2026-12-11",
+  "date_long": "December 11, 2026",
   "status": "Active",
-  "price": 162.98,
-  "price_note": "Nov 17, 2026, 6:09 PM EST, after hours, after the Q3 FY2027 release (regular-session close $155.46)",
+  "price": 125.57,
+  "price_note": "Dec 10, 2026 close (−5.46% on the day, after the Fed hike and the 10-Q); market cap ≈$3.03T",
   "price_url": "https://finance.yahoo.com/quote/NVDA/",
   "range52": [
-   148.8,
+   124.5,
    243.37
   ],
   "type": "Fabless AI-infrastructure platform (accelerators, systems, networking, software)",
@@ -28,24 +28,24 @@
   "report_path": "../NVDA.md"
  },
  "verdict": {
-  "sentence": "Nvidia has just raised next year's growth outlook to about 75%, yet after a one-third fall from its high and its founder's resignation the stock trades at about 10× next year's pre-print consensus EPS; my probability-weighted case, which assumes share falls toward 58% and revenue goes flat after FY2028, returns [[pw_return]] a year at [[price]], just over the 13% hurdle: Initiate, probability-fragile.",
+  "sentence": "Nvidia's stock has halved since October on governance, export-licensing and customer-funding fears while the numbers held; my probability-weighted case, which now gives the Bear 30% and takes China-linked Southeast Asian demand out of the Base, returns [[pw_return]] a year at [[price]], well over the 13% hurdle: Initiate / Add, no longer probability-fragile.",
   "non_holder": {
    "emoji": "🟢",
-   "verb": "Initiate (≤[[entry]]), fragile"
+   "verb": "Initiate (≤[[entry]])"
   },
   "holder": {
    "emoji": "🟢",
    "verb": "Add"
   },
-  "breaks_if": "The FY2028 outlook is cut below 70% growth or receivables pass 70 days of sales, hyperscale revenue falls two quarters running while Broadcom's AI revenue keeps its guide, or non-GAAP gross margin breaks below the 71% floor management set. Any of these says the share-break case is arriving, and each moves 10–15 points from Base to Bear.",
+  "breaks_if": "The FY2028 outlook is cut below 70% growth or receivables pass 70 days of sales, hyperscale revenue falls two quarters running while Broadcom's AI revenue keeps its guide, or non-GAAP gross margin breaks below the 71% floor management set. Any of these says the funding squeeze or the share break is reaching Nvidia's own numbers, and each moves 10–15 points from Base to Bear.",
   "multiple_label": "P/E",
-  "multiple": "17.0× FY2027E · 10.2× FY2028 consensus (pre-print)",
+  "multiple": "13.2× FY2027E · ≈7.6× FY2028 consensus (≈$16.60)",
   "bait": "Double (B+A), Moderate",
   "moat": "Wide; narrowing at the largest buyers",
-  "next": "Q4 FY2027 ~late Feb 2027 (test 1) · CEO search · Hugging Face close",
+  "next": "Lutnick at Senate Banking Dec 17 · China-serving data-center license deadline mid-Feb · Q4 FY2027 ~Feb 24, 2027 (tests 1–3)",
   "price_implies": "a little below my Base (EPS ≈[[Priced-in.eps]] in FY2032 for 10%/yr)"
  },
- "call": "The market is pricing FY2028 as close to the peak. At [[price]], a 10% return needs FY2032 EPS of [[Priced-in.eps]] at 16 times, a little below my Base of [[Base.eps]], and my Base already has revenue going roughly flat after the guided jump to about $740 billion, as Google's TPU, AMD's Helios and Broadcom's custom chips take share at the largest buyers. What I think the price has slightly wrong is how much is left after that: even with share falling from about 83% of spending to about 58% and gross margin to 69%, buybacks and cash returns compound EPS at [[Base.cagr]] a year, and the Bull, a platform that holds two-thirds of a growing market, is worth [[Bull.value]]. Weighted, the value is [[pw_ev]] and the return [[pw_return]], so the price that returns 13% is [[entry]]. The verdict is probability-fragile: the break-even Bear probability is [[breakeven_bear]] against the 25% I assign, so one notch more pessimism on share, demand or the post-Huang roadmap turns it into a Watch. The first check, the FY2028 outlook, came back raised on November 17; the number that settles it over a year is hyperscale revenue against Broadcom's AI revenue.",
+ "call": "The market is pricing FY2028 as the peak and something worse after it. At [[price]], a 10% return needs FY2032 EPS of [[Priced-in.eps]] at 16 times, well below my Base of [[Base.eps]], which already has revenue roughly flat after the guided jump, share falling toward 58%, about 4% of revenue lost to licensing in Southeast Asia and gross margin down to 69% as the buyer base concentrates at the hyperscalers. What the price has wrong is the size of the two new worries: the China-linked demand the November rule closes off is worth 3–8% of next year's revenue in a year when supply, not demand, sets the volume, and the neocloud funding squeeze is a Bear mechanism I now weight at 30%, not a certainty. Weighted, the value is [[pw_ev]] and the return [[pw_return]], so the price that returns 13% is [[entry]]. The break-even Bear probability is [[breakeven_bear]] against the 30% I assign; the market implies [[implied_bear]]. The number that settles it is the FY2028 outlook and receivables in the February print.",
  "tests": [
   {
    "claim": "That FY2028 is the year management says it is, paid for in cash.",
@@ -79,6 +79,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-11",
+   "title": "Delayed 10-Q, Southeast Asia licensing and the neocloud squeeze: stock −48% from the high",
+   "file": "updates/2026-12-11.md",
+   "scorecard": [
+    {
+     "test": "FY2028 is the year management says it is",
+     "result": "pending",
+     "evidence": "No new guide; Kress reaffirmed the plan and ≈75% FY2028 growth at UBS on Dec 1. DSO 64 in the 10-Q. Resolves ~Feb 24, 2027"
+    },
+    {
+     "test": "Share bleeds rather than breaks at the hyperscalers",
+     "result": "pending",
+     "evidence": "No new segment data; Morgan Stanley puts Google's direct TPU sales at $84B in 2027. Window Q4 FY2027 and Q1 FY2028"
+    },
+    {
+     "test": "The price umbrella holds while memory costs rise",
+     "result": "pending",
+     "evidence": "Q3 GAAP GM 74.8% in the 10-Q; Q4 guide 71–72% unchanged. Resolves late Feb and late May 2027"
+    }
+   ]
+  },
   {
    "date": "2026-11-17",
    "title": "Q3 FY2027: beat, $130B guide, FY2028 raised to ~75%",
@@ -558,8 +580,8 @@
     },
     [
      "Equity holdings",
-     "≈110",
-     "$65.5B non-marketable plus $44.2B public; $1.8B impairment of private stakes in Q3",
+     "≈114",
+     "$65.5B non-marketable plus public stakes; $1.8B impairment of private stakes in Q3; $11B more invested by Dec 7",
      "Marked to market each quarter"
     ],
     [
@@ -858,7 +880,7 @@
      "cls": "tot"
     }
    ],
-   "note": "Total target pay for the CEO was $35.5M, over 90% at risk, and all equity was PSUs. Stretch goals were set so far below results that every plan paid at or near the maximum. Interim CEO Colette Kress's terms were not disclosed in the Nov 12 8-K. Source: [2026 proxy (DEF 14A)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-20260512.htm), [8-K, Nov 12, 2026](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm). Built with Claude."
+   "note": "Total target pay for the CEO was $35.5M, over 90% at risk, and all equity was PSUs. Stretch goals were set so far below results that every plan paid at or near the maximum. After his reinstatement Huang forfeited ≈$189M of unvested equity and takes a $1 salary with no cash incentive through FY2028; four executives received $15M retention RSUs (8-K, Dec 7, 2026). Source: [2026 proxy (DEF 14A)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-20260512.htm), [8-K, Nov 12, 2026](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm). Built with Claude."
   },
   "promises": {
    "columns": [
@@ -1361,18 +1383,18 @@
      "FY2028 outlook cut in February, or DSO above 70 (test 1)"
     ],
     [
-     "⚠️ **Balance-sheet support for customers**: $118B of guarantees, ≈$550B of commitments, ≈$110B of stakes, DSO 64",
+     "⚠️ **Balance-sheet support for customers while neocloud funding tightens**: $118B of guarantees, ≈$518B of commitments incl. $74B of uncommenced leases, ≈$114B of stakes, DSO 64; Fed at 4.00–4.25% with two more hikes signalled",
      "High",
-     "25%",
+     "30%",
      "**No**: not visible in consensus EPS; a −$1.60 option line in my model",
      "A guarantee is called, or receivables rise above 70 days"
     ],
     [
-     "⚠️ **Leadership and talent after Huang's resignation** (Nov 12, 2026); board investigation and congressional inquiry continue `[NEW]`",
+     "⚠️ **Governance after Huang's resignation and reinstatement** (Nov 11 / Nov 22): material weaknesses in internal control, SEC/DOJ/Commerce inquiries, class actions `[NEW]`",
      "High",
      "Live",
-     "**Partly**: the stock fell about 5% around the news",
-     "Departures among the architecture and systems leads, or a Rubin Ultra slip into 2028"
+     "**Partly**: −8% on the late-filing notice; a −$0.20 fines and litigation option line",
+     "A restatement, charges against the company, or departures among the architecture and systems leads"
     ],
     [
      "Memory costs and price concessions compress gross margin",
@@ -1382,11 +1404,11 @@
      "Gross margin under 71% (test 3)"
     ],
     [
-     "Export controls (China at zero; new licenses for Indonesia, Malaysia, Singapore, Thailand and Brazil, Nov 16) `[NEW]`",
-     "Med",
+     "⚠️ **Export licensing closes China-linked buying and renting in Southeast Asia** (rule effective Nov 19; shipments to four ASEAN countries paused; Megaspeed on the Entity List Nov 23; Taiwan-delivery fines 'could be material') `[NEW]`",
+     "Med-High",
      "Live",
-     "Yes for China; not for Southeast Asia",
-     "Licenses denied or slow for the five countries"
+     "**Mostly**: Base trimmed ≈4% of revenue; analysts put $44–62B (3–8% of FY2028) at risk",
+     "Licenses for non-Chinese tenants denied or slow past mid-February, or the remote-access rule extended to all countries"
     ],
     [
      "Customer concentration: two direct customers 36% of FY2026 revenue",
@@ -1413,9 +1435,14 @@
    ],
    "rows": [
     [
-     "📅 Nov 17, 2026, after the close",
-     "Q3 FY2027 results; first call under interim CEO Kress",
-     "Test 1: the Q4 guide and the FY2028 outlook"
+     "📅 Dec 17, 2026",
+     "Commerce Secretary Lutnick before Senate Banking on the export rules",
+     "Scope and enforcement of the Southeast Asia licensing"
+    ],
+    [
+     "📅 Mid-Feb 2027",
+     "Deadline for data centers already serving China-HQ tenants to hold licenses",
+     "How much China-linked rental demand survives"
     ],
     [
      "📅 Early to mid-Dec 2026 `[Est.]`",
@@ -1424,11 +1451,11 @@
     ],
     [
      "📅 Open",
-     "Permanent CEO named; outcome of the board investigation",
-     "Roadmap and talent continuity"
+     "Board investigation outcome; Chief Compliance Officer; remediation of material weaknesses",
+     "Governance discount and the credit watch"
     ],
     [
-     "📅 About late Feb 2027 `[Est.]`",
+     "📅 Feb 24, 2027 `[Est.]`",
      "Q4 FY2027 results, FY2026 10-K diff",
      "Tests 1, 2 and 3; first quarter of the gross-margin bottom"
     ],
@@ -1453,11 +1480,11 @@
    "rows": [
     [
      "Price",
-     "$162.98 after hours Nov 17 (+4.8%; regular close $155.46) after the Q3 beat; 52-week range $148.80–$243.37; −33% from the high; market cap ≈$3.9T on 24.1B shares"
+     "$125.57 close Dec 10, 2026 (−5.5% on the day); 52-week range $124.50–$243.37; −48% from the $239.24 closing high on Oct 6; market cap ≈$3.03T. Trailing P/E ≈14×, ≈7.6× FY2028 consensus"
     ],
     [
      "Analysts",
-     "FY2028 consensus EPS ≈$15.91 and revenue ≈$692B, revised up about 24% in 90 days with no downgrades in the month; 59 of 62 rated Buy; mean target ≈$327 `[Analyst consensus]`. Some targets were cut on Nov 16 (names not given)"
+     "FY2028 consensus EPS ≈$16.60; Citi cut FY2028 EPS ≈10% on Southeast Asia licensing; Wells Fargo Overweight $250, Stifel Buy $205; Yahoo mean 1-year target $232.60 `[Analyst consensus]`"
     ],
     [
      "Short interest",
@@ -1465,7 +1492,7 @@
     ],
     [
      "Insiders (90 days)",
-     "Form 4s not read this pass (gap). Huang held 870.6M shares (3.58%) at Mar 23, 2026"
+     "≈$319M sold, no purchases (GuruFocus, Dec 10); Form 4 XML not read this pass (gap). Huang forfeited ≈$189M of unvested equity (8-K, Dec 7)"
     ],
     [
      "Appearances (Aug 26 – Nov 17)",
@@ -1474,6 +1501,10 @@
     [
      "BAIT",
      "Double (B+A), Moderate: the stock fell 36% on a sector sell-off, the CEO's exit and a new export rule while estimates rose (behavioral); the market-share arithmetic in this report is analytical. No informational edge"
+    ],
+    [
+     "Retail flows",
+     "Net bought ≈$4.38B in November (≈$219M a day), slowing to ≈$123M a day in early December (Vanda via Forbes); Nvidia was Schwab clients' most-bought stock in November"
     ]
    ],
    "note": "Context only; none of it moves a verb. Source: [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/), [CNBC live updates, Nov 17](https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html), [Yahoo Finance on FY2028 estimates](https://finance.yahoo.com/markets/stocks/articles/nvidia-fiscal-2028-revenue-estimate-132028810.html), [Massive.com short interest](https://massive.com/quote/nvda), [Stocktwits on S3](https://stocktwits.com/news-articles/markets/equity/nvidia-stock-biggest-short-sp500-hsbc-beat-and-raise-quarter/cZXDZilReVR), [2026 proxy](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-20260512.htm). Built with Claude."
@@ -1555,10 +1586,10 @@
   }
  },
  "return_math": {
-  "price_implied": "At 10%, spot needs EPS of [[Priced-in.eps]] in FY2032 at 16×, a little below my Base ([[Base.eps]]): revenue near $690 billion, roughly the FY2028 guide held flat for four years, at a 58% operating margin. At 13% it needs [[Hurdle.eps]], a fifth of the way from my Base to my Bull.",
+  "price_implied": "At 10%, spot needs EPS of [[Priced-in.eps]] in FY2032 at 16×, well below my Base ([[Base.eps]]): revenue that falls back from the FY2028 peak. At 13% it needs [[Hurdle.eps]], still below my Base.",
   "epv": "Earnings power with no growth: FY2026 operating income of $130.4B taxed at 15% and capitalized at 10% is ≈$1.11T, plus ≈$23B of net cash, ≈$47 a share. On FY2027's ≈$267B of operating income it is ≈$2.25T, ≈$93 a share. The Bear ([[Bear.value]]) sits at FY2027 earnings power, and spot is about 1.7× it.",
   "base_rate": "FY2027 revenue of ≈$410B sits in the >$25B bucket. The Bull's ≈23% nominal growth (≈20% real) was achieved over five years by about 2% of companies this size, and none started this large; most of it is the guided, supply-committed FY2028. The Base's ≈11% nominal (≈8.5% real) was achieved by roughly 20%. Credit Suisse HOLT, 1950–2015 ([Base Rate Book](https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf)). 3P: Bull Plausible, Base and Bear Probable.",
-  "terminal_growth": "Implied perpetual growth on earnings at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], all below the 5.15% ten-year Treasury yield (FRED, Nov 13, 2026).",
+  "terminal_growth": "Implied perpetual growth on earnings at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], all below the 4.92% ten-year Treasury yield (FRED, Dec 9, 2026).",
   "year_ten": "In the Base the business is not growing at year ten: it is a replacement cycle in which installed gigawatts are refreshed every four to six years and Nvidia holds about half, and the 16× multiple is carried by buybacks and cash returns, not growth.",
   "rr_note": " The downside is a cyclical bust at a normal multiple, not a broken company; the Bear still earns $163B in FY2032.",
   "note": "Computed rows come from model.json. Segment margin rows are gross margins, applied equally to both segments `[Estimate]`; 'Corporate and other' is operating expense. EPS excludes gains on equity securities, so it is close to Nvidia's non-GAAP EPS, which now includes stock compensation."
@@ -1707,6 +1738,50 @@
   {
    "label": "Source gaps log",
    "url": "../../../raw/NVDA/SOURCES.md"
+  },
+  {
+   "label": "Q3 FY2027 Form 10-Q extract (filed Dec 9, 2026)",
+   "url": "../../../raw/NVDA/filings/2026-12-09_10-Q_Q3FY27_extract.md"
+  },
+  {
+   "label": "IKM Holdings, inside Nvidia's delayed Q3 FY2027 10-Q",
+   "url": "https://ikmholdings.com/articles/nvidia-q3-fiscal-2027-10q-deep-dive/"
+  },
+  {
+   "label": "Investing.com, Nvidia's 10-Q: the bad, the ugly",
+   "url": "https://www.investing.com/news/stock-market-news/nvidias-10q-the-bad-the-ugly-and-what-the-market-may-be-getting-wrong-5080045"
+  },
+  {
+   "label": "Tech Times, BIS rule thresholds (Nov 16, 2026)",
+   "url": "https://www.techtimes.com/articles/330858/20261116/ai-chip-export-rule-sets-cloud-license-line-roughly-750-nvidia-h100s-china-linked-tenants.htm"
+  },
+  {
+   "label": "Entrepreneur APAC, shipment halt to four ASEAN countries",
+   "url": "https://apac.entrepreneur.com/business-news/nvidia-reportedly-halts-ai-server-shipments-to-singapore-malaysia-thailand-and-indonesia"
+  },
+  {
+   "label": "Tech Insider, Megaspeed/Speedmatrix purchases",
+   "url": "https://tech-insider.org/megaspeed-speedmatrix-malaysia-nvidia-chips-2026/"
+  },
+  {
+   "label": "Finexus, analyst estimates of Southeast Asia revenue at risk",
+   "url": "https://api.finexus.net/api/news/earnings/129852/html"
+  },
+  {
+   "label": "TIKR, Kress at UBS on neoclouds (Dec 1, 2026)",
+   "url": "https://www.tikr.com/blog/nvidias-cfo-says-it-has-to-be-selective-with-neoclouds-thats-bad-news-for-coreweave"
+  },
+  {
+   "label": "GuruFocus, Nscale delay and Dec 10 sell-off",
+   "url": "https://www.gurufocus.com/news/9251666/nvidia-nvda-leads-ai-stock-selloff-as-nscale-delays-data-center"
+  },
+  {
+   "label": "The Inference, Sløk on Nvidia commitments; CoreWeave debt",
+   "url": "https://theinference.org/article/apollo-s-sl-k-nvidia-s-700-billion-unwind-would-equal-two-fed-rate-hikes"
+  },
+  {
+   "label": "Forbes, retail flows into NVDA (Dec 10, 2026)",
+   "url": "https://www.forbes.com/sites/jimosman/2026/12/10/nvidia-stock-may-not-bottom-until-investors-give-up/"
   }
  ],
  "vars": {}

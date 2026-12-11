@@ -1,5 +1,29 @@
 # NVDA — Changelog
 
+## [2026-12-11] — Delayed 10-Q, export licensing, neocloud funding (Mode B update)
+
+**Trigger**: Q3 FY2027 10-Q filed late on Dec 9 after a 12b-25 notice (Dec 4); stock $239.24 (Oct 6 close) → $125.57 (Dec 10 close), −48%; Fed hike to 4.00–4.25% with two more signalled (Dec 9); Nscale financing delay (Dec 9); Huang reinstated (Nov 22); Southeast Asia licensing rule (Nov 19) and Megaspeed Entity List (Nov 23); S&P CreditWatch Negative (Nov 25).
+**Sources**: `raw/NVDA/filings/2026-12-09_10-Q_Q3FY27_extract.md` (secondary readers of the filing; EDGAR unreachable, `[link pending]`), [Yahoo quote and Jan 2029 chain](https://finance.yahoo.com/quote/NVDA/), [FRED DGS10](https://fred.stlouisfed.org/series/DGS10), [TIKR on Kress at UBS](https://www.tikr.com/blog/nvidias-cfo-says-it-has-to-be-selective-with-neoclouds-thats-bad-news-for-coreweave), [Finexus analyst estimates](https://api.finexus.net/api/news/earnings/129852/html).
+
+### Scorecard
+- FY2028 is the year management says it is — 🟡 Pending — no new guide; DSO 64; resolves ~Feb 24, 2027
+- Share bleeds rather than breaks at the hyperscalers — 🟡 Pending — no new segment data
+- Price umbrella holds while memory costs rise — 🟡 Pending — Q4 guide 71–72% unchanged
+
+### Changed
+- Probabilities 25/50/25 → 25/45/30 (neocloud funding squeeze, narrower buyer base, Fed still tightening).
+- Base DC growth 12.5% → 11.6%/yr and Bull 22.8% → 22%: ≈4% of revenue out for China-linked Southeast Asian demand (analysts: $44–62B, 3–8% of FY2028).
+- China-resume odds 15% → 10%; guarantee-loss odds 25% → 30%; stakes $4.50 → $4.70/share ($114B); new line: export fines and litigation, 50% × −$0.40.
+- Management prose: Huang reinstated; material weaknesses in internal control; risks, catalysts, sentiment and financing tables refreshed. Risk-free 5.15% → 4.92%.
+
+### Status
+- **Thesis**: Weakened (value −6%), price fell further (−17% since Nov 29)
+- **PW EV**: $300 → $282 · **PW return/yr**: 15.4% → 18.4% (hurdle 13%) · **R/R**: 8.5 → 19.0 · **BAIT**: unchanged
+- No longer probability-fragile: break-even Bear 52% vs 30% assigned; price implies 63%.
+- **Verbs**: non-holder 🟢 Initiate (≤$159) · holder 🟢 Add
+
+**Next trigger**: 📅 Lutnick at Senate Banking Dec 17; China-serving license deadline mid-Feb; Q4 FY2027 ~Feb 24, 2027 (tests 1–3).
+
 ## [2026-11-29] — No Material Events
 
 **Window**: 2026-11-17 → 2026-11-29

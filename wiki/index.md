@@ -52,7 +52,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [MSFT](tickers/MSFT/MSFT.md) | Active | Microsoft | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$373) / Hold** — Best franchise, but capex is 35% of revenue, incremental returns are falling and $329B of leases have not started. **PW EV $664: +35% up / −33% down.** |
 | [NFLX](tickers/NFLX/NFLX.md) | Active | Netflix | Wide | Moderate | 2026-11-29 | 🟢 **Initiate / Add** — Growth slowed to +12% and ads missed, but the price still works. **PW EV $113: +86% up / −16% down.** Entry ≤$61; fragile (13.2% vs 13%). |
 | [NKE](tickers/NKE/NKE.md) | Paused | Nike | Wide, stressed | Moderate | 2026-11-29 | 🟡 **Watch (≤$29) / Hold** — Earnings reset guided: FY27 EPS $1.15–1.35, FY31 target $3.00–3.50; the price already pays for my Base. **PW EV $45: +19% up / −35% down.** |
-| [NVDA](tickers/NVDA/NVDA.md) | Active | NVIDIA | Wide, narrowing at the largest buyers | Moderate (fragile) | 2026-11-17 | 🟢 **Initiate (≤$167) / Add**, probability-fragile. FY2028 raised to +75%, but every big buyer now has a second chip and Nvidia's guarantees reach $118B. PW EV $300: +84% up / −36% down |
+| [NVDA](tickers/NVDA/NVDA.md) | Active | NVIDIA | Wide, narrowing at the largest buyers | Moderate | 2026-12-11 | 🟢 **Initiate (≤$159) / Add**. Halved since October on governance, SE Asia licensing and neocloud funding fears while the numbers held; Bear now 30%. PW EV $282: +125% up / −17% down |
 | [NXPI](tickers/NXPI/NXPI.md) | Active | NXP Semiconductors | Narrow, stable | Moderate | 2026-11-29 | 🟡 **Watch (≤$171) / Hold** — Q3 beat and a 59% margin guide confirmed the recovery, and a $5B buyback is authorized, but the price has paid for it. **PW EV $294: +16% up / −46% down.** |
 | [ONON](tickers/ONON/ONON.md) | Active | On Holding | Narrow | **Mod-High** | 2026-11-29 | 🟡 **Watch (≤$31) / Hold** — Margin proved full-price discipline; the Q3 beat leaned on one-time tariff refunds and growth is decelerating. $1B buyback authorized, unexecuted. **PW EV $57: +80% up / −32% down.** |
 | [PG](tickers/PG/PG.md) | Active | Procter & Gamble | Wide | Low-Moderate | 2026-11-29 | 🔴 **Watch (≤$104) / Trim** — Best volume quarter in four years, but the stock re-rated to 24.7× a guide that held while the cost bill rose 40%. **PW EV $171: −1% vs spot / −29% down.** |
@@ -115,7 +115,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | MSFT | **$492.85** (11/27/26) | −11.9% | **Quadruple (B+A+T-Strong, I-Mod)** | 🟡 **Watch (entry ≤$373) / Hold**; PW EV $664; 6.9%/yr vs 13% hurdle |
 | NFLX | **$60.93** (11/27/26) | −44.5% (8th %ile) | Double (B+A) | 🟢 **Initiate (entry ≤$61) / Add**; PW EV $113; 13.2%/yr vs 13% hurdle (fragile) |
 | NKE | *(Paused 2026-11-29)* | — | — | — |
-| NVDA | **$162.98** (11/17/26, after hours, post-print) | −33.0% (15th %ile) | Double (B+A; Mod) | 🟢 **Initiate (≤$167) / Add**, fragile; PW EV $300; 13.6%/yr vs 13% hurdle; R/R 6.4:1 |
+| NVDA | **$125.57** (12/10/26 close) | −48.4% (1st %ile) | Double (B+A; Mod) | 🟢 **Initiate (≤$159) / Add**; PW EV $282; 18.4%/yr vs 13% hurdle; R/R 19.0:1 |
 | NXPI | **$253.19** (11/27/26) | −25.5% | **None** | 🟡 **Watch (entry ≤$171) / Hold**; PW EV $294; 4.6%/yr vs 13% hurdle |
 | ONON | **$31.79** (11/27/26) | −37.8% (22nd %ile) | Double (B+A) | 🟡 **Watch (entry ≤$31) / Hold**; PW EV $57; 12.5%/yr vs 13% hurdle |
 | PG | **$172.86** (11/27/26) | −1.0% (95th %ile) | Single (A, weak) | 🔴 **Watch (entry ≤$104) / Trim**; PW EV $171; 2.3%/yr vs 13% hurdle |

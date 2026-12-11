@@ -1,9 +1,9 @@
 {
- "spot": 162.98,
+ "spot": 125.57,
  "dps": 1.0,
  "discount_rate": 0.1,
  "hurdle": 0.13,
- "risk_free": 0.0515,
+ "risk_free": 0.0492,
  "last_year": 2032,
  "fy_prefix": "FY",
  "eps_label": "EPS ex equity-security gains (≈ non-GAAP, after SBC)",
@@ -62,7 +62,7 @@
    "sbc_pct": 0.022,
    "segments": {
     "DC": {
-     "g": 0.228,
+     "g": 0.22,
      "m": 0.72
     },
     "EDGE": {
@@ -71,11 +71,11 @@
     }
    },
    "tier": "Plausible",
-   "story": "Boom demand and the platform holds: AI spending outside China reaches about $1.7 trillion by 2030 and Nvidia keeps about two-thirds of it, so Data Center revenue reaches about $1.1 trillion in FY2032 (+23%/yr from FY2027); gross margin settles at 72% as Rubin and Feynman keep their cost-per-token lead; opex 9% of revenue; buybacks retire a net 1.6% a year; 20× EPS."
+   "story": "Boom demand and the platform holds: AI spending outside China reaches about $1.6 trillion by 2030 and Nvidia keeps about two-thirds of it, so Data Center revenue reaches about $1.06 trillion in FY2032 (+22%/yr from FY2027); gross margin settles at 72% as Rubin and Feynman keep their cost-per-token lead and labs and sovereigns stay large buyers; opex 9% of revenue; buybacks retire a net 1.6% a year; 20× EPS."
   },
   "Base": {
    "role": "base",
-   "prob": 0.5,
+   "prob": 0.45,
    "pe": 16,
    "basis": "eps",
    "corp_pct": 0.105,
@@ -85,7 +85,7 @@
    "sbc_pct": 0.022,
    "segments": {
     "DC": {
-     "g": 0.125,
+     "g": 0.116,
      "m": 0.69
     },
     "EDGE": {
@@ -94,11 +94,11 @@
     }
    },
    "tier": "Probable",
-   "story": "Spending plateaus near the 2028 level and share bleeds to about 58%: revenue jumps about 75% in FY2028 as guided, then grows little, so Data Center revenue is about $710 billion in FY2032 (+12.5%/yr from FY2027, almost all of it in the first year); gross margin 69% as price is conceded to TPU and AMD; opex 10.5%; buybacks retire a net 2.4% a year; 16× EPS."
+   "story": "Spending plateaus near the 2028 level and share bleeds to about 58%: revenue jumps about 75% in FY2028 as guided, then grows little, and licensing in Southeast Asia removes China-linked rental demand worth about 4% of revenue, so Data Center revenue is about $680 billion in FY2032 (+11.6%/yr from FY2027, almost all of it in the first year); gross margin 69% as price is conceded to TPU and AMD and the buyer base concentrates at the hyperscalers; opex 10.5%; buybacks retire a net 2.4% a year; 16× EPS."
   },
   "Bear": {
    "role": "bear",
-   "prob": 0.25,
+   "prob": 0.3,
    "pe": 13,
    "basis": "eps",
    "corp_pct": 0.14,
@@ -117,24 +117,29 @@
     }
    },
    "tier": "Probable",
-   "story": "Digestion and share break: capex falls about a third from its peak after FY2028 while custom chips reach training parity at the labs, so Data Center revenue drifts back to about $405 billion in FY2032; gross margin 61% on price cuts and stranded supply commitments; opex 14%; buybacks retire a net 2.9% a year at low prices; 13× trough-ish EPS."
+   "story": "Digestion, a funding squeeze and a share break: rising rates close the neocloud funding window, capex falls about a third from its peak after FY2028 and the hyperscalers, now most of demand, push custom chips to training parity, so Data Center revenue drifts back to about $405 billion in FY2032; gross margin 61% on price cuts and stranded supply commitments; opex 14%; buybacks retire a net 2.9% a year at low prices; 13× trough-ish EPS."
   }
  },
  "optionality": [
   {
-   "name": "Equity stakes in AI labs and partners (≈$110B carrying value, Oct 25, 2026)",
+   "name": "Equity stakes in AI labs and partners (≈$114B carrying value, Oct 25, 2026)",
    "prob": 1.0,
-   "value": 4.5
+   "value": 4.7
   },
   {
-   "name": "China data-center sales resume under license (≈$20B/yr; licensed Hopper shipments stopped Nov 2026)",
-   "prob": 0.15,
+   "name": "China data-center sales resume under license (≈$20B/yr; H200 stopped, no successor license sought, Megaspeed on the Entity List)",
+   "prob": 0.1,
    "value": 7.5
   },
   {
    "name": "Guarantee and take-or-pay losses in a bust (30% of $118B)",
-   "prob": 0.25,
+   "prob": 0.3,
    "value": -1.6
+  },
+  {
+   "name": "Export-control fines and litigation (≈$10B; Taiwan deliveries review, Megaspeed subpoena, class actions)",
+   "prob": 0.5,
+   "value": -0.4
   }
  ],
  "diagnostics": {

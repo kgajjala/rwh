@@ -164,17 +164,38 @@ What has not changed is the 2009 lesson: Democrats are not unified. Card issuers
 
 The history shifts the odds within the "passes" outcomes more than it shifts the odds of passage. A permanent 10% cap has never come close, even with 60 Democrats. A time-limited 10% cap matching Trump's own proposal, or a higher compromise, is what a deal between a populist President and 60 senators would most likely produce. I moved 5 points from permanent caps (D, E) to the temporary and compromise outcomes (B, C).
 
+*Does the President mean it?* The skeptical reading is that the cap is a headline. The evidence for it is strong:
+- In 2026, with his own party running both chambers, he asked for a cap in January and again at Davos, and nothing moved. Thune and Speaker Johnson said they doubted it, and he did not press them.
+- His call for the Credit Card Competition Act the same month also went nowhere.
+- Bank CEOs have direct access to him.
+- In 1991 it was a Republican White House that killed a cap the Senate had passed.
+- A Democratic bill gives him a choice he did not have in 2026: sign a win for Warren, or veto it and blame the banks. A veto is sustained unless 67 senators vote to override.
+
+The case against the skeptical reading is that he has repeated the idea since 2024, most recently after his party's midterm losses. A one-year cap is a cheap affordability win going into 2028. I give the skeptical reading partial weight and moved the base odds of no cap from 50% to 55%.
+
+| Odds set | No cap (A) | Any cap (B–E) | Value/share | Return/yr at $165 | Double in 3 yrs | Double in 5 yrs |
+|---|---|---|---|---|---|---|
+| Before this review | 50% | 50% | $295 | 14.2% | 17% | 59% |
+| **Base (now)** | **55%** | **45%** | **$302** | **14.8%** | **18%** | **62%** |
+| Senate harder to clear (no-cap 60%) | 60% | 40% | $309 | 15.3% | 19% | 65% |
+| President may not sign (signs 80% of compromises, 60% of hard caps) | 66% | 34% | $314 | 15.7% | 21% | 68% |
+| Both (Karthik's view) | 70% | 30% | $320 | 16.1% | 22% | 71% |
+
+*Values use the scenario values in the table above. The doubling odds are [Estimate].*
+
+The verdict does not depend on which view is right. Every row clears the 13% hurdle. The skeptical view mainly removes the left tail: a permanent cap (D or E) falls from 12% to 7%.
+
 *What each outcome does to Capital One* [Estimate, calibrated to Morgan Stanley's 2027 EPS estimates for COF: −16% at a 25% cap and −54% at 20% before cost offsets, −8% and −27% after]:
 
 | Scenario | Odds | Card economics | Credit and volume | Network and Brex | EPS vs. no cap | Value/share 2031 |
 |---|---|---|---|---|---|---|
-| A. Nothing passes by end-2028 | 50% | Unchanged | Unchanged | Unchanged | — | ~$350 (Bull/Base/credit-Bear mix) |
-| B. Compromise: cap ≥ 24% or limited to new accounts, or fee and disclosure rules instead | 22% | Yield −1 to −2 pts on the highest-APR balances | Some subprime line cuts | No effect | −5 to −15% | ~$290 |
-| C. One-year 10% cap on new balances, then sunset | 13% | New-balance yields reset for a year; back book grandfathered | Sharp subprime origination halt; purchase volume −5–10% | Network volume dips; Brex untouched (business cards are outside consumer-credit caps) | ~−40% for one year | ~$270 (one lost year plus extension risk) |
-| D. Permanent cap at 15–18% | 10% | Card NII −20–30%; rewards and marketing cut; annual fees rise | Below-660 FICO originations mostly stop; losses fall | Fewer accounts on Discover rails; Brex and debit become a bigger share | −35 to −50% after offsets | ~$160 |
-| E. Permanent cap at 10% | 5% | Revolving lending economics broken | Card book shrinks toward prime transactors | Network scale thesis set back years | −60 to −80% | ~$95 (near tangible book) |
+| A. Nothing passes by end-2028 | 55% | Unchanged | Unchanged | Unchanged | — | ~$350 (Bull/Base/credit-Bear mix) |
+| B. Compromise: cap ≥ 24% or limited to new accounts, or fee and disclosure rules instead | 21% | Yield −1 to −2 pts on the highest-APR balances | Some subprime line cuts | No effect | −5 to −15% | ~$290 |
+| C. One-year 10% cap on new balances, then sunset | 12% | New-balance yields reset for a year; back book grandfathered | Sharp subprime origination halt; purchase volume −5–10% | Network volume dips; Brex untouched (business cards are outside consumer-credit caps) | ~−40% for one year | ~$270 (one lost year plus extension risk) |
+| D. Permanent cap at 15–18% | 8% | Card NII −20–30%; rewards and marketing cut; annual fees rise | Below-660 FICO originations mostly stop; losses fall | Fewer accounts on Discover rails; Brex and debit become a bigger share | −35 to −50% after offsets | ~$160 |
+| E. Permanent cap at 10% | 4% | Revolving lending economics broken | Card book shrinks toward prime transactors | Network scale thesis set back years | −60 to −80% | ~$95 (near tangible book) |
 
-These odds weight to about **$295 a share**, against $308 from the three-case model. The difference is the explicit 5% on scenario E, which the model leaves to the Exit trigger. At $165 that is **14.2%/yr**, above the hurdle. The cap is priced, but not as a certainty. The tells, in order, are:
+These odds weight to about **$302 a share**, against $308 from the three-case model. The difference is the explicit 4% on scenario E, which the model leaves to the Exit trigger. At $165 that is **14.8%/yr**, above the hurdle. The cap is priced, but not as a certainty. The tells, in order, are:
 - the bill text: level, sunset, new versus existing balances;
 - the number of Republican co-sponsors (four are needed);
 - whether Sen. Thune grants floor time or the cap rides a must-pass bill;

@@ -4,6 +4,25 @@
 
 ---
 
+## [2026-12-15] — Rate-cap odds: is the President serious?
+
+**Trigger**: Karthik's view that the President's support is mostly headline, the Senate is hard to clear, and he may not sign.
+**Sources**: COF.md Regulation section; [Axios, Dec 2](https://axios.com/2026/12/02/cotton-trump-economics-credit-card-rates).
+
+### Scorecard
+- Unchanged: all three tests 🟡 Pending.
+
+### Changed
+- Base cap odds: no cap 50% → 55% (B 21%, C 12%, D 8%, E 4%). Cap-weighted value $295 → $302 (14.8%/yr).
+- Sensitivity table added: Karthik's view (no cap 70%) gives $320, 16.1%/yr, and 71% odds of doubling in five years [Estimate].
+
+### Status
+- **Thesis**: Unchanged · **PW EV**: $308 (model) · **Verbs**: Initiate (≤ $182) / Add
+
+**Next trigger**: 📅 Warren bill text and Republican co-sponsors (Jan 2027); Q4 print (late Jan 2027).
+
+---
+
 ## [2026-12-15] — Rate-cap scenario analysis
 
 **Trigger**: Karthik asked how a cap could pass or fail and what each outcome does to the business. Sources: [AP via PBS, Dec 13](https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown); [56-seat Senate majority](https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-clinch-56-seat-senate-majority-with-peltolas-alaska-win-what-they-can--and-cant--do-next-184618858.html); [Morgan Stanley cap study summary](https://buynasdaq100.substack.com/p/why-morgan-stanley-says-a-20-card); [CFRA](https://www.cfraresearch.com/insights/proposed-10-credit-card-rate-cap-impact-analysis/).

@@ -1,5 +1,5 @@
 {
- "spot": 184.31,
+ "spot": 168.14,
  "dps": 3.2,
  "discount_rate": 0.12,
  "hurdle": 0.13,
@@ -28,7 +28,7 @@
  "cases": {
   "Bull": {
    "role": "bull",
-   "prob": 0.25,
+   "prob": 0.2,
    "pe": 12.667,
    "segments": {
     "Bank": {
@@ -60,7 +60,7 @@
   },
   "Bear": {
    "role": "bear",
-   "prob": 0.25,
+   "prob": 0.3,
    "pe": 8.824,
    "segments": {
     "Bank": {

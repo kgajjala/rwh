@@ -1,53 +1,54 @@
 # Capital One Financial (COF)
 
-**Schema** kg-investment-analysis v7.0 · **Updated** 2026-12-03 · **Status** Active (first report)
-**Price** $184.31, Dec 2, 2026 intraday ([StockAnalysis](https://stockanalysis.com/stocks/cof/history/)); Dec 1 close $182.54. Yahoo Finance was stale (cached Oct 22, $203.43), so the cross-check source is used. · **52-wk** $174.24–$259.64 (13th percentile, −29% from the Jan 6 high)
+**Schema** kg-investment-analysis v7.0 · **Updated** 2026-12-15 · **Status** Active
+**Price** $168.14, Dec 14, 2026 close ([Yahoo Finance](https://finance.yahoo.com/quote/COF/history/)) · **52-wk** ~$168.10–$259.64 (at the low; −35% from the Jan 6 high)
 **Type** Consumer lender + card network · **Stage** Mature, post-merger integration · **Cyclical** Yes · **Competence** Edge · 🔁 No
 
-> **Build note.** This report was assembled by hand in the v7 front-matter shape. `xbrl.py`, `prices.py` and `build_report.py` could not run: the cloud shell blocks SEC/Yahoo, and running on your Mac was declined. `model.py` *did* run: `report/model.json` → `report/model_out.json`. Charts, the 10-year XBRL record and the DEF 14A/Form 4 pulls are logged as gaps below.
+> **Build note.** This report is still assembled by hand in the v7 front-matter shape. `xbrl.py`, `prices.py` and `build_report.py` have not run (no `report.md` sources yet); `model.py` did: `report/model.json` → `report/model_out.json`. Charts, the XBRL record and the DEF 14A/Form 4 pulls are logged as gaps.
 
 ---
 
 ## Verdict
 
-**A well-run card franchise that the market is pricing at roughly its no-growth earnings power. But the probability-weighted return is 11.9%/yr, short of the 13% hurdle, and the call is probability-fragile.**
+**The price fell to the hurdle line, but the odds of a binding APR cap rose by about as much. At $168 the probability-weighted return is 12.9%/yr, a hair under 13%: still Watch, with Entry now $167.**
 
 | | Non-holder | Holder |
 |---|---|---|
-| Verb | 🟡 **Watch** (Initiate ≤ $175) | 🟡 **Hold** |
+| Verb | 🟡 **Watch** (Initiate ≤ $167) | 🟡 **Hold** |
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | Multiple | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| $299 | 11.9% 🔴 <13% | 6.7% | 6.2 ⚠️ flattered | **$175** | $299 | $456 | 1.79× TBV · 8.5× norm. adj EPS | 1.7% | B+T (moderate) | Narrow, widening | 📅 Late Jan 2027 (Q4 print) |
+| $283 | 12.9% 🔴 <13% | 6.9% | 10.3 ⚠️ flattered | **$167** | $283 | $456 | 1.64× TBV · 7.8× norm. adj EPS | 1.9% | B+T (moderate) | Narrow, widening | 📅 Mid-Jan 2027 (new Congress; Q4 print late Jan) |
 
-**Breaks if:** the card delinquency rate in the Q4 2026 print comes in above ~4.0% (Dec 2025 level). That would mean the fall rise was a credit turn, not seasonality.
+**Breaks if:** a federal APR cap at or below 12% is enacted (Exit), or card 30+ delinquency at Dec 31, 2026 prints above ~4.0%.
 
 ## The Call
 
-At $184 the stock trades at 1.79× tangible book ($102.72) and 8.5× normalized adjusted EPS (~$21.6 [Derived]). Normalized earnings power capitalized at 12% with zero growth (EPV) is **$180**, so the market is paying only ~2% of the price for growth.
+At $168 the stock trades at 1.64× tangible book ($102.72) and 7.8× normalized adjusted EPS (~$21.6 [Derived]), below the $180 no-growth earnings-power value (EPV at 12%). The market now prices **a 35% chance of the Bear**, up from 24% two weeks ago.
 
-In scenario terms, the price implies a **24% chance of the Bear**, which is the same as the 25% assigned here. The market is not wrong about the odds. It is fairly pricing a real two-sided bet:
-- Upside: Discover synergies and the network turn into a 25% ROTE franchise.
-- Downside: a credit cycle plus APR/interchange regulation reset ROTE to the low teens.
+What moved is regulation, not credit:
+- Democrats take both chambers in January. On Nov 21 the President said of a card-rate cap, "I would do it", and Sen. Warren, in line to chair Senate Banking, said she was ready to pass one ([StockAnalysis/news, Nov 21](https://stockanalysis.com/news/trump-joins-democrats-credit-card-rate-cap/)). I moved 5 points from Bull to Bear (now 20/50/30).
+- Credit is flat, not turning: October card NCO 4.02%, 30+ delinquency 3.87% ([Oct monthly 8-K](https://www.stocktitan.net/sec-filings/COF/8-k.html)), and Fairbank called it "stability rather than continuing improvement" on Dec 8.
 
-To clear 13%, the Bear can be no more than 18% likely, or the price must fall to ~$175. That makes the verb **probability-fragile**. Test 1 (Q4 card delinquency, late Jan 2027) settles it.
+The break-even Bear is 29% against 30% assigned, so the verb is **probability-fragile** and sits at the line. Half of the Base return is re-rating (51%), which is why this stays a Watch rather than an Initiate at $168 even though the gap is a tenth of a point. The cap is the variable now; the Q4 print is second.
 
 ## What I'd Have To Be Wrong About
 
 | # | Claim | Test (source, date) | If it fails (pre-committed) |
 |---|---|---|---|
-| 1 | The fall delinquency rise is seasonal, not a credit turn | Domestic card 30+ delinquency ≤ ~4.0% at Dec 31, 2026, and FY2027 card NCO ≤ 6.0% (Q4 2026 release, Jan 2027; 10-K) | Move 10 pts Base→Bear. PW EV $283, 10.7%/yr. **Hold / Watch**; Entry falls to $166 |
-| 2 | Discover earnings power survives the interchange settlement and the 2027 marketing step-up | Synergies at the $2.5B run-rate by Q2 2027, and adjusted efficiency ratio ≤ 50% for FY2027 (quarterly releases) | Move 10 pts Bull→Base. PW EV $283, 10.7%/yr. Entry $166 |
-| 3 | No binding APR cap or card-routing mandate | No enacted federal APR cap and no Credit Card Competition Act–style routing law by Dec 31, 2027 (Congress.gov) | Any cap 15–18%: move 15 pts Bull→Bear. PW EV $252, 8.1%/yr. **Watch**, Entry $148. A cap ≤ 12% enacted: **Exit** |
+| 1 | The fall delinquency rise is seasonal, not a credit turn | Domestic card 30+ delinquency ≤ ~4.0% at Dec 31, 2026, and FY2027 card NCO ≤ 6.0% (Q4 2026 release, Jan 2027; 10-K) | Move 10 pts Base→Bear. PW EV $267, 11.6%/yr. **Hold / Watch**; Entry falls to $158 |
+| 2 | Discover earnings power survives the interchange settlement and the 2027 marketing step-up | Synergies at the $2.5B run-rate by Q2 2027 (a Dec 8 write-up cites ~$2.5B annualized against the $2.8B target, but also a conflicting 1.8; confirm in the Q4 release), and adjusted efficiency ratio ≤ 50% for FY2027 (quarterly releases) | Move 10 pts Bull→Base. PW EV $267, 11.6%/yr. Entry $158 |
+| 3 | No binding APR cap or card-routing mandate | No enacted federal APR cap and no Credit Card Competition Act–style routing law by Dec 31, 2027 (Congress.gov). Early read: whether a cap bill clears Senate Banking in Q1 2027 | Any cap 15–18%: move 15 pts Bull→Bear. PW EV $236, 8.9%/yr. **Watch**, Entry $139. A cap ≤ 12% enacted: **Exit** |
 
-## Latest update — 2026-12-03 (initiation)
+## Latest update — 2026-12-15 (bank selloff, rate-cap odds)
 
-Scorecard: all three tests **pending**.
+Scorecard: all three tests **pending**. Test 3 is the one whose odds moved. Full note: [report/updates/2026-12-15.md](report/updates/2026-12-15.md).
 
-The stock fell ~13% in the past month while XLF was flat. Nothing in reported credit explains it:
-- Card NCOs fell to about 4%, and provisions dropped from $4.1B to $2.9B ([Trefis, Dec 3](https://www.trefis.com/stock/cof/articles/630895/own-capital-one-its-bad-loan-set-asides-are-shrinking/2026-12-03)).
-- The drop tracks the September Fed hike, weak consumer sentiment and peer weakness (SYF, SOFI).
-- Berkshire cut its stake 62% to 1.15M shares in Q3 ([The Edge/Reuters, Nov 16](https://theedgemalaysia.com/node/826037)). Context only.
+- COF fell 8.8% since Dec 2, to a 52-week low, during a record 11-day losing streak for bank stocks (KBE −11%, the KBW Bank Index −23% from its August high: a bear market). COF is the worst of the large banks, about −35% from its high.
+- The sector drivers are the Dec 9 Fed hike to 4.00–4.25%, softer credit-financed spending, and worries about AI-driven fraud and encryption risk. COF's extra leg is the cap.
+- Insiders sold ~$67M over 12 months with no buys; Fairbank sold ~$26M in late Oct–early Nov near $200 ([Finexus, Dec 14](https://api.finexus.net/api/news/earnings/137219/html)). Context only.
+
+Earlier: [2026-12-03 initiation](changelog.md) (PW EV $299, 11.9%/yr at $184.31).
 
 ---
 
@@ -114,9 +115,9 @@ Owning Discover turns Capital One from a network renter into a network owner, wh
 - Card delinquency ~3.7% at Sep 30, up from ~3.4% in June (seasonal per management) and below a year earlier ([Trefis](https://www.trefis.com/stock/cof/articles/630895/own-capital-one-its-bad-loan-set-asides-are-shrinking/2026-12-03)).
 - Total 30+ delinquency 3.41%, down 9 bps year over year ([Zacks](https://zacks.com/stock/news/3032659/why-is-capital-one-cof-down-10-8-since-last-earnings-report)).
 
-The 10-year Treasury is **5.06%** (FRED DGS10, Dec 1). The Fed hiked in September and could hike again Dec 8–9. History is a warning: in 2022, the first-hike year, COF lost ~30% versus AXP's ~10%.
+The 10-year Treasury is **5.06%** (FRED DGS10, Dec 1). The Fed hiked in September and again on Dec 9, to 4.00–4.25%. October card NCO was 4.02% and 30+ delinquency 3.87%, and Fairbank said on Dec 8 the trend "more looks like a stability rather than continuing improvement", with real wage growth turning negative ([Goldman Sachs conference, Dec 8](https://www.investing.com/news/transcripts/capital-one-at-goldman-sachs-conference-discover-deal-gains-pace-93CH-5074521)). History is a warning: in 2022, the first-hike year, COF lost ~30% versus AXP's ~10%.
 
-**Regulation.** In January the President proposed a one-year 10% APR cap. The stock fell 6.6% that day ([Finviz](https://finviz.com/news/274215/why-capital-one-cof-stock-is-trading-lower-today)). Average card APR is ~21%, so a binding cap would roughly halve lending margin. Congress has not acted. This is Test 3.
+**Regulation.** In January the President proposed a one-year 10% APR cap. The stock fell 6.6% that day ([Finviz](https://finviz.com/news/274215/why-capital-one-cof-stock-is-trading-lower-today)). Average card APR is ~21%, so a binding cap would roughly halve lending margin. The odds changed in November: Democrats won both chambers, the President said he would work with them on a cap, and Sen. Warren, the likely Senate Banking chair, said she was ready to pass one. No bill has passed. A cap still needs 60 Senate votes or a reconciliation path, and the bank lobby argues it would cut credit to riskier borrowers. This is Test 3, and it is now the decisive variable.
 
 ## Management, Capital Allocation and Incentives
 
@@ -141,28 +142,28 @@ The 10-year Treasury is **5.06%** (FRED DGS10, Dec 1). The Fed hiked in Septembe
 
 | Case | Prob | Terminal adj. ROTE | TBV/sh 2031 | Justified P/TBV | FY2031 EPS × P/E | Value | Return/yr | Implied g | Tier |
 |---|---|---|---|---|---|---|---|---|---|
-| 🐂 Bull | 25% | 25% (synergies + network, card NCO ~5%, no cap) | $144 (7%/yr) | 3.17× | $36.02 × 12.7 | **$456** | 21.6% | 3.8% | Plausible |
-| 📊 Base | 50% | 21% (synergies net of interchange cut + marketing) | $131 (5%/yr) | 2.29× | $27.53 × 10.9 | **$300** | 11.9% | 2.6% | Probable |
-| 🐻 Bear | 25% | 14% (2027–28 credit cycle with card NCO 7%+, plus APR/interchange reset) | $113 (2%/yr) | 1.24× | $15.88 × 8.8 | **$140** | −3.6% | 0.6% | Probable |
-| Priced-in (12%) | — | — | — | — | $27.60 × 10.9 | $300 | 12.0% | — | ≈ Base |
-| Hurdle (13%) | — | — | — | — | $28.88 × 10.9 | $314 | 13.0% | — | EPS +6.0%/yr vs Base +5.0% |
+| 🐂 Bull | 20% | 25% (synergies + network, card NCO ~5%, no cap) | $144 (7%/yr) | 3.17× | $36.02 × 12.7 | **$456** | 24.0% | 3.8% | Plausible |
+| 📊 Base | 50% | 21% (synergies net of interchange cut + marketing) | $131 (5%/yr) | 2.29× | $27.53 × 10.9 | **$300** | 14.2% | 2.6% | Probable |
+| 🐻 Bear | 30% | 14% (2027–28 credit cycle with card NCO 7%+, plus an APR cap in the 15–18% range or an interchange reset) | $113 (2%/yr) | 1.24× | $15.88 × 8.8 | **$140** | −1.7% | 0.6% | Probable |
+| Priced-in (12%) | — | — | — | — | $24.99 × 10.9 | $272 | 12.0% | — | EPS +3.0%/yr, below Base |
+| Hurdle (13%) | — | — | — | — | $26.15 × 10.9 | $285 | 13.0% | — | EPS +3.9%/yr vs Base +5.0% |
 
-Return = price change to the 2031 value plus the 1.74% yield. Source: `report/model_out.json`. Competence = Edge: credit-cycle timing and regulation are the parts not judged with confidence.
+Return = price change to the 2031 value plus the 1.90% yield at $168.14. A cap at or below 12% is not a scenario here; it is the Exit trigger in Test 3, because it would take terminal ROTE below the Bear's 14%. Source: `report/model_out.json`. Competence = Edge: credit-cycle timing and regulation are the parts not judged with confidence.
 
 **Return math**
 
 | Row | Result |
 |---|---|
-| PW return vs hurdle | 11.9% 🔴 <13%. Entry $175. 10-yr UST 5.06%, a spread of ~7.9 pts to the hurdle |
-| Compounding at a flat multiple | 6.7%/yr (5.0% EPS/TBV growth + 1.7% yield). Re-rating supplies 44% of the Base return (<50%, so no re-rating flag) |
+| PW return vs hurdle | 12.9% 🔴 <13% (PW EV $283, Bull 20 / Base 50 / Bear 30). Entry $167. 10-yr UST 5.06%, a spread of ~7.9 pts to the hurdle |
+| Compounding at a flat multiple | 6.9%/yr (5.0% EPS/TBV growth + 1.9% yield). Re-rating supplies 51% of the Base return: half the return is the multiple recovering, so the thesis is re-rating-heavy |
 | Optionality | None (Brex is inside the Bull) |
-| Price-implied expectations | The price assumes ~Base: $27.6 EPS in 2031 (+5.1%/yr) at 10.9×. The price-implied Bear probability is 24% |
-| EPV floor | $180/share (normalized $21.6 ÷ 12%). Growth share of price ~2%. The Bear ($140) sits below EPV because it names damage: a credit reset plus regulation cutting ROTE to 14% |
+| Price-implied expectations | The price assumes EPS of $25.0 in 2031 (+3.0%/yr) at 10.9×, below Base. The price-implied Bear probability is 35% |
+| EPV floor | $180/share (normalized $21.6 ÷ 12%). The price is 7% below EPV, so the market pays nothing for growth. The Bear ($140) sits below EPV because it names damage: a credit reset plus regulation cutting ROTE to 14% |
 | Base rate | The Bull's 6% nominal (~3–4% real) revenue growth sits below the ≥5% real line that ~27% of >$50B companies clear: plausible |
 | Terminal-growth check | Implied g of 3.8% / 2.6% / 0.6%, all below the 5.06% risk-free rate ✅ |
-| Break-even Bear odds | **18%** at 13%, against 25% assigned. ⚠️ **Probability-fragile** |
+| Break-even Bear odds | **29%** at 13%, against 30% assigned. ⚠️ **Probability-fragile** |
 | Year ten | Still growing at card-loan growth plus network share. The multiple does not do the work in Base |
-| R/R | 6.2, mechanically flattered by the far-away Bull. The cleaner read is Bear −24% vs Base +63% |
+| R/R | 10.3, mechanically flattered: the far-away Bull, and a Bear that excludes a ≤12% cap. The cleaner read is Bear −17% vs Base +78% |
 
 ## Premortem (five years, zero return)
 
@@ -173,11 +174,11 @@ Return = price change to the 2031 value plus the 1.74% yield. Source: `report/mo
 
 ## Final Words
 
-Capital One is cheap on normalized earnings, roughly at EPV, but not cheap enough for this framework. The price already discounts about the Bear odds assigned here. The edge has to come from timing: the November–December drawdown plus tax-loss season (BAIT **B + T**, moderate) could push the stock into the **≤ $175 Initiate zone**.
+Capital One is now below EPV, and the price sits at the edge of the Initiate zone (≤ $167). It got there because the regulatory odds moved, not because the franchise weakened. The edge is behavioral and technical (BAIT **B + T**, moderate): a record bank-stock losing streak and tax-loss season, against credit that is flat.
 
-The Q4 print in late January is the cleanest information event:
-- If delinquency holds at or below ~4%, Bear odds fall toward the 18% break-even and the verb flips to Initiate near today's price.
-- If it breaks above, Entry drops to ~$166.
+Two events in January decide it:
+- Whether a cap bill moves in the new Senate Banking Committee. A bill marked up at 10% pushes the Bear toward 40% and Entry toward $158.
+- The Q4 print. If delinquency holds at or below ~4%, the verb flips to Initiate at today's price. If it breaks above, Entry drops to ~$158.
 
 ## Appendix: The Numbers
 
@@ -205,7 +206,8 @@ The Q4 print in late January is the cleanest information event:
 - Reflexive loops: none material (deposit-funded; CET1 13.8%). Ruin paths: none identified.
 
 **Catalysts**
-- Fed meeting Dec 8–9.
+- ✅ ~~Fed meeting Dec 8–9~~ (hiked to 4.00–4.25%).
+- New Congress seated Jan 2027; any APR-cap bill in Senate Banking (Test 3).
 - Q4 2026 print, late Jan 2027 (Test 1).
 - Discover back-book conversion, Q1 2027.
 - 2027 marketing guidance.
@@ -214,7 +216,8 @@ The Q4 print in late January is the cleanest information event:
 - Consensus Buy (24 analysts), average target ~$255 ([StockAnalysis](https://stockanalysis.com/stocks/cof/statistics/)).
 - Short interest 1.5% of float (not elevated).
 - Berkshire cut its stake 58% in Q2 and 62% in Q3 to 1.15M shares. Third Point added in Q2. Context, not thesis.
-- Form 4 (90-day) not pulled [link pending].
+- Insiders: ~$67M sold over 12 months, no buys; Fairbank ~$26M in late Oct–early Nov ([Finexus, Dec 14](https://api.finexus.net/api/news/earnings/137219/html)). Form 4 XML not pulled [link pending].
+- Sector: KBE fell 11 straight sessions through Dec 14, a record (prior record 8) ([Bespoke, Dec 14](https://www.bespokepremium.com/interactive/posts/think-big-blog/the-banks-spinal-tap-streak-this-one-goes-to-11)).
 
 ## Sources
 - [Capital One Q3 2026 earnings release (8-K Ex. 99.1)](https://www.sec.gov/Archives/edgar/data/0000927628/000092762826000142/ex991q32026earningsrelease.htm)
@@ -225,5 +228,9 @@ The Q4 print in late January is the cleanest information event:
 - [Finviz Q3 recap](https://finviz.com/news/405162/capital-ones-discover-payoff-arrives-early-as-669-beat-shows-earnings-power-but-interchange-and-marketing-headwinds-loom)
 - [Zacks, Nov 19 2026](https://zacks.com/stock/news/3032659/why-is-capital-one-cof-down-10-8-since-last-earnings-report)
 - [The Edge / Reuters on Berkshire Q3 13F](https://theedgemalaysia.com/node/826037)
+- [Capital One October 2026 monthly credit metrics (8-K, Nov 13)](https://www.stocktitan.net/sec-filings/COF/8-k.html)
+- [Fairbank at the Goldman Sachs U.S. Financial Services Conference, Dec 8 2026](https://www.investing.com/news/transcripts/capital-one-at-goldman-sachs-conference-discover-deal-gains-pace-93CH-5074521)
+- [Trump and Warren on a card-rate cap, Nov 21 2026](https://stockanalysis.com/news/trump-joins-democrats-credit-card-rate-cap/)
+- [Yahoo Finance COF history](https://finance.yahoo.com/quote/COF/history/)
 
 *This is analysis, not personal investment advice.*

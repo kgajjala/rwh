@@ -28,7 +28,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [CELH](tickers/CELH/CELH.md) | Paused | Celsius Holdings | Narrow | Moderate | 2026-11-29 | 🟡 **Watch (≤$26) / Hold** — Retail sales +15%, but revenue per retail dollar fell 55¢→51¢ and gross margin to 46.8%; flagship shrinking. **PW EV $48: +57% up / −47% down.** |
 | [CHWY](tickers/CHWY/CHWY.md) | Paused | Chewy | Narrow, stable | Moderate | 2026-09-25 | 🟢 **Initiate (entry ≤$18.83) / Add** — subscription pet staples at 8× EBITDA; the return rests on margin rising to ~9%, not re-rating, with a sponsor overhang. **PW EV $34.70: +90% up / −23% down.** |
 | [CMG](tickers/CMG/CMG.md) | Active | Chipotle Mexican Grill | Narrow, narrowing | Moderate | 2026-10-31 | 🟡 **Watch (entry ≤$23) / Hold** — Q3 traffic held but the restaurant margin missed and Q4 is guided under 22%; the 16% rebound leaves the price above value. **PW EV $42: +31% up / −42% down.** |
-| [COF](tickers/COF/COF.md) | Active | Capital One Financial | Narrow, widening | Moderate | 2026-12-03 | 🟡 **Watch (≤$175) / Hold** — A card franchise priced at its no-growth earnings power; Discover synergies are real but the interchange settlement and a credit turn decide it. **PW EV $299: +62% up / −24% down.** |
+| [COF](tickers/COF/COF.md) | Active | Capital One Financial | Narrow, widening | Moderate | 2026-12-15 | 🟡 **Watch (≤$167) / Hold** — The bank selloff took it below no-growth earnings power, but APR-cap odds rose as much; at the hurdle line, fragile. **PW EV $283: +68% up / −17% down.** |
 | [CPNG](tickers/CPNG/CPNG.md) | Active | Coupang | Wide | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$10.42) / Hold** — Customers are back, but cash, Taiwan losses and Korean regulators weigh; Eats fined ₩300.8B, WOW ruling pending. **PW EV $19.20: +18% up / −54% down.** |
 | [CRM](tickers/CRM/CRM.md) | Active | Salesforce | Wide, stable, under test | Moderate | 2026-12-02 | 🟡 **Watch (entry ≤$182) / Hold** — A durable system of record borrowed $25B to retire 14% of its shares while seats face agents; Q4 guide missed (−10.6% after hours). **PW EV $323: +68% up / −32% down.** |
 | [DASH](tickers/DASH/DASH.md) | Active | DoorDash | Narrow | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$131) / Hold** — Strong core, but a $17B Instacart bet to feed DashMart; $1.8B term loan signed, rating pending. **PW EV $241: +43% up / −62% down.** |
@@ -92,7 +92,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | CELH | *(Paused 2026-11-29)* | — | — | — |
 | CHWY | *(Paused 2026-11-29)* | — | — | — |
 | CMG | **$31.89** (10/30/26) | −23.0% (32nd %ile) | **Single (B)** | 🟡 **Watch / Hold**; entry ≤$23; PW EV $42; 5.6%/yr vs 13% hurdle |
-| COF | **$184.31** (12/2/26 intraday) | −29% (13th %ile) | Double (B+T, Moderate) | 🟡 **Watch (entry ≤$175) / Hold**; PW EV $299; 11.9%/yr vs 13% hurdle |
+| COF | **$168.14** (12/14/26 close) | −35% (52-wk low) | Double (B+T, Moderate) | 🟡 **Watch (entry ≤$167) / Hold**; PW EV $283; 12.9%/yr vs 13% hurdle |
 | CPNG | **$16.33** (11/27/26) | −41% | Single (B) | 🟡 **Watch (entry ≤$10.42) / Hold**; PW EV $19.20; 3.3%/yr vs 13% hurdle |
 | CRM | **$192.37** (12/2/26 close; $171.91 after hours) | −28.5% (38th %ile) | **Double (B+A)** | 🟡 **Watch (entry ≤$182) / Hold**; PW EV $323; 11.8%/yr vs 13% hurdle; Initiate if $171.91 holds |
 | DASH | **$167.90** (11/27/26) | −29.7% (26th %ile) | Double (B+A; Low-Mod) | 🟡 **Watch (entry ≤$131) / Hold**; PW EV $241; 7.5%/yr vs 13% hurdle |
@@ -207,4 +207,4 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ---
 
-*Last updated: 2026-12-03*
+*Last updated: 2026-12-15*

@@ -4,6 +4,31 @@
 
 ---
 
+## [2026-12-15] — Bank selloff; APR-cap odds rise
+
+**Trigger**: Record 11-day bank-stock losing streak (KBE −11%) and COF at a 52-week low of $168.14 (Dec 14 close, [Yahoo Finance](https://finance.yahoo.com/quote/COF/history/)); Dec 9 Fed hike; Nov 21 support for a card-rate cap from the President and Sen. Warren ([StockAnalysis/news](https://stockanalysis.com/news/trump-joins-democrats-credit-card-rate-cap/)); Fairbank at Goldman Sachs, Dec 8 ([write-up](https://www.investing.com/news/transcripts/capital-one-at-goldman-sachs-conference-discover-deal-gains-pace-93CH-5074521)).
+**Sources**: [report/updates/2026-12-15.md](report/updates/2026-12-15.md); [Bespoke, Dec 14](https://www.bespokepremium.com/interactive/posts/think-big-blog/the-banks-spinal-tap-streak-this-one-goes-to-11); [Oct monthly 8-K](https://www.stocktitan.net/sec-filings/COF/8-k.html). No raw files stored.
+
+### Scorecard
+- Q4 card 30+ delinquency ≤ ~4.0% — 🟡 Pending — October 3.87%
+- Synergies at $2.5B run-rate by Q2 2027 — 🟡 Pending — ~$2.5B annualized cited Dec 8, unconfirmed
+- No enacted APR cap by end-2027 — 🟡 Pending, odds worse — Democrats take Congress in January with the President's stated support
+
+### Changed
+- Price −8.8% ($184.31 → $168.14); now 7% below EPV ($180).
+- Probabilities 25/50/25 → 20/50/30 (Bull → Bear) for cap odds; case values unchanged.
+- Re-rating share of the Base return 44% → 51%.
+- Insider selling noted: ~$67M over 12 months, no buys (context).
+
+### Status
+- **Thesis**: Weakened (regulation), credit unchanged
+- **PW EV**: $299 → $283 · **PW return/yr**: 11.9% → 12.9% (hurdle 13%) · **R/R**: 6.2 → 10.3 (flattered) · **BAIT**: unchanged
+- **Verbs**: non-holder Watch (Initiate ≤ $167, was $175) · holder Hold
+
+**Next trigger**: 📅 November monthly credit 8-K (mid-Dec); new Congress and any cap bill (Jan 2027); Q4 print (late Jan 2027).
+
+---
+
 ## [2026-12-03] — Initial ingest (Workflow A, v7.0)
 
 **Trigger**: First report for Capital One. Price **$184.31** (Dec 2, 2026 intraday, [StockAnalysis](https://stockanalysis.com/stocks/cof/history/); Dec 1 close $182.54; Yahoo Finance was stale at the Oct 22 close, so it was not used) · 52-wk $174.24–$259.64, 13th %ile, 29% below the Jan 6 high · short interest 1.5% of float.

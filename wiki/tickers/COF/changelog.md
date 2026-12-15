@@ -4,6 +4,26 @@
 
 ---
 
+## [2026-12-15] — Cost of a cap: credit access, spending, COF's exposure
+
+**Trigger**: Karthik's point that high APRs fund risk-based lending to a broader set of borrowers, so a cap tightens credit and slows spending; and his request for Thomas Sowell's views.
+**Sources**: [Vanderbilt Policy Accelerator](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2025/10/01144344/Capping-Credit-Card-Rates.pdf); [ABA, Jan 2026](https://www.aba.com/news-research/analysis-guides/impact-of-credit-card-interest-rate-cap); [AELP subprime shares from 10-Ks](https://www.economicliberties.us/wp-content/uploads/2024/03/2024-03-20-Capital-One-Discover-Brief-post-design-FINAL.pdf).
+
+### Scorecard
+- Unchanged: all three tests 🟡 Pending.
+
+### Changed
+- Added the cost of a cap: access lost by cap level (10% versus 15–18%), a spending and GDP estimate (−0.3 to −0.5% of GDP at 10%) [Estimate], and COF's exposure (subprime ~32% of card loans versus ~14% at JPM).
+- Thomas Sowell's case against rate caps (2007 and 2014 columns, *Basic Economics*) added and tied to the access estimates.
+- Odds unchanged: the cost argument was already the reason permanent caps carry the lowest weight.
+
+### Status
+- **Thesis**: Unchanged · **PW EV**: $308 (model) · **Verbs**: Initiate (≤ $182) / Add
+
+**Next trigger**: 📅 Warren bill text and Republican co-sponsors (Jan 2027); Q4 print (late Jan 2027).
+
+---
+
 ## [2026-12-15] — Rate-cap odds: is the President serious?
 
 **Trigger**: Karthik's view that the President's support is mostly headline, the Senate is hard to clear, and he may not sign.

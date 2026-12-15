@@ -1,7 +1,7 @@
 # Capital One Financial (COF)
 
 **Schema** kg-investment-analysis v7.0 · **Updated** 2026-12-15 · **Status** Active
-**Price** $168.14, Dec 14, 2026 close ([Yahoo Finance](https://finance.yahoo.com/quote/COF/history/)) · **52-wk** ~$168.10–$259.64 (at the low; −35% from the Jan 6 high)
+**Price** $165.24, Dec 15, 2026 intraday ([Yahoo Finance](https://finance.yahoo.com/quote/COF/)); Dec 14 close $168.14 · **52-wk** ~$165–$259.64 (at the low; −36% from the Jan 6 high)
 **Type** Consumer lender + card network · **Stage** Mature, post-merger integration · **Cyclical** Yes · **Competence** Edge · 🔁 No
 
 > **Build note.** This report is still assembled by hand in the v7 front-matter shape. `xbrl.py`, `prices.py` and `build_report.py` have not run (no `report.md` sources yet); `model.py` did: `report/model.json` → `report/model_out.json`. Charts, the XBRL record and the DEF 14A/Form 4 pulls are logged as gaps.
@@ -10,42 +10,42 @@
 
 ## Verdict
 
-**The price fell to the hurdle line, but the odds of a binding APR cap rose by about as much. At $168 the probability-weighted return is 12.9%/yr, a hair under 13%: still Watch, with Entry now $167.**
+**The market is pricing Capital One as if the Discover deal, the network and a 10%-a-year buyback pace add nothing. At $165 the probability-weighted return is 15.2%/yr against the 13% hurdle, even with a 30% Bear for an APR cap. Initiate below $182.**
 
 | | Non-holder | Holder |
 |---|---|---|
-| Verb | 🟡 **Watch** (Initiate ≤ $167) | 🟡 **Hold** |
+| Verb | 🟢 **Initiate** (≤ $182) | 🟢 **Add** (≤ $182) |
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | Multiple | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| $283 | 12.9% 🔴 <13% | 6.9% | 10.3 ⚠️ flattered | **$167** | $283 | $456 | 1.64× TBV · 7.8× norm. adj EPS | 1.9% | B+T (moderate) | Narrow, widening | 📅 Mid-Jan 2027 (new Congress; Q4 print late Jan) |
+| $308 | 15.2% 🟢 ≥13% | 8.6% | 14.1 ⚠️ flattered | **$182** | $308 | $520 | 1.61× TBV · 7.7× norm. adj EPS | 1.9% | B+T (moderate) | Narrow, widening | 📅 Jan 2027 (cap bill in new Congress; Q4 print late Jan) |
 
 **Breaks if:** a federal APR cap at or below 12% is enacted (Exit), or card 30+ delinquency at Dec 31, 2026 prints above ~4.0%.
 
 ## The Call
 
-At $168 the stock trades at 1.64× tangible book ($102.72) and 7.8× normalized adjusted EPS (~$21.6 [Derived]), below the $180 no-growth earnings-power value (EPV at 12%). The market now prices **a 35% chance of the Bear**, up from 24% two weeks ago.
+At $165 the stock trades at 1.61× tangible book ($102.72) and 7.7× normalized adjusted EPS (~$21.6 [Derived]), below the $180 no-growth earnings-power value (EPV at 12%). The market prices **a 47% chance of the Bear**. I assign 30%.
 
-What moved is regulation, not credit:
-- Democrats take both chambers in January. On Nov 21 the President said of a card-rate cap, "I would do it", and Sen. Warren, in line to chair Senate Banking, said she was ready to pass one ([StockAnalysis/news, Nov 21](https://stockanalysis.com/news/trump-joins-democrats-credit-card-rate-cap/)). I moved 5 points from Bull to Bear (now 20/50/30).
-- Credit is flat, not turning: October card NCO 4.02%, 30+ delinquency 3.87% ([Oct monthly 8-K](https://www.stocktitan.net/sec-filings/COF/8-k.html)), and Fairbank called it "stability rather than continuing improvement" on Dec 8.
+Two things moved the call this month:
+- **Regulation raised the Bear.** Democrats take both chambers in January. On Nov 21 the President said of a card-rate cap, "I would do it", and Sen. Warren, in line to chair Senate Banking, said she was ready to pass one ([StockAnalysis/news](https://stockanalysis.com/news/trump-joins-democrats-credit-card-rate-cap/)). I moved 5 points from Bull to Bear (now 20/50/30).
+- **The buyback was under-modeled.** Capital One repurchased $7.9B in the first nine months of 2026. That is about $10.5B a year, which retires roughly 10% of the shares a year at today's price. The model had assumed 3.5%. It now assumes 5% in Base and 6% in Bull, still well below the actual pace. At 7.7× earnings, every buyback dollar buys a 13% earnings yield. That is the most under-appreciated part of the case.
 
-The break-even Bear is 29% against 30% assigned, so the verb is **probability-fragile** and sits at the line. Half of the Base return is re-rating (51%), which is why this stays a Watch rather than an Initiate at $168 even though the gap is a tenth of a point. The cap is the variable now; the Q4 print is second.
+Credit is flat, not turning: October card NCO was 4.02% and 30+ delinquency 3.87% ([Oct monthly 8-K](https://www.stocktitan.net/sec-filings/COF/8-k.html)). Compounding at a flat multiple is **8.6%/yr**, and re-rating supplies 47% of the Base return. The break-even Bear is 42% against 30% assigned, so the verb is no longer fragile. The cap is the one risk that can break it, which is why a cap at or below 12% is an Exit, not a scenario.
 
 ## What I'd Have To Be Wrong About
 
 | # | Claim | Test (source, date) | If it fails (pre-committed) |
 |---|---|---|---|
-| 1 | The fall delinquency rise is seasonal, not a credit turn | Domestic card 30+ delinquency ≤ ~4.0% at Dec 31, 2026, and FY2027 card NCO ≤ 6.0% (Q4 2026 release, Jan 2027; 10-K) | Move 10 pts Base→Bear. PW EV $267, 11.6%/yr. **Hold / Watch**; Entry falls to $158 |
-| 2 | Discover earnings power survives the interchange settlement and the 2027 marketing step-up | Synergies at the $2.5B run-rate by Q2 2027 (a Dec 8 write-up cites ~$2.5B annualized against the $2.8B target, but also a conflicting 1.8; confirm in the Q4 release), and adjusted efficiency ratio ≤ 50% for FY2027 (quarterly releases) | Move 10 pts Bull→Base. PW EV $267, 11.6%/yr. Entry $158 |
-| 3 | No binding APR cap or card-routing mandate | No enacted federal APR cap and no Credit Card Competition Act–style routing law by Dec 31, 2027 (Congress.gov). Early read: whether a cap bill clears Senate Banking in Q1 2027 | Any cap 15–18%: move 15 pts Bull→Bear. PW EV $236, 8.9%/yr. **Watch**, Entry $139. A cap ≤ 12% enacted: **Exit** |
+| 1 | The fall delinquency rise is seasonal, not a credit turn | Domestic card 30+ delinquency ≤ ~4.0% at Dec 31, 2026, and FY2027 card NCO ≤ 6.0% (Q4 2026 release, Jan 2027; 10-K) | Move 10 pts Base→Bear. PW EV $290, 13.8%/yr. Entry falls to $171; buybacks likely slow |
+| 2 | Discover earnings power survives the interchange settlement and the 2027 marketing step-up | Synergies at the $2.5B run-rate by Q2 2027 ($1.8B annualized at Q3 2026), and adjusted efficiency ratio ≤ 50% for FY2027 (quarterly releases) | Move 10 pts Bull→Base. PW EV $289, 13.7%/yr. Entry $171 |
+| 3 | No binding APR cap or card-routing mandate | No enacted federal APR cap and no Credit Card Competition Act–style routing law by Dec 31, 2027 (Congress.gov). Early read: whether a cap bill clears Senate Banking in Q1 2027 | Any cap 15–18%: move 15 pts Bull→Bear. PW EV $251, 10.7%/yr. **Watch**, Entry $149. A cap ≤ 12% enacted: **Exit** |
 
-## Latest update — 2026-12-15 (bank selloff, rate-cap odds)
+## Latest update — 2026-12-15 (bank selloff, cap odds, strategy review)
 
 Scorecard: all three tests **pending**. Test 3 is the one whose odds moved. Full note: [report/updates/2026-12-15.md](report/updates/2026-12-15.md).
 
-- COF fell 8.8% since Dec 2, to a 52-week low, during a record 11-day losing streak for bank stocks (KBE −11%, the KBW Bank Index −23% from its August high: a bear market). COF is the worst of the large banks, about −35% from its high.
-- The sector drivers are the Dec 9 Fed hike to 4.00–4.25%, softer credit-financed spending, and worries about AI-driven fraud and encryption risk. COF's extra leg is the cap.
+- COF fell to a 52-week low during a record 11-day losing streak for bank stocks (KBE −11%; the KBW Bank Index −23% from its August high). It is the worst of the large banks, about −35% from its high. The sector drivers are the Dec 9 Fed hike to 4.00–4.25%, softer credit-financed spending, and worries about AI-driven fraud. COF's extra leg is the cap.
+- A review of what management has said since the Discover close is in a new chapter, *What Management Is Building*. It is the source of the buyback change.
 - Insiders sold ~$67M over 12 months with no buys; Fairbank sold ~$26M in late Oct–early Nov near $200 ([Finexus, Dec 14](https://api.finexus.net/api/news/earnings/137219/html)). Context only.
 
 Earlier: [2026-12-03 initiation](changelog.md) (PW EV $299, 11.9%/yr at $184.31).
@@ -109,6 +109,33 @@ Owning Discover turns Capital One from a network renter into a network owner, wh
 - **Second ring:** network ownership on debit (done) and on credit (gradual, with merchant acceptance as the constraint).
 - **Third ring:** Brex. The $5.15B cash-and-stock deal closed Apr 7, 2026, giving a commercial-payments foothold. It is unproven, and is treated as Bull-case texture, not a separate optionality line.
 
+## What Management Is Building, and What the Price Leaves Out
+
+Fairbank has run one strategy for three decades: build a technology company that happens to be a bank, grow organically, and spend heavily on things that look expensive in the year they are paid for. In 2025 and 2026 he made three acquisitions in its service:
+- **Discover** (closed May 2025, $35.3B in stock): a network.
+- **Brex** (closed Apr 7, 2026, $5.15B in cash and stock): business payments and spend-management software.
+- **Hopper's travel technology and ~150 engineers** (closed April 2026): full ownership of the Capital One Travel platform ([Skift](https://skift.com/2026/04/22/capital-one-closed-acquired-hopper-tech-employees-deal/)).
+
+**The network is the centerpiece.** On the Q3 call he said: "The Discover Network is a rare and valuable asset and the crown jewel of the acquisition... I do not know if I have seen a more scale-sensitive business than this one" ([Q3 2026 call, Oct 20](https://www.fool.com/earnings/call-transcripts/2026/10/20/capital-one-cof-q3-2026-earnings-call-transcript/)). Debit moved onto it in early 2026, and network volume rose 25% to ~$191B in Q3. Credit is next, but slowly: "This is not going to be a big bang thing like you saw on the debit side. But we want to make very clear this is what we're working backwards from." The plan has four parts:
+- grow Discover-branded cards;
+- originate Capital One cards on the Discover network;
+- convert existing Capital One cards;
+- invest in global acceptance and the Discover brand.
+
+Venture X and the large co-brands stay on Visa for now ([PaymentsJournal, Jul 22](https://www.paymentsjournal.com/after-moving-debit-cards-to-discover-capital-one-turns-to-credit-card-migration/)).
+
+**Brex is the business-payments ring.** In January Fairbank said that "payments will be the tip of the spear in the transformation of banking," and that Brex would dilute earnings at first but bring "significant accretion over time" ([Q4 2025 call, Jan 22](https://www.fool.com/earnings/call-transcripts/2026/01/22/capital-one-cof-q4-2025-earnings-call-transcript)). By October he described an "add water" phase. Brex now funds at Capital One's cost and receives leads from across the bank. Three things come later: Capital One's marketing machine, Brex's spend tools for Capital One's small-business cardholders, and the travel portal "probably a next year kind of thing." Brex's founder, Pedro Franceschi, said that inside Capital One he can reach R&D and marketing budgets of about $6B each ([TBPN, Jan 22](https://www.tbpndigest.com/story/2026-01-22/brex-ceo-pedro-franceschi-on-the-515b-capital-one-deal-one-plus-one-equals-five)). He described the deal as "one plus one equals five."
+
+**Marketing is framed as investment.** Marketing grows faster than revenue because the growth businesses are marketing-heavy: heavy spenders at the top of the market, Capital One Shopping, and a national bank built without branches. Fairbank: "These businesses take a lot of marketing to build, but are great franchises with lower risk, lower capital, and long-term revenue annuities." He judges them on what he calls "horizontal" returns over a cohort's life, not on the current year.
+
+**What the price leaves out.** At 7.7× normalized earnings and below EPV, the market pays nothing for any of this. Four pieces stand out:
+1. **The buyback.** CET1 is 13.8% after $7.9B of 2026 repurchases. Management said Brex "doesn't change the expected pace or magnitude" of buybacks. At $165, the 2026 pace retires about 10% of shares a year. This is the largest unpriced lever, and the only one that needs no new strategy to work.
+2. **The end of the Discover "brownout."** Discover card loans were −2.9% year over year in Q3. The back book moves onto Capital One's stack by Q1 2027. Fairbank expects that to "unleash our models, full spectrum underwriting, and spender capabilities." Q3 was the first quarter since the close with new Discover originations up year over year.
+3. **Credit cards on the network.** Each Capital One card moved off Visa or Mastercard keeps network economics in-house. It also adds scale to a network that Fairbank says Discover could never fill on its own. Nothing is in the model for this beyond the synergy target.
+4. **Resilience.** The book is more spender-heavy and has fewer high-balance revolvers than in 2008. Reserves under CECL are already on balance sheet.
+
+**Where I don't follow management.** The network's economics on credit are not disclosed. Merchant acceptance abroad is a multi-year build, and the interchange settlement takes back roughly the remaining synergies. Marketing returns measured "horizontally" are hard to check from outside. And Fairbank's reply to the cap is a forecast that credit would shrink, not a plan. His view in January was that a cap "would make credit much less available for consumers."
+
 ## The Second Debate: credit cycle and regulation
 
 **Credit.** Today's credit is benign:
@@ -126,7 +153,7 @@ The 10-year Treasury is **5.06%** (FRED DGS10, Dec 1). The Fed hiked in Septembe
 - Deposit-franchise M&A (ING Direct 2012).
 - Two transformative deals in 12 months: Discover ($35.3B, all stock, May 2025) and Brex ($5.15B, 2026).
 
-**Capital return.** Buybacks of $2.6B in Q3 and $7.9B year to date, plus a $3.20 dividend. Repurchasing at ~1.8–2.0× TBV is why TBV/share fell 2% to $102.72 in Q3; it also reflects Discover intangible amortization ([Investing.com](https://www.investing.com/news/company-news/capital-one-q3-2026-slides-credit-trends-improve-nim-rises-40bps-93CH-4961336)).
+**Capital return.** Buybacks of $2.6B in Q3 and $7.9B year to date under the $16B authorization of October 2025 ([TipRanks/TheFly](https://www.tipranks.com/news/the-fly/capital-one-authorizes-repurchase-of-up-to-16b-of-shares-thefly)), plus a $3.20 dividend. Repurchasing at ~1.8–2.0× TBV is why TBV/share fell 2% to $102.72 in Q3; it also reflects Discover intangible amortization ([Investing.com](https://www.investing.com/news/company-news/capital-one-q3-2026-slides-credit-trends-improve-nim-rises-40bps-93CH-4961336)).
 
 **Grades (committed before valuation):**
 - Management: A−. Strong operator and underwriter; risk is empire-building, with two integrations at once.
@@ -135,35 +162,35 @@ The 10-year Treasury is **5.06%** (FRED DGS10, Dec 1). The Fed hiked in Septembe
 
 ## Valuation and Model Assumptions
 
-**Method:** justified P/TBV = (ROTE − g) ÷ (r − g), per `valuation.md` §6. Inputs:
+**Method:** each case's terminal P/E comes from justified P/TBV = (ROTE − g) ÷ (r − g) (per `valuation.md` §6) and is applied to FY2031 EPS, which carries the case's buyback. Inputs:
 - Adjusted ROTE (Q3 GAAP ROTE was 21.1%; quarterly GAAP ROTE ran 18.8 → 9.7 → 12.2 → 18.0 → 21.1% from Q3'25 to Q3'26).
 - r = **12%**, above the skill's 10–11% cyclical band. COF's own history (~9–10× P/E on ~20% ROTE) implies the market charges card lenders ~12.5%, and 11% would value every case above anything COF has sustained. This is a flagged deviation.
 - Cyclical = Yes: terminal ROTEs are through-cycle levels, not 2026's benign credit.
 
 | Case | Prob | Terminal adj. ROTE | TBV/sh 2031 | Justified P/TBV | FY2031 EPS × P/E | Value | Return/yr | Implied g | Tier |
 |---|---|---|---|---|---|---|---|---|---|
-| 🐂 Bull | 20% | 25% (synergies + network, card NCO ~5%, no cap) | $144 (7%/yr) | 3.17× | $36.02 × 12.7 | **$456** | 24.0% | 3.8% | Plausible |
-| 📊 Base | 50% | 21% (synergies net of interchange cut + marketing) | $131 (5%/yr) | 2.29× | $27.53 × 10.9 | **$300** | 14.2% | 2.6% | Probable |
-| 🐻 Bear | 30% | 14% (2027–28 credit cycle with card NCO 7%+, plus an APR cap in the 15–18% range or an interchange reset) | $113 (2%/yr) | 1.24× | $15.88 × 8.8 | **$140** | −1.7% | 0.6% | Probable |
-| Priced-in (12%) | — | — | — | — | $24.99 × 10.9 | $272 | 12.0% | — | EPS +3.0%/yr, below Base |
-| Hurdle (13%) | — | — | — | — | $26.15 × 10.9 | $285 | 13.0% | — | EPS +3.9%/yr vs Base +5.0% |
+| 🐂 Bull | 20% | 25% (synergies + network, card NCO ~5%, no cap; buybacks 6%/yr) | — | — | $41.07 × 12.7 | **$520** | 27.7% | 3.8% | Plausible |
+| 📊 Base | 50% | 21% (synergies net of interchange cut + marketing; buybacks 5%/yr) | — | — | $29.77 × 10.9 | **$324** | 16.4% | 2.6% | Probable |
+| 🐻 Bear | 30% | 14% (2027–28 credit cycle with card NCO 7%+, plus an APR cap in the 15–18% range or an interchange reset) | $113 (2%/yr) | 1.24× | $15.88 × 8.8 | **$140** | −1.3% | 0.6% | Probable |
+| Priced-in (12%) | — | — | — | — | $24.52 × 10.9 | $267 | 12.0% | — | EPS +2.6%/yr, below Base |
+| Hurdle (13%) | — | — | — | — | $25.66 × 10.9 | $279 | 13.0% | — | EPS +3.5%/yr vs Base +6.7% |
 
-Return = price change to the 2031 value plus the 1.90% yield at $168.14. A cap at or below 12% is not a scenario here; it is the Exit trigger in Test 3, because it would take terminal ROTE below the Bear's 14%. Source: `report/model_out.json`. Competence = Edge: credit-cycle timing and regulation are the parts not judged with confidence.
+Return = price change to the 2031 value plus the 1.94% yield at $165.24. Bull and Base are valued on FY2031 EPS × P/E; the justified-P/TBV columns no longer apply once buybacks above book shrink TBV/share. At 12% cost of equity, buybacks at ~8× earnings are value-neutral to slightly accretive. The gain in PW EV comes from deploying capital the earlier model left idle. A cap at or below 12% is not a scenario here; it is the Exit trigger in Test 3, because it would take terminal ROTE below the Bear's 14%. Source: `report/model_out.json`. Competence = Edge: credit-cycle timing and regulation are the parts not judged with confidence.
 
 **Return math**
 
 | Row | Result |
 |---|---|
-| PW return vs hurdle | 12.9% 🔴 <13% (PW EV $283, Bull 20 / Base 50 / Bear 30). Entry $167. 10-yr UST 5.06%, a spread of ~7.9 pts to the hurdle |
-| Compounding at a flat multiple | 6.9%/yr (5.0% EPS/TBV growth + 1.9% yield). Re-rating supplies 51% of the Base return: half the return is the multiple recovering, so the thesis is re-rating-heavy |
+| PW return vs hurdle | 15.2% 🟢 ≥13% (PW EV $308, Bull 20 / Base 50 / Bear 30). Entry $182. 10-yr UST 5.06%, a spread of ~7.9 pts to the hurdle |
+| Compounding at a flat multiple | 8.6%/yr (6.7% EPS growth, of which ~5 pts is buybacks, + 1.9% yield). Re-rating supplies 47% of the Base return (<50%) |
 | Optionality | None (Brex is inside the Bull) |
-| Price-implied expectations | The price assumes EPS of $25.0 in 2031 (+3.0%/yr) at 10.9×, below Base. The price-implied Bear probability is 35% |
-| EPV floor | $180/share (normalized $21.6 ÷ 12%). The price is 7% below EPV, so the market pays nothing for growth. The Bear ($140) sits below EPV because it names damage: a credit reset plus regulation cutting ROTE to 14% |
+| Price-implied expectations | The price assumes EPS of $24.5 in 2031 (+2.6%/yr) at 10.9×, which is less than the buyback alone delivers. The price-implied Bear probability is 47% |
+| EPV floor | $180/share (normalized $21.6 ÷ 12%). The price is 8% below EPV, so the market pays nothing for growth. The Bear ($140) sits below EPV because it names damage: a credit reset plus regulation cutting ROTE to 14% |
 | Base rate | The Bull's 6% nominal (~3–4% real) revenue growth sits below the ≥5% real line that ~27% of >$50B companies clear: plausible |
 | Terminal-growth check | Implied g of 3.8% / 2.6% / 0.6%, all below the 5.06% risk-free rate ✅ |
-| Break-even Bear odds | **29%** at 13%, against 30% assigned. ⚠️ **Probability-fragile** |
+| Break-even Bear odds | **42%** at 13%, against 30% assigned. Not fragile |
 | Year ten | Still growing at card-loan growth plus network share. The multiple does not do the work in Base |
-| R/R | 10.3, mechanically flattered: the far-away Bull, and a Bear that excludes a ≤12% cap. The cleaner read is Bear −17% vs Base +78% |
+| R/R | 14.1, mechanically flattered: the far-away Bull, and a Bear that excludes a ≤12% cap. The cleaner read is Bear −15% vs Base +96% |
 
 ## Premortem (five years, zero return)
 
@@ -174,11 +201,11 @@ Return = price change to the 2031 value plus the 1.90% yield at $168.14. A cap a
 
 ## Final Words
 
-Capital One is now below EPV, and the price sits at the edge of the Initiate zone (≤ $167). It got there because the regulatory odds moved, not because the franchise weakened. The edge is behavioral and technical (BAIT **B + T**, moderate): a record bank-stock losing streak and tax-loss season, against credit that is flat.
+Capital One is below EPV and inside the Initiate zone (≤ $182). It got there because the regulatory odds moved, not because the franchise weakened, and the price ignores a buyback that by itself delivers more per-share growth than the market implies. The edge is behavioral and technical (BAIT **B + T**, moderate): a record bank-stock losing streak and tax-loss season, against credit that is flat.
 
 Two events in January decide it:
-- Whether a cap bill moves in the new Senate Banking Committee. A bill marked up at 10% pushes the Bear toward 40% and Entry toward $158.
-- The Q4 print. If delinquency holds at or below ~4%, the verb flips to Initiate at today's price. If it breaks above, Entry drops to ~$158.
+- Whether a cap bill moves in the new Senate Banking Committee. A bill marked up at 10% pushes the Bear toward 45% and Entry toward $149.
+- The Q4 print. If delinquency breaks above ~4%, Entry drops to ~$171 and buybacks likely slow.
 
 ## Appendix: The Numbers
 

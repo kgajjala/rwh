@@ -4,6 +4,28 @@
 
 ---
 
+## [2026-12-15] — Strategy review; buyback input corrected
+
+**Trigger**: Review of management's own words since the Discover close ([Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/10/20/capital-one-cof-q3-2026-earnings-call-transcript/), [Q4 2025 call](https://www.fool.com/earnings/call-transcripts/2026/01/22/capital-one-cof-q4-2025-earnings-call-transcript), Barclays Sep 16, Goldman Sachs Dec 8) and of Bespoke's COF notes (Growth basket add Jul 15, 2026). Price $165.24 (Dec 15 intraday, [Yahoo Finance](https://finance.yahoo.com/quote/COF/)).
+**Sources**: [report/updates/2026-12-15.md](report/updates/2026-12-15.md).
+
+### Scorecard
+- Unchanged from the entry below: all three tests 🟡 Pending.
+
+### Changed
+- Buyback input: Base 3.5% → 5%/yr, Bull 3.5% → 6%; Bear 1%. 2026 actual: $7.9B in nine months, about 10%/yr of shares at $165.
+- New chapter on management's strategy (network, Brex, Hopper, marketing) and what the price leaves out.
+- Valuation now P/E on FY2031 EPS (P/E from justified P/TBV); TBV/share paths dropped from the table.
+
+### Status
+- **Thesis**: Strengthened (capital return), regulation risk unchanged
+- **PW EV**: $283 → $308 · **PW return/yr**: 12.9% → 15.2% (hurdle 13%) · **R/R**: 10.3 → 14.1 (flattered) · **BAIT**: unchanged
+- **Verbs**: non-holder Initiate (≤ $182) · holder Add
+
+**Next trigger**: 📅 November monthly credit 8-K (mid-Dec); cap bill in the new Congress (Jan 2027); Q4 print (late Jan 2027).
+
+---
+
 ## [2026-12-15] — Bank selloff; APR-cap odds rise
 
 **Trigger**: Record 11-day bank-stock losing streak (KBE −11%) and COF at a 52-week low of $168.14 (Dec 14 close, [Yahoo Finance](https://finance.yahoo.com/quote/COF/history/)); Dec 9 Fed hike; Nov 21 support for a card-rate cap from the President and Sen. Warren ([StockAnalysis/news](https://stockanalysis.com/news/trump-joins-democrats-credit-card-rate-cap/)); Fairbank at Goldman Sachs, Dec 8 ([write-up](https://www.investing.com/news/transcripts/capital-one-at-goldman-sachs-conference-discover-deal-gains-pace-93CH-5074521)).

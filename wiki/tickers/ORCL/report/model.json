@@ -1,0 +1,98 @@
+{
+ "spot": 98.60,
+ "dps": 2.0,
+ "discount_rate": 0.10,
+ "hurdle": 0.13,
+ "risk_free": 0.0492,
+ "last_year": 2032,
+ "fy_prefix": "FY",
+ "eps_label": "EPS after SBC, before intangible amortization (≈ GAAP)",
+ "segment_names": {
+  "OCI": "Cloud infrastructure (OCI)",
+  "APPS": "Applications, database and support (SaaS, software, hardware, services)"
+ },
+ "actual": {
+  "year": 2026,
+  "segments": {
+   "OCI": {"rev": 18.1, "op": 2.7},
+   "APPS": {"rev": 49.3, "op": 19.6}
+  },
+  "corp": 0.0,
+  "ni": 17.087,
+  "shares": 2.914,
+  "eps": 5.83
+ },
+ "base": {
+  "year": 2027,
+  "shares": 3.10,
+  "corp_pct": 0.0,
+  "other": -5.5,
+  "tax": 0.19,
+  "segments": {
+   "OCI": {"rev": 41.0, "margin": 0.21},
+   "APPS": {"rev": 49.0, "margin": 0.47}
+  },
+  "sbc_pct": 0.058,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": 0.09,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.20,
+   "pe": 16,
+   "basis": "eps",
+   "corp_pct": 0.0,
+   "tax": 0.19,
+   "dilution": 0.012,
+   "buyback": 0.004,
+   "sbc_pct": 0.04,
+   "segments": {
+    "OCI": {"g": 0.405, "m": 0.30},
+    "APPS": {"g": 0.035, "m": 0.50}
+   },
+   "tier": "Plausible",
+   "story": "Management's plan, about a year late: the backlog converts, OpenAI pays, and Oracle keeps winning Meta, Google and xAI-type contracts, so OCI reaches about $225B in FY2032 (+40%/yr from FY2027) and total revenue about $283B; AI-infrastructure contracts earn the 30–40% gross margin promised at the October 2025 investor day, so OCI operating margin climbs to 30%; applications and database grow 3.5% at a 50% margin; dilution from SBC is partly offset by buybacks from FY2030; 16× EPS."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.50,
+   "pe": 14,
+   "basis": "eps",
+   "corp_pct": 0.0,
+   "tax": 0.19,
+   "dilution": 0.015,
+   "buyback": 0.0,
+   "sbc_pct": 0.045,
+   "segments": {
+    "OCI": {"g": 0.33, "m": 0.18},
+    "APPS": {"g": 0.023, "m": 0.47}
+   },
+   "tier": "Probable",
+   "story": "The backlog converts two years late and some of it is renegotiated: OCI reaches about $171B in FY2032 (+33%/yr from FY2027), about the FY2030 target two years later; OpenAI pays but at re-cut terms and the customer-funded deals carry lower revenue per gigawatt, so OCI operating margin settles at 18% as depreciation catches up; applications and database grow 2.3% at 47%; no buybacks, net dilution 1.5%/yr; interest rises with debt toward ≈$8.5B; 14× EPS."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.30,
+   "pe": 11,
+   "basis": "eps",
+   "corp_pct": 0.02,
+   "tax": 0.19,
+   "dilution": 0.03,
+   "buyback": 0.0,
+   "sbc_pct": 0.05,
+   "segments": {
+    "OCI": {"g": 0.125, "m": 0.08},
+    "APPS": {"g": 0.005, "m": 0.45}
+   },
+   "tier": "Probable",
+   "story": "The AI customer base cannot pay for what it signed: OpenAI cuts or delays its commitment, about half the RPO never converts, and GPU rental prices fall as supply catches up, so OCI only reaches about $74B in FY2032 with an 8% operating margin on stranded, debt-funded capacity; applications and database flat at 45%; a junk downgrade forces equity and hybrid issuance (net dilution 3%/yr) and 2% of revenue of extra financing and restructuring cost; 11× trough EPS."
+  }
+ },
+ "optionality": [],
+ "diagnostics": {
+  "Priced-in": {"label": "Priced-in (10%/yr)", "target_return": 0.10, "pe": 14, "path": ["Bear", "Base"]},
+  "Hurdle": {"label": "Hurdle (13%/yr)", "target_return": 0.13, "pe": 14, "path": ["Bear", "Base"]}
+ }
+}

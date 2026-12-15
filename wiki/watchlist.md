@@ -71,6 +71,7 @@
 | 9g | CRM | **Moderate** (probability-fragile) | **Double** (B+A) | PW EV $323 vs. $192.37 = **+68%**; **11.8%/yr vs the 13% hurdle**; R/R 6.5:1; break-even Bear 26% vs 35% assigned. $171.91 after hours would be ~14%/yr | 🟡 **Watch (entry ≤$182) / Hold** | Q4 FY27 and FY28 guide, ~late Feb 2027 |
 | 9h | SCHW | **Moderate** | **Double** (B+A) | PW EV $157 vs. $94.06 = **+67%**; **12.1%/yr vs the 13% hurdle**; R/R 5.7:1. Cash ex-long/short near test line | 🟡 **Watch (entry ≤$90) / Hold** | Nov activity report mid-Dec; Q4 ~Jan 21, 2027 |
 | 9i | COF | **Moderate** (probability-fragile) | Double (B+T, Moderate) | PW EV $283 vs. $168.14 = **+68%**; **12.9%/yr vs the 13% hurdle**; break-even Bear 29% vs 30% assigned. Compounding 6.9%/yr; 51% of the return is re-rating. APR cap is the swing factor | 🟡 **Watch (entry ≤$167) / Hold** | New Congress/cap bill Jan 2027; Q4 print late Jan |
+| 9j | ORCL | **Moderate** (probability-fragile) | Double (B+A) | PW EV $165 vs. $98.60 = **+68%** + 2.0% div; **12.9%/yr vs the 13% hurdle**; R/R 4.6:1; break-even Bear 30% vs 30% assigned. All compounding, no re-rating | 🟡 **Watch (entry ≤$98) / Hold** | Q2 10-Q current RPO (late Dec); Q3 FY2027 ~mid-Mar 2027 |
 | 10b | INTU | **Moderate** *(was Moderate-High)* | **Double** (B+I-Mod-Strong; A+T-Mod) | PW EV $515 vs. $271.94 = **+89%**; **19.3%/yr vs the 13% hurdle**; R/R 10.4:1. Credit Karma guide cut | 🟢 **Initiate (entry ≤$340) / Add** | Q2 FY2027 — Feb 2027; tax season late Jan |
 | 10c | DKS | **Moderate** | **Double** (A+T) | PW EV $228 vs. $164.41 = **+39%** + 3.04% yield; **9.8%/yr vs the 13% hurdle**. Q3 raised the DICK'S guide and spent $903M of the new notes on stock at $134; the stock rose 23% to about my Base | 🟡 **Watch (entry ≤$142) / Hold** | 📅 Q4 + FY2027 outlook, Mar 9, 2027 |
 | 10f | SHOP | **Moderate** | **Single** (A) | PW EV $208 vs. $153.03 = **+36%**; **6.4%/yr vs the 13% hurdle**. Owner earnings/share compound ~29%/yr, but ≈80× halves on the way; agents use Shop Pay, fee terms undisclosed | 🟡 **Watch (entry ≤$113) / Hold** | 📅 Q4 ~mid-Feb 2027 |
@@ -129,6 +130,7 @@
 
 | Date | Ticker | Event | Key Watch Item | Signal If Positive | Signal If Negative |
 |------|--------|-------|---------------|-------------------|-------------------|
+| 📅 **Late Dec 2026** *[Est.]* | **ORCL** | **Q2 FY2027 10-Q** | Current RPO up ≥60% q/q (analysts ≈+82%) (test 1); uncommenced lease commitments | Backlog converting → fragility eases | Current RPO short → 15 pts Base→Bear, entry ≤$88 |
 | 📅 **Oct 27, 2026** | **NXPI** | **Q3 2026 earnings** (after the close; call 4:30pm EDT) | Channel inventory ≤12 weeks and a Q4 guide midpoint ≥$3.75B (test 1); non-GAAP gross margin ≥58.5% (test 2); company-specific drivers ≥⅓ of revenue growing ≥20% and the physical-AI funnel above $1.5B (test 3) | All three pass → Bull odds hold at 25%; margin is price and mix | Channel above 12 weeks or a falling Q4 guide → the Base loses 10 points to the Bear (PW EV $276) |
 | 📅 **Nov 4, 2026** | **FICO** | **Q4 FY2026 and the FY2027 guide** (after the close) | FY27 non-GAAP EPS guide ≥$46 and Q4 mortgage-origination revenue ≥~$250M (test 1); debt ≤$5.35B at Sep 30 (test 3); Preferred Program enrollment | Guide and mortgage hold → Base intact; Watch, entry ≤$561 | Guide under $46 or mortgage under $250M → Base owner EPS cut to $56 (PW EV $966, entry $525) |
 | ~~Nov 17, 2026~~ ✅ **DELIVERED** | **NVDA** | **Q3 FY2027:** $115.8B, Q4 guide $130B, FY2028 raised to ~75%; test 1 passed | Q4 revenue guide midpoint ≥$118B and FY2028 ~70% growth reaffirmed (test 1); Hyperscale vs ACIE mix; gross-margin floor 71–72% | Guide and outlook hold → Initiate stands | Outlook cut → 15 pts Base→Bear, Watch |
@@ -237,6 +239,7 @@
 |--------|--------------|-------------|-------------|-------------|-------------------|--------|
 | SKYD | **$6.83** (11/18/26) | $0.51 (30%) | $8.20 (50%) | $19.44 (20%) | **~$8.14** | **+19% + 2.9% div (5yr) = 6.5%/yr vs 13% hurdle; R/R 2.0:1** |
 | NVDA | **$125.57** (12/10/26) | $105 (30%) | $258 (45%) | $521 (25%) | **~$282** (incl. +$5 options) | **+125% + 0.8% div (5yr) = 18.4%/yr vs 13% hurdle; R/R 19.0:1** |
+| ORCL | **$98.60** (12/14/26) | $44 (30%) | $163 (50%) | $353 (20%) | **~$165** | **+68% + 2.0% div (5yr) = 12.9%/yr vs 13% hurdle; R/R 4.6:1** |
 | NXPI | **$253.19** (11/27/26) | $136 (25%) | $298 (50%) | $444 (25%) | **~$294** | **+16% (5yr); 4.6%/yr vs 13% hurdle; R/R 1.6:1** |
 | ABNB | **$179.16** (11/27/26) | $87 (25%) | $241 (50%) | $365 (25%) | **~$237** | **+32% (5yr); 5.8%/yr vs 13% hurdle; R/R 2.0:1** |
 | EBAY | **$113.33** (11/27/26) | $51 (20%) | $135 (50%) | $194 (30%) | **~$136** | **+20% (5yr); 4.8%/yr vs 13% hurdle; R/R 1.3:1** |

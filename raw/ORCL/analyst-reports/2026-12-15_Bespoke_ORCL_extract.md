@@ -1,0 +1,9 @@
+# Bespoke Premium on Oracle — summary extract (owner's subscription), searched 2026-12-15
+Search: bespokepremium.com /?s=ORCL and /?s=Oracle (pages 1–4)
+
+- The Closer, Dec 14, 2026 (PDF p1): cloud +80%, IaaS +146%; RPO $638B vs $664B; analysts forecast current RPO +82% q/q (Bloomberg); capex $30.8B = 140% of revenue (147% prior); FCF −$24.4B with spending pulled forward; raises capped at $20B through FY2030; FCF positive 2H FY2028. Stock +4.5% after hours then faded. Steady downtrend all year; oversold vs range for months but 14-day RSI not oversold or overbought in almost 100 days and MACD shows no turnaround (no capitulation).
+- The Closer, Dec 11, 2025 (PDF p1): ORCL −11% on the day; 5-year CDS at its widest since the financial crisis.
+- "Oracle Pain Continues," Dec 17, 2025: FT/Reuters report Blue Owl pulled out of an OpenAI data-center project in Michigan; >$100B of debt; stock about halved from the September intraday high; 11th decline of ≥5% in 100 trading days (financial-crisis peak reading was 10).
+- "Oracle and the Best and Worst Performers Since April 8th," Sep 10, 2025: +38% midday on earnings, 127th one-day gain of ≥38% among >47,000 reports since 2020; market cap ≈$949B; +175.8% since Apr 8, 2025.
+- Conference call recap teasers (Institutional tier): Q3 FY2026 (Mar 11, 2026) RPO $553B, AI infrastructure +243%, multicloud database +531%, 10+ GW power secured; Q4 FY2026 (Jun 11, 2026) OCI +93%, RPO $638B (+363%), $67B new AI contracts, FY2027 capex ≈$70B, stock −11.2% at the open.
+- From earlier project notes on Bespoke (Oct–Nov 2026): Oracle "least credit-worthy hyperscaler," 5-year CDS ≈260bp (Oct 13, 2026), ≈5× mid-2025; Oracle CDS up in the Nov 6, 2026 mega-cap CDS index; Jun 22, 2026 Closer: five hyperscalers' CY2027 capex consensus just under $900B while FCF consensus falls toward zero; Jan 22, 2026: ORCL −47% on its "huge bet on OpenAI infrastructure."

@@ -1,0 +1,1318 @@
+{
+ "meta": {
+  "ticker": "ORCL",
+  "company": "Oracle Corporation",
+  "title": "Oracle: The Database Company That Borrowed to Rent GPUs",
+  "dek": "Fifteen months ago the backlog quadrupled and the stock added $250 billion in a day. Since then the backlog has stopped growing, free cash flow is minus $30 billion in six months, and the stock is back where it was in mid-2023. Is $99 paying for the debt or for the database?",
+  "date": "2026-12-15",
+  "date_long": "December 15, 2026",
+  "status": "Active",
+  "price": 98.6,
+  "price_note": "Dec 14, 2026 close (+1.5% on the day, before the Q2 FY2027 print after the bell; $101.40 overnight); market cap ≈$307B",
+  "price_url": "https://finance.yahoo.com/quote/ORCL/",
+  "range52": [
+   92.27,
+   250.25
+  ],
+  "type": "Enterprise software franchise turning into a debt-funded AI cloud (database, applications, OCI)",
+  "stage": "Scaling",
+  "cyclical": "Yes",
+  "competence": "Edge",
+  "compounder": false,
+  "terminal_label": "FY2032",
+  "accent": {
+   "light": "#b3261e",
+   "dark": "#f28b82"
+  },
+  "html_name": "ORCL-deep-dive.html",
+  "report_path": "../ORCL.md"
+ },
+ "verdict": {
+  "sentence": "Oracle is priced as if the AI backlog is a third likely to fail, which is about my view; on my probability-weighted case it returns [[pw_return]] a year at [[price]], a hair under the 13% hurdle, so the price that earns the hurdle is [[entry]], almost exactly today's: Watch / Hold, and probability-fragile.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (Initiate ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🟡",
+   "verb": "Hold"
+  },
+  "breaks_if": "Current RPO in the Q2 10-Q comes in well short of the ≈80% jump analysts expect, or total RPO is still below $650B at the Q3 print; Oracle raises equity or hybrid capital beyond the $20B cap or loses its investment-grade rating; or non-GAAP operating margin falls below 38% as Shackelford ramps. Each says the backlog, the funding plan or the AI unit economics is weaker than management claims, and each moves 10–15 points from Base to Bear.",
+  "multiple_label": "P/E",
+  "multiple": "14.4× FY2027E after SBC · 12.2× FY2027 non-GAAP guide (>$8.10)",
+  "bait": "Double (B+A), Moderate",
+  "moat": "Wide in database; none yet in AI rental",
+  "next": "Q2 10-Q with current RPO (late Dec 2026) · Q3 FY2027 ~mid-Mar 2027 (tests 1–3)",
+  "price_implies": "a little below my Base (EPS ≈[[Priced-in.eps]] in FY2032 for 10%/yr)"
+ },
+ "call": "The market is pricing Oracle's AI backlog as close to a coin flip. At [[price]], a 10% return needs FY2032 EPS of [[Priced-in.eps]] at 14 times, a little below my Base of [[Base.eps]], which already has OCI arriving two years behind management's plan at an 18% operating margin and no buybacks. What I think the price has right is the balance sheet: debt is about $135 billion, free cash flow was minus $29.8 billion in the first half, S&P is one notch from junk and roughly half the $638 billion backlog depends on OpenAI paying. What it may have wrong is the floor: the database and applications business alone earns about $23 billion a year before interest. Weighted, the value is [[pw_ev]] and the return [[pw_return]] against the 13% hurdle, so the hurdle price is [[entry]]. The verb is probability-fragile: the break-even Bear probability is [[breakeven_bear]], equal to the 30% I assign, and the market implies [[implied_bear]]. The number that settles it is current RPO in the Q2 10-Q, then whether the backlog grows again by March.",
+ "tests": [
+  {
+   "claim": "That the backlog is real and converting, not shrinking.",
+   "test": "Q2 FY2027 10-Q (late December 2026) and Q3 FY2027 release (about mid-March 2027): current RPO up at least 60% from Q1 (analysts expect about +82%, per Bespoke citing Bloomberg) and total RPO back above $650B by Q3 (from $638B, after $664B in Q1).",
+   "if_fail": "15 points Base → Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]] / Hold**, entry ≤[[test1.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.15
+   }
+  },
+  {
+   "claim": "That the funding plan holds without more equity.",
+   "test": "Through the Q4 FY2027 print (about mid-June 2027): no equity, convertible or hybrid issuance beyond the $20B cap set on Dec 14, 2026; S&P and Moody's keep Oracle investment grade; second-half FY2027 free cash flow no worse than about −$8B (guided ≈−$5B).",
+   "if_fail": "15 points Base → Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]] / Hold**, entry ≤[[test2.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.15
+   }
+  },
+  {
+   "claim": "That AI infrastructure earns a real margin as the big sites ramp.",
+   "test": "Q3 and Q4 FY2027 releases: non-GAAP operating margin at or above 38% (42% in Q2; management guides 'somewhat lower' as Shackelford ramps) and cloud revenue growth inside the guided 75–81% for Q3.",
+   "if_fail": "10 points Base → Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]] / Hold**, entry ≤[[test3.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-15",
+   "title": "Q2 FY2027: OCI +146%, RPO down to $638B, free cash flow −$24.4B, funding capped at $20B",
+   "file": "updates/2026-12-15.md",
+   "scorecard": []
+  }
+ ],
+ "tables": {
+  "quarters": {
+   "columns": [
+    "$ Billion unless stated",
+    "Q2 FY2026",
+    "Q4 FY2026",
+    "Q1 FY2027",
+    "Q2 FY2027",
+    "Q3 FY2027 guide"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Revenue",
+      "16.06",
+      "19.18",
+      "19.35",
+      "**22.09**",
+      "+36–40% (USD)"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Revenue growth, year over year",
+     "+14%",
+     "+21%",
+     "+30%",
+     "**+38%**",
+     "—"
+    ],
+    {
+     "cells": [
+      "Cloud (IaaS + SaaS)",
+      "n/r",
+      "9.91",
+      "11.6",
+      "**14.3**",
+      "+75–81% (USD)"
+     ],
+     "cls": "grp"
+    },
+    {
+     "cells": [
+      "Cloud infrastructure (OCI)",
+      "4.1 `[Derived]`",
+      "5.8",
+      "7.4",
+      "**10.0**",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "OCI growth",
+      "+68%",
+      "+93%",
+      "+121%",
+      "**+146%**",
+      "—"
+     ],
+     "cls": "sub"
+    },
+    {
+     "cells": [
+      "Cloud applications (SaaS)",
+      "3.9 `[Derived]`",
+      "4.1",
+      "4.2",
+      "4.3",
+      "n/d"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Software (license and support)",
+     "5.8 `[Derived]`",
+     "6.8",
+     "5.5",
+     "5.6 (−4%)",
+     "n/d"
+    ],
+    [
+     "Hardware and services",
+     "2.2 `[Derived]`",
+     "2.4",
+     "2.2",
+     "2.1",
+     "n/d"
+    ],
+    [
+     "Non-GAAP operating margin",
+     "≈42%",
+     "45%",
+     "42%",
+     "42%",
+     "'somewhat lower'"
+    ],
+    [
+     "Non-GAAP EPS",
+     "$2.26 (incl. Ampere gain)",
+     "$2.11",
+     "$1.92",
+     "**$2.04**",
+     "$2.03–2.11"
+    ],
+    [
+     "Operating cash flow",
+     "2.07 `[Derived]`",
+     "14.6 `[Derived]`",
+     "23.10",
+     "6.4",
+     "—"
+    ],
+    [
+     "Capex",
+     "12.0 `[Derived]`",
+     "n/r",
+     "28.5",
+     "**30.8**",
+     "FY ≈$90–95B"
+    ],
+    {
+     "cells": [
+      "Free cash flow",
+      "≈−10.0",
+      "n/r",
+      "−5.4",
+      {
+       "v": "**−24.4**",
+       "cls": "neg"
+      },
+      "2H ≈−5"
+     ],
+     "cls": "tot"
+    },
+    [
+     "RPO",
+     "523",
+     "638",
+     "664",
+     {
+      "v": "**638**",
+      "cls": "neg"
+     },
+     "—"
+    ],
+    [
+     "Diluted shares (B)",
+     "≈2.90",
+     "≈2.93",
+     "3.00",
+     "≈3.08 `[Derived]`",
+     "≈3.15"
+    ]
+   ],
+   "note": "Sources: Oracle Q2 FY2027 release (Dec 14, 2026), Q1 FY2027 release (Sep 10, 2026), Q4 FY2026 release (Jun 10, 2026); RPO and operating cash flow from SEC XBRL company facts. `[Derived]` cells are backed out of year-over-year growth rates or year-to-date cash flow and are approximate. Q2 FY2026 non-GAAP EPS included a $2.7B pre-tax gain on the Ampere sale. n/r = not reported; n/d = not disclosed."
+  },
+  "drivers": {
+   "columns": [
+    "Unit",
+    "~What it is",
+    "~FY2026",
+    "~Now",
+    "~How it grows"
+   ],
+   "rows": [
+    [
+     "Gigawatt of AI capacity (OCI)",
+     "GPU clusters rented under multi-year take-or-pay contracts, mostly to model labs",
+     "OCI $18.1B revenue",
+     "Abilene: 455,000 GB200s on 832 MW, fully delivered; 850 MW and 300,000+ GPUs added in Q1 FY2027 alone",
+     "More gigawatts × revenue per gigawatt (≈$12–13B a year at contract rates `[Estimate]`) × utilization (97.9% in Q1)"
+    ],
+    [
+     "Database customer",
+     "Oracle Database on premises, in OCI, and now inside Azure, Google Cloud and AWS",
+     "Support ≈$19B; license ≈$5B `[Derived]`",
+     "Multicloud database +208% in Q2; database revenue +24%",
+     "Migration of the installed base to cloud consumption; price per core"
+    ],
+    [
+     "Application subscriber",
+     "Fusion ERP/HCM, NetSuite, Oracle Health (Cerner)",
+     "SaaS $15.9B (+11%)",
+     "SaaS $4.3B a quarter (+10%); Fusion tokens >1 trillion, +41% q/q",
+     "Seats × price, plus consumption-priced AI agents"
+    ]
+   ],
+   "note": "Sources: Q4 FY2026, Q1 and Q2 FY2027 releases and calls. Revenue per gigawatt is the author's estimate from the reported ≈$300B, ≈4.5 GW, five-year OpenAI contract (WSJ, Sep 2025) and is illustrative only."
+  },
+  "unit": {
+   "columns": [
+    "Per gigawatt of AI capacity, $B a year",
+    "Contract today",
+    "Renewal at −25% price",
+    "30% of capacity idle",
+    "Customer brings the chips"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "13.0",
+     "9.8",
+     "9.1",
+     "5.0"
+    ],
+    [
+     "Upfront capex funded by Oracle",
+     "40",
+     "40",
+     "40",
+     "12"
+    ],
+    [
+     "Depreciation (GPUs over 6 years, plant over 15)",
+     "5.6",
+     "5.6",
+     "5.6",
+     "1.0"
+    ],
+    [
+     "Power, leases, people and network",
+     "3.0",
+     "3.0",
+     "2.6",
+     "2.0"
+    ],
+    {
+     "cells": [
+      "Operating profit",
+      "**4.4**",
+      "1.2",
+      {
+       "v": "0.9",
+       "cls": "neg"
+      },
+      "2.0"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Operating margin",
+     "34%",
+     "12%",
+     "10%",
+     "40%"
+    ],
+    [
+     "Pre-tax return on Oracle's capital",
+     "11%",
+     "3%",
+     {
+      "v": "2%",
+      "cls": "neg"
+     },
+     "17%"
+    ],
+    [
+     "Interest on the capital at 6% if debt-funded",
+     "2.4",
+     "2.4",
+     "2.4",
+     "0.7"
+    ],
+    [
+     "Compare: reported",
+     "Non-GAAP operating margin 42% for all of Oracle in Q2; AI infrastructure gross margin target 30–40% (Oct 2025)",
+     "—",
+     "—",
+     "Maxson: ≈$45B of customer-provided hardware in the plan"
+    ]
+   ],
+   "note": "Illustrative, author's estimates `[Estimate]` except the comparison row. Capex of ≈$40B per gigawatt assumes Oracle buys GPUs, networking and fit-out and leases the shell and power; the bring-your-own column assumes the customer supplies GPUs and Oracle earns a hosting fee. Six-year GPU lives are Oracle's policy for servers; a shorter economic life would cut every column."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "~What it is",
+    "~Size (FY2027E)",
+    "~Exposure to the AI-credit risk"
+   ],
+   "rows": [
+    [
+     "1. Database support and license",
+     "Maintenance on decades of installed Oracle Database and middleware",
+     "≈$22B revenue at ≈75–80% margin `[Estimate]`; most of the profit",
+     "**Low**: mission-critical; the risk is slow erosion and AI-written migrations, not a cliff"
+    ],
+    [
+     "2. Applications (SaaS) and multicloud database",
+     "Fusion, NetSuite, Oracle Health; Oracle Database inside Azure, Google Cloud, AWS",
+     "≈$18B SaaS +10%; multicloud database +208%",
+     "**Low to medium**: seat-based SaaS faces AI-agent disruption; multicloud is a capital-light win"
+    ],
+    [
+     "3. OCI general-purpose cloud",
+     "Enterprise compute and storage, often next to the database",
+     "Part of OCI; not split out",
+     "**Medium**: shares data centers and capital with ring 4"
+    ],
+    [
+     "4. AI training and inference capacity",
+     "GPU clusters for OpenAI, Meta, Google, xAI and others",
+     "Most of ≈$41B OCI and nearly all of the $638B RPO",
+     "**High**: about half the RPO is one customer that does not yet earn a profit; funded by debt, leases and vendor credit"
+    ]
+   ],
+   "note": "Sources: Q2 FY2027 release and call; S&P estimate that about half of RPO is OpenAI (Jul 2026). Ring margins are author's estimates."
+  },
+  "deals": {
+   "columns": [
+    "Year",
+    "Deal",
+    "Price",
+    "~What happened",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "FY2017",
+     "NetSuite",
+     "$9.3B",
+     "Became Oracle's mid-market ERP; now a growth line inside SaaS",
+     "Good"
+    ],
+    [
+     "FY2023",
+     "Cerner (Oracle Health)",
+     "$28.3B",
+     "Added ≈$62B of total goodwill to the balance sheet; health revenue has grown slowly and Oracle is rebuilding the EHR on OCI",
+     "Poor so far"
+    ],
+    [
+     "FY2026",
+     "Ampere stake sold to SoftBank",
+     "$2.7B pre-tax gain",
+     "Exited a chip bet that had needed funding",
+     "Good"
+    ],
+    [
+     "FY2026–27",
+     "OpenAI / Stargate capacity (≈$300B reported, ≈4.5 GW)",
+     "Funded by Oracle capex, leases and partners",
+     "Abilene delivered; the contract is about half the RPO; S&P cut Oracle to BBB- citing 'extreme customer concentration'",
+     "Too early"
+    ]
+   ],
+   "note": "Sources: Oracle 10-K filings; Ampere gain from the Q2 FY2027 release (prior-year comparison); OpenAI contract value as reported by WSJ (Sep 2025), not confirmed by Oracle; S&P action per press reports (Jul 9, 2026)."
+  },
+  "capalloc": {
+   "columns": [
+    "$B, except per share",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026",
+    "1H FY2027",
+    "Cumulative FY2022–26"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "42.44",
+     "49.95",
+     "52.96",
+     "57.40",
+     "**67.36**",
+     "41.44",
+     "—"
+    ],
+    [
+     "Growth",
+     "+5%",
+     "+18%",
+     "+6%",
+     "+8%",
+     "+17%",
+     "+34%",
+     "—"
+    ],
+    [
+     "Diluted EPS (GAAP)",
+     "$2.41",
+     "$3.07",
+     "$3.71",
+     "$4.34",
+     "**$5.83**",
+     "$1.56 + $1.58",
+     "—"
+    ],
+    [
+     "Operating cash flow",
+     "9.54",
+     "17.17",
+     "18.67",
+     "20.82",
+     "31.98",
+     "29.5",
+     "98.18"
+    ],
+    [
+     "SBC",
+     "2.61",
+     "3.55",
+     "3.97",
+     "4.67",
+     "4.81",
+     "≈2.3",
+     "19.61"
+    ],
+    [
+     "Capex",
+     "4.51",
+     "8.70",
+     "6.87",
+     "21.22",
+     "**55.66**",
+     "**59.3**",
+     "96.96"
+    ],
+    {
+     "cells": [
+      "Free cash flow",
+      "5.03",
+      "8.47",
+      "11.81",
+      {
+       "v": "−0.39",
+       "cls": "neg"
+      },
+      {
+       "v": "**−23.69**",
+       "cls": "neg"
+      },
+      {
+       "v": "**−29.8**",
+       "cls": "neg"
+      },
+      "**1.22**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "FCF margin",
+     "12%",
+     "17%",
+     "22%",
+     "−1%",
+     "−35%",
+     "−72%",
+     "—"
+    ],
+    [
+     "Dividends",
+     "3.46",
+     "3.67",
+     "4.39",
+     "4.74",
+     "5.72",
+     "≈3.1",
+     "21.98"
+    ],
+    [
+     "Buybacks",
+     "16.25",
+     "1.30",
+     "1.20",
+     "0.60",
+     "0.10",
+     "0",
+     "19.45"
+    ],
+    [
+     "Acquisitions",
+     "—",
+     "≈28.3 (Cerner)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "≈28.3"
+    ],
+    [
+     "Equity issued",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     {
+      "v": "**≈30**",
+      "cls": "neg"
+     },
+     "—"
+    ],
+    [
+     "Total debt (year end)",
+     "75.86",
+     "90.48",
+     "86.87",
+     "92.57",
+     "129.54",
+     "≈135 `[Derived]`",
+     "—"
+    ],
+    [
+     "Diluted shares (B)",
+     "2.786",
+     "2.766",
+     "2.823",
+     "2.866",
+     "2.914",
+     "≈3.08",
+     "—"
+    ]
+   ],
+   "note": "Sources: SEC XBRL company facts (FY2022–FY2026); Q1 and Q2 FY2027 releases. 1H FY2027 equity: about $20B at-the-market in Q1 (ERP Today) and $10B (86.2M shares at $116) in Q2 (release). Debt at Q2 is the FY2026 figure plus $10B of Q2 notes, less maturities, approximate."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size (FY2026)",
+    "~What it pays for",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "**Co-CEO one-time option grants** (Magouyrk, Sicilia), 80% of the award",
+     "$250M and $100M target; grant-date fair value $621.7M for Magouyrk",
+     "Time-vested options struck at $308.46, the price on the September 2025 appointment",
+     "Under water: the stock is $98.60"
+    ],
+    [
+     "**Performance options**, 20% of the award",
+     "Part of the above",
+     "Non-GAAP revenue: vesting starts at $100B by FY2028, full at $125B, 200% cap at $250B",
+     "Unearned; FY2026 revenue $67.4B, FY2027 guide >$90B"
+    ],
+    [
+     "**Annual cash bonus**",
+     "None paid for FY2025",
+     "—",
+     "—"
+    ],
+    [
+     "**Return on invested capital**",
+     "**0%**",
+     "No ROIC, free-cash-flow or per-share metric anywhere in the plan",
+     "—"
+    ],
+    [
+     "**Ownership**",
+     "Ellison is the largest stockholder; 413M shares pledged against personal loans (Sep 21, 2026), exempt from the anti-pledging policy",
+     "—",
+     "Say-on-pay ≈82% in favor (2025)"
+    ]
+   ],
+   "note": "Source: Oracle DEF 14A filed Sep 25, 2026 (via Calcalist and StockTitan summaries; compensation totals from the Summary Compensation Table)."
+  },
+  "promises": {
+   "columns": [
+    "~Promised",
+    "Where, when",
+    "~Outcome"
+   ],
+   "rows": [
+    [
+     "OCI revenue of about $18B in FY2026, on the way to $144B in FY2030",
+     "Q1 FY2026 call, Sep 9, 2025",
+     "✅ $18.1B delivered (+77%)"
+    ],
+    [
+     "FY2026 capex of about $35B",
+     "Q1 FY2026 call, Sep 2025",
+     "🔴 $55.7B spent; FY2027 guide raised to $90–95B; free cash flow went from +$11.8B (FY2024) to −$23.7B"
+    ],
+    [
+     "FY2030: revenue $225B, EPS $21, OCI ≈$166B; AI infrastructure gross margin 30–40%",
+     "Financial analyst meeting, Oct 16, 2025; revenue target reaffirmed Oct 28, 2026 and Dec 14, 2026",
+     "🟡 Revenue on track so far (FY2027 guided above $90B); EPS now spread over ≈8% more shares; the AI margin is not disclosed"
+    ]
+   ],
+   "note": "Sources: Oracle calls and releases; Motley Fool (Oct 17, 2025) for the October 2025 targets; Investor Day transcript (Oct 28, 2026)."
+  },
+  "five_year": {
+   "columns": [
+    "$B, except per share",
+    "FY2022",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "42.44",
+     "49.95",
+     "52.96",
+     "57.40",
+     "**67.36**"
+    ],
+    [
+     "Operating income (GAAP)",
+     "10.93",
+     "13.09",
+     "15.35",
+     "17.68",
+     "20.61"
+    ],
+    [
+     "Operating margin",
+     "25.7%",
+     "26.2%",
+     "29.0%",
+     "30.8%",
+     "30.6%"
+    ],
+    [
+     "Net income (GAAP)",
+     "6.72",
+     "8.50",
+     "10.47",
+     "12.44",
+     "17.09"
+    ],
+    [
+     "Diluted EPS",
+     "$2.41",
+     "$3.07",
+     "$3.71",
+     "$4.34",
+     "$5.83"
+    ],
+    [
+     "Operating cash flow",
+     "9.54",
+     "17.17",
+     "18.67",
+     "20.82",
+     "31.98"
+    ],
+    {
+     "cells": [
+      "Free cash flow",
+      "5.03",
+      "8.47",
+      "11.81",
+      "−0.39",
+      {
+       "v": "**−23.69**",
+       "cls": "neg"
+      }
+     ],
+     "cls": "tot"
+    },
+    [
+     "FCF conversion (FCF ÷ net income)",
+     "75%",
+     "100%",
+     "113%",
+     "−3%",
+     {
+      "v": "−139%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Depreciation",
+     "1.97",
+     "2.53",
+     "3.13",
+     "3.87",
+     "7.62"
+    ],
+    [
+     "Capex ÷ depreciation",
+     "2.3×",
+     "3.4×",
+     "2.2×",
+     "5.5×",
+     "7.3×"
+    ],
+    [
+     "SBC",
+     "2.61",
+     "3.55",
+     "3.97",
+     "4.67",
+     "4.81"
+    ],
+    [
+     "SBC % of revenue",
+     "6.2%",
+     "7.1%",
+     "7.5%",
+     "8.1%",
+     "7.1%"
+    ],
+    [
+     "SBC ÷ owner earnings (net income)",
+     "39%",
+     "42%",
+     "38%",
+     "38%",
+     "28%"
+    ],
+    [
+     "Buybacks ÷ SBC",
+     "6.2×",
+     "0.4×",
+     "0.3×",
+     "0.1×",
+     "0.0×"
+    ],
+    {
+     "cells": [
+      "Invested capital (equity + debt + leases − cash) `[Derived]`",
+      "51.9",
+      "86.6",
+      "92.7",
+      "115.7",
+      "171.0"
+     ],
+     "cls": "grp"
+    },
+    [
+     "ROIC (NOPAT at 16% tax ÷ year-end IC) `[Derived]`",
+     "17.7%",
+     "12.7%",
+     "13.9%",
+     "12.8%",
+     {
+      "v": "10.1%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "ROIIC, 3 years (FY2023→FY2026) `[Derived]`",
+     "—",
+     "—",
+     "—",
+     "—",
+     {
+      "v": "7.5%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Reinvestment rate ((capex − depreciation) ÷ NOPAT) `[Derived]`",
+     "—",
+     "56%",
+     "29%",
+     "117%",
+     {
+      "v": "278%",
+      "cls": "neg"
+     }
+    ],
+    [
+     "Net debt ÷ EBITDA",
+     "3.9×",
+     "4.2×",
+     "3.6×",
+     "3.4×",
+     "3.3×"
+    ],
+    [
+     "Interest coverage (EBIT ÷ interest)",
+     "4.0×",
+     "3.7×",
+     "4.4×",
+     "4.9×",
+     "4.5×"
+    ],
+    [
+     "Diluted shares (B)",
+     "2.786",
+     "2.766",
+     "2.823",
+     "2.866",
+     "2.914"
+    ],
+    [
+     "Net share change",
+     "−8%",
+     "−0.7%",
+     "+2.1%",
+     "+1.5%",
+     "+1.7%"
+    ],
+    [
+     "RPO (year end)",
+     "46.6",
+     "67.9",
+     "97.9",
+     "137.8",
+     "**638.0**"
+    ]
+   ],
+   "note": "Source: SEC XBRL company facts; ratios `[Derived]`. Invested capital uses total equity, total debt, operating lease liabilities and cash; it includes ≈$62B of goodwill, mostly Cerner. FY2026 net income includes the $2.7B pre-tax Ampere gain. Net debt ÷ EBITDA excludes leases (with leases FY2026 is ≈4.3×). Cycle position: early in Oracle's own build-out and late in the industry's capex upswing; depreciation lags capex by one to two years, so FY2026 margins flatter the steady state."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "~Contribution now",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "AI infrastructure spending; five hyperscalers' CY2027 capex ≈$900B consensus",
+     "2–5 yrs",
+     "Bespoke, Jun 22, 2026",
+     "'demand continues to outpace supply' (Maxson)",
+     "Proven; cyclical"
+    ],
+    [
+     "Share gain",
+     "OCI from a niche to a top-four AI capacity provider",
+     "3–5 yrs",
+     "OCI +146%; $42B new contracts in Q2 (Google, Meta and others)",
+     "OCI ≈$166B by FY2030",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "Negative in AI: customer-provided hardware lowers revenue per gigawatt",
+     "—",
+     "≈$45B of bring-your-own hardware in the plan",
+     "'nothing new' on the revenue gap (Maxson)",
+     "Reversing"
+    ],
+    [
+     "Attach and new products",
+     "Multicloud database, AI agents in Fusion",
+     "5+ yrs",
+     "Multicloud database +208%; Fusion tokens +41% q/q",
+     "Consumption pricing; 'AI is the UI' (Sicilia)",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "Sovereign and regional clouds",
+     "3–5 yrs",
+     "Not quantified",
+     "Dedicated regions",
+     "Option"
+    ],
+    [
+     "M&A",
+     "None planned; balance sheet is committed",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Margin",
+     "Negative near term: depreciation and site ramps",
+     "2–3 yrs",
+     "Q3–Q4 margin guided 'somewhat lower'",
+     "AI gross margin 30–40% at maturity",
+     "Option"
+    ],
+    [
+     "Share count",
+     "Negative: diluted shares ≈+6% in 1H FY2027",
+     "Ongoing",
+     "$30B equity in 1H FY2027",
+     "Raises capped at $20B through FY2030",
+     "Reversing"
+    ]
+   ],
+   "note": "Sources: Oracle releases and calls; Bespoke Closer (Jun 22, 2026) for consensus capex."
+  },
+  "moat": {
+   "columns": [
+    "Read",
+    "Call",
+    "~Evidence"
+   ],
+   "rows": [
+    [
+     "Mechanism",
+     "**Switching costs** in database and ERP (decades of schemas, PL/SQL and integrations); **none yet** in GPU rental, where the product is a commodity hour of compute",
+     "Support revenue roughly flat for years with little churn; GPU capacity is also sold by Microsoft, Google, Amazon, CoreWeave, Nebius and SpaceX"
+    ],
+    [
+     "Trend",
+     "**Stable in database; narrowing in applications; untested in AI**",
+     "Multicloud database +208% widens reach; SaaS growth stuck at ≈10% while AI agents threaten seat pricing; AI capacity margins undisclosed"
+    ],
+    [
+     "Profit pool",
+     "In an AI gigawatt Nvidia takes most of the margin; Oracle earns a landlord's spread on borrowed money",
+     "Nvidia ≈70%+ gross margin vs Oracle's 30–40% AI gross margin target"
+    ],
+    [
+     "Customer",
+     "Database: every large enterprise and government; AI: a handful of labs and hyperscalers, half of RPO from one",
+     "S&P 'extreme customer concentration risk' (Jul 2026)"
+    ]
+   ],
+   "note": "Sources: Oracle filings and calls; Nvidia filings; S&P via press reports."
+  },
+  "competitors": {
+   "columns": [
+    "Oracle business",
+    "~Main competitors",
+    "~Oracle's edge",
+    "Threat"
+   ],
+   "rows": [
+    [
+     "AI capacity (OCI)",
+     "Azure, AWS, Google Cloud, CoreWeave, Nebius, SpaceX/xAI compute",
+     "Speed of build, RDMA networking, willingness to take on a single large tenant",
+     "High"
+    ],
+    [
+     "Database",
+     "AWS Aurora and RDS, Google AlloyDB, Microsoft SQL Server, PostgreSQL, Snowflake and Databricks for analytics",
+     "Installed base and now availability inside every major cloud",
+     "Medium"
+    ],
+    [
+     "Applications",
+     "SAP, Workday, Salesforce, Epic (health), Microsoft Dynamics; AI-agent startups",
+     "Suite breadth and the database underneath",
+     "Medium, rising"
+    ]
+   ],
+   "note": "Author's read from company filings and the Q2 FY2027 call."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **OpenAI cannot pay for what it signed**, or renegotiates; about half of RPO",
+     "Critical",
+     "25–35%",
+     "**Partly**: the Bear has half the RPO never converting",
+     "Current RPO misses, or RPO keeps falling (test 1)"
+    ],
+    [
+     "⚠️ **Funding spiral**: BBB- with stable outlook since Jul 9, 2026; 5-year CDS ≈260bp in Oct 2026, about 5× mid-2025, after the widest level since the financial crisis in Dec 2025",
+     "Critical",
+     "20%",
+     "**Partly**: the Bear has 3% annual dilution",
+     "More equity or a junk rating (test 2)"
+    ],
+    [
+     "⚠️ **GPU economics**: renewals reprice lower and six-year depreciation proves too long",
+     "High",
+     "Live",
+     "**Partly**: the Base OCI margin is 18%, below management's 30–40% gross margin",
+     "Operating margin below 38% (test 3)"
+    ],
+    [
+     "**Site delays and partner pullbacks**: New Mexico and Wisconsin delays; Blue Owl exited a Michigan site for OpenAI (Dec 2025)",
+     "Medium",
+     "Live",
+     "Yes, in the Base's two-year slip",
+     "Another flagship site slips a year"
+    ],
+    [
+     "**AI agents erode seat-based SaaS and license**",
+     "Medium",
+     "Live",
+     "Mostly: applications grow 2.3% in the Base",
+     "SaaS growth below 5%"
+    ],
+    [
+     "**Founder pledging**: 413M shares pledged by Ellison",
+     "Medium",
+     "Low",
+     "No",
+     "A margin call during a drawdown"
+    ]
+   ],
+   "note": "Item 1A risks filtered for materiality (R11). Sources: Q2 FY2027 call; S&P via press reports; Bespoke Closers (Dec 11, 2025; Oct 13, 2026) and 'Oracle Pain Continues' (Dec 17, 2025); DEF 14A (Sep 25, 2026). Reflexive loop: a falling stock makes equity funding costlier, which pushes Oracle toward debt and a weaker rating, which widens spreads and lowers the stock again; the $20B cap and customer-funded hardware are management's answer. Ruin path: an OpenAI default during a credit squeeze, with ≈$135B of debt and large lease commitments; unlikely, but not zero."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Late Dec 2026",
+     "Q2 FY2027 10-Q: current RPO, lease commitments not yet commenced",
+     "Test 1; how much of the backlog lands in the next twelve months"
+    ],
+    [
+     "📅 Ongoing",
+     "OpenAI funding rounds and any IPO filing",
+     "The ability of Oracle's largest customer to pay"
+    ],
+    [
+     "📅 ~Mid-Mar 2027",
+     "Q3 FY2027 results",
+     "RPO growth, Shackelford ramp, margins (tests 1 and 3)"
+    ],
+    [
+     "📅 Open",
+     "S&P and Moody's reviews",
+     "Investment grade is the line (test 2)"
+    ],
+    [
+     "📅 ~Mid-Jun 2027",
+     "Q4 FY2027 results and FY2028 outlook, capex",
+     "Free cash flow path to positive in 2H FY2028 (test 2)"
+    ]
+   ],
+   "note": "Dates are estimates from Oracle's usual calendar."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$98.60 close Dec 14, 2026; 52-week range $92.27–$250.25; −61% from the 52-week high and −70% from the $328.33 all-time closing high (Sep 10, 2025); YTD −48.7%; trailing P/E 16.8×"
+    ],
+    [
+     "Technicals (Bespoke)",
+     "Steady downtrend all year and oversold for months, but the 14-day RSI has not hit oversold in almost 100 days and MACD shows no turn: no capitulation signal (Closer, Dec 14, 2026). Eleven drops of 5%+ in 100 trading days by Dec 17, 2025, more than in the financial crisis"
+    ],
+    [
+     "Analysts",
+     "Mean one-year target $222.45, range $100–$400 `[Analyst consensus]`; Stephens upgraded to Overweight, $213 (Nov 2, 2026)"
+    ],
+    [
+     "Short interest",
+     "Not refreshed this ingest; the free sources found were stale `[link pending]`"
+    ],
+    [
+     "Insiders (90 days)",
+     "Form 4s not pulled this ingest `[link pending]`; Ellison's 413M pledged shares are the standing item"
+    ],
+    [
+     "BAIT",
+     "Behavioral Strong (a 70% drawdown in a $300B company, momentum sellers); Analytical Moderate (the market may be anchoring on the RPO headline rather than current RPO and customer-funded capex); Informational Weak; Technical Weak"
+    ]
+   ],
+   "note": "Sources: Yahoo Finance (Dec 14–15, 2026); Dow Jones Data Talk (Nov 25, 2026); Bespoke as cited."
+  }
+ },
+ "charts": {
+  "since_chatgpt": {
+   "type": "line",
+   "file": "series/since_chatgpt.json",
+   "baseline": 100,
+   "yTicks": [
+    0,
+    100,
+    200,
+    300,
+    400
+   ],
+   "tableEvery": 6,
+   "names": {
+    "ORCL": "Oracle",
+    "MSFT": "Microsoft",
+    "SPY": "S&P 500"
+   },
+   "aria": "Total return index from November 2022 = 100 for Oracle, Microsoft and the S&P 500, monthly",
+   "note": "Total return, month-end, November 2022 (ChatGPT's launch month) = 100, through December 14, 2026. Oracle's index peaked at 351 in September 2025 and stands at 125. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "rev_mix": {
+   "type": "bar100",
+   "keys": [
+    "Cloud infrastructure (OCI)",
+    "Cloud applications (SaaS)",
+    "Software, hardware and services"
+   ],
+   "unit": "$B",
+   "valueLabel": "Revenue",
+   "prefix": "$",
+   "suffix": "B",
+   "rows": [
+    {
+     "label": "FY2025",
+     "values": [
+      10.2,
+      14.3,
+      32.9
+     ]
+    },
+    {
+     "label": "FY2026",
+     "values": [
+      18.1,
+      15.9,
+      33.4
+     ]
+    },
+    {
+     "label": "1H FY2027",
+     "values": [
+      17.4,
+      8.5,
+      15.5
+     ]
+    }
+   ],
+   "aria": "Share of revenue by line, FY2025 to 1H FY2027",
+   "note": "Share of revenue. FY2025 OCI and SaaS backed out of FY2026 growth rates `[Derived]`. Sources: Oracle Q4 FY2026, Q1 and Q2 FY2027 releases."
+  }
+ },
+ "return_math": {
+  "price_implied": "At 10%, spot needs EPS of [[Priced-in.eps]] in FY2032 at 14×, a little below my Base ([[Base.eps]]). At 13% it needs [[Hurdle.eps]], almost exactly my Base.",
+  "epv": "Earnings power with no growth: FY2027 operating income before amortization of ≈$31.7B `[Derived]`, taxed at 19% and capitalized at 9%, is ≈$285B, less ≈$98B of net debt, ≈$60 a share. The database and applications business alone (≈$23B of operating income) is worth ≈$207B before debt, ≈$35 a share after it. The Bear ([[Bear.value]]) sits below today's earnings power, because it assumes the AI capacity earns almost nothing on capital that is already spent.",
+  "base_rate": "FY2027 revenue of ≈$90B sits in the >$25B bucket. The Bull's ≈26% nominal growth (≈23% real) was achieved over five years by about 1–2% of companies this size; the Base's ≈20% (≈17% real) by roughly 4%. Credit Suisse HOLT, 1950–2015 ([Base Rate Book](https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf)). The backlog makes these rates less unusual than they look, but backlog is not revenue. 3P: Bull Plausible, Base and Bear Probable.",
+  "terminal_growth": "Implied perpetual growth on earnings at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], all below the 4.92% ten-year Treasury yield.",
+  "year_ten": "In the Base, Oracle is still growing at year ten, but slowly: AI capacity becomes a utility-like rental business refreshed every five to six years, and growth comes from the database moving into every cloud. The 14× multiple is carried by cash flow once capex falls to replacement levels, not by growth.",
+  "rr_note": " The R/R looks generous because the Bull is management's own plan a year late; the Bear is not a bankruptcy but a decade of low returns on capital already spent.",
+  "note": "Computed rows come from model.json. EPS is after stock compensation and before intangible amortization, close to GAAP; Oracle's non-GAAP EPS (guided above $8.10 for FY2027) excludes ≈$5B of SBC. Segment margins are author's estimates `[Estimate]`; Oracle does not report OCI profit."
+ },
+ "sources": [
+  {
+   "label": "Q2 FY2027 earnings release (Dec 14, 2026)",
+   "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+  },
+  {
+   "label": "Q2 FY2027 earnings call transcript (Investing.com)",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060"
+  },
+  {
+   "label": "Q2 FY2027 earnings call transcript (Benzinga)",
+   "url": "https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript"
+  },
+  {
+   "label": "Q1 FY2027 earnings release (Sep 10, 2026)",
+   "url": "https://investor.oracle.com/files/content_files/1q27-pressrelease-September_FINAL.pdf"
+  },
+  {
+   "label": "Q1 FY2027 results summary (ERP Today)",
+   "url": "https://erp.today/oracle-q1-fy27-results-664b-backlog-ai-contracts"
+  },
+  {
+   "label": "Q4 and FY2026 earnings release (Jun 10, 2026)",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+  },
+  {
+   "label": "FY2026 Form 10-K",
+   "url": "https://s23.q4cdn.com/440135859/files/doc_downloads/2026/09/10K_Bookmarked.pdf"
+  },
+  {
+   "label": "SEC XBRL company facts, Oracle (CIK 1341439)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json"
+  },
+  {
+   "label": "2026 proxy statement (DEF 14A, Sep 25, 2026)",
+   "url": "https://s23.q4cdn.com/440135859/files/doc_downloads/2026/09/Proxy-Statement-2026_Bookmarked.pdf"
+  },
+  {
+   "label": "Co-CEO equity awards (Calcalist)",
+   "url": "https://www.calcalistech.com/ctechnews/article/clab37g3t"
+  },
+  {
+   "label": "Proxy summary: pledged shares, say-on-pay (StockTitan)",
+   "url": "https://www.stocktitan.net/sec-filings/ORCL/def-14a-oracle-corp-definitive-proxy-statement-79178c066627.html"
+  },
+  {
+   "label": "Investor Day 2026 transcript (Oct 28, 2026)",
+   "url": "https://stockanalysis.com/stocks/orcl/transcripts/780561-investor-day-2026/"
+  },
+  {
+   "label": "FY2030 targets from the Oct 2025 analyst meeting (Motley Fool)",
+   "url": "https://www.fool.com/investing/2025/10/17/why-oracle-fell-hard-today/"
+  },
+  {
+   "label": "S&P cuts Oracle to BBB- (Jul 9, 2026)",
+   "url": "https://www.techceodaily.com/big-tech/oracle-credit-rating-cut-bbb-minus-openai"
+  },
+  {
+   "label": "Oracle down 8%, lowest close since May 2023 (Dow Jones, Nov 25, 2026)",
+   "url": "https://www.morningstar.com/news/dow-jones/202611254991/oracle-down-over-8-on-pace-for-lowest-close-since-may-2023-data-talk"
+  },
+  {
+   "label": "Yahoo Finance quote and statistics",
+   "url": "https://finance.yahoo.com/quote/ORCL/"
+  },
+  {
+   "label": "Bespoke, The Closer: Oracle (ORCL) Results (Dec 14, 2026)",
+   "url": "https://media.bespokepremium.com/uploads/2026/12/121426-The-Closer-Oracle-ORCL-Results-Loonie-Looming-Housing-–-43wrs7eh65u.pdf"
+  },
+  {
+   "label": "Bespoke, The Closer: Oracle Credit Spreads (Dec 11, 2025)",
+   "url": "https://media.bespokepremium.com/uploads/2025/12/121125-The-Closer-Oracle-Credit-Spreads-Trade-Postings-4tgfb66tg.pdf"
+  },
+  {
+   "label": "Bespoke, Oracle Pain Continues (Dec 17, 2025)",
+   "url": "https://www.bespokepremium.com/interactive/posts/think-big-blog/oracle-pain-continues"
+  },
+  {
+   "label": "Bespoke, Oracle and the Best and Worst Performers Since April 8th (Sep 10, 2025)",
+   "url": "https://www.bespokepremium.com/interactive/posts/think-big-blog/oracle-orcl-and-the-best-and-worst-performers-since-april-8th"
+  },
+  {
+   "label": "Bespoke, Q4 FY2026 conference call recap teaser (Jun 11, 2026)",
+   "url": "https://www.bespokepremium.com/interactive/posts/think-big-blog/q2-2026-earnings-conference-call-recaps-oracle-orcl"
+  },
+  {
+   "label": "Bespoke, Q3 FY2026 conference call recap teaser (Mar 11, 2026)",
+   "url": "https://www.bespokepremium.com/interactive/posts/think-big-blog/q1-2026-earnings-conference-call-recaps-oracle-orcl"
+  },
+  {
+   "label": "Credit Suisse HOLT, The Base Rate Book (2016)",
+   "url": "https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf"
+  }
+ ],
+ "vars": {}
+}

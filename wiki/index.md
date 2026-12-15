@@ -55,6 +55,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [NVDA](tickers/NVDA/NVDA.md) | Active | NVIDIA | Wide, narrowing at the largest buyers | Moderate | 2026-12-11 | 🟢 **Initiate (≤$159) / Add**. Halved since October on governance, SE Asia licensing and neocloud funding fears while the numbers held; Bear now 30%. PW EV $282: +125% up / −17% down |
 | [NXPI](tickers/NXPI/NXPI.md) | Active | NXP Semiconductors | Narrow, stable | Moderate | 2026-11-29 | 🟡 **Watch (≤$171) / Hold** — Q3 beat and a 59% margin guide confirmed the recovery, and a $5B buyback is authorized, but the price has paid for it. **PW EV $294: +16% up / −46% down.** |
 | [ONON](tickers/ONON/ONON.md) | Active | On Holding | Narrow | **Mod-High** | 2026-11-29 | 🟡 **Watch (≤$31) / Hold** — Margin proved full-price discipline; the Q3 beat leaned on one-time tariff refunds and growth is decelerating. $1B buyback authorized, unexecuted. **PW EV $57: +80% up / −32% down.** |
+| [ORCL](tickers/ORCL/ORCL.md) | Active | Oracle | Wide in database; none yet in AI rental | Moderate | 2026-12-15 | 🟡 **Watch (≤$98) / Hold** — A durable database franchise carrying a debt-funded GPU build whose backlog leans on OpenAI; priced right at the hurdle, fragile. **PW EV $165: +68% up / −56% down.** |
 | [PG](tickers/PG/PG.md) | Active | Procter & Gamble | Wide | Low-Moderate | 2026-11-29 | 🔴 **Watch (≤$104) / Trim** — Best volume quarter in four years, but the stock re-rated to 24.7× a guide that held while the cost bill rose 40%. **PW EV $171: −1% vs spot / −29% down.** |
 | [PEP](tickers/PEP/PEP.md) | Active | PepsiCo | Wide, narrowing | Moderate | 2026-10-14 | 🟡 **Watch / Hold** — Both Oct 8 tests failed: guidance cut to +1–2% core cc EPS, and NA snacks share gains still aren't paying. Clears 13% only at $117. **PW EV $175: +38% up / −10% down.** |
 | [RH](tickers/RH/RH.md) | Active | RH (Restoration Hardware) | Narrow | Moderate | 2026-11-29 | 🟡 **Watch (≤$106) / Hold** — Estates and post-peak capex drive a recovery the price mostly assumes; Q2 profit was half tariff refund, $2.4B of loans mature Oct 2028. **PW EV $196: +76% up / −84% down.** |
@@ -118,6 +119,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | NVDA | **$125.57** (12/10/26 close) | −48.4% (1st %ile) | Double (B+A; Mod) | 🟢 **Initiate (≤$159) / Add**; PW EV $282; 18.4%/yr vs 13% hurdle; R/R 19.0:1 |
 | NXPI | **$253.19** (11/27/26) | −25.5% | **None** | 🟡 **Watch (entry ≤$171) / Hold**; PW EV $294; 4.6%/yr vs 13% hurdle |
 | ONON | **$31.79** (11/27/26) | −37.8% (22nd %ile) | Double (B+A) | 🟡 **Watch (entry ≤$31) / Hold**; PW EV $57; 12.5%/yr vs 13% hurdle |
+| ORCL | **$98.60** (12/14/26) | −60.6% (4th %ile) | Double (B+A) | 🟡 **Watch (entry ≤$98) / Hold**; PW EV $165; 12.9%/yr vs 13% hurdle; probability-fragile |
 | PG | **$172.86** (11/27/26) | −1.0% (95th %ile) | Single (A, weak) | 🔴 **Watch (entry ≤$104) / Trim**; PW EV $171; 2.3%/yr vs 13% hurdle |
 | PEP | **$127.30** (10/13/26) | **−25.8%** (~8th %ile) | **Single (B)** | 🟡 **Watch / Hold**; entry ≤$117; PW EV $175; 11.3%/yr vs 13% hurdle |
 | RH | **$111.10** (11/27/26) | −53.6% (near 52-wk low) | Double (B-Strong, T-Mod via 35.6% short) | 🟡 **Watch (entry ≤$106) / Hold**; PW EV $196; 12.0%/yr vs 13% hurdle |
@@ -167,6 +169,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 ## Pending Data Gaps (flag for next session)
 
 | Ticker | Gap | Source Needed |
+| ORCL | First ingest from XBRL, releases and transcript extracts: 10-K text (Items 1, 1A, 7) not stored or diffed, Q2 FY2027 10-Q (current RPO, uncommenced leases) not yet filed, Form 4s and short interest not pulled, Bespoke call recaps are teasers at this tier (see `raw/ORCL/SOURCES.md`) | EDGAR 10-K/10-Q text; Form 4 XML; Fintel/NASDAQ short interest |
 |--------|-----|--------------|
 | PEP | 2026 DEF 14A incentive metrics and weightings (CD&A): SEC HTML truncates in the fetcher; SEC and IR PDFs exceed size limits or return 403 | Local parse of `pep_courtesy-pdf.pdf` (SEC accession 0001308179-26-000169) |
 | DKS | House of Sport / Field House capex per store and four-wall return (year-one sales and EBITDA margin now disclosed); Q3 FY2026 10-Q (share count, cash bridge); 2026 DEF 14A incentive weightings | Q3 10-Q (early Dec 2026); FY2026 10-K and 2027 proxy |

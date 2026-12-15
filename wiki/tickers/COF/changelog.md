@@ -4,6 +4,24 @@
 
 ---
 
+## [2026-12-15] — Rate-cap scenario analysis
+
+**Trigger**: Karthik asked how a cap could pass or fail and what each outcome does to the business. Sources: [AP via PBS, Dec 13](https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown); [56-seat Senate majority](https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-clinch-56-seat-senate-majority-with-peltolas-alaska-win-what-they-can--and-cant--do-next-184618858.html); [Morgan Stanley cap study summary](https://buynasdaq100.substack.com/p/why-morgan-stanley-says-a-20-card); [CFRA](https://www.cfraresearch.com/insights/proposed-10-credit-card-rate-cap-impact-analysis/).
+
+### Scorecard
+- Unchanged: all three tests 🟡 Pending.
+
+### Changed
+- Regulation section rewritten: Senate path (60 votes = all 56 Democrats + 4 Republicans; reconciliation likely fails the Byrd rule), legal durability, and five outcomes with odds, business effects, EPS and value.
+- Cap-weighted cross-check ~$287/share (13.6%/yr at $165.24), versus the model's $308. The gap is an explicit 8% on a permanent 10% cap.
+
+### Status
+- **Thesis**: Unchanged · **PW EV**: $308 (model) · **Verbs**: Initiate (≤ $182) / Add
+
+**Next trigger**: 📅 Warren bill text and Republican co-sponsors (Jan 2027); Q4 print (late Jan 2027).
+
+---
+
 ## [2026-12-15] — Strategy review; buyback input corrected
 
 **Trigger**: Review of management's own words since the Discover close ([Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/10/20/capital-one-cof-q3-2026-earnings-call-transcript/), [Q4 2025 call](https://www.fool.com/earnings/call-transcripts/2026/01/22/capital-one-cof-q4-2025-earnings-call-transcript), Barclays Sep 16, Goldman Sachs Dec 8) and of Bespoke's COF notes (Growth basket add Jul 15, 2026). Price $165.24 (Dec 15 intraday, [Yahoo Finance](https://finance.yahoo.com/quote/COF/)).

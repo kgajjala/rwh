@@ -144,7 +144,27 @@ Venture X and the large co-brands stay on Visa for now ([PaymentsJournal, Jul 22
 
 The 10-year Treasury is **5.06%** (FRED DGS10, Dec 1). The Fed hiked in September and again on Dec 9, to 4.00–4.25%. October card NCO was 4.02% and 30+ delinquency 3.87%, and Fairbank said on Dec 8 the trend "more looks like a stability rather than continuing improvement", with real wage growth turning negative ([Goldman Sachs conference, Dec 8](https://www.investing.com/news/transcripts/capital-one-at-goldman-sachs-conference-discover-deal-gains-pace-93CH-5074521)). History is a warning: in 2022, the first-hike year, COF lost ~30% versus AXP's ~10%.
 
-**Regulation.** In January the President proposed a one-year 10% APR cap. The stock fell 6.6% that day ([Finviz](https://finviz.com/news/274215/why-capital-one-cof-stock-is-trading-lower-today)). Average card APR is ~21%, so a binding cap would roughly halve lending margin. The odds changed in November: Democrats won both chambers, the President said he would work with them on a cap, and Sen. Warren, the likely Senate Banking chair, said she was ready to pass one. No bill has passed. A cap still needs 60 Senate votes or a reconciliation path, and the bank lobby argues it would cut credit to riskier borrowers. This is Test 3, and it is now the decisive variable.
+**Regulation.** In January the President proposed a one-year 10% APR cap, and the stock fell 6.6% that day ([Finviz](https://finviz.com/news/274215/why-capital-one-cof-stock-is-trading-lower-today)). The odds changed in November. Democrats will hold 56 Senate seats and about 259 House seats in January ([Yahoo News](https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-clinch-56-seat-senate-majority-with-peltolas-alaska-win-what-they-can--and-cant--do-next-184618858.html)). The President has said "I would do it." Sen. Warren, the likely Senate Banking chair, plans to introduce a cap in January ([AP via PBS, Dec 13](https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown)). Sen. Hawley co-wrote the 10% Sanders bill ([S.381](https://www.congress.gov/bill/119th-congress/senate-bill/381/history)) and had earlier proposed an 18% cap. This is Test 3, and it is now the decisive variable.
+
+*How it could pass.* The House is not the obstacle; the Senate filibuster is. Cloture needs 60 votes, which means all 56 Democrats plus four Republicans. Hawley is one, and a President who campaigns on the cap can supply others. Reconciliation would avoid the filibuster, but under the Byrd rule a rate cap's budget effect is "merely incidental," so I'd expect it to be struck. A must-pass vehicle (appropriations, the debt limit) is the other route. A statute would survive in court: state usury limits are old law, and national-bank rate exportation rests on a statute Congress can amend. A cap by executive order or CFPB rule would not survive, and CFRA judges the President lacks the authority ([CFRA](https://www.cfraresearch.com/insights/proposed-10-credit-card-rate-cap-impact-analysis/)).
+
+*Why it might not.* Moderate Democrats and most Republicans have voted down every cap since the 1990s. A one-year 10% cap invites the lobby's strongest argument: that issuers would close millions of subprime accounts before an election. Former Sen. Toomey, opposing it, still called passage "extremely plausible." Morgan Stanley's issuer study treats 10% as very unlikely ([summary](https://buynasdaq100.substack.com/p/why-morgan-stanley-says-a-20-card)).
+
+*What each outcome does to Capital One* [Estimate, calibrated to Morgan Stanley's 2027 EPS estimates for COF: −16% at a 25% cap and −54% at 20% before cost offsets, −8% and −27% after]:
+
+| Scenario | Odds | Card economics | Credit and volume | Network and Brex | EPS vs. no cap | Value/share 2031 |
+|---|---|---|---|---|---|---|
+| A. Nothing passes by end-2028 | 50% | Unchanged | Unchanged | Unchanged | — | ~$350 (Bull/Base/credit-Bear mix) |
+| B. Compromise: cap ≥ 24% or limited to new accounts, or fee and disclosure rules instead | 20% | Yield −1 to −2 pts on the highest-APR balances | Some subprime line cuts | No effect | −5 to −15% | ~$290 |
+| C. One-year 10% cap on new balances, then sunset | 10% | New-balance yields reset for a year; back book grandfathered | Sharp subprime origination halt; purchase volume −5–10% | Network volume dips; Brex untouched (business cards are outside consumer-credit caps) | ~−40% for one year | ~$270 (one lost year plus extension risk) |
+| D. Permanent cap at 15–18% | 12% | Card NII −20–30%; rewards and marketing cut; annual fees rise | Below-660 FICO originations mostly stop; losses fall | Fewer accounts on Discover rails; Brex and debit become a bigger share | −35 to −50% after offsets | ~$160 |
+| E. Permanent cap at 10% | 8% | Revolving lending economics broken | Card book shrinks toward prime transactors | Network scale thesis set back years | −60 to −80% | ~$95 (near tangible book) |
+
+These odds weight to about **$287 a share**, against $308 from the three-case model. The difference is the explicit 8% on scenario E, which the model leaves to the Exit trigger. Even so, at $165 that is **13.6%/yr**, still above the hurdle. The cap is priced, but not as a certainty. The tells, in order, are:
+- the bill text: level, sunset, new versus existing balances;
+- the number of Republican co-sponsors (four are needed);
+- whether Sen. Thune grants floor time or the cap rides a must-pass bill;
+- a Senate Banking markup date.
 
 ## Management, Capital Allocation and Incentives
 

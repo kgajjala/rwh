@@ -148,19 +148,33 @@ The 10-year Treasury is **5.06%** (FRED DGS10, Dec 1). The Fed hiked in Septembe
 
 *How it could pass.* The House is not the obstacle; the Senate filibuster is. Cloture needs 60 votes, which means all 56 Democrats plus four Republicans. Hawley is one, and a President who campaigns on the cap can supply others. Reconciliation would avoid the filibuster, but under the Byrd rule a rate cap's budget effect is "merely incidental," so I'd expect it to be struck. A must-pass vehicle (appropriations, the debt limit) is the other route. A statute would survive in court: state usury limits are old law, and national-bank rate exportation rests on a statute Congress can amend. A cap by executive order or CFPB rule would not survive, and CFRA judges the President lacks the authority ([CFRA](https://www.cfraresearch.com/insights/proposed-10-credit-card-rate-cap-impact-analysis/)).
 
-*Why it might not.* Moderate Democrats and most Republicans have voted down every cap since the 1990s. A one-year 10% cap invites the lobby's strongest argument: that issuers would close millions of subprime accounts before an election. Former Sen. Toomey, opposing it, still called passage "extremely plausible." Morgan Stanley's issuer study treats 10% as very unlikely ([summary](https://buynasdaq100.substack.com/p/why-morgan-stanley-says-a-20-card)).
+*Why it hasn't passed before.* Congress has voted on a card-rate cap twice, and each time the obstacle was the senators who should have been allies, not the filibuster.
+- **1991:** The Senate passed a 14% cap with wide bipartisan support after about 30 minutes of debate. The Dow fell 120 points the next day. The Treasury Secretary called the bill "wacky." Within days senators who had voted for it were looking for a way out, and the House slow-tracked it until it died ([CSM, Nov 1991](https://csmonitor.com/1991/1121/21203.html)).
+- **2009:** Sanders offered a 15% cap as an amendment to the CARD Act. Democrats then held about 60 seats, and it still got only **33 votes**; Grassley was the only Republican ([Mother Jones](https://www.motherjones.com/politics/2009/05/who-killed-credit-card-interest-rate-cap/)). More than twenty Democrats voted no.
+- **2019–2025:** A run of bills got no committee action: the Sanders–Ocasio-Cortez 15% bill (2019), Hawley's 18% bill (2023), and the Sanders–Hawley 10% bill ([S.381](https://www.congress.gov/bill/119th-congress/senate-bill/381/history), 2025).
+
+In 2021–22, with a 50–50 Senate, it never came up. Cloture needed ten Republicans, and none was on offer. Manchin and Sinema would not touch the filibuster, and a cap does not qualify for reconciliation. Banking Chair Sherrod Brown's rate bill was a 36% cap on all consumer loans, which got a hearing and no vote ([Senate Banking, Jul 2021](https://www.banking.senate.gov/newsroom/majority/brown-passing-36-rate-cap-bill-would-protect-americans-from-debt-traps)). Biden never asked for a card cap; his administration pursued a CFPB late-fee rule instead. When Trump asked for a 10% cap in January 2026, Thune and Speaker Johnson both expressed doubt, and nothing moved. On Dec 1, Sen. Cotton argued against price controls at the GOP lunch ([Axios, Dec 2](https://axios.com/2026/12/02/cotton-trump-economics-credit-card-rates)).
+
+*What is different in 2027.* Three things have never lined up before:
+- **The arithmetic.** Cloture now needs four Republicans, not ten. Axios names four populists willing to work with Democrats: Hawley, Moreno, Banks and Schmitt.
+- **The President.** For the first time he asks for a cap and says he would sign one. In 1991 the White House killed it.
+- **The floor.** The Senate majority leader will be a Democrat, Schumer, so floor time is no longer the obstacle.
+
+What has not changed is the 2009 lesson: Democrats are not unified. Card issuers anchor the economies of Virginia (Capital One's home state, with two Democratic senators), Delaware and other states. Every Democrat who defects needs another Republican to replace them, and the lobby's case that a cap shuts off subprime credit lands hardest on moderates. The 1991 lesson also applies: a sharp market reaction can reverse a Senate vote within days.
+
+The history shifts the odds within the "passes" outcomes more than it shifts the odds of passage. A permanent 10% cap has never come close, even with 60 Democrats. A time-limited 10% cap matching Trump's own proposal, or a higher compromise, is what a deal between a populist President and 60 senators would most likely produce. I moved 5 points from permanent caps (D, E) to the temporary and compromise outcomes (B, C).
 
 *What each outcome does to Capital One* [Estimate, calibrated to Morgan Stanley's 2027 EPS estimates for COF: −16% at a 25% cap and −54% at 20% before cost offsets, −8% and −27% after]:
 
 | Scenario | Odds | Card economics | Credit and volume | Network and Brex | EPS vs. no cap | Value/share 2031 |
 |---|---|---|---|---|---|---|
 | A. Nothing passes by end-2028 | 50% | Unchanged | Unchanged | Unchanged | — | ~$350 (Bull/Base/credit-Bear mix) |
-| B. Compromise: cap ≥ 24% or limited to new accounts, or fee and disclosure rules instead | 20% | Yield −1 to −2 pts on the highest-APR balances | Some subprime line cuts | No effect | −5 to −15% | ~$290 |
-| C. One-year 10% cap on new balances, then sunset | 10% | New-balance yields reset for a year; back book grandfathered | Sharp subprime origination halt; purchase volume −5–10% | Network volume dips; Brex untouched (business cards are outside consumer-credit caps) | ~−40% for one year | ~$270 (one lost year plus extension risk) |
-| D. Permanent cap at 15–18% | 12% | Card NII −20–30%; rewards and marketing cut; annual fees rise | Below-660 FICO originations mostly stop; losses fall | Fewer accounts on Discover rails; Brex and debit become a bigger share | −35 to −50% after offsets | ~$160 |
-| E. Permanent cap at 10% | 8% | Revolving lending economics broken | Card book shrinks toward prime transactors | Network scale thesis set back years | −60 to −80% | ~$95 (near tangible book) |
+| B. Compromise: cap ≥ 24% or limited to new accounts, or fee and disclosure rules instead | 22% | Yield −1 to −2 pts on the highest-APR balances | Some subprime line cuts | No effect | −5 to −15% | ~$290 |
+| C. One-year 10% cap on new balances, then sunset | 13% | New-balance yields reset for a year; back book grandfathered | Sharp subprime origination halt; purchase volume −5–10% | Network volume dips; Brex untouched (business cards are outside consumer-credit caps) | ~−40% for one year | ~$270 (one lost year plus extension risk) |
+| D. Permanent cap at 15–18% | 10% | Card NII −20–30%; rewards and marketing cut; annual fees rise | Below-660 FICO originations mostly stop; losses fall | Fewer accounts on Discover rails; Brex and debit become a bigger share | −35 to −50% after offsets | ~$160 |
+| E. Permanent cap at 10% | 5% | Revolving lending economics broken | Card book shrinks toward prime transactors | Network scale thesis set back years | −60 to −80% | ~$95 (near tangible book) |
 
-These odds weight to about **$287 a share**, against $308 from the three-case model. The difference is the explicit 8% on scenario E, which the model leaves to the Exit trigger. Even so, at $165 that is **13.6%/yr**, still above the hurdle. The cap is priced, but not as a certainty. The tells, in order, are:
+These odds weight to about **$295 a share**, against $308 from the three-case model. The difference is the explicit 5% on scenario E, which the model leaves to the Exit trigger. At $165 that is **14.2%/yr**, above the hurdle. The cap is priced, but not as a certainty. The tells, in order, are:
 - the bill text: level, sunset, new versus existing balances;
 - the number of Republican co-sponsors (four are needed);
 - whether Sen. Thune grants floor time or the cap rides a must-pass bill;

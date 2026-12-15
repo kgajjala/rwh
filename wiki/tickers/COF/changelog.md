@@ -13,7 +13,8 @@
 
 ### Changed
 - Regulation section rewritten: Senate path (60 votes = all 56 Democrats + 4 Republicans; reconciliation likely fails the Byrd rule), legal durability, and five outcomes with odds, business effects, EPS and value.
-- Cap-weighted cross-check ~$287/share (13.6%/yr at $165.24), versus the model's $308. The gap is an explicit 8% on a permanent 10% cap.
+- Cap-weighted cross-check ~$295/share (14.2%/yr at $165.24), versus the model's $308. The gap is an explicit 5% on a permanent 10% cap.
+- History added (1991 Senate passage then collapse; 2009 15% amendment got 33 votes with ~60 Democrats; no action in 2021–22). Odds moved 5 pts from permanent caps to the temporary and compromise outcomes.
 
 ### Status
 - **Thesis**: Unchanged · **PW EV**: $308 (model) · **Verbs**: Initiate (≤ $182) / Add

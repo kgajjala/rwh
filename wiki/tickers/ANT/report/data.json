@@ -1,0 +1,1016 @@
+{
+ "meta": {
+  "ticker": "ANT",
+  "company": "Anthropic, PBC",
+  "title": "Anthropic: Ten Times a Year, Priced for Forever",
+  "dek": "Revenue went from $41 million in 2023 to $17 billion in one quarter of 2026, and the stock is up 56% from its record $83 IPO in four weeks. At $129 the market is worth about $2 trillion fully diluted. Is that paying for the business Anthropic is, or for the one it has to become?",
+  "date": "2026-12-16",
+  "date_long": "December 16, 2026",
+  "status": "Active",
+  "price": 129.22,
+  "price_note": "Dec 15, 2026 close (+4.9% on the day the first lockup expired; intraday record $131.84); ≈$1.73T on 13.37B shares outstanding, ≈$2.05T on ≈15.9B fully diluted `[Derived]`",
+  "price_url": "https://finance.yahoo.com/quote/ANT/",
+  "range52": [
+   73.85,
+   131.84
+  ],
+  "type": "Frontier AI model lab selling tokens (API) and seats (Claude subscriptions, Claude Code) to enterprises",
+  "stage": "Early growth (hypergrowth, just past break-even on an adjusted basis)",
+  "cyclical": "No (but capacity-commitment heavy)",
+  "competence": "Outside",
+  "compounder": false,
+  "terminal_label": "FY2031",
+  "accent": {
+   "light": "#c15f3c",
+   "dark": "#e8a07f"
+  },
+  "html_name": "ANT-deep-dive.html",
+  "report_path": "../ANT.md"
+ },
+ "verdict": {
+  "sentence": "Anthropic is the fastest-growing large company I have seen, but at [[price]] the market already pays for more than my Bull case's earnings at a normal return; my probability-weighted value is [[pw_ev]], a [[pw_return]] annual return against the 13% hurdle, so the price that earns the hurdle is [[entry]]: Watch / Trim, with the holder verb right at the line between Hold and Trim.",
+  "non_holder": {
+   "emoji": "🟡",
+   "verb": "Watch (Initiate ≤[[entry]])"
+  },
+  "holder": {
+   "emoji": "🔴",
+   "verb": "Trim above [[pw_ev]] (Hold below it)"
+  },
+  "breaks_if": "Q4 2026 revenue, reported around February 2027, comes in under $19B (Q3 was $17.0B); compute and infrastructure stay at or above 58% of revenue for two more quarters; or the disclosed revenue lost to price cuts and discounts passes $1.5B in a quarter. Each says either demand is slowing or tokens are getting cheaper faster than compute, and each moves 10–15 points from Base to Bear. On the other side, two quarters of 35%+ sequential growth with compute falling toward 50% of revenue would move points toward the Bull.",
+  "multiple_label": "EV/Sales",
+  "multiple": "≈23× Q4 2026 run-rate (≈$84B `[Estimate]`) · ≈18× FY2027 consensus revenue (≈$112B `[Analyst consensus]`, derived)",
+  "compounding": "n/m (loss-making base year; revenue/share ≈+40%/yr in the Base)",
+  "bait": "None (B Weak, A Weak, I Weak, T Moderate)",
+  "moat": "Narrow and unproven: scale in compute and talent, rising switching costs in coding; trend unclear",
+  "next": "Nasdaq-100 entry Dec 21 · lockup releases Jan 5, Jan 19, Feb 2 · first earnings (Q4 2026) ~Feb 2027 (tests 1–3)",
+  "price_implies": "more than my Bull (FY2031 EPS ≈[[Priced-in.eps]] for 10%/yr)"
+ },
+ "call": "The market is pricing Anthropic as if the Bull case is the floor. At [[price]], a plain 10% return needs FY2031 earnings of about [[Priced-in.eps]] a share at 28 times, more than my Bull case of [[Bull.eps]], which already has revenue near $486 billion and the 35% adjusted operating margin the CFO calls a long-term goal. What the price has right is the growth: revenue grew roughly tenfold in each of the last two years, Q3 2026 revenue was $17.0 billion, and net revenue retention was about 900%. What I think it has wrong is the cost of keeping that growth. Anthropic has signed about $900.9 billion of compute and lease commitments, compute ate 58% of revenue in Q3, up from 48% in Q2, and revenue lost to price cuts was already about $600 million a quarter. Weighted 25/50/25, the value is [[pw_ev]] and the return [[pw_return]] against the 13% hurdle, so the hurdle price is [[entry]]. No Bear probability makes it work: even with zero weight on the Bear, the Bull and Base together fall short of 13%. The compounding rate is not meaningful from a near-zero earnings base, and the whole Base return depends on the multiple holding at 28 times. The number that settles it is the February print: revenue and the compute share of revenue.",
+ "tests": [
+  {
+   "claim": "That demand keeps compounding at the pace the price needs.",
+   "test": "Q4 2026 results (first earnings as a public company, about February 2027): revenue at least $19B (Q3 $16.96B), and Q1 2027 revenue at least $22B.",
+   "if_fail": "15 points Base → Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]] / Trim**, entry ≤[[test1.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.15
+   }
+  },
+  {
+   "claim": "That compute costs fall as a share of revenue, as the CFO says they will.",
+   "test": "Q4 2026 and Q1 2027 results: compute and infrastructure at or below 55% of revenue in at least one of the two quarters (58% in Q3, 48% in Q2; CFO Krishna Rao's long-term target is 45–50%) and adjusted operating margin at or above 12% (15% in Q3).",
+   "if_fail": "10 points Base → Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]] / Trim**, entry ≤[[test2.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  },
+  {
+   "claim": "That the token price war stays contained.",
+   "test": "Through Q2 2027 results (about August 2027): revenue lost to price cuts and discounts, as disclosed, stays under $1.5B a quarter (about $0.6B in Q3 2026), and no new compute commitment above $100B is signed without a matching rise in revenue guidance or backlog.",
+   "if_fail": "10 points Base → Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]] / Trim**, entry ≤[[test3.entry]].",
+   "shift": {
+    "from": "Base",
+    "to": "Bear",
+    "points": 0.1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-16",
+   "title": "Initiation: IPO at $83, record $17.0B quarter, first lockup passes without selling",
+   "file": "updates/2026-12-16.md",
+   "scorecard": []
+  }
+ ],
+ "tables": {
+  "quarters": {
+   "columns": [
+    "$ Billion unless stated",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Revenue",
+      "1.38",
+      "2.04",
+      "4.73",
+      "11.56",
+      "**16.96**"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Revenue growth, quarter over quarter",
+     "+75%",
+     "+48%",
+     "+132%",
+     "+144%",
+     "**+47%**"
+    ],
+    [
+     "Operating income (GAAP)",
+     "n/r",
+     "n/r",
+     "(1.67)",
+     "0.97",
+     "**(0.57)**"
+    ],
+    [
+     "Adjusted operating margin",
+     "n/r",
+     "n/r",
+     "n/r",
+     "19%",
+     "**15%**"
+    ],
+    [
+     "Compute and infrastructure, % of revenue",
+     "n/r",
+     "n/r",
+     "n/r",
+     "≈48%",
+     "**≈58%**"
+    ],
+    [
+     "Customers above $1M a year (trailing)",
+     "—",
+     "—",
+     "—",
+     "—",
+     ">1,900"
+    ]
+   ],
+   "note": "Quarterly revenue backed out of reported half-year, nine-month and annual totals `[Derived]`; Q1 2026 operating loss = H1 (−$0.69B) less Q2 (+$0.97B) `[Derived]`; Q2 compute share from the roadshow's 52% compute margin. Q3 includes a ≈$2B non-cash charge for the employee donation-matching program. Sources: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis), [DataStudios on the amended S-1](https://www.datastudios.org/post/anthropic-amended-s-1-q3-revenue-17-billion-operating-loss-895-billion-commitments), [TechFlow roadshow breakdown](https://www.techflowpost.com/en-US/article/35267)."
+  },
+  "drivers": {
+   "columns": [
+    "Driver",
+    "FY2025",
+    "9M 2026",
+    "~What it says"
+   ],
+   "rows": [
+    [
+     "Customers above $100K a year (trailing)",
+     "—",
+     ">11,900 (vs >950 a year earlier)",
+     "The unit is an enterprise account; count up about 12×"
+    ],
+    [
+     "Customers above $1M / above $10M",
+     "—",
+     ">1,900 / ≈250",
+     "Large accounts are now most of the revenue"
+    ],
+    [
+     "Net revenue retention",
+     "—",
+     "≈900%",
+     "The same customers spend about 9× what they did a year ago"
+    ],
+    [
+     "Revenue mix (H1 2026)",
+     "—",
+     "80% consumption (API, metered tokens) / 20% subscriptions",
+     "Usage, not seats, drives the business"
+    ],
+    [
+     "Sold through cloud marketplaces (H1 2026)",
+     "—",
+     "≈48%",
+     "AWS, Google Cloud and Azure sit between Anthropic and half its customers"
+    ],
+    [
+     "Top five customers",
+     "—",
+     "≈25% of revenue; none above 10%",
+     "Concentrated, but not on one name"
+    ],
+    [
+     "Revenue per employee (trailing)",
+     "$1.4M",
+     "$6.6M",
+     "≈5,300 employees"
+    ]
+   ],
+   "note": "The unit of value is an enterprise account consuming tokens: revenue = accounts × tokens per account × price per token. Sources: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis)."
+  },
+  "unit": {
+   "columns": [
+    "Cents per $1 of revenue",
+    "Q3 2026 (approx.)",
+    "Volume +50%, prices flat",
+    "Prices −25%, volume +50%",
+    "CFO long-term target"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Revenue",
+      "100",
+      "150",
+      "112.5",
+      "100"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Inference compute (serving customers)",
+     "15",
+     "22.5",
+     "22.5",
+     "≈15"
+    ],
+    [
+     "Training and research compute",
+     "43",
+     "43",
+     "43",
+     "≈32.5"
+    ],
+    [
+     "People, sales and overhead (ex-SBC)",
+     "27",
+     "30",
+     "30",
+     "17.5"
+    ],
+    {
+     "cells": [
+      "Adjusted operating profit",
+      "15",
+      "54.5",
+      "17",
+      "35"
+     ],
+     "cls": "tot"
+    },
+    {
+     "cells": [
+      "Adjusted operating margin",
+      "15%",
+      "**36%**",
+      "**15%**",
+      "35%"
+     ],
+     "cls": "sub"
+    }
+   ],
+   "note": "Author's illustration `[Estimate]`. Anchors: 85% year-to-date gross margin (so serving costs ≈15¢), compute and infrastructure 58% of Q3 revenue, 15% Q3 adjusted operating margin, and Krishna Rao's roadshow targets (compute 45–50% of revenue, adjusted operating margin above 35%). Training compute is treated as fixed in the short run. Actual Q3 adjusted operating margin: 15%. Sources: [TechFlow roadshow breakdown](https://www.techflowpost.com/en-US/article/35267), [KuCoin on the margin target](https://www.kucoin.com/news/flash/anthropic-targets-35-long-term-operating-margin-founders-to-cash-out-1-75b-in-ipo)."
+  },
+  "rings": {
+   "columns": [
+    "Ring",
+    "Share of H1 2026 revenue",
+    "~What it is",
+    "~Threat",
+    "Exposure"
+   ],
+   "rows": [
+    [
+     "1. Coding and agents inside enterprises",
+     "n/d (largest use case)",
+     "Claude Code and API calls from software teams",
+     "OpenAI and Google coding agents; open-weight models good enough for routine code",
+     "Medium: workflows and evals create switching costs"
+    ],
+    [
+     "2. Direct API, large accounts",
+     "≈32% `[Derived]`",
+     "Metered tokens bought straight from Anthropic",
+     "Price cuts: the buyer can route work to the cheapest adequate model",
+     "High"
+    ],
+    [
+     "3. API through cloud marketplaces",
+     "≈48%",
+     "Claude sold inside AWS Bedrock, Google Vertex and Azure",
+     "The marketplace owner also sells rival and in-house models",
+     "High"
+    ],
+    [
+     "4. Subscriptions (Pro, Max, Team, Enterprise)",
+     "≈20%",
+     "Seats for people",
+     "ChatGPT and Gemini bundled into tools people already pay for",
+     "Medium"
+    ]
+   ],
+   "note": "Anthropic does not report profit by ring; shares are of revenue. Rings 1 and 2–3 overlap: coding spend flows through both the API and subscriptions. Sources: [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis)."
+  },
+  "deals": {
+   "columns": [
+    "Counterparty",
+    "Commitment",
+    "Term",
+    "~What it buys",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Amazon (AWS)",
+     "≥$110.0B minimum spend",
+     "May 2026–Apr 2036",
+     "Trainium capacity; Amazon holds 14.7% after the IPO",
+     "Too early"
+    ],
+    [
+     "Google Cloud",
+     "≥$114.5B minimum spend",
+     "Apr 2026–Jul 2033",
+     "TPU capacity; Google holds 13.7% and bought $10B more at the IPO",
+     "Too early"
+    ],
+    [
+     "Microsoft Azure",
+     "≥$44.9B, non-cancelable",
+     "Nov 2026–May 2033",
+     "GPU capacity and Azure distribution",
+     "Too early"
+    ],
+    [
+     "SpaceXAI",
+     "Up to $120.5B",
+     "Into 2029",
+     "Capacity from a rival lab's parent",
+     "Too early; odd bedfellow"
+    ],
+    [
+     "Broadcom TPU lease",
+     "≈$161.2B of rent",
+     "Five years",
+     "Leased custom accelerators",
+     "Too early"
+    ],
+    [
+     "Nscale, Lambda",
+     "Up to $44.6B and $41.3B",
+     "Multi-year",
+     "Neocloud GPU capacity",
+     "Too early"
+    ],
+    {
+     "cells": [
+      "Total purchase and lease commitments",
+      "≈$900.9B",
+      "≈$451.6B by end-2030; $70.7B in the next 12 months",
+      "About 17× FY2026 revenue `[Derived]`",
+      ""
+     ],
+     "cls": "tot"
+    }
+   ],
+   "note": "Individual contracts overlap with the purchase-commitment and lease totals and are not additive. Anthropic has made only small acquisitions; its large decisions are these compute contracts. Sources: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis), [Stocktwits on the IPO](https://stocktwits.com/news-articles/markets/equity/anthropic-stock-jumps-38-in-nasdaq-debut-after-record-107-3-b-ipo/cNbihePR900)."
+  },
+  "capalloc": {
+   "columns": [
+    "$ Billion",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2026",
+    "Cumulative"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "0.04",
+     "0.39",
+     "4.59",
+     "33.24",
+     "38.26"
+    ],
+    [
+     "Operating cash flow",
+     "(1.6)",
+     "(5.7)",
+     "(2.6)",
+     "6.6",
+     "(3.3)"
+    ],
+    [
+     "Capital expenditure",
+     "n/r",
+     "n/r",
+     "(0.1)",
+     "≈(0.7)",
+     "≈(0.8)"
+    ],
+    [
+     "Free cash flow",
+     "n/r",
+     "n/r",
+     "(2.8)",
+     "≈5.9",
+     "—"
+    ],
+    [
+     "Stock-based compensation",
+     "n/r",
+     "n/r",
+     "1.2",
+     "3.3",
+     "—"
+    ],
+    [
+     "Equity and notes raised",
+     "—",
+     "—",
+     "—",
+     "—",
+     "141.1 to Sep 30, then ≈107 at the IPO"
+    ],
+    [
+     "Dividends, buybacks",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "Weighted shares (B)",
+     "1.08",
+     "1.53",
+     "1.82",
+     "2.08",
+     "≈15.9 fully diluted after the IPO"
+    ]
+   ],
+   "note": "Capex for 9M 2026 annualized from H1 ($0.48B) `[Estimate]`. Weighted shares exclude preferred stock and notes that converted at the IPO, which is why the share count jumps. Sources: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis), [TechFlow](https://www.techflowpost.com/en-US/article/35267)."
+  },
+  "incentives": {
+   "columns": [
+    "Component",
+    "Size",
+    "~What it pays for",
+    "Latest outcome"
+   ],
+   "rows": [
+    [
+     "CEO base salary (Dario Amodei)",
+     "$1.38M a year from July 2026",
+     "Time",
+     "—"
+    ],
+    [
+     "CEO total 2025 pay",
+     "$18.0M, incl. $2.7M of personal security",
+     "Mostly equity, time-vested",
+     "—"
+    ],
+    [
+     "Founder equity",
+     "≈245M Class A shares each for Dario and Daniela Amodei",
+     "Share price, through ownership",
+     "Each sold ≈3.4M shares at the IPO; founders pledged 80% of their equity to philanthropy"
+    ],
+    [
+     "Employee RSUs",
+     "$26.6B granted; $23.7B still to expense over ≈2.1 years",
+     "Retention",
+     "≈$11B a year of SBC through 2028 `[Derived]`"
+    ],
+    [
+     "Return on invested capital",
+     "0%",
+     "Not a metric in any plan I could find",
+     "—"
+    ]
+   ],
+   "note": "There is no proxy yet; figures are from the S-1 compensation section. I found no revenue, margin or return metrics in the pay plans. Sources: [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis), [KuCoin on founder sales](https://www.kucoin.com/news/flash/anthropic-targets-35-long-term-operating-margin-founders-to-cash-out-1-75b-in-ipo)."
+  },
+  "promises": {
+   "columns": [
+    "What was said",
+    "When and where",
+    "What happened"
+   ],
+   "rows": [
+    [
+     "Revenue would keep growing about 10× a year",
+     "Dario Amodei, roadshow conversation with Jamie Dimon, Nov 2026, about 2024 and 2025",
+     "Delivered: $41M → $386M → $4.59B; 9M 2026 up about 13×"
+    ],
+    [
+     "Adjusted operating margin can exceed 35% long term, with compute at 45–50% of revenue",
+     "Krishna Rao, IPO roadshow video, Nov 2026",
+     "Pending: 15% in Q3 2026, with compute at 58%, moving the wrong way from Q2"
+    ],
+    [
+     "Safety would not slow the company down",
+     "IPO roadshow video, Nov 2026",
+     "Mixed: a six-week delay to pretraining the next model and a 14-day wait before training successors; CEO backed a conditional global pause on Dec 6"
+    ]
+   ],
+   "note": "Anthropic has no multi-year shareholder letters or investor day; the ledger uses roadshow claims. Sources: [Dimon conversation transcript](https://singjupost.com/transcript-anthropic-ceo-dario-amodei-in-conversation-with-jamie-dimon-ipo-roadshow/), [TechFlow](https://www.techflowpost.com/en-US/article/35267), [Crypto Briefing on the pause](https://cryptobriefing.com/anthropic-shares-fall-amodei-global-ai-pause/)."
+  },
+  "five_year": {
+   "columns": [
+    "$ Billion unless stated",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "9M 2026"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Revenue",
+      "0.04",
+      "0.39",
+      "4.59",
+      "33.24"
+     ],
+     "cls": "tot"
+    },
+    [
+     "Growth",
+     "—",
+     "+841%",
+     "+1,088%",
+     "+1,206% vs 9M 2025"
+    ],
+    [
+     "Operating income (GAAP)",
+     "(0.55)",
+     "(2.98)",
+     "(8.06)",
+     "(1.26)"
+    ],
+    [
+     "Adjusted operating income",
+     "(0.52)",
+     "(2.79)",
+     "(4.85)",
+     "4.08"
+    ],
+    [
+     "Net loss (incl. fair-value marks on notes and SAFEs)",
+     "(1.53)",
+     "(8.31)",
+     "(41.97)",
+     "(104.04)"
+    ],
+    {
+     "cells": [
+      "of which fair-value marks",
+      "(1.05)",
+      "(5.43)",
+      "(34.31)",
+      "(94.32)"
+     ],
+     "cls": "sub"
+    },
+    [
+     "Operating cash flow",
+     "(1.6)",
+     "(5.7)",
+     "(2.6)",
+     "6.6"
+    ],
+    [
+     "Owner earnings (OCF − capex − SBC)",
+     "n/r",
+     "n/r",
+     "(4.0)",
+     "≈2.6"
+    ],
+    [
+     "SBC, % of revenue",
+     "n/r",
+     "n/r",
+     "26%",
+     "10% (≈14% FY2026 with the IPO catch-up)"
+    ],
+    [
+     "Invested capital `[Derived]`",
+     "n/m",
+     "n/m",
+     "n/m",
+     "n/m: net cash ≈$215B after the IPO; the real capital is ≈$900.9B of off-balance-sheet commitments"
+    ],
+    [
+     "ROIC / 3-yr ROIIC",
+     "n/m",
+     "n/m",
+     "n/m",
+     "n/m (operating losses until 2026)"
+    ],
+    [
+     "Diluted shares (B)",
+     "1.08",
+     "1.53",
+     "1.82",
+     "2.08 weighted; ≈15.9 fully diluted after conversion"
+    ],
+    [
+     "Net debt / EBITDA, interest coverage",
+     "—",
+     "—",
+     "—",
+     "Net cash; $3.25B drawn on a $15B facility"
+    ]
+   ],
+   "note": "Invested capital is not meaningful: equity was negative before the IPO because preferred stock sat in mezzanine, and the business rents rather than owns its compute. Cash after the IPO ≈$215B = $131.8B at Sep 30 plus ≈$84B of net proceeds at $83, less the drawn facility `[Derived]`. Cycle position: not cyclical in the classic sense, but early in a capacity build. Sources: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis), [TechFlow](https://www.techflowpost.com/en-US/article/35267)."
+  },
+  "levers": {
+   "columns": [
+    "Lever",
+    "Current contribution",
+    "Runway",
+    "~Evidence",
+    "~Management intent",
+    "Stage"
+   ],
+   "rows": [
+    [
+     "Market growth",
+     "Most of the 12× revenue growth",
+     "10+ years",
+     "Enterprise AI spend rising across OpenAI, Google and Anthropic",
+     "Goldman cites a $17T enterprise TAM",
+     "Scaling"
+    ],
+    [
+     "Share gain",
+     "Positive in enterprise and coding",
+     "Unclear",
+     "Reports that Anthropic passed OpenAI in enterprise API share in 2026",
+     "Enterprise focus 'from the beginning' (Amodei)",
+     "Scaling"
+    ],
+    [
+     "Price and mix",
+     "Negative: ≈−$0.6B a quarter from price cuts",
+     "Ongoing",
+     "Haiku 5.5 at 10¢ / 50¢ per million tokens",
+     "Cheaper models to grow volume",
+     "Headwind"
+    ],
+    [
+     "Attach / new products",
+     "Positive",
+     "5+ years",
+     "Claude Code, Claude Sheets, Whiteboards, Meetings, Data launched in Nov 2026",
+     "Move from model to applications",
+     "Scaling"
+    ],
+    [
+     "New geographies",
+     "28% of revenue outside the US",
+     "5+ years",
+     "Government ≈1% of revenue; export rules limit some markets",
+     "—",
+     "Option"
+    ],
+    [
+     "M&A",
+     "None material",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Margin",
+     "Adjusted operating margin 12% (9M), 15% (Q3)",
+     "5 years",
+     "Compute 58% of Q3 revenue",
+     "Above 35% long term",
+     "Option"
+    ],
+    [
+     "Share count",
+     "Dilutive: ≈$11B a year of SBC",
+     "Ongoing",
+     "$23.7B of RSU expense still to come",
+     "No buyback",
+     "Headwind"
+    ]
+   ],
+   "note": "Adjacency test: the office-software launches share customers with the core (enterprise seats) and pass. Sources: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [TechFlow](https://www.techflowpost.com/en-US/article/35267), [Dimon conversation](https://singjupost.com/transcript-anthropic-ceo-dario-amodei-in-conversation-with-jamie-dimon-ipo-roadshow/), [TipRanks on Goldman and Morgan Stanley](https://www.tipranks.com/news/buy-anthropic-stock-ant-say-goldman-sachs-and-morgan-stanley-heres-why-they-are-bullish)."
+  },
+  "moat": {
+   "columns": [
+    "Element",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Mechanism (7 Powers)",
+     "Scale economies in compute and research (the largest dedicated enterprise compute pool, per Morgan Stanley), plus growing switching costs where Claude is wired into coding workflows. No network effect and no counter-positioning I can see."
+    ],
+    [
+     "Trend",
+     "Unclear. Retention of ≈900% says customers are deepening; price cuts of ≈$0.6B a quarter and a compute share rising from 48% to 58% say the advantage is being shared with customers and suppliers."
+    ],
+    [
+     "Who captures the margin",
+     "Today the chip and cloud suppliers: Nvidia, Google, Amazon and Broadcom collect most of the $900.9B of commitments, and three of them are also shareholders. Half of revenue reaches customers through the clouds' own marketplaces."
+    ],
+    [
+     "Customer block",
+     "Who: enterprises, mostly software teams first. Job: write, read and act on text and code. Retention: ≈900% net. Last price move: cuts, about $0.6B a quarter of revenue given up in Q3. CAC and LTV: not disclosed."
+    ]
+   ],
+   "note": "Sources: [TipRanks](https://www.tipranks.com/news/buy-anthropic-stock-ant-say-goldman-sachs-and-morgan-stanley-heres-why-they-are-bullish), [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [DataStudios](https://www.datastudios.org/post/anthropic-amended-s-1-q3-revenue-17-billion-operating-loss-895-billion-commitments)."
+  },
+  "competitors": {
+   "columns": [
+    "Company",
+    "~Position",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "OpenAI",
+     "Private; ≈$50B annualized revenue disclosed on the roadshow's first day",
+     "Consumer leader; reported faster enterprise growth than Anthropic in Q3"
+    ],
+    [
+     "Google (Gemini)",
+     "Inside Alphabet; owns ≈13.7% of Anthropic",
+     "Competitor, supplier (TPUs) and shareholder at once"
+    ],
+    [
+     "Amazon",
+     "Owns ≈14.7% of Anthropic; sells Claude and its own Nova models on Bedrock",
+     "Supplier and channel"
+    ],
+    [
+     "xAI / SpaceXAI",
+     "Sells Anthropic up to $120.5B of capacity",
+     "Rival lab and supplier"
+    ],
+    [
+     "Open-weight models (Meta, DeepSeek, Qwen)",
+     "Free or near-free weights",
+     "Set the floor price for routine tasks"
+    ]
+   ],
+   "note": "Sources: [TechFlow](https://www.techflowpost.com/en-US/article/35267), [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis), [Stocktwits on ownership](https://stocktwits.com/news-articles/markets/equity/anthropic-stock-jumps-38-in-nasdaq-debut-after-record-107-3-b-ipo/cNbihePR900)."
+  },
+  "risks": {
+   "columns": [
+    "~Risk",
+    "Impact",
+    "Prob.",
+    "~Priced in?",
+    "~Would break the thesis if…"
+   ],
+   "rows": [
+    [
+     "⚠️ **Compute overcommitment**: ≈$900.9B of purchase and lease commitments, $70.7B due in 12 months; short-term compute 'currently costs significantly more' than the long contracts (S-1/A)",
+     "Critical",
+     "25%",
+     "**No**: spot assumes growth fills it",
+     "Revenue growth slows while commitments ramp (test 1)"
+    ],
+    [
+     "⚠️ **Token price war**: open-weight and rival models cap prices; ≈$0.6B a quarter already given up",
+     "High",
+     "35%",
+     "**No**",
+     "Price-cut disclosure above $1.5B a quarter (test 3)"
+    ],
+    [
+     "⚠️ **Frontier slip**: one or two model generations behind OpenAI or Google",
+     "High",
+     "25%",
+     "Partly",
+     "Coding share lost; NRR falls well below 200%"
+    ],
+    [
+     "Governance: Founder LLC holds 50.1% of votes; the Long-Term Benefit Trust elects the board majority; a public benefit corporation can put mission before profit",
+     "Medium",
+     "Certain",
+     "Partly",
+     "The board acts against shareholders on a pause or a model release"
+    ],
+    [
+     "Supply and export: TSMC concentration; export limits on Fable 5 and Mythos 5; Department of War designation (S-1/A risk factors)",
+     "Medium",
+     "20%",
+     "Partly",
+     "A new export rule cuts a large market"
+    ],
+    [
+     "Legal: Bartz copyright settlement ($1.5B, $1.2B still owed); Sherman Act class action (Sep 2026); 5–7% of 9M revenue from customers that violated policy",
+     "Medium",
+     "—",
+     "Partly",
+     "A ruling that resets training-data costs"
+    ],
+    [
+     "Supply overhang: lockup releases of up to 303M shares on Dec 15 and Jan 5, 353M on Jan 19 and Feb 2",
+     "Low (price, not value)",
+     "—",
+     "Yes",
+     "—"
+    ]
+   ],
+   "note": "Reflexive loop: the stock price is now part of the funding plan, because equity is the backstop if commitments outrun revenue; a falling price raises the cost of that backstop. Ruin path: none near term with ≈$215B of cash, but the 2031–2045 commitments are a real claim on the business. Sources: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), [sec-api.io S-1 read](https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis), [DataStudios](https://www.datastudios.org/post/anthropic-amended-s-1-q3-revenue-17-billion-operating-loss-895-billion-commitments), [FinanceFeeds on lockups](https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/)."
+  },
+  "catalysts": {
+   "columns": [
+    "Date",
+    "Catalyst",
+    "~Why it matters"
+   ],
+   "rows": [
+    [
+     "📅 Dec 21, 2026",
+     "Nasdaq-100 inclusion",
+     "Index buying; context, not a reason"
+    ],
+    [
+     "📅 Jan 5, Jan 19, Feb 2, 2027",
+     "Lockup releases (303M, 353M, 353M shares)",
+     "Supply"
+    ],
+    [
+     "📅 ~Feb 2027",
+     "Q4 2026 results, first earnings as a public company",
+     "Revenue and compute share (tests 1 and 2); first guidance"
+    ],
+    [
+     "📅 ~May 2027",
+     "Q1 2027 results; company lockup ends",
+     "Second data point on tests 1–2"
+    ],
+    [
+     "📅 Ongoing",
+     "Next frontier model; OpenAI and Google releases",
+     "Who holds the frontier"
+    ]
+   ],
+   "note": "Sources: [FinanceFeeds](https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/), [Fool, Dec 15](https://www.fool.com/investing/2026/12/15/why-anthropic-stock-was-climbing-again-today/), [Yahoo on the pause](https://finance.yahoo.com/technology/ai/articles/anthropic-stocks-fall-6-31-173828200.html)."
+  },
+  "sentiment": {
+   "columns": [
+    "Signal",
+    "~Read"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$129.22 close Dec 15, 2026; IPO $83 on Nov 19 (opened $111.50); lowest close $81.91 on Nov 24; record close before that $126 on Dec 4; −8% on Dec 7 after the CEO backed a conditional global pause"
+    ],
+    [
+     "Analysts",
+     "About 22 Buys, 3 Holds, 1 Sell; targets: Morgan Stanley $175 (top pick), TD Cowen $175, Goldman $164, UBS $160, Evercore $160, RBC $154, BMO $150, Barclays $148 `[Analyst consensus]`"
+    ],
+    [
+     "Insiders",
+     "Seven co-founders sold ≈23.6M shares in the IPO (≈$2.0B at $83); no open-market Form 4 sales read; co-founders locked until Q3 2027 results"
+    ],
+    [
+     "Short interest",
+     "Not yet reported in a source I could read"
+    ],
+    [
+     "BAIT",
+     "Behavioral Weak (euphoria, not fear), Analytical Weak (the bull case is widely shared), Informational Weak, Technical Moderate (lockup supply, index flows). No edge."
+    ]
+   ],
+   "note": "Context only; none of these sets a verb or a zone. Sources: [Investing.com](https://www.investing.com/news/stock-market-news/wall-street-goes-allin-on-anthropic-as-ipo-quiet-period-ends-5084885), [FinanceFeeds](https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/), [BigGo](https://finance.biggo.com/news/5f7b89dd-9f78-48bb-bfbb-4216daa7e9ca), [Stocktwits](https://stocktwits.com/news-articles/markets/equity/anthropic-stock-jumps-38-in-nasdaq-debut-after-record-107-3-b-ipo/cNbihePR900)."
+  }
+ },
+ "charts": {
+  "since_ipo": {
+   "type": "line",
+   "file": "series/since_ipo.json",
+   "baseline": 100,
+   "names": {
+    "ANT": "Anthropic",
+    "GOOGL": "Alphabet",
+    "NVDA": "Nvidia",
+    "QQQ": "Nasdaq-100"
+   },
+   "aria": "Total return index from November 19, 2026 = 100 for Anthropic, Alphabet, Nvidia and the Nasdaq-100, daily",
+   "note": "Total return, daily, November 19, 2026 (first trading day; Anthropic's first close, not the $83 IPO price) = 100. Source: Yahoo Finance adjusted closes. Built with Claude."
+  },
+  "quarterly_revenue": {
+   "type": "line",
+   "file": "series/quarterly_revenue.json",
+   "names": {
+    "ANT": "Anthropic revenue ($M)"
+   },
+   "aria": "Anthropic quarterly revenue in millions of dollars, Q1 2025 to Q3 2026",
+   "note": "Quarterly revenue, $ million, by quarter-end month (2025-03 = Q1 2025), backed out of the S-1/A's half-year, nine-month and annual totals `[Derived]`. Source: [S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm).",
+   "yTicks": [
+    0,
+    5000,
+    10000,
+    15000,
+    20000
+   ]
+  }
+ },
+ "model_build": {
+  "note": "FY2026 is the base year (≈$54.2B of revenue: $33.24B reported for nine months plus ≈$21B for Q4 `[Estimate]`). Operating margin is GAAP, after SBC, and excludes fair-value marks on notes, derivatives and SAFEs, which ended with the IPO. Other income is interest on cash `[Estimate]`. Diluted shares ≈15.9B `[Derived]`: 13.37B outstanding plus options and unvested RSUs."
+ },
+ "scenarios": {
+  "note": "Competence is Outside, so Bull and Bear each carry 25% and Base 50%. A single constant growth rate per case understates FY2027 revenue (consensus ≈$112B) and overstates the later years; the FY2031 endpoint is what the value uses. Segment margins are author's estimates `[Estimate]`."
+ },
+ "return_math": {
+  "compounding": "Not meaningful: FY2026 EPS is near zero (≈[[Base.eps0]]), so per-share growth from it is arithmetic, not compounding. Revenue per share grows about 40% a year in the Base. The Base returns [[Base.return]] a year: the business grows into the price, and the price does not grow.",
+  "price_implied": "At 10%, spot needs FY2031 EPS of [[Priced-in.eps]] at 28×, above my Bull ([[Bull.eps]]). At 13% it needs [[Hurdle.eps]].",
+  "epv": "Earnings power with no growth is close to nothing: adjusted operating income ran at ≈$10B annualized in Q3, ≈$8B after tax, worth ≈$80B at 10%, plus ≈$215B of net cash, ≈$19 a share, against ≈$900.9B of commitments that a no-growth Anthropic could not use. Almost all of the price is growth. The Bear ([[Bear.value]]) sits near this floor.",
+  "base_rate": "FY2026 revenue of ≈$54B sits in the >$25B bucket. The Bull's ≈55% a year for five years has no precedent in the reference class (the top 1% of companies this size grew about 20%+ a year); the Base's ≈46% has none either. Credit Suisse HOLT, 1950–2015 ([Base Rate Book](https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf)). Anthropic has already broken every base rate for two years, so I give the Bull 25%, but the base rate is the reason the Bear is 25% and not 10%. 3P: Bull Plausible, Base and Bear Probable.",
+  "terminal_growth": "Implied perpetual growth at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]]. The Bull and Base exceed the 4.92% ten-year Treasury yield because 28–35× assumes Anthropic is still growing fast in 2031; at a market multiple the values would be about a third lower.",
+  "year_ten": "In the Base, Anthropic is still growing 20%+ at year ten if AI keeps taking on more knowledge work, so the 28× is paying for real growth after 2031, not for a mature business. That is a bet I cannot size from the evidence, which is why Competence is Outside.",
+  "rr_note": " The Bull adds about as much as the Bear takes away, and the Bear is close to the no-growth earnings power plus cash.",
+  "note": "Computed rows come from model.json. EPS is GAAP after SBC and excludes fair-value marks that ended with the IPO. Margins and FY2026 Q4 are author's estimates `[Estimate]`; consensus is derived from StockAnalysis's forward price-to-sales `[Analyst consensus]`."
+ },
+ "sources": [
+  {
+   "label": "Anthropic S-1 (Oct 26, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+  },
+  {
+   "label": "Anthropic S-1/A amendment 3 (Nov 2026, Q3 results)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "label": "sec-api.io read of the S-1",
+   "url": "https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis"
+  },
+  {
+   "label": "DataStudios on the amended S-1",
+   "url": "https://www.datastudios.org/post/anthropic-amended-s-1-q3-revenue-17-billion-operating-loss-895-billion-commitments"
+  },
+  {
+   "label": "TechFlow breakdown of the IPO roadshow",
+   "url": "https://www.techflowpost.com/en-US/article/35267"
+  },
+  {
+   "label": "Dario Amodei in conversation with Jamie Dimon, roadshow transcript",
+   "url": "https://singjupost.com/transcript-anthropic-ceo-dario-amodei-in-conversation-with-jamie-dimon-ipo-roadshow/"
+  },
+  {
+   "label": "KuCoin on the 35% margin target and founder sales",
+   "url": "https://www.kucoin.com/news/flash/anthropic-targets-35-long-term-operating-margin-founders-to-cash-out-1-75b-in-ipo"
+  },
+  {
+   "label": "Stocktwits on the IPO (Nov 19, 2026)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-stock-jumps-38-in-nasdaq-debut-after-record-107-3-b-ipo/cNbihePR900"
+  },
+  {
+   "label": "Yahoo Finance on the pause post (Dec 7, 2026)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stocks-fall-6-31-173828200.html"
+  },
+  {
+   "label": "Crypto Briefing on the pause post",
+   "url": "https://cryptobriefing.com/anthropic-shares-fall-amodei-global-ai-pause/"
+  },
+  {
+   "label": "Investing.com: Wall Street initiations (Dec 14, 2026)",
+   "url": "https://www.investing.com/news/stock-market-news/wall-street-goes-allin-on-anthropic-as-ipo-quiet-period-ends-5084885"
+  },
+  {
+   "label": "TipRanks on Goldman Sachs and Morgan Stanley",
+   "url": "https://www.tipranks.com/news/buy-anthropic-stock-ant-say-goldman-sachs-and-morgan-stanley-heres-why-they-are-bullish"
+  },
+  {
+   "label": "FinanceFeeds on the lockup schedule",
+   "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+  },
+  {
+   "label": "BigGo on the Dec 15 close",
+   "url": "https://finance.biggo.com/news/5f7b89dd-9f78-48bb-bfbb-4216daa7e9ca"
+  },
+  {
+   "label": "Motley Fool, Dec 15, 2026",
+   "url": "https://www.fool.com/investing/2026/12/15/why-anthropic-stock-was-climbing-again-today/"
+  },
+  {
+   "label": "Motley Fool, Anthropic vs. Alphabet (Dec 15, 2026)",
+   "url": "https://www.fool.com/investing/2026/12/15/anthropic-vs-alphabet-which-is-the-better-artificial-intelligence-ai-stock-to-buy-for-2027/"
+  },
+  {
+   "label": "StockAnalysis statistics",
+   "url": "https://stockanalysis.com/stocks/ant/statistics/"
+  },
+  {
+   "label": "Credit Suisse, The Base Rate Book (2016)",
+   "url": "https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf"
+  }
+ ],
+ "vars": {
+  "compounding": "n/m",
+  "rerating": "n/m",
+  "rerating_share": "n/m"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "spot": 129.22,
+ "dps": 0.0,
+ "discount_rate": 0.1,
+ "hurdle": 0.13,
+ "risk_free": 0.0492,
+ "last_year": 2031,
+ "fy_prefix": "FY",
+ "eps_label": "EPS after SBC (GAAP basis, excluding fair-value marks on notes and derivatives)",
+ "segment_names": {
+  "CLAUDE": "Claude (API consumption, subscriptions, Claude Code)"
+ },
+ "base": {
+  "year": 2026,
+  "shares": 15.9,
+  "corp_pct": 0.0,
+  "other": 6.0,
+  "tax": 0.1,
+  "segments": {
+   "CLAUDE": {
+    "rev": 54.2,
+    "margin": -0.035
+   }
+  },
+  "sbc_pct": 0.14,
+  "eps_excludes_sbc": false,
+  "oe_conversion": 1.0
+ },
+ "other_growth": -0.1,
+ "cases": {
+  "Bull": {
+   "role": "bull",
+   "prob": 0.25,
+   "pe": 35,
+   "basis": "eps",
+   "tax": 0.21,
+   "dilution": 0.015,
+   "buyback": 0.0,
+   "sbc_pct": 0.05,
+   "segments": {
+    "CLAUDE": {
+     "g": 0.551,
+     "m": 0.3
+    }
+   },
+   "tier": "Plausible",
+   "story": "Claude stays at or near the frontier and agents turn into a large share of knowledge work: revenue compounds 45% a year from FY2027 to about $486B in FY2031 (roughly Microsoft plus Google Cloud today); compute falls to the 45–50% of revenue the CFO targets and SBC shrinks to 5% of revenue, so GAAP operating margin reaches 30% (≈35% adjusted, the roadshow's long-term target); SBC dilution of 1.5% a year, no buybacks; 35× EPS for a business still growing 30%+."
+  },
+  "Base": {
+   "role": "base",
+   "prob": 0.5,
+   "pe": 28,
+   "basis": "eps",
+   "tax": 0.21,
+   "dilution": 0.018,
+   "buyback": 0.0,
+   "sbc_pct": 0.06,
+   "segments": {
+    "CLAUDE": {
+     "g": 0.464,
+     "m": 0.25
+    }
+   },
+   "tier": "Probable",
+   "story": "Anthropic keeps its enterprise share but frontier labs trade the lead and token prices keep falling: revenue grows 35% a year to about $365B in FY2031; compute stays near 50% of revenue because prices fall as fast as unit costs, so GAAP operating margin settles at 25% (≈31% adjusted); interest income fades as cash funds the compute commitments; dilution 1.8% a year; 28× EPS."
+  },
+  "Bear": {
+   "role": "bear",
+   "prob": 0.25,
+   "pe": 20,
+   "basis": "eps",
+   "tax": 0.21,
+   "dilution": 0.03,
+   "buyback": 0.0,
+   "sbc_pct": 0.08,
+   "segments": {
+    "CLAUDE": {
+     "g": 0.261,
+     "m": 0.08
+    }
+   },
+   "tier": "Probable",
+   "story": "Models commoditize: open-weight and hyperscaler models close the gap, enterprise buyers route work to the cheapest adequate model, and token prices fall faster than compute costs; revenue grows 12% a year to about $173B; the $900B of compute commitments, priced for a much bigger business, leaves idle capacity and an 8% GAAP operating margin; equity raised to fund commitments lifts dilution to 3% a year; 20× trough EPS."
+  }
+ },
+ "optionality": [],
+ "diagnostics": {
+  "Priced-in": {
+   "label": "Priced-in (10%/yr)",
+   "target_return": 0.1,
+   "pe": 28,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  },
+  "Hurdle": {
+   "label": "Hurdle (13%/yr)",
+   "target_return": 0.13,
+   "pe": 28,
+   "path": [
+    "Base",
+    "Bull"
+   ]
+  }
+ }
+}

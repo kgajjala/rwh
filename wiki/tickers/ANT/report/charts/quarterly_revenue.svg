@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">
+<defs><clipPath id="plot"><rect x="48" y="40" width="598" height="312"/></clipPath></defs>
+<rect x="48" y="12" width="14" height="3" rx="1.5" fill="#2a78d6"/>
+<text x="68" y="17" fill="#6f6e69">Anthropic revenue ($M)</text>
+<line x1="48" x2="640" y1="346.0" y2="346.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="350.0" text-anchor="end" fill="#6f6e69">0</text>
+<line x1="48" x2="640" y1="271.0" y2="271.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="275.0" text-anchor="end" fill="#6f6e69">5000</text>
+<line x1="48" x2="640" y1="196.0" y2="196.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="200.0" text-anchor="end" fill="#6f6e69">10000</text>
+<line x1="48" x2="640" y1="121.0" y2="121.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="125.0" text-anchor="end" fill="#6f6e69">15000</text>
+<line x1="48" x2="640" y1="46.0" y2="46.0" stroke="#8a8a8a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="40" y="50.0" text-anchor="end" fill="#6f6e69">20000</text>
+<text x="48.0" y="370" text-anchor="start" fill="#6f6e69">2025-03</text>
+<text x="442.7" y="370" text-anchor="middle" fill="#6f6e69">2026</text>
+<polyline clip-path="url(#plot)" points="48.0,340.3 146.7,334.2 245.3,325.3 344.0,315.4 442.7,275.1 541.3,172.6 640.0,91.6" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.0" cy="91.6" r="4" fill="#2a78d6"/>
+<text x="649.0" y="95.6" fill="#6f6e69">Anthropic revenue ($M) 16960</text>
+</svg>

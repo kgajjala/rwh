@@ -4,11 +4,11 @@
   "company": "UnitedHealth Group Incorporated",
   "title": "UnitedHealth: The Repair and the Referee",
   "dek": "Hemsley has rebuilt the margin faster than he promised. In two days in November the government proposed to claw back part of the last decade's Medicare Advantage revenue, and the stock gave back the whole post-earnings rally and more. How much of that is a bill, and how much is fear?",
-  "date": "2026-11-19",
-  "date_long": "November 19, 2026",
+  "date": "2026-12-16",
+  "date_long": "December 16, 2026",
   "status": "Active",
-  "price": 349.91,
-  "price_note": "Nov 18, 2026, 4:00 PM ET close (Yahoo, cross-checked StockAnalysis)",
+  "price": 341.02,
+  "price_note": "Dec 16, 2026, 1:30 PM ET intraday (Yahoo)",
   "price_url": "https://finance.yahoo.com/quote/UNH/",
   "range52": [
    255.97,
@@ -29,7 +29,7 @@
   "report_path": "../UNH.md"
  },
  "verdict": {
-  "sentence": "The repair is real and the CRUSH clawback is a bill worth about $7 a share probability-weighted, not the $62 the stock lost in two days; but even at [[price]] the probability-weighted case returns [[pw_return]] a year against the 13% hurdle, so non-holders still wait for [[entry]] and holders hold.",
+  "sentence": "The 2027 outlook clears my test at more than $23.50, bought by shedding up to 2.4 million members and a lower commercial margin target; at [[price]] the probability-weighted case returns [[pw_return]] a year against the 13% hurdle, so non-holders still wait for [[entry]] and holders hold.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -40,14 +40,14 @@
   },
   "breaks_if": "the medical cost ratio's fall turns out to be reserve releases and benefit cuts rather than durable underwriting, or extrapolated RADV audits survive in court and reach back to PY2018. Either one turns a margin recovery into a regulated utility margin.",
   "multiple_label": "FY26E adj P/E",
-  "multiple": "17.1× [Derived]",
+  "multiple": "16.4× [Derived]",
   "bait": "Double (B+A), Moderate",
   "moat": "Wide, narrowing",
-  "next": "2027 outlook, by Dec 31; Fifth Circuit RADV ruling, pending",
+  "next": "Q4/FY2026 release, ~Jan 12; CRUSH comments, Jan 19; Fifth Circuit RADV ruling, pending",
   "price_implies": "~[[implied_bear]] Bear odds at 9%",
   "compounding": "[[compounding]] (Base EPS growth is mostly margin repair)"
  },
- "call": "UnitedHealth fell 15% in two sessions, from $412.02 on November 16 to [[price]] on November 18, after CMS proposed CRUSH, a rule that would extrapolate Medicare Advantage audit findings back to payment year 2018 with no fee-for-service adjuster. The bill is real but bounded. CMS puts recoveries at about $9 billion per payment year across the industry; at UnitedHealth's ~28% share that is ~$2.5 billion pre-tax a year, about $13 a share in present value if all nine back years are collected, and about $7 if, as I think, the rule has even odds in court [Estimate]. The market took $62 a share, about $56 billion. Cigna, which sold its Medicare Advantage book, fell 5% with it; most of the move is a sector de-rating on politics, not arithmetic. That does not make the stock cheap. I value the clawback as its own line ([[optionality_value]] of FY2031 value) and move five points from Bull to Bear for a Congress and an agency now pulling the same way. The probability-weighted value is [[pw_ev]], [[pw_return]] a year with the dividend, and spot implies about [[implied_bear]] Bear odds against my 30%. The market has gone from too hopeful to about right. The 2027 outlook, due before year-end, settles it: at $23 or above the Base holds; with an explicit RADV reserve, the Bear gains ground.",
+ "call": "UnitedHealth guided 2027 adjusted EPS above $23.50, 13% over a 2026 base raised to about $20.75, with no RADV or CRUSH charge carved out. That passes the test I set. The way it gets there matters as much as the number. Revenue of more than $457 billion trails consensus by $6 billion because UnitedHealthcare is walking away from up to 2.4 million commercial, Medicaid and Medicare Advantage members it cannot price to cost, and the long-term margin target for employer and individual business moved down to mid-single digits from 7–9%. The growth is cost ratios and buybacks: a medical care ratio of 87.4% against an 11%-plus commercial cost trend, an operating cost ratio cut to 12.5%, and about $5 billion of repurchases. Optum Health is the better news, guided to above 4% margin in 2027 and 6–8% over time. I trimmed the Bull for the lower commercial target, slowed Base insurance growth, lifted the Optum margin and kept the probabilities. The probability-weighted value is [[pw_ev]], [[pw_return]] a year with the dividend, and spot implies about [[implied_bear]] Bear odds against my 30%. The repair is on schedule; the price is still not low enough for a 13% return. The Q4 print in January tests whether the 2026 cost ratio was underwriting, and the first quarter tests whether the 2027 guide holds.",
  "tests": [
   {
    "claim": "That the recovery is underwriting, not reserve releases.",
@@ -59,8 +59,8 @@
    "if_fail": "the Base normalized margin falls to ≈6.8% (Base $477; PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]** (entry [[test1.entry]])."
   },
   {
-   "claim": "That 2027 starts the 13–16% path, CRUSH included.",
-   "test": "the 2027 outlook (promised **before year-end 2026**, at the latest in the Q4 release) guides FY2027 adjusted EPS to at least $23.00 with no RADV charge carved out of adjusted earnings ([Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/13/unitedhealth-unh-q3-2026-earnings-call-transcript/)).",
+   "claim": "That the 2027 guide holds once the year starts.",
+   "test": "in the Q1 2027 release (**mid-April 2027**), the FY2027 adjusted EPS outlook is held or raised from more than $23.50, with the medical care ratio guide still inside 86.9–87.9% ([2027 outlook extract](../../../../raw/UNH/investor-day/2026-12-16_enterprise-summit_2027-outlook_extract.md)).",
    "shift": {
     "from": "Base",
     "to": "Bear",
@@ -80,6 +80,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-16",
+   "title": "The 2027 outlook: $23.50 on shrinking membership",
+   "file": "updates/2026-12-16.md",
+   "scorecard": [
+    {
+     "test": "Full-year MCR ≤88.1% and adjusted EPS ≥$20.50",
+     "result": "pending",
+     "evidence": "2026 adjusted EPS raised to ~$20.75 and the MCR is tracking ~87.5% [Management guidance]; resolves with the Q4 release in mid-January"
+    },
+    {
+     "test": "FY2027 guide ≥$23.00, no RADV carve-out",
+     "result": "pass",
+     "evidence": "Guide >$23.50 adjusted, >$22.30 GAAP; the $1.20 gap is amortization-sized and no RADV reserve was reported [Derived]"
+    },
+    {
+     "test": "Fifth Circuit / CRUSH / DOJ",
+     "result": "pending",
+     "evidence": "No ruling, no final rule, nothing filed; CRUSH comments close Jan 19"
+    }
+   ]
+  },
   {
    "date": "2026-11-19",
    "title": "CRUSH: a $9 billion-a-year audit proposal and a $56 billion sell-off",
@@ -1153,7 +1175,7 @@
     ],
     [
      "Margin",
-     "**Carries the Base**: ≈6.2% → ≈7.2%",
+     "**Carries the Base**: ≈6.2% → ≈7.4%",
      "2027–28",
      "Optum Health to 6–8%; Medicaid to target by end-2028; AI savings",
      "13–16% EPS growth from 2027",
@@ -1311,9 +1333,9 @@
    ],
    "rows": [
     [
-     "📅 By Dec 31, 2026",
-     "2027 outlook and membership guidance",
-     "Test 2; first read on whether management reserves for RADV"
+     "📅 Mid-Jan 2027",
+     "Q4/FY2026 release",
+     "Test 1"
     ],
     [
      "📅 Pending",
@@ -1326,11 +1348,6 @@
      "Industry and UNH comment letters size the claim"
     ],
     [
-     "📅 Mid-Jan 2027",
-     "Q4/FY2026 release",
-     "Test 1"
-    ],
-    [
      "📅 Feb 2027",
      "FY2026 10-K (RADV disclosure, legal proceedings); CMS 2028 MA advance notice",
      "Test 3; the 2028 rate path"
@@ -1339,6 +1356,16 @@
      "📅 Early Apr 2027",
      "CMS 2028 final rate notice",
      "Bull versus Base margin"
+    ],
+    [
+     "📅 Mid-Apr 2027",
+     "Q1 2027 release",
+     "Test 2: does the >$23.50 guide hold"
+    ],
+    [
+     "✅ Dec 16, 2026",
+     "~~2027 outlook and enterprise summit~~",
+     "**Delivered**: >$23.50 adjusted EPS, revenue >$457B, up to 2.4M members shed"
     ],
     [
      "✅ Nov 16, 2026",
@@ -1542,9 +1569,9 @@
   "note": "Optum revenue is consolidated revenue minus UnitedHealthcare (≈$104B in FY2026E), so its margin is on external revenue and includes intersegment profit. \"Other\" is net interest expense. FY2026E is the author's build to the ≥$20.50 guide `[Derived]`."
  },
  "return_math": {
-  "price_implied": "At 9%, spot needs FY2031 EPS of [[Priced-in.eps]] at 15×, about four-fifths of the way from my Bear to my Base. Perpetual cross-check: ≈$20B of unlevered owner earnings ex-float on a ≈$362B EV is a 5.5% yield, which at 9% prices ≈3.3% growth forever [Derived].",
-  "epv": "$220–320 a share: five-year ex-float owner earnings of $17.8B ÷ 9% on an equity basis ($220), or the median 8.1% margin capitalized on an enterprise basis ($320). Spot is about 9% above the top of the range, so 9–37% of the price pays for growth. The Bear ([[Bear.value]]) sits inside it.",
-  "base_rate": "The Bull's 6% nominal (~3.5% real) revenue growth sits between the 1.5% median and the ≥5%-real threshold (≈27% of >$50B companies) ([compounding.md](../../../frameworks/compounding.md)): Plausible. The Base's ~2% real is the median: Probable. The Bear is Probable now that CMS and Congress pull the same way.",
+  "price_implied": "At 9%, spot needs FY2031 EPS of [[Priced-in.eps]] at 15×, about two-thirds of the way from my Bear to my Base. Perpetual cross-check: ≈$20B of unlevered owner earnings ex-float on a ≈$354B EV is a 5.6% yield, which at 9% prices ≈3.2% growth forever [Derived].",
+  "epv": "$220–320 a share: five-year ex-float owner earnings of $17.8B ÷ 9% on an equity basis ($220), or the median 8.1% margin capitalized on an enterprise basis ($320). Spot is about 7% above the top of the range, so 6–35% of the price pays for growth. The Bear ([[Bear.value]]) sits inside it.",
+  "base_rate": "The Bull's ≈5.6% nominal (~3% real) revenue growth sits between the 1.5% median and the ≥5%-real threshold (≈27% of >$50B companies) ([compounding.md](../../../frameworks/compounding.md)): Plausible. The Base's ~2% real is the median: Probable. The Bear is Probable now that CMS and Congress pull the same way.",
   "terminal_growth": "Implied perpetual growth at 9%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], all below the ≈5.15% ten-year Treasury.",
   "year_ten": "Still growing at year ten: health spending and Medicare enrollment compound past 2036. The uncertainty is the regulated margin, not the runway.",
   "rr_note": " The Bear is a regulated utility margin, not a broken company; it earns ≈$20B of net income in 2031.",

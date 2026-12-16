@@ -73,7 +73,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [TREX](tickers/TREX/TREX.md) | Active | Trex Company | Narrow & Widening | Low | 2026-11-29 | 🟡 **Watch (≤$35) / Hold** — Decking leader raised guidance twice, but profit lags sales and the stock re-rated to 29× earnings. **PW EV $64: +17% up / −44% down.** |
 | [TSLA](tickers/TSLA/TSLA.md) | Active | Tesla | Narrow, narrowing (autos) + optional Wide (autonomy) | Moderate | 2026-10-22 | 🟡 **Watch** / 🔴 **Trim** — Q3 beat on cash and margin, but robotaxi economics and Optimus units still undisclosed; $386 needs more than my Bull. PW EV $295: −24% up / −85% down |
 | [UBER](tickers/UBER/UBER.md) | Active | Uber Technologies | Wide (network + scale), widening | High | 2026-11-29 | 🟢 **Initiate (≤$72) / Add** — Bookings +20% and record FCF, but a Mobility supply miss, unknown AV take rate and a debt-funded Delivery Hero cut buybacks; fragile. **PW EV $133: +100% up / −37% down.** |
-| [UNH](tickers/UNH/UNH.md) | Active | UnitedHealth Group | Wide, narrowing | Moderate | 2026-11-19 | 🟡 **Watch / Hold** — Fell 15% on CMS's RADV clawback proposal; the bill is ≈$7/share risk-weighted, so the fall overshot, but it landed at fair, not cheap. **PW EV $471: +35% up / −20% down.** |
+| [UNH](tickers/UNH/UNH.md) | Active | UnitedHealth Group | Wide, narrowing | Moderate | 2026-12-16 | 🟡 **Watch / Hold** — 2027 guide of >$23.50 keeps the repair on schedule, but it is bought by shedding members and a lower commercial target; still fair, not cheap. **PW EV $469: +38% up / −17% down.** |
 | [WING](tickers/WING/WING.md) | Paused | Wingstop | Narrow | Lower-Moderate | 2026-11-29 | 🟡 **Watch (≤$84) / Hold** — Franchise still compounds EPS ~11%/yr, but three guide cuts and AUV −10% leave a 36× P/E needing the Bull. **PW EV $150: −5% vs spot / −61% down.** |
 | [ZG](tickers/ZG/ZG.md) | Paused | Zillow Group | Wide consumer / Narrow agent | Moderate | 2026-11-29 | 🟡 **Watch (≤$27) / Hold** — Record audience share and Rentals offset a pay-at-close Preferred transition into 7% rates; stock comp halves owner EPS. **PW EV $50: +61% up / −60% down.** |
 
@@ -138,7 +138,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | TREX | **$54.58** (11/27/26) | −9.4% | None | 🟡 **Watch (entry ≤$35) / Hold**; PW EV $64; 3.2%/yr vs 13% hurdle |
 | TSLA | $386.47 (10/21/26) | −22.5% | None | Watch / Trim; entry ≤$160 |
 | UBER | **$66.63** (11/27/26) | −28.2% (11th %ile) | Triple (B+A+I; T Weak) | 🟢 **Initiate (entry ≤$72) / Add**; PW EV $133; 14.9%/yr vs 13% hurdle (fragile) |
-| UNH | **$349.91** (11/18/26) | −24.2% (46th %ile) | **Double (B+A; Mod)** | 🟡 **Watch / Hold**; entry ≤$288; PW EV $471; 8.8%/yr vs 13% hurdle |
+| UNH | **$341.02** (12/16/26) | −26.1% (41st %ile) | **Double (B+A; Mod)** | 🟡 **Watch / Hold**; entry ≤$288; PW EV $469; 9.3%/yr vs 13% hurdle |
 | WING | *(Paused 2026-11-29)* | — | — | — |
 | ZG | *(Paused 2026-11-29)* | — | — | — |
 

@@ -77,7 +77,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | [TREX](wiki/tickers/TREX/TREX.md) | 2026-11-29 | Trex grew 26% after dropping its biggest distributor, but the price already pays for the Bull case; PW return is 3.2%/yr against the 13% hurdle. **Watch**, entry ≤$35. | $63.95 | $34.71 | $63.95–$93.43 | Late Feb 2027 (Q4) |
 | [TSLA](wiki/tickers/TSLA/TSLA.md) | 2026-10-22 | Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B) but robotaxi economics still undisclosed; $386 needs more than my Bull. PW EV $295. **Watch / Trim**; entry ≤$160. | $295 | $160 | $295–$548 | NHTSA reply Oct 30; ACEA Sep data; meeting Dec 3 |
 | [UBER](wiki/tickers/UBER/UBER.md) | 2026-11-29 | **Initiate** ≤$72, fragile: bookings +20%, record $10.4B free cash flow, stock −28% from its high; PW EV $133 returns 14.9%/yr vs the 13% hurdle. | $133 | $72.34 | $133–$243 | Feb 2027 (Q4) |
-| [UNH](wiki/tickers/UNH/UNH.md) | 2026-11-19 | CRUSH sell-off (−15%) is two-thirds fear, but the price only reached fair: PW return 8.8% misses 13%. **Watch / Hold**; entry ≤$288. | $471 | $288 | $471–$706 | 2027 outlook, by Dec 31; Fifth Circuit RADV ruling, pending |
+| [UNH](wiki/tickers/UNH/UNH.md) | 2026-12-16 | 2027 guide >$23.50 keeps the repair on schedule, bought by shedding members; PW return 9.3% still misses 13%. **Watch / Hold**; entry ≤$288. | $469 | $288 | $469–$689 | Q4/FY2026 release, ~Jan 12; CRUSH comments, Jan 19; Fifth Circuit… |
 
 ### Inactive Tickers (13)
 

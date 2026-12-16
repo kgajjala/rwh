@@ -75,7 +75,7 @@ The CRUSH back-bill is the one hole that can be priced exactly, so here is the a
 
 Two things in that table matter more than the totals. One is the court. CMS tried this in 2023; in September 2025 a federal judge in Texas vacated that rule because the final version had not been properly put out for comment ([Crowell](https://www.crowell.com/en/insights/client-alerts/court-vacates-cmss-2023-final-rule-on-radv-audits)). The government appealed; at the Fifth Circuit argument on October 5 the panel "seemed poised to toss the rule out, again" ([STAT](https://www.statnews.com/2026/10/05/humana-medicare-advantage-radv-audits-lawsuit-hearing/)). CRUSH is CMS re-running the process properly, which cures the notice problem. It does not cure the two arguments the district court never reached: that dropping the adjuster breaks the statute's requirement that plans be paid on an actuarially equivalent basis, and that applying a rule finalized in 2027 to payments made in 2018 is retroactive rulemaking. I give the back years even odds. The other is that only the back years are a pure loss. From payment year 2027 on, plans know the rules before they code and before they bid, and Oppenheimer's point, that plans would "build the cost into future bids," is right ([Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-sinks-12-cms-fraud-194116346.html)). That cost shows up as thinner benefits and slower membership growth, and I carry it in the Base and Bear margins.
 
-Where I come out: the margin is coming back, but not to where it was. The 2026 repair is real; I just do not believe it carries all the way to the 8.1% ten-year median now that CMS, DOJ and Congress all lean against the integrated model. My Base normalizes at about 7.2%, nearly a point below the median, and I have moved five points of probability from the Bull to the Bear since October, before counting the back-bill as its own line.
+Where I come out: the margin is coming back, but not to where it was. The 2026 repair is real; I just do not believe it carries all the way to the 8.1% ten-year median now that CMS, DOJ and Congress all lean against the integrated model. My Base normalizes at about 7.4%, under a point below the median, and I have moved five points of probability from the Bull to the Bear since October, before counting the back-bill as its own line.
 
 ### Rings of profit {#rings}
 
@@ -131,17 +131,17 @@ Hemsley is paid for the share price, through one option grant that cliff-vests i
 
 ## Valuation and Model Assumptions {#val}
 
-I value UnitedHealth on adjusted EPS five years out (FY2031), built from two segments: UnitedHealthcare and Optum's external revenue, with net interest held at about $4.2 billion and a 22% tax rate. Because the business is cyclical on the underwriting cycle, every terminal margin is a normalized, through-cycle margin, never this year's. The CRUSH back-bill is valued outside the cases as its own line.
+I value UnitedHealth on adjusted EPS five years out (FY2031), built from two segments: UnitedHealthcare and Optum's external revenue, with net interest and other expense held at about $3.8 billion and a 22% tax rate. Because the business is cyclical on the underwriting cycle, every terminal margin is a normalized, through-cycle margin, never this year's. The CRUSH back-bill is valued outside the cases as its own line.
 
 ::model_build Base
 
-The Base grows revenue 4.5% a year, about half from medical inflation and half from Medicare enrollment, with membership flat to slightly up from 2027. The operating margin rises from about 6.2% to about 7.2%: UnitedHealthcare to 4.9% (Medicare Advantage in the middle of 2–4%, Medicaid back to low single digits, commercial priced to trend) and Optum to 15% on external revenue as Optum Health reaches the low end of 6–8%. Net buybacks retire 1.7% of shares a year. That gives FY2031 EPS of [[Base.eps]], [[Base.cagr]] a year, at 15×, a managed-care multiple with a modest premium for Optum.
+The Base grows revenue about 4% a year, mostly medical inflation and Medicare enrollment, after a 2027 in which UnitedHealthcare sheds up to 2.4 million members it cannot price to cost. The operating margin rises from about 6.2% to about 7.4%: UnitedHealthcare to 4.9% (Medicare Advantage in the middle of 2–4%, Medicaid back to low single digits, commercial at the mid-single-digit margin management now targets) and Optum to 15.5% on external revenue as Optum Health reaches the low end of 6–8%. Net buybacks retire about 1.4% of shares a year, the pace of the $5 billion planned for 2027. That gives FY2031 EPS of [[Base.eps]], [[Base.cagr]] a year, at 15×, a managed-care multiple with a modest premium for Optum.
 
 ::scenarios
 
 ::return_math
 
-**What the price assumes.** To earn an ordinary 9% a year from [[price]], the stock needs FY2031 EPS of [[Priced-in.eps]] at 15×, which is [[Priced-in.cagr]] a year. That sits about four-fifths of the way from my Bear to my Base. In other words, the market now expects the margin to recover most of the way, but not all of it, with some of the regulatory damage landing.
+**What the price assumes.** To earn an ordinary 9% a year from [[price]], the stock needs FY2031 EPS of [[Priced-in.eps]] at 15×, which is [[Priced-in.cagr]] a year. That sits about two-thirds of the way from my Bear to my Base. In other words, the market now expects the margin to recover most of the way, but not all of it, with some of the regulatory damage landing.
 
 **What the hurdle needs.** To earn 13% a year, it needs [[Hurdle.eps]], or [[Hurdle.cagr]] a year at the same multiple, about halfway from my Base to my Bull. That is management's 13–16% delivered at the low end every year to 2031, with no regulatory setback. I would not underwrite that.
 
@@ -161,7 +161,7 @@ The market has two things right. UnitedHealth's margin is coming back, and the g
 
 That does not make UnitedHealth a buy. The fall took the stock from a price that allowed for almost no bad news to one that prices about the risk I see. At [[price]] the probability-weighted case returns [[pw_return]] a year against a 13% hurdle. Non-holders should wait for [[entry]] or for evidence that moves the case; holders can hold, because the downside to the Bear is now about a fifth and the value is inside the earnings-power range.
 
-Three things would change my mind, and each is dated. The 2027 outlook, due before year-end, either confirms the 13% path at about $23 or tells me management is reserving for RADV. The Q4 release in mid-January shows whether the full-year cost ratio held without reserve releases. And the Fifth Circuit, any week now, decides whether extrapolated audits are even lawful.
+Three things would change my mind, and each is dated. The Q4 release in mid-January shows whether the full-year cost ratio held without reserve releases. The first-quarter release in April shows whether the 2027 guide of more than $23.50 survives an 11%-plus commercial cost trend. And the Fifth Circuit, any week now, decides whether extrapolated audits are even lawful.
 
 ::tests
 

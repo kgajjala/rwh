@@ -1,88 +1,71 @@
 # UNH — UnitedHealth Group Incorporated
 
-> **Schema** v7.0 · **Updated** 2026-11-19 · **Status** Active
-> **Price** $349.91 verified Nov 18, 2026, 4:00 PM ET close (Yahoo, cross-checked StockAnalysis) ([Yahoo](https://finance.yahoo.com/quote/UNH/)) · 52-wk $255.97–$461.62 · 46th %ile · −24.2% from high
+> **Schema** v7.0 · **Updated** 2026-12-16 · **Status** Active
+> **Price** $341.02 verified Dec 16, 2026, 1:30 PM ET intraday (Yahoo) ([Yahoo](https://finance.yahoo.com/quote/UNH/)) · 52-wk $255.97–$461.62 · 41st %ile · −26.1% from high
 > **Type** Managed care: insurer (UnitedHealthcare) plus care delivery, PBM and health data (Optum) · **Stage** Turnaround (margin repair inside a mature franchise) · **Cyclical** Yes (underwriting cycle) · **Competence** Edge
 
 ## Verdict
 
-**The repair is real and the CRUSH clawback is a bill worth about $7 a share probability-weighted, not the $62 the stock lost in two days; but even at $349.91 the probability-weighted case returns 8.8% a year against the 13% hurdle, so non-holders still wait for $288 and holders hold.**
+**The 2027 outlook clears my test at more than $23.50, bought by shedding up to 2.4 million members and a lower commercial margin target; at $341.02 the probability-weighted case returns 9.3% a year against the 13% hurdle, so non-holders still wait for $288 and holders hold.**
 
 🟡 **Non-holder: Watch (entry ≤$288)** · 🟡 **Holder: Hold**
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY26E adj P/E | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$471** | **8.8% (<13%)** | 13.5% (Base EPS growth is mostly margin repair) | 5.0:1 | ≤$288 | $471–$706 | ≥$706 | 17.1× [Derived] | 2.7% | Double (B+A), Moderate | Wide, narrowing | 📅 2027 outlook, by Dec 31; Fifth Circuit RADV ruling, pending |
+| **$469** | **9.3% (<13%)** | 13.2% (Base EPS growth is mostly margin repair) | 6.0:1 | ≤$288 | $469–$689 | ≥$689 | 16.4× [Derived] | 2.7% | Double (B+A), Moderate | Wide, narrowing | 📅 Q4/FY2026 release, ~Jan 12; CRUSH comments, Jan 19; Fifth Circuit RADV ruling, pending |
 
 **Breaks if**: the medical cost ratio's fall turns out to be reserve releases and benefit cuts rather than durable underwriting, or extrapolated RADV audits survive in court and reach back to PY2018. Either one turns a margin recovery into a regulated utility margin.
 
 ## The Call
 
-UnitedHealth fell 15% in two sessions, from $412.02 on November 16 to $349.91 on November 18, after CMS proposed CRUSH, a rule that would extrapolate Medicare Advantage audit findings back to payment year 2018 with no fee-for-service adjuster. The bill is real but bounded. CMS puts recoveries at about $9 billion per payment year across the industry; at UnitedHealth's ~28% share that is ~$2.5 billion pre-tax a year, about $13 a share in present value if all nine back years are collected, and about $7 if, as I think, the rule has even odds in court [Estimate]. The market took $62 a share, about $56 billion. Cigna, which sold its Medicare Advantage book, fell 5% with it; most of the move is a sector de-rating on politics, not arithmetic. That does not make the stock cheap. I value the clawback as its own line (−$10 of FY2031 value) and move five points from Bull to Bear for a Congress and an agency now pulling the same way. The probability-weighted value is $471, 8.8% a year with the dividend, and spot implies about 32% Bear odds against my 30%. The market has gone from too hopeful to about right. The 2027 outlook, due before year-end, settles it: at $23 or above the Base holds; with an explicit RADV reserve, the Bear gains ground.
+UnitedHealth guided 2027 adjusted EPS above $23.50, 13% over a 2026 base raised to about $20.75, with no RADV or CRUSH charge carved out. That passes the test I set. The way it gets there matters as much as the number. Revenue of more than $457 billion trails consensus by $6 billion because UnitedHealthcare is walking away from up to 2.4 million commercial, Medicaid and Medicare Advantage members it cannot price to cost, and the long-term margin target for employer and individual business moved down to mid-single digits from 7–9%. The growth is cost ratios and buybacks: a medical care ratio of 87.4% against an 11%-plus commercial cost trend, an operating cost ratio cut to 12.5%, and about $5 billion of repurchases. Optum Health is the better news, guided to above 4% margin in 2027 and 6–8% over time. I trimmed the Bull for the lower commercial target, slowed Base insurance growth, lifted the Optum margin and kept the probabilities. The probability-weighted value is $469, 9.3% a year with the dividend, and spot implies about 36% Bear odds against my 30%. The repair is on schedule; the price is still not low enough for a 13% return. The Q4 print in January tests whether the 2026 cost ratio was underwriting, and the first quarter tests whether the 2027 guide holds.
 
 ## What I'd Have To Be Wrong About
 
-1. **That the recovery is underwriting, not reserve releases.** Test: in the Q4/FY2026 release (**mid-January 2027**), the full-year medical cost ratio is at or below 88.1% and adjusted EPS is at least $20.50 ([Q3 release](https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm)). **If Fail →** the Base normalized margin falls to ≈6.8% (Base $477; PW EV $453, 8.0%/yr) → **Watch** (entry $277).
-2. **That 2027 starts the 13–16% path, CRUSH included.** Test: the 2027 outlook (promised **before year-end 2026**, at the latest in the Q4 release) guides FY2027 adjusted EPS to at least $23.00 with no RADV charge carved out of adjusted earnings ([Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/13/unitedhealth-unh-q3-2026-earnings-call-transcript/)). **If Fail →** move 10 points from Base to Bear (PW EV $448, 7.7%/yr) → **Watch** (entry $274).
-3. **That extrapolated RADV stays contested and no remedy breaks the integrated model.** Test: the Fifth Circuit rules for Humana in *Humana v. Kennedy* (argued Oct 5, 2026) or the CRUSH final rule drops the PY2018 start; and through the FY2026 10-K (**February 2027**) no DOJ complaint or settlement seeks structural separation or more than $5B ([CMS fact sheet](https://www.cms.gov/newsroom/fact-sheets/comprehensive-regulations-uncover-suspicious-healthcare-crush-proposed-rule-cms-6098-p), [STAT](https://www.statnews.com/2026/10/05/humana-medicare-advantage-radv-audits-lawsuit-hearing/)). **If Fail →** move 10 points from Bull to Bear (PW EV $428, 6.8%/yr) → **Watch** (entry $262); the CRUSH line is then valued at 80%, not 50%, which takes about $6 more off the PW EV.
+1. **That the recovery is underwriting, not reserve releases.** Test: in the Q4/FY2026 release (**mid-January 2027**), the full-year medical cost ratio is at or below 88.1% and adjusted EPS is at least $20.50 ([Q3 release](https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm)). **If Fail →** the Base normalized margin falls to ≈6.8% (Base $477; PW EV $451, 8.5%/yr) → **Watch** (entry $277).
+2. **That the 2027 guide holds once the year starts.** Test: in the Q1 2027 release (**mid-April 2027**), the FY2027 adjusted EPS outlook is held or raised from more than $23.50, with the medical care ratio guide still inside 86.9–87.9% ([2027 outlook extract](../../../../raw/UNH/investor-day/2026-12-16_enterprise-summit_2027-outlook_extract.md)). **If Fail →** move 10 points from Base to Bear (PW EV $446, 8.2%/yr) → **Watch** (entry $274).
+3. **That extrapolated RADV stays contested and no remedy breaks the integrated model.** Test: the Fifth Circuit rules for Humana in *Humana v. Kennedy* (argued Oct 5, 2026) or the CRUSH final rule drops the PY2018 start; and through the FY2026 10-K (**February 2027**) no DOJ complaint or settlement seeks structural separation or more than $5B ([CMS fact sheet](https://www.cms.gov/newsroom/fact-sheets/comprehensive-regulations-uncover-suspicious-healthcare-crush-proposed-rule-cms-6098-p), [STAT](https://www.statnews.com/2026/10/05/humana-medicare-advantage-radv-audits-lawsuit-hearing/)). **If Fail →** move 10 points from Bull to Bear (PW EV $428, 7.4%/yr) → **Watch** (entry $263); the CRUSH line is then valued at 80%, not 50%, which takes about $6 more off the PW EV.
 
-## Latest update: 2026-11-19 · CRUSH: a $9 billion-a-year audit proposal and a $56 billion sell-off
+## Latest update: 2026-12-16 · The 2027 outlook: $23.50 on shrinking membership
 
-- Full-year MCR ≤88.1% and adjusted EPS ≥$20.50 — 🟡 Pending — No print in the window; resolves with the Q4 release in mid-January 2027
-- FY2027 guide ≥$23.00 — 🟡 Pending — Outlook not yet given; consensus ≈$23.3 [Analyst consensus] predates CRUSH
-- No DOJ complaint or settlement seeking separation or >$5B — 🟡 Pending — Nothing filed; the CMS CRUSH proposal is a separate regulatory risk now folded into test 3
+- Full-year MCR ≤88.1% and adjusted EPS ≥$20.50 — 🟡 Pending — 2026 adjusted EPS raised to ~$20.75 and the MCR is tracking ~87.5% [Management guidance]; resolves with the Q4 release in mid-January
+- FY2027 guide ≥$23.00, no RADV carve-out — ✅ Pass — Guide >$23.50 adjusted, >$22.30 GAAP; the $1.20 gap is amortization-sized and no RADV reserve was reported [Derived]
+- Fifth Circuit / CRUSH / DOJ — 🟡 Pending — No ruling, no final rule, nothing filed; CRUSH comments close Jan 19
 
-UnitedHealth closed at $412.02 on Monday, November 16. By Wednesday's close it was $349.91, down 15.1% in two sessions on 8 million and then 17 million shares, against about 4 to 5 million on a normal day. Nothing came from the company. The cause was a CMS proposal released on the Monday, and a senator's post on the Wednesday.
+UnitedHealth gave its 2027 outlook after the close on December 15 and walked investors through it at its first enterprise summit in two years the next morning. The stock opened 3.2% lower at $326.94, touched $325.30, and was $341.02 by 1:30 PM ET, up about 1% on the day. The headline number cleared my test. The detail underneath it was more mixed than the headline, and one long-term target came down.
 
-### What happened
+### What the company said
 
-On November 16 CMS proposed **CRUSH** (CMS-6098-P), a program-integrity rule across Medicare, Medicaid and the exchanges that it says would save "nearly $90 billion over 10 years" ([press release](https://www.cms.gov/newsroom/press-releases/cms-crush-proposed-rule-aims-reap-nearly-90-billion-taxpayers-savings-targeting-fraud-across)). The provision that moved the stock is the largest one. CMS would codify Medicare Advantage RADV audits with extrapolation and no fee-for-service adjuster, starting with payment year 2018 audits, and estimates it would collect about $9 billion per payment year on average ([fact sheet](https://www.cms.gov/newsroom/fact-sheets/comprehensive-regulations-uncover-suspicious-healthcare-crush-proposed-rule-cms-6098-p)). It would also require every provider billing an MA plan to enroll in traditional Medicare, and make fraud referrals mandatory. Comments close January 19, 2027.
+- **Earnings.** Adjusted EPS of more than $23.50 for 2027, 13% above a 2026 base that was itself raised to about $20.75 from at least $20.50. GAAP EPS of more than $22.30. Earnings from operations above $29.5 billion against about $27.15 billion in 2026. Consensus was $23.45 ([StockAnalysis](https://stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/)).
+- **Revenue.** More than $457 billion, short of the $463 billion consensus. That shortfall is deliberate. UnitedHealthcare expects to shed 1.25 to 1.5 million commercial risk members, 515,000 to 685,000 Medicaid members, and up to 200,000 in Medicare Advantage: as many as 2.4 million medical members in total ([CTOL](https://www.ctol.digital/news/unitedhealth-2027-profit-guidance-medical-cost-inflation-ai-investment/)).
+- **Cost ratios.** Medical care ratio of 87.4% ± 50 bp, against about 87.5% this year. Operating cost ratio of 12.5% from about 13.2%, with operating costs down in absolute dollars.
+- **Capital.** Operating cash flow above $25 billion, capex about $3.7 billion, buybacks about $5 billion ([Unusual Whales](https://unusualwhales.com/news/unitedhealth-2027-guidance-optum-revenue-buybacks-2026-12-16)).
+- **Long term.** Hemsley restated the 13–16% EPS growth range and said he would be disappointed not to beat it. Optum Health goes from about 3% margin to above 4% in 2027 and 6–8% over time, with the legacy business there by 2028. The core PBM earns about 2%, which the CFO called sustainable ([MarketBeat](https://www.marketbeat.com/instant-alerts/event-unitedhealth-group-targets-457-billion-in-revenue-as-optum-reshuffle-and-ai-spending-take-shape-2026-12-16/)).
+- **The cut.** Tim Noel put the employer-and-individual margin at about 4.5% in 2027 and moved its long-term target to mid-single digits from 7–9%. Commercial cost trend is still above 11%.
 
-The stock fell 5.4% on November 17. On November 18 Senator Warren wrote that UnitedHealth, CVS and Cigna "take a cut at every step," two weeks after Democrats won both chambers of Congress, and the stock fell another 10.2% while Humana fell 13% ([Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-sinks-12-cms-fraud-194116346.html)).
+No write-up reports a RADV reserve or a CRUSH charge. The gap between GAAP and adjusted EPS is $1.20 in 2027 against $1.35 in 2026, the size of the usual intangible amortization `[Derived]`.
 
-### Is the move warranted?
+### What it does to the debate
 
-Partly. The essay's chapter on the two days ([Two Days in November](#two-days-in-november-how-much-is-fear)) has the full argument; the short version:
+The repair is on schedule, and it is now being bought with volume. A company that guides 13% EPS growth on under 2% revenue growth is pricing for margin, walking away from commercial and Medicaid business it cannot price to cost. That is the right call for owners, and it is what Hemsley said he would do. It also means 2027 is mostly cost-ratio and buyback arithmetic: about 0.1 point of medical cost ratio, 0.7 point of operating cost ratio, and $5 billion of buybacks.
 
-- **The bill.** At UnitedHealth's ≈28% share, CRUSH means ≈$2.5 billion pre-tax per payment year, nine back years, ≈$13 a share in present value if all of it is collected, ≈$7 a share at the even odds I give it in court `[Estimate]`. Prospective years are biddable and sit in the margins.
-- **The court.** The 2023 version of this rule was vacated in September 2025 for lack of proper notice; the Fifth Circuit heard the government's appeal on October 5 and, by STAT's account, seemed inclined to agree with Humana. CRUSH fixes the notice problem, not the actuarial-equivalence or retroactivity arguments.
-- **The group.** Cigna, which owns no MA business, fell 4.9%; Elevance and Centene about 10%. About a third of UnitedHealth's fall was a sector re-rating on politics.
-- **My numbers.** Counting the CRUSH line and a five-point shift from Bull to Bear for a Congress and an agency pulling the same way, my value fell by about a third of what the stock lost. About a third is a practical threat to earnings power; two-thirds is fear.
-- **But the starting point matters.** At $412 the stock priced a Bear probability of about 2% on my case values. At $349.91 it prices about 32%; mine is 30%. The fall overshot the news and landed about at fair value. It is not yet cheap.
+Two parts of the outlook pull the other way. The lower commercial target removes some upside I had in the Bull, which assumed commercial reprices to the old 7–9%. And a medical care ratio of 87.4% next to an 11%-plus commercial trend leaves little room. Half a point on the medical care ratio, the width of the guidance band, is worth about $1.50 a share `[Estimate]`. That is why my Base sits about 2% under the guide floor for 2027.
 
-### The last scare: the 2027 rate notice, January to April
+The regulatory risks did not move. CRUSH comments close January 19, the Fifth Circuit has not ruled, and the outlook says nothing about either. That is consistent with the company's view that extrapolated audits will not survive, and it leaves test 3 where it was.
 
-This is the second time this year a CMS proposal has knocked a fifth to a sixth off the stock. The first one is a useful guide, but only partly.
+### The model
 
-| | January 2026: 2027 advance notice | November 2026: CRUSH |
-|---|---|---|
-| What CMS proposed | A +0.09% rate update against ≈4–6% expected; exclude unlinked chart reviews from risk scores (>$7B a year); recalibrate the risk model | Extrapolated RADV audits back to PY2018, no FFS adjuster, ≈$9B per payment year |
-| Kind of hit | Recurring: lower revenue per member from 2027 on | Mostly one-time: a back-bill on revenue already earned |
-| UNH reaction | $351.64 → $282.70 (−19.6%) on Jan 27, about 16 points of it at the open, the rest on the Q4 print the same day; trough $259.02 on Mar 27 | $412.02 → $349.91 (−15.1%) in two days |
-| Cigna (no MA) | −3.7% | −4.9% |
-| What decided it | Comment period, then the final notice on Apr 6 | Comment period (to Jan 19), the final rule, and the Fifth Circuit |
-| Outcome | Rate raised to **+2.48%** (>$13B); risk-model recalibration **dropped**; chart-review exclusion **kept** | Pending |
-| Stock afterwards | +9.4% on Apr 7; back to $353.52 by Apr 22 after the Q1 beat; $366.77 by Apr 28 | — |
+- Spot $349.91 → $341.02.
+- Base year re-based to the raised $20.75 (other expense −$4.2B → −$3.78B `[Derived]`).
+- **Bull:** UnitedHealthcare growth 6.0% → 5.5% and FY2031 margin 5.5% → 5.3%, for the lower commercial target.
+- **Base:** UnitedHealthcare growth 4.5% → 4.0% for the membership exits; Optum margin 15.0% → 15.5% for the Optum Health path to 6–8%; buyback 2.0% → 1.7% a year, matching $5 billion on a ~$306 billion market value.
+- Probabilities unchanged at 20/50/30. My Base puts 2027 EPS at about $23.04, a deliberate haircut to the floor for the commercial trend.
 
-Sources: [Healthcare Dive on the advance notice](https://www.healthcaredive.com/news/cms-proposed-2027-advance-notice-chart-reviews-medicare-advantage/810549/), [Healthcare Dive on the final](https://www.healthcaredive.com/news/cms-finalizes-higher-medicare-advantage-rates-2027/816633/), [CMS fact sheet, Apr 6](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-rate-announcement), [Yahoo price history](https://finance.yahoo.com/quote/UNH/history/).
+The probability-weighted value moves from $471 to $469, and the return at the new price rises to 9.3% a year, still below the 13% hurdle. Spot now implies about 36% Bear odds against my 30%. **Verbs unchanged: non-holders Watch, with entry at $288; holders Hold.**
 
-The lobbying worked, and fast. The Better Medicare Alliance ran research, ads, signature drives and meetings, and credited "thousands of beneficiaries" with the result. TD Cowen read the outcome as proof of the industry's influence over CMS, with an eye on not disrupting seniors before the midterms. Anyone who bought the January panic made about 30% in three months.
+Test 2 passed and is replaced with a check on whether the 2027 guide holds after the first quarter. The next facts are the Q4 release on about January 12, the CRUSH comment deadline on January 19, and the Fifth Circuit.
 
-The detail that matters now is what CMS gave and what it kept. It gave on the number: the rate went up by 2.4 points, mostly because newer fee-for-service data raised the growth rate, and it put off recalibrating the risk model. It kept the coding crackdown: the chart-review exclusion, the one provision aimed squarely at how UnitedHealth adds diagnoses, was finalized. Medicare director Chris Klomp said CMS was "not throwing the risk adjustment model out." CRUSH is entirely the second kind of provision. It is sold as fraud recovery, it is scored at ≈$90 billion of savings, and it comes from an administrator who has made program integrity his brand.
-
-Three things also cut against a lobbying rescue this time. The midterms are over, so the political cost of squeezing plans before an election is gone. The new Democratic majorities are, if anything, more hostile to MA coding than CMS is. And "protect seniors' benefits" is a harder argument to make for a bill on payments from 2018 to 2026, which no longer fund anyone's benefits.
-
-The relief valve this time is the courts, not lobbying. A rate notice cannot realistically be litigated; RADV extrapolation already has been. The 2023 rule was vacated in 2025, and the Fifth Circuit panel sounded sympathetic to Humana in October. The most likely soft landing is a final rule that phases in, starts later than PY2018 or adds some form of adjuster, plus a court ruling that narrows what CMS can collect for past years. That is why I hold the back years at even odds and do not assume a January-style reversal.
-
-**Is a similar scare in the works? Yes, and it has the same calendar.** In January 2026 a CMS proposal, the Q4 print and the full-year guide landed in the same 48 hours. The next eight weeks stack up the same way: the 2027 outlook (by Dec 31), CRUSH comments closing (Jan 19), the Q4 release (mid-January), the CY2028 advance notice (late January or early February, from a CMS that has just shown its hand), and a Fifth Circuit ruling at any time. A second leg down on the 2028 advance notice is plausible, and it would be a recurring revenue hit, closer to January's than to CRUSH. If it comes, the lesson of 2026 is that the trough of a CMS scare has been the time to look, not to sell. A move to my $288 entry is within the range of what the last scare did ($352 to $259, −26% peak to trough). The final notice in early April 2027 is when the relief, if any, would come.
-
-### What it does to the tests and the verdict
-
-No standing test was resolved: the Q4 print, the 2027 guide and any DOJ action all lie ahead. CRUSH is folded into test 3, which now also requires the Fifth Circuit to rule for Humana, or the final rule to drop the 2018 start. Test 2 now asks that the 2027 guide not carve a RADV reserve out of adjusted earnings.
-
-The probability-weighted value moves from $502 to $471, and the return at the new price rises from 8.3% to 8.8% a year, still below the 13% hurdle. **Verbs unchanged: non-holders Watch, with entry at $288; holders Hold.** The next fact is the 2027 outlook, promised before year-end.
-
-Window checks (Oct 14 – Nov 18): no management appearance or company statement found; analysts cut targets modestly after the print (Raymond James $475 → $450, Baird $453 → $427) and none had published post-CRUSH estimates by Nov 18; short interest 1.56% of float, down from 1.78%; Form 4s not re-read (gap).
+**Earlier updates**: [2026-11-19 · CRUSH: a $9 billion-a-year audit proposal and a $56 billion sell-off](report/updates/2026-11-19.md)
 
 ---
 
@@ -96,7 +79,7 @@ On May 13, 2025, Andrew Witty resigned as chief executive of UnitedHealth Group,
 
 Eighteen months later the repair is ahead of every promise Hemsley made. Guidance for 2026 has been raised three times, from above $17.75 to at least $20.50. The third-quarter medical cost ratio fell 150 basis points, Optum Health went from break-even to a 3.2% margin, and the company bought back $5 billion of stock. After the October 13 print the shares climbed from $377.76 to $424.98 in nine sessions.
 
-Then, on Monday, November 16, the Centers for Medicare & Medicaid Services proposed a rule it calls CRUSH. Among much else, it would let CMS audit Medicare Advantage plans' diagnosis coding, extrapolate the error rate across a whole contract, and collect the overpayment for every year back to 2018. UnitedHealth fell 5.4% on Tuesday and 10.2% on Wednesday, to $349.91, on four times its usual volume. Two days took $56 billion off the market value, more than the whole post-earnings rally.
+Then, on Monday, November 16, the Centers for Medicare & Medicaid Services proposed a rule it calls CRUSH. Among much else, it would let CMS audit Medicare Advantage plans' diagnosis coding, extrapolate the error rate across a whole contract, and collect the overpayment for every year back to 2018. UnitedHealth fell 5.4% on Tuesday and 10.2% on Wednesday, to $341.02, on four times its usual volume. Two days took $56 billion off the market value, more than the whole post-earnings rally.
 
 The business has not grown into its stock for a long time. Revenue rose from $257 billion in 2020 to about $449 billion this year, up 75%. Over the same stretch a dollar in UnitedHealth, with dividends, became $1.10. The S&P 500 more than doubled.
 
@@ -114,7 +97,7 @@ The business has not grown into its stock for a long time. Revenue rose from $25
 | 2025-12 | 102 | 65 | 117 | 195 |
 | 2026-11 | 110 | 99 | 136 | 211 |
 
-So the question is the same one the market has asked since 2025, with a sharper edge. Is the margin coming back, or is the referee taking it away? This piece first lays out the business and how its profit is earned. It then argues the debate that decides the stock: whether the margin can normalize with CMS, the Justice Department and now Congress pulling the other way. A separate chapter takes apart the two days in November, to say how much of the fall is a bill UnitedHealth will actually pay and how much is fear. After that come management and capital allocation, and the valuation. Finally, the question every chapter feeds: at $349.91, does the stock pay 13% a year?
+So the question is the same one the market has asked since 2025, with a sharper edge. Is the margin coming back, or is the referee taking it away? This piece first lays out the business and how its profit is earned. It then argues the debate that decides the stock: whether the margin can normalize with CMS, the Justice Department and now Congress pulling the other way. A separate chapter takes apart the two days in November, to say how much of the fall is a bill UnitedHealth will actually pay and how much is fear. After that come management and capital allocation, and the valuation. Finally, the question every chapter feeds: at $341.02, does the stock pay 13% a year?
 
 ### Business Overview
 
@@ -230,7 +213,7 @@ The CRUSH back-bill is the one hole that can be priced exactly, so here is the a
 
 Two things in that table matter more than the totals. One is the court. CMS tried this in 2023; in September 2025 a federal judge in Texas vacated that rule because the final version had not been properly put out for comment ([Crowell](https://www.crowell.com/en/insights/client-alerts/court-vacates-cmss-2023-final-rule-on-radv-audits)). The government appealed; at the Fifth Circuit argument on October 5 the panel "seemed poised to toss the rule out, again" ([STAT](https://www.statnews.com/2026/10/05/humana-medicare-advantage-radv-audits-lawsuit-hearing/)). CRUSH is CMS re-running the process properly, which cures the notice problem. It does not cure the two arguments the district court never reached: that dropping the adjuster breaks the statute's requirement that plans be paid on an actuarially equivalent basis, and that applying a rule finalized in 2027 to payments made in 2018 is retroactive rulemaking. I give the back years even odds. The other is that only the back years are a pure loss. From payment year 2027 on, plans know the rules before they code and before they bid, and Oppenheimer's point, that plans would "build the cost into future bids," is right ([Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-sinks-12-cms-fraud-194116346.html)). That cost shows up as thinner benefits and slower membership growth, and I carry it in the Base and Bear margins.
 
-Where I come out: the margin is coming back, but not to where it was. The 2026 repair is real; I just do not believe it carries all the way to the 8.1% ten-year median now that CMS, DOJ and Congress all lean against the integrated model. My Base normalizes at about 7.2%, nearly a point below the median, and I have moved five points of probability from the Bull to the Bear since October, before counting the back-bill as its own line.
+Where I come out: the margin is coming back, but not to where it was. The 2026 repair is real; I just do not believe it carries all the way to the 8.1% ten-year median now that CMS, DOJ and Congress all lean against the integrated model. My Base normalizes at about 7.4%, under a point below the median, and I have moved five points of probability from the Bull to the Bear since October, before counting the back-bill as its own line.
 
 #### Rings of profit
 
@@ -270,7 +253,7 @@ UnitedHealth fell $62 a share in two sessions. The way the group moved says most
 
 So, by my numbers, **about a third of the fall is a practical threat to earnings power and two-thirds is fear**: a sector de-rating on a Democratic Congress, and a market extrapolating from a proposed rule to a worst case that the last court to look at it set aside, if only on procedure.
 
-There is a fairer way to say the same thing, and it is the one that matters for the decision. At $412 the stock was priced as if nothing could go wrong: on my case values, the price implied a Bear probability of about 2%. At $349.91 it implies about 32%. My own Bear is 30%. The market overreacted to the news, but it did so from a level that had no room for news at all, and it has landed about where I think the risk is. Fear moved the stock to fair, not to cheap.
+There is a fairer way to say the same thing, and it is the one that matters for the decision. At $412 the stock was priced as if nothing could go wrong: on my case values, the price implied a Bear probability of about 2%. At $341.02 it implies about 36%. My own Bear is 30%. The market overreacted to the news, but it did so from a level that had no room for news at all, and it has landed about where I think the risk is. Fear moved the stock to fair, not to cheap.
 
 ### Management, Capital Allocation and Incentives
 
@@ -338,69 +321,69 @@ Hemsley is paid for the share price, through one option grant that cliff-vests i
 
 ### Valuation and Model Assumptions
 
-I value UnitedHealth on adjusted EPS five years out (FY2031), built from two segments: UnitedHealthcare and Optum's external revenue, with net interest held at about $4.2 billion and a 22% tax rate. Because the business is cyclical on the underwriting cycle, every terminal margin is a normalized, through-cycle margin, never this year's. The CRUSH back-bill is valued outside the cases as its own line.
+I value UnitedHealth on adjusted EPS five years out (FY2031), built from two segments: UnitedHealthcare and Optum's external revenue, with net interest and other expense held at about $3.8 billion and a 22% tax rate. Because the business is cyclical on the underwriting cycle, every terminal margin is a normalized, through-cycle margin, never this year's. The CRUSH back-bill is valued outside the cases as its own line.
 
 | $ Billion | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
 |---|---|---|---|---|---|---|
-| **UnitedHealthcare revenue** | 345.0 | 360.5 | 376.7 | 393.7 | 411.4 | 429.9 |
-|  YoY growth | 4.5% | **4.5%** | **4.5%** | **4.5%** | **4.5%** | **4.5%** |
+| **UnitedHealthcare revenue** | 345.0 | 358.8 | 373.2 | 388.1 | 403.6 | 419.7 |
+|  YoY growth | 4.0% | **4.0%** | **4.0%** | **4.0%** | **4.0%** | **4.0%** |
 |  Operating margin | 3.9% | 4.1% | 4.3% | 4.5% | 4.7% | **4.9%** |
-|  Operating profit | 13.46 | 14.78 | 16.20 | 17.72 | 19.34 | 21.07 |
+|  Operating profit | 13.46 | 14.71 | 16.05 | 17.46 | 18.97 | 20.57 |
 | **Optum (external revenue) revenue** | 104.0 | 108.7 | 113.6 | 118.7 | 124.0 | 129.6 |
 |  YoY growth | 4.5% | **4.5%** | **4.5%** | **4.5%** | **4.5%** | **4.5%** |
-|  Operating margin | 13.8% | 14.0% | 14.3% | 14.5% | 14.8% | **15.0%** |
-|  Operating profit | 14.35 | 15.26 | 16.22 | 17.23 | 18.31 | 19.44 |
+|  Operating margin | 13.8% | 14.1% | 14.5% | 14.8% | 15.2% | **15.5%** |
+|  Operating profit | 14.35 | 15.37 | 16.45 | 17.59 | 18.80 | 20.09 |
 | Corporate and other | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) | (0.00) |
-| **Total revenue** | 449.0 | 469.2 | 490.3 | 512.4 | 535.4 | 559.5 |
-| **Operating profit** | 27.81 | 30.04 | 32.42 | 34.95 | 37.64 | 40.51 |
-|  Operating margin | 6.2% | 6.4% | 6.6% | 6.8% | 7.0% | 7.2% |
-| Net income | 18.41 | 20.16 | 22.01 | 23.98 | 26.09 | 28.32 |
-| Diluted shares (B) | 0.903 | 0.888 | 0.873 | 0.858 | 0.843 | 0.829 |
-|  Net share change | — | -1.7% | -1.7% | -1.7% | -1.7% | -1.7% |
+| **Total revenue** | 449.0 | 467.5 | 486.7 | 506.8 | 527.6 | 549.3 |
+| **Operating profit** | 27.81 | 30.08 | 32.49 | 35.05 | 37.77 | 40.66 |
+|  Operating margin | 6.2% | 6.4% | 6.7% | 6.9% | 7.2% | 7.4% |
+| Net income | 18.74 | 20.51 | 22.39 | 24.39 | 26.51 | 28.76 |
+| Diluted shares (B) | 0.903 | 0.890 | 0.878 | 0.866 | 0.853 | 0.842 |
+|  Net share change | — | -1.4% | -1.4% | -1.4% | -1.4% | -1.4% |
 |  SBC (% of revenue) | 0.2% | 0.2% | 0.2% | 0.2% | 0.2% | 0.2% |
-| **Adjusted EPS** | $20.39 | $22.71 | $25.22 | $27.96 | $30.94 | $34.17 |
-|  YoY growth | — | 11.4% | 11.1% | 10.9% | 10.6% | 10.4% |
+| **Adjusted EPS** | $20.75 | $23.04 | $25.51 | $28.18 | $31.06 | $34.18 |
+|  YoY growth | — | 11.0% | 10.7% | 10.5% | 10.2% | 10.0% |
 
 *Optum revenue is consolidated revenue minus UnitedHealthcare (≈$104B in FY2026E), so its margin is on external revenue and includes intersegment profit. "Other" is net interest expense. FY2026E is the author's build to the ≥$20.50 guide `[Derived]`. Bold cells are model inputs.*
 
-The Base grows revenue 4.5% a year, about half from medical inflation and half from Medicare enrollment, with membership flat to slightly up from 2027. The operating margin rises from about 6.2% to about 7.2%: UnitedHealthcare to 4.9% (Medicare Advantage in the middle of 2–4%, Medicaid back to low single digits, commercial priced to trend) and Optum to 15% on external revenue as Optum Health reaches the low end of 6–8%. Net buybacks retire 1.7% of shares a year. That gives FY2031 EPS of $34.17, 10.9% a year, at 15×, a managed-care multiple with a modest premium for Optum.
+The Base grows revenue about 4% a year, mostly medical inflation and Medicare enrollment, after a 2027 in which UnitedHealthcare sheds up to 2.4 million members it cannot price to cost. The operating margin rises from about 6.2% to about 7.4%: UnitedHealthcare to 4.9% (Medicare Advantage in the middle of 2–4%, Medicaid back to low single digits, commercial at the mid-single-digit margin management now targets) and Optum to 15.5% on external revenue as Optum Health reaches the low end of 6–8%. Net buybacks retire about 1.4% of shares a year, the pace of the $5 billion planned for 2027. That gives FY2031 EPS of $34.18, 10.5% a year, at 15×, a managed-care multiple with a modest premium for Optum.
 
 | Case | Prob. | 3P | UnitedHealthcare growth / margin | Optum (external revenue) growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Bull** | 20% | Plausible | +6.0% / 5.5% | +6.0% / 16.5% | -1.7% | $41.56 | 15.3% | 17.0× Adjusted EPS | $706 | 17.7% | 2.9% | Management's 13–16% delivered: membership grows again from 2027, Medicare Advantage margins sit at the top of 2–4% and commercial reprices to target, Optum Health reaches 6–8%. Revenue grows 6% a year to ≈$601B at an 8.1% operating margin, the ten-year median. The RADV fight is won or settled small. FY2031 EPS × 17, below the 18–22× UNH earned before 2024. |
-| **Base** | 50% | Probable | +4.5% / 4.9% | +4.5% / 15.0% | -1.7% | $34.17 | 10.9% | 15.0× Adjusted EPS | $513 | 10.6% | 2.2% | Margin normalizes to ≈7.2%, held below the median by PBM pass-through, arbitration awards and tighter MA coding rules priced into bids. Revenue grows 4.5% a year to ≈$559B. FY2031 EPS × 15, a managed-care multiple with a premium for Optum. |
-| **Bear** | 30% | Probable | +3.0% / 3.7% | +3.0% / 12.5% | -0.9% | $23.20 | 2.6% | 12.0× Adjusted EPS | $278 | -1.8% | 0.6% | Regulation caps the margin near 5.8%: RADV extrapolation and coding rules cut MA revenue per member, a DOJ settlement or a forced PBM/provider separation strips integration profit, and a Democratic Congress legislates PBM economics. Revenue grows 3% a year to ≈$520B. FY2031 EPS × 12, the peer multiple. |
-| **Priced-in (9%/yr)** | — | diagnostic | +4.2% / 4.7% | +4.2% / 14.5% | -1.5% | $31.73 | 9.2% | 15.0× Adjusted EPS | $476 | 9.0% | 2.2% | Solved along Bear → Base for 9%/yr |
-| **Hurdle (13%/yr)** | — | diagnostic | +5.3% / 5.2% | +5.3% / 15.8% | -1.7% | $38.17 | 13.4% | 15.0× Adjusted EPS | $573 | 13.0% | 2.2% | Solved along Base → Bull for 13%/yr |
+| **Bull** | 20% | Plausible | +5.5% / 5.3% | +6.0% / 16.5% | -1.7% | $40.54 | 14.3% | 17.0× Adjusted EPS | $689 | 17.8% | 2.9% | Management's 13–16% delivered: membership grows again from 2027, Medicare Advantage margins sit at the top of 2–4% and commercial reaches its mid-single-digit target, Optum Health reaches 6–8%. Revenue grows ≈5.6% a year to ≈$590B at a 7.9% operating margin, just under the ten-year median. The RADV fight is won or settled small. FY2031 EPS × 17, below the 18–22× UNH earned before 2024. |
+| **Base** | 50% | Probable | +4.0% / 4.9% | +4.5% / 15.5% | -1.4% | $34.18 | 10.5% | 15.0× Adjusted EPS | $513 | 11.2% | 2.2% | Margin normalizes to ≈7.4%, held below the median by PBM pass-through, arbitration awards and tighter MA coding rules priced into bids. Revenue grows ≈4% a year to ≈$549B after the 2027 membership exits. FY2031 EPS × 15, a managed-care multiple with a premium for Optum. |
+| **Bear** | 30% | Probable | +3.0% / 3.7% | +3.0% / 12.5% | -0.9% | $23.58 | 2.6% | 12.0× Adjusted EPS | $283 | -0.9% | 0.6% | Regulation caps the margin near 5.8%: RADV extrapolation and coding rules cut MA revenue per member, a DOJ settlement or a forced PBM/provider separation strips integration profit, and a Democratic Congress legislates PBM economics. Revenue grows 3% a year to ≈$520B. FY2031 EPS × 12, the peer multiple. |
+| **Priced-in (9%/yr)** | — | diagnostic | +3.7% / 4.5% | +4.0% / 14.6% | -1.2% | $30.83 | 8.2% | 15.0× Adjusted EPS | $462 | 9.0% | 2.2% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +4.7% / 5.1% | +5.2% / 16.0% | -1.5% | $37.08 | 12.3% | 15.0× Adjusted EPS | $556 | 13.0% | 2.2% | Solved along Base → Bull for 13%/yr |
 | Option: CRUSH: retroactive RADV recoveries, PY2018–2026 (FY2031 value) | 50% | possible |  |  |  |  |  |  | −$20 |  |  | valued as probability × value, outside the core |
-| **Probability-weighted** | 100% |  |  |  |  |  |  |  | $471 | 8.8% |  |  |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  | $469 | 9.3% |  |  |
 
 *Exit multiples apply to FY2031 adjusted EPS. Interest held at ≈$4.2B; tax 22%. The CRUSH line is valued outside the cases at FY2031 value × 50%. Priced-in is solved along Bear→Base and Hurdle along Base→Bull, both at 15×. Built with Claude.*
 
 | Return math |  |
 |---|---|
-| PW return/yr vs. hurdle | **8.8% (<13%)**, of which 2.7% is the dividend yield. Entry ≤$288. 10-year Treasury 5.15%; the hurdle sits 7.9 points above it. |
-| Compounding at a flat multiple | Base per-share earnings growth 10.9% + 2.7% dividend = **13.5%**. Re-rating subtracts 2.9 points from the Base return: the multiple compresses. |
+| PW return/yr vs. hurdle | **9.3% (<13%)**, of which 2.7% is the dividend yield. Entry ≤$288. 10-year Treasury 5.15%; the hurdle sits 7.9 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 10.5% + 2.7% dividend = **13.2%**. Re-rating subtracts 2.0 points from the Base return: the multiple compresses. |
 | Optionality | CRUSH: retroactive RADV recoveries, PY2018–2026 (FY2031 value): 50% × −$20 = −$10.0 |
-| Price-implied expectations | At 9%, spot needs FY2031 EPS of $31.73 at 15×, about four-fifths of the way from my Bear to my Base. Perpetual cross-check: ≈$20B of unlevered owner earnings ex-float on a ≈$362B EV is a 5.5% yield, which at 9% prices ≈3.3% growth forever [Derived]. |
-| EPV floor | $220–320 a share: five-year ex-float owner earnings of $17.8B ÷ 9% on an equity basis ($220), or the median 8.1% margin capitalized on an enterprise basis ($320). Spot is about 9% above the top of the range, so 9–37% of the price pays for growth. The Bear ($278) sits inside it. |
-| Base rate / 3P | The Bull's 6% nominal (~3.5% real) revenue growth sits between the 1.5% median and the ≥5%-real threshold (≈27% of >$50B companies) ([compounding.md](../../../frameworks/compounding.md)): Plausible. The Base's ~2% real is the median: Probable. The Bear is Probable now that CMS and Congress pull the same way. |
+| Price-implied expectations | At 9%, spot needs FY2031 EPS of $30.83 at 15×, about two-thirds of the way from my Bear to my Base. Perpetual cross-check: ≈$20B of unlevered owner earnings ex-float on a ≈$354B EV is a 5.6% yield, which at 9% prices ≈3.2% growth forever [Derived]. |
+| EPV floor | $220–320 a share: five-year ex-float owner earnings of $17.8B ÷ 9% on an equity basis ($220), or the median 8.1% margin capitalized on an enterprise basis ($320). Spot is about 7% above the top of the range, so 6–35% of the price pays for growth. The Bear ($283) sits inside it. |
+| Base rate / 3P | The Bull's ≈5.6% nominal (~3% real) revenue growth sits between the 1.5% median and the ≥5%-real threshold (≈27% of >$50B companies) ([compounding.md](../../../frameworks/compounding.md)): Plausible. The Base's ~2% real is the median: Probable. The Bear is Probable now that CMS and Congress pull the same way. |
 | Terminal-growth check | Implied perpetual growth at 9%: Bull 2.9%, Base 2.2%, Bear 0.6%, all below the ≈5.15% ten-year Treasury. |
-| Break-even and price-implied Bear odds | Break-even <0% against 30% assigned; price-implied 32% at 9%. |
+| Break-even and price-implied Bear odds | Break-even 2% against 30% assigned; price-implied 36% at 9%. |
 | Year ten | Still growing at year ten: health spending and Medicare enrollment compound past 2036. The uncertainty is the regulated margin, not the runway. |
-| R/R | **5.0:1** (Bull +102% / Bear −20%) The Bear is a regulated utility margin, not a broken company; it earns ≈$20B of net income in 2031. |
+| R/R | **6.0:1** (Bull +102% / Bear −17%) The Bear is a regulated utility margin, not a broken company; it earns ≈$20B of net income in 2031. |
 
 *Computed rows come from model.json. Adjusted EPS excludes intangible amortization; SBC is ≈0.2% of revenue, so EPS and owner earnings converge.*
 
-**What the price assumes.** To earn an ordinary 9% a year from $349.91, the stock needs FY2031 EPS of $31.73 at 15×, which is 9.2% a year. That sits about four-fifths of the way from my Bear to my Base. In other words, the market now expects the margin to recover most of the way, but not all of it, with some of the regulatory damage landing.
+**What the price assumes.** To earn an ordinary 9% a year from $341.02, the stock needs FY2031 EPS of $30.83 at 15×, which is 8.2% a year. That sits about two-thirds of the way from my Bear to my Base. In other words, the market now expects the margin to recover most of the way, but not all of it, with some of the regulatory damage landing.
 
-**What the hurdle needs.** To earn 13% a year, it needs $38.17, or 13.4% a year at the same multiple, about halfway from my Base to my Bull. That is management's 13–16% delivered at the low end every year to 2031, with no regulatory setback. I would not underwrite that.
+**What the hurdle needs.** To earn 13% a year, it needs $37.08, or 12.3% a year at the same multiple, about halfway from my Base to my Bull. That is management's 13–16% delivered at the low end every year to 2031, with no regulatory setback. I would not underwrite that.
 
-The probability-weighted value is $471, made of a core $481 and the CRUSH line at −$10. With the 2.7% dividend that is **8.8% a year**, below the hurdle. The entry price at which the same case returns 13% is **$288**. Even with no Bear at all, the Bull and Base alone return just under 13%, so the verb does not hinge on the Bear probability (break-even Bear odds <0%); this is not a probability-fragile call.
+The probability-weighted value is $469, made of a core $479 and the CRUSH line at −$10. With the 2.7% dividend that is **9.3% a year**, below the hurdle. The entry price at which the same case returns 13% is **$288**. Even with no Bear at all, the Bull and Base alone return just under 13%, so the verb does not hinge on the Bear probability (break-even Bear odds 2%); this is not a probability-fragile call.
 
-The compounding rate at a flat multiple is 13.5%, but most of the Base's EPS growth is a one-time margin repair from a trough, not a rate the business sustains. That repair is what the re-rating line in the return math nets against.
+The compounding rate at a flat multiple is 13.2%, but most of the Base's EPS growth is a one-time margin repair from a trough, not a rate the business sustains. That repair is what the re-rating line in the return math nets against.
 
-The cross-check is earnings power. With no growth, five years of ex-float owner earnings capitalized at 9% are worth about $220 a share; the median margin, capitalized, about $320. At $349.91 the stock is about 9% above the top of that range, so between a tenth and a third of the price pays for growth, down from 15–42% in October. That is the strongest argument for owning it, and it is why the Bear, at $278, is a regulated utility rather than a broken company.
+The cross-check is earnings power. With no growth, five years of ex-float owner earnings capitalized at 9% are worth about $220 a share; the median margin, capitalized, about $320. At $341.02 the stock is about 9% above the top of that range, so between a tenth and a third of the price pays for growth, down from 15–42% in October. That is the strongest argument for owning it, and it is why the Bear, at $283, is a regulated utility rather than a broken company.
 
 *Confidence note (Edge): I cannot judge the Fifth Circuit's ruling, the content of the CRUSH final rule, the DOJ outcome or CMS policy after 2027. Those are the inputs that separate the Bull from the Bear.*
 
@@ -410,9 +393,9 @@ The cross-check is earnings power. With no growth, five years of ex-float owner 
 
 The market has two things right. UnitedHealth's margin is coming back, and the government that pays half its revenue is less friendly than it has been in a decade. It has one thing wrong, at least in its reflex. CRUSH is a bill of about $13 a share in present value if it survives in full, and I think it has even odds; the stock lost $62 in two days, and a managed-care company with no Medicare Advantage business fell a third as far.
 
-That does not make UnitedHealth a buy. The fall took the stock from a price that allowed for almost no bad news to one that prices about the risk I see. At $349.91 the probability-weighted case returns 8.8% a year against a 13% hurdle. Non-holders should wait for $288 or for evidence that moves the case; holders can hold, because the downside to the Bear is now about a fifth and the value is inside the earnings-power range.
+That does not make UnitedHealth a buy. The fall took the stock from a price that allowed for almost no bad news to one that prices about the risk I see. At $341.02 the probability-weighted case returns 9.3% a year against a 13% hurdle. Non-holders should wait for $288 or for evidence that moves the case; holders can hold, because the downside to the Bear is now about a fifth and the value is inside the earnings-power range.
 
-Three things would change my mind, and each is dated. The 2027 outlook, due before year-end, either confirms the 13% path at about $23 or tells me management is reserving for RADV. The Q4 release in mid-January shows whether the full-year cost ratio held without reserve releases. And the Fifth Circuit, any week now, decides whether extrapolated audits are even lawful.
+Three things would change my mind, and each is dated. The Q4 release in mid-January shows whether the full-year cost ratio held without reserve releases. The first-quarter release in April shows whether the 2027 guide of more than $23.50 survives an 11%-plus commercial cost trend. And the Fifth Circuit, any week now, decides whether extrapolated audits are even lawful.
 
 *The three tests, with their pre-committed consequences, are listed at the top of this report under [What I'd Have To Be Wrong About](#what-id-have-to-be-wrong-about).*
 
@@ -478,7 +461,7 @@ Three things would change my mind, and each is dated. The 2027 outlook, due befo
 | Attach / new products | Small | 3–5 yrs | D-SNP, C-SNP; Optum Insight payment-integrity tools | — | Scaling |
 | New geographies | None | — | South America held for sale; UK sold | Exit | n/a |
 | M&A | Reversing | — | $54B in 2021–25 at negative ROIIC | Tuck-ins only | Proven, value-destructive |
-| Margin | **Carries the Base**: ≈6.2% → ≈7.2% | 2027–28 | Optum Health to 6–8%; Medicaid to target by end-2028; AI savings | 13–16% EPS growth from 2027 | Scaling; CRUSH and pass-through cap it |
+| Margin | **Carries the Base**: ≈6.2% → ≈7.4% | 2027–28 | Optum Health to 6–8%; Medicaid to target by end-2028; AI savings | 13–16% EPS growth from 2027 | Scaling; CRUSH and pass-through cap it |
 | Share count | ~1.7%/yr net | Indefinite | ≥$5B 2026 buyback | Balanced capital return | Proven |
 
 *[Q3 release](https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm), [Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/13/unitedhealth-unh-q3-2026-earnings-call-transcript/), [Wells Fargo notes](https://www.investing.com/news/transcripts/unitedhealthcare-at-wells-fargo-conference-turnaround-gains-traction-93CH-4893633). Optum passes Zook's adjacency test (shared customers, data and cost with UnitedHealthcare); that integration is also what Congress and DOJ are probing.*
@@ -513,7 +496,7 @@ Three things would change my mind, and each is dated. The 2027 outlook, due befo
 | ⚠️ **CRUSH: extrapolated RADV back to PY2018, no FFS adjuster** `[NEW]` | ≈$13/share PV at full exposure | 50% | **Over-priced**: the stock lost $62 in two days | The Fifth Circuit upholds extrapolation, or the final rule keeps PY2018 (test 3) |
 | ⚠️ **Political: Democratic Congress, Break Up Big Medicine Act, PBM reform** `[NEW]` | Very high | Low | Partly: Cigna −5% on the same days | A separation bill passes either chamber, or PBM economics are legislated |
 | **Reserve releases flatter the recovery**: $610M in Q3, $860M in Q2 | High | Med | Partly | Full-year MCR misses 88.1% (test 1) |
-| **2027 framed low while MA keeps shrinking** | High | Med | Mostly, at $349.91 | FY2027 guide under $23 (test 2) |
+| **2027 framed low while MA keeps shrinking** | High | Med | Mostly, at $341.02 | FY2027 guide under $23 (test 2) |
 | ⚠️ **DOJ**: Claritev antitrust probe; MA criminal and civil inquiries | Very high | Low-Med | 🔴 No: absent from the call | A complaint or settlement seeks structural relief or >$5B (test 3) |
 | **Commercial trend above 11%** and arbitration awards | Med-High | Med-High | Partly | January 2027 renewals show commercial margin down again |
 | **Optum Health relapse** | Med | Med | Partly | FY2026 segment earnings below $2B |
@@ -525,12 +508,13 @@ Three things would change my mind, and each is dated. The 2027 outlook, due befo
 
 | Date | Catalyst | Why it matters |
 |---|---|---|
-| 📅 By Dec 31, 2026 | 2027 outlook and membership guidance | Test 2; first read on whether management reserves for RADV |
+| 📅 Mid-Jan 2027 | Q4/FY2026 release | Test 1 |
 | 📅 Pending | Fifth Circuit ruling, *Humana v. Kennedy* | Test 3: decides whether extrapolation survives at all |
 | 📅 Jan 19, 2027 | CRUSH comment deadline | Industry and UNH comment letters size the claim |
-| 📅 Mid-Jan 2027 | Q4/FY2026 release | Test 1 |
 | 📅 Feb 2027 | FY2026 10-K (RADV disclosure, legal proceedings); CMS 2028 MA advance notice | Test 3; the 2028 rate path |
 | 📅 Early Apr 2027 | CMS 2028 final rate notice | Bull versus Base margin |
+| 📅 Mid-Apr 2027 | Q1 2027 release | Test 2: does the >$23.50 guide hold |
+| ✅ Dec 16, 2026 | ~~2027 outlook and enterprise summit~~ | **Delivered**: >$23.50 adjusted EPS, revenue >$457B, up to 2.4M members shed |
 | ✅ Nov 16, 2026 | ~~CMS CRUSH proposed rule~~ | **Delivered**: $9B per payment year, back to PY2018 |
 | ✅ Nov 3, 2026 | ~~Midterms~~ | **Delivered**: Democrats won both chambers |
 | ✅ Oct 13, 2026 | ~~Q3 2026 results~~ | **Delivered**: beat; FY2026 ≥$20.50 |

@@ -4,6 +4,32 @@
 
 ---
 
+## [2026-12-16] — 2027 outlook and enterprise summit
+
+**Trigger**: 2027 outlook released after the Dec 15 close and presented at the Dec 16 enterprise summit: adjusted EPS >$23.50, revenue >$457B, up to 2.4M medical members shed, employer-and-individual long-term margin target cut to mid-single digits from 7–9% ([StockAnalysis](https://stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/), [MarketBeat](https://www.marketbeat.com/instant-alerts/event-unitedhealth-group-targets-457-billion-in-revenue-as-optum-reshuffle-and-ai-spending-take-shape-2026-12-16/)). Stock opened −3.2% at $326.94 and was $341.02 (+1%) at 1:30 PM ET.
+**Sources**: [2027 outlook extract](../../../raw/UNH/investor-day/2026-12-16_enterprise-summit_2027-outlook_extract.md), [CTOL](https://www.ctol.digital/news/unitedhealth-2027-profit-guidance-medical-cost-inflation-ai-investment/), [Unusual Whales](https://unusualwhales.com/news/unitedhealth-2027-guidance-optum-revenue-buybacks-2026-12-16), [Yahoo](https://finance.yahoo.com/quote/UNH/). Appearances: the summit itself (Hemsley, Noel, CFO); no verbatim transcript found, so management points are taken from two write-ups.
+
+### Scorecard
+- Full-year MCR ≤88.1% and adjusted EPS ≥$20.50 — 🟡 Pending — 2026 guide raised to ≈$20.75, MCR tracking ≈87.5%; resolves with the Q4 release in mid-January
+- FY2027 guide ≥$23.00, no RADV carve-out — ✅ Pass — >$23.50 adjusted, >$22.30 GAAP; the $1.20 gap is amortization-sized, no RADV reserve reported [Derived]. Replaced by: Q1 2027 release holds the >$23.50 guide with MCR inside 86.9–87.9%
+- Fifth Circuit / CRUSH final rule / DOJ — 🟡 Pending — no ruling, no final rule, nothing filed
+
+### Changed
+- Spot $349.91 → $341.02; 2026 base EPS re-based to $20.75
+- Bull: UnitedHealthcare growth 6.0% → 5.5%, margin 5.5% → 5.3% (lower commercial target); Bull value $706 → $689
+- Base: UnitedHealthcare growth 4.5% → 4.0% (membership exits), Optum margin 15.0% → 15.5% (Optum Health path to 6–8%), buyback 2.0% → 1.7% (≈$5B); Base value $513 → $513, 2027 EPS $23.04 vs guide >$23.50
+- Bear $278 → $283 (re-based year); probabilities 20/50/30 and CRUSH line −$10 unchanged
+- Test 2 replaced (Q1 2027 guide hold)
+
+### Status
+- **Thesis**: Unchanged (repair on schedule; growth now bought with volume)
+- **PW EV**: $471 → $469 · **PW return/yr**: 8.7% → 9.3% (hurdle 13%) · **R/R**: 4.9 → 6.0 · **BAIT**: unchanged
+- **Verbs**: non-holder Watch (entry ≤$288) · holder Hold
+
+**Next trigger**: Q4/FY2026 release (~Jan 12, 2027, test 1); CRUSH comments close Jan 19; Fifth Circuit ruling.
+
+---
+
 ## [2026-11-29] — No Material Events
 
 **Window**: 2026-11-19 → 2026-11-29

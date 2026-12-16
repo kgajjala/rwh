@@ -1,5 +1,5 @@
 {
- "spot": 349.91,
+ "spot": 341.02,
  "dps": 9.28,
  "discount_rate": 0.09,
  "hurdle": 0.13,
@@ -12,7 +12,7 @@
   "year": 2026,
   "shares": 0.903,
   "corp_pct": 0.0,
-  "other": -4.2,
+  "other": -3.78,
   "tax": 0.22,
   "segments": {
    "UHC": {"rev": 345.0, "margin": 0.039},
@@ -27,16 +27,16 @@
   "Bull": {
    "role": "bull", "prob": 0.20, "pe": 17, "basis": "eps",
    "dilution": 0.003, "buyback": 0.020,
-   "segments": {"UHC": {"g": 0.06, "m": 0.055}, "OPT": {"g": 0.06, "m": 0.165}},
+   "segments": {"UHC": {"g": 0.055, "m": 0.053}, "OPT": {"g": 0.06, "m": 0.165}},
    "tier": "Plausible",
-   "story": "Management's 13–16% delivered: membership grows again from 2027, Medicare Advantage margins sit at the top of 2–4% and commercial reprices to target, Optum Health reaches 6–8%. Revenue grows 6% a year to ≈$601B at an 8.1% operating margin, the ten-year median. The RADV fight is won or settled small. FY2031 EPS × 17, below the 18–22× UNH earned before 2024."
+   "story": "Management's 13–16% delivered: membership grows again from 2027, Medicare Advantage margins sit at the top of 2–4% and commercial reaches its mid-single-digit target, Optum Health reaches 6–8%. Revenue grows ≈5.6% a year to ≈$590B at a 7.9% operating margin, just under the ten-year median. The RADV fight is won or settled small. FY2031 EPS × 17, below the 18–22× UNH earned before 2024."
   },
   "Base": {
    "role": "base", "prob": 0.50, "pe": 15, "basis": "eps",
-   "dilution": 0.003, "buyback": 0.020,
-   "segments": {"UHC": {"g": 0.045, "m": 0.049}, "OPT": {"g": 0.045, "m": 0.15}},
+   "dilution": 0.003, "buyback": 0.017,
+   "segments": {"UHC": {"g": 0.04, "m": 0.049}, "OPT": {"g": 0.045, "m": 0.155}},
    "tier": "Probable",
-   "story": "Margin normalizes to ≈7.2%, held below the median by PBM pass-through, arbitration awards and tighter MA coding rules priced into bids. Revenue grows 4.5% a year to ≈$559B. FY2031 EPS × 15, a managed-care multiple with a premium for Optum."
+   "story": "Margin normalizes to ≈7.4%, held below the median by PBM pass-through, arbitration awards and tighter MA coding rules priced into bids. Revenue grows ≈4% a year to ≈$549B after the 2027 membership exits. FY2031 EPS × 15, a managed-care multiple with a premium for Optum."
   },
   "Bear": {
    "role": "bear", "prob": 0.30, "pe": 12, "basis": "eps",

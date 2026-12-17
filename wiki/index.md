@@ -19,7 +19,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [ABNB](tickers/ABNB/ABNB.md) | Active | Airbnb | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$129) / Hold** — Best growth in three years, but 33× GAAP EPS pays for it and the multiple should fall. **PW EV $237: +32% up / −51% down.** |
 | [ACLS](tickers/ACLS/ACLS.md) | Paused | Axcelis Technologies | Narrow | Low-Moderate | 2026-05-10 | **v2.4→v2.14** + Q1 beat ($199M / $0.72 EPS) + Q2 guide above; FY26 reaffirmed; B. Riley PT $150→$180; PW EV $180 (5-yr); R/R ~2:1; **Watch / Hold**; entry $95–115 |
 | [ACN](tickers/ACN/ACN.md) | Active | Accenture plc | Wide, narrowing on price | Moderate | 2026-12-17 | 🟡 **Watch (≤$170) / Hold** — Q1 beat and guide held, but organic growth is still ~2.5%; the sell-off brings it closer to fair. **PW EV $272: +26% up / −37% down.** Next: March Q2. |
-| [ADBE](tickers/ADBE/ADBE.md) | Active | Adobe | Wide, narrowing | Moderate | 2026-10-21 | 🟡 **Watch (entry ≤$216) / Hold**. A free funnel and paused pricing defend the creative seat; organic ARR is slowing toward 8% and the buyback does half the compounding. **PW EV $398: +56% up / −30% down.** |
+| [ADBE](tickers/ADBE/ADBE.md) | Active | Adobe | Wide, narrowing | Moderate | 2026-12-17 | 🟡 **Watch (entry ≤$176) / Hold**. First guide under the new CEO: ~3% ARR growth, Creativity flat, no conversion data. Cheap at ~7× FY27 EPS, but the buyback does the compounding. **PW EV $324: +60% up / −30% down.** |
 | [AKAM](tickers/AKAM/AKAM.md) | Active | Akamai | Narrow, mixed | Moderate | 2026-11-29 | 🟡 **Watch (≤$60) / Hold** — $14B AI-cloud contracts earn ~the hurdle; $2.5B new converts and a looser covenant weaken funding. **PW EV $111: +22% up / −53% down.** |
 | [AMCR](tickers/AMCR/AMCR.md) | Paused | Amcor plc | Narrow-and-widening (post-Berry duopoly) | Moderate | 2026-11-29 | 🟡 **Watch (≤$41) / Hold** — Synergies run ahead of plan, but dividend ≈ owner earnings, capex rising to 5% of sales, leverage 3.76x vs 3.9x covenant. **PW EV $58: +28% up / −28% down.** |
 | [AMZN](tickers/AMZN/AMZN.md) | Active | Amazon | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$211) / Hold** — AWS accelerating with a $578B backlog, but trailing FCF is −$42B and debt is $181B; re-rating, not compounding, misses the hurdle. **PW EV $389: +53% up / −45% down.** |
@@ -86,7 +86,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | ABNB | **$179.16** (11/27/26) | −9.5% (77th %ile) | Double (A+T) | 🟡 **Watch (entry ≤$129) / Hold**; PW EV $237; 5.8%/yr vs 13% hurdle |
 | ACLS | *(Paused 2026-05-18)* | — | — | — |
 | ACN | **$215.20** (12/17/26) | −26.1% (56th %ile) | **Double (B+A)** | 🟡 **Watch (entry ≤$170) / Hold**; PW EV $272; 8.0%/yr vs 13% hurdle |
-| ADBE | **$255.69** (10/21/26) | **−29.7%** (~38th %ile) | **Double (B+A)** | 🟡 **Watch / Hold**; entry ≤$216; PW EV $398; 9.2%/yr vs 13% hurdle |
+| ADBE | **$201.82** (12/17/26) | **−44.5%** (~7th %ile) | **Double (B+A)** | 🟡 **Watch / Hold**; entry ≤$176; PW EV $324; 9.9%/yr vs 13% hurdle |
 | AKAM | **$90.62** (11/27/26) | −45.2% | **Single (B)** | 🟡 **Watch (entry ≤$60) / Hold**; PW EV $111; 4.1%/yr vs 13% hurdle |
 | AMZN | **$254.12** (11/27/26) | −11.5% | Single (I), Moderate | 🟡 **Watch (entry ≤$211) / Hold**; PW EV $389; 8.9%/yr vs 13% hurdle |
 | ANT | **$129.22** (12/15/26) | −2.0% (95th %ile) | None (T Moderate) | 🟡 **Watch (entry ≤$67) / Trim above $124**; PW EV $124; −0.8%/yr vs 13% hurdle; Competence Outside |
@@ -175,7 +175,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 |--------|-----|--------------|
 | PEP | 2026 DEF 14A incentive metrics and weightings (CD&A): SEC HTML truncates in the fetcher; SEC and IR PDFs exceed size limits or return 403 | Local parse of `pep_courtesy-pdf.pdf` (SEC accession 0001308179-26-000169) |
 | DKS | House of Sport / Field House capex per store and four-wall return (year-one sales and EBITDA margin now disclosed); Q3 FY2026 10-Q (share count, cash bridge); 2026 DEF 14A incentive weightings | Q3 10-Q (early Dec 2026); FY2026 10-K and 2027 proxy |
-| ADBE | Freemium-to-paid conversion, paid Firefly subscribers, NRR / gross retention; official FactSet transcripts and 2021–25 letters (Adobe CDN returns 403 to scripted fetch) | MAX (Nov 10–12), Q4 FY26 (Dec 9); manual download of IR PDFs |
+| ADBE | Freemium-to-paid conversion, paid Firefly subscribers, NRR / gross retention; official FactSet transcripts and 2021–25 letters (Adobe CDN returns 403 to scripted fetch) | Q1 FY27 (mid-Mar 2027), Q2 FY27 (Jun 2027) for conversion data; ARR now annual only; manual download of IR PDFs |
 | AKAM | Q3 10-Q (not yet filed); Form 4 XML (www.sec.gov blocks scripts, OpenInsider used); IR events page; Q1 2026 release and call read only via secondary reports; segment profit (single segment) | Q3 10-Q (Nov 2026); Q4 print (Feb 2027) |
 | ANT | First ingest from the S-1/A via the web fetcher (SEC hosts blocked from the container): full MD&A tables, Item 1A text and the Q3 cash-flow statement not stored; no 10-K, proxy, Form 4s or short interest yet; Yahoo history for the since-IPO chart pulled on the Mac | EDGAR S-1/A and 424B4 text; first 10-K (~Feb–Mar 2027); Form 4 XML; FINRA short interest |
 | ACN | Utilization and attrition (not disclosed in FY26 releases); FY26 10-K Item 1A diff | FY26 10-K, due mid-October 2026 |

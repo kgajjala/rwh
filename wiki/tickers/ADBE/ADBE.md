@@ -1,58 +1,80 @@
 # ADBE — Adobe Inc.
 
-> **Schema** v7.0 · **Updated** 2026-10-21 · **Status** Active
-> **Price** $255.69 verified Oct 21, 2026, 1:04 PM EDT (intraday; StockAnalysis $255.97 at 1:00 PM) ([Yahoo](https://finance.yahoo.com/quote/ADBE/)) · 52-wk $190.12–$363.70 · 38th %ile · −29.7% from high
+> **Schema** v7.0 · **Updated** 2026-12-17 · **Status** Active
+> **Price** $201.82 verified Dec 17, 2026 intraday (Yahoo Finance) ([Yahoo](https://finance.yahoo.com/quote/ADBE/)) · 52-wk $190.12–$363.70 · 7th %ile · −44.5% from high
 > **Type** Software — subscription creative, document and customer-experience platform · **Stage** Mature compounder, decelerating · **Cyclical** No · **Competence** Edge
 
 ## Verdict
 
-**Adobe still beats its own guidance, but it has paused price increases and is giving its creative tools away to defend the seat against AI; at $256 the probability-weighted case pays 9.2% a year, close to half of it from the buyback, and clears 13% only at $216.**
+**Adobe's first guide under Chakravarthy calls for ~3% ARR growth and flat Creativity revenue, so I moved ten points to the Bear; at $201.82 the probability-weighted case pays 9.9% a year, almost all of it buyback plus some re-rating, and clears 13% only at $176.**
 
-🟡 **Non-holder: Watch (entry ≤$216)** · 🟡 **Holder: Hold**
+🟡 **Non-holder: Watch (entry ≤$176)** · 🟡 **Holder: Hold**
 
-| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY26E P/E (non-GAAP / owner earnings) | Yield | BAIT | Moat | Next |
+| PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY27E P/E (non-GAAP guide midpoint) | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$398** | **9.2% (<13%)** | 10.2% | 5.9:1 | ≤$216 | $398–$704 | ≥$704 | ≈10.4× / 12.7× | 0.0% | Double (B+A) | Wide, narrowing | 📅 MAX Nov 10–12; Q4 + FY27 targets Dec 9 |
+| **$324** | **9.9% (<13%)** | 10.0% | 6.8:1 | ≤$176 | $324–$611 | ≥$611 | ≈7.2× | 0.0% | Double (B+A) | Wide, narrowing | 📅 Q1 FY27, mid-March 2027 |
 
-**Breaks if**: the FY2027 ARR guide on December 9, the new CEO's first, implies organic growth below ~8%. The buyback can carry per-share earnings for a while, but not for a book of business slowing toward GDP growth.
+**Breaks if**: Creativity subscription revenue shrinks year over year in Q1 FY2027 with still no paid-conversion number. The buyback can carry per-share earnings for a while, but not for a creative franchise in outright decline.
 
 ## The Call
 
-At $256 the market is pricing Adobe's creative business as a melting asset. The price implies Bear odds of 36% at a 9% discount rate, almost exactly the 35% I assign, and it needs owner earnings per share to grow only about 6.9% a year, mostly from the buyback. The market isn't wrong. Organic ARR growth is slowing toward 8%. Q3 net new ARR of $0.40B was down roughly 37% from a year earlier. And the Creative Cloud price increases that carried 2024–25 were deferred in June so that a freemium funnel could run, with no conversion rate disclosed. The CEO-designate built the customer-experience business, not the creative one. What keeps the case alive is cash: about $8.5B of owner earnings a year, nearly all of it spent retiring ~7% of the shares. That turns ~6% revenue growth into 10.2% compounding at a flat multiple. It is a good return, but not 13%. The verb is not probability-fragile: break-even Bear odds are 13% against 35% assigned. The price that clears the hurdle is $216, where the stock traded as recently as June.
+At $201.82 the market is pricing Adobe's creative business as a melting asset. The price implies Bear odds of 49% at a 9% discount rate, against the 45% I now assign. The December 9 guide is what moved me: total ARR growth of about 3% in fiscal 2027 including SEMrush, Creativity subscription revenue guided flat, no broad price increase, and still no free-to-paid conversion number despite 140 million-plus freemium users. That fails my first test, so ten points moved from Base to Bear as committed. What keeps the case alive is cash: about $11 billion of operating cash flow guided for fiscal 2027, most of it spent retiring 7–9% of the shares a year. That turns ~3% revenue growth into 10.0% compounding at a flat multiple, and the Base case reaches 13% only because 13× owner earnings is above today's multiple. It is not 13% on the weighted case. The verb is not probability-fragile: break-even Bear odds are 30% against 45% assigned. The price that clears the hurdle is $176.
 
 ## What I'd Have To Be Wrong About
 
-1. **That freemium converts.** Test: the FY2027 total ARR growth target (Dec 9) at or above 9% excluding acquisitions, and a disclosed free-to-paid conversion rate or paid Firefly subscriber count by the Q1 FY2027 print (mid-March 2027). **If Fail →** move 10 points from Base to Bear (PW EV $370, 7.7%/yr) → stays **Watch**, entry falls to $201; with no conversion data by March, the Bull is cut to 10% as well.
-2. **That the creative franchise holds through a CEO change centred on customer experience.** Test: reported Creative & Marketing Professionals subscription growth of at least 11% in Q4 FY2026 (Dec 9) and Q1 FY2027 (March), against 13% in Q3, about 3 points of which is SEMrush until April 2027, with no further senior creative-product departures. **If Fail →** Base Creative revenue held flat for five years (Base value $428; PW EV $382, 8.4%/yr) → stays **Watch**, entry $208; moat trend recorded as narrowing faster.
-3. **That AI costs don't take the margin.** Test: the FY2027 non-GAAP operating-margin target (Dec 9) at or above 42%, against ~45% for FY2026 and ~44% guided for Q4. **If Fail →** Base terminal margin cut ~3 points to ~41% (Base value $421; PW EV $379, 8.2%/yr) → stays **Watch**, entry $206; per-share growth then rests almost wholly on the buyback.
+1. **That freemium converts into paid creative seats.** Test: Creativity subscription revenue not down year over year in Q1 FY2027 (mid-March 2027), and a disclosed free-to-paid conversion rate or paid Firefly subscriber count by the Q2 FY2027 print (June 2027). **If Fail →** Bull cut from 15% to 10%, the five points to Bear (PW EV $300, 8.3%/yr) → stays **Watch**, entry falls to $163.
+2. **That the creative franchise holds through a CEO change centred on customer experience.** Test: reported Creative & Marketing Professionals subscription growth of at least 11% in Q1 FY2027 (mid-March), against 11% in Q4 with SEMrush still inside the comparison until April, and no further senior creative-product departures. **If Fail →** move 10 more points from Base to Bear (PW EV $296, 7.9%/yr) → stays **Watch**, entry $161; moat trend recorded as narrowing faster.
+3. **That AI costs don't take the margin.** Test: the ~45% FY2027 non-GAAP operating-margin target held at the Q1 (March) and Q2 (June) prints, with the guided gross-margin hit from inference no worse than about one point. **If Fail →** Base margins cut ~3 points in every business (Base value $385; PW EV $309, 8.9%/yr) → stays **Watch**, entry $168; per-share growth then rests wholly on the buyback.
 
-## Latest update: 2026-10-21 · Two downgrades, a Nvidia deal and a 7% bounce
+## Latest update: 2026-12-17 · A 3% ARR guide, and ten points to the Bear
 
-- Freemium converts — 🟡 Pending — resolves with the FY2027 ARR target on Dec 9; no conversion metric disclosed yet
-- Creative franchise holds through the CEO change — 🟡 Pending — Q4 Creative & Marketing Professionals growth, Dec 9; no further creative departures since Wadhwani (Sep 27)
-- AI costs don't take the margin — 🟡 Pending — FY2027 margin target, Dec 9
+- Freemium converts — 🔴 Fail — FY27 total ARR guide ~3% including SEMrush vs. ≥9% ex-acquisitions required; no conversion rate disclosed (freemium MAU 140M+, +70%)
+- Creative franchise holds through the CEO change — 🟡 Pending — Q4 leg passed: Creative & Marketing Professionals subscription +11% (+10% cc); Q1 FY27 leg in March; Creativity guided flat for FY27
+- AI costs don't take the margin — ✅ Pass — FY27 non-GAAP operating-margin target ~45% vs. ≥42% required
 
-The stock rose 7% in the two weeks to October 21, to $255.69, and it did so through two downgrades. On October 12 Wells Fargo cut Adobe to Underweight with a $225 target ([247 Wall St.](https://247wallst.com/investing/2026/10/12/adobe-falls-4-as-wells-fargo-cuts-to-underweight-with-225-target-servicenow-climbs-3-intuit-ticks-up/)). It estimated that organic net new ARR fell more than 40% in Q3, argued that Q4 has to nearly double it to hit the 10.2% target, and cited a survey of IT buyers that showed Adobe losing budget share to AI infrastructure. The next day HSBC moved to Hold with a $267 target, pointing to open-source creative tools. The stock fell 4% on the first and recovered within days.
+Adobe reported Q4 fiscal 2026 on December 9, Anil Chakravarthy's first print as CEO. The quarter beat. The guide did not. The stock fell about 7% after hours to near $195 and was $201.82 on December 17.
 
-The bounce came on October 15 (+4.6%), when Adobe and Nvidia expanded the partnership they signed in March. Photoshop, Premiere and Substance 3D are being optimized for Nvidia's new RTX Spark chip, and Brand Concierge is being rebuilt on Nvidia's Nemotron models, with Nvidia.com as a customer ([TV Technology](https://www.tvtechnology.com/production/adobe-nvidia-expand-their-ai-partnership)). No economics were disclosed. A further 3.9% on October 20 came with no company news.
+### What the company said
 
-Nothing in the window touches a test. There was no 8-K and no executive appearance, and the seven Form 4s filed on October 19 are tax withholding on October 15 vesting. Adobe confirmed December 9 for Q4 results and fiscal 2027 targets, which is when all three tests resolve. The Wells Fargo arithmetic is close to my own in the essay below, about $0.78 billion needed in Q4 against $0.40 billion in Q3, and it is already inside the 35% Bear.
+- **Quarter.** Revenue $6.87 billion, up 11% (10% in constant currency), and non-GAAP EPS of $6.38. Creative & Marketing Professionals subscription revenue grew 11%, Business Professionals & Consumers 14% ([release](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm)).
+- **Year.** Revenue $26.64 billion and non-GAAP EPS $24.52, both above target. Total ARR ended at $28.10 billion, up 9.5%, short of the 10.2% Adobe held all year. Excluding SEMrush it grew about 7.6% ([extract](../../../raw/ADBE/press-releases/2026-12-09_Q4-FY26_results-and-call_EXTRACT.md)).
+- **Fiscal 2027 guide.** Revenue $27.9–28.1 billion, including about $520 million from a 53rd week. Non-GAAP EPS $28.00–28.20 on about 365 million shares, with a ~45% non-GAAP operating margin. Ending ARR growth about 3%, SEMrush included. Creativity subscription revenue relatively flat, Productivity up high single digits, customer experience up low double digits.
+- **Disclosure.** ARR will be reported once a year from now on. Freemium monthly users passed 140 million, up 70%, but there is still no conversion rate and no paid Firefly count. The guide assumes no broad price increase, and contract terms are getting shorter.
+- **Capital.** $8.84 billion spent on 34.2 million shares in fiscal 2026, with $22.5 billion of authorization left. Operating cash flow is guided to about $11 billion.
 
-At the higher price the probability-weighted return falls to 9.2% a year and the entry that clears 13% is $216. The verbs stay Watch and Hold.
+### What it means
+
+**The freemium test failed.** I asked for an ARR target of at least 9% before acquisitions. Adobe guided to about 3% with SEMrush in. As committed, ten points move from Base to Bear.
+
+**Creativity is now guided flat.** This is the number the debate is about, and it is the first time Adobe has put it in a guide. The professional seat is not collapsing: Creative & Marketing grew 11% in Q4, which passes the Q4 leg of my second test. But that group still carries about three points of SEMrush until April, and the guide says the creative part of it stops growing.
+
+**The margin held.** The ~45% target clears the 42% line in my third test. Interim CFO Steve Day said inference costs may take about a point of gross margin. The buyback, not the margin, now does almost all the per-share work.
+
+### The model
+
+I rebuilt the cases around the guide. The Base now has Creative shrinking about 1% a year, Documents & Express growing 8% and customer experience 6% once SEMrush laps, about 3% in total, with the buyback retiring about 7% of the shares a year net and a 13× exit multiple. The Bear has Creative shrinking 7% a year at 8×. The Bull needs freemium to start converting from fiscal 2028. Probabilities move from 15/50/35 to 15/40/45.
+
+The weighted value falls from $398 to $324, faster than the price, so the return rises only from 9.2% to 9.9% a year. Entry falls from $216 to $176. Spot now implies Bear odds of 49%, close to the 45% I assign. The R/R is 6.8:1, which is high only because the Bear, at $142, is less than a third below spot.
+
+### Verdict
+
+**Non-holders: Watch, with entry at $176. Holders: Hold.** The stock is cheap on earnings, about 7× the fiscal 2027 guide, and the cash still compounds per share. But the guide says the creative franchise has stopped growing, and a weighted return under 10% doesn't clear the hurdle. March decides the next two tests: whether Creativity revenue actually holds flat, and whether Creative & Marketing growth survives the SEMrush lap.
+
+**Earlier updates**: [2026-10-21 · Two downgrades, a Nvidia deal and a 7% bounce](report/updates/2026-10-21.md)
 
 ---
 
 ## Deep Dive: Adobe, Giving It Away
 
-*Adobe has stopped raising prices and started giving its creative tools away to win the next generation of users, and it has handed the company to the man who built its smaller business. At $256 the stock prices in almost no growth. Is that a bargain, or is the market right about the creative seat?*
+*Adobe has stopped raising prices and started giving its creative tools away to win the next generation of users, and its first guide under the new CEO calls for about 3% ARR growth. At $202 the stock prices in a shrinking business. Is that a bargain, or is the market right about the creative seat?*
 
 **Contents**: [Business Overview](#business-overview) · [The Creative Seat: Giving It Away to Keep It](#the-creative-seat-giving-it-away-to-keep-it) · [Customer Experience, and the Man Who Built It](#customer-experience-and-the-man-who-built-it) · [Narayen, Capital Allocation and Incentives](#narayen-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
 On September 15, 2022, Adobe agreed to pay $20 billion for Figma, a ten-year-old design tool that ran in a web browser and expected to end that year with about $400 million of annual recurring revenue. Adobe's stock fell 17% that day, from $371.52 to $309.13. Investors were not only objecting to the price, about 50 times Figma's revenue. They were reacting to what the deal admitted: that the company that owned professional creative software felt it had to buy the tool that was replacing it.
 
-Regulators in Britain and Europe decided for Adobe. The deal was abandoned in December 2023, and Adobe paid Figma a $1 billion break fee. Then it got on with the job. Revenue has grown from $17.6 billion in fiscal 2022 to a targeted $26.6 billion this year. Non-GAAP EPS has gone from $13.71 to a targeted $24.45–24.50, helped by retiring about a sixth of the shares. Free cash flow was $9.9 billion last year. In each quarter of fiscal 2026, Adobe has beaten the top of its own revenue guidance.
+Regulators in Britain and Europe decided for Adobe. The deal was abandoned in December 2023, and Adobe paid Figma a $1 billion break fee. Then it got on with the job. Revenue has grown from $17.6 billion in fiscal 2022 to $26.6 billion in fiscal 2026. Non-GAAP EPS has gone from $13.71 to $24.52, helped by retiring about a sixth of the shares. Free cash flow was $9.9 billion last year. In each quarter of fiscal 2026, Adobe has beaten the top of its own revenue guidance.
 
-The stock is $256. A buyer at the close on the day before the Figma announcement has lost 31%. The S&P 500 has returned 107% since then, the software ETF 95%. Autodesk, the closest thing to Adobe among listed design-software companies, has returned 18%.
+In October, when I first wrote this, the stock was $256; it is now $201.82. A buyer at the close on the day before the Figma announcement had lost 31% by October. The S&P 500 has returned 107% since then, the software ETF 95%. Autodesk, the closest thing to Adobe among listed design-software companies, has returned 18%.
 
 ![Total return index from September 14, 2022 = 100 for Adobe, Autodesk, the IGV software ETF and the S&P 500](report/charts/since_figma.svg)
 
@@ -68,11 +90,11 @@ The stock is $256. A buyer at the close on the day before the Figma announcement
 | 2026-02-13 | 71 | 111 | 147 | 181 |
 | 2026-10-21 | 69 | 118 | 195 | 207 |
 
-The fear has changed shape since 2022. Then it was a better design tool. Since 2024 it has been generative AI: if anyone can describe an image and get it in seconds, what is a Photoshop seat worth? The market's current answer is about 10 times this year's non-GAAP earnings. At the end of 2023 it was about 36 times.
+The fear has changed shape since 2022. Then it was a better design tool. Since 2024 it has been generative AI: if anyone can describe an image and get it in seconds, what is a Photoshop seat worth? The market's current answer is about 7 times next year's guided non-GAAP earnings. At the end of 2023 it was about 36 times.
 
 This year the fear moved from the share price into the company's own plans. In June, Adobe deferred the Creative Cloud price increases it had planned for the second half, began steering web traffic toward free versions of its apps, and lowered what it expected to sell to individual subscribers. In September the board named Anil Chakravarthy, who built Adobe's customer-experience business, as the next CEO, and the executive who ran the creative business left.
 
-So the question for the next five years is narrower than "will AI kill Adobe". It is whether giving the product away to win the next generation of users will pay for itself, while the professional franchise that funds everything holds its ground. This piece starts with the business and a few accounting points. Then it takes the creative debate head on: what management says the freemium move will do, where the numbers disagree, and what a free user would have to be worth. After that come the customer-experience business and the man who built it, Shantanu Narayen's record on capital allocation and the incentive plan, and finally valuation, which asks what $256 already assumes and what it would take to earn 13% a year. Adobe hosts its MAX conference on November 10–12 and reports Q4 with its fiscal 2027 targets on December 9, the new CEO's first. Some of this will be tested quickly.
+So the question for the next five years is narrower than "will AI kill Adobe". It is whether giving the product away to win the next generation of users will pay for itself, while the professional franchise that funds everything holds its ground. This piece starts with the business and a few accounting points. Then it takes the creative debate head on: what management says the freemium move will do, where the numbers disagree, and what a free user would have to be worth. After that come the customer-experience business and the man who built it, Shantanu Narayen's record on capital allocation and the incentive plan, and finally valuation, which asks what $256 already assumes and what it would take to earn 13% a year. On December 9, in the new CEO's first guide, Adobe gave part of the answer: total ARR growth of about 3% in fiscal 2027 and Creativity revenue flat. The update notes above score it.
 
 ### Business Overview
 
@@ -80,21 +102,21 @@ Adobe sells three things. The first is creative software: Photoshop, Illustrator
 
 From fiscal 2026 Adobe reports subscription revenue by two customer groups. Business Professionals & Consumers is mostly Acrobat and Express. Creative & Marketing Professionals combines Creative Cloud with the customer-experience suite. The creative business, the one the debate is about, is therefore no longer visible on its own.
 
-| $ Million | FY2023 | FY2024 | FY2025 | Q3 FY2026 | Q3 YoY |
+| $ Million | FY2023 | FY2024 | FY2025 | FY2026 | Q4 YoY |
 |---|---|---|---|---|---|
-| **Creative & Marketing Professionals subscription** | 13,425 | 14,749 | 16,303 | 4,650 | +13% |
-|  Growth | — | 9.9% | 10.5% | — | 12% cc |
-| **Business Professionals & Consumers subscription** | 4,744 | 5,662 | 6,495 | 1,910 | +16% |
-|  Growth | — | 19.4% | 14.7% | — | 15% cc |
-|  Product, services, other and Publishing & Advertising | 1,240 | 1,094 | 971 | 200 | — |
-| **Total revenue** | 19,409 | 21,505 | 23,769 | 6,760 | +13% |
+| **Creative & Marketing Professionals subscription** | 13,425 | 14,749 | 16,303 | 18,280 | +11% |
+|  Growth | — | 9.9% | 10.5% | 12.1% | 10% cc |
+| **Business Professionals & Consumers subscription** | 4,744 | 5,662 | 6,495 | 7,490 | +14% |
+|  Growth | — | 19.4% | 14.7% | 15.3% | 13% cc |
+|  Product, services, other and Publishing & Advertising | 1,240 | 1,094 | 971 | 870 | — |
+| **Total revenue** | 19,409 | 21,505 | 23,769 | 26,640 | +11% |
 | **Legacy view: Digital Media revenue** | 14,216 | 15,864 | 17,649 | n/r | — |
 |  Gross margin | 95% | 96% | 95% | n/r | — |
 | **Legacy view: Digital Experience revenue** | 4,893 | 5,366 | 5,864 | n/r | — |
 |  Gross margin | 67% | 70% | 72% | n/r | — |
-|  GAAP operating margin (company) | 34.3% | 31.3% | 36.6% | 34.8% | — |
+|  GAAP operating margin (company) | 34.3% | 31.3% | 36.6% | n/a | — |
 
-*Fiscal years end late November or early December. Customer-group revenue covers Digital Media and Digital Experience subscriptions; Creative & Marketing Professionals mixes Creative Cloud with the customer-experience (marketing) business. Q3 FY2026 includes ~3 points from SEMrush (~$480M ARR, closed April 28) [Estimate]. n/r = no longer reported in releases from FY2026. FY2024 GAAP margin includes the $1B Figma termination fee. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm) MD&A and segment note; [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm).*
+*Fiscal years end late November or early December. Customer-group revenue covers Digital Media and Digital Experience subscriptions; Creative & Marketing Professionals mixes Creative Cloud with the customer-experience (marketing) business. FY2026 and Q4 include ~3 points from SEMrush (~$480M ARR, closed April 28) [Estimate]. n/r = no longer reported in releases from FY2026. FY2024 GAAP margin includes the $1B Figma termination fee. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm) MD&A and segment note; [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm); FY2026 growth rates [Derived].*
 
 The documents business has been the fastest grower for three years, at 15–19%. The Creative & Marketing group has grown 10–11%, and its 13% in Q3 includes about three points from SEMrush, which Adobe bought for $1.9 billion and closed on April 28. The legacy segment view, still in the 10-K, shows the shape of the profit. Digital Media (creative plus documents) earns a 95% gross margin; Digital Experience earns 72%.
 
@@ -112,7 +134,7 @@ The documents business has been the fastest grower for three years, at 15–19%.
 
 A few accounting points matter before the debate.
 
-First, non-GAAP earnings exclude stock-based compensation, which ran at $2.07 billion over the last twelve months, about 8% of revenue. It is a real cost; the shares it issues absorb about a quarter of what the buyback spends. I value Adobe on owner earnings, non-GAAP net income minus after-tax SBC. On that basis the stock is about 12.7 times this year's earnings rather than 10.4.
+First, non-GAAP earnings exclude stock-based compensation, which ran at $2.07 billion over the last twelve months, about 8% of revenue. It is a real cost; the shares it issues absorb about a quarter of what the buyback spends. I value Adobe on owner earnings, non-GAAP net income minus after-tax SBC. On that basis the stock is about 9.9 times fiscal 2026 earnings rather than 8.2 `[Derived]`.
 
 Second, Adobe redefined its headline metric this year. "Total Adobe ARR" now covers both customer groups. It was revalued up $460 million entering fiscal 2026, mostly for currency, to $25.66 billion, and SEMrush added about $480 million in Q2. Any growth rate that spans the acquisition needs that amount taken out.
 
@@ -163,7 +185,7 @@ Management is right about several things. The Reader precedent is real. Adobe ga
 
 #### Poking holes in it
 
-The first hole is the arithmetic. In December, Adobe guided to 10.2% total ARR growth for fiscal 2026, about $2.6 billion of net new ARR, which it called "our highest beginning of year guide for total net new ARR." It has kept the 10.2% all year. But that number now contains about $480 million of acquired SEMrush ARR. Organically, Adobe has added $1.36 billion in three quarters. Q3's $0.40 billion was down about 37% from a year earlier, a figure an analyst put to management on the call and management did not dispute. To hit the target, Q4 needs about $0.78 billion, nearly twice Q3. Q4 is Adobe's biggest enterprise quarter, so that may well happen. Even if it does, organic ARR growth for the year will be about 8%, against 11.5% in fiscal 2025.
+The first hole is the arithmetic. In December, Adobe guided to 10.2% total ARR growth for fiscal 2026, about $2.6 billion of net new ARR, which it called "our highest beginning of year guide for total net new ARR." It has kept the 10.2% all year. But that number now contains about $480 million of acquired SEMrush ARR. Organically, Adobe has added $1.36 billion in three quarters. Q3's $0.40 billion was down about 37% from a year earlier, a figure an analyst put to management on the call and management did not dispute. To hit the target, Q4 needed about $0.78 billion, nearly twice Q3. It fell short: total ARR ended fiscal 2026 up 9.5%, about 7.6% without SEMrush, against 11.5% organic in fiscal 2025. The fiscal 2027 guide is about 3%, acquisition included.
 
 The second hole is how quickly the pricing story changed. On the Q4 call in December 2025, David Wadhwani, who ran the creative business, said: "We continue to see a lot of value to pricing opportunity with creative professionals, and I think there's a lot more ahead of us on that." Six months later the increases were deferred. Something changed in between, and the Q1 call in March hinted at what. Adobe Stock, the stock-photo business, "saw a steeper decline than we expected. This shift is playing out more quickly than we had planned for." Stock is small, but it is the first Adobe product where generative AI visibly replaced paid demand. It would be odd if the low end of the creative seat were immune to the same force. Deferring a price increase is the rational response to softening demand at the margin. It is also evidence of it.
 
@@ -234,7 +256,7 @@ On the Q3 call Narayen described the board's choice:
 
 Chakravarthy framed the opportunity as a platform shift Adobe had lived through before: "every SaaS company will be going through the transformation to agentic software, just like the software companies went from on-prem to SaaS many years ago that Adobe executed very successfully."
 
-I see three holes here. The first is the obvious one. The board picked the leader of a fifth of the gross profit at the moment the other four-fifths faces its hardest question, and the other internal candidate, who ran the creative business, left. The second is that the new CEO has not yet said what he will do with the creative business. Asked for his two priorities on the Q3 call, he named closing fiscal 2026 strongly, MAX, and building his leadership team. That is fair for someone who doesn't take over until December 1, but it means the creative strategy is still Narayen's. The third is that enterprise software budgets are not immune either. Wells Fargo's October survey of IT buyers read Adobe as losing budget share to AI infrastructure, and the HSBC downgrade a day later pointed to open-source creative tools.
+I see three holes here. The first is the obvious one. The board picked the leader of a fifth of the gross profit at the moment the other four-fifths faces its hardest question, and the other internal candidate, who ran the creative business, left. The second is that the new CEO's first answer on the creative business is a flat line. Asked for his priorities on the Q3 call, he named closing fiscal 2026 strongly, MAX, and building his leadership team. His first guide, on December 9, kept the freemium strategy, assumed no broad price increase and guided Creativity revenue flat, while cutting ARR reporting to once a year. The third is that enterprise software budgets are not immune either. Wells Fargo's October survey of IT buyers read Adobe as losing budget share to AI infrastructure, and the HSBC downgrade a day later pointed to open-source creative tools.
 
 Where I come out: the choice is defensible, and Chakravarthy's record in the business he ran is solid. But the market is right to treat it as a risk to the creative franchise, which is why my second test watches Creative & Marketing growth and senior creative departures through the next two prints.
 
@@ -272,7 +294,7 @@ The swing was Figma, and the lesson cuts both ways. Adobe correctly saw the thre
 
 From fiscal 2021 through Q3 of fiscal 2026, Adobe generated $46.4 billion of free cash flow and spent $42.5 billion of it, 92%, on buybacks. Another $5.4 billion went to acquisitions and the Figma fee. Net debt went from about $1.1 billion of net cash to about $1.1 billion of net debt. Adobe pays no dividend. The diluted share count fell 16%, from 481 million to 403 million. About $9.6 billion of SBC over the same period means nearly a quarter of the buyback only offset new issuance.
 
-The timing is mixed. Adobe paid an average of $543 a share in fiscal 2024, when it was about 30 times earnings, $366 in fiscal 2025, and about $261 so far this year. The buyback tracks free cash flow rather than value, so the number of shares retired rose as the price fell, while the dollars spent did not. That is good discipline without being opportunistic. I grade Adobe **Outsider-leaning**: a large, steady buyback, no dividend and a near-zero balance sheet, held back from the top grade by pro-cyclical timing and a Figma bid no Outsider would have made. The $1 retention test is moot here, because Adobe retains almost nothing.
+The timing is mixed. Adobe paid an average of $543 a share in fiscal 2024, when it was about 30 times earnings, $366 in fiscal 2025, and about $258 in fiscal 2026 `[Derived]`. The buyback tracks free cash flow rather than value, so the number of shares retired rose as the price fell, while the dollars spent did not. That is good discipline without being opportunistic. I grade Adobe **Outsider-leaning**: a large, steady buyback, no dividend and a near-zero balance sheet, held back from the top grade by pro-cyclical timing and a Figma bid no Outsider would have made. The $1 retention test is moot here, because Adobe retains almost nothing.
 
 Here is how the larger promises of the last few years turned out.
 
@@ -306,79 +328,79 @@ Is Chakravarthy the right manager? On enterprise execution the record says yes. 
 
 ### Valuation and Model Assumptions
 
-Adobe is a mature, high-return business, so I value it on owner earnings times an exit multiple, five years out, and ask two questions. What does $256 already assume at a 9% cost of equity? And what has to be true to earn 13% a year? The model builds three businesses (Creative, Documents & Express, and customer experience), each with revenue growth and a margin, then deducts corporate costs and tax to non-GAAP net income and subtracts after-tax SBC to get owner earnings. Adobe doesn't report profit by business, so the split is my estimate, calibrated to this year's $24.45–24.50 non-GAAP EPS target. The Base exit multiple is 14 times owner earnings, about 11.6 times non-GAAP EPS. That is below the market and below anything Adobe traded at between 2018 and 2023. Here is the Base case, with inputs in bold:
+Adobe is a mature, high-return business, so I value it on owner earnings times an exit multiple, five years out, and ask two questions. What does $201.82 already assume at a 9% cost of equity? And what has to be true to earn 13% a year? The model builds three businesses (Creative, Documents & Express, and customer experience), each with revenue growth and a margin, then deducts corporate costs and tax to non-GAAP net income and subtracts after-tax SBC to get owner earnings. Adobe doesn't report profit by business, so the split is my estimate, calibrated to this year's $24.45–24.50 non-GAAP EPS target. The Base exit multiple is 13 times owner earnings, about 11 times non-GAAP EPS. That is above today's multiple but below anything Adobe traded at between 2018 and 2023. Here is the Base case, with inputs in bold:
 
 | $ Billion | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
 |---|---|---|---|---|---|---|
-| **Creative (Creative Cloud, Firefly, Stock) revenue** | 12.9 | 13.3 | 13.7 | 14.1 | 14.5 | 15.0 |
-|  YoY growth | 3.0% | **3.0%** | **3.0%** | **3.0%** | **3.0%** | **3.0%** |
-|  Operating margin | 55.0% | 54.4% | 53.8% | 53.2% | 52.6% | **52.0%** |
-|  Operating profit | 7.10 | 7.23 | 7.36 | 7.50 | 7.64 | 7.78 |
-| **Documents & Express (Business Professionals & Consumers) revenue** | 7.5 | 8.2 | 8.9 | 9.7 | 10.6 | 11.5 |
-|  YoY growth | 9.0% | **9.0%** | **9.0%** | **9.0%** | **9.0%** | **9.0%** |
-|  Operating margin | 55.0% | 55.2% | 55.4% | 55.6% | 55.8% | **56.0%** |
-|  Operating profit | 4.11 | 4.50 | 4.92 | 5.39 | 5.89 | 6.44 |
-| **Customer experience (marketing professionals, incl. SEMrush) revenue** | 6.2 | 6.7 | 7.1 | 7.6 | 8.2 | 8.7 |
-|  YoY growth | 7.0% | **7.0%** | **7.0%** | **7.0%** | **7.0%** | **7.0%** |
-|  Operating margin | 25.0% | 25.4% | 25.8% | 26.2% | 26.6% | **27.0%** |
-|  Operating profit | 1.55 | 1.69 | 1.84 | 2.00 | 2.17 | 2.36 |
-| Corporate and other | (0.80) | (0.84) | (0.89) | (0.94) | (1.00) | (1.06) |
-| **Total revenue** | 26.6 | 28.1 | 29.7 | 31.4 | 33.2 | 35.2 |
-| **Operating profit** | 11.97 | 12.58 | 13.23 | 13.94 | 14.70 | 15.52 |
-|  Operating margin | 45.0% | 44.8% | 44.6% | 44.4% | 44.2% | 44.1% |
-| Net income | 9.81 | 10.29 | 10.80 | 11.35 | 11.94 | 12.57 |
-| Diluted shares (B) | 0.401 | 0.383 | 0.366 | 0.349 | 0.334 | 0.319 |
-|  Net share change | — | -4.5% | -4.5% | -4.5% | -4.5% | -4.5% |
+| **Creative (Creative Cloud, Firefly, Stock) revenue** | 12.9 | 12.8 | 12.6 | 12.5 | 12.4 | 12.3 |
+|  YoY growth | -1.0% | **-1.0%** | **-1.0%** | **-1.0%** | **-1.0%** | **-1.0%** |
+|  Operating margin | 55.0% | 54.0% | 53.0% | 52.0% | 51.0% | **50.0%** |
+|  Operating profit | 7.10 | 6.90 | 6.70 | 6.51 | 6.32 | 6.13 |
+| **Documents & Express (Business Professionals & Consumers) revenue** | 7.5 | 8.1 | 8.7 | 9.4 | 10.2 | 11.0 |
+|  YoY growth | 8.0% | **8.0%** | **8.0%** | **8.0%** | **8.0%** | **8.0%** |
+|  Operating margin | 55.0% | 55.0% | 55.0% | 55.0% | 55.0% | **55.0%** |
+|  Operating profit | 4.11 | 4.44 | 4.80 | 5.18 | 5.60 | 6.04 |
+| **Customer experience (marketing professionals, incl. SEMrush) revenue** | 6.2 | 6.6 | 7.0 | 7.4 | 7.9 | 8.3 |
+|  YoY growth | 6.0% | **6.0%** | **6.0%** | **6.0%** | **6.0%** | **6.0%** |
+|  Operating margin | 25.0% | 25.2% | 25.4% | 25.6% | 25.8% | **26.0%** |
+|  Operating profit | 1.55 | 1.66 | 1.78 | 1.90 | 2.03 | 2.16 |
+| Corporate and other | (0.80) | (0.82) | (0.85) | (0.88) | (0.91) | (0.95) |
+| **Total revenue** | 26.6 | 27.4 | 28.4 | 29.3 | 30.4 | 31.6 |
+| **Operating profit** | 11.97 | 12.18 | 12.42 | 12.71 | 13.03 | 13.40 |
+|  Operating margin | 45.0% | 44.4% | 43.8% | 43.3% | 42.8% | 42.4% |
+| Net income | 9.81 | 9.96 | 10.14 | 10.34 | 10.58 | 10.85 |
+| Diluted shares (B) | 0.401 | 0.372 | 0.345 | 0.320 | 0.297 | 0.276 |
+|  Net share change | — | -7.2% | -7.2% | -7.2% | -7.2% | -7.2% |
 |  SBC (% of revenue) | 8.0% | 7.9% | 7.8% | 7.7% | 7.6% | 7.5% |
-| **Non-GAAP EPS** | $24.47 | $26.86 | $29.52 | $32.49 | $35.79 | $39.47 |
-|  YoY growth | — | 9.8% | 9.9% | 10.0% | 10.2% | 10.3% |
-| **Owner earnings per share (after SBC)** | $20.12 | $22.12 | $24.36 | $26.85 | $29.64 | $32.76 |
+| **Non-GAAP EPS** | $24.47 | $26.77 | $29.36 | $32.28 | $35.58 | $39.31 |
+|  YoY growth | — | 9.4% | 9.7% | 9.9% | 10.2% | 10.5% |
+| **Owner earnings per share (after SBC)** | $20.12 | $22.00 | $24.13 | $26.54 | $29.26 | $32.36 |
 
 *Base case. FY2026 is calibrated to the $24.45–24.50 non-GAAP EPS target; the split of revenue and margin into three businesses is the author's estimate, since Adobe reports subscription revenue by customer group and gross profit by legacy segment but no segment operating income. Margins move linearly from FY2026 to the FY2031 input. Owner earnings deduct after-tax SBC, which non-GAAP EPS excludes. Source: author's model (model.json). Bold cells are model inputs.*
 
-In the Base case, Creative grows about 3% a year, Documents & Express 9% and customer experience 7%, so revenue reaches about $35 billion in fiscal 2031, growing a little under 6% a year. Margin drifts from 45% to about 44% as AI inference costs rise. The buyback retires about 4.5% of the shares a year, net of SBC. Owner earnings per share grow about 10.2% a year to $32.76, and at 14 times the stock is worth about $459 in 2031, a return of 12.4% a year.
+In the Base case the fiscal 2027 guide is the shape of the next five years. Creative shrinks about 1% a year, Documents & Express grows 8% and customer experience 6% once SEMrush laps, so revenue grows about 3% a year. Margin drifts from 45% to about 44% as AI inference costs rise. The buyback retires about 7% of the shares a year, net of SBC, the fiscal 2027 pace. Owner earnings per share grow about 10.0% a year to $32.36, and at 13 times the stock is worth about $421 in 2031, a return of 15.8% a year.
 
 | Case | Prob. | 3P | Creative (Creative Cloud, Firefly, Stock) growth / margin | Documents & Express (Business Professionals & Consumers) growth / margin | Customer experience (marketing professionals, incl. SEMrush) growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Bull** | 15% | Plausible | +7.0% / 55.0% | +11.0% / 57.0% | +9.0% / 30.0% | -4.0% | $39.09 | 14.2% | 18.0× owner earnings | $704 | 22.4% | 3.3% | Freemium converts through 2027 and the deferred Creative Cloud price increases land: Creative back to ~7%/yr, Acrobat compounding at 11%, margin held near 46%; 18× owner earnings. |
-| **Base** | 50% | Probable | +3.0% / 52.0% | +9.0% / 56.0% | +7.0% / 27.0% | -4.5% | $32.76 | 10.2% | 14.0× owner earnings | $459 | 12.4% | 1.7% | AI attach offsets seat pressure: Creative ~3%/yr, Documents 9%, CX 7%, about 6% in total; margin drifts to ~44% on inference costs; the buyback retires ~4.5% net a year; 14× owner earnings. |
-| **Bear** | 35% | Probable | -3.0% / 45.0% | +5.0% / 52.0% | +3.0% / 22.0% | -3.0% | $19.93 | -0.2% | 9.0× owner earnings | $179 | -6.8% | -1.9% | AI tools commoditize the creative seat: Creative shrinks 3%/yr with price cuts to hold users, Acrobat slows to 5%, margin falls to ~39%; buybacks continue; 9× owner earnings, a no-growth multiple. |
-| **Priced-in (9%/yr)** | — | diagnostic | +1.1% / 49.8% | +7.7% / 54.7% | +5.7% / 25.4% | -4.0% | $28.10 | 6.9% | 14.0× owner earnings | $393 | 9.0% | 1.7% | Solved along Bear → Base for 9%/yr |
-| **Hurdle (13%/yr)** | — | diagnostic | +3.6% / 52.5% | +9.3% / 56.2% | +7.3% / 27.5% | -4.4% | $33.65 | 10.8% | 14.0× owner earnings | $471 | 13.0% | 1.7% | Solved along Base → Bull for 13%/yr |
-| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $398 | 9.2% |  |  |
+| **Bull** | 15% | Plausible | +3.0% / 53.0% | +10.0% / 57.0% | +9.0% / 29.0% | -6.2% | $38.19 | 13.7% | 16.0× owner earnings | $611 | 24.8% | 2.6% | Freemium's 140 million users start converting in FY2028 and Creative returns to ~3%/yr, Productivity compounds at 10%, CX at 9%; margin holds near 46%; the buyback retires ~6% net a year at higher prices; 16× owner earnings. |
+| **Base** | 40% | Probable | -1.0% / 50.0% | +8.0% / 55.0% | +6.0% / 26.0% | -7.2% | $32.36 | 10.0% | 13.0× owner earnings | $421 | 15.8% | 1.2% | The FY2027 guide is the shape of the next five years: Creative shrinks ~1%/yr, Productivity grows 8%, CX 6% after Semrush laps, about 3% in total; margin drifts to ~44% on inference costs; the buyback retires ~7% net a year, the FY27 pace; 13× owner earnings. |
+| **Bear** | 45% | Probable | -7.0% / 42.0% | +3.0% / 50.0% | +2.0% / 20.0% | -5.0% | $17.70 | -2.5% | 8.0× owner earnings | $142 | -6.8% | -3.1% | AI tools commoditize the creative seat: Creative shrinks 7%/yr with price cuts to hold users, Productivity slows to 3%, margin falls to ~36%; cash still buys back ~5% net a year; 8× owner earnings, a shrinking-business multiple. |
+| **Priced-in (9%/yr)** | — | diagnostic | -4.1% / 45.9% | +5.4% / 52.4% | +3.9% / 22.9% | -6.1% | $23.89 | 3.5% | 13.0× owner earnings | $311 | 9.0% | 1.2% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | -3.9% / 47.8% | +6.6% / 53.6% | +3.8% / 23.8% | -7.9% | $28.60 | 7.3% | 13.0× owner earnings | $372 | 13.0% | 1.2% | Solved along Base → Bull for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $324 | 9.9% |  |  |
 
 *Values are FY2031 owner earnings per share × the exit multiple; annual return is the price change to that value (no dividend). Probabilities apply to Bull, Base and Bear. The Priced-in row is solved along Bear→Base and the Hurdle row along Base→Bull, both at a 14× owner-earnings exit. Source: author's model.*
 
 | Return math |  |
 |---|---|
-| PW return/yr vs. hurdle | **9.2% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$216. 10-year Treasury 5.12%; the hurdle sits 7.9 points above it. |
-| Compounding at a flat multiple | Base per-share earnings growth 10.2% + 0.0% dividend = **10.2%**. Re-rating adds 2.2 points to the Base return (17% of it). |
+| PW return/yr vs. hurdle | **9.9% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$176. 10-year Treasury 5.12%; the hurdle sits 7.9 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 10.0% + 0.0% dividend = **10.0%**. Re-rating adds 5.9 points to the Base return (37% of it). |
 | Optionality | None valued separately. Freemium conversion and resumed pricing are the Bull; Topaz Labs (~$340M) is too small to move the value. |
-| Price-implied expectations | At 9%, spot needs $28.10 of owner earnings per share in FY2031 (6.9% a year) at 14×: revenue up ~4% a year, margin ~42%, ~4% net buyback. Perpetual cross-check: trailing owner earnings of $8.5B are 8.5% of the ~$101B enterprise value, so g ≈ 9% − 8.5% ≈ 0.5%. |
+| Price-implied expectations | At 9%, spot needs $23.89 of owner earnings per share in FY2031 (3.5% a year) at 14×: revenue up ~4% a year, margin ~42%, ~4% net buyback. Perpetual cross-check: trailing owner earnings of $8.5B are 8.5% of the ~$101B enterprise value, so g ≈ 9% − 8.5% ≈ 0.5%. |
 | EPV floor | About $176 per share on five-year average owner earnings ($6.2B ÷ 9%, 391M shares), or ≈$239 on trailing owner earnings of $8.5B after ~$1.1B of net debt. On current earnings, only ~7% of the price pays for growth. The Bear ($179) sits below trailing EPV because it names the damage: creative revenue shrinking 3% a year and margin down ~6 points. EPV ÷ invested capital ≈ 7, so the business is still a franchise. |
 | Base rate / 3P | The Bull needs ~8.7% nominal (~6% real) revenue growth for five years from $26.6B. Of companies above $25B, 31.8% reach ≥5% real growth and 13.7% reach ≥10%, so the Bull is plausible. The Base's ~5.8% nominal sits near the middle of the class (probable); the Bear is probable for a franchise under technology attack. |
-| Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 3.3%; Base 1.7%; Bear -1.9%. All below the risk-free rate. |
-| Break-even and price-implied Bear odds | Break-even 13% against 35% assigned; price-implied 36% at 9%. |
+| Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 2.6%; Base 1.2%; Bear -3.1%. All below the risk-free rate. |
+| Break-even and price-implied Bear odds | Break-even 30% against 45% assigned; price-implied 49% at 9%. |
 | Year ten | Documents and customer experience should still grow high single digits at year ten; Creative is the open question. At 14× owner earnings (1.7% implied perpetual growth), the terminal multiple isn't doing the work; the buyback is. |
-| R/R | **5.9:1** (Bull +175% / Bear −30%). The figure is large because the multiple is already low, not because the Bull is likely. |
+| R/R | **6.8:1** (Bull +203% / Bear −30%). The figure is large because the multiple is already low, not because the Bull is likely. |
 
 *Computed rows come from model.json; EPV, base rate and year ten are the author's. 10-year Treasury from [Treasury.gov daily par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026), Oct 20, 2026.*
 
-The striking thing about Adobe is how little the price asks for. To earn an ordinary 9% at a 14 times exit, owner earnings per share need to reach about $28.10 in 2031, growth of about 6.9% a year. That sits about two-thirds of the way from my Bear to my Base. With the buyback doing about four points of it, the price assumes revenue grows about 4% a year and the margin settles near 42%. In scenario terms, the price implies Bear odds of 36%, almost exactly the 35% I assign. Mr. Market and I agree on the odds; we would both earn about 9%.
+The striking thing about Adobe is how little the price asks for. To earn an ordinary 9% at a 13 times exit, owner earnings per share need to reach about $23.89 in 2031, growth of about 3.5% a year. With the buyback doing most of it, the price assumes revenue roughly flat and a margin that slips. In scenario terms, the price implies Bear odds of 49%, close to the 45% I assign. Mr. Market and I roughly agree on the odds.
 
-To earn 13% a year, owner earnings per share would need to reach about $33.65, growth of 10.8% a year: revenue up about 6% a year with the margin held near 44.5%, slightly better than my Base. The Base alone comes close to the hurdle. What pulls the weighted case below it is the Bear, which I give 35% because the evidence from the creative debate points that way: net new ARR is falling, pricing is paused, and conversion is undisclosed. Weighting the cases 15% Bull, 50% Base and 35% Bear gives a value of about $398 and a return of 9.2% a year. The price at which the same case clears 13% is about $216.
+To earn 13% a year, owner earnings per share would need to reach about $28.60, growth of 7.3% a year. The Base clears the hurdle on its own, but about a third of its return is the move from today's multiple to 13 times. What pulls the weighted case below 13% is the Bear, which I give 45% because the December guide points that way: ARR growth of about 3%, Creativity flat, pricing paused and conversion undisclosed. Weighting the cases 15% Bull, 40% Base and 45% Bear gives a value of about $324 and a return of 9.9% a year. The price at which the same case clears 13% is about $176.
 
-The earnings-power value frames the debate from the other side. Capitalizing trailing owner earnings of about $8.5 billion at 9%, with no growth, gives about $239 a share, so on current earnings the price pays for almost no growth at all. That is the whole bull case in one number. The bear reply is that the earnings power itself is what AI threatens, and my Bear, at $179, sits below it for exactly that reason.
+The earnings-power value frames the debate from the other side. Capitalizing trailing owner earnings of about $8.5 billion at 9%, with no growth, gives about $239 a share, well above today's price, so the market is paying for shrinkage. That is the whole bull case in one number. The bear reply is that the earnings power itself is what AI threatens, and my Bear, at $142, sits below it for exactly that reason.
 
 A confidence note, because my competence here is Edge rather than Core: I cannot judge how fast image and video models will close the gap with professional tools, or whether licensed, indemnified training data stays a reason to pay once rivals offer the same. The probabilities carry that uncertainty.
 
 ### Final Words
 
-Adobe is still a very good business. It turns more than all of its net income into free cash flow, earns very high returns on the capital it uses, beats its own guidance every quarter and buys back about 7% of itself a year. If the creative seat erodes no faster than my Base assumes, the business compounds at about 10.2% a year per share with no help from the multiple, and you are buying it at roughly its no-growth value.
+Adobe is still a very good business. It turns more than all of its net income into free cash flow, earns very high returns on the capital it uses, beats its own guidance every quarter and buys back about 7% of itself a year. If the creative seat erodes no faster than my Base assumes, the business compounds at about 10.0% a year per share with no help from the multiple, and you are buying it below its no-growth value.
 
-But the market is not being foolish. Organic ARR growth has lost about three points in a year. The price increases that carried the last two years have been deferred in favour of a free funnel whose conversion rate Adobe will not disclose. The first product AI visibly replaced, Stock, shrank faster than planned. And the company is being handed to the leader of its smaller business just as the larger one faces its hardest question. A 35% chance that the creative seat erodes seems about right to me, and at that weight the stock returns about 9.2% a year, an acceptable return but not 13%.
+But the market is not being foolish. ARR growth is guided to about 3% for fiscal 2027, acquisition included, and Creativity revenue to flat. The price increases that carried the last two years have been deferred in favour of a free funnel whose conversion rate Adobe will not disclose. The first product AI visibly replaced, Stock, shrank faster than planned. And the company is being handed to the leader of its smaller business just as the larger one faces its hardest question. A 45% chance that the creative seat erodes seems about right to me after that guide, and at that weight the stock returns about 9.9% a year, an acceptable return but not 13%.
 
-What would change my mind? December 9 gives most of the answers: a fiscal 2027 ARR target at or above 9% before acquisitions, Creative & Marketing growth holding up in Q4, and a margin target that doesn't give away more than a few points to AI costs. A conversion number by March would settle the first test either way. Until then I'll watch. The price at which the numbers work for me is about $216, where the stock traded as recently as June.
+What would change my mind? The next two prints: Creativity revenue holding flat rather than shrinking in March, Creative & Marketing growth surviving the SEMrush lap, and, by June, a conversion number that shows the free funnel turning into paid seats. Until then I'll watch. The price at which the numbers work for me is about $176.
 
 Here are the three tests written as kill criteria, each with its consequence fixed in advance:
 
@@ -475,14 +497,14 @@ No reflexive loop: Adobe has no funding need and doesn't pay for acquisitions wi
 
 | Date | Event | What to watch |
 |---|---|---|
-| 📅 Nov 10–12 | Adobe MAX, Miami Beach | Chakravarthy's first MAX; any paid-conversion metric; Topaz and Nvidia integrations |
-| 📅 Dec 1 | Chakravarthy becomes CEO; Narayen executive chair | Leadership team, CFO |
-| 📅 Dec 9 | Q4 FY2026 results and FY2027 targets | Tests 1–3: ARR target, Creative & Marketing growth, margin |
-| 📅 Q4 FY2026 | Topaz Labs closes (~$340M) | — |
+| ✅ ~~Nov 10–12~~ | ~~Adobe MAX, Miami Beach~~ | No paid-conversion metric |
+| ✅ ~~Dec 1~~ | ~~Chakravarthy becomes CEO; Narayen executive chair~~ | Steve Day remains interim CFO |
+| ✅ ~~Dec 9~~ | ~~Q4 FY2026 results and FY2027 targets~~ | ARR guide ~3%: test 1 failed; test 3 passed |
 | 📅 Jan 2027 | FY2026 10-K | Item 1A changes; Net New Sales payout in the 2027 proxy |
-| 📅 Mid-Mar 2027 | Q1 FY2027 results | Conversion disclosure (test 1); Creative & Marketing growth (test 2) |
+| 📅 Mid-Mar 2027 | Q1 FY2027 results | Creativity revenue YoY (test 1); Creative & Marketing growth (test 2); margin vs. ~46.5% guide (test 3) |
+| 📅 Jun 2027 | Q2 FY2027 results | Conversion or paid-Firefly disclosure deadline (test 1); margin (test 3) |
 
-*Source: [Adobe IR calendar](https://www.adobe.com/investor-relations/calendar.html), [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm).*
+*Source: [Adobe IR calendar](https://www.adobe.com/investor-relations/calendar.html), [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm).*
 
 #### Sentiment and positioning
 
@@ -498,7 +520,7 @@ No reflexive loop: Adobe has no funding need and doesn't pay for acquisitions wi
 
 ### Sources
 
-[FY2025 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm) · [FY2024 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/adbe-20241129.htm) · [FY2023 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/adbe-20231201.htm) · [FY2022 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634323000007/adbe-20221202.htm) · [FY2021 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634322000032/adbe-20211203.htm) · [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm) · [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm) · [Q2 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000109/adbeex991q226.htm) · [Q1 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000048/adbeex991q126.htm) · [Q4 FY2025 release and FY2026 targets](https://www.sec.gov/Archives/edgar/data/796343/000079634325000135/adbeex991q425.htm) · [Q3 FY2026 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-3Q26-transcript) · [Q2 FY2026 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-2Q26-transcript) · [Q2 FY2026 call (Motley Fool via Globe and Mail)](https://www.theglobeandmail.com/investing/markets/markets-news/motley/2431660/adobe-adbe-q2-2026-earnings-transcript/) · [Q1 FY2026 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-1Q26-transcript) · [Q4 FY2025 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-4Q25-transcript) · [Official Q3 FY2026 transcript (FactSet PDF)](https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-q3fy26-transcript.pdf) · [CEO appointment 8-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000144/adbe-20260902.htm) · [CFO departure 8-K](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000109/adbe-20260608.htm) · [CLO retention 8-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000120/adbe-20260714.htm) · [2026 proxy (DEF 14A)](https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm) · [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json) · [Narayen Form 4 (Sep 2026)](https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/) · [Wells Fargo downgrade (247 Wall St.)](https://247wallst.com/investing/2026/10/12/adobe-falls-4-as-wells-fargo-cuts-to-underweight-with-225-target-servicenow-climbs-3-intuit-ticks-up/) · [Adobe–Nvidia expansion (TV Technology)](https://www.tvtechnology.com/production/adobe-nvidia-expand-their-ai-partnership) · [Adobe IR calendar](https://www.adobe.com/investor-relations/calendar.html) · [StockAnalysis statistics](https://stockanalysis.com/stocks/adbe/statistics/) · [StockAnalysis forecast](https://stockanalysis.com/stocks/adbe/forecast/) · [Yahoo Finance quote](https://finance.yahoo.com/quote/ADBE/) · [Treasury daily par yield curve](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) · Base rates: Mauboussin, The Base Rate Book (Credit Suisse HOLT, 2016)
+[Q4 FY2026 results release (8-K Ex. 99.1), Dec 9, 2026](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm) · [Q4 FY2026 results and call extract](../../../raw/ADBE/press-releases/2026-12-09_Q4-FY26_results-and-call_EXTRACT.md) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm) · [FY2024 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/adbe-20241129.htm) · [FY2023 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/adbe-20231201.htm) · [FY2022 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634323000007/adbe-20221202.htm) · [FY2021 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634322000032/adbe-20211203.htm) · [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm) · [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm) · [Q2 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000109/adbeex991q226.htm) · [Q1 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000048/adbeex991q126.htm) · [Q4 FY2025 release and FY2026 targets](https://www.sec.gov/Archives/edgar/data/796343/000079634325000135/adbeex991q425.htm) · [Q3 FY2026 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-3Q26-transcript) · [Q2 FY2026 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-2Q26-transcript) · [Q2 FY2026 call (Motley Fool via Globe and Mail)](https://www.theglobeandmail.com/investing/markets/markets-news/motley/2431660/adobe-adbe-q2-2026-earnings-transcript/) · [Q1 FY2026 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-1Q26-transcript) · [Q4 FY2025 call](https://transcripts.platformaeronaut.com/transcripts/ADBE-4Q25-transcript) · [Official Q3 FY2026 transcript (FactSet PDF)](https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-q3fy26-transcript.pdf) · [CEO appointment 8-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000144/adbe-20260902.htm) · [CFO departure 8-K](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000109/adbe-20260608.htm) · [CLO retention 8-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000120/adbe-20260714.htm) · [2026 proxy (DEF 14A)](https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm) · [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json) · [Narayen Form 4 (Sep 2026)](https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/) · [Wells Fargo downgrade (247 Wall St.)](https://247wallst.com/investing/2026/10/12/adobe-falls-4-as-wells-fargo-cuts-to-underweight-with-225-target-servicenow-climbs-3-intuit-ticks-up/) · [Adobe–Nvidia expansion (TV Technology)](https://www.tvtechnology.com/production/adobe-nvidia-expand-their-ai-partnership) · [Adobe IR calendar](https://www.adobe.com/investor-relations/calendar.html) · [StockAnalysis statistics](https://stockanalysis.com/stocks/adbe/statistics/) · [StockAnalysis forecast](https://stockanalysis.com/stocks/adbe/forecast/) · [Yahoo Finance quote](https://finance.yahoo.com/quote/ADBE/) · [Treasury daily par yield curve](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) · Base rates: Mauboussin, The Base Rate Book (Credit Suisse HOLT, 2016)
 
 ---
 

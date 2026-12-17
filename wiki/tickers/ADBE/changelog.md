@@ -4,6 +4,34 @@
 
 ---
 
+## [2026-12-17] — Q4 FY2026 results and FY2027 targets (first guide under CEO Chakravarthy)
+
+**Trigger**: Q4 FY26 release and FY27 targets, Dec 9 ([8-K Ex. 99.1](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm)); call the same day.
+**Sources**: [raw extract](../../../raw/ADBE/press-releases/2026-12-09_Q4-FY26_results-and-call_EXTRACT.md) (release, Motley Fool and Investing.com transcripts, ppc.land, MBI intro) · [Yahoo](https://finance.yahoo.com/quote/ADBE/) Dec 17 intraday $201.82
+**Appearances**: the Dec 9 call was the only one found in the window (MAX keynotes covered in the Nov 29 entry).
+
+### Scorecard
+- Freemium converts (FY27 ARR target ≥9% ex-acquisitions + conversion data) — 🔴 Fail — ARR guide ~3% including SEMrush (FY26 ex-SEMrush ~7.6%); no conversion rate, freemium MAU 140M+
+- Creative & Marketing Professionals ≥11% in Q4 and Q1 — 🟡 Pending — Q4 leg ✅ at 11% reported (10% cc); Q1 leg in March; Creativity guided flat for FY27
+- FY27 non-GAAP operating-margin target ≥42% — ✅ Pass — ~45% guided; interim CFO flags ~1 pt gross-margin hit from inference
+
+### Changed
+- **Test 1 consequence applied**: 10 points Base → Bear. Probabilities 15/50/35 → **15/40/45**.
+- **Scenarios re-derived for ~3% growth**: Base Creative −1%/yr, Documents & Express 8%, CX 6%, ~7% net buyback, 13× owner earnings (was 14×); Bear Creative −7%/yr at 8×; Bull needs conversion from FY28. Bull $704 → $611 · Base $459 → $421 · Bear $179 → $142.
+- FY26 delivered: revenue $26.64B, non-GAAP EPS $24.52, ARR $28.10B (+9.5% vs. 10.2% target), 34.2M shares retired for $8.84B (avg ~$258 `[Derived]`).
+- ⚠️ ARR is now disclosed annually only; no broad price increase in the FY27 guide.
+- New tests: (1) Creativity revenue not down YoY in Q1 FY27 + conversion/paid-Firefly disclosure by Q2; (2) C&MP ≥11% in Q1 FY27 (carried); (3) ~45% margin held at Q1 and Q2.
+- Deep dive prose updated where the print made it false (price, ARR arithmetic, valuation chapter, Final Words).
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $398 → $324 · **PW return/yr**: 9.2% → 9.9% at a lower price (hurdle 13%) · **R/R**: 5.9 → 6.8 · **Entry**: $216 → $176 · **BAIT**: unchanged
+- **Verbs**: non-holder Watch (≤$176) · holder Hold
+
+**Next trigger**: 📅 Jan 2027 FY26 10-K (Item 1A diff); 📅 mid-March 2027 Q1 FY27 (tests 1–3).
+
+---
+
 ## [2026-11-29] — No Material Events
 
 **Window**: 2026-10-21 → 2026-11-29

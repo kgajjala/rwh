@@ -3,12 +3,12 @@
   "ticker": "ADBE",
   "company": "Adobe Inc.",
   "title": "Adobe, Giving It Away",
-  "dek": "Adobe has stopped raising prices and started giving its creative tools away to win the next generation of users, and it has handed the company to the man who built its smaller business. At $256 the stock prices in almost no growth. Is that a bargain, or is the market right about the creative seat?",
-  "date": "2026-10-21",
-  "date_long": "October 21, 2026",
+  "dek": "Adobe has stopped raising prices and started giving its creative tools away to win the next generation of users, and its first guide under the new CEO calls for about 3% ARR growth. At $202 the stock prices in a shrinking business. Is that a bargain, or is the market right about the creative seat?",
+  "date": "2026-12-17",
+  "date_long": "December 17, 2026",
   "status": "Active",
-  "price": 255.69,
-  "price_note": "Oct 21, 2026, 1:04 PM EDT (intraday; StockAnalysis $255.97 at 1:00 PM)",
+  "price": 201.82,
+  "price_note": "Dec 17, 2026 intraday (Yahoo Finance)",
   "price_url": "https://finance.yahoo.com/quote/ADBE/",
   "range52": [
    190.12,
@@ -28,7 +28,7 @@
   "report_path": "../ADBE.md"
  },
  "verdict": {
-  "sentence": "Adobe still beats its own guidance, but it has paused price increases and is giving its creative tools away to defend the seat against AI; at $256 the probability-weighted case pays [[pw_return]] a year, close to half of it from the buyback, and clears 13% only at [[entry]].",
+  "sentence": "Adobe's first guide under Chakravarthy calls for ~3% ARR growth and flat Creativity revenue, so I moved ten points to the Bear; at [[price]] the probability-weighted case pays [[pw_return]] a year, almost all of it buyback plus some re-rating, and clears 13% only at [[entry]].",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -37,20 +37,30 @@
    "emoji": "🟡",
    "verb": "Hold"
   },
-  "breaks_if": "the FY2027 ARR guide on December 9, the new CEO's first, implies organic growth below ~8%. The buyback can carry per-share earnings for a while, but not for a book of business slowing toward GDP growth.",
-  "multiple_label": "FY26E P/E (non-GAAP / owner earnings)",
-  "multiple": "≈10.4× / 12.7×",
+  "breaks_if": "Creativity subscription revenue shrinks year over year in Q1 FY2027 with still no paid-conversion number. The buyback can carry per-share earnings for a while, but not for a creative franchise in outright decline.",
+  "multiple_label": "FY27E P/E (non-GAAP guide midpoint)",
+  "multiple": "≈7.2×",
   "bait": "Double (B+A)",
   "moat": "Wide, narrowing",
-  "next": "MAX Nov 10–12; Q4 + FY27 targets Dec 9",
+  "next": "Q1 FY27, mid-March 2027",
   "price_implies": "~[[Priced-in.cagr]] owner-EPS growth"
  },
- "call": "At $256 the market is pricing Adobe's creative business as a melting asset. The price implies Bear odds of [[implied_bear]] at a 9% discount rate, almost exactly the 35% I assign, and it needs owner earnings per share to grow only about [[Priced-in.cagr]] a year, mostly from the buyback. The market isn't wrong. Organic ARR growth is slowing toward 8%. Q3 net new ARR of $0.40B was down roughly 37% from a year earlier. And the Creative Cloud price increases that carried 2024–25 were deferred in June so that a freemium funnel could run, with no conversion rate disclosed. The CEO-designate built the customer-experience business, not the creative one. What keeps the case alive is cash: about $8.5B of owner earnings a year, nearly all of it spent retiring ~7% of the shares. That turns ~6% revenue growth into [[compounding]] compounding at a flat multiple. It is a good return, but not 13%. The verb is not probability-fragile: break-even Bear odds are [[breakeven_bear]] against 35% assigned. The price that clears the hurdle is [[entry]], where the stock traded as recently as June.",
+ "call": "At [[price]] the market is pricing Adobe's creative business as a melting asset. The price implies Bear odds of [[implied_bear]] at a 9% discount rate, against the 45% I now assign. The December 9 guide is what moved me: total ARR growth of about 3% in fiscal 2027 including SEMrush, Creativity subscription revenue guided flat, no broad price increase, and still no free-to-paid conversion number despite 140 million-plus freemium users. That fails my first test, so ten points moved from Base to Bear as committed. What keeps the case alive is cash: about $11 billion of operating cash flow guided for fiscal 2027, most of it spent retiring 7–9% of the shares a year. That turns ~3% revenue growth into [[compounding]] compounding at a flat multiple, and the Base case reaches 13% only because 13× owner earnings is above today's multiple. It is not 13% on the weighted case. The verb is not probability-fragile: break-even Bear odds are [[breakeven_bear]] against 45% assigned. The price that clears the hurdle is [[entry]].",
  "tests": [
   {
-   "claim": "That freemium converts.",
-   "test": "the FY2027 total ARR growth target (Dec 9) at or above 9% excluding acquisitions, and a disclosed free-to-paid conversion rate or paid Firefly subscriber count by the Q1 FY2027 print (mid-March 2027).",
-   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]]; with no conversion data by March, the Bull is cut to 10% as well.",
+   "claim": "That freemium converts into paid creative seats.",
+   "test": "Creativity subscription revenue not down year over year in Q1 FY2027 (mid-March 2027), and a disclosed free-to-paid conversion rate or paid Firefly subscriber count by the Q2 FY2027 print (June 2027).",
+   "if_fail": "Bull cut from 15% to 10%, the five points to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]].",
+   "shift": {
+    "from": "Bull",
+    "to": "Bear",
+    "points": 0.05
+   }
+  },
+  {
+   "claim": "That the creative franchise holds through a CEO change centred on customer experience.",
+   "test": "reported Creative & Marketing Professionals subscription growth of at least 11% in Q1 FY2027 (mid-March), against 11% in Q4 with SEMrush still inside the comparison until April, and no further senior creative-product departures.",
+   "if_fail": "move 10 more points from Base to Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]; moat trend recorded as narrowing faster.",
    "shift": {
     "from": "Base",
     "to": "Bear",
@@ -58,25 +68,38 @@
    }
   },
   {
-   "claim": "That the creative franchise holds through a CEO change centred on customer experience.",
-   "test": "reported Creative & Marketing Professionals subscription growth of at least 11% in Q4 FY2026 (Dec 9) and Q1 FY2027 (March), against 13% in Q3, about 3 points of which is SEMrush until April 2027, with no further senior creative-product departures.",
-   "if_fail": "Base Creative revenue held flat for five years (Base value $428; PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]]; moat trend recorded as narrowing faster.",
-   "shift": {
-    "case": "Base",
-    "value": 428.3
-   }
-  },
-  {
    "claim": "That AI costs don't take the margin.",
-   "test": "the FY2027 non-GAAP operating-margin target (Dec 9) at or above 42%, against ~45% for FY2026 and ~44% guided for Q4.",
-   "if_fail": "Base terminal margin cut ~3 points to ~41% (Base value $421; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, entry [[test3.entry]]; per-share growth then rests almost wholly on the buyback.",
+   "test": "the ~45% FY2027 non-GAAP operating-margin target held at the Q1 (March) and Q2 (June) prints, with the guided gross-margin hit from inference no worse than about one point.",
+   "if_fail": "Base margins cut ~3 points in every business (Base value $385; PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**, entry [[test3.entry]]; per-share growth then rests wholly on the buyback.",
    "shift": {
     "case": "Base",
-    "value": 421.0
+    "value": 384.6
    }
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-17",
+   "title": "A 3% ARR guide, and ten points to the Bear",
+   "file": "updates/2026-12-17.md",
+   "scorecard": [
+    {
+     "test": "Freemium converts",
+     "result": "fail",
+     "evidence": "FY27 total ARR guide ~3% including SEMrush vs. ≥9% ex-acquisitions required; no conversion rate disclosed (freemium MAU 140M+, +70%)"
+    },
+    {
+     "test": "Creative franchise holds through the CEO change",
+     "result": "pending",
+     "evidence": "Q4 leg passed: Creative & Marketing Professionals subscription +11% (+10% cc); Q1 FY27 leg in March; Creativity guided flat for FY27"
+    },
+    {
+     "test": "AI costs don't take the margin",
+     "result": "pass",
+     "evidence": "FY27 non-GAAP operating-margin target ~45% vs. ≥42% required"
+    }
+   ]
+  },
   {
    "date": "2026-10-21",
    "title": "Two downgrades, a Nvidia deal and a 7% bounce",
@@ -195,8 +218,8 @@
     "FY2023",
     "FY2024",
     "FY2025",
-    "Q3 FY2026",
-    "Q3 YoY"
+    "FY2026",
+    "Q4 YoY"
    ],
    "rows": [
     {
@@ -205,8 +228,8 @@
       "13,425",
       "14,749",
       "16,303",
-      "4,650",
-      "+13%"
+      "18,280",
+      "+11%"
      ],
      "cls": "grp"
     },
@@ -216,8 +239,8 @@
       "—",
       "9.9%",
       "10.5%",
-      "—",
-      "12% cc"
+      "12.1%",
+      "10% cc"
      ],
      "cls": "sub"
     },
@@ -227,8 +250,8 @@
       "4,744",
       "5,662",
       "6,495",
-      "1,910",
-      "+16%"
+      "7,490",
+      "+14%"
      ],
      "cls": "grp"
     },
@@ -238,8 +261,8 @@
       "—",
       "19.4%",
       "14.7%",
-      "—",
-      "15% cc"
+      "15.3%",
+      "13% cc"
      ],
      "cls": "sub"
     },
@@ -249,7 +272,7 @@
       "1,240",
       "1,094",
       "971",
-      "200",
+      "870",
       "—"
      ],
      "cls": "sub"
@@ -260,8 +283,8 @@
       "19,409",
       "21,505",
       "23,769",
-      "6,760",
-      "+13%"
+      "26,640",
+      "+11%"
      ],
      "cls": "tot"
     },
@@ -315,13 +338,13 @@
       "34.3%",
       "31.3%",
       "36.6%",
-      "34.8%",
+      "n/a",
       "—"
      ],
      "cls": "sub"
     }
    ],
-   "note": "Fiscal years end late November or early December. Customer-group revenue covers Digital Media and Digital Experience subscriptions; Creative & Marketing Professionals mixes Creative Cloud with the customer-experience (marketing) business. Q3 FY2026 includes ~3 points from SEMrush (~$480M ARR, closed April 28) [Estimate]. n/r = no longer reported in releases from FY2026. FY2024 GAAP margin includes the $1B Figma termination fee. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm) MD&A and segment note; [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm)."
+   "note": "Fiscal years end late November or early December. Customer-group revenue covers Digital Media and Digital Experience subscriptions; Creative & Marketing Professionals mixes Creative Cloud with the customer-experience (marketing) business. FY2026 and Q4 include ~3 points from SEMrush (~$480M ARR, closed April 28) [Estimate]. n/r = no longer reported in releases from FY2026. FY2024 GAAP margin includes the $1B Figma termination fee. Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm) MD&A and segment note; [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm); FY2026 growth rates [Derived]."
   },
   "drivers": {
    "columns": [
@@ -1276,24 +1299,19 @@
    ],
    "rows": [
     [
-     "📅 Nov 10–12",
-     "Adobe MAX, Miami Beach",
-     "Chakravarthy's first MAX; any paid-conversion metric; Topaz and Nvidia integrations"
+     "✅ ~~Nov 10–12~~",
+     "~~Adobe MAX, Miami Beach~~",
+     "No paid-conversion metric"
     ],
     [
-     "📅 Dec 1",
-     "Chakravarthy becomes CEO; Narayen executive chair",
-     "Leadership team, CFO"
+     "✅ ~~Dec 1~~",
+     "~~Chakravarthy becomes CEO; Narayen executive chair~~",
+     "Steve Day remains interim CFO"
     ],
     [
-     "📅 Dec 9",
-     "Q4 FY2026 results and FY2027 targets",
-     "Tests 1–3: ARR target, Creative & Marketing growth, margin"
-    ],
-    [
-     "📅 Q4 FY2026",
-     "Topaz Labs closes (~$340M)",
-     "—"
+     "✅ ~~Dec 9~~",
+     "~~Q4 FY2026 results and FY2027 targets~~",
+     "ARR guide ~3%: test 1 failed; test 3 passed"
     ],
     [
      "📅 Jan 2027",
@@ -1303,10 +1321,15 @@
     [
      "📅 Mid-Mar 2027",
      "Q1 FY2027 results",
-     "Conversion disclosure (test 1); Creative & Marketing growth (test 2)"
+     "Creativity revenue YoY (test 1); Creative & Marketing growth (test 2); margin vs. ~46.5% guide (test 3)"
+    ],
+    [
+     "📅 Jun 2027",
+     "Q2 FY2027 results",
+     "Conversion or paid-Firefly disclosure deadline (test 1); margin (test 3)"
     ]
    ],
-   "note": "Source: [Adobe IR calendar](https://www.adobe.com/investor-relations/calendar.html), [Q3 FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm)."
+   "note": "Source: [Adobe IR calendar](https://www.adobe.com/investor-relations/calendar.html), [Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm)."
   },
   "sentiment": {
    "columns": [
@@ -1339,6 +1362,14 @@
   }
  },
  "sources": [
+  {
+   "label": "Q4 FY2026 results release (8-K Ex. 99.1), Dec 9, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
+  },
+  {
+   "label": "Q4 FY2026 results and call extract",
+   "url": "../../../raw/ADBE/press-releases/2026-12-09_Q4-FY26_results-and-call_EXTRACT.md"
+  },
   {
    "label": "FY2025 10-K",
    "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm"

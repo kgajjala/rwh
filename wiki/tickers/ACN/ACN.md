@@ -1,56 +1,72 @@
 # ACN — Accenture plc
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
-> **Price** $241.84 verified Nov 27, 2026 close ([Yahoo](https://finance.yahoo.com/quote/ACN/)) · 52-wk $118.15–$291.09 · 72nd %ile · −16.9% from high
+> **Schema** v7.0 · **Updated** 2026-12-17 · **Status** Active
+> **Price** $215.20 verified Dec 17, 2026, 1:21 PM ET intraday (Yahoo) ([Yahoo](https://finance.yahoo.com/quote/ACN/)) · 52-wk $118.15–$291.09 · 56th %ile · −26.1% from high
 > **Type** People-based services: global IT services and consulting (billable professionals) · **Stage** mature compounder · **Cyclical** No · **Competence** Core
 
 ## Verdict
 
-**Accenture has told us what the next three years should look like, and at $242 the price already pays for most of it: my probability-weighted case returns 5.2% a year against the 13% hurdle, because about 3% organic growth has to become the framework's 5% plus.**
+**Q1 beat and the year's guide held, but the market sold the beat: at $215.20 the probability-weighted case returns 8.0% a year, better than in November and still short of the 13% hurdle, because organic growth is about 2.5% and the framework needs more.**
 
-🟡 **Non-holder: Watch (entry ≤$168)** · 🟡 **Holder: Hold**
+🟡 **Non-holder: Watch (entry ≤$170)** · 🟡 **Holder: Hold**
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | FY27E P/E | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$272** | **5.2% (<13%)** | 10.0% | 1.7:1 | ≤$168 | $272–$419 | ≥$419 | ≈16.6× | 2.8% | Double (B, A), moderate | Wide, narrowing on price | 📅 Q1 FY27, Dec 17 |
+| **$272** | **8.0% (<13%)** | 10.3% | 2.6:1 | ≤$170 | $272–$419 | ≥$419 | ≈15.0× (FY27 guide midpoint) [Derived] | 3.2% | Double (B, A), moderate | Wide, narrowing on price | 📅 Q2 FY27, mid-March 2027 |
 
 **Breaks if**: organic growth (local-currency growth minus the disclosed inorganic contribution) turns negative, or the FY27 operating-margin guide of 15.9–16.1% is cut at the March print.
 
 ## The Call
 
-In June the market priced Accenture as a business AI would hollow out: the stock hit $118.15, about 8.5 times earnings. Management bought 17.6 million shares at an average of $131.89 in Q4, the Q4 print beat, and on October 14 the Investor Day set a three-year framework of at least mid-single-digit growth, 10–30 basis points of margin a year and about a 3% annual share reduction. The CEO then bought $3.0 million of stock at $245.99 on October 26. The price is now $241.84, 105% above the low and 17× adjusted earnings. Organic growth was about 3% in FY26, and Park put the FY27 organic figure at roughly 2–2.5% at the midpoint, so a large part of the framework's growth is acquired at returns below the core's. My Base case compounds at 10.0% at a flat multiple and returns 5.2% a year including the dividend, because I let the multiple fall from 17× to 15×. Spot sits between Entry and PW EV. To earn 9% a year at a 15× exit the price needs FY2031 EPS of $21.75, close to my Bull of $23.27; the price earns an ordinary 9% a year only if the Bear odds are about 2%, against the 30% I assign, and even with no Bear the Base and Bull mix is worth about $331, below the roughly $392 that 13% needs. The business is better than the stock chart of the last year suggested, and the price is no longer cheap for it. The PW case clears 13% at $168.
+Accenture beat its first quarter on December 17: revenue of $19.44 billion against $19.33 billion expected, up 5% in local currency, adjusted EPS of $4.06 against about $3.94, and bookings of $21.5 billion against $19.95 billion, with 32 deals above $100 million. The full-year guide of 3–6% local-currency growth, a 15.9–16.1% operating margin and $11.0–11.8 billion of free cash flow held; only the EPS range moved, down about 2% for currency, to $14.11–14.53. The stock opened up 7% and was $215.20 by early afternoon, down 2.6%. The reason is in the call. Park put this year's acquired growth at about 2.5%, so organic growth is roughly 2.5% [Derived], the same 2–3% it has been, and Sweet said market visibility has not improved and discretionary spend is flat. Pricing was stable and revenue per person rose about 3%, which is the better news for the AI-deflation worry. The model did not need new inputs; the price did the work. My Base compounds at 10.3% at a flat multiple, the probability-weighted value is $272 and the return at spot is 8.0% a year including a 3.2% dividend. Spot implies about 23% Bear odds against my 30%. That is closer to fair than in November and still short of 13%, which needs $170.
 
 ## What I'd Have To Be Wrong About
 
-1. **That AI is net-expansionary for Accenture.** Test: organic growth (local-currency growth minus the inorganic contribution Park discloses) at the Q1 FY27 print (Dec 17, 2026) and the Q2 FY27 print (March 2027). Below 1% in both means AI productivity is outrunning new scope. **If Fail →** move 10 points from Base to Bear (PW EV $256, 4.0%/yr) → stays **Watch**, entry $158.
-2. **That Q4's pricing pressure is cyclical, not structural.** Test: the FY27 operating-margin guide of 15.9–16.1% held or raised at the March print, and revenue per person, which management will now disclose annually, up at FY27 year-end. A cut guide or a decline means pricing has reached the P&L. **If Fail →** Base FY2031 EPS cut to $17.50, margin stalls near 15.8% (PW EV $256, 3.9%/yr) → stays **Watch**, entry $158.
-3. **That about $8B of FY27 acquisitions earns its cost of capital.** Test: GAAP three-year incremental ROIC at the FY27 10-K (October 2027) at or above 10%, from 13.6% at FY26, with no impairment on the Cyber OT deals (Dragos, runZero, NetRise). Below 8% makes the acquisition engine value-destructive at the margin. **If Fail →** move 10 points from Bull to Base and mark the Outsider grade down to Steward (PW EV $260, 4.3%/yr) → stays **Watch**, entry $160.
+1. **That AI is net-expansionary for Accenture.** Test: organic growth (local-currency growth minus the inorganic contribution Park discloses) at the Q1 FY27 print (Dec 17, 2026) and the Q2 FY27 print (March 2027). Below 1% in both means AI productivity is outrunning new scope. **If Fail →** move 10 points from Base to Bear (PW EV $256, 6.7%/yr) → stays **Watch**, entry $160.
+2. **That Q4's pricing pressure is cyclical, not structural.** Test: the FY27 operating-margin guide of 15.9–16.1% held or raised at the March print, and revenue per person, which management will now disclose annually, up at FY27 year-end. A cut guide or a decline means pricing has reached the P&L. **If Fail →** Base FY2031 EPS cut to $17.50, margin stalls near 15.8% (PW EV $256, 6.7%/yr) → stays **Watch**, entry $160.
+3. **That about $8B of FY27 acquisitions earns its cost of capital.** Test: GAAP three-year incremental ROIC at the FY27 10-K (October 2027) at or above 10%, from 13.6% at FY26, with no impairment on the Cyber OT deals (Dragos, runZero, NetRise). Below 8% makes the acquisition engine value-destructive at the margin. **If Fail →** move 10 points from Bull to Base and mark the Outsider grade down to Steward (PW EV $260, 7.0%/yr) → stays **Watch**, entry $163.
 
-## Latest update: 2026-11-29 · Investor Day, the FY26 10-K and the CEO's $3 million purchase: the price now pays for the framework
+## Latest update: 2026-12-17 · Q1 FY27: a beat the market sold, because organic growth is still about 2.5%
 
-- AI is net-expansionary: organic growth at or above 1% in Q1 and Q2 FY27 — 🟡 Pending — Q1 FY27 reports Dec 17; Park's FY27 organic is ~2–2.5% at the guide midpoint
-- Q4 pricing pressure is cyclical: FY27 margin guide and revenue per head — 🟡 Pending — Investor Day reaffirmed +10–30 bps a year; revenue per person to be disclosed annually; March print decides
-- ~$8B of FY27 M&A earns its cost of capital: 3-yr ROIC ≥10% — 🟡 Pending — FY26 13.6% GAAP; Park claims >2× cost of capital on deals of the last three years; FY27 is $3B Cyber OT plus ~$5B
+- AI is net-expansionary: organic growth at or above 1% in Q1 and Q2 FY27 — 🟡 Pending — Q1 leg passes: 5% LC growth less ~2.5% FY27 inorganic ≈ 2.5% organic [Derived] (Q1 inorganic not disclosed); Q2 in March decides
+- Q4 pricing pressure is cyclical: FY27 margin guide and revenue per head — 🟡 Pending — Margin guide 15.9–16.1% reaffirmed; pricing 'relatively stable'; revenue per person +~3% (rolling four quarters); Park warned Q2 margin could contract
+- ~$8B of FY27 M&A earns its cost of capital: 3-yr ROIC ≥10% — 🟡 Pending — $4.6B deployed in Q1 (≈$3B Cyber OT); ~$8B FY27 plan unchanged; resolves at the FY27 10-K
 
-The window runs from my October 6 page to today and holds four things: the Investor Day on October 14, the FY2026 10-K on October 16, a run in the stock from $193 to $265 and back to $242, and the CEO's open-market purchase on October 26. The Q1 FY2027 print is not until December 17. Together they change the question from whether the June fear was overdone to what the price now pays for, and they move my PW value from $254 to $272, my PW return from 8.9% to 5.2% a year, and the entry from $161 to $168. Both verbs stay at Watch and Hold.
+Accenture reported its first quarter of fiscal 2027 before the open on December 17. On every line the Street watches it was a beat. The stock opened 7% higher and by early afternoon was $215.20, down 2.6% from the prior close of $220.90. The call explains the gap better than the release.
 
-**The Investor Day.** Management set a three-year framework: at least mid-single-digit local-currency growth in FY2027 and FY2028, mid-to-high single digits in FY2029, operating margin up 10 to 30 basis points a year, free cash flow of at least 1.1 times net income, a 5% dividend increase, repurchases greater than issuance, and about a 3% share-count reduction in FY2027. Park added that FY2027 organic growth is about 2 to 2.5% at the guide midpoint, that acquisitions run about $3 billion of Cyber OT plus about $5 billion more, and that gross leverage rises to about one turn ([Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt)). The stock rose 0.7% that day and 4.6% the next. I found no EPS target, no pricing target and no AI revenue figure. I read the transcript through a transcript site, so quotes carry that caveat.
+### What the company said
 
-**Q&A pushback.** Citi asked about AI deflation and got Jevons and the 5-20-25 history of Accenture's share of client work. BNP asked why free cash flow conversion falls to 1.1 times and Park said there was nothing to read into it. Neither answer addresses price per hour.
+- **Revenue.** $19.44 billion, up 4% in dollars and 5% in local currency, against $19.33 billion expected. Consulting grew 5% and managed services 4%. By region: the Americas +5%, EMEA +6%, Asia Pacific +2% ([extract](../../../../raw/ACN/press-releases/2026-12-17_Q1-FY27_results-and-call_EXTRACT.md)).
+- **Bookings.** $21.5 billion against $19.95 billion expected and $20.9 billion a year ago. Book-to-bill was 1.1 in both halves of the business, with 32 deals above $100 million.
+- **Earnings.** Adjusted EPS of $4.06 against about $3.94. Operating margin of 17.2%, 20 basis points above last year's adjusted Q1.
+- **Guide.** The full year is unchanged at 3–6% local-currency growth, a 15.9–16.1% operating margin and $11.0–11.8 billion of free cash flow. The EPS range moved to $14.11–14.53 for a currency headwind of about 2%; excluding currency it is unchanged. The Q2 guide is $17.85–18.50 billion, 2–6% in local currency, and Park said Q2 margin "could contract for the quarter."
+- **Capital.** $2.8 billion returned in the quarter, including $1.8 billion for 8.8 million shares. $4.6 billion went to acquisitions, about $3 billion of it the Cyber OT deals. The plan is still about $8 billion this year.
 
-**The 10-K.** It gave the segment margins I use: Americas 17.1% (+1.9 points), EMEA 12.7% and Asia Pacific 16.2% (down 1.9 points on +8% revenue growth). Item 1A carries language that client technology budgets may shift to AI, that clients may not accept AI-enabled pricing, and that many contracts are outcome-based. I could not diff it against FY2025 from summaries, so I flag the language and do not call it new.
+### Why a beat sold off
 
-**Insiders.** Sweet bought 12,200 shares at $245.99 ($3.0 million, a 33% increase in her holding) on October 26, and director Price bought $0.2 million. Against that, the two Co-CEOs of Asia Pacific sold $4.1 million between them (Sekido 83% of his holding at $244.84 on October 22, Egawa 63% at $270 on November 5), and the COO and chief accounting officer sold small amounts ([sweep](../../../raw/ACN/filings/2026-11-29_insider-and-market-sweep_EXTRACT.txt)). A CEO buying and operating executives selling into the run is a mixed signal; the purchase is the larger one.
+Three things on the call matter more than the beat.
 
-**Market.** The stock closed at $241.84, 105% above the June low and 17% below the January high of $291.09. Consensus is Buy (10 Strong Buy, 2 Buy, 17 Hold, no Sell), with an average target of $237, below spot. Short interest is 3.4% of shares and flat.
+**Organic growth has not moved.** Park put this year's acquired growth at about 2.5% and did not give a Q1 figure. Taking 2.5 points off 5% local-currency growth leaves about 2.5% organic `[Derived]`. That clears the 1% line in my first test for this quarter. It is also the same 2–3% the business has run at for a year, while the framework promises mid-single digits.
 
-**What it does to the debate.** Nothing has been disproved and the price has moved a long way. The Investor Day was a restatement of FY2027's 3 to 6% growth with higher aspirations behind it, and the acquisition share of growth is unchanged. The new fact is the price: from $195 to $242, with the same business. The price-implied Bear odds are now 2% against the 30% I assign, so the market is pricing almost no downside.
+**Visibility has not improved.** Sweet said "the overall market visibility hasn't gotten better," and that discretionary spend is roughly flat. Products industries remain weak. Financial services slowed, which she put down to deal timing. Citi asked why growth fell from 7% in Q4 to 5%, and Park did not reconcile it beyond a strong prior quarter.
 
-**Scorecard.** All three standing tests are pending, because no print has happened since the October page. The test most likely to resolve first is the organic growth test on December 17.
+**AI is showing up in one business line.** Asked about operations, Sweet said the trust-and-safety work is "a little over $1 billion" and "disproportionately impacted by AI." That is the first business line management has named where AI is taking revenue away. It is small, about 1.4% of revenue `[Derived]`.
 
-**Bias check.** My verbs did not change, but two inputs did. I raised the Base exit multiple from 14 to 15 times, for the reason in the Valuation chapter, and widened the margin path to the middle of the framework. Both lift PW value, by about $18 together, so the PW value rose while the stock rose. The reason is the Investor Day framework and the stronger run-rate it implies, and I did not change the Bear. The raise is a judgment and the reader should know it is one.
+The pricing evidence went the other way. Park called contract profitability "relatively stable," and revenue per person rose about 3% on a rolling four-quarter basis. Sweet said the guide already assumes the AI productivity Accenture hands back to clients. If that holds through March, Q4's pricing pressure looks cyclical, which is the second test.
 
-**Verdict.** 🟡 Watch for a non-holder (entry $168) and Hold for a holder. Spot is between the entry and PW value, and the PW return is 5.2% against the 13% hurdle. 📅 The next trigger is December 17.
+The Americas CEO change, when John Walsh was dismissed and Manish Sharma took over, did not come up in either transcript I read. Cyber is now about $12 billion of revenue, growing at strong double digits.
+
+### The model
+
+I left every input alone except the price. Nothing in the quarter moved a growth rate, a margin or a probability enough to justify it: organic growth, the margin guide and the M&A plan are all where the November page put them. The 2% currency hit to FY27 EPS is a one-year translation effect, smaller than the gap between my cases.
+
+At the lower price the probability-weighted value is still $272. The return rises from 5.2% to 8.0% a year, with a 3.2% dividend, and entry moves to $170 as the yield rises. Spot now implies about 23% Bear odds against my 30%, up from 2% in November. The R/R is 2.6:1.
+
+### Verdict
+
+**Non-holders: Watch, with entry at $170. Holders: Hold.** The stock is closer to fair than at any point since October, and the quarter did nothing to break the thesis. It does not clear 13%. That would need organic growth moving toward 4% or a price near entry. The next facts are the Q2 print in mid-March, which decides both the organic and margin tests, and the proxy for incentive metrics.
+
+**Earlier updates**: [2026-11-29 · Investor Day, the FY26 10-K and the CEO's $3 million purchase: the price now pays for the framework](report/updates/2026-11-29.md)
 
 ---
 
@@ -78,7 +94,7 @@ On September 1, 2019, Julie Sweet became Accenture's CEO. That year the company 
 
 This year the stock lived the whole argument in five months. On June 22 it hit $118.15, about 8.5 times earnings, after a soft third quarter (bookings down 3%, guide cut to 3–4%) convinced the market that AI would hollow out the billable-hour model. Management answered the next day by adding $2 billion to the buyback and bought 17.6 million shares in the quarter at an average of $131.89 ([10-K extract](../../../raw/ACN/filings/2026-10-16_10-K-FY26_EXTRACT.txt)). The fourth-quarter print on October 1 beat the top of the range, and the stock rose 15.8% in a day to $212.30. On October 14 the company held an Investor Day and set a three-year framework. Twelve days later Sweet bought $3.0 million of stock at $245.99 with her own money. The stock peaked at $265.16 on November 5, fell 18% to $218.58 by November 19, and closed at $241.84 on November 27, 105% above the low.
 
-So the question has changed since my October page. Then the stock was $195 and the argument was whether the fear was overdone. It was. The question now is how much of management's framework the price already contains. At $241.84 Accenture trades at 17 times FY2026 adjusted EPS of $13.97, and organic growth that year was about 3%.
+So the question has changed since my October page. Then the stock was $195 and the argument was whether the fear was overdone. It was. The question now is how much of management's framework the price already contains. At $215.20 Accenture trades at about 15 times FY2026 adjusted EPS of $13.97, and organic growth that year was about 3%.
 
 This piece starts with the business and where its profit comes from. The key debate is whether AI expands or deflates the work Accenture bills for, and I take it through management's own case, four holes in it, and a per-professional illustration. After that come management, capital allocation and the incentives, then valuation: what the price assumes and what has to be true to earn 13% a year from here.
 
@@ -271,43 +287,43 @@ Revenue grows about 4% a year to $90 billion, of which about 1.5 points is acqui
 
 | Case | Prob. | 3P | Americas growth / margin | EMEA growth / margin | Asia Pacific growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Bull** | 20% | Plausible | +5.6% / 19.2% | +5.8% / 14.6% | +6.4% / 17.8% | -2.7% | $23.27 | 10.7% | 18.0× Adjusted EPS | $419 | 14.4% | 3.3% | The October 14 framework lands: at least mid-single-digit growth in FY2027-28 and mid-to-high single digits after, about 2 points of it acquired, margin +30 bps a year and a 2.7% annual share reduction; 18× on FY2031 EPS. |
-| **Base** | 50% | Probable | +3.8% / 18.4% | +4.0% / 13.8% | +4.5% / 16.8% | -2.3% | $19.71 | 7.1% | 15.0× Adjusted EPS | $296 | 6.9% | 2.2% | Organic growth of 3-4% plus about 1.5 points of acquisitions, margin +15 bps a year (the middle of the framework's 10-30), a 2.3% annual share reduction and a higher interest bill after the notes; 15× on FY2031 EPS, below the 17× the stock trades at today. |
-| **Bear** | 30% | Probable | +1.0% / 16.2% | +1.0% / 12.2% | +1.5% / 15.0% | -2.5% | $15.07 | 1.5% | 9.0× Adjusted EPS | $136 | -8.1% | -1.9% | AI deflation takes organic growth to zero or below, acquisitions only prop up reported growth, pricing caps margin near 14.6%, and the stock returns to the 9× it paid in June. |
-| **Priced-in (9%/yr)** | — | diagnostic | +4.9% / 19.3% | +5.2% / 14.4% | +5.7% / 17.5% | -2.2% | $21.75 | 9.3% | 15.0× Adjusted EPS | $326 | 9.0% | 2.2% | Solved along Bear → Base for 9%/yr |
-| **Hurdle (13%/yr)** | — | diagnostic | +6.9% / 19.8% | +7.1% / 15.2% | +7.8% / 18.5% | -3.0% | $26.17 | 13.4% | 15.0× Adjusted EPS | $393 | 13.0% | 2.2% | Solved along Base → Bull for 13%/yr |
-| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $272 | 5.2% |  |  |
+| **Bull** | 20% | Plausible | +5.6% / 19.2% | +5.8% / 14.6% | +6.4% / 17.8% | -2.7% | $23.27 | 10.7% | 18.0× Adjusted EPS | $419 | 17.4% | 3.3% | The October 14 framework lands: at least mid-single-digit growth in FY2027-28 and mid-to-high single digits after, about 2 points of it acquired, margin +30 bps a year and a 2.7% annual share reduction; 18× on FY2031 EPS. |
+| **Base** | 50% | Probable | +3.8% / 18.4% | +4.0% / 13.8% | +4.5% / 16.8% | -2.3% | $19.71 | 7.1% | 15.0× Adjusted EPS | $296 | 9.7% | 2.2% | Organic growth of 3-4% plus about 1.5 points of acquisitions, margin +15 bps a year (the middle of the framework's 10-30), a 2.3% annual share reduction and a higher interest bill after the notes; 15× on FY2031 EPS, below the 17× the stock trades at today. |
+| **Bear** | 30% | Probable | +1.0% / 16.2% | +1.0% / 12.2% | +1.5% / 15.0% | -2.5% | $15.07 | 1.5% | 9.0× Adjusted EPS | $136 | -5.6% | -1.9% | AI deflation takes organic growth to zero or below, acquisitions only prop up reported growth, pricing caps margin near 14.6%, and the stock returns to the 9× it paid in June. |
+| **Priced-in (9%/yr)** | — | diagnostic | +3.4% / 18.1% | +3.6% / 13.6% | +4.1% / 16.6% | -2.3% | $19.04 | 6.4% | 15.0× Adjusted EPS | $286 | 9.0% | 2.2% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +5.4% / 19.1% | +5.6% / 14.5% | +6.2% / 17.7% | -2.7% | $22.92 | 10.4% | 15.0× Adjusted EPS | $344 | 13.0% | 2.2% | Solved along Base → Bull for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  |  | $272 | 8.0% |  |  |
 
-*Annual return = price change to the FY2031 value plus today's 2.8% dividend yield. Probabilities apply to Bull, Base and Bear; Priced-in is solved along the Bear→Base path and Hurdle along Base→Bull, both at a 15× exit. FY2031 ends August 2031, five years from the FY2026 base. Source: author's model. Built with Claude.*
+*Annual return = price change to the FY2031 value plus today's 3.2% dividend yield. Probabilities apply to Bull, Base and Bear; Priced-in is solved along the Bear→Base path and Hurdle along Base→Bull, both at a 15× exit. FY2031 ends August 2031, five years from the FY2026 base. Source: author's model. Built with Claude.*
 
 | Return math |  |
 |---|---|
-| PW return/yr vs. hurdle | **5.2% (<13%)**, of which 2.8% is the dividend yield. Entry ≤$168. 10-year Treasury 4.85%; the hurdle sits 8.2 points above it. |
-| Compounding at a flat multiple | Base per-share earnings growth 7.1% + 2.8% dividend = **10.0%**. Re-rating subtracts 3.0 points from the Base return: the multiple compresses. |
+| PW return/yr vs. hurdle | **8.0% (<13%)**, of which 3.2% is the dividend yield. Entry ≤$170. 10-year Treasury 4.85%; the hurdle sits 8.2 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 7.1% + 3.2% dividend = **10.3%**. Re-rating subtracts 0.6 points from the Base return: the multiple compresses. |
 | Optionality | None valued. |
-| Price-implied expectations | At 9%, spot needs $21.75 of per-share earnings in the terminal year (9.3% a year) at 15×. |
+| Price-implied expectations | At 9%, spot needs $19.04 of per-share earnings in the terminal year (6.4% a year) at 15×. |
 | EPV floor | $147 per share (five-year average owner earnings of $7.8B ÷ 9% ÷ 0.59B shares). About 61% of the price pays for earnings power already in hand and 39% for growth. The Bear ($136) sits below EPV because it names damaged earnings power: pricing deflates margin to ~14.6% and organic growth stalls. |
 | Base rate / 3P | The Bull's revenue growth is about 5.8% a year nominal, about 3.5% real, from $74B of sales. Among companies above $25B of sales, 31.8% did at least 5% real over five years and the median was 2.0% ([`compounding.md`](../../frameworks/compounding.md)), so the Bull's sales leg is plausible and below the 5% column. About a third of that growth is acquired. |
 | Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 3.3%; Base 2.2%; Bear -1.9%. All below the risk-free rate. |
-| Break-even and price-implied Bear odds | Break-even <0% against 30% assigned; price-implied 2% at 9%. |
+| Break-even and price-implied Bear odds | Break-even <0% against 30% assigned; price-implied 23% at 9%. |
 | Year ten | Still growing if AI expands the work: a $3T addressable market and a services model that kept growing through three technology cycles. If AI shrinks the billable base, the growth is purely bought, and the 15× exit (below the 22–28× Accenture earned before FY25) is what stands between a holder and the Bear. |
-| R/R | **1.7:1** (Bull +73% / Bear −44%) |
+| R/R | **2.6:1** (Bull +95% / Bear −37%) |
 
 *Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude.*
 
 The Bear is not a wipe-out but it is a real loss. Revenue grows 1% a year, all of it acquired, margin falls to 14.6% as pricing gives back the productivity, and the stock returns to 9 times: $136. The Bull is the Investor Day framework delivered, with margin at 17.3%, at 18 times: $419.
 
-What does the price assume? Spot EV of about $143 billion on SBC-adjusted free cash flow of $9.5 billion is a 6.6% yield; at a 9% discount rate that prices about 2.4% growth in perpetuity `[Derived]`, which sounds modest. Over five years at a 15 times exit it asks for more: to earn 9% a year the price needs FY2031 EPS of $21.75, 9.3% a year, which is close to my Bull of $23.27. The price-implied Bear odds are 2% against the 30% I assign, and even with no Bear at all the Base and Bull mix is worth about $331, below the roughly $392 that 13% needs. What does 13% need? About $26.17 of FY2031 EPS, 13.4% a year, which is above even my Bull.
+What does the price assume? Spot EV of about $143 billion on SBC-adjusted free cash flow of $9.5 billion is a 6.6% yield; at a 9% discount rate that prices about 2.4% growth in perpetuity `[Derived]`, which sounds modest. Over five years at a 15 times exit it asks for more: to earn 9% a year the price needs FY2031 EPS of $19.04, 6.4% a year, which is close to my Bull of $23.27. The price-implied Bear odds are 23% against the 30% I assign, and even with no Bear at all the Base and Bull mix is worth about $331, below the roughly $392 that 13% needs. What does 13% need? About $22.92 of FY2031 EPS, 10.4% a year, which is above even my Bull.
 
-Weighting the cases 20% Bull, 50% Base and 30% Bear gives $272, a return of 5.2% a year including the 2.8% dividend. The price at which the same case clears 13% is $168. The Base compounds at 10.0% a year at a flat multiple, which is the rate a long-term holder earns if the multiple stays at 17 times; the PW return is lower because I let the multiple fall to 15 times and weight a 30% Bear. The return-to-risk ratio is 1.7:1 to 1.
+Weighting the cases 20% Bull, 50% Base and 30% Bear gives $272, a return of 8.0% a year including the 3.2% dividend. The price at which the same case clears 13% is $170. The Base compounds at 10.3% a year at a flat multiple, which is the rate a long-term holder earns if the multiple stays at 17 times; the PW return is lower because I let the multiple fall to 15 times and weight a 30% Bear. The return-to-risk ratio is 2.6:1 to 1.
 
 This is a Core-competence call. The confidence note is that the variable that decides the outcome, whether price per hour holds as AI removes hours, is observable only through margin and revenue per person over several prints, and I have no better source than management's disclosure for it.
 
 ### Final Words
 
-Accenture is a better business than the stock chart of the last year suggested and a worse one than a 17 times multiple pays for. In June the market priced a collapse that did not happen: bookings held, the fourth quarter grew 7%, and management bought its stock when it was cheap. I was right to say the fear was overdone. But at $242, 24% above where I wrote last time, the price has moved from paying for almost no growth to paying for the framework, and the framework needs a third of its growth to be purchased.
+Accenture is a better business than the stock chart of the last year suggested and a worse one than a mid-teens multiple on the framework pays for. In June the market priced a collapse that did not happen: bookings held, the fourth quarter grew 7%, and management bought its stock when it was cheap. I was right to say the fear was overdone. But at $215.20, about 10% above where I wrote in October, the price has moved from paying for almost no growth to paying for most of the framework, and the framework needs a third of its growth to be purchased.
 
-I would not call this stock expensive the way a 40 times multiple is expensive. It is a 17 times multiple on a business with 25% returns on capital, a 2.8% yield and an 8% free-cash-flow yield. What it is not is a stock that clears 13% a year on the probability-weighted case; the Base earns 10.0% before the multiple falls, which is a good number but not the hurdle. Someone who owns it has no reason to sell between here and the PW value. Someone who does not should wait for about $168 or for evidence that organic growth is rising toward the framework.
+I would not call this stock expensive the way a 40 times multiple is expensive. It is a 15 times multiple on a business with 25% returns on capital, a 3.2% yield and a free-cash-flow yield near 8%. What it is not is a stock that clears 13% a year on the probability-weighted case; the Base earns 10.3% before the multiple falls, which is a good number but not the hurdle. Someone who owns it has no reason to sell between here and the PW value. Someone who does not should wait for about $170 or for evidence that organic growth is rising toward the framework.
 
 What would change my mind is three things, each with a date. The Q1 FY2027 print on December 17 and the Q2 print in March need to show organic growth above 1%, and ideally above 3%. The March print needs to hold the 15.9–16.1% margin guide, and revenue per person, which Accenture will now disclose each year, needs to rise. And the FY2027 10-K in October 2027 needs a three-year incremental return above 10%, with no impairment on the Cyber OT deals. Here they are as kill criteria, with the consequence of each fixed in advance:
 
@@ -405,9 +421,9 @@ ROIC has fallen from about 39% to 25% as goodwill went from $13.8 billion to $26
 | ✅ Oct 16 | FY26 10-K filed | Segment margins, Item 1A language on AI pricing |
 | ✅ Oct 26 | 💰 Sweet buys $3.0M at $245.99 | First open-market CEO purchase in the 90-day record |
 | ✅ Nov 13 | Dividend $1.71 paid |  |
-| 📅 Dec 17 | Q1 FY27: revenue $18.95–19.60B guided (2–6% LC, FX −1%) | First organic read (test 1) |
+| ✅ Dec 17 | ~~Q1 FY27~~ **Delivered**: revenue $19.44B (+5% LC), adj. EPS $4.06, bookings $21.5B; FY27 guide held, EPS −2% for FX | Stock +7% premarket, then −2.6% intraday to $215 |
 | 📅 December | FY26 DEF 14A | Incentive metrics, ROIC or not |
-| 📅 March 2027 | Q2 FY27 | Margin-guide check (test 2) |
+| 📅 Mid-March 2027 | Q2 FY27: revenue $17.85–18.50B guided (2–6% LC, FX −3%); margin could contract | Organic and margin-guide checks (tests 1 and 2) |
 | 📅 Oct 2027 | FY27 10-K | 3-yr ROIC and Cyber OT impairment test (test 3) |
 
 *Source: [Investor Day extract](../../../raw/ACN/investor-day/2026-10-14_Investor-Day_EXTRACT.txt); [sweep](../../../raw/ACN/filings/2026-11-29_insider-and-market-sweep_EXTRACT.txt); dates for Dec 17 from Benzinga's calendar `[link pending]` (IR page 403). Built with Claude.*

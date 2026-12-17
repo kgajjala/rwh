@@ -32,7 +32,7 @@ Schema and operating rules live in [`CLAUDE.md`](CLAUDE.md).
 | Ticker | Updated | Punchline | PW EV | Entry | Trim | Next |
 |--------|---------|-----------|-------|-------|------|------|
 | [ABNB](wiki/tickers/ABNB/ABNB.md) | 2026-11-29 | **Watch.** Revenue growth hit a three-year high of 19% and the stock is up 54% from its low; at 33× GAAP earnings, PW EV $237 returns 5.8%/yr. Entry ≤$129. | $237 | $129 | $237–$365 | Feb 11, 2027 (Q4 2026) |
-| [ACN](wiki/tickers/ACN/ACN.md) | 2026-11-29 | **Watch** (entry ≤$168). Stock doubled from the June low; the Oct 14 framework is now priced. PW EV $272 returns 5.2%/yr vs the 13% hurdle; organic growth ~3%. | $272 | $168 | $272–$419 | Q1 FY27, Dec 17 |
+| [ACN](wiki/tickers/ACN/ACN.md) | 2026-12-17 | **Watch** (entry ≤$170). Q1 beat and guide held, but organic growth is still ~2.5%; at $215 PW EV $272 returns 8.0%/yr vs the 13% hurdle. | $272 | $170 | $272–$419 | Q2 FY27, mid-March 2027 |
 | [ADBE](wiki/tickers/ADBE/ADBE.md) | 2026-10-21 | Pricing paused and creative tools given away; the buyback carries a 9.2%/yr return, below the 13% hurdle. **Watch**; entry ≤$216. | $398 | $216 | $398–$704 | MAX Nov 10–12; Q4 + FY27 targets Dec 9 |
 | [AKAM](wiki/tickers/AKAM/AKAM.md) | 2026-11-29 | **Watch/Hold.** $2.5B of converts fail the financing test; PW EV $111 returns 4.1%/yr at $90.62 vs the 13% hurdle; entry ≤$60. | $111 | $60.01 | $111–$219 | Feb 2027 (Q4 + FY27 guide) |
 | [AMZN](wiki/tickers/AMZN/AMZN.md) | 2026-11-29 | AWS +39% and record margins, but trailing FCF is −$42B on debt-funded capex. PW EV $389 returns 8.9%/yr vs 13%; **Watch** ≤$211, Hold. | $389 | $211 | $389–$587 | Q4 FY2026 results, early Feb 2027 |

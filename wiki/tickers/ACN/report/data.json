@@ -4,11 +4,11 @@
   "company": "Accenture plc",
   "title": "Accenture: Paying for the Framework",
   "dek": "The stock has doubled from its June low while organic growth is about 3%. On October 14 management promised mid-single-digit growth and rising margins for three years. At $242, how much of that promise is already in the price?",
-  "date": "2026-11-29",
-  "date_long": "November 29, 2026",
+  "date": "2026-12-17",
+  "date_long": "December 17, 2026",
   "status": "Active",
-  "price": 241.84,
-  "price_note": "Nov 27, 2026 close",
+  "price": 215.2,
+  "price_note": "Dec 17, 2026, 1:21 PM ET intraday (Yahoo)",
   "price_url": "https://finance.yahoo.com/quote/ACN/",
   "range52": [
    118.15,
@@ -29,7 +29,7 @@
   "report_path": "../ACN.md"
  },
  "verdict": {
-  "sentence": "Accenture has told us what the next three years should look like, and at $242 the price already pays for most of it: my probability-weighted case returns [[pw_return]] a year against the 13% hurdle, because about 3% organic growth has to become the framework's 5% plus.",
+  "sentence": "Q1 beat and the year's guide held, but the market sold the beat: at [[price]] the probability-weighted case returns [[pw_return]] a year, better than in November and still short of the 13% hurdle, because organic growth is about 2.5% and the framework needs more.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -40,13 +40,13 @@
   },
   "breaks_if": "organic growth (local-currency growth minus the disclosed inorganic contribution) turns negative, or the FY27 operating-margin guide of 15.9–16.1% is cut at the March print.",
   "multiple_label": "FY27E P/E",
-  "multiple": "≈16.6×",
+  "multiple": "≈15.0× (FY27 guide midpoint) [Derived]",
   "bait": "Double (B, A), moderate",
   "moat": "Wide, narrowing on price",
-  "next": "Q1 FY27, Dec 17",
+  "next": "Q2 FY27, mid-March 2027",
   "price_implies": "~[[Priced-in.cagr]] EPS growth for five years at a 15× exit"
  },
- "call": "In June the market priced Accenture as a business AI would hollow out: the stock hit $118.15, about 8.5 times earnings. Management bought 17.6 million shares at an average of $131.89 in Q4, the Q4 print beat, and on October 14 the Investor Day set a three-year framework of at least mid-single-digit growth, 10–30 basis points of margin a year and about a 3% annual share reduction. The CEO then bought $3.0 million of stock at $245.99 on October 26. The price is now $241.84, 105% above the low and 17× adjusted earnings. Organic growth was about 3% in FY26, and Park put the FY27 organic figure at roughly 2–2.5% at the midpoint, so a large part of the framework's growth is acquired at returns below the core's. My Base case compounds at [[compounding]] at a flat multiple and returns [[pw_return]] a year including the dividend, because I let the multiple fall from 17× to 15×. Spot sits between Entry and PW EV. To earn 9% a year at a 15× exit the price needs FY2031 EPS of [[Priced-in.eps]], close to my Bull of [[Bull.eps]]; the price earns an ordinary 9% a year only if the Bear odds are about [[implied_bear]], against the 30% I assign, and even with no Bear the Base and Bull mix is worth about $331, below the roughly $392 that 13% needs. The business is better than the stock chart of the last year suggested, and the price is no longer cheap for it. The PW case clears 13% at [[entry]].",
+ "call": "Accenture beat its first quarter on December 17: revenue of $19.44 billion against $19.33 billion expected, up 5% in local currency, adjusted EPS of $4.06 against about $3.94, and bookings of $21.5 billion against $19.95 billion, with 32 deals above $100 million. The full-year guide of 3–6% local-currency growth, a 15.9–16.1% operating margin and $11.0–11.8 billion of free cash flow held; only the EPS range moved, down about 2% for currency, to $14.11–14.53. The stock opened up 7% and was [[price]] by early afternoon, down 2.6%. The reason is in the call. Park put this year's acquired growth at about 2.5%, so organic growth is roughly 2.5% [Derived], the same 2–3% it has been, and Sweet said market visibility has not improved and discretionary spend is flat. Pricing was stable and revenue per person rose about 3%, which is the better news for the AI-deflation worry. The model did not need new inputs; the price did the work. My Base compounds at [[compounding]] at a flat multiple, the probability-weighted value is [[pw_ev]] and the return at spot is [[pw_return]] a year including a [[yield]] dividend. Spot implies about [[implied_bear]] Bear odds against my 30%. That is closer to fair than in November and still short of 13%, which needs [[entry]].",
  "tests": [
   {
    "claim": "That AI is net-expansionary for Accenture.",
@@ -79,6 +79,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-17",
+   "title": "Q1 FY27: a beat the market sold, because organic growth is still about 2.5%",
+   "file": "updates/2026-12-17.md",
+   "scorecard": [
+    {
+     "test": "AI is net-expansionary: organic growth at or above 1% in Q1 and Q2 FY27",
+     "result": "pending",
+     "evidence": "Q1 leg passes: 5% LC growth less ~2.5% FY27 inorganic ≈ 2.5% organic [Derived] (Q1 inorganic not disclosed); Q2 in March decides"
+    },
+    {
+     "test": "Q4 pricing pressure is cyclical: FY27 margin guide and revenue per head",
+     "result": "pending",
+     "evidence": "Margin guide 15.9–16.1% reaffirmed; pricing 'relatively stable'; revenue per person +~3% (rolling four quarters); Park warned Q2 margin could contract"
+    },
+    {
+     "test": "~$8B of FY27 M&A earns its cost of capital: 3-yr ROIC ≥10%",
+     "result": "pending",
+     "evidence": "$4.6B deployed in Q1 (≈$3B Cyber OT); ~$8B FY27 plan unchanged; resolves at the FY27 10-K"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "title": "Investor Day, the FY26 10-K and the CEO's $3 million purchase: the price now pays for the framework",
@@ -1043,9 +1065,9 @@
      ""
     ],
     [
-     "📅 Dec 17",
-     "Q1 FY27: revenue $18.95–19.60B guided (2–6% LC, FX −1%)",
-     "First organic read (test 1)"
+     "✅ Dec 17",
+     "~~Q1 FY27~~ **Delivered**: revenue $19.44B (+5% LC), adj. EPS $4.06, bookings $21.5B; FY27 guide held, EPS −2% for FX",
+     "Stock +7% premarket, then −2.6% intraday to $215"
     ],
     [
      "📅 December",
@@ -1053,9 +1075,9 @@
      "Incentive metrics, ROIC or not"
     ],
     [
-     "📅 March 2027",
-     "Q2 FY27",
-     "Margin-guide check (test 2)"
+     "📅 Mid-March 2027",
+     "Q2 FY27: revenue $17.85–18.50B guided (2–6% LC, FX −3%); margin could contract",
+     "Organic and margin-guide checks (tests 1 and 2)"
     ],
     [
      "📅 Oct 2027",

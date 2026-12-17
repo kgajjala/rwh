@@ -4,6 +4,31 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-12-17] — Q1 FY27 earnings
+
+**Trigger**: Q1 FY27 release and call, Dec 17 ([release PDF](https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2027/q1-fy27-accenture-earnings-news-release.pdf)). Beat on revenue ($19.44B vs $19.33B), bookings ($21.5B vs $19.95B) and EPS ($4.06 vs ~$3.94); FY27 guide held, EPS range −2% for FX. Stock +7% premarket, then $215.20 (−2.6%) at 1:21 PM ET.
+**Sources**: [Q1 extract](../../../raw/ACN/press-releases/2026-12-17_Q1-FY27_results-and-call_EXTRACT.md), [Investing.com transcript](https://www.investing.com/news/transcripts/earnings-call-transcript-accenture-tops-q1-2027-estimates-as-shares-rise-premarket-93CH-5092830), [Gloom transcript](https://gloom.sh/stocks/acn/transcripts/q1-2027), [Yahoo](https://finance.yahoo.com/quote/ACN/). Appearances: the call only; no earnings-day CEO media hit found in the window.
+
+### Scorecard
+- Organic growth ≥1% in Q1 and Q2 FY27 — 🟡 Pending — Q1 leg passes: 5% LC less ~2.5% FY27 inorganic ≈ 2.5% organic [Derived]; Q2 in March decides
+- FY27 margin guide held and revenue per head up — 🟡 Pending — 15.9–16.1% reaffirmed; pricing "relatively stable"; revenue per person +~3%; Q2 margin may contract
+- ~$8B of FY27 M&A earns its cost of capital — 🟡 Pending — $4.6B deployed in Q1; resolves at the FY27 10-K
+
+### Changed
+- Spot $241.84 → $215.20; no model inputs changed (organic growth, margin guide and M&A plan all where November put them)
+- Entry $168 → $170 (higher yield at the lower price); price-implied Bear odds 2% → 23%
+- New fact: trust-and-safety operations work (~$1B) named as "disproportionately impacted by AI"
+- Q2 guide $17.85–18.50B (2–6% LC, FX −3%) added to catalysts
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $272 → $272 · **PW return/yr**: 5.2% → 8.0% (hurdle 13%) · **R/R**: 1.7 → 2.6 · **BAIT**: unchanged
+- **Verbs**: non-holder Watch (entry ≤$170) · holder Hold
+
+**Next trigger**: Q2 FY27, mid-March 2027 (tests 1 and 2); FY26 DEF 14A.
+
+---
+
 ## [2026-11-29] — Investor Day · FY26 10-K · CEO purchase · migrated v5.0 → v7.0
 
 **Trigger**: [Investor Day, Oct 14](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/acn-20261014.htm) (three-year framework), [FY26 10-K](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm) (Oct 16), CEO open-market purchase (Oct 26), and a price move from $195.05 to $241.84.

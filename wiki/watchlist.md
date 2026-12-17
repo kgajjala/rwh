@@ -76,7 +76,7 @@
 | 10c | DKS | **Moderate** | **Double** (A+T) | PW EV $228 vs. $164.41 = **+39%** + 3.04% yield; **9.8%/yr vs the 13% hurdle**. Q3 raised the DICK'S guide and spent $903M of the new notes on stock at $134; the stock rose 23% to about my Base | 🟡 **Watch (entry ≤$142) / Hold** | 📅 Q4 + FY2027 outlook, Mar 9, 2027 |
 | 10f | SHOP | **Moderate** | **Single** (A) | PW EV $208 vs. $153.03 = **+36%**; **6.4%/yr vs the 13% hurdle**. Owner earnings/share compound ~29%/yr, but ≈80× halves on the way; agents use Shop Pay, fee terms undisclosed | 🟡 **Watch (entry ≤$113) / Hold** | 📅 Q4 ~mid-Feb 2027 |
 | 10g | ADBE | **Moderate** | **Double** (B+A) | PW EV $398 vs. $255.69 = **+56%**, no dividend; **9.2%/yr vs the 13% hurdle**. Free funnel and paused pricing defend the creative seat; organic ARR slowing toward 8%; CEO from the smaller business | 🟡 **Watch (entry ≤$216) / Hold** | 📅 MAX Nov 10–12; Q4 + FY27 guide Dec 9 |
-| 10h | ACN | **Moderate** | **Double** (B+A) | PW EV $272 vs. $241.84 = **+13%**; **5.2%/yr vs the 13% hurdle**; R/R 1.7:1. Investor Day framework priced | 🟡 **Watch (entry ≤$168) / Hold** | Q1 FY27 — Dec 17, 2026 |
+| 10h | ACN | **Moderate** | **Double** (B+A) | PW EV $272 vs. $215.20 = **+26%**; **8.0%/yr vs the 13% hurdle**; R/R 2.6:1. Q1 beat sold; organic ~2.5% | 🟡 **Watch (entry ≤$170) / Hold** | Q2 FY27 — mid-March 2027 |
 | 10i | UNH | **Moderate** | **Double** (B+A) | PW EV $469 vs. $341.02 = **+38%** + 2.7% yield; **9.3%/yr vs the 13% hurdle**. 2027 guide >$23.50 passed, built on membership exits; spot prices ≈36% Bear odds against my 30% | 🟡 **Watch (entry ≤$288) / Hold** | 📅 Q4 release ~Jan 12; Fifth Circuit RADV ruling |
 | 10j | SPCX | **Low-Moderate** | **Single** (I) | PW EV $220 vs. $133.59 = **+65%**; **10.5%/yr vs the 13% hurdle**; R/R 3.6:1. Flight 15 ship catch; Apollo $40B lease | 🟡 **Watch (entry ≤$120) / Hold** | Tesla meeting Dec 3; Q4 late Jan 2027 |
 | 10k | AKAM | **Low-Moderate** | **Single** (B) | PW EV $111 vs. $90.62 = **+22%**; **4.1%/yr vs the 13% hurdle**; R/R 2.7:1. $2.5B converts fail financing test | 🟡 **Watch (entry ≤$60) / Hold** | Q4 2026 + FY2027 guide — Feb 18, 2027 |
@@ -221,7 +221,8 @@
 | ~~Aug 4 / Oct 20, 2026~~ ✅ **DELIVERED** | **SPCX** | **Q2 and Q3 2026 prints** | Q3 revenue $14.6B (+161%), SI $7.6B, Q1 2027 guide $33–37B; Q4 capex $35–40B; Tesla merger committees disclosed | Beat | — |
 | 📅 **Late Jan 2027** | **SPCX** | **Q4 2026 print** | The $100B December ARR promise; Q4 SI revenue ≥$12B (test 1); funding of the $35–40B capex quarter (test 2) | Guide met with margins intact | Revenue short or equity sold low |
 | ✅ ~~**Dec 8–9, 2026**~~ | **COF** | ~~FOMC meeting~~ — hiked to 4.00–4.25% | Bank stocks fell 11 straight days | — | Bear moved to 30%, on cap odds rather than the hike |
-| 📅 **~Dec 17, 2026** *[Est.]* | **ACN** | **Q1 FY27 earnings** | Organic growth = LC growth minus the 2–2.5 pt inorganic contribution; pricing after Q4's *"lower pricing in many areas"* | Organic ≥3% with stable pricing → AI net-expansionary | Organic <1% → Bear weight rises to 40% |
+| ~~Dec 17, 2026~~ ✅ **DELIVERED** | **ACN** | **Q1 FY27 earnings** | Revenue $19.44B (+5% LC), bookings $21.5B, EPS $4.06; FY27 guide held; organic ≈2.5% [Derived]; pricing stable | ✅ Q1 leg of test 1 passed | Stock +7% premarket, −2.6% intraday |
+| 📅 **Mid-Mar 2027** | **ACN** | **Q2 FY27 earnings** | Organic growth and the 15.9–16.1% margin guide (Q2 margin may contract) | Organic ≥1% and guide held → Base holds | Organic <1% → 10 pts Base to Bear, entry ≈$160 |
 | 📅 **~late Jan 2027** *[Est.]* | **COF** | **Q4 2026 earnings, FY2026 10-K** | Card 30+ delinquency ≤ ~4.0% and FY2027 card NCO ≤ 6.0% (test 1); synergies on the $2.5B path (test 2); 2027 buyback pace | Seasonal rise confirmed: Initiate holds to $182 | Above 4.0%: PW EV $290, 13.8%/yr; Entry $171 |
 | 📅 **Jul 9, 2026** | **PEP** | **Q2 FY2026 earnings (confirmed date)** | Does FLNA volume recovery extend past Q1's +2%; international durability; PBNA margin/productivity walk; FY2026 guide reaffirmed | Volume + margin confirmation → upgrade toward unscaled Initiate | Volume reversion or GLP-1 scanner-data deterioration → step back toward Watch |
 | Early June (est.) | RH | Q1 FY2026 earnings | First print under weak guide (–2 to –4% rev) | Guide-floor confirmed | Trough deepens; entry zone reached |
@@ -265,7 +266,7 @@
 | AMZN | **$254.12** (11/27/26) | $141 (25%) | $387 (50%) | $587 (25%) | **~$389** | **+53% (5yr); 8.9%/yr vs 13% hurdle; R/R 2.9:1** |
 | ADBE | **$255.69** (10/21/26) | $179 (35%) | $459 (50%) | $704 (15%) | **~$398** | **+56% (5yr); 9.2%/yr vs 13% hurdle; R/R 5.9:1** |
 | AKAM | **$90.62** (11/27/26) | $42 (40%) | $124 (40%) | $219 (20%) | **~$111** | **+22% (5yr); 4.1%/yr vs 13% hurdle; R/R 2.7:1** |
-| ACN | **$241.84** (11/27/26) | $136 (30%) | $296 (50%) | $419 (20%) | **~$272** | **+13% (5yr); 5.2%/yr vs 13% hurdle; R/R 1.7:1** |
+| ACN | **$215.20** (12/17/26) | $136 (30%) | $296 (50%) | $419 (20%) | **~$272** | **+26% (5yr); 8.0%/yr vs 13% hurdle; R/R 2.6:1** |
 | HD | **$362.15** (11/27/26) | $290 (25%) | $448 (55%) | $609 (20%) | **~$441** | **+22% (5yr); 6.6%/yr vs 13% hurdle; R/R 3.4:1** |
 | INTU | **$271.94** (11/27/26) | $218 (30%) | $535 (45%) | $835 (25%) | **~$515** | **+89% (5yr); 19.3%/yr vs 13% hurdle; R/R 10.4:1** |
 | NFLX | **$60.93** (11/27/26) | $51 (25%) | $120 (50%) | $163 (25%) | **~$113** | **+86% (5yr); 13.2%/yr vs 13% hurdle; R/R 10.2:1** |

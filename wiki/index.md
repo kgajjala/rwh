@@ -18,7 +18,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 |--------|--------|---------|------|-----------|--------------|---------|
 | [ABNB](tickers/ABNB/ABNB.md) | Active | Airbnb | Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$129) / Hold** — Best growth in three years, but 33× GAAP EPS pays for it and the multiple should fall. **PW EV $237: +32% up / −51% down.** |
 | [ACLS](tickers/ACLS/ACLS.md) | Paused | Axcelis Technologies | Narrow | Low-Moderate | 2026-05-10 | **v2.4→v2.14** + Q1 beat ($199M / $0.72 EPS) + Q2 guide above; FY26 reaffirmed; B. Riley PT $150→$180; PW EV $180 (5-yr); R/R ~2:1; **Watch / Hold**; entry $95–115 |
-| [ACN](tickers/ACN/ACN.md) | Active | Accenture plc | Wide, narrowing on price | Moderate | 2026-11-29 | 🟡 **Watch (≤$168) / Hold** — The price now pays for the Investor Day framework, and organic growth is ~3%. **PW EV $272: +13% up / −44% down.** Next: Dec 17 Q1. |
+| [ACN](tickers/ACN/ACN.md) | Active | Accenture plc | Wide, narrowing on price | Moderate | 2026-12-17 | 🟡 **Watch (≤$170) / Hold** — Q1 beat and guide held, but organic growth is still ~2.5%; the sell-off brings it closer to fair. **PW EV $272: +26% up / −37% down.** Next: March Q2. |
 | [ADBE](tickers/ADBE/ADBE.md) | Active | Adobe | Wide, narrowing | Moderate | 2026-10-21 | 🟡 **Watch (entry ≤$216) / Hold**. A free funnel and paused pricing defend the creative seat; organic ARR is slowing toward 8% and the buyback does half the compounding. **PW EV $398: +56% up / −30% down.** |
 | [AKAM](tickers/AKAM/AKAM.md) | Active | Akamai | Narrow, mixed | Moderate | 2026-11-29 | 🟡 **Watch (≤$60) / Hold** — $14B AI-cloud contracts earn ~the hurdle; $2.5B new converts and a looser covenant weaken funding. **PW EV $111: +22% up / −53% down.** |
 | [AMCR](tickers/AMCR/AMCR.md) | Paused | Amcor plc | Narrow-and-widening (post-Berry duopoly) | Moderate | 2026-11-29 | 🟡 **Watch (≤$41) / Hold** — Synergies run ahead of plan, but dividend ≈ owner earnings, capex rising to 5% of sales, leverage 3.76x vs 3.9x covenant. **PW EV $58: +28% up / −28% down.** |
@@ -85,7 +85,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 |--------|-----------------|----------------|------|--------------------------------------|
 | ABNB | **$179.16** (11/27/26) | −9.5% (77th %ile) | Double (A+T) | 🟡 **Watch (entry ≤$129) / Hold**; PW EV $237; 5.8%/yr vs 13% hurdle |
 | ACLS | *(Paused 2026-05-18)* | — | — | — |
-| ACN | **$241.84** (11/27/26) | −16.9% (72nd %ile) | **Double (B+A)** | 🟡 **Watch (entry ≤$168) / Hold**; PW EV $272; 5.2%/yr vs 13% hurdle |
+| ACN | **$215.20** (12/17/26) | −26.1% (56th %ile) | **Double (B+A)** | 🟡 **Watch (entry ≤$170) / Hold**; PW EV $272; 8.0%/yr vs 13% hurdle |
 | ADBE | **$255.69** (10/21/26) | **−29.7%** (~38th %ile) | **Double (B+A)** | 🟡 **Watch / Hold**; entry ≤$216; PW EV $398; 9.2%/yr vs 13% hurdle |
 | AKAM | **$90.62** (11/27/26) | −45.2% | **Single (B)** | 🟡 **Watch (entry ≤$60) / Hold**; PW EV $111; 4.1%/yr vs 13% hurdle |
 | AMZN | **$254.12** (11/27/26) | −11.5% | Single (I), Moderate | 🟡 **Watch (entry ≤$211) / Hold**; PW EV $389; 8.9%/yr vs 13% hurdle |

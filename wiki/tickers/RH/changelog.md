@@ -4,6 +4,36 @@
 
 ---
 
+## [2026-12-20] — Q3 FY2026 earnings (miss, outlook cut) + CEO margin sale
+
+**Trigger**: [Q3 FY2026 results and shareholder letter](https://www.sec.gov/Archives/edgar/data/0001528849/000110465926136259/rh-ex99d2.htm) (Dec 10, 2026): revenue +2.9% against a +5–6% guide, Q4 outlook cut from +16.1–21.2% to +7–9%; the chairman's 450,000-share sale on Dec 15; the stock $111.10 → $59.85.
+**Sources**: Q3 8-K Ex-99.2; [Q3 call summary (MarketBeat, not a transcript)](https://www.marketbeat.com/instant-alerts/transcript-rh-q3-earnings-call-highlights-2026-12-10/); [MarketBeat quote data](https://www.marketbeat.com/stocks/NYSE/RH/); files in `raw/RH/press-releases/` and `raw/RH/appearances/` dated 2026-12-10 and 2026-12-17; gaps in `raw/RH/SOURCES.md` (no transcript, no 10-Q, Form 4 and 13D/A read second-hand, Dec 18 close unverified).
+
+### Scorecard
+- Q3 growth ≥ +5.0% with the Q4 outlook of +16.1–21.2% intact — 🔴 Fail — +2.9%; Q4 outlook cut to +7–9%
+- Year-end net debt ≤ $2.2B with no equity issued — 🟡 Pending — ≈$2.24B at Oct 31 `[Derived]`, no issuance; Q3 FCF −$11.9M
+- FY2027 EBITDA margin guide ≥ 17% — 🟡 Pending — FY2026 guide cut to 12.7–13.2%, so out of reach; consequence applied early and the test replaced (≥ 15%)
+
+### Changed
+- Probabilities 20/50/30 → 15/40/45: the committed 10 points Base → Bear, plus 5 Bull → Bear because Estates now sells inside the promotion.
+- Base year rebased on the Dec 10 guide: revenue $3.655B → $3.541B, operating margin ≈9.5% → ≈6.9%, net interest $202M → $213M; base-year adjusted EPS ≈$5.46 → ≈$1.16.
+- Base: growth 6% → 4.5%, terminal margin 12.5% → 11.0% (management plans without a housing recovery). Bull 9% / 16.5% → 8% / 15.5%. Bear margin 9.5% → 8.5%, refinancing ≈10%.
+- Cases: Bull $433 → $356 · Base $207 → $140 · Bear $18 → $2.
+- FY2026 guide: EBITDA margin 15.0–16.2% → 12.7–13.2%; FCF incl. asset sales $300–400M → ≈$200M; 2027 capex $175–200M → $100–120M; new $40–60M cost program; first statement on the Oct 2028 maturities (≈$550M of real estate).
+- Q3 net interest ($54.8M) exceeded operating income ($52.0M); nine-month coverage 1.2×.
+- Friedman sold 450,000 shares at $56.94 to repay a margin line secured by 1.7M pledged shares; ownership ≈24% → 21.69%. New risk row (pledged shares).
+- Guidance grade Mixed → Misser. Outsider grade unchanged (Anti-Outsider). Short interest 28.75% → 30.96%; mean target $163.76 → $97.43; downgrade cluster (Goldman, Guggenheim and others).
+- New tests 1 and 3: Q4 growth ≥ +7%; FY2027 EBITDA margin guide ≥ 15% with savings itemized.
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $196 → $110 · **PW return/yr**: 12.0% → 13.0% (hurdle 13%; price-driven) · **R/R**: 3.5 → 5.1 · **BAIT**: Double (B+T), unchanged
+- **Verbs**: non-holder Watch (entry ≤$60) · holder Hold. Probability-fragile (break-even Bear odds 45% vs 45% assigned; Bear worth $2).
+
+**Next trigger**: Q4 FY2026 release, 10-K and FY2027 outlook, about late March 2027 (date unconfirmed).
+
+---
+
 ## [2026-11-29] — Q2 FY2026 earnings + v7 migration
 
 **Trigger**: Q2 FY2026 results and shareholder letter (Sep 10, 2026) and the 115-day window since the last entry (Aug 6 → Nov 29): a refund-assisted quarter, a guide that needs a +16–21% fourth quarter, a 41% decline in the stock ($188.20 → $111.10), and a material event on a v3 page, so the update is done as a v7 full deep dive.

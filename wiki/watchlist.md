@@ -90,7 +90,7 @@
 | 17 | NFLX | Moderate | Double (B+A) | PW EV $113 vs. $60.93 = **+86%**; **13.2%/yr vs the 13% hurdle** (fragile); R/R 10.2:1 | 🟢 **Initiate (entry ≤$61) / Add** | Q4 2026 + 2027 outlook — Jan 2027 |
 | 19 | TREX | Low | None | PW EV $64 vs. $54.58 = **+17%**; **3.2%/yr vs the 13% hurdle**; R/R 1.6:1. ROIC 26%→16% | 🟡 **Watch (entry ≤$35) / Hold** | Q4 2026 + FY2027 guide — late Feb 2027 |
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
-| 20 | RH | Moderate | Double (B-Strong, T-Mod via 35.6% short) | PW EV $196 vs. $111.10 = **+76%**; **12.0%/yr vs the 13% hurdle** (fragile); R/R 3.5:1. $2.4B loans due Oct 2028 | 🟡 **Watch (entry ≤$106) / Hold** | Q3 FY2026 — ~Dec 10, 2026 |
+| 20 | RH | Moderate | Double (B-Strong, T-Mod via 31% short) | PW EV $110 vs. $59.85 = **+84%**; **13.0%/yr, at the 13% hurdle** (fragile: Bear 45%, worth $2); R/R 5.1:1. Q3 missed; $2.3B loans due Oct 2028 | 🟡 **Watch (entry ≤$60) / Hold** | Q4 FY2026 and FY2027 outlook — ~late Mar 2027 |
 | 20b | LOW | Moderate (housing-recovery + FBM integration call) | Single (A) | PW EV $311 vs. $236.46 = **+32%**; **7.7%/yr vs the 13% hurdle**; R/R 4.4:1. Margin down three years, FBM/ADG earnings undisclosed | 🟡 **Watch (entry ≤$185) / Hold** | Investor Conference Dec 9, 2026; Q4 late Feb 2027 |
 | 22b | CMG | **Moderate** | **Single (B)** | PW EV $42 vs. **$31.89** = **+31%**, no dividend; **5.6%/yr vs the 13% hurdle**. Traffic held (+0.8%) but restaurant margin 23.3% and Q4 guided under 22%; the 16% rebound outran the value | 🟡 **Watch / Hold**; entry **≤$23** | 📅 Q4 + FY27 guide — early Feb 2027 |
 | 27 | LULU | **Low-Moderate** *(was Moderate)* | Double (B+T) | PW EV $128 vs. $108.01 = **+19%**; **3.5%/yr vs the 13% hurdle**; R/R 2.7:1. Americas profit still falling | 🟡 **Watch (entry ≤$70) / Hold** | Q3 FY2026 — Dec 8, 2026 |
@@ -283,7 +283,7 @@
 | LYFT | **$17.24** (12/1/26) | $6.19 (30%) | $33.45 (50%) | $61.70 (20%) | **~$34.76** (incl. $3.84 optionality) | **+102% (5yr); 15.1%/yr vs 13% hurdle; R/R 4.0:1** |
 | COF | **$165.24** (12/15/26) | $140 (30%) | $324 (50%) | $520 (20%) | **~$308** | **+86% (5yr) + 1.9% div; 15.2%/yr vs 13% hurdle; R/R 14.1 (flattered)** |
 | CRM | **$192.37** (12/2/26) | $131 (35%) | $332 (45%) | $592 (20%) | **~$323** (incl. $8.80 optionality) | **+68% (5yr); 11.8%/yr vs 13% hurdle; R/R 6.5:1** |
-| RH | **$111.10** (11/27/26) | $18 (30%) | $207 (50%) | $433 (20%) | **~$196** | **+76% (5yr); 12.0%/yr vs 13% hurdle; R/R 3.5:1** |
+| RH | **$59.85** (12/17/26) | $2 (45%) | $140 (40%) | $356 (15%) | **~$110** | **+84% (5yr); 13.0%/yr vs 13% hurdle; R/R 5.1:1** |
 | LULU | **$108.01** (11/27/26) | $59 (35%) | $132 (45%) | $242 (20%) | **~$128** | **+19% (5yr); 3.5%/yr vs 13% hurdle; R/R 2.7:1** |
 | KGS | **$44.69** (11/13/26) | $25 (30%) | $67 (55%) | $131 (15%) | **~$64** | **+43% + 4.6% div (5yr) = 11.9%/yr vs 13% hurdle; R/R 4.4:1** |
 | SBUX | **$103.67** (10/30/26) | $67 (25%) | $122.50 (50%) | $145 (25%) | **~$114** | **+10% + 2.43% div (5yr); 4.4%/yr vs 13% hurdle; R/R 1.1:1** |

@@ -59,7 +59,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [ORCL](tickers/ORCL/ORCL.md) | Active | Oracle | Wide in database; none yet in AI rental | Moderate | 2026-12-15 | 🟡 **Watch (≤$98) / Hold** — A durable database franchise carrying a debt-funded GPU build whose backlog leans on OpenAI; priced right at the hurdle, fragile. **PW EV $165: +68% up / −56% down.** |
 | [PG](tickers/PG/PG.md) | Active | Procter & Gamble | Wide | Low-Moderate | 2026-11-29 | 🔴 **Watch (≤$104) / Trim** — Best volume quarter in four years, but the stock re-rated to 24.7× a guide that held while the cost bill rose 40%. **PW EV $171: −1% vs spot / −29% down.** |
 | [PEP](tickers/PEP/PEP.md) | Active | PepsiCo | Wide, narrowing | Moderate | 2026-10-14 | 🟡 **Watch / Hold** — Both Oct 8 tests failed: guidance cut to +1–2% core cc EPS, and NA snacks share gains still aren't paying. Clears 13% only at $117. **PW EV $175: +38% up / −10% down.** |
-| [RH](tickers/RH/RH.md) | Active | RH (Restoration Hardware) | Narrow | Moderate | 2026-11-29 | 🟡 **Watch (≤$106) / Hold** — Estates and post-peak capex drive a recovery the price mostly assumes; Q2 profit was half tariff refund, $2.4B of loans mature Oct 2028. **PW EV $196: +76% up / −84% down.** |
+| [RH](tickers/RH/RH.md) | Active | RH (Restoration Hardware) | Narrow | Moderate | 2026-12-20 | 🟡 **Watch (≤$60) / Hold** — Q3 missed and the Q4 outlook was halved; a recovery without housing is worth more than the price, but the Bear is 45% and near zero; $2.3B of loans mature Oct 2028. **PW EV $110: +84% up / −97% down.** |
 | [RIVN](tickers/RIVN/RIVN.md) | Active | Rivian Automotive | Narrow, stable | Low-Moderate | 2026-10-31 | 🟡 **Watch** / 🔴 **Trim** — Record Q3 and a raised guide, but the burn is $1.1B a quarter and shares grow ~6% a year; the price needs the Bull. Clears 13% only at $5.57. **PW EV $10.26: −16% vs. spot / −84% down.** |
 | [RKT](tickers/RKT/RKT.md) | Active | Rocket Companies | Narrow-Emerging Wide | Low | 2026-11-29 | 🔴 **Watch (≤$6.41) / Trim** — Record share in the weakest mortgage market in 30 years, but the Q4 guide steps down 15% and the price already pays for recovery. **PW EV $11.81: −22% vs spot / −81% down.** |
 | [SBUX](tickers/SBUX/SBUX.md) | Active | Starbucks | Wide, stable | Moderate | 2026-10-31 | 🟡 **Watch (entry ≤$69) / Hold** — The margin walk is proven and FY27 is guided up 18%, but at 32× the price still needs near-Bull EPS. **PW EV $114: +10% up / −35% down.** |
@@ -124,7 +124,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | ORCL | **$98.60** (12/14/26) | −60.6% (4th %ile) | Double (B+A) | 🟡 **Watch (entry ≤$98) / Hold**; PW EV $165; 12.9%/yr vs 13% hurdle; probability-fragile |
 | PG | **$172.86** (11/27/26) | −1.0% (95th %ile) | Single (A, weak) | 🔴 **Watch (entry ≤$104) / Trim**; PW EV $171; 2.3%/yr vs 13% hurdle |
 | PEP | **$127.30** (10/13/26) | **−25.8%** (~8th %ile) | **Single (B)** | 🟡 **Watch / Hold**; entry ≤$117; PW EV $175; 11.3%/yr vs 13% hurdle |
-| RH | **$111.10** (11/27/26) | −53.6% (near 52-wk low) | Double (B-Strong, T-Mod via 35.6% short) | 🟡 **Watch (entry ≤$106) / Hold**; PW EV $196; 12.0%/yr vs 13% hurdle |
+| RH | **$59.85** (12/17/26) | −75.0% (2nd %ile of 52-wk range) | Double (B-Strong, T-Mod via 31% short) | 🟡 **Watch (entry ≤$60) / Hold**; PW EV $110; 13.0%/yr vs 13% hurdle (fragile) |
 | RIVN | **$12.16** (10/30/26) | **−46%** (7th %ile) | **Single (B)** | 🟡 **Watch** / 🔴 **Trim**; entry ≤$5.57; PW EV $10.26; −3.4%/yr vs 13% hurdle |
 | RKT | **$15.06** (11/27/26) | −38.2% (34th %ile) | None | 🔴 **Watch (entry ≤$6.41) / Trim**; PW EV $11.81; −4.7%/yr vs 13% hurdle |
 | SBUX | **$103.67** (10/30/26) | −6.2% (79th %ile) | **Single (A)** | 🟡 **Watch / Hold**; entry ≤$69; PW EV $114; 4.4%/yr vs 13% hurdle |
@@ -213,4 +213,4 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ---
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-20*

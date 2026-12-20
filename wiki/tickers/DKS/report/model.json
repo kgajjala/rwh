@@ -1,5 +1,5 @@
 {
- "spot": 164.41,
+ "spot": 131.81,
  "dps": 5.0,
  "discount_rate": 0.1,
  "hurdle": 0.13,
@@ -56,7 +56,7 @@
   },
   "Base": {
    "role": "base",
-   "prob": 0.55,
+   "prob": 0.5,
    "pe": 12,
    "basis": "eps",
    "tax": 0.26,
@@ -77,7 +77,7 @@
   },
   "Bear": {
    "role": "bear",
-   "prob": 0.25,
+   "prob": 0.3,
    "pe": 9.5,
    "basis": "eps",
    "tax": 0.28,

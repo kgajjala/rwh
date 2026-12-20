@@ -4,6 +4,36 @@ Append-only. Most recent entry first.
 
 ---
 
+## [2026-12-20] — Price move · the post-Q3 rally reversed · Foot Locker reframed
+
+**Trigger**: user-requested look at why the stock gave back its post-earnings gain: $164.41 (Nov 27) → $131.81 (Dec 18), −19.8%, with no earnings report in the window. Found three dated disclosures, all on Foot Locker: the [Dec 2 Morgan Stanley fireside](https://s205.q4cdn.com/510074553/files/doc_events/2026/Dec/02/12_2_26_MS-Conference_DKS-Transcript.pdf), the [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1089063/000108906326000041/dks-20261031.htm) (Dec 3) and [Nike's Q2 FY2027 report](https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results) (Dec 17).
+**Sources**: [fireside extract](../../../raw/DKS/appearances/2026-12-02_Morgan-Stanley-fireside_stack-hobart-gupta.txt) · [10-Q text](../../../raw/DKS/filings/2026-12-03_10-Q-Q3-FY2026.txt) · [Nike call coverage](https://shop-eat-surf-outdoor.com/news/nike-pulls-back-wholesale-supply-as-second-quarter-revenue-falls-11/625594/) · [Academy Q3 release](https://www.stocktitan.net/news/ASO/academy-sports-outdoors-reports-third-quarter-fiscal-2026-d7bah2hr5nyg.html) · [Yahoo](https://finance.yahoo.com/quote/DKS/) daily closes and [statistics](https://finance.yahoo.com/quote/DKS/key-statistics/) · [StockAnalysis](https://stockanalysis.com/stocks/dks/history/) price cross-check · [gap log](../../../raw/DKS/SOURCES.md)
+
+### Scorecard
+- Foot Locker FY2027 profit guide ≥ break-even (Mar 9) — 🟡 Pending, leaning fail — Stack on Dec 2: "somewhat range bound", "not going to get any worse than what we've guided to"; no margin target given. Half the pre-committed consequence taken now (5 pts Base → Bear); test kept with the other half
+- DICK'S FY2027 comps ≥+2% and margin ≥10.5% (Mar 9) — 🟡 Pending — no new company numbers; Hobart: no trade-down, footwear ahead of the comp
+- FY2027 net capex ≤$1.1B (Mar 9) — 🟡 Pending — no number; ~19 House of Sport openings planned
+
+### Changed
+- **Price $164.41 → $131.81** (−19.8% in 15 sessions); ~36th → ~9th %ile. Academy −18.7%, Nike −14.9%, XRT −5.2%, S&P 500 −0.1% over the same days. Steps: Nov 30 −8.4% on no news (six of seven brokers raised targets); Dec 2–4 −5% on the two Foot Locker disclosures; Dec 7–15 −11% with Academy's print and a 5% market fall; DKS +2.7% the day after Nike reported.
+- ⚠️ **Foot Locker reframed by management** (Dec 2): range bound, to be ring-fenced, "Foot Locker is what Foot Locker is"; more store closures, mostly EMEA, to be detailed on the Q4 call.
+- ⚠️ **Impairment watch** `[NEW in Q3 FY2026 10-Q]`: interim test triggered; Foot Locker North America fair value <10% above book ($528M goodwill, $659M tradenames); a 50 bp lower EBITDA margin cuts fair value ≈9%. Added to the risks table.
+- **Nike** confirmed Jordan and Sportswear supply cuts to wholesale into its FY2028, weighted to North America; Jordan revenue −13%.
+- **Model**: probabilities 20/55/25 → **20/50/30**; cases unchanged. Spot $131.81.
+- **10-Q details**: 83.27M shares at Nov 27; commercial paper program raised to $1B (Nov 25), nothing drawn; 9M operating cash flow $800M vs $1.14B investing outflows.
+- **Short interest** 11.26M (Oct 30) → 10.65M (Nov 30): the rally was not short covering. No Form 4s Nov 20 – Dec 20.
+- **DICK'S margin** (Gupta, Dec 2): fuel and healthcare costs removed the FY2026 margin expansion guided in March; healthcare being mitigated for 2027.
+- Body prose made false by the price was rewritten (opening, buyback mark-to-market, valuation, Final Words); a fourth hole added to the Foot Locker debate.
+
+### Status
+- **Thesis**: Weakened on Foot Locker, unchanged on the DICK'S Business; the return is higher because the price fell much more than the value.
+- **PW EV**: $228 → $222 · **PW return/yr**: 9.8% → **14.8%** (hurdle 13%) · **R/R**: 3.6 → 11.0 · **BAIT**: Double, held
+- **Verbs**: non-holder Watch → **Initiate (entry ≤$143)** · holder Hold → **Add**
+
+**Next trigger**: 📅 Mar 9, 2027 — Q4 FY2026 and the FY2027 outlook (all three tests; Foot Locker store-closure detail).
+
+---
+
 ## [2026-11-28] — Q3 FY2026 · $903M buyback · migrated v5.0 → v7.0
 
 **Trigger**: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/1089063/000108906326000039/dks-20261031xex991earnings.htm) (8-K, Nov 24) and the [Q3 call](https://s205.q4cdn.com/510074553/files/content_files/3Q26_DKS_Transcript_vF.pdf); user-requested refresh. Material event on a v5 page, so done as a v7 deep dive.

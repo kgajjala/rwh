@@ -1,0 +1,41 @@
+# DICK'S Sporting Goods — Morgan Stanley Global Consumer & Retail Conference, 2026-12-02
+# Speakers: Ed Stack (Executive Chairman), Lauren Hobart (President & CEO), Navdeep Gupta (CFO)
+# Venue: sell-side conference fireside, unscripted Q&A with Simeon Gutman (Morgan Stanley).
+# Source: FactSet CallStreet corrected transcript posted on DKS IR:
+#   https://s205.q4cdn.com/510074553/files/doc_events/2026/Dec/02/12_2_26_MS-Conference_DKS-Transcript.pdf
+# This file is a labelled extract of the quotes and figures used in the wiki, not the full transcript.
+# Stock: $150.04 (Dec 1 close) -> $147.88 (Dec 2) -> $147.78 (Dec 3) -> $142.54 (Dec 4) -> $138.81 (Dec 7).
+
+## OFF-SCRIPT / NOT IN THE RELEASE
+
+- Foot Locker reframed (Stack, asked whether Foot Locker can return to acceptable profitability without Nike):
+  "Foot Locker is going to continue to be somewhat range bound. We think it's not going to get any worse than
+   what we've guided to right now."
+  "most people in here ... invested in DICK'S because of the DICK'S business and what we're doing with House of
+   Sport and Field House. And those are absolutely intact and we're going to ring fence kind of the performance
+   of Foot Locker going forward."
+  "you should think of Foot Locker as kind of – Foot Locker is what Foot Locker is. And DICK'S is still going
+   to be the growth vehicle going forward"
+- Foot Locker margin potential (Gutman: "you're not going to share what that margin ..."): Stack: "I'm not."
+  Whether the number changed or it is time and investment: "More the time than the investment."
+  "it's all going to be around the margin rate and what we need to do with the brands and getting back to full
+   price selling with the brands."
+- Shrinking Foot Locker (Gutman: how aggressively would you rationalize it): "stores that we think can't achieve
+  profitability, we'll make the right decision ... we'll give you some more color as we go in our fourth quarter
+  call. But we don't have an ego about this." "EMEA is the biggest issue. There'll be some store closures coming."
+  "EMEA is more promotional and more difficult than Foot Locker, North America."
+- Three-year accountability (Stack): "Foot Locker is definitely earning its own capital."
+- Nike / Jordan (Stack): "the decision they made about Jordan, the decision they made about taking ... some
+  product out of the marketplace going forward. This is the right thing to do long-term. And it creates some
+  short-term pain." Stack and team walked Foot Locker stores with senior Nike executives "in the last couple
+  of days."
+- DICK'S Business (Hobart): "the core DICK'S business is doing fantastic"; growth across all income
+  demographics, no trade-down; footwear at DICK'S grew faster than the company comp.
+- DICK'S margin (Gupta): the 10 bps of margin expansion guided at the high end at the start of the year "is no
+  longer the case"; two unplanned headwinds, fuel costs and healthcare costs; healthcare being mitigated
+  "into 2027"; "puts and takes with the promotionality of the marketplace that the team has managed really
+  well." FY2027 guidance "in the next quarter."
+- House of Sport: about 19 openings next year; it will take "the biggest part of our CapEx going forward."
+- Buyback and notes (Stack): bought when "the stock got so dislocated"; the $400M 10-year and $600M 30-year
+  notes "we looked at as almost quasi equity."
+- No comment on holiday quarter-to-date trading.

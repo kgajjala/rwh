@@ -22,3 +22,10 @@ www.sec.gov and investors.ebayinc.com return 403 to scripted fetches. data.sec.g
 - **Why the stock fell 11% from the Nov 5 high**: no cause identified in primary sources; the note says so. Also the Oct 15 +5.2% day.
 - **Short interest** from StockAnalysis (13.58M shares, Nov 2026); no second source.
 - Price: StockAnalysis and Yahoo chart API show $113.33 at the 1:00 PM EST close on Nov 27, 2026 (shortened session after Thanksgiving); after-hours $113.52.
+
+## 2026-12-21 update (Mode C)
+- `corporate-actions/2026-12-10_GameStop-424B5-ATM_EXTRACT.txt`: GameStop's 424B5 (600M-share at-the-market offering; eBay stake 43.39M shares at Dec 9; proceeds may fund part of a bid's cash). SEC primary.
+- `appearances/2026-11-30_CNBC-Squawk-on-the-Street_Iannone.txt`: write-up only, no transcript.
+- `press-releases/2026-12-08_Depop-CEO-exit_TRADE-PRESS.txt`: trade press; no eBay release found.
+- Price: Yahoo Finance quote page, Dec 21, 2026 4:00 PM EST close $99.05 (previous close $101.08, day range $96.00–$101.13, market cap $43.48B), read in a browser.
+- Gaps: no GameStop 13D/A read (the 424B5 carries the stake); the IR events page not checked; holiday-spending commentary is from Zacks/Visa/Mastercard summaries via Finexus, not primary.

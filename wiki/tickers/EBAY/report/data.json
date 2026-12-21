@@ -3,12 +3,12 @@
   "ticker": "EBAY",
   "company": "eBay Inc.",
   "title": "eBay, Paying for Growth",
-  "dek": "eBay's gross merchandise volume is growing 15% for the first time in years, but the take rate is falling and profit is growing slower than volume. At $113.33 the market already pays about 22.6 times owner earnings, and the probability-weighted case returns less than half of a 13% hurdle.",
-  "date": "2026-11-29",
-  "date_long": "November 29, 2026",
+  "dek": "eBay's gross merchandise volume is growing 15% for the first time in years, but the take rate is falling and profit is growing slower than volume. At $99.05, 22% below its November high, the market pays about 19.7 times owner earnings, and the probability-weighted case still returns well short of a 13% hurdle.",
+  "date": "2026-12-21",
+  "date_long": "December 21, 2026",
   "status": "Active",
-  "price": 113.33,
-  "price_note": "Nov 27, 2026 1:00 pm EST close (shortened session after Thanksgiving); StockAnalysis shows the same $113.33 and $113.52 after hours",
+  "price": 99.05,
+  "price_note": "Dec 21, 2026 4:00 pm EST close; previous close $101.08, day range $96.00 to $101.13, market cap $43.48B",
   "price_url": "https://finance.yahoo.com/quote/EBAY/",
   "range52": [
    78.03,
@@ -29,7 +29,7 @@
   "report_path": "../EBAY.md"
  },
  "verdict": {
-  "sentence": "eBay has grown GMV 15% or more for three quarters and raised its guide, but profit is growing slower than volume and at $113.33 the stock pays about [[owner_pe]] owner earnings, so the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
+  "sentence": "eBay has grown GMV 15% or more for three quarters and raised its guide, but profit is growing slower than volume and at $99.05 the stock pays about [[owner_pe]] owner earnings, so the probability-weighted case returns [[pw_return]] a year against the 13% hurdle.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -40,13 +40,13 @@
   },
   "breaks_if": "organic GMV growth falls below 8% in Q4 2026 or below 6% in Q1 2027 while non-GAAP operating margin stays under 25.7%, which would mean the volume is slowing before the take rate recovers.",
   "multiple_label": "FY26 P/E",
-  "multiple": "≈18.0× guide",
+  "multiple": "≈15.8× guide",
   "bait": "A only (Moderate)",
   "moat": "Narrow, stable",
-  "next": "≈Feb 2027 (Q4 print, FY27 guide)",
+  "next": "≈Feb 24, 2027 (Q4 print, FY27 guide)",
   "price_implies": "~[[Priced-in.cagr]] owner EPS growth to FY2031"
  },
- "call": "The market has priced a good business at a full price: at $113.33 eBay trades at 18.0 times its $6.28 FY2026 non-GAAP EPS guide, 11% below its November 5 high of $127.74. What it has right is the growth. GMV grew 15% in Q3 for the third quarter running, eBay beat its guide and announced a 9% cut in staff the same week, and Live, Motors and fashion are all growing fast. What I think it has not weighed is what each dollar of that GMV earns. The take rate fell 20 basis points in Q3 and the Q4 guide implies about 50 basis points, non-GAAP operating income is guided up 6% to 10% on GMV up 12% to 14%, and Depop supplies four of those points of GMV. The number that decides it is owner earnings, which deduct the 5.5% of revenue paid in stock: about [[owner_eps0]] a share this year, so the price is [[owner_pe]]. My Base grows that [[Base.cagr]] a year to [[Base.owner_eps]], a compounding rate at a flat multiple of [[compounding]], but a multiple of 17 on a business growing 6% changes the annual return by [[rerating]]. That gives a Base return of [[Base.return]] and a probability-weighted [[pw_ev]], or [[pw_return]] a year against the 13% hurdle. The Bear, [[Bear.value]] at 20%, is a flat marketplace at 12 times owner earnings, and the risk-reward is [[rr]]. Verb: Watch for a non-holder with entry at or below [[entry]], Hold for a holder. The Bull ([[Bull.value]]) carries a terminal-growth flag. On capital allocation, eBay bought back $689 million of stock at about $106 in Q3 while six officers sold about $31 million; the Outsider grade stays Outsider.",
+ "call": "The market has priced a good business at a full price: at $99.05 eBay trades at 15.8 times its $6.28 FY2026 non-GAAP EPS guide, 22% below its November 5 high of $127.74. What it has right is the growth. GMV grew 15% in Q3 for the third quarter running, eBay beat its guide and announced a 9% cut in staff the same week, and Live, Motors and fashion are all growing fast. What I think it has not weighed is what each dollar of that GMV earns. The take rate fell 20 basis points in Q3 and the Q4 guide implies about 50 basis points, non-GAAP operating income is guided up 6% to 10% on GMV up 12% to 14%, and Depop supplies four of those points of GMV. The number that decides it is owner earnings, which deduct the 5.5% of revenue paid in stock: about [[owner_eps0]] a share this year, so the price is [[owner_pe]]. My Base grows that [[Base.cagr]] a year to [[Base.owner_eps]], a compounding rate at a flat multiple of [[compounding]], but a multiple of 17 on a business growing 6% changes the annual return by [[rerating]]. That gives a Base return of [[Base.return]] and a probability-weighted [[pw_ev]], or [[pw_return]] a year against the 13% hurdle. The Bear, [[Bear.value]] at 20%, is a flat marketplace at 12 times owner earnings, and the risk-reward is [[rr]]. Verb: Watch for a non-holder with entry at or below [[entry]], Hold for a holder. The Bull ([[Bull.value]]) carries a terminal-growth flag. On capital allocation, eBay bought back $689 million of stock at about $106 in Q3 while six officers sold about $31 million; the Outsider grade stays Outsider.",
  "tests": [
   {
    "claim": "That the core marketplace keeps growing volume at a high-single-digit rate without Depop.",
@@ -79,6 +79,33 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-21",
+   "title": "Down 22% from the high on no company news; GameStop's share sale keeps the bid alive on paper",
+   "file": "updates/2026-12-21.md",
+   "scorecard": [
+    {
+     "test": "Core GMV without Depop: organic FX-neutral GMV ≥8% in Q4 2026 and ≥6% in Q1 2027",
+     "result": "pending",
+     "evidence": "No data until the Q4 print about Feb 24, 2027; holiday-season reads (online spend about +7.4%, slowing) are industry-wide, not eBay's"
+    },
+    {
+     "test": "Volume into profit: Q4 non-GAAP margin ≥25.7% and FY2027 guide with operating income ≥6%",
+     "result": "pending",
+     "evidence": "Decided at the Q4 print; a Dec 10 broker cut on 2027 margin pressure is opinion, not evidence"
+    },
+    {
+     "test": "International organic FX-neutral GMV ≥3% in Q4 2026 and Q1 2027",
+     "result": "pending",
+     "evidence": "No data until February"
+    },
+    {
+     "test": "GameStop 13D/A or withdrawal by year-end (carried from Sep 7)",
+     "result": "pending",
+     "evidence": "GameStop's Dec 10 424B5 shows 43.39M eBay shares (about 9.9%) at Dec 9, up 4.34M, and says proceeds may fund part of a bid's cash; no withdrawal, no binding offer"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "title": "A beat, a 9% cut and an 11% fall from the high: growth at 15%, profit at 11%",
@@ -1194,11 +1221,11 @@
     ],
     [
      "Insiders",
-     "Six officers sold about $31M from August to November (Iannone four times, Sweetnam, Rawashdeh, Loeger, Boone, Spencer); no purchases; directors received small grants Nov 1"
+     "Six officers sold about $31M from August to November (Iannone four times, Sweetnam, Rawashdeh, Loeger, Boone, Spencer); no purchases; directors received small grants Nov 1; in December SVPs Boone, Rawashdeh and Sweetnam sold about $0.9M under 10b5-1 plans adopted in August, near $100"
     ],
     [
      "Valuation",
-     "Market cap $49.75B; enterprise value $54.99B; 18.0× the FY2026 EPS guide (StockAnalysis forward P/E 17.1); trailing FCF $2.41B; buyback yield 3.8%; dividend $1.24, 1.09%"
+     "Market cap $43.48B at the Dec 21 close; 15.8× the FY2026 EPS guide; dividend $1.24, 1.25%; mean target $127.26 [Analyst consensus]"
     ]
    ],
    "note": "Context only; none of it moves a verb. Sources: [StockAnalysis statistics](https://stockanalysis.com/stocks/ebay/statistics/) and [forecast](https://stockanalysis.com/stocks/ebay/forecast/); [Form 4 sweep](../../../raw/EBAY/filings/2026-Q3_Form4-sweep_EXTRACT.txt). Built with Claude."
@@ -1344,7 +1371,7 @@
   }
  ],
  "vars": {
-  "owner_pe": "22.6×",
+  "owner_pe": "19.7×",
   "owner_eps0": "$5.02"
  }
 }

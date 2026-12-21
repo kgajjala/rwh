@@ -1,0 +1,30 @@
+GameStop Corp. — Prospectus supplement (Form 424B5), dated December 10, 2026
+Source: https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/d76227d424b5.htm
+Related 8-K: https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm
+Extracted 2026-12-21 (excerpts relevant to eBay; quotes verbatim, each under 125 characters)
+
+Offering
+- "we may issue and sell up to 600,000,000 shares of our common stock, from time to time, through the Sales Agent."
+- Sales agent: Jefferies LLC, Open Market Sale Agreement dated May 17, 2024; shelf on Form S-3 filed October 3, 2025.
+- Shares outstanding as of December 3, 2026: 504,885,143 (per TickerGrove summary of the filing).
+
+Use of proceeds
+- "We intend to use the net proceeds from this offering, if any, for general corporate purposes,"
+- Offering table: "which may include funding a portion of the cash consideration for the Proposed eBay Acquisition"
+- "Settlement of any portion of this offering is not conditioned on the completion of the Proposed eBay Acquisition,"
+- "There can be no guarantee that we will enter into a binding agreement for the Proposed eBay Acquisition"
+- "We have not determined the specific amount of net proceeds to be used for any particular purpose."
+
+eBay stake and proposal
+- "On May 3, 2026, we submitted a non-binding proposal to acquire 100% of eBay at $125.00 per share in cash and stock."
+- "On May 12, 2026, eBay announced that its board of directors had rejected the proposal."
+- "we have acquired an additional 4,343,725 shares of eBay common stock through open-market purchases"
+- "As of December 9, 2026, we beneficially owned an aggregate of 43,390,383 shares of eBay common stock,"
+  (about 9.9% of eBay's shares outstanding, per TickerGrove)
+- "We have no binding agreement with respect to any acquisition of eBay, and there can be no assurance"
+- "As of October 31, 2026, our investment in eBay common stock represented a significant portion of our total assets."
+
+Market reaction (secondary): GameStop fell about 15% on Dec 11 and about 23% over the month to Dec 21
+(Motley Fool, Dec 11: https://www.fool.com/investing/2026/12/11/why-gamestop-stock-crashed-on-friday/ ; Yahoo/TIKR Dec 21).
+GameStop cash, equivalents and marketable securities about $5.2B at Oct 31, 2026 (TickerGrove summary:
+https://tickergrove.com/stories/gamestop-atm-offering-600-million-shares-ebay-20261210).

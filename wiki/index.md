@@ -36,7 +36,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | [DELL](tickers/DELL/DELL.md) | Active | Dell Technologies | Narrow | Low-Moderate | 2026-11-29 | 🟡 **Watch (≤$244) / Hold** — AI backlog $132B is real, but ~70% of profit sits in traditional servers priced up by memory, a margin at risk. **PW EV $433: +37% up / −59% down.** |
 | [DIS](tickers/DIS/DIS.md) | Active | The Walt Disney Company | Wide (bifurcated) | Moderate-High | 2026-11-29 | 🟡 **Watch (≤$102) / Hold** — Earnings beat every guide and the stock caught up; payouts exceed free cash flow and the streaming profit line is being retired. **PW EV $175: +37% up / −39% down.** |
 | [DKS](tickers/DKS/DKS.md) | Active | DICK'S Sporting Goods | Narrow, stable | Moderate | 2026-12-20 | 🟢 **Initiate (entry ≤$143) / Add** — the post-Q3 rally reversed with the whole group; management now calls Foot Locker range bound, but DICK'S earns all the profit. **PW EV $222: +68% up / −15% down.** |
-| [EBAY](tickers/EBAY/EBAY.md) | Active | eBay | Narrow, widening | Moderate-High | 2026-11-29 | 🟡 **Watch (≤$78) / Hold** — GMV +15% and a raised guide, but take rate −20 bp and profit growing slower than volume; the price pays 22.6× owner earnings. **PW EV $136: +20% up / −55% down.** |
+| [EBAY](tickers/EBAY/EBAY.md) | Active | eBay | Narrow, stable | Moderate-High | 2026-12-21 | 🟡 **Watch (≤$78) / Hold** — down 22% from the high on no company news; growth is intact but profit lags volume, and at 19.7× owner earnings it still misses 13%. **PW EV $136: +37% up / −48% down.** |
 | [FDX](tickers/FDX/FDX.md) | Paused | FedEx Corporation | Narrow (eroding) | Moderate | 2026-11-29 | 🟡 **Watch (≤$229) / Hold** — Adjusted EPS guide raised and Network 2.0 looks reachable, but the price assumes it; re-rating costs 4 points a year. **PW EV $394: +26% up / −41% down.** |
 | [FICO](tickers/FICO/FICO.md) | Paused | Fair Isaac | Wide, narrowing | Low-Moderate | 2026-10-27 | 🟡 **Watch (entry ≤$561) / Hold** — the mortgage-score toll that lifted EPS 42% is frozen at $10 against a $1 rival; even the Base misses 13%. **PW EV $1,033: +46% up / −46% down.** |
 | [FIG](tickers/FIG/FIG.md) | Paused | Figma | Narrow-Emerging Wide | Moderate | 2026-11-29 | 🟡 **Watch (≤$14.95) / Hold** — Revenue +43% and 131% retention, but stock comp eats the profit and AI inference squeezes margin; price implies the Base. **PW EV $27.54: +55% up / −38% down.** |
@@ -102,7 +102,7 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 | DELL | **$316.96** (11/27/26) | −46.8% | Single (A), Moderate | 🟡 **Watch (entry ≤$244) / Hold**; PW EV $433; 7.3%/yr vs 13% hurdle |
 | DIS | **$127.24** (11/27/26) | −0.2% (at 52-wk high) | Single (I), Moderate | 🟡 **Watch (entry ≤$102) / Hold**; PW EV $175; 8.1%/yr vs 13% hurdle |
 | DKS | **$131.81** (12/18/26) | **−46.1%** (~9th %ile) | **Double (A+T)** | 🟢 **Initiate / Add**; entry ≤$143; PW EV $222; 14.8%/yr vs 13% hurdle |
-| EBAY | **$113.33** (11/27/26) | −11.3% | Single (A, Moderate) | 🟡 **Watch (entry ≤$78) / Hold**; PW EV $136; 4.8%/yr vs 13% hurdle |
+| EBAY | **$99.05** (12/21/26) | −22.5% | Single (A, Moderate) | 🟡 **Watch (entry ≤$78) / Hold**; PW EV $136; 7.8%/yr vs 13% hurdle |
 | FDX | *(Paused 2026-11-29)* | — | — | — |
 | FICO | *(Paused 2026-11-29)* | — | — | — |
 | FIG | *(Paused 2026-11-29)* | — | — | — |
@@ -213,4 +213,4 @@ user-directed, Workflow C). Per-page schema-version history lives in git.
 
 ---
 
-*Last updated: 2026-12-20*
+*Last updated: 2026-12-21*

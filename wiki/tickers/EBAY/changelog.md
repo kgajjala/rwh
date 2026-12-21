@@ -4,6 +4,33 @@
 
 ---
 
+## [2026-12-21] — Price −12.6% on No Company News; GameStop 424B5 (Mode C)
+
+**Trigger**: Price $113.33 → $99.05 since the last page (−22.5% from the Nov 5 high); GameStop's Dec 10 prospectus supplement for an at-the-market sale of up to 600M shares, proceeds possibly funding part of an eBay bid.
+**Sources**: [GameStop 424B5](https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/d76227d424b5.htm) ([extract](../../../raw/EBAY/corporate-actions/2026-12-10_GameStop-424B5-ATM_EXTRACT.txt)) · [Depop CEO exit](../../../raw/EBAY/press-releases/2026-12-08_Depop-CEO-exit_TRADE-PRESS.txt) · [Iannone on CNBC, Nov 30](../../../raw/EBAY/appearances/2026-11-30_CNBC-Squawk-on-the-Street_Iannone.txt) · [Yahoo quote](https://finance.yahoo.com/quote/EBAY/) · [SOURCES.md](../../../raw/EBAY/SOURCES.md)
+
+### Scorecard
+- Core GMV without Depop (organic ≥8% Q4, ≥6% Q1) — 🟡 Pending — decided at the Q4 print, ≈Feb 24, 2027
+- Q4 non-GAAP margin ≥25.7% and FY27 op-income guide ≥6% — 🟡 Pending — Q4 print
+- International organic ≥3% in Q4 and Q1 — 🟡 Pending — Q4 print
+- GameStop 13D/A or withdrawal by year-end (carried) — 🟡 Pending — 424B5 shows 43.39M shares (≈9.9%) at Dec 9, +4.34M; no withdrawal, no binding offer
+
+### Changed
+- **Price**: $113.33 → **$99.05** (−12.6%); −22.5% from the high; market cap $43.48B
+- **GameStop**: ATM of up to 600M shares (more than its ≈505M outstanding) via Jefferies; "may include funding a portion of the cash consideration" for an eBay bid; not modeled (re-rating, unfinanced)
+- **Depop**: CEO Peter Semple leaving (Dec 8), no successor; CCO Jordan Sweetnam oversees Depop globally
+- **Insiders**: three SVPs sold ≈$0.9M near $100 on Dec 17 under August 10b5-1 plans
+- **Model**: spot only; scenarios unchanged (Bull $194 / Base $135 / Bear $51 at 30/50/20); owner P/E 22.6× → 19.7×
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $136 → $136 · **PW return/yr**: 4.8% → 7.8% (hurdle 13%) · **R/R**: 1.3 → 2.0 · **BAIT**: no change
+- **Verbs**: non-holder Watch (entry ≤$78) · holder Hold
+
+**Next trigger**: Q4 2026 print and FY27 guide, ≈Feb 24, 2027; any GameStop 13D/A or bid.
+
+---
+
 ## [2026-11-29] — Q3 2026 Print, 9% Restructuring, v7 Migration
 
 **Trigger**: 12-week window, baseline 2026-09-07. Oct 20 8-K (Q3 above guide, ~9% workforce cut); Q3 print Oct 28. Page migrated from v4.0 to a v7 full deep dive with the window as its first update note.

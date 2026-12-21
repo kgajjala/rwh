@@ -65,7 +65,7 @@
 | 4c | LYFT | Moderate (probability-fragile) | Double (B+A) | PW EV $34.76 vs. $17.24 = **+102%**; **15.1%/yr vs the 13% hurdle**; R/R 4.0:1; break-even Bear 28% vs 30% assigned. Most free cash flow is float | 🟢 **Initiate (entry ≤$18.87) / Add** | Q4 FY26 and 2027 guide — ~Feb 10, 2027 |
 | 5 | AMZN | Moderate (operating case strong, earnings quality and FCF now the constraint) | Single (I), Moderate | PW EV $389 vs. $254.12 = **+53%**; **8.9%/yr vs the 13% hurdle**; R/R 2.9:1. Trailing FCF −$42B, debt-funded capex | 🟡 **Watch (entry ≤$211) / Hold** | Q4 FY2026 — early Feb 2027; FTC trial Feb 9 |
 | 6 | LLY | Moderate | Single (A) | PW EV $1,445 vs. $1,392.38 = **+4%**; **1.2%/yr vs the 13% hurdle**; R/R 1.0:1. Multiple must fall 37×→22× | 🟡 **Watch (entry ≤$802) / Hold** | Q4 + FY2027 guide — early Feb 2027 |
-| 8c | EBAY | Moderate-High | Single (A, Moderate) | PW EV $136 vs. $113.33 = **+20%**; **4.8%/yr vs the 13% hurdle**; R/R 1.3:1. Take rate falling | 🟡 **Watch (entry ≤$78) / Hold** | GameStop 13D/A by Dec 31; Q4 ~Feb 2027 |
+| 8c | EBAY | Moderate-High | Single (A, Moderate) | PW EV $136 vs. $99.05 = **+37%**; **7.8%/yr vs the 13% hurdle**; R/R 2.0:1. Profit lags volume | 🟡 **Watch (entry ≤$78) / Hold** | GameStop 13D/A by Dec 31; Q4 ≈Feb 24, 2027 |
 | 10d | PEP | **Moderate** | **Single** (B) | PW EV $175 vs. $127.30 = **+38%** + 4.65% yield; **11.3%/yr vs the 13% hurdle**. Both Oct 8 kill criteria failed: guide cut to +1–2% core cc EPS; NA snacks revenue −0.3% despite share gains | 🟡 **Watch (entry ≤$117) / Hold** | 📅 Q4 + FY27 guide — early Feb 2027 |
 | 9e | DIS | Moderate | Single (I) | PW EV $175 vs. $127.24 = **+37%**; **8.1%/yr vs the 13% hurdle**; R/R 2.7:1. Stock at its high | 🟡 **Watch (entry ≤$102) / Hold** | Q1 FY2027 — early Feb 2027 |
 | 9f | ONON | Moderate | Double (B+A) | PW EV $57 vs. $31.79 = **+80%**; **12.5%/yr vs the 13% hurdle** (fragile); R/R 5.9:1. Q3 beat refund-flattered | 🟡 **Watch (entry ≤$31) / Hold** | Cloudsurfer 3 wide release Jan 2027; Q4 early Mar 2027 |
@@ -248,7 +248,7 @@
 | ANT | **$129.22** (12/15/26) | $15 (25%) | $120 (50%) | $241 (25%) | **~$124** | **−4% (5yr) = −0.8%/yr vs 13% hurdle; R/R 1.0:1** |
 | NXPI | **$253.19** (11/27/26) | $136 (25%) | $298 (50%) | $444 (25%) | **~$294** | **+16% (5yr); 4.6%/yr vs 13% hurdle; R/R 1.6:1** |
 | ABNB | **$179.16** (11/27/26) | $87 (25%) | $241 (50%) | $365 (25%) | **~$237** | **+32% (5yr); 5.8%/yr vs 13% hurdle; R/R 2.0:1** |
-| EBAY | **$113.33** (11/27/26) | $51 (20%) | $135 (50%) | $194 (30%) | **~$136** | **+20% (5yr); 4.8%/yr vs 13% hurdle; R/R 1.3:1** |
+| EBAY | **$99.05** (12/21/26) | $51 (20%) | $135 (50%) | $194 (30%) | **~$136** | **+37% (5yr); 7.8%/yr vs 13% hurdle; R/R 2.0:1** |
 | DKS | **$131.81** (12/18/26) | $111 (30%) | $235 (50%) | $356 (20%) | **~$222** | **+68% + 3.8% div (5yr) = 14.8%/yr vs 13% hurdle; R/R 11.0:1** |
 | LOW | **$236.46** (11/27/26) | $186 (30%) | $327 (50%) | $460 (20%) | **~$311** | **+32% (5yr); 7.7%/yr vs 13% hurdle; R/R 4.4:1** |
 | BKNG | **$150.39** (11/27/26) | $106 (30%) | $264 (50%) | $370 (20%) | **~$238** | **+58% (5yr); 10.7%/yr vs 13% hurdle; R/R 4.9:1** |

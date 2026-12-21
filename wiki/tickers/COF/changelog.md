@@ -15,7 +15,7 @@
 - No binding APR cap or routing mandate — 🟡 Pending — no bill text yet
 
 ### Changed
-- **Deal size**: EV about $1.37B is about 1.3% of COF's $102B market cap and about 1% of a year's buyback pace [Derived]; no accretion or CET1 figure was given. It does not move a scenario, a test or the buyback input, so the page is not rebuilt (CLAUDE.md §1: migration only on a material event).
+- **Deal size**: EV about $1.37B is about 1.3% of COF's $102B market cap and about 13% of a year's buyback pace (~$10.5B) [Derived]; no accretion or CET1 figure was given. It does not move a scenario, a test or the buyback input, so the page is not rebuilt (CLAUDE.md §1: migration only on a material event).
 - **Strategic read**: Capital One Auto gets a shopping front end (24M monthly shoppers, ~20,000 dealers). The risk is dealer neutrality: rival lenders on Cars.com now fund a competitor. Watch dealer churn and Capital One Auto origination share in 2027 releases.
 - **Price**: $165.24 → $170.37 (+3.1%). At the unchanged PW EV of $308, the PW return is about 14.4%/yr [Derived], still below the $182 entry.
 

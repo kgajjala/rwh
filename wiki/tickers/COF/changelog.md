@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-12-21] — M&A: Cars.com for $993M (immaterial; page unchanged)
+
+**Trigger**: Capital One agreed to buy Cars.com for $17.00 a share in cash (about $993M equity, about $1.37B EV), by tender offer, closing expected Q1 2027.
+**Sources**: [Capital One release](https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom) ([extract](../../../raw/COF/press-releases/2026-12-21_Capital-One-to-acquire-Cars-com.txt)) · [SC TO-C](https://www.sec.gov/Archives/edgar/data/927628/000119312526504398/d193636dsctoc.htm) · [Yahoo quote](https://finance.yahoo.com/quote/COF/)
+
+### Scorecard
+- Card 30+ delinquency ≤ ~4.0% at Dec 31 — 🟡 Pending — Q4 release Jan 26, 2027
+- Discover synergies at $2.5B run-rate by Q2 2027 — 🟡 Pending — the deal is outside the Discover integration and adds no read on it
+- No binding APR cap or routing mandate — 🟡 Pending — no bill text yet
+
+### Changed
+- **Deal size**: EV about $1.37B is about 1.3% of COF's $102B market cap and about 1% of a year's buyback pace [Derived]; no accretion or CET1 figure was given. It does not move a scenario, a test or the buyback input, so the page is not rebuilt (CLAUDE.md §1: migration only on a material event).
+- **Strategic read**: Capital One Auto gets a shopping front end (24M monthly shoppers, ~20,000 dealers). The risk is dealer neutrality: rival lenders on Cars.com now fund a competitor. Watch dealer churn and Capital One Auto origination share in 2027 releases.
+- **Price**: $165.24 → $170.37 (+3.1%). At the unchanged PW EV of $308, the PW return is about 14.4%/yr [Derived], still below the $182 entry.
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $308 → $308 · **PW return/yr**: 15.2% → ≈14.4% at $170.37 (hurdle 13%) · **R/R**: unchanged · **BAIT**: no change
+- **Verbs**: non-holder Initiate (≤ $182) · holder Add
+
+**Next trigger**: 📅 Q4 2026 release Jan 26, 2027 (test 1); Warren cap bill text (Jan 2027).
+
+---
+
 ## [2026-12-15] — Cost of a cap: credit access, spending, COF's exposure
 
 **Trigger**: Karthik's point that high APRs fund risk-based lending to a broader set of borrowers, so a cap tightens credit and slows spending; and his request for Thomas Sowell's views.

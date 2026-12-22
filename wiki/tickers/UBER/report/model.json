@@ -1,5 +1,5 @@
 {
- "spot": 66.63,
+ "spot": 60.92,
  "dps": 0,
  "discount_rate": 0.09,
  "hurdle": 0.13,
@@ -45,7 +45,7 @@
  "cases": {
   "Bull": {
    "role": "bull",
-   "prob": 0.2,
+   "prob": 0.15,
    "pe": 20,
    "corp_pct": 0.011,
    "tax": 0.24,
@@ -70,7 +70,7 @@
     }
    },
    "tier": "Plausible",
-   "story": "Mobility and Delivery bookings compound 13-14% to ~$520B with DH; autonomy is commercialized through Uber at 2,000+ vehicles in 2027 and a much larger ramp from 2028; operating leverage takes corporate cost to 1.25% of bookings; $2.5B-plus a year of buybacks at 20x."
+   "story": "Mobility and Delivery bookings compound 13-14% to ~$520B with DH; autonomy is commercialized through Uber at 2,000+ vehicles in 2027 and a much larger ramp from 2028 with Rivian, Lucid and others; operating leverage takes corporate cost to 1.25% of bookings; $2.5B-plus a year of buybacks at 20x."
   },
   "Base": {
    "role": "base",
@@ -82,8 +82,8 @@
    "buyback": 0.02,
    "segments": {
     "MOB": {
-     "g": 0.1,
-     "m": 0.086
+     "g": 0.09,
+     "m": 0.08
     },
     "DEL": {
      "g": 0.11,
@@ -99,11 +99,11 @@
     }
    },
    "tier": "Probable",
-   "story": "Bookings grow ~10-11% a year (from 20% today) to ~$445B with DH; Mobility margin +90 bps, Delivery +120 bps, DH to 2.5% of bookings on synergies; AV shared between Uber and owned-fleet apps; 17x, below today's ~20x."
+   "story": "Bookings grow ~9-11% a year (from 20% today); robotaxis take a growing share of US rides and hold prices down, so Mobility margin gains only ~25 bps; Delivery +120 bps, DH to 2.5% of bookings on synergies; AV shared between Uber and owned-fleet apps; 17x, a little below today's ~18x."
   },
   "Bear": {
    "role": "bear",
-   "prob": 0.3,
+   "prob": 0.35,
    "pe": 12,
    "corp_pct": 0.015,
    "tax": 0.25,

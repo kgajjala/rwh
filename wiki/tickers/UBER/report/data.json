@@ -2,17 +2,17 @@
  "meta": {
   "ticker": "UBER",
   "company": "Uber Technologies, Inc.",
-  "title": "Uber: Twenty Percent Growth, Down 28%",
-  "dek": "Bookings have grown 20% for five straight quarters, free cash flow is a record, and the stock is 28% off its high. What does $67 assume about autonomy, driver supply and a debt-funded Delivery Hero?",
-  "date": "2026-11-29",
-  "date_long": "November 29, 2026",
+  "title": "Uber: Twenty Percent Growth, and Who Owns the Robotaxi",
+  "dek": "Bookings have grown 20% for five straight quarters and free cash flow is a record, yet in December the stock had its longest losing streak ever as Waymo and Tesla scaled up. What does $61 assume about who keeps the American ride?",
+  "date": "2026-12-22",
+  "date_long": "December 22, 2026",
   "status": "Active",
-  "price": 66.63,
-  "price_note": "Nov 27, 2026 close (early close), cross-checked on StockAnalysis",
+  "price": 60.92,
+  "price_note": "Dec 22, 2026 close (+0.8% on the day; low close $57.61 on Dec 15)",
   "price_url": "https://finance.yahoo.com/quote/UBER/",
   "range52": [
-   63.29,
-   92.78
+   56.13,
+   88.24
   ],
   "type": "Two-sided marketplace: mobility, delivery, freight",
   "stage": "Scaling",
@@ -28,24 +28,24 @@
   "report_path": "../UBER.md"
  },
  "verdict": {
-  "sentence": "Bookings still grow 20% and free cash flow is a record $10.4B, but the stock is down 28% on a Mobility supply miss, an unproven AV take rate and a debt-funded Delivery Hero; the probability-weighted case pays [[pw_return]] a year against the 13% hurdle, with a thin and fragile margin.",
+  "sentence": "Bookings still grow 20% and free cash flow is a record $10.4B, but Waymo and Tesla are now taking US rides on their own apps and I value Uber lower for it; at [[price]] the probability-weighted case pays [[pw_return]] a year, a thin and fragile margin over the 13% hurdle.",
   "non_holder": {
    "emoji": "🟢",
    "verb": "Initiate (≤[[entry]], fragile)"
   },
   "holder": {
-   "emoji": "🟢",
-   "verb": "Add"
+   "emoji": "🟡",
+   "verb": "Hold (add only if the February tests pass)"
   },
   "breaks_if": "Q4 Mobility gross bookings grow below ~15% in constant currency with segment margin under 7.5%, or Q4 repurchases stay under $1B while another acquisition above $2B is announced.",
   "multiple_label": "FY26E non-GAAP P/E",
-  "multiple": "≈20×",
+  "multiple": "≈18×",
   "bait": "Triple (B+A+I)",
-  "moat": "Wide, widening",
-  "next": "Feb 2027 (Q4)",
+  "moat": "Wide; narrowing in US rides, stable elsewhere",
+  "next": "Early Feb 2027 (Q4, tests 1 and 2)",
   "price_implies": "~[[Priced-in.cagr]] EPS growth"
  },
- "call": "The market has priced Uber as if the 35% EPS growth of the last quarter will fade to about [[Priced-in.cagr]] a year: at $66.63 a 7.7% trailing free-cash-flow yield and 17 times 2031 EPS earns 9% on EPS of about [[Priced-in.eps]]. The business has just delivered a fifth quarter of 20% bookings growth, record margins in Mobility (8.0%) and $10.4B of free cash flow, and two senior executives bought $15M of stock in September. What the market is right about is the stack: Mobility growth missed Uber's plan by one to two points on driver supply, nobody knows what an AV trip pays Uber, and repurchases fell from $3.0B to $0.75B while Delivery Hero, ezCater and the AV fleet take the cash. Probability-fragile: break-even Bear odds are [[breakeven_bear]] against the 30% I assign, and the Q4 print (tests 1 and 2) settles it. The PW case returns [[pw_return]] a year and clears 13% at or below [[entry]].",
+ "call": "The market has priced Uber as if the 35% EPS growth of the last quarter will fade to about [[Priced-in.cagr]] a year: at [[price]], an 8.4% trailing free-cash-flow yield, a 17 times exit earns 9% on 2031 EPS of about [[Priced-in.eps]], halfway between my Bear and my Base. The business has just delivered a fifth quarter of 20% bookings growth, record margins in Mobility (8.0%) and $10.4B of free cash flow, and two senior executives bought $15M of stock in September. What the market is right about is US rides: Waymo has nearly doubled its weekly trips since March, Tesla prices more than 20% below UberX, and Uber's CFO says a trip moved from a driver to a robot goes from profitable to unprofitable today. My Base now has Mobility growing 9% a year with almost no margin gain, and the Bear carries 35%. What it may have wrong is the size: US rides are about a fifth of Uber's value by Wells Fargo's estimate, and Waymo's share stopped rising in its oldest cities this year. Probability-fragile: break-even Bear odds are [[breakeven_bear]], four points above my own, and the Q4 print (tests 1 and 2) is the first evidence. The PW case returns [[pw_return]] a year and clears 13% at or below [[entry]].",
  "tests": [
   {
    "claim": "That the buyback pause is temporary and the acquirer pivot stops at Delivery Hero.",
@@ -60,10 +60,10 @@
   {
    "claim": "That the Mobility supply shortfall is a spending problem, not a demand or take-rate problem.",
    "test": "Q4 Mobility gross bookings growth of at least 17% in constant currency (the Q3 pace, as guided) with segment margin at or above 8.0%, and ~700 driverless vehicles live on Uber at December 31.",
-   "if_fail": "Base FY2031 EPS cut to ≈$7.25, about 15% (Mobility growth near 8%, margin stuck at 8%): PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr → **[[test2.verb]]**, entry [[test2.entry]].",
+   "if_fail": "Base FY2031 EPS cut to ≈$6.85, about 12% (Mobility growth near 7%, margin near 7%): PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr → **[[test2.verb]]**, entry [[test2.entry]].",
    "shift": {
     "case": "Base",
-    "eps": 7.25
+    "eps": 6.85
    }
   },
   {
@@ -78,6 +78,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-22",
+   "title": "Robotaxis arrive in the estimates: a lower Base, a likelier Bear, and a Hold for owners",
+   "file": "updates/2026-12-22.md",
+   "scorecard": [
+    {
+     "test": "Q4 repurchases of at least $1.0B and no new acquisition above $2B",
+     "result": "pending",
+     "evidence": "the CFO repeated on Nov 18 that Uber wants to return about half of free cash flow, which is about $1.3B a quarter `[Derived]`; no new deal and no 8-K since Nov 4"
+    },
+    {
+     "test": "Q4 Mobility bookings up at least 17% in constant currency, margin at or above 8.0%, ~700 driverless vehicles at Dec 31",
+     "result": "pending",
+     "evidence": "the CFO expects Q4 supply growth close to Q3's 17%; vehicle count unconfirmed. Early February decides"
+    },
+    {
+     "test": "Delivery Hero cleared in the major markets by the Q1 2027 print, terms unchanged, leverage below 2×",
+     "result": "pending",
+     "evidence": "harder: Australia denied a waiver and opened a review on Dec 16, and COMESA extended its own to May 14, 2027. Close was always guided to H2 2027"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "title": "Q3 print, Delivery Hero at 87%, and a stock at its low: migrated to the deep-dive format",
@@ -344,7 +366,7 @@
    "rows": [
     [
      "Fully driverless vehicles on Uber",
-     "Waymo in the US; WeRide, Baidu and Pony.ai abroad (count not disclosed)",
+     "Waymo in Austin and Atlanta, exclusive to Uber until January 2028; WeRide, Baidu and Pony.ai abroad (count not disclosed)",
      "**~700**",
      "**>2,000**, about half US",
      "“tens of thousands” (CEO); “10,000-plus territory” (CFO)"
@@ -1202,8 +1224,8 @@
     ],
     [
      "Trend",
-     "**Widening**, with a Mobility supply watch",
-     "Category position at all-time highs in the UK, France and Türkiye; share up in mature AV markets; but Q3 showed supply, not demand, is the constraint in Brazil, India and Canada"
+     "**Narrowing in US rides; stable elsewhere**",
+     "Against: Waymo at ≈15–16% of ride-hail dollars in its oldest cities and 15 cities now, Tesla more than 20% cheaper in Austin, both on their own apps. For: Waymo's share there slipped between January and June 2026 (Yipit), and Uber's position is at highs in the UK, France and Türkiye"
     ],
     [
      "Profit pool",
@@ -1229,14 +1251,14 @@
     [
      "**Waymo**",
      "Robotaxi, US",
-     "Own app; partner on Uber in Austin, Atlanta and Phoenix; reported to operate independently there from January 2028",
+     "Own app in most of its 15 cities; 925,000+ rides a week and 7,000+ vehicles (Dec 22, 2026); on Uber only in Austin and Atlanta until January 2028",
      "The bypass risk made concrete, and Uber's proof that AV operators want its demand"
     ],
     [
      "**Tesla**",
      "Robotaxi",
-     "First-party fleet; low-teens trips per vehicle per day in new markets ([TSLA](../TSLA/TSLA.md))",
-     "A vertically integrated owner with no reason to share take rate"
+     "First-party fleet in 8 metros, driverless in part of Texas and Florida; 1,841 vehicles registered in Texas (Nov 26); fares more than 20% below UberX in Austin and $5 flat in Miami ([TSLA](../TSLA/TSLA.md))",
+     "The larger threat: it can earn ≈$9 on a $23 trip that earns human rideshare ≈$3 (Wells Fargo) `[Estimate]`, so it can keep cutting price"
     ],
     [
      "**DoorDash + Instacart**",
@@ -1307,11 +1329,11 @@
      "Mobility growth below 15% cc in Q4, or segment margin below 7.5% (test 2)"
     ],
     [
-     "⚠️ **AV take rate and bypass**: Waymo and Tesla own apps; Waymo reported independent in Austin and Atlanta from Jan 2028",
+     "⚠️ **AV bypass and price**: Waymo and Tesla on their own apps, 2% of US rides in 2026 and 13% by 2028 (Wells Fargo) `[Analyst consensus]`; Waymo leaves Uber's app in Austin and Atlanta from Jan 2028",
      "High",
-     "Med-Low",
-     "Partly: much of the de-rating",
-     "AV trips on Uber paying under ~20% of fare, or a partner leaving a market Uber still serves"
+     "Med",
+     "**Mostly**: the price implies [[implied_bear]] Bear odds",
+     "US Mobility bookings growth under 8%, or AV trips on Uber paying under ~20% of fare"
     ],
     [
      "⚠️ **Buyback diverted**: Q2 $0.51B, Q3 $0.75B; $1.5B UK VAT, DH, ezCater, vehicles on balance sheet",
@@ -1376,6 +1398,11 @@
      "Scores the old tests"
     ],
     [
+     "✅ Dec 8–21",
+     "Six rating or target cuts on robotaxi competition; Waymo passes 925,000 rides a week",
+     "Base and odds cut"
+    ],
+    [
      "✅ Nov 24",
      "Delivery Hero additional acceptance period ends; ~87.13% secured",
      "Test 3 progress"
@@ -1407,7 +1434,7 @@
     ],
     [
      "📅 Jan 2028",
-     "Waymo reported to operate independently in Austin and Atlanta",
+     "Waymo exclusivity on Uber ends in Austin and Atlanta",
      "The take-rate question becomes live"
     ]
    ],
@@ -1421,7 +1448,7 @@
    "rows": [
     [
      "Analysts",
-     "Consensus Buy (50 analysts), average target $98 per StockAnalysis; TipRanks Strong Buy (20 Buy, 3 Hold), target $103; UBS $107 on supply recovery `[Analyst consensus]`"
+     "Six cuts between Dec 8 and 21: MoffettNathanson to Neutral ($82), Arete to Sell ($46), Wells Fargo to Equal Weight ($64); Guggenheim $110, Jefferies $90 and Truist $94 stay Buy. Median target $94.50 of 16 recent; 42 of 53 analysts still at Buy or better (CNBC) `[Analyst consensus]`"
     ],
     [
      "Short interest",
@@ -1433,7 +1460,7 @@
     ],
     [
      "BAIT",
-     "Triple (B+A+I), T Weak: a stock at the 52-week low with the CEO buying (B); free cash flow yield 7.7% against 20% bookings growth (A); the supply and take-rate details are in the transcript (I); price below every trend line (T)"
+     "Triple (B+A+I), T Weak: a record nine-day losing streak, with the CEO a buyer in September (B); free cash flow yield 8.4% against 20% bookings growth (A); the supply and take-rate details are in the transcript (I); price below every trend line (T)"
     ]
    ],
    "note": "Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/uber/statistics/), [SecForm4](https://www.secform4.com/insider-trading/1543151.htm) (aggregator; Form 4 XML not read), [TipRanks](https://www.tipranks.com/news/uber-stock-rises-premarket-after-locking-down-87-13-stake-in-delivery-hero), [24/7 Wall St](https://247wallst.com/cards/uber-q3-2026-earnings-uber-01m6k6trxhjn4rq4qdym9215wx). Built with Claude."
@@ -1446,8 +1473,8 @@
   "note": "Annual return = price change to the FY2031 value plus today's [[yield]] dividend yield. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved along the Bear to Base path at a 17× exit. Source: author's model. Built with Claude."
  },
  "return_math": {
-  "epv": "$41–45 per share (owner earnings of $7.9B in FY2025 and ≈$8.4B trailing, i.e. free cash flow less stock compensation, ÷ 9%, on 2.05–2.12B shares). Roughly a third of the price pays for growth; the Bear ($42) is at the floor because it keeps profit flat rather than shrinking it.",
-  "base_rate": "The Bull's ≈12.9% nominal bookings CAGR (≈10.5% real) is reached by about 10% of companies above $50B of sales over five years; the Base's ≈10% nominal (≈7.5% real) by about 20% (interpolating the ≥5% and ≥10% columns), and part of it is acquired (Delivery Hero). Bookings have grown 20% a year, which is why the Bull gets 20% and the Bear 30% ([`compounding.md`](../../../wiki/frameworks/compounding.md)).",
+  "epv": "$41–45 per share (owner earnings of $7.9B in FY2025 and ≈$8.4B trailing, i.e. free cash flow less stock compensation, ÷ 9%, on 2.05–2.12B shares). A little under a third of the price pays for growth; the Bear ($42) is at the floor because it keeps profit flat rather than shrinking it.",
+  "base_rate": "The Bull's ≈12.9% nominal bookings CAGR (≈10.5% real) is reached by about 10% of companies above $50B of sales over five years; the Base's ≈9.5% nominal (≈7% real) by about 20% (interpolating the ≥5% and ≥10% columns), and part of it is acquired (Delivery Hero). Bookings have grown 20% a year, but a new kind of competitor is why the Bull gets only 15% and the Bear 35% ([`compounding.md`](../../../wiki/frameworks/compounding.md)).",
   "year_ten": "Still growing in the Base: eligible-population penetration in the top 10 markets is ~10%, sparse US markets under 10%, and Delivery Hero markets are early; if owned-fleet apps win the premium urban pool the 17× terminal multiple would be generous.",
   "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Confidence note (Edge): I cannot judge what an autonomous trip will pay Uber or how fast partners scale; the Bear and Bull carry that uncertainty. Built with Claude."
  },

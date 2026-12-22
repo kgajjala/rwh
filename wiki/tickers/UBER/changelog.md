@@ -1,5 +1,31 @@
 # UBER Changelog
 
+## [2026-12-22] — Robotaxi evidence and a cluster of downgrades (Mode B update)
+
+**Trigger**: six rating or target cuts Dec 8–21 on robotaxi competition (three downgrades in four days); Waymo's year-end data (Dec 22); CFO at Morgan Stanley (Nov 18). Stock $66.63 → $60.92 (Dec 22 close, [Yahoo](https://finance.yahoo.com/quote/UBER/)), low close $57.61 on Dec 15.
+**Sources**: `raw/UBER/analyst-reports/2026-12_robotaxi-downgrades_extract.md`, `raw/UBER/appearances/2026-11-18_MorganStanley-TMT_Krishnamurthy_and_Dec_Khosrowshahi_extract.md`. EDGAR list read: no 8-K since Nov 4. Form 4s of Dec 18 not opened (gap).
+
+### Scorecard
+- Q4 repurchases ≥$1.0B, no new deal >$2B — 🟡 Pending — CFO: about half of FCF to be returned (≈$1.3B a quarter `[Derived]`)
+- Q4 Mobility ≥17% cc, margin ≥8.0%, ~700 driverless vehicles — 🟡 Pending — print early February 2027
+- Delivery Hero cleared by the Q1 2027 print — 🟡 Pending — ACCC review opened Dec 16; COMESA extended to May 14, 2027
+
+### Changed
+- Base Mobility growth 10% → 9%, 2031 margin 8.6% → 8.0%: robotaxis at a quarter to a third of US rides by 2031, half of them taken from ride-hailing `[Estimate]`. Base value $144 → $133.
+- Odds 20/50/30 → 15/50/35: Uber's partners scale in 2028 and after, Waymo and Tesla now.
+- Moat trend: widening → narrowing in US rides, stable elsewhere.
+- Test 2 consequence rescaled to the new Base (EPS ≈$6.85).
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $133 → $117 · **PW return/yr**: 14.9% → 14.0% (hurdle 13%) · **R/R**: 7.1 → 9.6 · **BAIT**: Triple (B+A+I) held
+- Probability-fragile: break-even Bear 39% vs 35% assigned; price implies 55%.
+- **Verbs**: non-holder 🟢 Initiate (≤$64, fragile) · holder 🟡 Hold (was Add)
+
+**Next trigger**: 📅 Q4 print, early February 2027 (tests 1 and 2).
+
+---
+
 ## [2026-11-29] — Q3 2026 print · Delivery Hero at 87% · migrated v5.0 → v7.0
 
 **Trigger**: [Q3 2026 results](https://seekingalpha.com/pr/20712391) and [10-Q](https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000041/uber-20260930.htm) (Nov 4); Delivery Hero additional acceptance period closed Nov 24 at ~87.13% ([Yahoo](https://finance.yahoo.com/markets/stocks/articles/uber-secures-approximately-87-delivery-084500592.html)); ezCater agreement (Oct 5); September open-market insider purchases. Window Sep 7 → Nov 29. Material event on a v5 page, so done as a v7 full deep dive.

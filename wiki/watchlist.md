@@ -61,7 +61,7 @@
 |------|--------|-----------|--------------|-----------------------------|--------------------------------------|---------------|
 | 4 | MSFT | Moderate | **Quadruple (B+A+T-Strong, I-Mod)** | PW EV $664 vs. $492.85 = **+35%**; **6.9%/yr vs the 13% hurdle**; R/R 2.4:1. Capex 35% of revenue, $329B leases not started | 🟡 **Watch (entry ≤$373) / Hold** | Q2 FY2027 — late Jan 2027 |
 | 4b | NVDA | Moderate | Double (B+A) | PW EV **$282** (5-yr) vs. $134.93 = **+109%** + 0.7% div = **16.6%/yr**, over the 13% hurdle; R/R **12.8:1**; break-even Bear 45% vs 30% assigned | 🟢 **Initiate (≤$158) / Add** | Export bill signing; Q4 FY2027 **~Feb 24, 2027**: FY2028 outlook ≥70% and DSO ≤70 (test 1); hyperscale growth; GM ≥71% |
-| 4b | UBER | **High** (capital-allocation pivot is the open test) | Triple (B+A+I; T Weak) | PW EV $133 vs. $66.63 = **+100%**; **14.9%/yr vs the 13% hurdle** (fragile); R/R 7.1:1 | 🟢 **Initiate (entry ≤$72) / Add** | Q4 — Feb 2027; Delivery Hero close H2 2027 |
+| 4b | UBER | **Moderate** (robotaxi share is the open question) | Triple (B+A+I; T Weak) | PW EV $117 vs. $60.92 = **+93%**; **14.0%/yr vs the 13% hurdle** (fragile); R/R 9.6:1 | 🟢 **Initiate (entry ≤$64) / 🟡 Hold** | Q4 — early Feb 2027; Delivery Hero close H2 2027 |
 | 4c | LYFT | Moderate (probability-fragile) | Double (B+A) | PW EV $34.76 vs. $17.24 = **+102%**; **15.1%/yr vs the 13% hurdle**; R/R 4.0:1; break-even Bear 28% vs 30% assigned. Most free cash flow is float | 🟢 **Initiate (entry ≤$18.87) / Add** | Q4 FY26 and 2027 guide — ~Feb 10, 2027 |
 | 5 | AMZN | Moderate (operating case strong, earnings quality and FCF now the constraint) | Single (I), Moderate | PW EV $389 vs. $254.12 = **+53%**; **8.9%/yr vs the 13% hurdle**; R/R 2.9:1. Trailing FCF −$42B, debt-funded capex | 🟡 **Watch (entry ≤$211) / Hold** | Q4 FY2026 — early Feb 2027; FTC trial Feb 9 |
 | 6 | LLY | Moderate | Single (A) | PW EV $1,445 vs. $1,392.38 = **+4%**; **1.2%/yr vs the 13% hurdle**; R/R 1.0:1. Multiple must fall 37×→22× | 🟡 **Watch (entry ≤$802) / Hold** | Q4 + FY2027 guide — early Feb 2027 |
@@ -281,7 +281,7 @@
 | CPNG | **$16.33** (11/27/26) | $7.50 (35%) | $19.27 (45%) | $34.50 (20%) | **~$19.20** | **+18% (5yr); 3.3%/yr vs 13% hurdle; R/R 2.1:1** |
 | TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |
 | DELL | **$316.96** (11/27/26) | $130 (30%) | $479 (45%) | $717 (25%) | **~$433** | **+37% (5yr); 7.3%/yr vs 13% hurdle; R/R 2.1:1** |
-| UBER | **$66.63** (11/27/26) | $42 (30%) | $144 (50%) | $243 (20%) | **~$133** | **+100% (5yr); 14.9%/yr vs 13% hurdle; R/R 7.1:1** |
+| UBER | **$60.92** (12/22/26) | $42 (35%) | $133 (50%) | $243 (15%) | **~$117** | **+93% (5yr); 14.0%/yr vs 13% hurdle; R/R 9.6:1** |
 | LYFT | **$17.24** (12/1/26) | $6.19 (30%) | $33.45 (50%) | $61.70 (20%) | **~$34.76** (incl. $3.84 optionality) | **+102% (5yr); 15.1%/yr vs 13% hurdle; R/R 4.0:1** |
 | COF | **$165.24** (12/15/26) | $140 (30%) | $324 (50%) | $520 (20%) | **~$308** | **+86% (5yr) + 1.9% div; 15.2%/yr vs 13% hurdle; R/R 14.1 (flattered)** |
 | CRM | **$192.37** (12/2/26) | $131 (35%) | $332 (45%) | $592 (20%) | **~$323** (incl. $8.80 optionality) | **+68% (5yr); 11.8%/yr vs 13% hurdle; R/R 6.5:1** |

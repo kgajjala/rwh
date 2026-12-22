@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-12-22] — Flight 16 double catch, Tesla talks end, Apollo lease signed (Mode B update)
+
+**Trigger**: Starship Flight 16 (Dec 21–22); Tesla merger talks ended (Dec 7); Apollo master lease ([8-K, Dec 4](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm)). Stock $133.59 → $150.35 (Dec 22 close, [Yahoo](https://finance.yahoo.com/quote/SPCX/)).
+**Sources**: `raw/SPCX/filings/2026-12_events_extract.md`.
+
+### Scorecard
+- Compute pricing holds through the build — 🟡 Pending — Q4 print late January 2027
+- Build funds itself without cheap equity — 🟡 Pending — lease of up to ≈$51.3B at 8.28%, no stock sold
+- Both stages caught and a ship reflown by Jun 30, 2027 — 🟡 Pending — both caught; only the reflight is left
+
+### Changed
+- Tesla merger premium line removed (was 65% × −$8 = −$5.2 a share).
+- Test 3 narrowed to the reflight. Case values and odds unchanged; the Base value ($146) is now below spot, so the Base earns nothing.
+- Gift of one share each by SpaceX and Musk to 9.2M children's accounts: under 0.1% of shares from the company, immaterial.
+
+### Status
+- **Thesis**: Strengthened slightly (merger cost gone, Starship recovery proven); price rose more
+- **PW EV**: $220 → $226 · **PW return/yr**: 10.5% → 8.5% (hurdle 13%) · **R/R**: 3.6 → 2.9 · **BAIT**: unchanged (Single, I)
+- **Verbs**: non-holder 🟡 Watch (entry ≤$122) · holder 🟡 Hold
+
+**Next trigger**: 📅 Q4 print late Jan 2027 (test 1); Flight 17.
+
+---
+
 ## [2026-11-29] — Flight 15 ship catch, Apollo $40B GPU lease, price -9.6%
 
 **Trigger**: Starship Flight 15 (Nov 13-14); [8-K Oct 26](https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm) Apollo finance-lease commitment; Nov 4 director resignation ([8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm)).

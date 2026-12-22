@@ -3,16 +3,16 @@
   "ticker": "ANT",
   "company": "Anthropic, PBC",
   "title": "Anthropic: Ten Times a Year, Priced for Forever",
-  "dek": "Revenue went from $41 million in 2023 to $17 billion in one quarter of 2026, and the stock is up 56% from its record $83 IPO in four weeks. At $129 the market is worth about $2 trillion fully diluted. Is that paying for the business Anthropic is, or for the one it has to become?",
-  "date": "2026-12-16",
-  "date_long": "December 16, 2026",
+  "dek": "Revenue went from $41 million in 2023 to $17 billion in one quarter of 2026, and the stock is up 66% from its record $83 IPO in five weeks. At $138 the company is worth about $2.2 trillion fully diluted. Is that paying for the business Anthropic is, or for the one it has to become?",
+  "date": "2026-12-22",
+  "date_long": "December 22, 2026",
   "status": "Active",
-  "price": 129.22,
-  "price_note": "Dec 15, 2026 close (+4.9% on the day the first lockup expired; intraday record $131.84); ≈$1.73T on 13.37B shares outstanding, ≈$2.05T on ≈15.9B fully diluted `[Derived]`",
+  "price": 137.85,
+  "price_note": "Dec 22, 2026 close (−7.2% on the day; record close $155.07 on Dec 18); ≈$1.84T on 13.37B shares outstanding, ≈$2.19T on ≈15.9B fully diluted `[Derived]`",
   "price_url": "https://finance.yahoo.com/quote/ANT/",
   "range52": [
    73.85,
-   131.84
+   155.99
   ],
   "type": "Frontier AI model lab selling tokens (API) and seats (Claude subscriptions, Claude Code) to enterprises",
   "stage": "Early growth (hypergrowth, just past break-even on an adjusted basis)",
@@ -28,7 +28,7 @@
   "report_path": "../ANT.md"
  },
  "verdict": {
-  "sentence": "Anthropic is the fastest-growing large company I have seen, but at [[price]] the market already pays for more than my Bull case's earnings at a normal return; my probability-weighted value is [[pw_ev]], a [[pw_return]] annual return against the 13% hurdle, so the price that earns the hurdle is [[entry]]: Watch / Trim, with the holder verb right at the line between Hold and Trim.",
+  "sentence": "Anthropic is the fastest-growing large company I have seen, but at [[price]] the market already pays for more than my Bull case's earnings at a normal return; my probability-weighted value is [[pw_ev]], a [[pw_return]] annual return against the 13% hurdle, so the price that earns the hurdle is [[entry]]: Watch / Trim, with the price about a tenth above the line where Hold becomes Trim.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (Initiate ≤[[entry]])"
@@ -39,11 +39,11 @@
   },
   "breaks_if": "Q4 2026 revenue, reported around February 2027, comes in under $19B (Q3 was $17.0B); compute and infrastructure stay at or above 58% of revenue for two more quarters; or the disclosed revenue lost to price cuts and discounts passes $1.5B in a quarter. Each says either demand is slowing or tokens are getting cheaper faster than compute, and each moves 10–15 points from Base to Bear. On the other side, two quarters of 35%+ sequential growth with compute falling toward 50% of revenue would move points toward the Bull.",
   "multiple_label": "EV/Sales",
-  "multiple": "≈23× Q4 2026 run-rate (≈$84B `[Estimate]`) · ≈18× FY2027 consensus revenue (≈$112B `[Analyst consensus]`, derived)",
+  "multiple": "≈25× Q4 2026 run-rate (≈$84B `[Estimate]`) · ≈16× FY2027 consensus revenue (≈$133B `[Analyst consensus]`)",
   "compounding": "n/m (loss-making base year; revenue/share ≈+40%/yr in the Base)",
   "bait": "None (B Weak, A Weak, I Weak, T Moderate)",
   "moat": "Narrow and unproven: scale in compute and talent, rising switching costs in coding; trend unclear",
-  "next": "Nasdaq-100 entry Dec 21 · lockup releases Jan 5, Jan 19, Feb 2 · first earnings (Q4 2026) ~Feb 2027 (tests 1–3)",
+  "next": "Lockup releases Jan 5, Jan 19, Feb 2 · first earnings (Q4 2026) ~Feb 2027 (tests 1–3)",
   "price_implies": "more than my Bull (FY2031 EPS ≈[[Priced-in.eps]] for 10%/yr)"
  },
  "call": "The market is pricing Anthropic as if the Bull case is the floor. At [[price]], a plain 10% return needs FY2031 earnings of about [[Priced-in.eps]] a share at 28 times, more than my Bull case of [[Bull.eps]], which already has revenue near $486 billion and the 35% adjusted operating margin the CFO calls a long-term goal. What the price has right is the growth: revenue grew roughly tenfold in each of the last two years, Q3 2026 revenue was $17.0 billion, and net revenue retention was about 900%. What I think it has wrong is the cost of keeping that growth. Anthropic has signed about $900.9 billion of compute and lease commitments, compute ate 58% of revenue in Q3, up from 48% in Q2, and revenue lost to price cuts was already about $600 million a quarter. Weighted 25/50/25, the value is [[pw_ev]] and the return [[pw_return]] against the 13% hurdle, so the hurdle price is [[entry]]. No Bear probability makes it work: even with zero weight on the Bear, the Bull and Base together fall short of 13%. The compounding rate is not meaningful from a near-zero earnings base, and the whole Base return depends on the multiple holding at 28 times. The number that settles it is the February print: revenue and the compute share of revenue.",
@@ -80,6 +80,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-22",
+   "title": "Index buying to a record and back, Claude 5.6, and a block on pretraining research",
+   "file": "updates/2026-12-22.md",
+   "scorecard": [
+    {
+     "test": "Q4 2026 revenue of at least $19B and Q1 2027 of at least $22B",
+     "result": "pending",
+     "evidence": "no company figure. Consensus is about $20.6–21.8B for Q4 `[Analyst consensus]`; SemiAnalysis expects holidays to take about 5% off Q4 usage revenue"
+    },
+    {
+     "test": "Compute at or below 55% of revenue and adjusted operating margin at or above 12% in Q4 or Q1",
+     "result": "pending",
+     "evidence": "nothing new; Claude 5.6 launched at unchanged prices"
+    },
+    {
+     "test": "Revenue lost to price cuts under $1.5B a quarter, and no new compute commitment above $100B without matching revenue",
+     "result": "pending",
+     "evidence": "list prices held at the 5.6 launch; the reported chip financing is about $17B, well under the line"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "title": "Initiation: IPO at $83, record $17.0B quarter, first lockup passes without selling",
@@ -510,7 +532,7 @@
     [
      "Safety would not slow the company down",
      "IPO roadshow video, Nov 2026",
-     "Mixed: a six-week delay to pretraining the next model and a 14-day wait before training successors; CEO backed a conditional global pause on Dec 6"
+     "Mixed: the next pretraining run delayed at least six weeks and a 14-day wait before training successors; CEO backed a conditional global pause on Dec 6; Opus 5.6 (Dec 21) hands pretraining-research requests to an older model"
     ]
    ],
    "note": "Anthropic has no multi-year shareholder letters or investor day; the ledger uses roadshow claims. Sources: [Dimon conversation transcript](https://singjupost.com/transcript-anthropic-ceo-dario-amodei-in-conversation-with-jamie-dimon-ipo-roadshow/), [TechFlow](https://www.techflowpost.com/en-US/article/35267), [Crypto Briefing on the pause](https://cryptobriefing.com/anthropic-shares-fall-amodei-global-ai-pause/)."
@@ -830,9 +852,9 @@
    ],
    "rows": [
     [
-     "📅 Dec 21, 2026",
+     "✅ Dec 21, 2026",
      "Nasdaq-100 inclusion",
-     "Index buying; context, not a reason"
+     "Index buying drove the $155.07 record on Dec 18; the stock fell 11% in the two sessions after. Context, not a reason"
     ],
     [
      "📅 Jan 5, Jan 19, Feb 2, 2027",
@@ -865,7 +887,7 @@
    "rows": [
     [
      "Price",
-     "$129.22 close Dec 15, 2026; IPO $83 on Nov 19 (opened $111.50); lowest close $81.91 on Nov 24; record close before that $126 on Dec 4; −8% on Dec 7 after the CEO backed a conditional global pause"
+     "$137.85 close Dec 22, 2026; record close $155.07 on Dec 18 (+12.8% that day) as index funds bought ahead of the Nasdaq-100; IPO $83 on Nov 19 (opened $111.50); lowest close $81.91 on Nov 24; −8% on Dec 7 after the CEO backed a conditional global pause"
     ],
     [
      "Analysts",
@@ -922,7 +944,7 @@
   "note": "FY2026 is the base year (≈$54.2B of revenue: $33.24B reported for nine months plus ≈$21B for Q4 `[Estimate]`). Operating margin is GAAP, after SBC, and excludes fair-value marks on notes, derivatives and SAFEs, which ended with the IPO. Other income is interest on cash `[Estimate]`. Diluted shares ≈15.9B `[Derived]`: 13.37B outstanding plus options and unvested RSUs."
  },
  "scenarios": {
-  "note": "Competence is Outside, so Bull and Bear each carry 25% and Base 50%. A single constant growth rate per case understates FY2027 revenue (consensus ≈$112B) and overstates the later years; the FY2031 endpoint is what the value uses. Segment margins are author's estimates `[Estimate]`."
+  "note": "Competence is Outside, so Bull and Bear each carry 25% and Base 50%. A single constant growth rate per case understates FY2027 revenue (consensus ≈$133B) and overstates the later years; the FY2031 endpoint is what the value uses. Segment margins are author's estimates `[Estimate]`."
  },
  "return_math": {
   "compounding": "Not meaningful: FY2026 EPS is near zero (≈[[Base.eps0]]), so per-share growth from it is arithmetic, not compounding. Revenue per share grows about 40% a year in the Base. The Base returns [[Base.return]] a year: the business grows into the price, and the price does not grow.",

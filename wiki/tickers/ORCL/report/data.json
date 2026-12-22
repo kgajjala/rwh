@@ -3,12 +3,12 @@
   "ticker": "ORCL",
   "company": "Oracle Corporation",
   "title": "Oracle: The Database Company That Borrowed to Rent GPUs",
-  "dek": "Fifteen months ago the backlog quadrupled and the stock added $250 billion in a day. Since then the backlog has stopped growing, free cash flow is minus $30 billion in six months, and the stock is back where it was in mid-2023. Is $99 paying for the debt or for the database?",
-  "date": "2026-12-15",
-  "date_long": "December 15, 2026",
+  "dek": "Fifteen months ago the backlog quadrupled and the stock added $250 billion in a day. Since then the backlog has stopped growing, free cash flow is minus $30 billion in six months, and the stock has less than half its peak value left even after a fast 20% bounce. Is $118 paying for the debt or for the database?",
+  "date": "2026-12-22",
+  "date_long": "December 22, 2026",
   "status": "Active",
-  "price": 98.6,
-  "price_note": "Dec 14, 2026 close (+1.5% on the day, before the Q2 FY2027 print after the bell; $101.40 overnight); market cap ≈$307B",
+  "price": 118.06,
+  "price_note": "Dec 22, 2026 close (−2.4% on the day; +20% since the $98.60 close on Dec 14, before the Q2 FY2027 print); market cap ≈$368B `[Derived]`",
   "price_url": "https://finance.yahoo.com/quote/ORCL/",
   "range52": [
    92.27,
@@ -28,7 +28,7 @@
   "report_path": "../ORCL.md"
  },
  "verdict": {
-  "sentence": "Oracle is priced as if the AI backlog is a third likely to fail, which is about my view; on my probability-weighted case it returns [[pw_return]] a year at [[price]], a hair under the 13% hurdle, so the price that earns the hurdle is [[entry]], almost exactly today's: Watch / Hold, and probability-fragile.",
+  "sentence": "The database funds a debt-heavy AI build whose backlog leans on one customer; after a 20% rally in six sessions the probability-weighted case returns [[pw_return]] a year at [[price]], well short of the 13% hurdle, and the price that earns it is [[entry]]: Watch / Hold.",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (Initiate ≤[[entry]])"
@@ -37,19 +37,19 @@
    "emoji": "🟡",
    "verb": "Hold"
   },
-  "breaks_if": "Current RPO in the Q2 10-Q comes in well short of the ≈80% jump analysts expect, or total RPO is still below $650B at the Q3 print; Oracle raises equity or hybrid capital beyond the $20B cap or loses its investment-grade rating; or non-GAAP operating margin falls below 38% as Shackelford ramps. Each says the backlog, the funding plan or the AI unit economics is weaker than management claims, and each moves 10–15 points from Base to Bear.",
+  "breaks_if": "Current RPO is below $100B or total RPO still below $650B at the Q3 print; Oracle raises equity or hybrid capital beyond the $20B cap or loses its investment-grade rating; or non-GAAP operating margin falls below 38% as Shackelford ramps. Each says the backlog, the funding plan or the AI unit economics is weaker than management claims, and each moves 10–15 points from Base to Bear.",
   "multiple_label": "P/E",
-  "multiple": "14.4× FY2027E after SBC · 12.2× FY2027 non-GAAP guide (>$8.10)",
+  "multiple": "17.3× FY2027E after SBC · 14.6× FY2027 non-GAAP guide (>$8.10)",
   "bait": "Double (B+A), Moderate",
   "moat": "Wide in database; none yet in AI rental",
-  "next": "Q2 10-Q with current RPO (late Dec 2026) · Q3 FY2027 ~mid-Mar 2027 (tests 1–3)",
-  "price_implies": "a little below my Base (EPS ≈[[Priced-in.eps]] in FY2032 for 10%/yr)"
+  "next": "Q3 FY2027 ~mid-Mar 2027 (tests 1–3) · OpenAI IPO filing, possibly late Feb 2027",
+  "price_implies": "a little above my Base (EPS ≈[[Priced-in.eps]] in FY2032 for 10%/yr, against [[Base.eps]])"
  },
- "call": "The market is pricing Oracle's AI backlog as close to a coin flip. At [[price]], a 10% return needs FY2032 EPS of [[Priced-in.eps]] at 14 times, a little below my Base of [[Base.eps]], which already has OCI arriving two years behind management's plan at an 18% operating margin and no buybacks. What I think the price has right is the balance sheet: debt is about $135 billion, free cash flow was minus $29.8 billion in the first half, S&P is one notch from junk and roughly half the $638 billion backlog depends on OpenAI paying. What it may have wrong is the floor: the database and applications business alone earns about $23 billion a year before interest. Weighted, the value is [[pw_ev]] and the return [[pw_return]] against the 13% hurdle, so the hurdle price is [[entry]]. The verb is probability-fragile: the break-even Bear probability is [[breakeven_bear]], equal to the 30% I assign, and the market implies [[implied_bear]]. The number that settles it is current RPO in the Q2 10-Q, then whether the backlog grows again by March.",
+ "call": "The market has stopped pricing Oracle's AI backlog as a likely failure. At [[price]], a 10% return needs FY2032 EPS of [[Priced-in.eps]] at 14 times, a little above my Base of [[Base.eps]], which already has OCI arriving two years behind management's plan at an 18% operating margin and no buybacks. What I think the price has right is the balance sheet: debt is about $135 billion, free cash flow was minus $29.8 billion in the first half, S&P is one notch from junk and roughly half the $638 billion backlog depends on OpenAI paying. What it may have wrong is the floor: the database and applications business alone earns about $23 billion a year before interest. Weighted, the value is [[pw_ev]] and the return [[pw_return]] against the 13% hurdle, so the hurdle price is [[entry]], a fifth below the close. The verb is no longer a close call: the Bear would have to be only [[breakeven_bear]] likely for this price to earn the hurdle, against the 30% I assign, and the market implies [[implied_bear]]. What settles the debate is whether the backlog grows again by March and whether OpenAI can pay for its half.",
  "tests": [
   {
    "claim": "That the backlog is real and converting, not shrinking.",
-   "test": "Q2 FY2027 10-Q (late December 2026) and Q3 FY2027 release (about mid-March 2027): current RPO up at least 60% from Q1 (analysts expect about +82%, per Bespoke citing Bloomberg) and total RPO back above $650B by Q3 (from $638B, after $664B in Q1).",
+   "test": "Q3 FY2027 release and 10-Q (about mid-March 2027): current RPO at or above $100B (≈$96B in Q2, ≈$86B in Q1 `[Derived]`) and total RPO back above $650B (from $638B, after $664B in Q1).",
    "if_fail": "15 points Base → Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]] / Hold**, entry ≤[[test1.entry]].",
    "shift": {
     "from": "Base",
@@ -79,6 +79,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-22",
+   "title": "The 10-Q's current RPO, and a 20% rally that uses up the margin",
+   "file": "updates/2026-12-22.md",
+   "scorecard": [
+    {
+     "test": "Current RPO up at least 60% from Q1 in the Q2 10-Q, and total RPO above $650B by Q3",
+     "result": "fail",
+     "evidence": "the 10-Q shows ≈$95.7B, up about 11% from ≈$86.3B in Q1 `[Derived]`. The 60% bar was set for one quarter against an analyst figure (+82%) that matches the one-year change, which was +83%. No scenario change: the number met expectations on the basis analysts used. The RPO half stays open to March"
+    },
+    {
+     "test": "No raise beyond the $20B cap, investment grade kept, second-half free cash flow no worse than −$8B",
+     "result": "pending",
+     "evidence": "no new issuance; Moody's Baa2 and S&P BBB-, so both investment grade. The November notes cost 7.00–8.65%"
+    },
+    {
+     "test": "Non-GAAP operating margin at or above 38% and Q3 cloud growth of 75–81%",
+     "result": "pending",
+     "evidence": "nothing new until the Q3 print in mid-March 2027"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "title": "Q2 FY2027: OCI +146%, RPO down to $638B, free cash flow −$24.4B, funding capped at $20B",
@@ -618,7 +640,7 @@
      "**Co-CEO one-time option grants** (Magouyrk, Sicilia), 80% of the award",
      "$250M and $100M target; grant-date fair value $621.7M for Magouyrk",
      "Time-vested options struck at $308.46, the price on the September 2025 appointment",
-     "Under water: the stock is $98.60"
+     "Under water: the stock is $118.06"
     ],
     [
      "**Performance options**, 20% of the award",
@@ -1088,13 +1110,13 @@
    ],
    "rows": [
     [
-     "📅 Late Dec 2026",
-     "Q2 FY2027 10-Q: current RPO, lease commitments not yet commenced",
-     "Test 1; how much of the backlog lands in the next twelve months"
+     "✅ Dec 15, 2026",
+     "Q2 FY2027 10-Q: current RPO ≈$95.7B `[Derived]`; $263B of leases not yet commenced",
+     "15% of RPO lands in the next twelve months, against 13% a quarter earlier and 10% a year earlier"
     ],
     [
      "📅 Ongoing",
-     "OpenAI funding rounds and any IPO filing",
+     "OpenAI funding rounds and an IPO, discussed for spring 2027 with a public filing possibly in late February",
      "The ability of Oracle's largest customer to pay"
     ],
     [
@@ -1123,11 +1145,11 @@
    "rows": [
     [
      "Price",
-     "$98.60 close Dec 14, 2026; 52-week range $92.27–$250.25; −61% from the 52-week high and −70% from the $328.33 all-time closing high (Sep 10, 2025); YTD −48.7%; trailing P/E 16.8×"
+     "$118.06 close Dec 22, 2026, from $98.60 on Dec 14 and $120.98 on Dec 21; 52-week range $92.27–$250.25; −53% from the 52-week high and −64% from the $328.33 all-time closing high (Sep 10, 2025)"
     ],
     [
      "Technicals (Bespoke)",
-     "Steady downtrend all year and oversold for months, but the 14-day RSI has not hit oversold in almost 100 days and MACD shows no turn: no capitulation signal (Closer, Dec 14, 2026). Eleven drops of 5%+ in 100 trading days by Dec 17, 2025, more than in the financial crisis"
+     "Steady downtrend all year and oversold for months, but the 14-day RSI has not hit oversold in almost 100 days and MACD shows no turn: no capitulation signal as of the Closer of Dec 14, 2026, before the bounce. Eleven drops of 5%+ in 100 trading days by Dec 17, 2025, more than in the financial crisis"
     ],
     [
      "Analysts",
@@ -1143,10 +1165,10 @@
     ],
     [
      "BAIT",
-     "Behavioral Strong (a 70% drawdown in a $300B company, momentum sellers); Analytical Moderate (the market may be anchoring on the RPO headline rather than current RPO and customer-funded capex); Informational Weak; Technical Weak"
+     "Behavioral Strong (a drawdown that reached 70%, momentum sellers, then a 20% bounce in six sessions); Analytical Moderate (the market may be anchoring on the RPO headline rather than current RPO and customer-funded capex); Informational Weak; Technical Weak"
     ]
    ],
-   "note": "Sources: Yahoo Finance (Dec 14–15, 2026); Dow Jones Data Talk (Nov 25, 2026); Bespoke as cited."
+   "note": "Sources: Yahoo Finance (Dec 22, 2026); Dow Jones Data Talk (Nov 25, 2026); Bespoke as cited."
   }
  },
  "charts": {
@@ -1212,7 +1234,7 @@
   }
  },
  "return_math": {
-  "price_implied": "At 10%, spot needs EPS of [[Priced-in.eps]] in FY2032 at 14×, a little below my Base ([[Base.eps]]). At 13% it needs [[Hurdle.eps]], almost exactly my Base.",
+  "price_implied": "At 10%, spot needs EPS of [[Priced-in.eps]] in FY2032 at 14×, a little above my Base ([[Base.eps]]). At 13% it needs [[Hurdle.eps]], about a quarter above it.",
   "epv": "Earnings power with no growth: FY2027 operating income before amortization of ≈$31.7B `[Derived]`, taxed at 19% and capitalized at 9%, is ≈$285B, less ≈$98B of net debt, ≈$60 a share. The database and applications business alone (≈$23B of operating income) is worth ≈$207B before debt, ≈$35 a share after it. The Bear ([[Bear.value]]) sits below today's earnings power, because it assumes the AI capacity earns almost nothing on capital that is already spent.",
   "base_rate": "FY2027 revenue of ≈$90B sits in the >$25B bucket. The Bull's ≈26% nominal growth (≈23% real) was achieved over five years by about 1–2% of companies this size; the Base's ≈20% (≈17% real) by roughly 4%. Credit Suisse HOLT, 1950–2015 ([Base Rate Book](https://sorfis.com/wp-content/uploads/2021/09/The-Base-Rate-Book-Integrating-the-Past-to-Better-Anticipate-the-Future-September-2016.pdf)). The backlog makes these rates less unusual than they look, but backlog is not revenue. 3P: Bull Plausible, Base and Bear Probable.",
   "terminal_growth": "Implied perpetual growth on earnings at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], all below the 4.92% ten-year Treasury yield.",

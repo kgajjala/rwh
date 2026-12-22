@@ -1,5 +1,28 @@
 # NVDA — Changelog
 
+## [2026-12-22] — Export law passes Congress, S&P cut, GPT-Ada (Mode B update)
+
+**Trigger**: Export Controls Modernization Act (Senate Dec 20, House 331–0 Dec 21, unsigned); S&P AA → AA-, negative outlook (Dec 22); Lutnick hearing (Dec 17, stock +12%); OpenAI's GPT-Ada kernel results (Dec 21). Stock $125.57 → $134.93 (Dec 22 close, [Yahoo](https://finance.yahoo.com/quote/NVDA/)).
+**Sources**: `raw/NVDA/filings/2026-12-22_export-bill_and_SP-downgrade_extract.md` (secondary sources; bill text not read).
+
+### Scorecard
+- FY2028 outlook ≥70% growth, DSO ≤70 — 🟡 Pending — no new guide
+- Hyperscale revenue grows sequentially in Q4 and Q1 — 🟡 Pending — no revenue data; GPT-Ada weakens the software lock at the labs but widened Nvidia's cost lead over AMD (≈1.5× → ≈2.7×)
+- Gross margin ≥71% in Q4, ≥72% in Q1 — 🟡 Pending — no new guide
+
+### Changed
+- China-resume odds 10% → 5%: the bill bars Blackwell and Rubin and caps H200-class sales. Base already carries no China data-center revenue and ≈4% less for Southeast Asia.
+- Moat chapter and table: AI-written kernels added; trend stays "narrowing at the largest buyers", software substitution risk at the labs raised to High.
+- Case values and 25/45/30 odds unchanged. Unsized: how far the bill's remote-access limits reach.
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $282 → $282 · **PW return/yr**: 18.4% → 16.6% (hurdle 13%) · **R/R**: 19.0 → 12.8 · **BAIT**: unchanged
+- Break-even Bear 45% vs 30% assigned; price implies 57%.
+- **Verbs**: non-holder 🟢 Initiate (≤$158) · holder 🟢 Add
+
+**Next trigger**: 📅 President's decision on the bill; China-serving license deadline Feb 17; Q4 FY2027 ~Feb 24, 2027 (tests 1–3).
+
 ## [2026-12-11] — Delayed 10-Q, export licensing, neocloud funding (Mode B update)
 
 **Trigger**: Q3 FY2027 10-Q filed late on Dec 9 after a 12b-25 notice (Dec 4); stock $239.24 (Oct 6 close) → $125.57 (Dec 10 close), −48%; Fed hike to 4.00–4.25% with two more signalled (Dec 9); Nscale financing delay (Dec 9); Huang reinstated (Nov 22); Southeast Asia licensing rule (Nov 19) and Megaspeed Entity List (Nov 23); S&P CreditWatch Negative (Nov 25).

@@ -3,15 +3,15 @@
   "ticker": "NVDA",
   "company": "NVIDIA Corporation",
   "title": "Nvidia: The Platform, the Price Umbrella and the Balance Sheet",
-  "dek": "The stock has fallen by half since October while revenue doubled, the delayed 10-Q restated nothing, and the founder is back. Export licensing in Southeast Asia and a funding squeeze at the neoclouds are the new worries. What does $126 assume, and is that enough?",
-  "date": "2026-12-11",
-  "date_long": "December 11, 2026",
+  "dek": "The stock is down more than 40% since October while revenue doubled, the delayed 10-Q restated nothing, and the founder is back. Congress is about to close China for good, the neoclouds are short of money, and AI now writes the code that used to lock customers in. What does $135 assume, and is that enough?",
+  "date": "2026-12-22",
+  "date_long": "December 22, 2026",
   "status": "Active",
-  "price": 125.57,
-  "price_note": "Dec 10, 2026 close (−5.46% on the day, after the Fed hike and the 10-Q); market cap ≈$3.03T",
+  "price": 134.93,
+  "price_note": "Dec 22, 2026 close (−4.6% on the day, after the House export vote and an S&P downgrade); market cap ≈$3.26T `[Derived]`",
   "price_url": "https://finance.yahoo.com/quote/NVDA/",
   "range52": [
-   124.5,
+   118.25,
    243.37
   ],
   "type": "Fabless AI-infrastructure platform (accelerators, systems, networking, software)",
@@ -28,7 +28,7 @@
   "report_path": "../NVDA.md"
  },
  "verdict": {
-  "sentence": "Nvidia's stock has halved since October on governance, export-licensing and customer-funding fears while the numbers held; my probability-weighted case, which now gives the Bear 30% and takes China-linked Southeast Asian demand out of the Base, returns [[pw_return]] a year at [[price]], well over the 13% hurdle: Initiate / Add, no longer probability-fragile.",
+  "sentence": "Nvidia's stock is down more than 40% since October on governance, export and customer-funding fears while the numbers held; my probability-weighted case, which gives the Bear 30% and counts almost nothing from China, returns [[pw_return]] a year at [[price]], over the 13% hurdle: Initiate / Add.",
   "non_holder": {
    "emoji": "🟢",
    "verb": "Initiate (≤[[entry]])"
@@ -39,13 +39,13 @@
   },
   "breaks_if": "The FY2028 outlook is cut below 70% growth or receivables pass 70 days of sales, hyperscale revenue falls two quarters running while Broadcom's AI revenue keeps its guide, or non-GAAP gross margin breaks below the 71% floor management set. Any of these says the funding squeeze or the share break is reaching Nvidia's own numbers, and each moves 10–15 points from Base to Bear.",
   "multiple_label": "P/E",
-  "multiple": "13.2× FY2027E · ≈7.6× FY2028 consensus (≈$16.60)",
+  "multiple": "14.2× FY2027E · ≈8.1× FY2028 consensus (≈$16.60)",
   "bait": "Double (B+A), Moderate",
   "moat": "Wide; narrowing at the largest buyers",
-  "next": "Lutnick at Senate Banking Dec 17 · China-serving data-center license deadline mid-Feb · Q4 FY2027 ~Feb 24, 2027 (tests 1–3)",
+  "next": "President's decision on the export bill · China-serving data-center license deadline Feb 17 · Q4 FY2027 ~Feb 24, 2027 (tests 1–3)",
   "price_implies": "a little below my Base (EPS ≈[[Priced-in.eps]] in FY2032 for 10%/yr)"
  },
- "call": "The market is pricing FY2028 as the peak and something worse after it. At [[price]], a 10% return needs FY2032 EPS of [[Priced-in.eps]] at 16 times, well below my Base of [[Base.eps]], which already has revenue roughly flat after the guided jump, share falling toward 58%, about 4% of revenue lost to licensing in Southeast Asia and gross margin down to 69% as the buyer base concentrates at the hyperscalers. What the price has wrong is the size of the two new worries: the China-linked demand the November rule closes off is worth 3–8% of next year's revenue in a year when supply, not demand, sets the volume, and the neocloud funding squeeze is a Bear mechanism I now weight at 30%, not a certainty. Weighted, the value is [[pw_ev]] and the return [[pw_return]], so the price that returns 13% is [[entry]]. The break-even Bear probability is [[breakeven_bear]] against the 30% I assign; the market implies [[implied_bear]]. The number that settles it is the FY2028 outlook and receivables in the February print.",
+ "call": "The market is pricing FY2028 as the peak and something worse after it. At [[price]], a 10% return needs FY2032 EPS of [[Priced-in.eps]] at 16 times, well below my Base of [[Base.eps]], which already has revenue roughly flat after the guided jump, share falling toward 58%, about 4% of revenue lost to licensing in Southeast Asia, no China data-center sales, and gross margin down to 69% as the buyer base concentrates at the hyperscalers. What the price has wrong is the size of the two new worries: the China-linked demand the November rule closes off is worth 3–8% of next year's revenue in a year when supply, not demand, sets the volume, and the neocloud funding squeeze is a Bear mechanism I now weight at 30%, not a certainty. Weighted, the value is [[pw_ev]] and the return [[pw_return]], so the price that returns 13% is [[entry]]. The break-even Bear probability is [[breakeven_bear]] against the 30% I assign; the market implies [[implied_bear]]. The number that settles it is the FY2028 outlook and receivables in the February print.",
  "tests": [
   {
    "claim": "That FY2028 is the year management says it is, paid for in cash.",
@@ -79,6 +79,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-22",
+   "title": "Congress closes China, S&P cuts to AA-, and AI-written code loosens the software lock",
+   "file": "updates/2026-12-22.md",
+   "scorecard": [
+    {
+     "test": "FY2028 outlook held at 70% growth or better and days sales outstanding at 70 or below",
+     "result": "pending",
+     "evidence": "no new guide; the outlook already assumed no China data-center sales. Resolves ~Feb 24, 2027"
+    },
+    {
+     "test": "Hyperscale revenue grows sequentially in Q4 FY2027 and Q1 FY2028",
+     "result": "pending",
+     "evidence": "no revenue data. OpenAI's GPT-Ada result cuts both ways: it weakens the software lock at the labs, and it widened Nvidia's cost lead over AMD in the one test published"
+    },
+    {
+     "test": "Non-GAAP gross margin of at least 71.0% in Q4 FY2027 and 72.0% in Q1 FY2028",
+     "result": "pending",
+     "evidence": "no new guide. Resolves late February and late May 2027"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "title": "Delayed 10-Q, Southeast Asia licensing and the neocloud squeeze: stock −48% from the high",
@@ -1273,7 +1295,7 @@
     [
      "Trend",
      "**Narrowing at the largest buyers; stable elsewhere**",
-     "Anthropic and OpenAI ≈40% Nvidia by contracted capacity; Google sells TPUs outright from 2026; AI-written ports (Anthropic on AMD in a weekend)"
+     "Anthropic and OpenAI ≈40% Nvidia by contracted capacity; Google sells TPUs outright from 2026; AI-written ports and kernels (Anthropic on AMD in a weekend; GPT-Ada code tripled GB300 output per dollar and raised AMD's 1.7×)"
     ],
     [
      "Profit pool",
@@ -1345,16 +1367,16 @@
      "Medium"
     ],
     [
-     "China SKUs (H200)",
+     "China SKUs (H200 class)",
      "Huawei Ascend 950; Cambricon",
      "Ascend 960",
-     "Lost for now; upside only"
+     "Lost; the December bill allows H200-class sales only with notice to Congress and a volume cap"
     ],
     [
      "CUDA and the software stack",
      "ROCm 10; JAX and TorchTPU; TorchNeuron",
-     "AI-written ports",
-     "Rising at the labs; low at ACIE buyers"
+     "AI-written kernels (OpenAI's GPT-Ada, Dec 2026) and ports",
+     "High at the labs; low at ACIE buyers so far"
     ]
    ],
    "note": "Nvidia's FY2026 10-K names AMD, Huawei and Intel for accelerators, and Alibaba, Alphabet, Amazon, Baidu, Huawei and Microsoft for in-house designs. The full mapping and its sources are in the wiki's [competition study](../../insights/NVDA-accelerator-competition-2026-11-17.md). Source: [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm), [AMD Q3 2026 prepared remarks](https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf), [Tom's Hardware on Jalapeño](https://www.tomshardware.com/tech-industry/artificial-intelligence/hot-chips-2026-openais-jalapeno-ai-asic-unpacked-accelerator-developed-using-ai-achieves-efficiency-and-throughput-gains-against-power-hungry-blackwell), [Meta on MTIA](https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/). Built with Claude."
@@ -1404,11 +1426,11 @@
      "Gross margin under 71% (test 3)"
     ],
     [
-     "⚠️ **Export licensing closes China-linked buying and renting in Southeast Asia** (rule effective Nov 19; shipments to four ASEAN countries paused; Megaspeed on the Entity List Nov 23; Taiwan-delivery fines 'could be material') `[NEW]`",
+     "⚠️ **Export licensing closes China-linked buying and renting in Southeast Asia** (rule effective Nov 19; shipments to four ASEAN countries paused; Megaspeed on the Entity List Nov 23; Taiwan-delivery fines 'could be material'), and Congress has voted to bar Blackwell and Rubin sales to China and limit Chinese firms' remote access `[NEW]`",
      "Med-High",
      "Live",
      "**Mostly**: Base trimmed ≈4% of revenue; analysts put $44–62B (3–8% of FY2028) at risk",
-     "Licenses for non-Chinese tenants denied or slow past mid-February, or the remote-access rule extended to all countries"
+     "Licenses for non-Chinese tenants denied or slow past Feb 17, or remote-access limits in the final law that reach beyond the countries already covered"
     ],
     [
      "Customer concentration: two direct customers 36% of FY2026 revenue",
@@ -1435,12 +1457,12 @@
    ],
    "rows": [
     [
-     "📅 Dec 17, 2026",
-     "Commerce Secretary Lutnick before Senate Banking on the export rules",
-     "Scope and enforcement of the Southeast Asia licensing"
+     "📅 Late Dec 2026 to Jan 2027",
+     "The President signs or vetoes the Export Controls Modernization Act (passed the Senate unanimously Dec 20, the House 331–0 Dec 21); the US–China truce expires Jan 10",
+     "Closes the China option; any Chinese retaliation"
     ],
     [
-     "📅 Mid-Feb 2027",
+     "📅 Feb 17, 2027",
      "Deadline for data centers already serving China-HQ tenants to hold licenses",
      "How much China-linked rental demand survives"
     ],
@@ -1452,7 +1474,7 @@
     [
      "📅 Open",
      "Board investigation outcome; Chief Compliance Officer; remediation of material weaknesses",
-     "Governance discount and the credit watch"
+     "Governance discount and the negative rating outlook"
     ],
     [
      "📅 Feb 24, 2027 `[Est.]`",
@@ -1480,7 +1502,7 @@
    "rows": [
     [
      "Price",
-     "$125.57 close Dec 10, 2026 (−5.5% on the day); 52-week range $124.50–$243.37; −48% from the $239.24 closing high on Oct 6; market cap ≈$3.03T. Trailing P/E ≈14×, ≈7.6× FY2028 consensus"
+     "$134.93 close Dec 22, 2026 (−4.6% on the day), from a low close of $119.22 on Dec 15 and $141.44 on Dec 21; 52-week range $118.25–$243.37; −44% from the $239.24 closing high on Oct 6; market cap ≈$3.26T `[Derived]`; ≈8.1× FY2028 consensus"
     ],
     [
      "Analysts",

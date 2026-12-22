@@ -1,5 +1,5 @@
 {
- "spot": 125.57,
+ "spot": 134.93,
  "dps": 1.0,
  "discount_rate": 0.1,
  "hurdle": 0.13,
@@ -127,8 +127,8 @@
    "value": 4.7
   },
   {
-   "name": "China data-center sales resume under license (≈$20B/yr; H200 stopped, no successor license sought, Megaspeed on the Entity List)",
-   "prob": 0.1,
+   "name": "China data-center sales resume under license (≈$20B/yr; Congress's December 2026 bill bars Blackwell and Rubin outright and lets H200-class chips through only under notice and a volume cap)",
+   "prob": 0.05,
    "value": 7.5
   },
   {

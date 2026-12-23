@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-12-23] — World Cup rights, viewing hours and the UBS conference (Mode B update)
+
+**Trigger**: [FIFA award of US rights to the 2030 and 2034 men's World Cups](https://ppc.land/netflix-wins-two-world-cups-at-a-price-2026s-ad-sales-would-not-cover) (Dec 17; fee reported at $3.5–4.0B); [Piper Sandler cut to Neutral on Top 10 hours](https://finance.yahoo.com/markets/stocks/articles/netflix-slips-piper-sandler-cuts-155501804.html) (Dec 11); Sarandos at UBS (Dec 7). Stock $60.93 → $63.20 (Dec 22 close, [Yahoo](https://finance.yahoo.com/quote/NFLX/)).
+**Sources**: `raw/NFLX/appearances/2026-12-07_UBS_Sarandos_extract.md`, `raw/NFLX/analyst-reports/2026-12_world-cup-rights_and_viewing-hours_extract.md`. Gaps: UBS transcript read only in summary; since-peak chart not refreshed; short interest and Form 4s not re-checked.
+
+### Scorecard
+- FY2026 ads ≥$2.7B and FY2027 outlook ≥$4.5B — 🟡 Pending — no new figure; growth of about 80% repeated Dec 7
+- US and Canada revenue ≥+9% and total view hours up — 🟡 Pending — Top 10 hours −23% so far in Q4 (Q3 −11%, Q2 −9%)
+- FY2027 margin guide ≥32.5% and cash content ≤1.10× amortization — 🟡 Pending — nine-month cash content payments +18.5% vs amortization +9.5%
+
+### Changed
+- 5 points moved Base → Bear (25/45/30): the Bear is attention leaving while content costs climb, and both showed up. Growth, margin and multiple inputs unchanged.
+- World Cup rights added to the deals table and the content-cost risk; not in the inputs (no tournament in 2031).
+- Earnings date set: January 21, 2027.
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $113 → $110 · **PW return/yr**: 13.2% → 11.7% (hurdle 13%; 12.4% on price alone) · **R/R**: 10.2 → 8.1 · **BAIT**: unchanged
+- **Verbs**: non-holder Initiate → Watch (≤$60) · holder Add → Hold. Fragile: break-even Bear 22% vs 30%.
+
+**Next trigger**: Q4 2026 results and 2027 outlook, January 21, 2027.
+
+---
+
 ## [2026-11-29] — Material Events (Q2 and Q3 2026 prints, ad reset, content reset); migrated to v7
 
 **Trigger**: Q2 2026 letter (Jul 16) and Q3 2026 letter and 10-Q (Oct 20-21): [Q3 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm), [Q2 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm). Also the Oct 13-20 headcount cut (~1,000, ~6%) and content-chief change, the Jul 22 $1B 2036 note, the Jul 26 Sweeney board resignation, Nielsen August Gauge, Luminate Q3 data, and Deadline's November report on executive unrest.

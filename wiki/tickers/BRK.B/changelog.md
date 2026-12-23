@@ -1,5 +1,29 @@
 # BRK.B — Changelog
 
+## [2026-12-23] — Warren Buffett's death, the estate's votes, PacifiCorp review widened (Mode C update)
+
+**Trigger**: [Warren Buffett died Dec 1](https://www.stocktitan.net/articles/warren-buffett-dies-at-96-berkshire-hathaway-2026); estate representatives appointed Dec 14; [Oregon Supreme Court widened the James review](https://www.canyonweekly.com/2026/12/18/state-supreme-court-expands-review-of-pacificorp-suit/) (Nov 20, missed on the last page). Stock $580.79 → $584.17 (Dec 22 close, [Yahoo](https://finance.yahoo.com/quote/BRK-B/)).
+**Sources**: `raw/BRK.B/press-releases/2026-12_buffett-death-estate_delta_extract.md`. Gaps: Form 3 and the court order not read directly; short interest not re-checked.
+
+### Scorecard
+- GEICO combined ratio ≤93% in Q4 2026 and Q1 2027 — 🟡 Pending — no print in the window
+- Q4 buyback price below $575 — 🟡 Pending — stock at $576–584 since Dec 18
+- James reversal affirmed; no quarter adds >$500M to the accrual — 🟡 Pending — hearing Apr 6, 2027; ruling could slip to 2028
+
+### Changed
+- New risk row: nearly 30% of the votes sit with the estate and shrink to 2034. No value assigned.
+- Test 3 and the catalyst date moved to the April 6 hearing.
+- Delta stake 10.6% after $308M of buying (Dec 16–18): immaterial.
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $704 → $704 · **PW return/yr**: 3.9% → 3.8% (hurdle 13%) · **R/R**: 2.3 → 2.3 · **BAIT**: unchanged
+- **Verbs**: non-holder Watch (≤$382) · holder Hold
+
+**Next trigger**: Q4 2026 results and 10-K, late February 2027.
+
+---
+
 ## [2026-11-29] — v7 migration: Q2 and Q3 2026 results, Taylor Morrison, Alphabet, chairman change
 
 **Trigger**: material events since 2026-05-10: Q2 results (Aug 8) and Q3 results (Nov 7, [release](https://www.berkshirehathaway.com/news/nov0726.pdf), [10-Q](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf)); Taylor Morrison ($6.8B, closed Jul 24); about $17B of Alphabet added in Q2; Warren Buffett to chairman emeritus and Howard Buffett chairman (Sep 18); Abel on CNBC (Sep 2-3); Oregon Supreme Court argument in the PacifiCorp James case (Nov 3). Page rebuilt as a v7 full deep dive.

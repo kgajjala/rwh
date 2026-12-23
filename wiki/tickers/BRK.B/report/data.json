@@ -3,12 +3,12 @@
   "ticker": "BRK.B",
   "company": "Berkshire Hathaway Inc. (Class B)",
   "title": "Berkshire Hathaway, Priced for a Safe Succession",
-  "dek": "Greg Abel has been CEO for eleven months, the stock is up 22% since May and the non-insurance businesses are growing 13%. But GEICO's profit has fallen 45% two quarters running. What does $581 assume about the insurance engine and the $357 billion of cash?",
-  "date": "2026-11-29",
-  "date_long": "November 29, 2026",
+  "dek": "Greg Abel has been CEO for almost a year, Warren Buffett died on December 1, the stock is up 23% since May and the non-insurance businesses are growing 13%. But GEICO's profit has fallen 45% two quarters running. What does $584 assume about the insurance engine and the $357 billion of cash?",
+  "date": "2026-12-23",
+  "date_long": "December 23, 2026",
   "status": "Active",
-  "price": 580.79,
-  "price_note": "Nov 27, 2026 close",
+  "price": 584.17,
+  "price_note": "Dec 22, 2026 close",
   "price_url": "https://finance.yahoo.com/quote/BRK-B/",
   "range52": [
    464.01,
@@ -46,7 +46,7 @@
   "next": "Late Feb 2027 (Q4, 10-K)",
   "price_implies": "~[[Priced-in.cagr]] EPS growth"
  },
- "call": "Greg Abel has done what the market asked. The non-insurance businesses earned $20.0 billion in nine months, up 13%, Berkshire bought back $14.4 billion of stock at about $500, and the stock is up 22% from May. The price now assumes more. To earn even 9% a year from [[price]] Berkshire needs look-through earnings of [[Priced-in.eps]] per share by FY2031, more than my Bull case, and the five named operating lines grew only 1.3% in nine months once the foreign-currency swing in \"Other\" is set aside. The Bear gets 25% because GEICO's underwriting profit fell 45% in both the second and third quarters, with loss ratio up 5 points and expenses up 24%, and because the buyback that supports the stock is price-dependent: at [[price]] it adds about 2% per share for every $100 billion spent, against 16% for a business bought at a 12% return. Break-even Bear odds are below zero, so the verb is not fragile. Good business, safe succession, fair price. The PW case returns [[pw_return]] and clears 13% only at [[entry]], close to book value.",
+ "call": "Greg Abel has done what the market asked. The non-insurance businesses earned $20.0 billion in nine months, up 13%, Berkshire bought back $14.4 billion of stock at about $500, and the stock is up 23% from May. It barely moved when Warren Buffett died on December 1, which is the market saying the succession was already done. The price now assumes more. To earn even 9% a year from [[price]] Berkshire needs look-through earnings of [[Priced-in.eps]] per share by FY2031, more than my Bull case, and the five named operating lines grew only 1.3% in nine months once the foreign-currency swing in \"Other\" is set aside. The Bear gets 25% because GEICO's underwriting profit fell 45% in both the second and third quarters, with loss ratio up 5 points and expenses up 24%, and because the buyback that supports the stock is price-dependent: at [[price]] it adds about 2% per share for every $100 billion spent, against 16% for a business bought at a 12% return. Break-even Bear odds are below zero, so the verb is not fragile. Good business, safe succession, fair price. The PW case returns [[pw_return]] and clears 13% only at [[entry]], close to book value.",
  "tests": [
   {
    "claim": "That GEICO's margin stops falling.",
@@ -69,7 +69,7 @@
   },
   {
    "claim": "That PacifiCorp's wildfire liability stays inside its accrual.",
-   "test": "The Oregon Supreme Court, which heard argument on November 3, 2026, affirms the April 2026 reversal of the James Phase I verdict, and no quarter through the Q1 2027 10-Q adds more than $500 million to the $2.85 billion cumulative accrual.",
+   "test": "The Oregon Supreme Court, which hears the widened case on April 6, 2027 and has no deadline, affirms the April 2026 reversal of the James Phase I verdict, and no quarter through the Q1 2027 10-Q adds more than $500 million to the $2.85 billion cumulative accrual.",
    "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **[[test3.verb]]**; the 10-Q itself says further material losses are \"reasonably possible\" and cannot be estimated, so I would also cut the BHE margin in every case.",
    "shift": {
     "from": "Base",
@@ -79,6 +79,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-23",
+   "title": "Buffett dies, the estate holds the votes, and the stock doesn't move",
+   "file": "updates/2026-12-23.md",
+   "scorecard": [
+    {
+     "test": "GEICO combined ratio at or below 93% in Q4 2026 and Q1 2027",
+     "result": "pending",
+     "evidence": "no print in the window. Resolves late February and early May 2027"
+    },
+    {
+     "test": "Average Q4 buyback price below $575",
+     "result": "pending",
+     "evidence": "the stock closed at $576.17 on December 18 and $584.17 on December 22, so any late-December buying is above the line"
+    },
+    {
+     "test": "James reversal affirmed, and no quarter adds more than $500M to the wildfire accrual",
+     "result": "pending",
+     "evidence": "the court widened its review on November 20 and set a hearing for April 6, 2027; a ruling may take until 2028"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "title": "Eleven months of Abel: stock up 22%, GEICO profit down 45%",
@@ -1157,7 +1179,7 @@
      "High",
      "Low–medium",
      "Partly",
-     "$2.85B accrued and $566M unpaid at Sep 30; \"reasonably possible\" further material losses; Oregon Court of Appeals reversed the Phase I verdict in April, Supreme Court argued Nov 3; 1,889 mass-complaint plaintiffs allege up to $30M each (test 3)."
+     "$2.85B accrued and $566M unpaid at Sep 30; \"reasonably possible\" further material losses; Oregon Court of Appeals reversed the Phase I verdict in April, Supreme Court argued Nov 3, then widened its review to the whole 2023 verdict, with a hearing on Apr 6, 2027; 1,889 mass-complaint plaintiffs allege up to $30M each (test 3)."
     ],
     [
      "Short rates fall",
@@ -1181,6 +1203,13 @@
      "About $37B in Alphabet, built partly in a company offering; an AI reversal would hit book value, not operating earnings."
     ],
     [
+     "Voting control passes from the family to charities by 2034",
+     "Medium",
+     "Low before 2030",
+     "Not priced",
+     "Nearly 30% of the votes sit with the estate, and shrink as Class A is converted to Class B and given away. An activist needs weak results first, so watch per-share growth against the S&P 500."
+    ],
+    [
      "Cash drag",
      "Medium",
      "Medium",
@@ -1198,7 +1227,7 @@
    ],
    "rows": [
     [
-     "2027, after the Nov 3 argument",
+     "Apr 6, 2027 hearing; ruling 6–12 months later",
      "Oregon Supreme Court decision in the James case",
      "Test 3; reinstating the verdict would reopen the PacifiCorp exposure"
     ],
@@ -1341,6 +1370,10 @@
   "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."
  },
  "sources": [
+  {
+   "label": "Buffett's death, the estate, Delta and PacifiCorp, Dec 2026 (extract)",
+   "url": "../../../raw/BRK.B/press-releases/2026-12_buffett-death-estate_delta_extract.md"
+  },
   {
    "label": "Q3 2026 earnings release (Nov 7, 2026)",
    "url": "https://www.berkshirehathaway.com/news/nov0726.pdf"

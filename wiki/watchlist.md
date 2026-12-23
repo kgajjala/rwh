@@ -84,11 +84,11 @@
 | 10l | ANT | **Low** (Competence Outside) | None (T Moderate) | PW EV $124 vs. $137.85 = **−10%**, no dividend; **−2.1%/yr vs the 13% hurdle**; R/R 0.8:1; spot needs more than the Bull to earn 10% | 🟡 **Watch (entry ≤$67) / Trim above $124** | Lockups Jan 5/19, Feb 2; Q4 2026 print ~Feb 2027 |
 | 12 | SN | Low | Double (B+A) | PW EV $182 vs. $236.98 = **−23%**; **−5.1%/yr vs the 13% hurdle**; R/R 0.3:1. 35× adjusted EPS | 🔴 **Watch (entry ≤$99) / Trim** | Q4 FY2026 + FY2027 guide — Feb 2027 |
 | 13 | BKNG | High (entry-zone reached) | Triple (B+A-Strong, I+T-Mod) | PW EV $238 vs. $150.39 = **+58%**; **10.7%/yr vs the 13% hurdle**; R/R 4.9:1. Q4 guide soft, SEO falling, buyback debt-funded | 🟡 **Watch (entry ≤$136) / Hold** | Q4 2026 — Feb 2027 |
-| 14 | BRK.B | Moderate (post-first-Abel-meeting) | Triple (B+I-Strong, A-Mod) | PW EV $704 vs. $580.79 = **+21%**; **3.9%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
+| 14 | BRK.B | Moderate | Double (A+I) | PW EV $704 vs. $584.17 = **+21%**; **3.8%/yr vs the 13% hurdle**; R/R 2.3:1. GEICO underwriting −45%, ~22× look-through | 🟡 **Watch (entry ≤$382) / Hold** | Q4 2026 + 10-K — late Feb 2027 |
 | 14b | SPOT | Moderate-High (post-Investor-Day re-rating; thesis strengthened) | Double (A-Mod-Strong, B+I+T-Mod) | PW EV $638 vs. $620.38 = **+3%**; **0.6%/yr vs the 13% hurdle**; R/R 1.0:1. 51× normalized EPS | 🟡 **Watch (entry ≤$346) / Hold** | Q4/FY2026 + 20-F — early Feb 2027 |
 | 15 | RKT | Low | None | PW EV $11.81 vs. $15.06 = **−22%**; **−4.7%/yr vs the 13% hurdle**; R/R 0.6:1. Q4 guide −15% QoQ | 🔴 **Watch (entry ≤$6.41) / Trim** | Q4 2026 + Q1 guide — late Feb 2027 |
 | 16 | CPNG | **Low-Moderate** | **Single** (B) | PW EV $19.20 vs. $16.33 = **+18%**; **3.3%/yr vs the 13% hurdle**; R/R 2.1:1. KFTC fine, criminal-complaint proposal | 🟡 **Watch (entry ≤$10.42) / Hold** | KFTC WOW decision; Q4 late Feb 2027 |
-| 17 | NFLX | Moderate | Double (B+A) | PW EV $113 vs. $60.93 = **+86%**; **13.2%/yr vs the 13% hurdle** (fragile); R/R 10.2:1 | 🟢 **Initiate (entry ≤$61) / Add** | Q4 2026 + 2027 outlook — Jan 2027 |
+| 17 | NFLX | Moderate | Double (B+A) | PW EV $110 vs. $63.20 = **+74%**; **11.7%/yr vs the 13% hurdle** (fragile: break-even Bear 22% vs 30%); R/R 8.1:1 | 🟡 **Watch (entry ≤$60) / Hold** | Q4 2026 + 2027 outlook — Jan 21, 2027 |
 | 19 | TREX | Low | None | PW EV $64 vs. $54.58 = **+17%**; **3.2%/yr vs the 13% hurdle**; R/R 1.6:1. ROIC 26%→16% | 🟡 **Watch (entry ≤$35) / Hold** | Q4 2026 + FY2027 guide — late Feb 2027 |
 | 19b | HOOD | **Low-Moderate** | **Single** (B) | PW EV $85 vs. $67.12 = **+27%**, no dividend; **5.0%/yr vs the 13% hurdle**. Record Q3, but revenue +12% vs assets +19%, crypto −55%, Kalshi turning broker; 33× adjusted EPS prices ≈21.5%/yr growth | 🟡 **Watch (entry ≤$46) / Hold** | 📅 Q4/FY2026 + 2027 expense plan — Feb 2027 |
 | 20 | RH | Moderate | Double (B-Strong, T-Mod via 31% short) | PW EV $110 vs. $59.85 = **+84%**; **13.0%/yr, at the 13% hurdle** (fragile: Bear 45%, worth $2); R/R 5.1:1. Q3 missed; $2.3B loans due Oct 2028 | 🟡 **Watch (entry ≤$60) / Hold** | Q4 FY2026 and FY2027 outlook — ~late Mar 2027 |
@@ -253,7 +253,7 @@
 | DKS | **$131.81** (12/18/26) | $111 (30%) | $235 (50%) | $356 (20%) | **~$222** | **+68% + 3.8% div (5yr) = 14.8%/yr vs 13% hurdle; R/R 11.0:1** |
 | LOW | **$236.46** (11/27/26) | $186 (30%) | $327 (50%) | $460 (20%) | **~$311** | **+32% (5yr); 7.7%/yr vs 13% hurdle; R/R 4.4:1** |
 | BKNG | **$150.39** (11/27/26) | $106 (30%) | $264 (50%) | $370 (20%) | **~$238** | **+58% (5yr); 10.7%/yr vs 13% hurdle; R/R 4.9:1** |
-| BRK.B | **$580.79** (11/27/26) | $426 (25%) | $700 (50%) | $942 (25%) | **~$704** | **+21% (5yr); 3.9%/yr vs 13% hurdle; R/R 2.3:1** |
+| BRK.B | **$584.17** (12/22/26) | $426 (25%) | $700 (50%) | $942 (25%) | **~$704** | **+21% (5yr); 3.8%/yr vs 13% hurdle; R/R 2.3:1** |
 | LLY | **$1,392.38** (11/27/26) | $651 (25%) | $1,491 (50%) | $2,145 (25%) | **~$1,445** | **+4% (5yr); 1.2%/yr vs 13% hurdle; R/R 1.0:1** |
 | HOOD | **$67.12** (11/27/26) | $27 (30%) | $79 (45%) | $144 (25%) | **~$85** (incl. +$6 Chain/international line) | **+27% (5yr); 5.0%/yr vs 13% hurdle; R/R 1.9:1** |
 | UNH | **$341.02** (12/16/26) | $283 (30%) | $513 (50%) | $689 (20%) | **~$469** (incl. −$10 CRUSH line) | **+38% (5yr); 9.3%/yr vs 13% hurdle; R/R 6.0:1** |
@@ -271,7 +271,7 @@
 | ACN | **$215.20** (12/17/26) | $136 (30%) | $296 (50%) | $419 (20%) | **~$272** | **+26% (5yr); 8.0%/yr vs 13% hurdle; R/R 2.6:1** |
 | HD | **$362.15** (11/27/26) | $290 (25%) | $448 (55%) | $609 (20%) | **~$441** | **+22% (5yr); 6.6%/yr vs 13% hurdle; R/R 3.4:1** |
 | INTU | **$271.94** (11/27/26) | $218 (30%) | $535 (45%) | $835 (25%) | **~$515** | **+89% (5yr); 19.3%/yr vs 13% hurdle; R/R 10.4:1** |
-| NFLX | **$60.93** (11/27/26) | $51 (25%) | $120 (50%) | $163 (25%) | **~$113** | **+86% (5yr); 13.2%/yr vs 13% hurdle; R/R 10.2:1** |
+| NFLX | **$63.20** (12/22/26) | $51 (30%) | $120 (45%) | $163 (25%) | **~$110** | **+74% (5yr); 11.7%/yr vs 13% hurdle; R/R 8.1:1** |
 | RIVN | **$12.16** (10/30/26) | $2 (30%) | $5.90 (45%) | $22 (25%) | **~$10.26** (incl. $1.50 optionality) | **−16% (5yr); −3.4%/yr vs 13% hurdle; R/R 1.0:1** |
 | SPCX | **$150.35** (12/22/26) | $28 (25%) | $146 (50%) | $511 (25%) | **~$226** (incl. +$18 options) | **+50% (5yr); 8.5%/yr vs 13% hurdle; R/R 2.9:1** |
 | CMG | **$31.89** (10/30/26) | $19 (30%) | $45 (50%) | $68 (20%) | **~$42** | **+31% (5yr); 5.6%/yr vs 13% hurdle; R/R 2.7:1** |

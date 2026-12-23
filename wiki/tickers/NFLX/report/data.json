@@ -3,16 +3,16 @@
   "ticker": "NFLX",
   "company": "Netflix, Inc.",
   "title": "Netflix, Priced for Doubt",
-  "dek": "Revenue is up 19% since the stock peaked and the stock is down 54%. The market has stopped paying for growth and started pricing attention. What does $61 assume about the part that has not come back yet, the US viewer?",
-  "date": "2026-11-29",
-  "date_long": "November 29, 2026",
+  "dek": "Revenue is up 19% since the stock peaked and the stock is down 54%. The market has stopped paying for growth and started pricing attention. What does $63 assume about the part that has not come back yet, the US viewer?",
+  "date": "2026-12-23",
+  "date_long": "December 23, 2026",
   "status": "Active",
-  "price": 60.93,
-  "price_note": "Nov 27, 2026 close",
+  "price": 63.2,
+  "price_note": "Dec 22, 2026 close",
   "price_url": "https://finance.yahoo.com/quote/NFLX/",
   "range52": [
    56.56,
-   109.73
+   108.95
   ],
   "type": "Global subscription streaming with a scaling advertising layer",
   "stage": "Mature compounder",
@@ -29,28 +29,28 @@
   "report_path": "../NFLX.md"
  },
  "verdict": {
-  "sentence": "At $61 the price already assumes much of the slowdown; the probability-weighted case returns [[pw_return]] a year, two tenths above the 13% hurdle, so I would start a position, knowing the call is fragile.",
+  "sentence": "At $63 the price already assumes much of the slowdown, but viewing of its biggest titles is falling faster and it has just signed a World Cup deal of nearly $4 billion; the probability-weighted case returns [[pw_return]] a year, a little under the 13% hurdle, so I would wait for a lower price or the January print.",
   "non_holder": {
-   "emoji": "🟢",
-   "verb": "Initiate (entry ≤[[entry]])"
+   "emoji": "🟡",
+   "verb": "Watch (entry ≤[[entry]])"
   },
   "holder": {
-   "emoji": "🟢",
-   "verb": "Add"
+   "emoji": "🟡",
+   "verb": "Hold"
   },
-  "breaks_if": "the January 2027 print shows 2026 advertising below the reset $2.7B or a 2027 operating-margin guide below 32.5%, or US revenue growth falls below 9%.",
+  "breaks_if": "the January 21 print shows 2026 advertising below the reset $2.7B or a 2027 operating-margin guide below 32.5%, or US revenue growth falls below 9%.",
   "multiple_label": "FY26E P/E (ex break fee)",
-  "multiple": "≈20×",
+  "multiple": "≈21×",
   "bait": "Double (B + A)",
   "moat": "Wide, stable",
-  "next": "Jan 2027 (Q4 and 2027 outlook; date TBA)",
+  "next": "Jan 21, 2027 (Q4 and 2027 outlook)",
   "price_implies": "~[[Priced-in.cagr]] EPS growth"
  },
- "call": "The market is pricing Netflix as if growth has ended. At $61 the price earns an ordinary 9% a year only if my Bear has about [[implied_bear]] odds, and it needs just [[Priced-in.eps]] of 2031 earnings per share ([[Priced-in.cagr]] a year) from about $3.05 now. I give the Bear 25%. The market is right about three things: US attention is slipping (Nielsen 7.7% of TV time against 8.7%; Luminate minutes down 3%), advertising is behind its own target, and management has just replaced its content chief. It is wrong to read that as the end of growth. Price increases are landing, churn improved in Q3, the business earns about 33% on its capital, and net buybacks retire 2 to 3% of the shares a year. The probability-weighted return is [[pw_return]] against the 13% hurdle, which is a thin margin and makes the verb probability-fragile: the Bear can be at most [[breakeven_bear]] and I assign 25%. The Bull's 22 times multiple is also at the edge of what the terminal-growth check allows. The numbers that settle it are US revenue growth (+11% in Q3) and view hours, then the January ad and margin outlook.",
+ "call": "The market is pricing Netflix as if growth has ended. At $63 the price earns an ordinary 9% a year only if my Bear has about [[implied_bear]] odds, and it needs just [[Priced-in.eps]] of 2031 earnings per share ([[Priced-in.cagr]] a year) from about $3.05 now. I give the Bear 30%. The market is right about three things: attention is slipping (hours on its own Top 10 lists are down 23% so far this quarter, after −11% and −9%), advertising is behind its own target, and management has just replaced its content chief. It is wrong to read that as the end of growth. Price increases are landing, churn improved in Q3, the business earns about 33% on its capital, and net buybacks retire 2 to 3% of the shares a year. The probability-weighted return is [[pw_return]] against the 13% hurdle. It misses by little, so the verb is probability-fragile: at a Bear of [[breakeven_bear]] or less it would be an Initiate, and I assign 30%. The Bull's 22 times multiple is also at the edge of what the terminal-growth check allows. The numbers that settle it are US revenue growth (+11% in Q3) and view hours, then the ad and margin outlook on January 21.",
  "tests": [
   {
    "claim": "That advertising is delayed, not broken.",
-   "test": "in the Q4 letter (January 2027), FY2026 ad revenue at or above the reset $2.7B and an FY2027 ad outlook of at least $4.5B (about +65%).",
+   "test": "in the Q4 letter (January 21, 2027), FY2026 ad revenue at or above the reset $2.7B and an FY2027 ad outlook of at least $4.5B (about +65%).",
    "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]**, entry [[test1.entry]].",
    "shift": {
     "from": "Base",
@@ -69,7 +69,7 @@
   },
   {
    "claim": "That content spend stays disciplined while margin grows.",
-   "test": "an FY2027 operating-margin guide at or above 32.5% (January 2027) and 2026 cash content spend within 1.10× amortization in the FY2026 10-K.",
+   "test": "an FY2027 operating-margin guide at or above 32.5% (January 21, 2027) and 2026 cash content spend within 1.10× amortization in the FY2026 10-K.",
    "if_fail": "move 10 points from Bull to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → **[[test3.verb]]**, entry [[test3.entry]]; the Outsider grade falls to Reinvestor if buybacks are then funded with debt.",
    "shift": {
     "from": "Bull",
@@ -79,6 +79,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-23",
+   "title": "Two World Cups, falling Top 10 hours, and a price that no longer clears the hurdle",
+   "file": "updates/2026-12-23.md",
+   "scorecard": [
+    {
+     "test": "FY2026 ads at or above $2.7B and an FY2027 outlook of at least $4.5B",
+     "result": "pending",
+     "evidence": "no new figure; Sarandos on December 7 repeated growth of about 80%. Resolves January 21"
+    },
+    {
+     "test": "US and Canada revenue growth at or above 9%, and total view hours up",
+     "result": "pending",
+     "evidence": "no revenue figure yet; Top 10 hours are down 23% this quarter, which points the wrong way for the hours leg"
+    },
+    {
+     "test": "FY2027 margin guide at or above 32.5% and cash content within 1.10× amortization",
+     "result": "pending",
+     "evidence": "nine-month cash content payments grew 18.5% against amortization of 9.5%. Margin guide due January 21"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "title": "Two prints, a reset ad target and a reorganized content team",
@@ -413,6 +435,13 @@
      "Not disclosed",
      "Live is just over 5% of content spend and about 1% of view hours, but six of the top ten sign-up days in five years",
      "Too early"
+    ],
+    [
+     "US rights to the 2030 and 2034 men's World Cups",
+     "2026",
+     "$3.5–4.0B reported, not disclosed",
+     "All 104 matches of each, in English and Spanish, on every plan ([PPC Land](https://ppc.land/netflix-wins-two-world-cups-at-a-price-2026s-ad-sales-would-not-cover)); the 2026 tournament sold about $1.2B of US ads",
+     "Too early; dear on ads alone"
     ]
    ],
    "note": "Source: [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm) cash-flow statement, [Q2 2026 letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm), prior-page record of the WBD bid (WBD 8-K, Fortune, TechCrunch). Built with Claude. Built with Claude."
@@ -1062,7 +1091,7 @@
    "rows": [
     {
      "cells": [
-      "⚠️ **US attention keeps leaking to YouTube**: Nielsen 7.7% vs 8.7%; Luminate −3% in minutes",
+      "⚠️ **Attention keeps leaking to YouTube**: Top 10 hours −23% so far in Q4; Nielsen 7.7% vs 8.7% in August",
       "High",
       "Med",
       "Partly: the price needs only [[implied_bear]] Bear odds",
@@ -1084,7 +1113,7 @@
      "A US increase that raises churn above past increases"
     ],
     [
-     "⚠️ **Content cost rises under a new chief**: cash content already 1.08× amortization",
+     "⚠️ **Content cost rises under a new chief and with sports**: cash content already 1.08× amortization; World Cup rights add nearly $4B from 2030",
      "High",
      "Med",
      "🔴 **No**",
@@ -1144,8 +1173,8 @@
      "Test of live as a driver of sign-ups and ad inventory"
     ],
     [
-     "📅 **January 2027**",
-     "Q4 2026 results and the first 2027 outlook (date not yet announced)",
+     "📅 **Jan 21, 2027**",
+     "Q4 2026 results and the first 2027 outlook",
      "Tests 1, 2 and 3"
     ],
     [
@@ -1169,7 +1198,7 @@
    "rows": [
     [
      "Analysts",
-     "Mostly Buy with cuts after Q3: UBS $110, Guggenheim $78, Seaport $85, Jefferies $85, Deutsche $93, TD Cowen $100; Wells Fargo downgraded to Underweight, $57 target (date unclear); average target about $96–103 `[Analyst consensus]`"
+     "Mostly Buy with cuts after Q3: UBS $110, Guggenheim $78, Seaport $85, Jefferies $85, Deutsche $93, TD Cowen $100; Wells Fargo downgraded to Underweight, $57 target (date unclear); Piper Sandler cut to Neutral, $70 (Dec 11); Evercore kept Outperform, $90 (Dec 21); average target about $96–103 `[Analyst consensus]`"
     ],
     [
      "Short interest",
@@ -1185,7 +1214,7 @@
     ],
     [
      "BAIT",
-     "Double (B + A): sentiment is washed out (stock −54%, ~20× earnings) and the numbers argue against the market's Bear odds; the informational edge from the prior page is gone. Technical weak"
+     "Double (B + A): sentiment is washed out (more than 50% below the 2025 peak, ~21× earnings) and the numbers argue against the market's Bear odds; the informational edge from the prior page is gone. Technical weak"
     ]
    ],
    "note": "Context only; none of it moves a verb. Source: [TheWrap](https://www.thewrap.com/industry-news/business/netflix-q3-2026-earnings-stock-reaction/), [Investing.com](https://uk.investing.com/news/stock-market-news/netflix-coceo-sarandos-sells-18m-in-shares-on-nov-4-93CH-4963100), [EDGAR filing list](https://data.sec.gov/submissions/CIK0001065280.json). Built with Claude."
@@ -1270,6 +1299,14 @@
   "note": "Annual return = price change to the FY2031 value; Netflix pays no dividend. Probabilities apply to Bull, Base and Bear; the Priced-in and Hurdle rows are solved by the model along the Bear to Base path at a 20× exit. Source: author's model. Built with Claude."
  },
  "sources": [
+  {
+   "label": "Sarandos at UBS, Dec 7, 2026 (extract)",
+   "url": "../../../raw/NFLX/appearances/2026-12-07_UBS_Sarandos_extract.md"
+  },
+  {
+   "label": "World Cup rights and viewing hours, Dec 2026 (extract)",
+   "url": "../../../raw/NFLX/analyst-reports/2026-12_world-cup-rights_and_viewing-hours_extract.md"
+  },
   {
    "label": "FY2025 10-K",
    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"

@@ -1,5 +1,5 @@
 {
- "spot": 60.93,
+ "spot": 63.2,
  "dps": 0.0,
  "discount_rate": 0.09,
  "hurdle": 0.13,
@@ -71,7 +71,7 @@
   },
   "Base": {
    "role": "base",
-   "prob": 0.5,
+   "prob": 0.45,
    "pe": 20,
    "dilution": 0.005,
    "buyback": 0.03,
@@ -91,7 +91,7 @@
   },
   "Bear": {
    "role": "bear",
-   "prob": 0.25,
+   "prob": 0.3,
    "pe": 14,
    "dilution": 0.005,
    "buyback": 0.03,

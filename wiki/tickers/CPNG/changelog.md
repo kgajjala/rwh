@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-12-23] — KFTC Sends the WOW Tying Case Back; Stock +11%
+
+**Trigger**: +11.1% since Nov 27 ($16.33 → $18.14, Yahoo), no company cause found. The search surfaced the KFTC's Nov 9 re-examination order in the WOW case ([inews24](https://m.inews24.com/v/2024028)), which the Nov 29 update missed.
+**Sources**: [window extract](../../../raw/CPNG/2026-12-23_kftc-window_extract.md) (Korean press; no KFTC primary documents)
+
+### Scorecard
+- KFTC fight stays a fine — 🟡 Pending — WOW case to be rewritten and re-heard, no date; criminal-complaint proposal undecided
+- Product Commerce margin ≥ 8.0% in Q2 2027 — 🟡 Pending — August 2027
+- Net cash ≥ $3.0B at the 10-K — 🟡 Pending — late February
+
+### Changed
+- **Odds** 20/45/35 → **20/50/30**: the remedy that drives the Bear is later and less likely
+- ⚠️ New risk: a pending bill and draft plan capping night shifts and pre-dawn deliveries
+- **Gaps**: short interest, Form 4s and consensus not refreshed
+
+### Status
+- **Thesis**: Strengthened slightly
+- **PW EV**: $19.20 → **$19.79** · **PW return/yr**: 3.3% → **1.8%** (hurdle 13%) · **R/R**: 2.1 → **1.5** · **BAIT**: Single (B), unchanged
+- **Verbs**: non-holder Watch (entry ≤$10.74) · holder Hold (Trim above $19.79)
+
+**Next trigger**: late February 2027, Q4 results; KFTC re-hearing undated.
+
+---
+
 ## [2026-11-29] — KFTC Eats Fine + Criminal-Complaint Proposal
 
 **Trigger**: KFTC fined Coupang Eats ₩300.8B on Nov 9 ([CNA](https://cna.com.tw/news/aopl/202611090208.aspx), [Money Today](https://www.mt.co.kr/en/living/2026/11/10/2026110916581828653)); on Nov 18 industry sources reported a KFTC review report proposing criminal complaints against the company and Chairman Kim ([Money Today](https://www.mt.co.kr/en/living/2026/11/18/2026111814452544829)).

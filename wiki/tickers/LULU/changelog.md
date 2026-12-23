@@ -4,6 +4,32 @@
 
 ---
 
+## [2026-12-23] — Q3 FY2026 (Dec 8): Americas −19%, 2027 a Reset Year
+
+**Trigger**: [Q3 FY2026 release](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm), Dec 8.
+**Sources**: [release and 10-Q extract](../../../raw/LULU/press-releases/2026-12-08_Q3-FY26_earnings_extract.md) · [call extract, two transcripts](../../../raw/LULU/transcripts/2026-12-08_Q3-FY26_call_extract.md) · Yahoo (Dec 23 close)
+
+### Scorecard
+- Product, not brand (Americas narrower than −12%; China and Rest of World ≥ −3% cc) — 🔴 Fail — Americas −19%, Rest of World −10%; China flat
+- First guide sets a floor (≥ ≈$8.25 clean, a shape for FY2027) — 🔴 Fail — ≈$8.24; FY2027 a reset with no numbers
+- 12× is a floor (margin ≥ 6.5% ex-refund; buybacks ≤ FCF) — 🔴 Fail on one leg — margin ≈7.7%; buybacks $280M vs ≈$34M of FCF
+
+### Changed
+- **Odds** 20/45/35 → **10/45/45** (test 1)
+- **Base year** clean EPS ≈$8.75 → **≈$8.22**; Americas $7.05B → $6.74B; China $1.83B → $2.00B
+- **Base** Americas growth 0% → −1%, margin 27% → 25%, net buyback 2.2% → 1.6%; FY2031 EPS $10.99 → $9.28 (test 2). Test 3's further 10 points not applied, since the same facts are in the new Base
+- 💰 Authorization +$1.0B (Dec 2); footwear exit, $30–35M in Q4
+- **Gaps**: 10-Q read through a summary; December Form 4s, short interest and consensus not refreshed; chart through Nov 27
+
+### Status
+- **Thesis**: Weakened
+- **PW EV**: $128 → **$101** · **PW return/yr**: 3.5% → **1.1%** (hurdle 13%) · **R/R**: 2.7 → **4.1** (Bull at 10%) · **BAIT**: Double (B+T), unchanged
+- **Verbs**: non-holder Watch (entry ≤$55) · holder Hold
+
+**Next trigger**: March 2027, Q4 FY2026, FY2027 guide and three-year framework.
+
+---
+
 ## [2026-11-29] — Migration v4.0 → v7.0 (full deep dive) · O'Neill's first 12 weeks · no print in window
 
 **Trigger**: material-event migration (Workflow A, CLAUDE.md §7). Window Sep 4 → Nov 29: O'Neill became CEO Sep 8; new COO and Chief Product Officer announced Oct 7; two C-suite exits Nov 6; director Poseley seated Oct 19; stock $100.25 → $108.01. Q3 FY2026 report is Dec 8, not yet out.

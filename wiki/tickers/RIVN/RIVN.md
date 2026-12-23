@@ -1,18 +1,18 @@
 # RIVN — Rivian Automotive, Inc.
 
-> **Schema** v7.0 · **Updated** 2026-10-31 · **Status** Active
-> **Price** $12.16 verified Oct 30, 2026 close, matched on Yahoo Finance and StockAnalysis ([Yahoo](https://finance.yahoo.com/quote/RIVN/)) · 52-wk $11.38–$22.69 · 7th %ile · −46.4% from high
+> **Schema** v7.0 · **Updated** 2026-12-23 · **Status** Active
+> **Price** $13.08 verified Dec 23, 2026 close ([Yahoo](https://finance.yahoo.com/quote/RIVN/)) · 52-wk $10.28–$21.55 · 25th %ile · −39.3% from high
 > **Type** Capital-intensive OEM (EVs) plus software and JV engineering services · **Stage** Scaling (pre-profit) · **Cyclical** Yes · **Competence** Edge
 
 ## Verdict
 
-**The R2 is landing and the guide moved up, but $12.16 already needs the Bull: the probability-weighted five-year value is $10.26, a -3.4% a year return against the 13% hurdle, because about 6% a year of share-count growth sits between revenue growth and value per share.**
+**The R2 is landing and the guide moved up, but $13.08 already needs the Bull: the probability-weighted five-year value is $10.26, a -4.7% a year return against the 13% hurdle, because about 6% a year of share-count growth sits between revenue growth and value per share.**
 
 🟡 **Non-holder: Watch (entry ≤$5.57)** · 🔴 **Holder: Trim**
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | EV / FY26E sales | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$10.26** | **-3.4% (<13%)** | — | 1.0:1 | ≤$5.57 | $10.26–$22.00 | ≥$22.00 | ≈2.2× | 0.0% | Single (B) | Narrow, stable | 📅 Dec 9 (Autonomy & AI Day) · Feb (Q4) |
+| **$10.26** | **-4.7% (<13%)** | — | 0.8:1 | ≤$5.57 | $10.26–$22.00 | ≥$22.00 | ≈2.4× | 0.0% | Single (B) | Narrow, stable | 📅 Early Jan (Q4 deliveries) · Feb (Q4) |
 
 **Breaks if**: December does not exit at a positive automotive gross profit, which is also the condition for the first draw on the $4.5B DOE loan, or the next equity raise prices below $12.
 
@@ -20,63 +20,45 @@
 
 ## The Call
 
-Rivian printed its best quarter: 19,248 deliveries (+46%), revenue of $2.155B (+38%), the R2 outselling both the R1 and the vans in its first full quarter, and a guide raised on deliveries, EBITDA and capex. The market, at $12.16 after a new 52-week low of $11.45 the day before, is not pricing failure. It is pricing something near the Bull: to earn even 11% a year the stock has to reach about $20 by 2031, a dollar short of our $22 Bull, and the price implies **less than zero** Bear odds. We assign the Bull 25%. What the bull story leaves out is the bridge from the company to the share. In the Base, revenue compounds 10% to $12.5B at a 4% EBIT margin, yet about $6.5B of cumulative burn and about $0.84B a year of stock pay lift the share count from 1.46B to about 1.95B, leaving about $6 a share. This year's 220M new shares came 39% from a $15.50 public offering, 38% from partners and 23% from employees. The number that settles the page is Q4 automotive gross profit excluding credits, due in February; management says December will exit positive but not the full quarter. The verb is not probability-fragile: no Bear probability, even zero, clears 13% from here.
+Rivian printed its best quarter: 19,248 deliveries (+46%), revenue of $2.155B (+38%), the R2 outselling both the R1 and the vans in its first full quarter, and a guide raised on deliveries, EBITDA and capex. The market, at $13.08, is not pricing failure. It is pricing the Bull: to earn even 11% a year the stock has to reach about $22 by 2031, which is our Bull, and the price implies **less than zero** Bear odds. We assign the Bull 25%. What the bull story leaves out is the bridge from the company to the share. In the Base, revenue compounds 10% to $12.5B at a 4% EBIT margin, yet about $6.5B of cumulative burn and about $0.84B a year of stock pay lift the share count from 1.46B to about 1.95B, leaving about $6 a share. This year's 220M new shares came 39% from a $15.50 public offering, 38% from partners and 23% from employees. In December Uber paid its $250M milestone at $12.50 a share and Rivian showed a driverless vehicle for Uber in 2028; both were already in the plan. The number that settles the page is Q4 automotive gross profit excluding credits, due in February; management says December will exit positive but not the full quarter. The verb is not probability-fragile: no Bear probability, even zero, clears 13% from here.
 
 ## What I'd Have To Be Wrong About
 
-1. **That the R2 turns automotive gross profit positive.** Test: Q4 2026 automotive gross profit, excluding regulatory credits, above $0 for the quarter, in the Q4/FY2026 release (February 2027). Q3 was $(161)M excluding credits. Management said on October 29 it intends to *exit* the quarter at a positive automotive gross profit and that I should not expect the full quarter, so I expect this to fail as written. **If Fail →** 10 points Base → Bear (PW EV $9.87, -4.1%/yr) → **Watch / Trim**, entry ≤$5.35.
-2. **That the ramp is volume, not a launch spike.** Test: Q4 2026 deliveries of at least 23,193 in the January 2027 delivery release (the new guide of 67–70K implies 25.2–28.2K), and FY2027 delivery guidance with a midpoint of at least 95,000 in the February 2027 release. **If Fail →** 10 points Bull → Bear (PW EV $8.25, -7.5%/yr) → **Watch / Trim**, entry ≤$4.48.
-3. **That funding stays strategic, not reflexive.** Test: through the Q2 2027 10-Q (early August 2027), no common or convertible offering below $12 outside the VW and Uber milestone agreements and employee plans, and a first DOE advance drawn. The stock closed at $12.16 on October 30. **If Fail →** Bear $2.00 → $1.50 and 5 points Base → Bear (PW EV $9.89, −4.1%/yr) → **Avoid / Exit**.
+1. **That the R2 turns automotive gross profit positive.** Test: Q4 2026 automotive gross profit, excluding regulatory credits, above $0 for the quarter, in the Q4/FY2026 release (February 2027). Q3 was $(161)M excluding credits. Management said on October 29 it intends to *exit* the quarter at a positive automotive gross profit and that I should not expect the full quarter, so I expect this to fail as written. **If Fail →** 10 points Base → Bear (PW EV $9.87, -5.5%/yr) → **Watch / Trim**, entry ≤$5.35.
+2. **That the ramp is volume, not a launch spike.** Test: Q4 2026 deliveries of at least 23,193 in the January 2027 delivery release (the new guide of 67–70K implies 25.2–28.2K), and FY2027 delivery guidance with a midpoint of at least 95,000 in the February 2027 release. **If Fail →** 10 points Bull → Bear (PW EV $8.25, -8.8%/yr) → **Watch / Trim**, entry ≤$4.48.
+3. **That funding stays strategic, not reflexive.** Test: through the Q2 2027 10-Q (early August 2027), no common or convertible offering below $12 outside the VW and Uber milestone agreements and employee plans, and a first DOE advance drawn. Uber's December tranche priced at $12.4967, inside the milestone agreement. **If Fail →** Bear $2.00 → $1.50 and 5 points Base → Bear (PW EV $9.89, −5.4%/yr) → **Avoid / Exit**.
 
-## Latest update: 2026-10-31 · Record quarter, raised guide, and a stock at the funding threshold
+## Latest update: 2026-12-23 · Uber's $250M arrives and the robotaxi gets a date
 
-- R2 turns automotive gross profit positive — 🟡 Pending — Q3 automotive gross profit excluding credits $(161)M; management guides an exit-rate positive in Q4, not the full quarter; resolves in February
-- The ramp is volume, not a launch spike — 🟡 Pending — Q3 deliveries 19,248; the guide of 67–70K implies Q4 of 25.2–28.2K; first half resolves in January
-- Funding stays strategic, not reflexive — 🟡 Pending — no new offering; the stock is at the $12 threshold; the DOE draw is not open
+- R2 turns automotive gross profit positive for the full quarter, ex-credits — 🟡 Pending — resolves in February; the interim CFO still intends a positive exit rate only
+- Q4 deliveries ≥ 23,193 and FY2027 guide midpoint ≥ 95,000 — 🟡 Pending — deliveries report due early January; Morgan Stanley now models 119,000 for 2027
+- No raise below $12 outside the partner agreements, and a first DOE draw — 🟡 Pending — Uber's tranche priced at $12.4967 inside the agreement; no offering; DOE not drawn, expected by early 2027
 
-Rivian reported the third quarter on October 29 after the close. The stock had closed that day at $11.45, its 52-week low, and rose 6.2% to $12.16 on Friday. The quarter was the best Rivian has had on volume and revenue, and it raised guidance. It was not a good quarter for the three tests I set on October 19, none of which it settled.
+Two events in December, and both were on the calendar. The stock went from $12.16 when I last wrote to $13.08, by way of a 9% fall on December 9 and a 10% rise on December 21 for which I found no company news.
 
-| | Q3 2026 | Q3 2025 | Against expectations |
-|---|---|---|---|
-| Deliveries | **19,248** | 13,201 | Record; +46%; analysts expected about 18–18.5K `[Analyst consensus]` |
-| Revenue | $2,155M (+38%) | $1,558M | Beat `[Analyst consensus]` per [Investing.com](https://in.investing.com/news/stock-market-news/earnings-call-transcript-rivian-beats-q3-2026-estimates-as-r2-ramps-93CH-5666210) |
-| Automotive gross profit | $(80)M | $(130)M | Includes $81M of credits and a tariff refund; $(161)M excluding credits |
-| Software and services gross profit | $256M (42%) | $154M | More than all consolidated gross profit |
-| Adjusted EBITDA | $(435)M | $(602)M | Worse than Q2's $(379)M on 58% more deliveries |
-| Free cash flow | $(1,124)M | $(421)M | Largest burn of the last five quarters |
-| Cash and short-term investments | $5,502M | $7,088M | $7.1B of liquidity pro forma for the October VW loan |
+**Uber paid.** Rivian reached the second autonomy milestone in November, and on December 8 an Uber entity bought 20.0 million new shares for $250 million at $12.4967 ([8-K](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000076/rivn-20261208.htm)). That adds 1.4% to the share count. My Base already grows the count about 6% a year and expected this payment by year-end, so nothing changes in the dilution inputs.
 
-Sources: [Q3 release](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm), [call](https://www.fool.com/earnings/call-transcripts/2026/10/30/rivian-rivn-q3-2026-earnings-call-transcript/).
+**Autonomy and AI Day.** Rivian showed the D2, a driverless vehicle on the R2 platform that launches with Uber in 2028, with 25 cities targeted by 2031. Point to Point, its supervised driving feature, went to early-access users this month and reaches all Autonomy+ customers by mid-2027 ([extract](../../../raw/RIVN/appearances/2026-12-09_autonomy-ai-day_extract.md)). I found no figure for what this adds to R&D. The D2 dates a deal I already count in the optionality line, and a prototype is not proof of driving without a person. The line stays at 10% of $15.
 
-**Guidance.** Deliveries rise to 67,000–70,000 from 65,000–70,000, which implies 25,200–28,200 in Q4, a 31–47% step up from Q3. Adjusted EBITDA improves by $100 million at the midpoint to $(1.85) billion to $(1.75) billion, on credits, a tariff refund receivable and volume. Capex falls by $300 million at the midpoint to $1.40–1.50 billion, which management attributed to timing, including the Georgia plant.
+**Scorecard.** All three tests are pending. Early January brings Q4 deliveries (at least 23,193). February brings the full-quarter gross profit and the 2027 guide. The Uber price sat above the $12 line, and the test exempts partner milestones anyway. The DOE loan has not been drawn; the first draw is expected by early 2027.
 
-**Management's points.** Scaringe said the ramp is gated by suppliers: "We can only ramp as fast as our slowest ramping supplier." Mulvey said cost of goods per vehicle stepped down about $12,000 in Q2, that automotive gross profit excluding credits was positive "on a cash basis," and that Rivian intends to exit December at a positive automotive gross profit:
+**The other side.** Morgan Stanley raised its rating to Equal Weight in December and its 2027 delivery estimate to 119,000 from 94,000. If the guide lands near there, test 2 passes easily and the Bull deserves more weight. I would rather change the odds on the delivery number than on an estimate of it.
 
-> "I wouldn't expect the full quarter, but it does set us up really well as we continue to ramp R2."
-> — Derek Mulvey, interim CFO, Q3 2026 earnings call, October 29, 2026
+**Return math at $13.08.** PW EV is unchanged at $10.26. The higher price lowers the return from −3.4% to -4.7% a year, and entry stays at $5.57. **Watch** for someone who doesn't own it, **Trim** for someone who does.
 
-Autonomy+ has a take rate that "exceeded our expectations," undisclosed. The R2 trims remain $45,000 to about $57,000 despite memory inflation. Claire McDonough left as CFO on October 30; Mulvey is interim.
+**Appearances.** The December 9 event only; I found no transcript.
 
-**Scorecard.** All three tests are pending, with the first two moving in different directions.
-- *R2 turns automotive gross profit positive:* pending to February. The first read was a $(161) million automotive gross loss excluding credits, and management has said not to expect a positive full quarter. I expect this to fail as written.
-- *The ramp is volume:* pending to January and February. The guide implies Q4 of 25,200 at the bottom, above the 23,193 bar, so the first half is on track.
-- *Funding stays strategic:* pending to August 2027. There is no new offering. The stock closed at $12.16, 1.3% above the $12 line in the test.
-
-**Return math at $12.16.** I migrated the page to the current framework with this update, so the model is new: the PW value is $10.26, the annual return is -3.4% against the 13% hurdle, and the entry is $5.57. The previous page had a PW value of $10.30 at $12.42, a return of −3.7% and an entry of $5.59, so the answer has not moved. The Bull, Base and Bear values are $22, $5.90 and $2, with probabilities of 25%, 45% and 30% and a 10% robotaxi optionality line of $15. The Q3 evidence supports the Base on volume and software and weakens it on cash, because the burn was larger than I had estimated and the improvement in EBITDA was mostly credits. Verdict unchanged: Watch for a non-holder, Trim for a holder. No bias check is needed.
-
-**Balance sheet.** Cash of $5.5 billion plus the $1.0 billion Volkswagen term loan, $0.6 billion of revolver capacity and contracted partner money give about $7.1 billion of liquidity, roughly 20 months of burn at my $(4.3) billion estimate for 2026. The 2029 convertibles ($1.5 billion at $20.13) are the nearest wall.
-
-**Appearances.** The Q3 call is the only management appearance I found between October 19 and today. Insiders: no purchases; Chief Administrative Officer Callahan's last sale was 15,000 shares at $15.00 on October 1.
+**Earlier updates**: [2026-10-31 · Record quarter, raised guide, and a stock at the funding threshold](report/updates/2026-10-31.md)
 
 ---
 
 ## Deep Dive: Rivian: The Car Works. Who Pays for the Loss?
 
-*The R2 outsold everything else Rivian makes in its first full quarter and the company raised guidance. The stock is 46% off its high anyway. What does $12 assume about the margin and about the share count?*
+*The R2 outsold everything else Rivian makes in its first full quarter and the company raised guidance. The stock is 39% off its high anyway. What does $13 assume about the margin and about the share count?*
 
 **Contents**: [Business Overview](#business-overview) · [The R2: Volume Is Here, the Margin Isn't Yet](#the-r2-volume-is-here-the-margin-isnt-yet) · [Who Pays for the Loss?](#who-pays-for-the-loss) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
-On October 29, 2026, Rivian reported the best quarter in its history. It delivered 19,248 vehicles, 46% more than a year earlier. Revenue rose 38% to $2.155 billion. The R2, the cheaper SUV that began customer deliveries on June 9, outsold both the R1 and the delivery vans in its first full quarter. Management raised its delivery, EBITDA and capital-spending guidance. The stock had closed that day at $11.45, a new 52-week low, and rose 6.2% to $12.16 the next day. It is 46% below its 52-week high of $22.69.
+On October 29, 2026, Rivian reported the best quarter in its history. It delivered 19,248 vehicles, 46% more than a year earlier. Revenue rose 38% to $2.155 billion. The R2, the cheaper SUV that began customer deliveries on June 9, outsold both the R1 and the delivery vans in its first full quarter. Management raised its delivery, EBITDA and capital-spending guidance. The stock had closed that day at $11.45, a 52-week low at the time, and rose 6.2% to $12.16 the next day. It has since traded as low as $10.28 and closed at $13.08 on December 23, 39% below its 52-week high of $21.55.
 
 The reasons are in the same press release. The company burned $1.12 billion of free cash flow in the quarter, more than in any of the previous four. Its shares outstanding rose from 1.24 billion in December to 1.46 billion in September, up 17.7%, most of it sold to partners and to the public at about $15.50. And the chief financial officer who set the R2 margin promise left the day after the call.
 
@@ -97,7 +79,7 @@ The reasons are in the same press release. The company burned $1.12 billion of f
 
 Over the last year the stock is down 10%, Tesla is down 12%, Lucid is down 83% and the S&P 500 is up 12%. Rivian has not been treated as a failing company. It has been treated as an expensive one.
 
-The question this piece tries to answer has two parts. First, does the R2 make a vehicle that earns a gross profit, and when? Second, if it does, how much of the value lands on a share, given that the number of shares has risen about 18% in nine months and keeps rising? I start with the business and the Q3 numbers. The first debate takes the R2 margin, with management's case in its own words and five holes in it. The second takes the share count and the funding stack. Then I look at management, the financing record and the incentives, and finish with valuation: what $12.16 assumes, and what 13% a year would need. Rivian reports Q4 and gives its 2027 outlook in February, and holds an Autonomy and AI Day on December 9.
+The question this piece tries to answer has two parts. First, does the R2 make a vehicle that earns a gross profit, and when? Second, if it does, how much of the value lands on a share, given that the number of shares has risen about 18% in nine months and keeps rising? I start with the business and the Q3 numbers. The first debate takes the R2 margin, with management's case in its own words and five holes in it. The second takes the share count and the funding stack. Then I look at management, the financing record and the incentives, and finish with valuation: what $13.08 assumes, and what 13% a year would need. Rivian reports Q4 deliveries in early January, and Q4 results with its 2027 outlook in February.
 
 ### Business Overview
 
@@ -222,22 +204,23 @@ The second debate matters as much as the first, because a car company that earns
 | Employees and other (RSUs, bonuses settled in stock) | ≈51 | — | 23% |
 | **Total** | **≈220** (1,240 → 1,460) |  | **+17.7%** |
 
-*Shares outstanding from the [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm); partner and offering share counts from the 8-Ks and the [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000054/rivn-20260630.htm); the employee line is the remainder `[Derived]`. Stock-based compensation was $634M in the first nine months (≈$0.84B a year, 4.7% of the market value). Built with Claude.*
+*Shares outstanding from the [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm); partner and offering share counts from the 8-Ks and the [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000054/rivn-20260630.htm); the employee line is the remainder `[Derived]`. Stock-based compensation was $634M in the first nine months (≈$0.84B a year, about 4.3% of the market value). The table stops at September 30; Uber's 20.0M shares on December 8 take the count to about 1,480M [Derived]. Built with Claude.*
 
-Three things stand out. Rivian sold about $2.6 billion of stock in nine months at an average of about $15.50, which is $3.34 above today's price. The employee line is not a one-time item: stock compensation was $634 million in the first nine months, about $0.84 billion a year, which at $12.16 is 4.7% of the company's value paid in shares each year. And the 220 million shares add up to 17.7% of the company in nine months.
+Three things stand out. Rivian sold about $2.6 billion of stock in nine months at an average of about $15.50, which is about $2.40 above today's price. The employee line is not a one-time item: stock compensation was $634 million in the first nine months, about $0.84 billion a year, which at $13.08 is about 4.3% of the company's value paid in shares each year. And the 220 million shares add up to 17.7% of the company in nine months.
 
 #### Management's narrative
 
-Management's case is that funding is strategic and mostly spoken for. Volkswagen has committed up to $5.8 billion to the joint venture, of which $5.3 billion has been received, with $460 million expected in late 2027. Uber is investing in Rivian for robotaxis in tranches tied to milestones, with the second milestone, worth $250 million of equity, expected by year-end. And the Department of Energy loan of up to $4.5 billion remains available once the conditions are met. Including all of these, total available liquidity and targeted capital is around $13 billion, according to a [MarketBeat summary of the call](https://www.marketbeat.com/instant-alerts/transcript-what-rivian-automotive-rivn-said-on-its-q3-earnings-call-2026-10-29/).
+Management's case is that funding is strategic and mostly spoken for. Volkswagen has committed up to $5.8 billion to the joint venture, of which $5.3 billion has been received, with $460 million expected in late 2027. Uber is investing in Rivian for robotaxis in tranches tied to milestones, and the second milestone paid $250 million on December 8 for 20.0 million shares at $12.4967 ([8-K](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000076/rivn-20261208.htm)). Up to $700 million more is possible through 2031. And the Department of Energy loan of up to $4.5 billion remains available once the conditions are met. Including all of these, total available liquidity and targeted capital is around $13 billion, according to a [MarketBeat summary of the call](https://www.marketbeat.com/instant-alerts/transcript-what-rivian-automotive-rivn-said-on-its-q3-earnings-call-2026-10-29/).
 
 | Source | $ Billion | Condition | Status |
 |---|---|---|---|
 | Cash and short-term investments (Sep 30) | 5.50 | — | Reported |
 | Volkswagen non-recourse 10-year term loan | 1.00 | Fixed ≈6%; secured on the JV economics | Received in October ([8-K](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000061/rivn-20261007.htm)) |
 | Asset-based revolver capacity | 0.59 | Borrowing base | Undrawn |
-| **Liquidity pro forma** | **7.10** |  | Company figure |
+| Uber equity, second milestone | 0.25 | 20.0M shares at $12.4967 | Received Dec 8 |
+| **Liquidity pro forma** | **7.35** |  | Company figure of 7.10 plus Uber [Derived] |
 | Volkswagen JV equity still to come | 0.46 | By late 2027 | Contracted |
-| Uber equity | up to 0.95 | Milestones, some on "proven autonomy quality"; next $250M expected by year-end | Pending |
+| Uber equity | up to 0.70 | Milestones through 2031, some on "proven autonomy quality" | $250M received Dec 8 at $12.4967 ([8-K](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000076/rivn-20261208.htm)); rest pending |
 | Department of Energy loan | up to 4.50 | Conditioned on positive gross margin for certain periods | No draw yet; conditions open |
 | **2026E free cash flow** | **≈−4.3** | 9M: −$3.05B | Q3 alone −$1.12B |
 
@@ -247,9 +230,9 @@ Management's case is that funding is strategic and mostly spoken for. Volkswagen
 
 The first hole is that the DOE loan has a condition that the company has not yet met. The loan's first draw needs positive gross margin for certain periods, which is the test the first debate is about. If the car does not earn a margin, the cheapest large source of funding stays closed.
 
-The second hole is price. The company raised $1.34 billion of equity in July at $15.50, which was 23% below the prior close, and the stock is now 22% below that. A raise at today's price costs about 28% more shares than the one in July for the same dollars. The third test asks that there be no offering below $12 through the second quarter of 2027, and the stock closed at $12.16.
+The second hole is price. The company raised $1.34 billion of equity in July at $15.50, which was 23% below the prior close, and the stock is now 16% below that. A raise at today's price costs about 19% more shares than the one in July for the same dollars. Uber's December tranche shows the effect: the same $250 million bought 20.0 million shares, where July's price would have needed 16.1 million. The third test asks that there be no offering below $12 through the second quarter of 2027, and the stock spent part of December below that line.
 
-The third hole is that the burn is large against the cash. Free cash flow in nine months was $(3.05) billion, and I estimate $(4.3) billion for the year. Pro forma liquidity of $7.1 billion is about 20 months of that burn, before the milestones and the DOE loan, and before whatever the Georgia plant costs when its capital spending is no longer deferred. The capex cut of $300 million at the midpoint is, in Mulvey's words, mostly timing.
+The third hole is that the burn is large against the cash. Free cash flow in nine months was $(3.05) billion, and I estimate $(4.3) billion for the year. Pro forma liquidity of $7.35 billion, with Uber's payment, is about 20 months of that burn, before further milestones and the DOE loan, and before whatever the Georgia plant costs when its capital spending is no longer deferred. The capex cut of $300 million at the midpoint is, in Mulvey's words, mostly timing.
 
 The fourth hole is that a lower price makes the talent bill more expensive in shares. Stock compensation is paid in shares, so each fall in the stock increases the number of shares needed to pay the same people. That is the reflexive loop: a lower price means more shares for the same pay, and more shares weigh on the price. It is in the risks table, and it is why the Bear is a dilution case and not just a margin case.
 
@@ -312,7 +295,7 @@ Rivian has no earnings to capitalize, so I value it at the end of 2031 on revenu
 | Diluted shares (B) | 1.186 | 1.460 | 1.548 | 1.640 | 1.739 | 1.843 | 1.954 |
 |  Net share change | — | — | +6.0% | +6.0% | +6.0% | +6.0% | +6.0% |
 |  SBC (% of revenue) | — | 11.0% | 10.0% | 9.0% | 8.0% | 7.0% | 6.0% |
-| **GAAP EPS** | $-3.07 | $-2.42 | $-1.97 | $-1.49 | $-0.96 | $-0.39 | $0.22 |
+| **GAAP EPS** | −$3.07 | −$2.42 | −$1.97 | −$1.49 | −$0.96 | −$0.39 | $0.22 |
 |  YoY growth | — | -21.1% | -18.6% | -24.7% | -35.3% | -59.0% | -155.1% |
 
 *Bold cells are model inputs.*
@@ -321,37 +304,37 @@ In the Base, the R2 fills Normal, the Georgia plant starts in late 2028, and rev
 
 | Case | Prob. | 3P | Automotive growth / margin | Software and services growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Bull** | 25% | Plausible | +17.0% / 14.0% | +24.0% / 50.0% | +4.8% | $0.85 | n/m | override | $22.00 | 12.6% | 6.9% | Two plants near full rate: 2031 revenue ≈$18B (≈18.5%/yr), EBIT 9% ≈$1.6B at 25× ≈$41B of equity on ≈1.85B shares; the converts convert. |
-| **Base** | 45% | Probable | +8.5% / 8.0% | +14.0% / 45.0% | +6.0% | $0.22 | n/m | override | $5.90 | -13.5% | 7.1% | R2 fills Normal and Georgia starts in late 2028: 2031 revenue ≈$12.5B (≈10%/yr), EBIT 4%, equity value 1.1× sales less ≈$2.3B net debt on ≈1.95B shares. |
-| **Bear** | 30% | Probable | +3.0% / 0.0% | +8.0% / 38.0% | +10.5% | $-0.32 | n/m | override | $2.00 | -30.3% | n/a | R2 margin stalls in a shrinking EV market, the DOE draw slips and the company raises repeatedly below $10, or accepts a take-under: ≈2.4B shares. |
+| **Bull** | 25% | Plausible | +17.0% / 14.0% | +24.0% / 50.0% | +4.8% | $0.85 | n/m | override | $22.00 | 11.0% | 6.9% | Two plants near full rate: 2031 revenue ≈$18B (≈18.5%/yr), EBIT 9% ≈$1.6B at 25× ≈$41B of equity on ≈1.85B shares; the converts convert. |
+| **Base** | 45% | Probable | +8.5% / 8.0% | +14.0% / 45.0% | +6.0% | $0.22 | n/m | override | $5.90 | -14.7% | 7.1% | R2 fills Normal and Georgia starts in late 2028: 2031 revenue ≈$12.5B (≈10%/yr), EBIT 4%, equity value 1.1× sales less ≈$2.3B net debt on ≈1.95B shares. |
+| **Bear** | 30% | Probable | +3.0% / 0.0% | +8.0% / 38.0% | +10.5% | −$0.32 | n/m | override | $2.00 | -31.3% | n/a | R2 margin stalls in a shrinking EV market, the DOE draw slips and the company raises repeatedly below $10, or accepts a take-under: ≈2.4B shares. |
 | Option: L4 robotaxi on Uber at scale plus a second platform-licensing deal | 10% | possible |  |  |  |  |  |  | $15.00 |  |  | valued as probability × value, outside the core |
-| **Probability-weighted** | 100% |  |  |  |  |  |  |  | $10.26 | -3.4% |  |  |
+| **Probability-weighted** | 100% |  |  |  |  |  |  |  | $10.26 | -4.7% |  |  |
 
-The Bull has two plants near full rate, $18 billion of revenue and a 9% EBIT margin, worth $22.00. The Bear has the margin stalling in a shrinking market, the DOE draw slipping and repeated raises below $10, or a take-under, on about 2.4 billion shares: $2.00. I add an optionality line outside the core for Level 4 robotaxis on Uber at scale and a second platform-licensing deal, worth $15 a share with a 10% probability. That is $1.50 of the PW value. The core alone is worth $8.80.
+The Bull has two plants near full rate, $18 billion of revenue and a 9% EBIT margin, worth $22.00. The Bear has the margin stalling in a shrinking market, the DOE draw slipping and repeated raises below $10, or a take-under, on about 2.4 billion shares: $2.00. I add an optionality line outside the core for Level 4 robotaxis on Uber at scale and a second platform-licensing deal, worth $15 a share with a 10% probability. That is $1.50 of the PW value. The D2, a driverless vehicle on the R2 platform that Rivian showed on December 9 for launch with Uber in 2028 ([extract](../../../raw/RIVN/appearances/2026-12-09_autonomy-ai-day_extract.md)), puts a date on the deal the line already counts. It does not show that the autonomy works without a driver, so the probability stays at 10%. The core alone is worth $8.80.
 
 | Return math |  |
 |---|---|
-| PW return/yr vs. hurdle | **-3.4% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$5.57. 10-year Treasury 5.00%; the hurdle sits 8.0 points above it. |
+| PW return/yr vs. hurdle | **-4.7% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$5.57. 10-year Treasury 5.00%; the hurdle sits 8.0 points above it. |
 | Optionality | L4 robotaxi on Uber at scale plus a second platform-licensing deal: 10% × $15.00 = $1.5 |
-| Price-implied expectations | At 11% a year the stock must reach about $20.5 by 2031 (12.16 × 1.11^5), which needs the Bull (≈$18B of revenue at a 9% EBIT margin). Even with no Bear at all, the Bull-and-Base mix is worth $11.65. |
+| Price-implied expectations | At 11% a year the stock must reach about $22.0 by 2031 (13.08 × 1.11^5), which is the Bull (≈$18B of revenue at a 9% EBIT margin). Even with no Bear at all, the Bull-and-Base mix is worth $11.65. |
 | EPV floor | n/m: earnings power is negative. Book value is ≈$3.9 a share (equity $5.7B ÷ 1.46B), so about 70% of the price pays for growth. The Bear sits below book because it is a dilution case. |
 | Base rate / 3P | Revenue of $7.7B puts Rivian in the $7–12B bucket, where 3.6% of companies grew sales at least 20% a year in real terms for five years and 7.6% at least 15% ([`compounding.md`](../../frameworks/compounding.md)). The Bull's ≈18.5% nominal (about 16% real) is plausible but rare; the Base's ≈10% nominal (about 7.5% real) is probable, with Normal's capacity already built. Tiers: Bull plausible, Base probable, Bear probable. |
 | Terminal-growth check | n/m on EPS. On EBIT, the Bull's 25× and the Base's ≈27.5× imply perpetual growth of about 6.7% and 7.2% at an 11% discount rate, above the 5.0% Treasury. Both still grow double digits at year five, so the multiple carries runway that the growth levers have to deliver. |
 | Break-even and price-implied Bear odds | Break-even <0% against 30% assigned; price-implied <0% at 11%. |
 | Year ten | Still growing at year ten in the Base (Georgia phase one, R3), but thin margins mean the terminal multiple, not the earnings, does the work. |
-| R/R | **1.0:1** (Bull +81% / Bear −84%) The ratio is near 1:1 and the downside is dilution, not just a lower multiple: the Bear sits 84% below spot. |
+| R/R | **0.8:1** (Bull +68% / Bear −85%) The ratio is below 1:1 and the downside is dilution, not just a lower multiple: the Bear sits 85% below spot. |
 
 *Computed rows come from model.json; terminal values are equity value per share set outside the engine (Bull EV 25× EBIT, Base EV 1.1× sales, Bear a dilution case), so EPS-based diagnostics are not defined. EPV, base rate and year ten are the author's. Built with Claude.*
 
-Here is where the price stands. To earn an ordinary 11% a year from $12.16, the stock has to reach about $20.5 by 2031, which is almost the Bull. In scenario terms, the price implies a Bear probability below zero: even if the Bear had no weight at all, the Bull-and-Base mix is worth $11.65 before the optionality, below what the price needs. The market is not pricing failure; it is pricing success.
+Here is where the price stands. To earn an ordinary 11% a year from $13.08, the stock has to reach about $22 by 2031, which is the Bull. In scenario terms, the price implies a Bear probability below zero: even if the Bear had no weight at all, the Bull-and-Base mix is worth $11.65 before the optionality, below what the price needs. The market is not pricing failure; it is pricing success.
 
-To earn 13% a year, the stock would have to reach about $22.40, which is above my Bull. Weighted 25% Bull, 45% Base and 30% Bear, and adding the optionality, the value is $10.26 and the annual return is -3.4%. The price at which the same case returns exactly 13% is $5.57. The break-even Bear probability is <0%, so the verb is not probability-fragile. I have no way to get a positive return out of these cases by moving weight from the Bear to the Base.
+To earn 13% a year, the stock would have to reach about $24.10, which is above my Bull. Weighted 25% Bull, 45% Base and 30% Bear, and adding the optionality, the value is $10.26 and the annual return is -4.7%. The price at which the same case returns exactly 13% is $5.57. The break-even Bear probability is <0%, so the verb is not probability-fragile. I have no way to get a positive return out of these cases by moving weight from the Bear to the Base.
 
 I should also say what I cannot judge. This is an Edge case. I can judge a manufacturing ramp and a funding stack. I cannot judge whether Rivian's autonomy stack reaches the quality that Uber's milestones require by 2028, which is why autonomy sits on the optionality line and not in the cases.
 
 ### Final Words
 
-Rivian is a better company than it was in May, and the stock is not a better bet. The R2 sells, the cost per vehicle is falling, software and services earns a real profit, and the funding is safer than a quarter ago. The market has this right, and it is why the stock is not lower. What it has too little of is the share count. A company that sells 18% of itself in nine months to fund a loss, and pays another 4.7% a year in stock compensation, has to grow its value a great deal before a share is worth more than it is today. At $12.16 the price needs the Bull, and the Base earns about $6.
+Rivian is a better company than it was in May, and the stock is not a better bet. The R2 sells, the cost per vehicle is falling, software and services earns a real profit, and the funding is safer than a quarter ago. The market has this right, and it is why the stock is not lower. What it has too little of is the share count. A company that sells 18% of itself in nine months to fund a loss, and pays another 4.3% a year in stock compensation, has to grow its value a great deal before a share is worth more than it is today. At $13.08 the price needs the Bull, and the Base earns about $6.
 
 The verb is Watch for someone who does not own it, with an entry at $5.57, and Trim for someone who does, because the stock sits between my probability-weighted value and my Bull. The case for being wrong is real: the R2 could ramp faster, the DOE loan could open early and a software deal could add a second Volkswagen. But each of those is in the Bull, and the Bull is 25%.
 
@@ -397,7 +380,7 @@ The tables carry the framework's required numbers. The argument for each is in t
 | Market growth | **Negative** | — | US EV sales down ~20–25% in H1 2026 after the $7,500 credit ended Sept 30, 2025 | — | Headwind |
 | Share gain | R2 is most of the Q3 delivery growth: best-selling Rivian by volume | 5+ yrs | 57,000+ demo drives; Launch Edition conversion "above expectations" | Two R2 shifts at Normal; Georgia from late 2028 | Scaling |
 | Price and mix | Negative to revenue per unit: $84.9K → $76.3K a vehicle in one quarter | 2027 | Trims from $45,000 to ≈$57,000 | Cheaper R2 trims early 2027 | Scaling |
-| Attach / new products | Autonomy+ take rate "exceeded expectations" (not disclosed) | 5+ yrs | Point to Point early access in 2026; general release 2027; Third Dimension AI acquired | Autonomy and AI Day Dec 9; R3 after R2 | Option |
+| Attach / new products | Autonomy+ take rate "exceeded expectations" (not disclosed) | 5+ yrs | Point to Point early access began in December; all Autonomy+ customers by mid-2027; Autonomy+ $50 a month or $2,500 | D2 robotaxi with Uber in 2028, 25 cities by 2031; R3 after R2 | Option |
 | New geographies | ≈0 | 2028+ | US-only; VW ID.1 launches in Europe in 2027 using the JV's architecture | No dated Rivian plan | Option |
 | M&A | Third Dimension AI (small) | — | Simulation for autonomy | — | Option |
 | Margin | **The Base case** | 5 yrs | Software and services at 42%; R2 cost step-down of ≈$12K a vehicle | Exit Q4 at positive automotive gross profit | Scaling |
@@ -443,7 +426,7 @@ The Base rests on R2 share gain and the margin lever. The Bull adds a second pla
 
 | Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
 |---|---|---|---|---|
-| ⚠️ **Reflexive funding and talent loop**: ≈$0.84B a year of stock compensation plus a funding gap, both paid in shares that cost more as the price falls | High | Ongoing | Partly: the price discounts failure, not dilution in the success case | Any common or convertible raise below $12 (test 3); the stock closed at $12.16 |
+| ⚠️ **Reflexive funding and talent loop**: ≈$0.84B a year of stock compensation plus a funding gap, both paid in shares that cost more as the price falls | High | Ongoing | Partly: the price discounts failure, not dilution in the success case | Any common or convertible raise below $12 (test 3) |
 | ⚠️ **R2 gross margin stays negative at scale**, and the DOE first draw (conditioned on positive gross margin) slips | Critical | 35% | **No**: the price needs the Bull | Q4 automotive gross profit excluding credits not positive for the quarter (test 1) |
 | ⚠️ **Credits and refunds fade**: $81M of credits plus a tariff refund inside Q3 gross profit | High | High (observed) | Partly | Q4 adjusted EBITDA worse than Q3's $(435)M on higher volume |
 | ⚠️ **Software and services profit is concentrated in the VW JV** (59% of the revenue), which can roll off after VW vehicles reach production | High | 30% | No | Software and services gross profit below $200M a quarter in 2027 |
@@ -460,10 +443,10 @@ Reflexive loops: funding and talent, because a lower price means more shares for
 | Date | Catalyst | Why it matters |
 |---|---|---|
 | ✅ Oct 29 | Q3 results: record deliveries, guide raised ([release](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm)) | Tests 1–3 set against it |
-| 📅 Oct 30 | CFO McDonough departs; Derek Mulvey interim CFO | Finance leadership into the DOE draw |
-| 📅 ~Nov 6 | Q3 10-Q | Item 1A diff; DOE and convertible detail |
-| 📅 **Dec 9** | Autonomy and AI Day | Point to Point timing; autonomy cost |
-| 📅 YE2026 | Uber $250M milestone; second R2 shift volume; Point to Point early access | Funding and autonomy proof |
+| ✅ Oct 30 | CFO McDonough departs; Derek Mulvey interim CFO | Finance leadership into the DOE draw |
+| ✅ ~Nov 6 | Q3 10-Q | Item 1A diff; DOE and convertible detail |
+| ✅ **Dec 9** | Autonomy and AI Day | Point to Point dated mid-2027 for all; D2 for Uber in 2028; stock −9% |
+| ✅ Dec 8 | Uber $250M milestone reached; 20.0M shares issued at $12.4967 | Funding |
 | 📅 Early Jan 2027 | Q4 deliveries | Test 2, first half (the guide implies 25.2–28.2K) |
 | 📅 Feb 2027 | Q4/FY2026 results; FY2027 guide | Tests 1 and 2 |
 | 📅 Early 2027 | Cheaper R2 trims; first DOE draw | Volume and test 3 |
@@ -474,17 +457,17 @@ Reflexive loops: funding and talent, because a lower price means more shares for
 
 | Signal | Read |
 |---|---|
-| Analysts | Hold consensus before the print (12 Buy / 9 Hold / 7 Sell), mean target ≈$19; Citi Neutral $18, TD Cowen Buy $21, Morgan Stanley Underweight `[Analyst consensus]`; post-print target changes not retrieved |
+| Analysts | Average target ≈$17.8 (24/7 Wall St., Dec 18). Morgan Stanley raised to Equal Weight, $14, with FY2027 deliveries at 119,000 from 94,000 `[Analyst consensus]` |
 | Short interest | 164.1M shares, 11.2% of shares outstanding and 17.4% of float (StockAnalysis, Oct 30), down from 169M at Sep 30 |
 | Insiders (90 days, Form 4) | No purchases. The last sales: Chief Administrative Officer Callahan, 15,000 shares at $15.00 on Oct 1; CFO McDonough, two August sales at $14.50–16.00, under 10b5-1 plans ([OpenInsider](http://openinsider.com/RIVN)) |
-| Appearances (Oct 19 – Oct 31) | The Q3 call (Oct 29) only; no conference or media interview found |
-| BAIT | Single (B): a 52-week low of $11.45 into the print, then +6.2%, with 17% of the float short. The analytical lens is Weak because the price already embeds the Bull; I and T Weak |
+| Appearances (Oct 31 – Dec 23) | Autonomy and AI Day, Dec 9 ([extract](../../../raw/RIVN/appearances/2026-12-09_autonomy-ai-day_extract.md)); no transcript found |
+| BAIT | Single (B): 39% below the high with a large short position, up 21% in ten sessions after a 9% one-day fall. The analytical lens is Weak because the price already embeds the Bull; I and T Weak |
 
 *Context only; none of it moves a verb. Source: [StockAnalysis](https://stockanalysis.com/stocks/rivn/statistics/), [MarketBeat](https://www.marketbeat.com/instant-alerts/price-rivian-automotive-nasdaq-rivn-stock-falls-46-heres-why-2026-10-16/). Built with Claude.*
 
 ### Sources
 
-[Q3 2026 release (8-K Ex. 99.1, Oct 29)](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm) · [Q3 2026 release extract](../../../raw/RIVN/press-releases/2026-10-29_Q3-2026_earnings.txt) · [Q3 2026 call transcript, Q&A (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/10/30/rivian-rivn-q3-2026-earnings-call-transcript/) · [Q3 2026 call notes](../../../raw/RIVN/transcripts/2026-10-29_Q3-2026_call-notes.txt) · [MarketBeat summary of the Q3 call](https://www.marketbeat.com/instant-alerts/transcript-what-rivian-automotive-rivn-said-on-its-q3-earnings-call-2026-10-29/) · [Q3 2026 deliveries release (Oct 2)](../../../raw/RIVN/press-releases/2026-10-02_Q3-2026_production-deliveries.txt) · [Q2 2026 results and 10-Q excerpts](../../../raw/RIVN/filings/2026-07-30_10-Q_Q2-2026_excerpts.txt) · [Q2 2026 presentation](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000053/ex-9922q26rivianearnings.htm) · [Q2 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000054/rivn-20260630.htm) · [CFO transition 8-K (Aug 27)](../../../raw/RIVN/filings/2026-08-27_8-K_CFO-transition.txt) · [VW term-loan 8-K (Oct 7)](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000061/rivn-20261007.htm) · [Insiders and short interest notes](../../../raw/RIVN/filings/2026-10-18_insiders-and-short-interest.txt) · [Morgan Stanley Laguna notes (Sep 15)](../../../raw/RIVN/appearances/2026-09-15_morgan-stanley-laguna_scaringe.txt) · [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001874178.json) · [CFO Dive: 2027 target withdrawn](https://www.cfodive.com/news/rivian-quietly-walks-back-2027-profitability-targets-ev/815354/) · [TechCrunch: founder award](https://techcrunch.com/2025/11/07/rivian-gives-rj-scaringe-a-new-pay-package-worth-up-to-5b/) · [StockAnalysis statistics](https://stockanalysis.com/stocks/rivn/statistics/) · [Yahoo Finance](https://finance.yahoo.com/quote/RIVN/) · [OpenInsider](http://openinsider.com/RIVN) · [Source log and gaps](../../../raw/RIVN/SOURCES.md)
+[Uber milestone 8-K (Dec 8)](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000076/rivn-20261208.htm) · [Rivian: Autonomy and AI Day 2026](https://rivian.com/stories/rivian-autonomy-and-ai-day-2026) · [Autonomy and AI Day extract](../../../raw/RIVN/appearances/2026-12-09_autonomy-ai-day_extract.md) · [Q3 2026 release (8-K Ex. 99.1, Oct 29)](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm) · [Q3 2026 release extract](../../../raw/RIVN/press-releases/2026-10-29_Q3-2026_earnings.txt) · [Q3 2026 call transcript, Q&A (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/10/30/rivian-rivn-q3-2026-earnings-call-transcript/) · [Q3 2026 call notes](../../../raw/RIVN/transcripts/2026-10-29_Q3-2026_call-notes.txt) · [MarketBeat summary of the Q3 call](https://www.marketbeat.com/instant-alerts/transcript-what-rivian-automotive-rivn-said-on-its-q3-earnings-call-2026-10-29/) · [Q3 2026 deliveries release (Oct 2)](../../../raw/RIVN/press-releases/2026-10-02_Q3-2026_production-deliveries.txt) · [Q2 2026 results and 10-Q excerpts](../../../raw/RIVN/filings/2026-07-30_10-Q_Q2-2026_excerpts.txt) · [Q2 2026 presentation](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000053/ex-9922q26rivianearnings.htm) · [Q2 2026 10-Q](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000054/rivn-20260630.htm) · [CFO transition 8-K (Aug 27)](../../../raw/RIVN/filings/2026-08-27_8-K_CFO-transition.txt) · [VW term-loan 8-K (Oct 7)](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000061/rivn-20261007.htm) · [Insiders and short interest notes](../../../raw/RIVN/filings/2026-10-18_insiders-and-short-interest.txt) · [Morgan Stanley Laguna notes (Sep 15)](../../../raw/RIVN/appearances/2026-09-15_morgan-stanley-laguna_scaringe.txt) · [SEC XBRL company facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0001874178.json) · [CFO Dive: 2027 target withdrawn](https://www.cfodive.com/news/rivian-quietly-walks-back-2027-profitability-targets-ev/815354/) · [TechCrunch: founder award](https://techcrunch.com/2025/11/07/rivian-gives-rj-scaringe-a-new-pay-package-worth-up-to-5b/) · [StockAnalysis statistics](https://stockanalysis.com/stocks/rivn/statistics/) · [Yahoo Finance](https://finance.yahoo.com/quote/RIVN/) · [OpenInsider](http://openinsider.com/RIVN) · [Source log and gaps](../../../raw/RIVN/SOURCES.md)
 
 ---
 

@@ -1,66 +1,66 @@
 # ONON — On Holding AG
 
-> **Schema** v7.0 · **Updated** 2026-11-29 · **Status** Active
-> **Price** $31.79 verified Nov 27, 2026 close (shortened session) ([Yahoo](https://finance.yahoo.com/quote/ONON/)) · 52-wk $26.36–$51.08 · 22nd %ile · −37.8% from high
+> **Schema** v7.0 · **Updated** 2026-12-23 · **Status** Active
+> **Price** $28.16 verified Dec 23, 2026 close ([Yahoo](https://finance.yahoo.com/quote/ONON/)) · 52-wk $26.37–$51.08 · 7th %ile · −44.9% from high
 > **Type** Premium athletic footwear and apparel brand, direct-to-consumer plus wholesale (Swiss; reports in CHF under IFRS) · **Stage** Growth · **Cyclical** No · **Competence** Edge
 
 ## Verdict
 
-**The margin proved the brand can hold full price, but at $31.79 the probability-weighted case returns 12.5% a year, just under the 13% hurdle; it is a Watch at the entry price of $31, and the verb is probability-fragile.**
+**The margin proved the brand can hold full price, and at $28.16 the probability-weighted case returns 14.5% a year, above the 13% hurdle even with more weight on the Bear; the price is below the entry of $30, but the verb is probability-fragile.**
 
-🟡 **Non-holder: Watch (entry ≤$31)** · 🟡 **Holder: Hold**
+🟢 **Non-holder: Initiate (≤$30, fragile)** · 🟡 **Holder: Hold**
 
 | PW EV | PW return/yr | Compounding/yr | R/R | Entry | Trim | Avoid | Forward P/E (next 12 months) | Yield | BAIT | Moat | Next |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **$57** | **12.5% (<13%)** | 15.8% | 5.9:1 | ≤$31 | $57–$92 | ≥$92 | ≈16× | 0.0% | Double (B, A) | Narrow, stable | 📅 Q4 2026 results (~early Mar 2027) |
+| **$56** | **14.5% (≥13%)** | 15.8% | 9.7:1 | ≤$30 | $56–$92 | ≥$92 | ≈14× | 0.0% | Double (B, A) | Narrow, stable | 📅 Q4 2026 results (~early Mar 2027) |
 
 **Breaks if**: Q4 net sales growth does not accelerate from Q3's 17.8% constant currency, or FY2026 adjusted EBITDA margin excluding tariff refunds lands below the 19.5% floor of the guide.
 
-⚠️ **Probability-fragile**: break-even Bear odds 22% against 25% assigned.
+⚠️ **Probability-fragile**: break-even Bear odds 37% against 30% assigned.
 
 ## The Call
 
-The August wholesale cut is no longer the question; Q3 answered most of it. Net sales grew 17.8% in constant currency to a record CHF 931 million, underlying gross margin was 66.9% against a guide that had said at least 65%, and Cloudsurfer 3 sold through at more than four times the launch-week rate of its predecessor. The market sold the stock 7.5% anyway, and the quarter explains why: CHF 52.6 million of one-time tariff refunds inflated the headline, and adjusted EBITDA margin excluding them was 21.9%, down from 22.6% a year earlier because SG&A rose to 51.6% of sales. At $31.79 the price asks for 2031 EPS of about $2.45 to earn an ordinary 9%, which sits between our Bear and our Base. Earning 13% needs $2.93, a little above our Base of $2.88. We give the Bear 25% and the price implies 43%, so the odds are not the issue; the arithmetic is: the PW case returns 12.5%, and the break-even Bear odds are only 22%, which makes the verb fragile. The new $1 billion buyback is authorized but unexecuted, and the 2029 plan asks for high-teens growth that the last two quarters have only just matched.
+The August wholesale cut is no longer the question; Q3 answered most of it. Net sales grew 17.8% in constant currency to a record CHF 931 million, underlying gross margin was 66.9% against a guide that had said at least 65%, and Cloudsurfer 3 sold through at more than four times the launch-week rate of its predecessor. The market sold the stock 7.5% anyway, and the quarter explains why: CHF 52.6 million of one-time tariff refunds inflated the headline, and adjusted EBITDA margin excluding them was 21.9%, down from 22.6% a year earlier because SG&A rose to 51.6% of sales. At $28.16 the price asks for 2031 EPS of about $2.17 to earn an ordinary 9%, which sits between our Bear and our Base. Earning 13% needs $2.59, below our Base of $2.88. We give the Bear 30%, because retailers were discounting On before Thanksgiving and the US market is still promotional; the price implies 55%. The PW case returns 14.5%, and the verb is fragile because it stops clearing 13% at Bear odds of 37%. The new $1 billion buyback is authorized but unexecuted, and the 2029 plan asks for high-teens growth that the last two quarters have only just matched.
 
 ## What I'd Have To Be Wrong About
 
-1. **That the Q4 acceleration management promised is real.** Test: Q4 2026 net sales grow faster than Q3's 17.8% constant currency, and FY2026 adjusted EBITDA margin excluding tariff refunds is at or above 19.5% (Q4 results, about early March 2027). **If Fail →** move 10 points from Base to Bear (PW EV $54, 11.1%/yr) → stays **Watch**, entry falls to $29.
-2. **That Cloudsurfer 3 re-accelerates everyday running into a clean channel.** Test: after the January wide release, Americas constant-currency growth is at least 13% in Q1 2027 with the Q1 inventory-to-sales ratio at or below Q3 2026's 53%, and no markdown support is disclosed. **If Fail →** move 10 points from Bull to Bear (PW EV $50, 9.6%/yr) → stays **Watch**, entry $27.
-3. **That the $1 billion buyback is capital allocation and not an announcement.** Test: by the Q1 2027 results (May 2027), repurchases have started and the Class A share count has stopped rising (it was 302.0 million outstanding at September 30, 2026, up from 296.9 million at year-end). **If Fail →** Base EPS falls to about $2.75 with no net buyback (PW EV $56, 12.0%/yr) → **Watch**; the Outsider-leaning grade falls back to Reinvestor.
+1. **That the Q4 acceleration management promised is real.** Test: Q4 2026 net sales grow faster than Q3's 17.8% constant currency, and FY2026 adjusted EBITDA margin excluding tariff refunds is at or above 19.5% (Q4 results, about early March 2027). **If Fail →** move 10 points from Base to Bear (PW EV $52, 13.0%/yr) → **Initiate**, entry falls to $28.
+2. **That Cloudsurfer 3 re-accelerates everyday running into a clean channel.** Test: after the January wide release, Americas constant-currency growth is at least 13% in Q1 2027 with the Q1 inventory-to-sales ratio at or below Q3 2026's 53%, and no markdown support is disclosed. **If Fail →** move 10 points from Bull to Bear (PW EV $48, 11.4%/yr) → **Watch**, entry $26.
+3. **That the $1 billion buyback is capital allocation and not an announcement.** Test: by the Q1 2027 results (May 2027), repurchases have started and the Class A share count has stopped rising (it was 302.0 million outstanding at September 30, 2026, up from 296.9 million at year-end). **If Fail →** Base EPS falls to about $2.75 with no net buyback (PW EV $54, 14.0%/yr) → **Initiate**; the Outsider-leaning grade falls back to Reinvestor.
 
-## Latest update: 2026-11-29 · Q3 2026, the September Investor Day and Cloudsurfer 3: a real beat, flattered by refunds
+## Latest update: 2026-12-23 · No company news, an 11% fall, and a price below entry
 
-- Gross margin holds at or above 65% (the August guide) — ✅ Pass — Q3 66.9% excluding CHF 52.6M of tariff refunds (72.6% reported); FY guide raised to ~66% underlying
-- Inventory growth converges toward sales growth — 🟡 Pending — Inventory CHF 495.7M, +18.1% since December against 9M sales +15.1%; inventory was 53% of quarterly sales vs 56% at Q2; Q3 2025 base not found
-- The doubled SS27 partner orders and October scaling turn into sell-out — 🟡 Pending — Cloudsurfer 3 sold through at more than 4x Cloudsurfer 2's launch week (secondary report); wide release is January, Americas still +12.4%
+- Q4 growth above 17.8% cc and FY2026 adjusted EBITDA margin ≥ 19.5% ex-refund — 🟡 Pending — resolves early March 2027; the CFO expects Q4 to accelerate, led by DTC
+- Cloudsurfer 3 re-accelerates the Americas into a clean channel — 🟡 Pending — wide release is January; REI's November sale cut On shoes 20–31%
+- The $1B buyback starts and the share count stops rising — 🟡 Pending — no repurchase disclosed since September 30; resolves May 2027
 
-Three things happened since the last page on August 27: the September 22 Investor Day, Cloudsurfer 3's October launch, and the Q3 results on November 10. The stock went from $29.10 to $31.79 on the way, with a low of $26.36 and a high near $37 before the print. This update is also the migration of the page to the deep-dive format, so the argument is in the essay below and this note scores what moved.
+The stock fell 11%, from $31.79 to $28.16, between November 27 and December 23, and I found no company news behind it: no release, no analyst cut and no appearance. What changed is the neighborhood. lululemon cut its guide on December 8, and on December 17 Nike reported revenue down 11% and wholesale down 12% ([release](https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results)). Nike's CEO called North America promotional, with "some elevated inventories" ([call](https://www.benzinga.com/content/64279945/nike-q2-2027-earnings-call-complete-transcript)). The link to On's price is my inference.
 
-**The numbers.** Net sales were CHF 931.4 million, up 17.2% reported and 17.8% in constant currency, in line with expectations and above the "latest expectation" management gave in September. DTC grew 25.0% to CHF 393.3 million (42.2% of sales) and wholesale 12.2% to CHF 538.2 million. By region the Americas grew 12.4%, EMEA 17.9% and Asia-Pacific 31.1%. Gross margin was a reported 72.6% and an underlying 66.9% once CHF 52.6 million of US tariff refunds are taken out. Adjusted EBITDA was CHF 256.8 million (27.6%), or 21.9% without refunds against 22.6% a year ago. EPS was $0.66 against $0.47 expected, but about $0.15 of it was the refund. The stock fell 7.5%.
+**Two facts that count against On.**
+- *Inventory.* The year-over-year figure I was missing is +30.2%, against reported sales growth of 17.2%. The CFO said units rose 16%, below sales, and blamed the dollar for most of the gap ([call extract](../../../raw/ONON/transcripts/2026-11-10_Q3-2026_call_extract.md)). That is a partial pass for the old August test.
+- *Discounts.* REI's November sale cut On's adult shoes 20% to 31% ([MLive](https://www.mlive.com/shopping/2026/11/on-cloud-sneakers-are-a-rare-up-to-50-off-at-rei-during-its-huge-holiday-sale.html)). I can't tell whether On supported it.
 
-**Guidance.** Constant-currency sales growth stays in the low-20% range (CHF 3.47 to 3.56 billion), with Q4 expected to accelerate. Gross margin is now "around 67.5%, or around 66% excluding U.S. tariff refunds (previously at least 65%)", and adjusted EBITDA margin 21.0% to 21.5%, or 19.5% to 20.0% without refunds, unchanged. The ex-refund EBITDA guide implies a Q4 margin near 15%, the same as last year's Q4, so the guide leaves room.
+**One that counts for it.** On the November call the CFO said Q4 growth would accelerate, mostly in DTC, and that the spring 2027 order book "has built well." He also said not to assume a strong acceleration in Q1.
 
-**Investor Day.** 2029 targets of at least CHF 5.6 billion of sales, a gross margin of at least 65% and an adjusted EBITDA margin of at least 22%, plus a first-ever buyback of up to $1 billion through 2029. As I argue in the essay, the margin targets are close to what On earns now and the growth target needs it to hold the current rate. Nothing was repurchased through September 30.
+**Scorecard.** All three tests are pending. Q4 results in early March decide the first, and Q1 results in May decide the other two.
 
-**What management said.** Coppetti: "In a promotional market, we stayed true to who we are and held full price, delivering record sales and record underlying margins" (release). On the call, as reported by Reuters, he said "Whenever it's promotional, we pull back a little." Sluis: "premium is not the adjective in our financial model - it is the mechanism." Reuters also reported that On withheld some digital marketing where markdowns were high and moved some store openings into Q4. I had only secondary summaries of the call, so I cannot report the Q&A pushback.
+**What it does to the value.** I moved 5 points from Base to Bear, so the odds are 25/45/30. No other input changed. PW EV goes from $57.32 to $56 and entry from $31.11 to $30. The lower price does the rest: the return rises from 12.5% to 14.5% a year.
 
-**Scorecard.** The August page set one test for Q3: gross margin at or above 65% while inventory growth converges toward sales growth. Gross margin passes at 66.9% underlying. Inventory is pending: CHF 495.7 million is 18.1% above December against 9M sales growth of 15.1%, the ratio to quarterly sales improved to 53% from 56%, but I could not find the year-over-year figure. The third test, that the doubled SS27 orders turn into sell-out, is also pending: the early read on Cloudsurfer 3 is strong (more than four times Cloudsurfer 2's launch week), and the wide release is January. The pending sell-out test is rewritten as new test 2 in the front matter, new test 3 covers the buyback, and new test 1 asks for the Q4 acceleration management has promised.
+**The verdict.** The verb for someone who doesn't own it moves from Watch to **Initiate**, at or below $30. For a holder it stays **Hold**. Is this just the price? Yes, almost entirely, and that is why I looked for bad news first and charged the case for what I found. It is fragile. Failing the March test would leave the return at almost exactly 13%, and failing the May sell-out test would take it back to Watch.
 
-**Verb and bias check.** The August page said Initiate and Add at $29.10. This page says Watch and Hold at $31.79. Five questions: (1) Did new evidence arrive? Yes, a quarter and an Investor Day. (2) Does it change the cash-flow case? Slightly: Base EPS at 2031 is $2.88 and the PW value $57, close to the old $55.50. (3) What changed in the verb? The price rose 9%, and the old page used a margin of safety in place of the hurdle-derived entry, which is now $31. (4) Am I anchoring on the stock's recent fall? The Bear stays at 25%. (5) What would flip it? A price under $31, or the Bear odds falling a few points, since the verb is probability-fragile. The PW return is 12.5% a year against 13%, so it is a Watch.
-
-BAIT moves from Triple to Double (B, A): the August capitulation has partly reversed and the founders have not bought since. The Outsider-leaning grade stays, pending the first repurchase.
+**Earlier updates**: [2026-11-29 · Q3 2026, the September Investor Day and Cloudsurfer 3: a real beat, flattered by refunds](report/updates/2026-11-29.md)
 
 ---
 
 ## Deep Dive: On Holding: Full Price, Fully Tested
 
-*On held its price in a promotional market and the margin proved it. The stock is down 38% from its high anyway. What does $31.79 assume about the growth that is left?*
+*On held its price in a promotional market and the margin proved it. The stock is down 45% from its high anyway. What does $28 assume about the growth that is left?*
 
 **Contents**: [Business Overview](#business-overview) · [The Key Debate: Full Price in a Promotional Market](#the-key-debate-full-price-in-a-promotional-market) · [The Second Debate: The 2029 Plan and the Buyback](#the-second-debate-the-2029-plan-and-the-buyback) · [Management, Capital Allocation and Incentives](#management-capital-allocation-and-incentives) · [Valuation and Model Assumptions](#valuation-and-model-assumptions) · [Final Words](#final-words) · [Appendix: The Numbers](#appendix-the-numbers) · [Sources](#sources)
 
 On September 15, 2021, On Holding listed on the New York Stock Exchange at $24 a share. It was a Zurich shoe company built around a hollow-pod sole its founders first prototyped from a cut-up garden hose, and it had just reported a CHF 170 million loss (mostly IPO-related share awards) on CHF 725 million of sales. Five years later sales are guided to about CHF 3.5 billion, nearly five times as large, and the gross margin has gone from 59% to a record underlying margin. The founders have run the company again as co-CEOs since May 1, 2026.
 
-The stock has not followed. Including dividends (there are none), a buyer at the end of the IPO month has made 5.5%. Deckers, which owns Hoka, the nearest premium running rival, made 44.8%, and the S&P 500 made 81.5%. It has also been a rough year. On fell 22% on August 11 when it cut its sales guide to throttle US wholesale, rose 13% on September 22 when the Investor Day offered a $1 billion buyback and a 2029 plan, ran to about $37 into the Q3 print (derived from the reported move), and then fell 7.5% on November 10 on a quarter that beat on every profit line. It closed at $31.79 on November 27, 38% below its high of $51.08.
+The stock has not followed. Including dividends (there are none), a buyer at the end of the IPO month had made 5.5% by November 27, 2026. Deckers, which owns Hoka, the nearest premium running rival, made 44.8%, and the S&P 500 made 81.5%. It has also been a rough year. On fell 22% on August 11 when it cut its sales guide to throttle US wholesale, rose 13% on September 22 when the Investor Day offered a $1 billion buyback and a 2029 plan, ran to about $37 into the Q3 print (derived from the reported move), and then fell 7.5% on November 10 on a quarter that beat on every profit line. It closed at $31.79 on November 27 and at $28.16 on December 23, 45% below its high of $51.08.
 
 ![Total return index from September 2021 = 100 for On, Deckers and the S&P 500](report/charts/since_ipo.svg)
 
@@ -77,7 +77,7 @@ The stock has not followed. Including dividends (there are none), a buyer at the
 | 2026-09 | 98 | 130 | 190 |
 | 2026-11 | 106 | 145 | 182 |
 
-Mr. Market is torn, and I think rightly. The August decision looked like either discipline or demand destruction. Q3 resolved part of that: underlying margin held and rose, the partners' forward orders were real, and the new Cloudsurfer 3 sold through quickly. What it did not resolve is how much of the profit jump was one-time, how fast the business can still grow now that the Americas are running at +12%, and whether a buyback that has not started is capital allocation. The question for the next five years is narrower than the stock's moves suggest: can On grow sales 13% a year at a 15% operating margin with a premium multiple intact, and what does $31.79 already pay for?
+Mr. Market is torn, and I think rightly. The August decision looked like either discipline or demand destruction. Q3 resolved part of that: underlying margin held and rose, the partners' forward orders were real, and the new Cloudsurfer 3 sold through quickly. What it did not resolve is how much of the profit jump was one-time, how fast the business can still grow now that the Americas are running at +12%, and whether a buyback that has not started is capital allocation. The question for the next five years is narrower than the stock's moves suggest: can On grow sales 13% a year at a 15% operating margin with a premium multiple intact, and what does $28.16 already pay for?
 
 This piece starts with the business and its channels, then takes the pricing debate that Q3 tested, then the 2029 plan and the buyback. After a chapter on management, capital allocation and incentives I turn to valuation, asking what the price assumes and what 13% a year requires. The next results, for Q4, arrive in early March 2027.
 
@@ -133,10 +133,11 @@ On's premise is that a brand that never discounts earns a higher margin and a mo
 | Apparel | +57.5% | +56.2% | +38% |
 | Gross margin excluding tariff refunds | 64.2% | 65.4% | 66.9% |
 | Inventory (CHF M) | n/d | 472.9 | 495.7 |
+| Inventory, year over year | n/d | +31% | +30.2% (units +16%) |
 |  Inventory as % of the quarter's net sales | n/d | 56% | 53% |
 | Cash (CHF M) | n/d | 1,205.6 | 1,339.0 |
 
-*Inventory ratio is derived. Q1 2026 figures from the prior page. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm), [Q2 2026 release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026). Built with Claude.*
+*Inventory ratio is derived. Q1 2026 figures from the prior page. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm), [Q2 2026 release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026). Year-over-year inventory for Q3 from the [Q3 call extract](../../../raw/ONON/transcripts/2026-11-10_Q3-2026_call_extract.md). Built with Claude.*
 
 #### Management's narrative
 
@@ -152,7 +153,7 @@ Co-CEO Caspar Coppetti explained why wholesale is where the pressure sits: "In a
 
 On the Q3 call he said of the decision rule, "Whenever it's promotional, we pull back a little" (as reported by Reuters via Swissinfo). At the September 22 Investor Day he said the average price point has risen from $145 to $270 since the 2023 Investor Day, with the highest average selling price and the lowest discount rates in the group.
 
-Much of that is right. Net sales were a record, and the underlying gross margin of 66.9% is above the "at least 65%" guide from August and 120 basis points above a year ago, a year that itself included about 200 basis points of one-time freight benefit. The partners did place their orders: Cloudsurfer 3 launched in limited volume in October and sold through at more than four times the launch-week rate of Cloudsurfer 2, according to a call summary. Nobody discounted to get there.
+Much of that is right. Net sales were a record, and the underlying gross margin of 66.9% is above the "at least 65%" guide from August and 120 basis points above a year ago, a year that itself included about 200 basis points of one-time freight benefit. The partners did place their orders: Cloudsurfer 3 launched in limited volume in October and sold through at more than four times the launch-week rate of Cloudsurfer 2, according to a call summary. On did not discount to get there.
 
 #### Poking holes in it
 
@@ -160,9 +161,11 @@ The first hole is the quality of the beat. The adjusted EBITDA margin was 27.6% 
 
 The second hole is that the full-price strategy has now cost DTC as well as wholesale. DTC grew 24.8% in constant currency, down from 34.3% in Q2, and its share of sales fell to 42.2% from 45.7%. Reuters reported that On "withheld some digital marketing in areas with high markdown levels" and pushed some store openings into Q4. That is consistent with discipline, but it also means the high-margin channel is being managed down alongside the low-margin one. Wholesale barely re-accelerated, to +13.2% from +12.7%, and the Americas, where the problem lives, grew 12.4%.
 
-The third hole is working capital. Inventory was CHF 495.7 million on September 30, up 18.1% since December against nine-month sales growth of 15.1%, and trade receivables were CHF 432.8 million, up 41.7%. Some of that is seasonal, since Q3 is a large wholesale quarter. The one clean read is that inventory was 53% of the quarter's sales against 56% in Q2, so the ratio is improving. I could not find the year-over-year inventory growth, and I am not willing to call the August inventory test passed without it.
+The third hole is working capital. Inventory was CHF 495.7 million on September 30, up 18.1% since December against nine-month sales growth of 15.1%, and trade receivables were CHF 432.8 million, up 41.7%. Some of that is seasonal, since Q3 is a large wholesale quarter. The one clean read is that inventory was 53% of the quarter's sales against 56% in Q2, so the ratio is improving. Year over year, inventory rose 30.2% against reported sales growth of 17.2%. CFO Frank Sluis said units rose 16% and put the rest mainly on the stronger dollar ([Q3 call extract](../../../raw/ONON/transcripts/2026-11-10_Q3-2026_call_extract.md)). So the volume is under control and the value is not yet converging, which is half an answer to the August question.
 
-The fourth hole is that the Cloudsurfer 3 evidence is early. A launch-week multiple in limited volume tells me the run-specialty customer likes the shoe, and that customer is the easiest to please. The wide release is in January, into an Americas channel that is still promotional, and the 14-month promise to refresh every everyday franchise runs to October 2027.
+The fourth hole is that On controls its own discounts and not its retailers'. In November REI's holiday sale cut On's adult shoes 20% to 31%, including the Cloudmonster 3 from $190 to $131 ([MLive](https://www.mlive.com/shopping/2026/11/on-cloud-sneakers-are-a-rare-up-to-50-off-at-rei-during-its-huge-holiday-sale.html)). One sale at one retailer proves little, and I can't tell who paid for it. But Nike's CEO said in December that North America is promotional and carries elevated inventories, and that is the market On's January launch enters.
+
+The fifth hole is that the Cloudsurfer 3 evidence is early. A launch-week multiple in limited volume tells me the run-specialty customer likes the shoe, and that customer is the easiest to please. The wide release is in January, into an Americas channel that is still promotional, and the 14-month promise to refresh every everyday franchise runs to October 2027.
 
 To make the channel point concrete, the table builds the economics of $100 of consumer spending on On shoes through each route. The gap between wholesale and DTC is why a channel shift matters, and why a subsidized markdown costs more than it looks.
 
@@ -202,7 +205,7 @@ At the September 22 Investor Day, management set targets for 2029: net sales of 
 
 The targets look easy on margin and demanding on growth. A 65% gross margin target sits below the 66.9% underlying margin being delivered now. A 22% adjusted EBITDA margin matches the 21.9% On earned in its strongest quarter of the year and is 2 points above the 19.5% to 20% guided for the full year, so the plan asks for strong-quarter margins across a whole year. On sales, CHF 3.52 billion in 2026 to CHF 5.6 billion in 2029 is a 16.7% reported compound rate. Q3 reported growth was 17.2% (the franc took 6.7 points off nine-month growth but only 0.6 in Q3), so the plan asks growth not to decelerate further from where it is today. The Base case I use runs 13% a year, which reaches about CHF 5.1 billion in 2029, 9% under the target.
 
-The buyback is the more interesting piece for an owner. Up to $1 billion is about 9% of the $10.6 billion market cap, spread over three years. The company repurchased nothing in Q3 or in the nine months, and the Class A share count rose from 296.9 million to 302.0 million as awards vested, while 16.25 million Class B shares converted into 1.625 million Class A. At full execution, about $320 million a year would cut the share count about 3% a year against roughly 2% of dilution from awards. I model half of that execution in the Base. Football and golf, with Kylian Mbappé signed and golf planned for 2027, are early and I value them at zero.
+The buyback is the more interesting piece for an owner. Up to $1 billion is about 11% of the $9.4 billion market cap, spread over three years. The company repurchased nothing in Q3 or in the nine months, and the Class A share count rose from 296.9 million to 302.0 million as awards vested, while 16.25 million Class B shares converted into 1.625 million Class A. At full execution, about $320 million a year would cut the share count about 3% a year against roughly 2% of dilution from awards. I model half of that execution in the Base. Football and golf, with Kylian Mbappé signed and golf planned for 2027, are early and I value them at zero.
 
 ### Management, Capital Allocation and Incentives
 
@@ -229,7 +232,7 @@ Two things show in the cumulative row. On earned CHF 407 million of free cash fl
 | **Metrics and weights** | Not retrieved | On is a Swiss company with no US proxy; the pay metrics sit in the compensation report in the annual report, which I did not obtain | Gap, logged in raw/ONON/SOURCES.md |
 | **Return on invested capital** | 0% (none disclosed) | No ROIC metric surfaced in any source I read | Absent as far as I can see |
 | **Founders' ownership** | Class B shares carry control | Class B fell from 341.2M to 325.0M shares in 2026 as 16.25M converted into 1.625M Class A | A conversion can precede a sale; Form 4 detail not read |
-| **Open-market buying** | $10.6M in two clusters | May 14 (three founders, $6.6M at $36.64) and Aug 14 (Coppetti and Bernhard, $4.0M at $30.67) | None since; $31.79 is above the August price and below the May price |
+| **Open-market buying** | $10.6M in two clusters | May 14 (three founders, $6.6M at $36.64) and Aug 14 (Coppetti and Bernhard, $4.0M at $30.67) | None since; $28.16 is below the August price and below the May price |
 | **Share awards** | SBC CHF 66.6M in FY2025 (2.2% of sales) | Employee equity | Class A outstanding up 1.7% in nine months |
 
 *Source: [Q3 2026 MD&A](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm); founder purchases from the prior page's [Motley Fool Form 4 coverage](https://www.fool.com/coverage/filings/2026/08/17/on-holding-founder-and-co-ceo-caspar-coppetti-buys-the-dip/). Built with Claude.*
@@ -259,39 +262,39 @@ On is a growth company with a franchise and a net cash balance, so I value it on
 
 *Base case in US dollars at an assumed CHF 1.22 per dollar; highlighted cells are inputs; margin moves linearly from the FY2026 estimate (guide excluding tariff refunds, after SBC) to the FY2031 input. Source: author's model (model.json). Built with Claude. Bold cells are model inputs.*
 
-The Base case grows sales 13% a year to about $7.9 billion in 2031 and takes the operating margin from 13.3% to 15%, equivalent to an adjusted EBITDA margin around 21%, the 2026 guide plus a little operating leverage. With the share count shrinking 0.5% a year, EPS goes from $1.38 to $2.88 (15.8% a year), and at 20 times the stock is worth $58. The multiple of 20 is a premium for a brand growing in the low double digits. It is below the 23 times FY2026 earnings the stock trades on today, and well below the 25 to 40 times forward EBITDA it commanded at prior highs.
+The Base case grows sales 13% a year to about $7.9 billion in 2031 and takes the operating margin from 13.3% to 15%, equivalent to an adjusted EBITDA margin around 21%, the 2026 guide plus a little operating leverage. With the share count shrinking 0.5% a year, EPS goes from $1.38 to $2.88 (15.8% a year), and at 20 times the stock is worth $58. The multiple of 20 is a premium for a brand growing in the low double digits. It is about what the stock trades on today (20.4 times FY2026 earnings), and well below the 25 to 40 times forward EBITDA it commanded at prior highs.
 
 | Case | Prob. | 3P | On (group, USD at 1.22 per CHF) growth / margin | Net shares/yr | Per-share earnings FY2031 | CAGR | Exit multiple | Value | Return/yr | Implied g | Driving assumption |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **Bull** | 25% | Plausible | +16.0% / 17.5% | -1.5% | $4.02 | 23.8% | 23.0× EPS (ex tariff refunds) | $92 | 23.8% | 4.5% | Management's 2029 plan (at least CHF 5.6B sales, 22% adjusted EBITDA) is met and the franchises keep growing ~12%/yr after it; operating margin 17.5% after SBC; 23x, capped so implied growth stays near the 10-year Treasury. |
-| **Base** | 50% | Probable | +13.0% / 15.0% | -0.5% | $2.88 | 15.8% | 20.0× EPS (ex tariff refunds) | $58 | 12.6% | 3.8% | Sales grow 13%/yr, about three points a year under the high-teens plan, as wholesale stays throttled in a promotional US market; operating margin 15% after SBC (adjusted EBITDA ~21%); 20x, a mature premium-brand multiple. |
-| **Bear** | 25% | Probable | +6.0% / 11.5% | +0.5% | $1.54 | 2.1% | 14.0× EPS (ex tariff refunds) | $22 | -7.5% | 1.7% | The 2027 franchises do not re-accelerate everyday running; discounting or write-downs clear the inventory, gross margin falls to ~62% and operating margin to 11.5%; sales grow 6%/yr; 14x like a mature footwear brand. |
-| **Priced-in (9%/yr)** | — | diagnostic | +11.1% / 14.0% | -0.2% | $2.45 | 12.1% | 20.0× EPS (ex tariff refunds) | $49 | 9.0% | 3.8% | Solved along Bear → Base for 9%/yr |
-| **Hurdle (13%/yr)** | — | diagnostic | +13.1% / 15.1% | -0.5% | $2.93 | 16.2% | 20.0× EPS (ex tariff refunds) | $59 | 13.0% | 3.8% | Solved along Base → Bull for 13%/yr |
-| **Probability-weighted** | 100% |  |  |  |  |  |  | $57 | 12.5% |  |  |
+| **Bull** | 25% | Plausible | +16.0% / 17.5% | -1.5% | $4.02 | 23.8% | 23.0× EPS (ex tariff refunds) | $92 | 26.8% | 4.5% | Management's 2029 plan (at least CHF 5.6B sales, 22% adjusted EBITDA) is met and the franchises keep growing ~12%/yr after it; operating margin 17.5% after SBC; 23x, capped so implied growth stays near the 10-year Treasury. |
+| **Base** | 45% | Probable | +13.0% / 15.0% | -0.5% | $2.88 | 15.8% | 20.0× EPS (ex tariff refunds) | $58 | 15.4% | 3.8% | Sales grow 13%/yr, about three points a year under the high-teens plan, as wholesale stays throttled in a promotional US market; operating margin 15% after SBC (adjusted EBITDA ~21%); 20x, a mature premium-brand multiple. |
+| **Bear** | 30% | Probable | +6.0% / 11.5% | +0.5% | $1.54 | 2.1% | 14.0× EPS (ex tariff refunds) | $22 | -5.2% | 1.7% | The 2027 franchises do not re-accelerate everyday running; discounting or write-downs clear the inventory, gross margin falls to ~62% and operating margin to 11.5%; sales grow 6%/yr; 14x like a mature footwear brand. |
+| **Priced-in (9%/yr)** | — | diagnostic | +9.7% / 13.4% | -0.0% | $2.17 | 9.4% | 20.0× EPS (ex tariff refunds) | $43 | 9.0% | 3.8% | Solved along Bear → Base for 9%/yr |
+| **Hurdle (13%/yr)** | — | diagnostic | +12.1% / 14.3% | -0.2% | $2.59 | 13.4% | 20.0× EPS (ex tariff refunds) | $52 | 13.0% | 3.8% | Solved along Base → Bull for 13%/yr |
+| **Probability-weighted** | 100% |  |  |  |  |  |  | $56 | 14.5% |  |  |
 
 *Annual return = price change to the FY2031 value; On pays no dividend. Probabilities apply to Bull, Base and Bear; the Priced-in row is solved along the Bear→Base path and the Hurdle row along Base→Bull, both at a 20× exit. Source: author's model. Built with Claude.*
 
-The Bull case meets management's 2029 plan and keeps growing 12% a year after it, with a margin of 17.5%, $4.02 of EPS and a 23 times multiple, to $92. The Bear case has the 2027 franchises miss, inventory cleared through discounting, gross margin falling to about 62% and sales growing 6% a year at a 14 times multiple, to $22. The probabilities are 25%, 50% and 25%. The Bear is the case where full price stops working, and I give it a quarter of the weight because the August sell-out softness was real.
+The Bull case meets management's 2029 plan and keeps growing 12% a year after it, with a margin of 17.5%, $4.02 of EPS and a 23 times multiple, to $92. The Bear case has the 2027 franchises miss, inventory cleared through discounting, gross margin falling to about 62% and sales growing 6% a year at a 14 times multiple, to $22. The probabilities are 25%, 45% and 30%. The Bear is the case where full price stops working. I give it 30% because the August sell-out softness was real, retailers have since discounted the shoes, and inventory is growing faster than sales in francs.
 
-The Priced-in case answers what the price assumes. To earn an ordinary 9% a year from $31.79, with a 20 times exit, On needs 2031 EPS of about $2.45 (12.1% a year), roughly three quarters of the way from the Bear to the Base. The market is pricing the business a little worse than my Base. The Hurdle case answers what 13% requires: $2.93 of EPS (16.2% a year), a hair above my Base of $2.88. My Base is therefore very close to the hurdle but short of it.
+The Priced-in case answers what the price assumes. To earn an ordinary 9% a year from $28.16, with a 20 times exit, On needs 2031 EPS of about $2.17 (9.4% a year), about halfway from the Bear to the Base. The market is pricing the business well short of my Base. The Hurdle case answers what 13% requires: $2.59 of EPS (13.4% a year), below my Base of $2.88. My Base therefore clears the hurdle with some room.
 
-The probability-weighted value is $57, a return of 12.5% a year from $31.79 against the 13% hurdle, and the entry price that earns exactly 13% is $31. The reward-to-risk ratio is 5.9:1. The compounding rate at a flat multiple is 15.8% a year, so business growth clears the hurdle; the PW return is lower because I assume the multiple compresses from 23 to 20 times, which costs about 3 points a year. The verb is probability-fragile: the break-even Bear odds are 22% against the 25% I assign, and the odds implied by the price are 43%. A few points of probability moving from Bear to Base would turn the verb to Initiate, and a few moving the other way would lower the return further.
+The probability-weighted value is $56, a return of 14.5% a year from $28.16 against the 13% hurdle, and the entry price that earns exactly 13% is $30. The reward-to-risk ratio is 9.7:1. The compounding rate at a flat multiple is 15.8% a year in the Base, and the exit multiple of 20 is about today's, so the return comes from growth and not from re-rating. The verb is probability-fragile: the break-even Bear odds are 37% against the 30% I assign, and the odds implied by the price are 55%. Failing the first test would leave the return at almost exactly 13%, with nothing to spare, and failing the second would turn the verb back to Watch.
 
-The EPV floor is about $15 a share, so around half of the price pays for growth. The competence call is Edge, not Core. I can read the financials and the channel arithmetic, but not sell-out in US retail stores or the fashion cycle, and the Bear case is where that blind spot lives.
+The EPV floor is about $15 a share, so a little under half of the price pays for growth. The competence call is Edge, not Core. I can read the financials and the channel arithmetic, but not sell-out in US retail stores or the fashion cycle, and the Bear case is where that blind spot lives.
 
 | Return math |  |
 |---|---|
-| PW return/yr vs. hurdle | **12.5% (<13%)**, of which 0.0% is the dividend yield. Entry ≤$31. 10-year Treasury 4.50%; the hurdle sits 8.5 points above it. |
-| Compounding at a flat multiple | Base per-share earnings growth 15.8% + 0.0% dividend = **15.8%**. Re-rating subtracts 3.2 points from the Base return: the multiple compresses. |
+| PW return/yr vs. hurdle | **14.5% (≥13%)**, of which 0.0% is the dividend yield. Entry ≤$30. 10-year Treasury 4.50%; the hurdle sits 8.5 points above it. |
+| Compounding at a flat multiple | Base per-share earnings growth 15.8% + 0.0% dividend = **15.8%**. Re-rating subtracts 0.4 points from the Base return: the multiple compresses. |
 | Optionality | None valued. |
-| Price-implied expectations | At 9%, spot needs $2.45 of per-share earnings in the terminal year (12.1% a year) at 20×. |
-| EPV floor | $15 per share (FY2026 EPS of $1.38 ÷ 9%). About half of the price pays for growth. The Bear ($22) sits above EPV because it keeps 6% growth and a 14× multiple; a no-growth Bear would be near $15. |
+| Price-implied expectations | At 9%, spot needs $2.17 of per-share earnings in the terminal year (9.4% a year) at 20×. |
+| EPV floor | $15 per share (FY2026 EPS of $1.38 ÷ 9%). About 45% of the price pays for growth. The Bear ($22) sits above EPV because it keeps 6% growth and a 14× multiple; a no-growth Bear would be near $15. |
 | Base rate / 3P | The Bull needs about 16% nominal sales growth for five years (about 14% real). For companies with $4.5–7B of sales, 20.8% reach 10% real growth and 10.3% reach 15%, so the Bull is plausible but sits in the top fifth; the Base at 13% nominal is in the ordinary range. Tiers: Bull plausible, Base probable, Bear probable. |
 | Terminal-growth check | Implied perpetual growth on owner earnings at 9%: Bull 4.5%; Base 3.8%; Bear 1.7%. All below the risk-free rate. |
-| Break-even and price-implied Bear odds | Break-even 22% against 25% assigned — ⚠️ **probability-fragile**; price-implied 43% at 9%. |
+| Break-even and price-implied Bear odds | Break-even 37% against 30% assigned — ⚠️ **probability-fragile**; price-implied 55% at 9%. |
 | Year ten | Still growing at year ten in the Base through APAC and apparel (runways of five years or more), but the Bull's 23× multiple leans on the terminal multiple for part of the return. |
-| R/R | **5.9:1** (Bull +191% / Bear −32%) |
+| R/R | **9.7:1** (Bull +228% / Bear −24%) |
 
 *Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude.*
 
@@ -299,7 +302,7 @@ The EPV floor is about $15 a share, so around half of the price pays for growth.
 
 What the market has right: growth is decelerating, SG&A is rising faster than sales and Q3 was flattered by a one-time CHF 52.6 million refund. What it has wrong, I think, is the doubt about full price. Deckers' stock has returned eight times as much as On's since the IPO month, with a lower gross margin, and On held its margin through a promotional season. What I do not know is whether growth stabilizes at the high teens management has committed to or keeps falling, and that is the whole gap between the Bull and the Base.
 
-For someone who does not own it, the verb is Watch. The probability-weighted case returns 12.5% against a 13% hurdle, and the price that earns 13% is $31, about 2% below where the stock trades. For a holder it is Hold. This is a close call and should be read as price discipline, not doubt about the business: if the stock trades under $31 without the facts getting worse, I would initiate.
+For someone who does not own it, the verb is Initiate, at or below $30. The probability-weighted case returns 14.5% against a 13% hurdle. For a holder it is Hold, because the margin over the hurdle is thin and the March and May results test exactly the points I am least sure of. The price moved into range; the facts got slightly worse, and I have counted that.
 
 Three tests would change this view, each with a date and a pre-committed consequence.
 
@@ -390,8 +393,8 @@ Risks, filtered for materiality. Item 1A of the 20-F was not re-read this pass; 
 | Risk | Impact | Prob. | Priced in? | Would break the thesis if… |
 |---|---|---|---|---|
 | ⚠️ **Refund-flattered earnings**: Q3 EBITDA margin ex-refunds was 70 bps lower than a year ago; SG&A is growing 3 points faster than sales | Med | Med | 🟡 Partly: the stock fell 7.5% on the beat | FY2026 adjusted EBITDA margin ex-refunds below 19.5% (test 1) |
-| ⚠️ **US everyday-running sell-out stays soft**: Americas +12.4%, the weakest region; "whenever it's promotional, we pull back" | High | Med | 🟡 Partly | Americas below 13% in Q1 2027 after the January release (test 2) |
-| ⚠️ **Working capital absorbs growth**: receivables +41.7% and inventory +18.1% since December against 9M sales +15.1% | Med | Med | 🔴 **No** [NEW in Q3 2026] | Inventory-to-sales above 53% at Q1 2027 (test 2), or a markdown or write-down |
+| ⚠️ **US everyday-running sell-out stays soft**: Americas +12.4%, the weakest region; REI cut On shoes 20–31% in November; Nike calls North America promotional with elevated inventories | High | Med | 🟡 Partly | Americas below 13% in Q1 2027 after the January release (test 2) |
+| ⚠️ **Working capital absorbs growth**: receivables +41.7% since December; inventory +30.2% year over year against sales +17.2% (units +16%) | Med | Med | 🔴 **No** [NEW in Q3 2026] | Inventory-to-sales above 53% at Q1 2027 (test 2), or a markdown or write-down |
 | ⚠️ **Buyback does not happen**: $1B authorized, zero executed, Class A shares up 1.7% in nine months | Med | Med | 🔴 **No** | No repurchase by the Q1 2027 results (test 3) |
 | **New Section 301 tariffs**: refunds of IEEPA duties are one-time (CHF 52.6M), new duties are flagged in the MD&A | Med | Med | 🟡 Partly: guide shown ex-refunds | Gross margin ex-refunds below 64% in any quarter |
 | **Swiss franc strength**: reported growth trailed constant currency by 6.7 points over nine months, 0.6 in Q3 | Med | High | 🟡 Partly | Not thesis-breaking; it lowers reported EPS in CHF |
@@ -407,27 +410,27 @@ Catalysts.
 | ✅ Sep 22 | Investor Day: 2029 targets and a $1B buyback ([coverage](https://stocktwits.com/news-articles/markets/equity/on-holding-investor-day-7b-sales-goal-by-2029-onon-stock/cZMP8YjRBeA)) | The plan the stock is now judged against |
 | ✅ Oct | Cloudsurfer 3 limited launch with run-specialty partners | First sell-out read (4x Cloudsurfer 2 launch week) |
 | ✅ Nov 10 | Q3 2026 results ([6-K](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-form6xk.htm)) | Scored in the update |
-| 📅 **Dec 2026** | Holiday season at full price, Black Friday not discounted | Tests the full-price claim against Hoka and Nike promotions |
+| 📅 **Dec 2026** | Holiday season at full price; retailers were discounting On in November | Tests the full-price claim against Hoka and Nike promotions |
 | 📅 **Jan 2027** | Cloudsurfer 3 wide release; ICR conference *[Estimate, not announced]* | Test 2; first co-CEO broker-conference appearance |
 | 📅 **~Early Mar 2027** | Q4 2026 results and FY2027 guide | Test 1, and the first look at 2027 growth |
 | 📅 **May 2027** | Q1 2027 results | Tests 2 and 3 |
 
 *Source: company announcements. Future dates are estimates from last year's calendar. Built with Claude.*
 
-Appearances and sentiment. Since August 27 I found two management appearances: the Investor Day on September 22 and the Q3 call on November 10, for which I had only secondary summaries and Reuters' reporting of Coppetti's remarks. I found no earnings-day CNBC or Bloomberg interview, no podcast and no broker-conference appearance, and the investor-relations calendar renders in JavaScript, so I could not confirm upcoming ones.
+Appearances and sentiment. Since August 27 I found two management appearances: the Investor Day on September 22 and the Q3 call on November 10. I found none between November 29 and December 23. I found no earnings-day CNBC or Bloomberg interview, no podcast and no broker-conference appearance, and the investor-relations calendar renders in JavaScript, so I could not confirm upcoming ones.
 
 | Signal | Read |
 |---|---|
 | Analysts | Mean target $44.17, range $19.99 to $64.79; UBS cut $73 to $65 on Nov 11; Cantor initiated Overweight at $46; Jefferies Underperform at $20 (Bloomberg-tracked: 28 buy, 4 hold, 2 sell) `[Analyst consensus]` |
 | Short interest | 24.76M shares, 7.41% of shares outstanding, 9.96% of float (Nov 27), down from 8.81% of float in July |
 | Insiders (90 days, Form 4) | No open-market purchases since the Aug 14 founders cluster; a director's tax-withholding disposal on an RSU release (code F) |
-| BAIT | Double (B, A): Behavioral Moderate-Strong (down 38% from the high after record margins), Analytical Moderate, Informational Moderate, Technical Weak |
+| BAIT | Double (B, A): Behavioral Moderate-Strong (down 45% from the high after record margins), Analytical Moderate, Informational Moderate, Technical Weak |
 
 *Context only; none of it moves a verb. Source: [Yahoo Finance](https://finance.yahoo.com/quote/ONON/), [StockAnalysis](https://stockanalysis.com/stocks/onon/statistics/), [Swissinfo](https://www.swissinfo.ch/eng/federer-backed-ons-investor-day-doesnt-sway-bearish-analyst/92120842), [EDGAR submissions](https://data.sec.gov/submissions/CIK0001858985.json). Built with Claude.*
 
 ### Sources
 
-[Q3 2026 6-K, filed Nov 10, 2026](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-form6xk.htm) · [Q3 2026 press release (Exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm) · [Q3 2026 MD&A (Exhibit 99.2)](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm) · [Q2 2026 results release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026) · [Q2 2026 call transcript (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/08/11/on-onon-q2-2026-earnings-call-transcript/) · [Q4 2025 call transcript (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/03/03/on-holding-onon-q4-2025-earnings-call-transcript/) · [Swissinfo/Reuters: On's outlook disappoints after tariff refunds](https://www.swissinfo.ch/eng/swiss-brand-ons-outlook-disappoints-after-tariff-refunds/92357288) · [AllInvestView Q3 2026 call summary](https://www.allinvestview.com/earnings/ONON/q3-2026/) · [Investor Day coverage (Stocktwits)](https://stocktwits.com/news-articles/markets/equity/on-holding-investor-day-7b-sales-goal-by-2029-onon-stock/cZMP8YjRBeA) · [Swissinfo/Bloomberg: Investor Day and Jefferies](https://www.swissinfo.ch/eng/federer-backed-ons-investor-day-doesnt-sway-bearish-analyst/92120842) · [On Running Summit press release, July 3, 2026](https://press.on-running.com/on-unveils-next-era-of-performance-innovation-and-reveals-sensation-first-run-brand-identity) · [SEC XBRL company facts (ONON)](https://data.sec.gov/api/xbrl/companyfacts/CIK0001858985.json) · [SEC EDGAR submissions (ONON)](https://data.sec.gov/submissions/CIK0001858985.json) · [Yahoo Finance](https://finance.yahoo.com/quote/ONON/) · [StockAnalysis statistics](https://stockanalysis.com/stocks/onon/statistics/)
+[Q3 2026 6-K, filed Nov 10, 2026](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-form6xk.htm) · [Q3 2026 press release (Exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm) · [Q3 2026 MD&A (Exhibit 99.2)](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm) · [Q3 2026 call transcript (Motley Fool)](https://fool.com/earnings/call-transcripts/2026/11/10/on-holding-onon-q3-2026-earnings-call-transcript/) · [Window extract: retailer discounts and Nike (stored)](../../../raw/ONON/2026-12-23_window_extract.md) · [Q2 2026 results release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026) · [Q2 2026 call transcript (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/08/11/on-onon-q2-2026-earnings-call-transcript/) · [Q4 2025 call transcript (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/03/03/on-holding-onon-q4-2025-earnings-call-transcript/) · [Swissinfo/Reuters: On's outlook disappoints after tariff refunds](https://www.swissinfo.ch/eng/swiss-brand-ons-outlook-disappoints-after-tariff-refunds/92357288) · [AllInvestView Q3 2026 call summary](https://www.allinvestview.com/earnings/ONON/q3-2026/) · [Investor Day coverage (Stocktwits)](https://stocktwits.com/news-articles/markets/equity/on-holding-investor-day-7b-sales-goal-by-2029-onon-stock/cZMP8YjRBeA) · [Swissinfo/Bloomberg: Investor Day and Jefferies](https://www.swissinfo.ch/eng/federer-backed-ons-investor-day-doesnt-sway-bearish-analyst/92120842) · [On Running Summit press release, July 3, 2026](https://press.on-running.com/on-unveils-next-era-of-performance-innovation-and-reveals-sensation-first-run-brand-identity) · [SEC XBRL company facts (ONON)](https://data.sec.gov/api/xbrl/companyfacts/CIK0001858985.json) · [SEC EDGAR submissions (ONON)](https://data.sec.gov/submissions/CIK0001858985.json) · [Yahoo Finance](https://finance.yahoo.com/quote/ONON/) · [StockAnalysis statistics](https://stockanalysis.com/stocks/onon/statistics/)
 
 ---
 

@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-12-23] — Price Below Entry, No Company News
+
+**Trigger**: −11.4% since the Nov 27 close ($31.79 → $28.16, Yahoo) with no On release behind it. Peers: [Nike Q2 FY2027](https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results), lululemon Q3.
+**Sources**: [Q3 call extract](../../../raw/ONON/transcripts/2026-11-10_Q3-2026_call_extract.md) · [window extract](../../../raw/ONON/2026-12-23_window_extract.md)
+
+### Scorecard
+- Q4 growth > 17.8% cc, FY margin ≥ 19.5% ex-refund — 🟡 Pending — early March 2027
+- Americas ≥ 13% cc in Q1 2027 with a clean channel — 🟡 Pending — REI cut On shoes 20–31% in November
+- Buyback started, share count stops rising — 🟡 Pending — nothing disclosed since Sep 30
+
+### Changed
+- **Odds** 25/50/25 → **25/45/30**: retailer discounting, and inventory +30.2% y/y against sales +17.2% (units +16%)
+- **Gap closed**: Q3 year-over-year inventory; Q3 call now read as a transcript extract
+- **Gaps**: short interest and consensus not refreshed; chart through Nov 27
+
+### Status
+- **Thesis**: Weakened slightly
+- **PW EV**: $57.32 → **$55.51** · **PW return/yr**: 12.5% → **14.5%** (hurdle 13%) · **R/R**: 5.9 → **9.7** · **BAIT**: Double (B+A), unchanged
+- **Verbs**: non-holder **Initiate** (≤$30, fragile; was Watch) · holder Hold
+
+**Next trigger**: January, Cloudsurfer 3 wide release; early March 2027, Q4 results.
+
+---
+
 ## [2026-11-29] — Q3 2026, Investor Day and Cloudsurfer 3 (migrated to v7)
 
 **Trigger**: Q3 2026 results ([6-K, Nov 10](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-form6xk.htm)), the Sept 22 Investor Day and $1B buyback authorization, Cloudsurfer 3's October launch. Page migrated from v3 to a v7 deep dive.

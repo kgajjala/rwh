@@ -1,5 +1,5 @@
 {
- "spot": 12.16,
+ "spot": 13.08,
  "yield": 0.0,
  "years": 5,
  "segments": [
@@ -184,7 +184,7 @@
     ]
    },
    "value": 22.0,
-   "return": 0.12589482035074795,
+   "return": 0.10959115812922793,
    "eps_cagr": null,
    "inputs": {
     "role": "bull",
@@ -370,7 +370,7 @@
     ]
    },
    "value": 5.9,
-   "return": -0.13466616070525628,
+   "return": -0.14719673671440558,
    "eps_cagr": null,
    "inputs": {
     "role": "base",
@@ -556,7 +556,7 @@
     ]
    },
    "value": 2.0,
-   "return": -0.30302165613243903,
+   "return": -0.313114339115554,
    "eps_cagr": null,
    "inputs": {
     "role": "bear",
@@ -592,7 +592,7 @@
  "diagnostics": {},
  "summary": {
   "pw_ev": 10.255,
-  "pw_return": -0.0335032055552571,
+  "pw_return": -0.047498684520068446,
   "entry": 5.566003143674345,
   "hurdle": 0.13,
   "discount_rate": 0.11,
@@ -613,9 +613,9 @@
   ],
   "trim_high": 22.0,
   "avoid": 22.0,
-  "rr": 0.968503937007874,
-  "breakeven_bear": -1.114405365832952,
-  "implied_bear": -0.9160940068410368,
+  "rr": 0.8050541516245489,
+  "breakeven_bear": -1.2900572171237288,
+  "implied_bear": -1.0767420382080837,
   "vnb": 11.650000000000002,
   "bear_prob": 0.3,
   "fragile": false

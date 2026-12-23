@@ -1,5 +1,5 @@
 {
- "spot": 12.16,
+ "spot": 13.08,
  "dps": 0.0,
  "discount_rate": 0.11,
  "hurdle": 0.13,
@@ -71,7 +71,7 @@
     }
    },
    "tier": "Plausible",
-   "story": "Two plants near full rate: 2031 revenue \u2248$18B (\u224818.5%/yr), EBIT 9% \u2248$1.6B at 25\u00d7 \u2248$41B of equity on \u22481.85B shares; the converts convert."
+   "story": "Two plants near full rate: 2031 revenue ≈$18B (≈18.5%/yr), EBIT 9% ≈$1.6B at 25× ≈$41B of equity on ≈1.85B shares; the converts convert."
   },
   "Base": {
    "role": "base",
@@ -94,7 +94,7 @@
     }
    },
    "tier": "Probable",
-   "story": "R2 fills Normal and Georgia starts in late 2028: 2031 revenue \u2248$12.5B (\u224810%/yr), EBIT 4%, equity value 1.1\u00d7 sales less \u2248$2.3B net debt on \u22481.95B shares."
+   "story": "R2 fills Normal and Georgia starts in late 2028: 2031 revenue ≈$12.5B (≈10%/yr), EBIT 4%, equity value 1.1× sales less ≈$2.3B net debt on ≈1.95B shares."
   },
   "Bear": {
    "role": "bear",
@@ -117,7 +117,7 @@
     }
    },
    "tier": "Probable",
-   "story": "R2 margin stalls in a shrinking EV market, the DOE draw slips and the company raises repeatedly below $10, or accepts a take-under: \u22482.4B shares."
+   "story": "R2 margin stalls in a shrinking EV market, the DOE draw slips and the company raises repeatedly below $10, or accepts a take-under: ≈2.4B shares."
   }
  },
  "optionality": [

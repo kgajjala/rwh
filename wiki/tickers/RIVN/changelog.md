@@ -4,6 +4,31 @@
 
 ---
 
+## [2026-12-23] — Uber's $250M Tranche + Autonomy and AI Day
+
+**Trigger**: [8-K, Dec 8](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000076/rivn-20261208.htm) (20,005,282 shares at $12.4967) and the [Dec 9 event](https://rivian.com/stories/rivian-autonomy-and-ai-day-2026).
+**Sources**: [8-K extract](../../../raw/RIVN/filings/2026-12-08_8-K_uber-tranche_extract.md) · [event extract](../../../raw/RIVN/appearances/2026-12-09_autonomy-ai-day_extract.md) · Yahoo (Dec 23 close)
+
+### Scorecard
+- Automotive gross profit positive for Q4, ex-credits — 🟡 Pending — February
+- Q4 deliveries ≥ 23,193; FY2027 guide midpoint ≥ 95,000 — 🟡 Pending — early January, then February
+- No raise below $12 outside partner deals; first DOE draw — 🟡 Pending — tranche above $12 and exempt; no draw yet
+
+### Changed
+- **Spot** $12.16 → $13.08; every case input unchanged
+- 💰 Shares ≈1,460M → ≈1,480M `[Derived]`, already in the Base's 6% a year
+- **Robotaxi option** stays 10% × $15: the D2 (Uber, 2028) dates a deal already counted
+- **Gaps**: no event transcript; short interest and Form 4s not refreshed
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $10.26 → **$10.26** · **PW return/yr**: −3.4% → **−4.7%** (hurdle 13%) · **R/R**: 1.0 → **0.8** · **BAIT**: Single (B), unchanged
+- **Verbs**: non-holder Watch (entry ≤$5.57) · holder Trim
+
+**Next trigger**: early January 2027, Q4 deliveries.
+
+---
+
 ## [2026-11-29] — No Material Events
 
 **Window**: 2026-10-31 → 2026-11-29

@@ -3,15 +3,15 @@
   "ticker": "ONON",
   "company": "On Holding AG",
   "title": "On Holding: Full Price, Fully Tested",
-  "dek": "On held its price in a promotional market and the margin proved it. The stock is down 38% from its high anyway. What does $31.79 assume about the growth that is left?",
-  "date": "2026-11-29",
-  "date_long": "November 29, 2026",
+  "dek": "On held its price in a promotional market and the margin proved it. The stock is down 45% from its high anyway. What does $28 assume about the growth that is left?",
+  "date": "2026-12-23",
+  "date_long": "December 23, 2026",
   "status": "Active",
-  "price": 31.79,
-  "price_note": "Nov 27, 2026 close (shortened session)",
+  "price": 28.16,
+  "price_note": "Dec 23, 2026 close",
   "price_url": "https://finance.yahoo.com/quote/ONON/",
   "range52": [
-   26.36,
+   26.37,
    51.08
   ],
   "type": "Premium athletic footwear and apparel brand, direct-to-consumer plus wholesale (Swiss; reports in CHF under IFRS)",
@@ -28,10 +28,10 @@
   "report_path": "../ONON.md"
  },
  "verdict": {
-  "sentence": "The margin proved the brand can hold full price, but at $31.79 the probability-weighted case returns [[pw_return]] a year, just under the 13% hurdle; it is a Watch at the entry price of [[entry]], and the verb is probability-fragile.",
+  "sentence": "The margin proved the brand can hold full price, and at $28.16 the probability-weighted case returns [[pw_return]] a year, above the 13% hurdle even with more weight on the Bear; the price is below the entry of [[entry]], but the verb is probability-fragile.",
   "non_holder": {
-   "emoji": "🟡",
-   "verb": "Watch (entry ≤[[entry]])"
+   "emoji": "🟢",
+   "verb": "Initiate (≤[[entry]], fragile)"
   },
   "holder": {
    "emoji": "🟡",
@@ -39,18 +39,18 @@
   },
   "breaks_if": "Q4 net sales growth does not accelerate from Q3's 17.8% constant currency, or FY2026 adjusted EBITDA margin excluding tariff refunds lands below the 19.5% floor of the guide.",
   "multiple_label": "Forward P/E (next 12 months)",
-  "multiple": "≈16×",
+  "multiple": "≈14×",
   "bait": "Double (B, A)",
   "moat": "Narrow, stable",
   "next": "Q4 2026 results (~early Mar 2027)",
   "price_implies": "~[[Priced-in.cagr]] EPS growth"
  },
- "call": "The August wholesale cut is no longer the question; Q3 answered most of it. Net sales grew 17.8% in constant currency to a record CHF 931 million, underlying gross margin was 66.9% against a guide that had said at least 65%, and Cloudsurfer 3 sold through at more than four times the launch-week rate of its predecessor. The market sold the stock 7.5% anyway, and the quarter explains why: CHF 52.6 million of one-time tariff refunds inflated the headline, and adjusted EBITDA margin excluding them was 21.9%, down from 22.6% a year earlier because SG&A rose to 51.6% of sales. At $31.79 the price asks for 2031 EPS of about [[Priced-in.eps]] to earn an ordinary 9%, which sits between our Bear and our Base. Earning 13% needs [[Hurdle.eps]], a little above our Base of [[Base.eps]]. We give the Bear 25% and the price implies [[implied_bear]], so the odds are not the issue; the arithmetic is: the PW case returns [[pw_return]], and the break-even Bear odds are only [[breakeven_bear]], which makes the verb fragile. The new $1 billion buyback is authorized but unexecuted, and the 2029 plan asks for high-teens growth that the last two quarters have only just matched.",
+ "call": "The August wholesale cut is no longer the question; Q3 answered most of it. Net sales grew 17.8% in constant currency to a record CHF 931 million, underlying gross margin was 66.9% against a guide that had said at least 65%, and Cloudsurfer 3 sold through at more than four times the launch-week rate of its predecessor. The market sold the stock 7.5% anyway, and the quarter explains why: CHF 52.6 million of one-time tariff refunds inflated the headline, and adjusted EBITDA margin excluding them was 21.9%, down from 22.6% a year earlier because SG&A rose to 51.6% of sales. At $28.16 the price asks for 2031 EPS of about [[Priced-in.eps]] to earn an ordinary 9%, which sits between our Bear and our Base. Earning 13% needs [[Hurdle.eps]], below our Base of [[Base.eps]]. We give the Bear 30%, because retailers were discounting On before Thanksgiving and the US market is still promotional; the price implies [[implied_bear]]. The PW case returns [[pw_return]], and the verb is fragile because it stops clearing 13% at Bear odds of [[breakeven_bear]]. The new $1 billion buyback is authorized but unexecuted, and the 2029 plan asks for high-teens growth that the last two quarters have only just matched.",
  "tests": [
   {
    "claim": "That the Q4 acceleration management promised is real.",
    "test": "Q4 2026 net sales grow faster than Q3's 17.8% constant currency, and FY2026 adjusted EBITDA margin excluding tariff refunds is at or above 19.5% (Q4 results, about early March 2027).",
-   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]]**, entry falls to [[test1.entry]].",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → **[[test1.verb]]**, entry falls to [[test1.entry]].",
    "shift": {
     "from": "Base",
     "to": "Bear",
@@ -60,7 +60,7 @@
   {
    "claim": "That Cloudsurfer 3 re-accelerates everyday running into a clean channel.",
    "test": "after the January wide release, Americas constant-currency growth is at least 13% in Q1 2027 with the Q1 inventory-to-sales ratio at or below Q3 2026's 53%, and no markdown support is disclosed.",
-   "if_fail": "move 10 points from Bull to Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → stays **[[test2.verb]]**, entry [[test2.entry]].",
+   "if_fail": "move 10 points from Bull to Bear (PW EV [[test2.pw_ev]], [[test2.pw_return]]/yr) → **[[test2.verb]]**, entry [[test2.entry]].",
    "shift": {
     "from": "Bull",
     "to": "Bear",
@@ -78,6 +78,28 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-23",
+   "title": "No company news, an 11% fall, and a price below entry",
+   "file": "updates/2026-12-23.md",
+   "scorecard": [
+    {
+     "test": "Q4 growth above 17.8% cc and FY2026 adjusted EBITDA margin ≥ 19.5% ex-refund",
+     "result": "pending",
+     "evidence": "resolves early March 2027; the CFO expects Q4 to accelerate, led by DTC"
+    },
+    {
+     "test": "Cloudsurfer 3 re-accelerates the Americas into a clean channel",
+     "result": "pending",
+     "evidence": "wide release is January; REI's November sale cut On shoes 20–31%"
+    },
+    {
+     "test": "The $1B buyback starts and the share count stops rising",
+     "result": "pending",
+     "evidence": "no repurchase disclosed since September 30; resolves May 2027"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "title": "Q3 2026, the September Investor Day and Cloudsurfer 3: a real beat, flattered by refunds",
@@ -301,6 +323,12 @@
      "472.9",
      "495.7"
     ],
+    [
+     "Inventory, year over year",
+     "n/d",
+     "+31%",
+     "+30.2% (units +16%)"
+    ],
     {
      "cells": [
       "Inventory as % of the quarter's net sales",
@@ -317,7 +345,7 @@
      "1,339.0"
     ]
    ],
-   "note": "Inventory ratio is derived. Q1 2026 figures from the prior page. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm), [Q2 2026 release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026). Built with Claude."
+   "note": "Inventory ratio is derived. Q1 2026 figures from the prior page. Source: [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-ex991xpressrelease.htm), [Q2 2026 release](https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026). Year-over-year inventory for Q3 from the [Q3 call extract](../../../raw/ONON/transcripts/2026-11-10_Q3-2026_call_extract.md). Built with Claude."
   },
   "unit": {
    "columns": [
@@ -586,7 +614,7 @@
      "**Open-market buying**",
      "$10.6M in two clusters",
      "May 14 (three founders, $6.6M at $36.64) and Aug 14 (Coppetti and Bernhard, $4.0M at $30.67)",
-     "None since; $31.79 is above the August price and below the May price"
+     "None since; $28.16 is below the August price and below the May price"
     ],
     [
      "**Share awards**",
@@ -948,14 +976,14 @@
      "FY2026 adjusted EBITDA margin ex-refunds below 19.5% (test 1)"
     ],
     [
-     "⚠️ **US everyday-running sell-out stays soft**: Americas +12.4%, the weakest region; \"whenever it's promotional, we pull back\"",
+     "⚠️ **US everyday-running sell-out stays soft**: Americas +12.4%, the weakest region; REI cut On shoes 20–31% in November; Nike calls North America promotional with elevated inventories",
      "High",
      "Med",
      "🟡 Partly",
      "Americas below 13% in Q1 2027 after the January release (test 2)"
     ],
     [
-     "⚠️ **Working capital absorbs growth**: receivables +41.7% and inventory +18.1% since December against 9M sales +15.1%",
+     "⚠️ **Working capital absorbs growth**: receivables +41.7% since December; inventory +30.2% year over year against sales +17.2% (units +16%)",
      "Med",
      "Med",
      "🔴 **No** [NEW in Q3 2026]",
@@ -1023,7 +1051,7 @@
     ],
     [
      "📅 **Dec 2026**",
-     "Holiday season at full price, Black Friday not discounted",
+     "Holiday season at full price; retailers were discounting On in November",
      "Tests the full-price claim against Hoka and Nike promotions"
     ],
     [
@@ -1094,7 +1122,7 @@
     ],
     [
      "BAIT",
-     "Double (B, A): Behavioral Moderate-Strong (down 38% from the high after record margins), Analytical Moderate, Informational Moderate, Technical Weak"
+     "Double (B, A): Behavioral Moderate-Strong (down 45% from the high after record margins), Analytical Moderate, Informational Moderate, Technical Weak"
     ]
    ],
    "note": "Context only; none of it moves a verb. Source: [Yahoo Finance](https://finance.yahoo.com/quote/ONON/), [StockAnalysis](https://stockanalysis.com/stocks/onon/statistics/), [Swissinfo](https://www.swissinfo.ch/eng/federer-backed-ons-investor-day-doesnt-sway-bearish-analyst/92120842), [EDGAR submissions](https://data.sec.gov/submissions/CIK0001858985.json). Built with Claude."
@@ -1182,6 +1210,14 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1858985/000185898526000025/a26q3-exhibit992xmda.htm"
   },
   {
+   "label": "Q3 2026 call transcript (Motley Fool)",
+   "url": "https://fool.com/earnings/call-transcripts/2026/11/10/on-holding-onon-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "label": "Window extract: retailer discounts and Nike (stored)",
+   "url": "../../../raw/ONON/2026-12-23_window_extract.md"
+  },
+  {
    "label": "Q2 2026 results release",
    "url": "https://press.on-running.com/on-reports-results-for-the-second-quarter-and-six-month-period-ended-june-30-2026"
   },
@@ -1232,7 +1268,7 @@
  ],
  "vars": {},
  "return_math": {
-  "epv": "$15 per share (FY2026 EPS of $1.38 ÷ 9%). About half of the price pays for growth. The Bear ($22) sits above EPV because it keeps 6% growth and a 14× multiple; a no-growth Bear would be near $15.",
+  "epv": "$15 per share (FY2026 EPS of $1.38 ÷ 9%). About 45% of the price pays for growth. The Bear ($22) sits above EPV because it keeps 6% growth and a 14× multiple; a no-growth Bear would be near $15.",
   "base_rate": "The Bull needs about 16% nominal sales growth for five years (about 14% real). For companies with $4.5–7B of sales, 20.8% reach 10% real growth and 10.3% reach 15%, so the Bull is plausible but sits in the top fifth; the Base at 13% nominal is in the ordinary range. Tiers: Bull plausible, Base probable, Bear probable.",
   "year_ten": "Still growing at year ten in the Base through APAC and apparel (runways of five years or more), but the Bull's 23× multiple leans on the terminal multiple for part of the return.",
   "note": "Computed rows come from model.json; EPV, base rate and year ten are the author's. Built with Claude."

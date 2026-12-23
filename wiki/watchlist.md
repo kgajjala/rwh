@@ -101,7 +101,7 @@
 | 32 | DASH | Low-Moderate (core strong; deal unproven) | Double (B+A) | PW EV $241 vs. $167.90 = **+43%**; **7.5%/yr vs the 13% hurdle**; R/R 2.5:1. $17B debt-funded Instacart bet | 🟡 **Watch (entry ≤$131) / Hold** | Q4 + FY2026 10-K — mid-Feb 2027; Instacart rating/HSR/vote open |
 | 33 | DELL | Low-Moderate | Single (A), Moderate | PW EV $433 vs. $316.96 = **+37%**; **7.3%/yr vs the 13% hurdle**; R/R 2.1:1. 70% of profit in traditional servers | 🟡 **Watch (entry ≤$244) / Hold** | Q4 FY27 + FY28 outlook — late Feb 2027 |
 | 33b | RIVN | **Low-Moderate** | **Single** (B) | PW EV $10.26 vs. $12.16 = **−16%**, no dividend; **−3.4%/yr vs the 13% hurdle**; R/R 1.0:1. Record Q3 and a raised guide, but $1.1B burned in the quarter and shares grow ~6%/yr; the price needs the Bull | 🟡 **Watch** / 🔴 **Trim**; entry ≤$5.57 | 📅 Autonomy & AI Day Dec 9; Q4 Feb 2027 |
-| 33c | TSLA | **Moderate** | None | PW EV $295 vs. $386.47 = **−24%**, no dividend; **−5.3%/yr vs the 13% hurdle**; R/R 0.5:1. Q3 beat on cash (FCF +$1.5B, capex cut to ≈$20B); robotaxi economics still undisclosed | 🟡 **Watch (entry ≤$160)** / 🔴 **Trim** | 📅 NHTSA reply Oct 30; ACEA Sep–Dec; Q4 late Jan |
+| 33c | TSLA | **Moderate** | None | PW EV $298 vs. $394.02 = **−24%**, no dividend; **−5.4%/yr vs the 13% hurdle**; R/R 0.5:1. Robotaxi in eight metros, costs undisclosed; SpaceX merger off | 🟡 **Watch (entry ≤$162)** / 🔴 **Trim** | 📅 Q4 deliveries ~Jan 2; Q4 late Jan; NHTSA ruling |
 | 33e | NXPI | **Moderate** | None | PW EV $294 vs. $253.19 = **+16%**; **4.6%/yr vs the 13% hurdle**; R/R 1.6:1. $5B buyback authorized | 🟡 **Watch (entry ≤$171) / Hold** | UBS conf Dec 1; Q4 early Feb 2027; investor day Mar 3, 2027 |
 | 33f | ABNB | **Moderate** | **Double** (A+T) | PW EV $237 vs. $179.16 = **+32%**; **5.8%/yr vs the 13% hurdle**; R/R 2.0:1. 33× GAAP EPS | 🟡 **Watch (entry ≤$129) / Hold** | Q4 2026 + FY2027 guide — Feb 11, 2027 |
 | 33f | SKYD | **Low-Moderate** | **Single** (B) | PW EV $8.14 vs. $6.83 = **+19%** + 2.9% div; **6.5%/yr vs the 13% hurdle**; R/R 2.0:1 but Bear ≈$0.51. Synergies roughly pay the new ≈$6B interest bill; cable shrinks underneath | 🟡 **Watch (entry ≤$5.04) / Hold** | 📅 Q4 + FY2027 guide **~early Mar 2027** |
@@ -279,7 +279,7 @@
 | SN | **$236.98** (11/27/26) | $67 (25%) | $188 (50%) | $287 (25%) | **~$182** | **−23% (5yr); −5.1%/yr vs 13% hurdle; R/R 0.3:1** |
 | TREX | **$54.58** (11/27/26) | $30.7 (25%) | $65.8 (50%) | $93.4 (25%) | **~$64** | **+17% (5yr); 3.2%/yr vs 13% hurdle; R/R 1.6:1** |
 | CPNG | **$16.33** (11/27/26) | $7.50 (35%) | $19.27 (45%) | $34.50 (20%) | **~$19.20** | **+18% (5yr); 3.3%/yr vs 13% hurdle; R/R 2.1:1** |
-| TSLA | **$386.47** (10/21/26) | $57 (30%) | $234 (45%) | $548 (25%) | **~$295** (incl. $35 optionality) | **−24% (5yr); −5.3%/yr vs 13% hurdle; R/R 0.5:1** |
+| TSLA | **$394.02** (12/23/26) | $57 (30%) | $264 (45%) | $548 (25%) | **~$298** (incl. $25 optionality) | **−24% (5yr); −5.4%/yr vs 13% hurdle; R/R 0.5:1** |
 | DELL | **$316.96** (11/27/26) | $130 (30%) | $479 (45%) | $717 (25%) | **~$433** | **+37% (5yr); 7.3%/yr vs 13% hurdle; R/R 2.1:1** |
 | UBER | **$60.92** (12/22/26) | $42 (35%) | $133 (50%) | $243 (15%) | **~$117** | **+93% (5yr); 14.0%/yr vs 13% hurdle; R/R 9.6:1** |
 | LYFT | **$17.24** (12/1/26) | $6.19 (30%) | $33.45 (50%) | $61.70 (20%) | **~$34.76** (incl. $3.84 optionality) | **+102% (5yr); 15.1%/yr vs 13% hurdle; R/R 4.0:1** |

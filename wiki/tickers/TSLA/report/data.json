@@ -3,16 +3,16 @@
   "ticker": "TSLA",
   "company": "Tesla, Inc.",
   "title": "Tesla, Priced for the Robots",
-  "dek": "Since its 2021 peak Tesla's revenue has nearly doubled, its operating profit has fallen by a third and its stock has gone nowhere. Now Musk wants to fold it into SpaceX. What does $374 assume, and who gets paid if the merger happens?",
-  "date": "2026-10-22",
-  "date_long": "October 22, 2026",
+  "dek": "Since its 2021 peak Tesla's revenue has nearly doubled, its operating profit has fallen by a third and its stock has gone nowhere. The merger with SpaceX is off and the robotaxis are multiplying. What does $394 assume?",
+  "date": "2026-12-23",
+  "date_long": "December 23, 2026",
   "status": "Active",
-  "price": 386.47,
-  "price_note": "Oct 21, 2026 close; $373.63 after hours on the Q3 print",
+  "price": 394.02,
+  "price_note": "Dec 23, 2026 close",
   "price_url": "https://finance.yahoo.com/quote/TSLA/",
   "range52": [
    297.38,
-   498.83
+   490.9
   ],
   "type": "Auto OEM and energy storage carrying an autonomy, robotics and AI-compute option",
   "stage": "Turnaround",
@@ -28,7 +28,7 @@
   "report_path": "../TSLA.md"
  },
  "verdict": {
-  "sentence": "Tesla's car business earns little and its autonomy business is real but undisclosed; at $386 the price assumes more than my Bull, and the probability-weighted case, merger premium included, is worth about [[pw_ev]].",
+  "sentence": "Tesla's robotaxi service is growing fast and still undisclosed, and the SpaceX merger is off; at [[price]] the price assumes more than my Bull, and the probability-weighted case is worth about [[pw_ev]].",
   "non_holder": {
    "emoji": "🟡",
    "verb": "Watch (entry ≤[[entry]])"
@@ -37,20 +37,20 @@
    "emoji": "🔴",
    "verb": "Trim"
   },
-  "breaks_if": "Tesla discloses robotaxi economics at Tesla's own ~$0.30-a-mile cost target with a fleet growing toward 100,000 vehicles, or the SpaceX committees agree a premium above 20% for Tesla holders.",
+  "breaks_if": "Tesla discloses robotaxi economics at its own ~$0.30-a-mile cost target with a fleet growing toward 100,000 vehicles.",
   "multiple_label": "FY26E P/E",
-  "multiple": "≈220× non-GAAP (≈400× GAAP)",
+  "multiple": "≈225× non-GAAP (≈410× GAAP)",
   "bait": "None",
   "moat": "Narrow, narrowing in autos; optional Wide in autonomy",
-  "next": "NHTSA reply Oct 30; ACEA Sep data; meeting Dec 3",
+  "next": "Q4 deliveries ~Jan 2; Q4 update late Jan (tests 1–2); NHTSA ruling on Cybercab",
   "price_implies": "more than my Bull",
   "compounding": "[[Base.cagr]] EPS from a trough, but the multiple falls ~9×"
  },
- "call": "Tesla has become two companies with one share price. The first builds cars and batteries: Q3 revenue was flat at $28.0B, auto gross margin ex-credits recovered to 18.1%, and the operating margin was 2.6%, while BYD outsold Tesla in the EU this year. The second is an autonomy and robotics company: 1.74M paid FSD customers, nearly two million cumulative unsupervised robotaxi miles and an Optimus line now producing. It has still not disclosed a fleet size, a cost per mile or a revenue line. Q3 was a good quarter for cash: free cash flow was +$1.5B, cash and investments reached $45.4B ($35.9B net of debt), and 2026 capex was cut to about $20B. None of that changes what the price needs. At $386 the stock needs FY2031 EPS near [[Priced-in.eps]] to earn 10% a year, above my Bull's [[Bull.eps]]. The probability-weighted case, including Optimus at scale (10%) and a SpaceX merger premium (65%), is worth about [[pw_ev]]: [[pw_return]] a year. Price-implied Bear odds are below zero; R/R is [[rr]].",
+ "call": "Tesla is two companies with one share price. The first builds cars and batteries: Q3 revenue was flat at $28.0B, the operating margin was 2.6%, Europe has recovered and China's home market is shrinking. The second is an autonomy and robotics company: driverless rides in eight metros, a mileage counter near 15 million, 1.74M paid FSD customers and a first Cybercab sold to a private buyer. The bulls have a real case. Wells Fargo and JPMorgan both model about $24B of autonomy revenue in 2030, and I have raised my own Base to $16B that year. But Tesla itself has still not disclosed a fleet size, paid miles or a cost per mile, and NHTSA has not ruled on a car without a steering wheel. The SpaceX merger ended on December 7 over valuation, which takes about $10 a share out of my value; the higher Base puts $13 back. At [[price]] the stock needs FY2031 EPS near [[Priced-in.eps]] to earn 10% a year, above my Bull's [[Bull.eps]]. The probability-weighted case, including Optimus at scale (10%), is worth about [[pw_ev]]: [[pw_return]] a year. R/R is [[rr]]. My confidence is low in both directions, because the timing of autonomy is outside my competence.",
  "tests": [
   {
    "claim": "That robotaxi economics exist and Tesla says so.",
-   "test": "the Q4 update (late January 2027) discloses a robotaxi fleet size and paid miles, plus a cost-per-mile or contribution figure. Q3 gave only cumulative unsupervised miles (nearly two million) and a tenfold Austin Cybercab fleet with no base.",
+   "test": "the Q4 update (late January 2027) discloses a robotaxi fleet size and paid miles, plus a cost-per-mile or contribution figure. Outside trackers put the fleet near 3,000 and the mileage counter at about 15 million; Tesla has confirmed neither fleet nor cost.",
    "if_fail": "move 10 points from Bull to Bear (PW EV [[test1.pw_ev]], [[test1.pw_return]]/yr) → stays **[[test1.verb]] / Trim**, entry [[test1.entry]]; the autonomy case loses its evidence.",
    "shift": {
     "from": "Bull",
@@ -60,13 +60,13 @@
   },
   {
    "claim": "That Optimus is production, not a press cycle.",
-   "test": "a unit count or weekly run-rate in the Q4 update (late January 2027). Q3 confirmed production on Fremont's high-volume lines but gave no count; Musk put 20,000 a week at least a year away.",
+   "test": "a unit count or weekly run-rate in the Q4 update (late January 2027). Q3 confirmed production on Fremont's high-volume lines but gave no count; Musk puts outside deliveries toward the end of 2027.",
    "if_fail": "the Optimus option falls to 5% (PW EV [[t2_pw]], [[t2_ret]]/yr) → stays **Watch / Trim**, entry [[t2_entry]]."
   },
   {
-   "claim": "That Europe is a model-year gap, not brand damage.",
-   "test": "ACEA EU registrations for September through December (late October to late January) back above the prior year, with Tesla ahead of BYD in at least one month.",
-   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **Watch / Trim**, entry [[test3.entry]].",
+   "claim": "That regulators let a car without a steering wheel keep running.",
+   "test": "by the Q1 2027 update (late April), NHTSA has neither rejected Cybercab's self-certification (AQ26002) nor ordered a recall or halt, and Tesla has restored the Round Rock service it blocked after the December 15 crash.",
+   "if_fail": "move 10 points from Base to Bear (PW EV [[test3.pw_ev]], [[test3.pw_return]]/yr) → stays **Watch / Trim**, entry [[test3.entry]]; the Cybercab ramp waits for a rule change.",
    "shift": {
     "from": "Base",
     "to": "Bear",
@@ -116,6 +116,28 @@
      "test": "Europe is a model-year gap, not brand damage",
      "result": "pending",
      "evidence": "September ACEA data due late October; EU Jan–Aug BYD 177,752 vs Tesla 142,165"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "The merger ends, the robotaxis multiply, and Europe recovers",
+   "file": "updates/2026-12-23.md",
+   "scorecard": [
+    {
+     "test": "Robotaxi economics exist and Tesla says so",
+     "result": "pending",
+     "evidence": "outside fleet counts and analyst models have arrived, but Tesla has disclosed no fleet, paid miles or cost; resolves in the Q4 update"
+    },
+    {
+     "test": "Optimus is production, not a press cycle",
+     "result": "pending",
+     "evidence": "still no unit count; Musk puts outside deliveries toward the end of 2027"
+    },
+    {
+     "test": "Europe is a model-year gap, not brand damage",
+     "result": "pass",
+     "evidence": "EU registrations beat the prior year in September, October and November (+141%), and Tesla outsold BYD in September, 45,866 to 28,309. Replaced by a test on NHTSA and Cybercab"
     }
    ]
   }
@@ -438,23 +460,23 @@
     },
     {
      "cells": [
-      "Fleet needed for $11B of contribution (my Base, 2031)",
-      "≈310,000",
-      "≈690,000",
-      "≈1,380,000"
+      "Fleet needed for $14B of contribution (my Base, 2031)",
+      "≈410,000",
+      "≈890,000",
+      "≈1,790,000"
      ]
     },
     {
      "cells": [
-      "Actual: cumulative unsupervised robotaxi miles (Sep 30, 2026)",
-      "≈2,000,000",
+      "Actual: unsupervised robotaxi miles, running counter (Dec 16, 2026)",
+      "≈15,000,000",
       "",
       ""
      ],
      "cls": "tot"
     }
    ],
-   "note": "Author's estimates, except the cost target and the actual row. The ≈$0.30-a-mile long-run cost target is what Tesla told JPMorgan at a Fremont site visit around August 19 ([raw note](../../../raw/TSLA/appearances/2026-08-19_JPMorgan_Fremont-site-visit.txt)); the actual row is from the [Q3 2026 Update](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm) (nearly two million cumulative, up from 380,000 cited on the [Q2 call](https://www.shacknews.com/article/150109/tesla-tsla-q2-2026-earnings-call-transcript) in July). Revenue per mile and vehicle cost are illustrative; Tesla has disclosed neither. Built with Claude."
+   "note": "Author's estimates, except the cost target and the actual row. The ≈$0.30-a-mile long-run cost target is what Tesla told JPMorgan at a Fremont site visit around August 19 ([raw note](../../../raw/TSLA/appearances/2026-08-19_JPMorgan_Fremont-site-visit.txt)); the counter is Tesla's own estimate at the fleet's current pace, as reported in press; 3.1M miles were measured to October 18 ([extract](../../../raw/TSLA/clippings/2026-12-23_merger-robotaxi-registrations_extract.md)). Revenue per mile and vehicle cost are illustrative; Tesla has disclosed neither. Built with Claude."
   },
   "rings": {
    "columns": [
@@ -504,70 +526,6 @@
    ],
    "note": "Segment profit shares are the author's FY2026E estimates from the model's base year (Tesla discloses no segment operating profit). Shares of the price are rough: vehicles, storage and services at peer multiples are worth roughly a quarter of the market value. Built with Claude."
   },
-  "merger": {
-   "columns": [
-    "Model",
-    "Premium to Tesla",
-    "SpaceX shares per Tesla share",
-    "Tesla : SpaceX",
-    "Probability",
-    "Tesla holders if it closes"
-   ],
-   "rows": [
-    {
-     "cells": [
-      "1. At-market merger of equals",
-      "0–5%",
-      "2.39–2.51",
-      "40–41 : 59–60",
-      "30%",
-      "+1.5%"
-     ]
-    },
-    {
-     "cells": [
-      "**2. Market + control premium**",
-      "**10–20%**",
-      "**2.63–2.87**",
-      "**42–44 : 56–58**",
-      "**45%**",
-      "**+8.5%**"
-     ]
-    },
-    {
-     "cells": [
-      "3. Full takeover premium",
-      "25–35%",
-      "2.99–3.23",
-      "45–47 : 53–55",
-      "15%",
-      "+16.1%"
-     ]
-    },
-    {
-     "cells": [
-      "4. Earnings-based, SpaceX-favoured",
-      "−10%",
-      "2.15",
-      "38 : 62",
-      "10%",
-      "−6.3%"
-     ]
-    },
-    {
-     "cells": [
-      "Probability-weighted",
-      "≈11%",
-      "≈2.66",
-      "42 : 58",
-      "65% to close",
-      "+6.0%"
-     ],
-     "cls": "tot"
-    }
-   ],
-   "note": "Anchored on the 30-day VWAP ratio of 2.39 and economic shares (3.54B Tesla, 12.7B SpaceX). If the deal breaks I assume Tesla gives back about 6% of merger speculation [Estimate]. Full method in the [exchange-ratio study](../../insights/SPCX-TSLA-merger-exchange-ratio-2026-10-21.md). Built with Claude."
-  },
   "deals": {
    "columns": [
     "Year",
@@ -615,15 +573,24 @@
     },
     {
      "cells": [
-      "2026 (Oct)",
+      "2026 (Oct–Dec)",
       "Merger with SpaceX",
-      "Exploring; special committees, no terms",
-      "See the merger section",
-      "Pending"
+      "No terms agreed",
+      "Committees could not agree on valuation; talks ended Dec 7",
+      "Ended"
+     ]
+    },
+    {
+     "cells": [
+      "2026 (Nov)",
+      "EMAG assets (German gear-machine maker)",
+      "Not disclosed",
+      "Filed with the cartel office Nov 23; tooling for Optimus gears, per press",
+      "Too early"
      ]
     }
    ],
-   "note": "Source: Tesla 10-Ks, [2026 proxy](https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm) (related-person transactions), [Q2 2026 call](https://www.shacknews.com/article/150109/tesla-tsla-q2-2026-earnings-call-transcript), [SpaceX Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/), [Electrek](https://electrek.co/2026/10/20/tesla-and-spacex-take-first-step-towards-merger-would-dilute-all-shareholders/). Built with Claude."
+   "note": "Source: Tesla 10-Ks, [2026 proxy](https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm) (related-person transactions), [Q2 2026 call](https://www.shacknews.com/article/150109/tesla-tsla-q2-2026-earnings-call-transcript), [SpaceX Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/), [Electrek](https://electrek.co/2026/10/20/tesla-and-spacex-take-first-step-towards-merger-would-dilute-all-shareholders/), [8-K, Dec 7](https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm), [extract](../../../raw/TSLA/clippings/2026-12-23_merger-robotaxi-registrations_extract.md). Built with Claude."
   },
   "capital": {
    "columns": [
@@ -819,7 +786,7 @@
      "cells": [
       "Over a million robotaxis on the road 'next year'",
       "Autonomy Day, April 2019 [link pending]",
-      "🔴 Unsupervised rides began in Austin in late 2025; fleet size undisclosed"
+      "🔴 Driverless rides in eight metros by December 2026; outside counts put the fleet near 3,000"
      ]
     },
     {
@@ -833,7 +800,7 @@
      "cells": [
       "Optimus production 'later this year'",
       "Q2 2026 Update, July 22",
-      "🟡 Production began on Fremont's high-volume lines (Q3 Update); no unit count; 20,000 a week 'at least a year' away"
+      "🟡 Production began on Fremont's high-volume lines (Q3 Update); no unit count; outside deliveries now toward the end of 2027"
      ]
     }
    ],
@@ -1090,7 +1057,7 @@
       "Market growth",
       "EV share gains in China and emerging markets; storage demand from data centers",
       "5+ yrs",
-      "China wholesale +25.6% YTD to August; storage +41% YoY in Q2",
+      "Shanghai exports +103% Jan–Nov, China retail −16%; storage +41% YoY in Q2",
       "Megapack 3 and Megablock in Houston",
       "Proven (storage)"
      ]
@@ -1098,11 +1065,11 @@
     {
      "cells": [
       "Share gain",
-      "Losing in Europe, gaining in China",
+      "Recovering in Europe, losing in China",
       "—",
-      "EU Jan–Aug: BYD 177,752 vs Tesla 142,165",
+      "EU Jan–Nov registrations 227,525, about +76%; China retail −25% in November",
       "Model YL, cheaper trims",
-      "Negative in Europe"
+      "Mixed"
      ]
     },
     {
@@ -1120,7 +1087,7 @@
       "Attach / new products",
       "FSD subscriptions (55% NA attach), robotaxi, Semi, Cybercab, Optimus",
       "5–10 yrs",
-      "1.48M paid FSD; Cybercab fares from Sep 3",
+      "1.74M paid FSD; driverless rides in 8 metros; first Cybercab sold Dec 23",
       "Subscriptions only in most markets",
       "Scaling (FSD) / Option (Optimus)"
      ]
@@ -1128,9 +1095,9 @@
     {
      "cells": [
       "New geographies",
-      "FSD approvals in the Netherlands, Lithuania, Estonia, Denmark, Belgium",
+      "FSD Supervised cleared the EU technical committee on Dec 15; live once published",
       "3–5 yrs",
-      "Q2 2026 Update",
+      "12 member states already recognize it; HW4 cars only",
       "More EU approvals",
       "Scaling"
      ]
@@ -1138,11 +1105,11 @@
     {
      "cells": [
       "M&A",
-      "SpaceX merger",
+      "None: SpaceX talks ended Dec 7",
       "—",
-      "Committees formed Oct 2026",
+      "EMAG asset purchase filed (small)",
       "—",
-      "Option"
+      "None"
      ]
     },
     {
@@ -1166,7 +1133,7 @@
      ]
     }
    ],
-   "note": "Storage and FSD carry the Base; scaled robotaxi carries the Bull; Optimus at scale is an option line. Source: Q2 2026 Update and call, ACEA data via press. Built with Claude."
+   "note": "Storage and FSD carry the Base; scaled robotaxi carries the Bull; Optimus at scale is an option line. Source: Q2 2026 Update and call, ACEA and China data via [extract](../../../raw/TSLA/clippings/2026-12-23_merger-robotaxi-registrations_extract.md). Built with Claude."
   },
   "moat": {
    "columns": [
@@ -1178,7 +1145,7 @@
     {
      "cells": [
       "Mechanism",
-      "**Scale economies** in batteries and vehicles; a **data** edge in driving (1.48M paid FSD customers and millions of FSD miles); **switching** via the Supercharger/NACS network",
+      "**Scale economies** in batteries and vehicles; a **data** edge in driving (1.74M paid FSD customers and millions of FSD miles); **switching** via the Supercharger/NACS network",
       "82,357 Supercharger connectors; cathode, lithium and cell vertical integration"
      ]
     },
@@ -1186,7 +1153,7 @@
      "cells": [
       "Trend",
       "**Narrowing** in autos; **unproven but widening** in autonomy",
-      "Operating margin 16.8% (2022) → 1.4% (Q2 2026); BYD ahead in the EU; FSD attach 55% in North America"
+      "Operating margin 16.8% (2022) → 2.6% (Q3 2026); BYD ahead in the EU year to date; JPMorgan puts robotaxi cost at $0.75 a mile against $2.10 for Waymo `[Estimate]`"
      ]
     },
     {
@@ -1217,14 +1184,14 @@
      "cells": [
       "**BYD**",
       "EVs worldwide; batteries",
-      "High; outselling Tesla in the EU in 2026"
+      "High; ahead of Tesla in the EU year to date"
      ]
     },
     {
      "cells": [
       "**Waymo**",
       "Robotaxi",
-      "High; ahead on unsupervised miles and cities"
+      "High; more than 925,000 rides a week and 7,000+ vehicles in 15 cities, at a higher cost per mile"
      ]
     },
     {
@@ -1275,16 +1242,16 @@
       "Critical",
       "Med",
       "No",
-      "NHTSA rejects the FMVSS exemptions; a special order with 21 requests is due Oct 30"
+      "NHTSA rejects the self-certification or orders a halt (test 3); Tesla answered Oct 30 and claimed the answer confidential"
      ]
     },
     {
      "cells": [
-      "⚠️ **Europe turning structural**: BYD ahead year to date",
-      "High",
+      "**China home market shrinking**: retail −25% in November, −16% in eleven months",
+      "Med",
       "Med",
       "Partly",
-      "September–December registrations stay below last year (test 3)"
+      "Retail keeps falling through mid-2027 while exports stop growing"
      ]
     },
     {
@@ -1298,20 +1265,11 @@
     },
     {
      "cells": [
-      "⚠️ **A merger on poor terms for Tesla holders**: Musk owns ≈42% of SpaceX and 19.8% of Tesla",
-      "High",
-      "Low-Med",
-      "No",
-      "Terms at a discount to market, or no majority-of-the-minority vote"
-     ]
-    },
-    {
-     "cells": [
       "**Robotaxi incident** freezes rollout",
       "Critical",
       "Low-Med",
       "No",
-      "Musk: 'if we injure even one person... regulators will immediately clamp down'"
+      "A crash with injury, or a formal defect probe after Round Rock (Dec 15, no injuries). Musk: 'if we injure even one person... regulators will immediately clamp down'"
      ]
     },
     {
@@ -1329,7 +1287,7 @@
       "Med",
       "Low",
       "Partly",
-      "Margin calls in a drawdown, or a merger that makes Tesla a division"
+      "Margin calls in a drawdown"
      ]
     }
    ],
@@ -1344,34 +1302,6 @@
    "rows": [
     {
      "cells": [
-      "✅ Sep 29",
-      "$30B of credit facilities (8-K)",
-      "Capex funding"
-     ]
-    },
-    {
-     "cells": [
-      "✅ Oct 2",
-      "Q3 deliveries 486,532 (−2%), storage 13.7 GWh",
-      "Update note"
-     ]
-    },
-    {
-     "cells": [
-      "✅ Oct 19",
-      "2026 proxy: meeting Dec 3; 3 proposals; no merger item",
-      "Governance"
-     ]
-    },
-    {
-     "cells": [
-      "✅ Oct 20",
-      "SpaceX call: special committees formed",
-      "Merger option"
-     ]
-    },
-    {
-     "cells": [
       "✅ Oct 21",
       "Q3 2026: EPS $0.48 non-GAAP (≈$0.44 est.); FCF +$1.5B; 2026 capex cut to ≈$20B; Optimus production confirmed",
       "Tests 1–2 still pending"
@@ -1379,34 +1309,69 @@
     },
     {
      "cells": [
-      "📅 Oct 30",
-      "Tesla's answers to NHTSA's special order on Cybercab self-certification",
-      "Regulatory risk"
-     ]
-    },
-    {
-     "cells": [
-      "📅 Late October onward",
-      "ACEA registrations, September–December",
+      "✅ Oct 30",
+      "NHTSA order answered; certification answer claimed confidential",
       "Test 3"
      ]
     },
     {
      "cells": [
-      "📅 Dec 3",
-      "Annual meeting",
-      "Possible merger terms beforehand (Barclays)"
+      "✅ Dec 3",
+      "Annual meeting: directors re-elected, chair Denholm with about 76%",
+      "Governance"
+     ]
+    },
+    {
+     "cells": [
+      "✅ Dec 7",
+      "SpaceX merger talks ended over valuation",
+      "Option line removed"
+     ]
+    },
+    {
+     "cells": [
+      "✅ Dec 15",
+      "EU technical committee clears FSD Supervised; empty Cybercab hits a guardrail in Round Rock",
+      "Software revenue; test 3"
+     ]
+    },
+    {
+     "cells": [
+      "✅ Dec 23",
+      "First Cybercab delivered to a private buyer",
+      "Sales outside the fleet"
+     ]
+    },
+    {
+     "cells": [
+      "📅 About Jan 2, 2027",
+      "Q4 deliveries; consensus ≈477,000 `[Analyst consensus]`",
+      "Car volume, China"
      ]
     },
     {
      "cells": [
       "📅 Late January 2027",
-      "Q4 2026 update",
+      "Q4 2026 update and 2027 capex",
       "Tests 1 and 2 (second chance)"
+     ]
+    },
+    {
+     "cells": [
+      "📅 Undated",
+      "NHTSA ruling on confidentiality and self-certification",
+      "Test 3"
+     ]
+    },
+    {
+     "cells": [
+      "📅 About Q2 2027",
+      "Customer-owned cars may join the robotaxi network",
+      "Fleet growth without Tesla capital"
      ]
     }
    ],
-   "note": "Source: Tesla filings; [SpaceX Q3 call](https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/). Built with Claude."
+   "note": "Source: Tesla filings; [extract](../../../raw/TSLA/clippings/2026-12-23_merger-robotaxi-registrations_extract.md). Built with Claude."
   },
   "sentiment": {
    "columns": [
@@ -1417,25 +1382,25 @@
     {
      "cells": [
       "Analysts",
-      "Consensus Buy (44), mean target $397.83 before the print `[Analyst consensus]`; Q3 consensus EPS ≈$0.44 vs $0.48 reported; FY2026E non-GAAP EPS $1.74"
+      "Average target ≈$410 `[Analyst consensus]`; Wells Fargo initiated at Equal Weight ($345) and Baird cut to Neutral ($375) in December; FY2027 EPS consensus $2.17, from $2.25 three months ago"
      ]
     },
     {
      "cells": [
       "Short interest",
-      "70.9M shares, 2.5% of float, up 3% month over month; 1.8 days to cover"
+      "70.9M shares, 2.5% of float (October; not refreshed)"
      ]
     },
     {
      "cells": [
-      "Insiders (90 days, Form 4)",
+      "Insiders (Form 4, to October)",
       "Only tax-withholding sales on CFO Taneja's vested units; no open-market buying or selling by Musk"
      ]
     },
     {
      "cells": [
       "BAIT",
-      "None: no lens is Strong. Analytical is Moderate (GAAP vs non-GAAP, negative ROIIC); Informational is Moderate (the proxy's change-in-control terms, the credit lines); Behavioral and Technical are Weak"
+      "None: no lens is Strong. Analytical is Moderate (GAAP vs non-GAAP, negative ROIIC); Informational, Behavioral and Technical are Weak"
      ]
     }
    ],
@@ -1510,18 +1475,26 @@
   "note": "Base case. FY2026E is calibrated to nine-month actuals and consensus revenue of about $107B; segment margins are the author's estimates, since Tesla discloses no segment operating profit. Autonomy is carved out of automotive and services revenue. Corporate is unallocated AI, Optimus and Terafab spending. GAAP EPS includes stock pay. Source: author's model (model.json)."
  },
  "scenarios": {
-  "note": "Annual return = price change to the FY2031 value (no dividend). Competence is Outside, so Bull and Bear each get at least 25%. The Priced-in and Hurdle rows are solved along the Base→Bull path at a 50× exit and land beyond the Bull. Option lines are added to the PW value. Source: author's model. Built with Claude."
+  "note": "Annual return = price change to the FY2031 value (no dividend). Competence is Outside, so Bull and Bear each get at least 25%. The Priced-in and Hurdle rows are solved along the Base→Bull path at a 50× exit and land beyond the Bull. The Optimus option line is added to the PW value. Source: author's model. Built with Claude."
  },
  "return_math": {
-  "compounding": "Base GAAP EPS grows [[Base.cagr]] a year from a trough of [[Base.eps0]] to [[Base.eps]], but the multiple falls from about 425× to 50×, so the Base returns [[Base.return]] a year. No dividend, no buyback, about 1% a year dilution. Every case loses money at a flat multiple path because today's multiple is not one any case can hold.",
+  "compounding": "Base GAAP EPS grows [[Base.cagr]] a year from a trough of [[Base.eps0]] to [[Base.eps]], but the multiple falls from about 410× to 50×, so the Base returns [[Base.return]] a year. No dividend, no buyback, about 1% a year dilution. Only the Bull makes money from here, because no case can hold today's multiple.",
   "price_implied": "At 10% and a 50× exit, spot needs FY2031 EPS of about [[Priced-in.eps]] ([[Priced-in.cagr]] a year), above the Bull's [[Bull.eps]]; at 13% it needs about [[Hurdle.eps]]. The price assumes Musk's robotaxi and robot plans largely arrive on time.",
   "epv": "About $34 a share: five-year average owner earnings of about $8.4B capitalized at 10% (≈$24) plus net cash of about $10 a share ex-leases. About 90% of the price pays for growth. The Bear ([[Bear.value]]) sits well above EPV because it keeps storage and autonomy growing.",
-  "base_rate": "The Bull grows revenue about 19% a year from $107B; under 5% of companies above $50B have grown 15% a year in real terms for five years, so the Bull is plausible only on autonomy. The Base's 10% a year sits near the top decile, carried by storage and autonomy.",
+  "base_rate": "The Bull grows revenue about 19% a year from $107B; under 5% of companies above $50B have grown 15% a year in real terms for five years, so the Bull is plausible only on autonomy. The Base's 11% a year sits near the top decile, carried by storage and autonomy.",
   "year_ten": "In the Bull and Base, autonomy is still growing at year ten; the 50× exit assumes it. In the Bear the multiple does the work.",
   "terminal_growth": "Implied perpetual growth at 10%: Bull [[Bull.g]], Base [[Base.g]], Bear [[Bear.g]], all above the 5.15% Treasury. A 50× exit is only defensible for a business still compounding above 20% in 2031; I accept the flag for the Bull and Base and note that the Bear's 27× is generous.",
   "note": "Computed rows come from model.json; EPV, base rate, year ten and the terminal-growth reading are the author's. Built with Claude."
  },
  "sources": [
+  {
+   "label": "8-K: SpaceX talks ended (Dec 7)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+  },
+  {
+   "label": "December 2026 extract: robotaxi, registrations, estimates",
+   "url": "../../../raw/TSLA/clippings/2026-12-23_merger-robotaxi-registrations_extract.md"
+  },
   {
    "label": "Q3 2026 Update (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
@@ -1567,22 +1540,6 @@
    "url": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification"
   },
   {
-   "label": "EU registrations Jan–Aug (web.de)",
-   "url": "https://web.de/magazine/auto/eu-neuzulassungen-china-marke-byd-ueberholt-tesla-europa-42797686"
-  },
-  {
-   "label": "Electrek on the merger",
-   "url": "https://electrek.co/2026/10/20/tesla-and-spacex-take-first-step-towards-merger-would-dilute-all-shareholders/"
-  },
-  {
-   "label": "Barclays view (INDmoney)",
-   "url": "https://www.indmoney.com/blog/us-stocks/tesla-spacex-merger-barclays-shareholder-impact"
-  },
-  {
-   "label": "RBC view (iTiger)",
-   "url": "https://www.itiger.com/news/2649858934"
-  },
-  {
    "label": "Merger exchange-ratio study (wiki)",
    "url": "../../insights/SPCX-TSLA-merger-exchange-ratio-2026-10-21.md"
   },
@@ -1600,8 +1557,8 @@
   }
  ],
  "vars": {
-  "t2_pw": "$282",
-  "t2_ret": "−6.1%",
-  "t2_entry": "$153"
+  "t2_pw": "$285",
+  "t2_ret": "−6.3%",
+  "t2_entry": "$155"
  }
 }

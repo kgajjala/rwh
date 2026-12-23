@@ -4,6 +4,33 @@
 
 ---
 
+## [2026-12-23] — SpaceX Merger Ends; Robotaxi Scale; Europe Test Resolved
+
+**Trigger**: merger talks ended Dec 7 ([8-K](https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm)); robotaxi expansion to eight metros; EU registrations through November; annual meeting Dec 3.
+**Sources**: [extract](../../../raw/TSLA/clippings/2026-12-23_merger-robotaxi-registrations_extract.md) · Yahoo quote (Dec 23 close $394.02)
+
+### Scorecard
+- Robotaxi economics disclosed — 🟡 Pending — outside fleet counts (≈3,000) and analyst cost models only; nothing from Tesla on fleet, paid miles or cost
+- Optimus is production — 🟡 Pending — no unit count; outside deliveries toward the end of 2027
+- Europe is a model-year gap — ✅ Pass — EU registrations above the prior year in Sep, Oct and Nov (+141%); ahead of BYD in September (45,866 vs 28,309)
+
+### Changed
+- **Merger premium** option line (65% × $16): removed, −$10
+- **Base autonomy growth**: 70% → **78%** a year (2030 revenue $13B → $16B; 2031 $23B → $29B), +$13. Wells Fargo and JPMorgan both sit near $24B for 2030 `[Analyst consensus]`; the haircut stays because Tesla discloses no costs
+- **Odds**: 25/45/30 unchanged. 5 points from Bear to Base would give ≈$308
+- **Test 3 replaced**: NHTSA and Cybercab's self-certification, plus Round Rock service, by the Q1 2027 update
+- **Risks**: Europe and merger rows out; China home market in (retail −25% in November, −16% in eleven months)
+- **Gaps**: full Q3 call transcript, Form 4s and short interest since October, total-return chart after Oct 20
+
+### Status
+- **Thesis**: Unchanged (autonomy evidence better, merger support gone, regulator still to rule)
+- **PW EV**: $295 → **$298** · **PW return/yr**: −5.3% → **−5.4%** (hurdle 13%; price $386.47 → $394.02) · **R/R**: 0.5 → **0.5** · **BAIT**: None
+- **Verbs**: non-holder **Watch** (entry ≤$162) · holder **Trim**; low confidence, Competence Outside
+
+**Next trigger**: Q4 deliveries about Jan 2; Q4 update late January 2027 (tests 1 and 2).
+
+---
+
 ## [2026-11-29] — No Material Events
 
 **Window**: 2026-10-22 → 2026-11-29

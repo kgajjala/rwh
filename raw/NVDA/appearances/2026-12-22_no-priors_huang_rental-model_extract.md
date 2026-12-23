@@ -1,0 +1,17 @@
+# Nvidia: rental model, auditor and export bill (secondary sources, retrieved 2026-12-22 and 2026-12-23 UTC)
+
+**Huang, prepared remarks, House Intelligence Committee, Dec 10** (as reported). Regional cloud providers would get Vera Rubin systems only under a framework in which Nvidia keeps ownership for their whole useful life, with inspections and software checks of chip identity and location. "A cloud provider cannot resell systems it does not own." Sources: [Investing.com via Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/nvidia-got-rich-selling-ai-173553525.html), [AI Stock Wire](https://aistockwire.com/blog/nvidia-nvda-vera-rubin-rent-5-per-gpu-hour-bernstein-december-2026).
+
+**Huang, No Priors podcast, Dec 22** (first external interview since reinstatement; quotes as reported, episode not heard). Outright sales continue to "very trusted" partners. "Rather than selling the product, we're essentially going to be renting the product." "For our shareholders, we can monetize our computing for a much longer time." No revenue target or timetable. He also described an interim chief operating team for a sudden absence. Sources: [Barron's](https://www.barrons.com/articles/nvidia-stock-price-threats-1920a553), Yahoo Finance above, [Unbiased Headlines](https://unbiasedheadlines.com/article/huang-says-nvidia-will-rent-chips-where-end-use-is-in-question-and-names).
+
+**Reported terms (Bloomberg, Dec 17, read through AI Stock Wire).** Non-US cloud providers, Vera Rubin 200: about the first $5 of each GPU-hour to Nvidia, the next $3 to the provider, a split above $8. Under negotiation; the treatment of rents below $5 is not stated. Nvidia is said to be exploring the model for some US deployments.
+
+**Bernstein (Rasgon, Dec 18; note not read).** One gigawatt: $52.1B of discounted cash flow over five years if rented (10% discount rate, rents falling about 10% a year) against $24.1B of after-tax profit if sold ($40B price, 72.5% gross margin, 17% tax). Nvidia's cost is about a quarter of what a provider pays. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html), [FourWeekMBA](https://fourweekmba.com/ai-bernstein-1gw-of-nvidia-chips-earns-52b-rented-24b-sold/) (its arithmetic implies about 454,000 GPUs per gigawatt).
+
+**Rental prices.** B200 index $7.87 per GPU-hour on Dec 20, down 13.5% from $9.10 a month earlier (Ornn, via AI Stock Wire).
+
+**Auditor.** PwC must sign an opinion on the fiscal year ending January 2027; it has given no sign of leaving. PwC charged $10.2M in audit fees last year, the lowest in the S&P 500 relative to market value. Source: [WSJ, Dec 8](https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6).
+
+**Margins.** Releases of earlier provisions exceeded gross-margin beats in seven of eight quarters to July 2026; the SEC is examining the accounting. Source: [WSJ, Dec 18](https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138).
+
+**Export bill.** The President said it "could drive these stocks down very substantially" and "We'll see" on signing; Congress could vote on an override in early January. Source: [WSJ, Dec 22](https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a).

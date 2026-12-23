@@ -1,5 +1,28 @@
 # NVDA — Changelog
 
+## [2026-12-23] — Rental model, audit opinion, export-bill doubts (Mode B update)
+
+**Trigger**: Huang on renting Vera Rubin systems instead of selling them (House remarks Dec 10, No Priors Dec 22) and Bernstein's math (Dec 18); WSJ on PwC (Dec 8) and provision releases (Dec 18); the President's doubts about the export bill ([WSJ, Dec 22](https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a)). Price unchanged: $134.93, Dec 22 close.
+**Sources**: `raw/NVDA/appearances/2026-12-22_no-priors_huang_rental-model_extract.md` (secondary; podcast not heard, Bernstein note not read).
+
+### Scorecard
+- FY2028 outlook ≥70% growth, DSO ≤70 — 🟡 Pending — no new guide; rented systems now added back
+- Hyperscale revenue grows sequentially in Q4 and Q1 — 🟡 Pending — no revenue data
+- Gross margin ≥71% in Q4, ≥72% in Q1 — 🟡 Pending — provision releases exceeded the margin beat in seven of eight quarters (WSJ)
+
+### Changed
+- Financing chapter: rental tested against a sale. About $23–32B of present value per gigawatt at 80% use against about $24B sold `[Estimate]`; counted at zero in the value until terms and volume are disclosed.
+- Test 1 adds rented systems back: one gigawatt moved to rental takes about six points off FY2028 growth `[Estimate]`.
+- New risk and catalyst: PwC's opinion on the FY2027 accounts.
+- Scenarios, odds and China option (5%) unchanged.
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $282 → $282 · **PW return/yr**: 16.6% → 16.6% (hurdle 13%) · **R/R**: 12.8 → 12.8 · **BAIT**: unchanged
+- **Verbs**: non-holder 🟢 Initiate (≤$158) · holder 🟢 Add
+
+**Next trigger**: 📅 President's decision on the bill; license deadline Feb 17; Q4 FY2027 ~Feb 24, 2027, then the 10-K with PwC's opinion.
+
 ## [2026-12-22] — Export law passes Congress, S&P cut, GPT-Ada (Mode B update)
 
 **Trigger**: Export Controls Modernization Act (Senate Dec 20, House 331–0 Dec 21, unsigned); S&P AA → AA-, negative outlook (Dec 22); Lutnick hearing (Dec 17, stock +12%); OpenAI's GPT-Ada kernel results (Dec 21). Stock $125.57 → $134.93 (Dec 22 close, [Yahoo](https://finance.yahoo.com/quote/NVDA/)).

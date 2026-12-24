@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-12-23] — November card credit: charge-offs up on the Discover conversion, delinquency below last year (page unchanged)
+
+**Trigger**: the November credit metrics 8-K, filed December 14 after the close, which the December 15 page had missed. It still quotes October.
+**Sources**: [8-K summary, SecWatch](https://secwatch.observer/filing/0000927628-26-000166) · [three-month table, mlq.ai](https://mlq.ai/news/capital-one-card-charge-off-rate-jumps-to-464-in-november-on-discover-switch/) · [Nov 2025 8-K](https://www.sec.gov/Archives/edgar/data/927628/000092762825000288/ex991november2025creditmet.htm) · [Dec 2025 8-K](https://www.sec.gov/Archives/edgar/data/927628/000092762826000004/ex991december2025creditmet.htm). The 2026 filing itself was not opened; its figures come from the two summaries, which agree.
+
+### Scorecard
+- Card 30+ delinquency ≤ ~4.0% at Dec 31 — 🟡 Pending — 3.94% in November (3.87% October, 3.74% September). A year ago it was 4.01% in November and 3.99% in December, so a repeat of last year's pattern would leave December near 3.9% `[Estimate]`
+- Discover synergies at $2.5B run-rate by Q2 2027 — 🟡 Pending — nothing new
+- No binding APR cap or routing mandate — 🟡 Pending — no bill text found
+
+### Changed
+- **Card charge-offs**: 4.02% → 4.64% in one month. The company attributes part of it to aligning policies as Discover accounts convert, without giving the amount, and says results would otherwise be in line with seasonal expectations. Still below 5.02% a year earlier.
+- **Card delinquency**: up 7 bps on the month, down 7 bps on the year. The room under test 1 is about 6 bps, which is thin.
+- No case, probability or input moves: both rates are better than a year ago, and the test resolves in a month.
+
+### Status
+- **Thesis**: Unchanged
+- **PW EV**: $308 → $308 · **PW return/yr**: ≈14.4% at $170.81 `[Derived]` (hurdle 13%) · **R/R**: unchanged · **BAIT**: no change
+- **Verbs**: non-holder Initiate (≤ $182) · holder Add
+
+**Next trigger**: 📅 December credit metrics and Q4 release, late January 2027 (test 1).
+
+---
+
 ## [2026-12-21] — M&A: Cars.com for $993M (immaterial; page unchanged)
 
 **Trigger**: Capital One agreed to buy Cars.com for $17.00 a share in cash (about $993M equity, about $1.37B EV), by tender offer, closing expected Q1 2027.

@@ -4,6 +4,30 @@
 
 ---
 
+## [2026-12-23] — DOJ's $2.1B Medicare Advantage suit dismissed (page unchanged)
+
+**Trigger**: on December 14 Judge Olguin (C.D. Cal.) granted UnitedHealth summary judgment in *United States ex rel. Poehling v. UnitedHealth Group* and dismissed the False Claims Act case with prejudice. The December 16 update did not mention it.
+**Sources**: [ArentFox Schiff, Dec 21](https://www.afslaw.com/perspectives/managing-automotive-blog/federal-court-throws-out-dojs-21-billion-medicare-advantage) · [Becker's roundup, Dec 21](https://www.beckershospitalreview.com/finance/unitedhealth-group-in-the-headlines-10-updates-31/)
+
+### Scorecard
+- Full-year MCR ≤88.1% and adjusted EPS ≥$20.50 — 🟡 Pending — Q4 release, mid-January
+- Q1 2027 release holds >$23.50 with MCR 86.9–87.9% — 🟡 Pending — April
+- Fifth Circuit / CRUSH final rule / DOJ — 🟡 Pending — the dismissed suit is separate from the open criminal and civil inquiries, so the DOJ leg stays open; no Fifth Circuit ruling found
+
+### Changed
+- **Old liability removed**: a $2.1B claim, under 1% of market cap before any multiple of damages. The court found no evidence a jury could use to call any code unsupported, and held that this kind of claim needs deception, not silence. That helps on past coding reviews; it does not bind CMS on audits or future rates. An appeal is possible; I found no filing.
+- **Smaller items**: a $2M CMS fine over out-of-pocket limits; insurance and hospital businesses in Chile and Colombia sold; UnitedHealth says it is prepared to raise its $28-a-share Surgery Partners offer (Dec 18 proxy filing).
+- No case, probability or input moves. The Bear rests on RADV, coding rules and separation, and none of those was decided here.
+
+### Status
+- **Thesis**: Unchanged (one tail risk smaller)
+- **PW EV**: $469 → $469 · **PW return/yr**: ≈9.0% at $346.14 `[Derived]` (hurdle 13%) · **R/R**: not re-run · **BAIT**: unchanged
+- **Verbs**: non-holder Watch (entry ≤$288) · holder Hold
+
+**Next trigger**: 📅 Q4/FY2026 release, mid-January 2027 (test 1).
+
+---
+
 ## [2026-12-16] — 2027 outlook and enterprise summit
 
 **Trigger**: 2027 outlook released after the Dec 15 close and presented at the Dec 16 enterprise summit: adjusted EPS >$23.50, revenue >$457B, up to 2.4M medical members shed, employer-and-individual long-term margin target cut to mid-single digits from 7–9% ([StockAnalysis](https://stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/), [MarketBeat](https://www.marketbeat.com/instant-alerts/event-unitedhealth-group-targets-457-billion-in-revenue-as-optum-reshuffle-and-ai-spending-take-shape-2026-12-16/)). Stock opened −3.2% at $326.94 and was $341.02 (+1%) at 1:30 PM ET.
